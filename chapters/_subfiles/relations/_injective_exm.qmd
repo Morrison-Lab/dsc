@@ -14,4 +14,5 @@ By its contrapositive (@def-contrapositive), a function is injective (@def-injec
   its number of symbols, as for the length of a list (@def-list-length),
   is not injective, since $\operatorname{len}(01) = \operatorname{len}(10) = 2$.
 
+<!-- no-figure: short yes-or-no cases; nothing to plot -->
 :::

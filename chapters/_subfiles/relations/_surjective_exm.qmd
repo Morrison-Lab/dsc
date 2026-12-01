@@ -10,4 +10,5 @@ A function is surjective (@def-surjective) exactly when its image (@def-image) i
 - The function $\operatorname{len}_K$ of @exm-graph-length is not surjective,
   since no word of $K$ has length 5.
 
+<!-- no-figure: short yes-or-no cases; nothing to plot -->
 :::
