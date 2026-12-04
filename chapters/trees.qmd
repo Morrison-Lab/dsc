@@ -463,6 +463,10 @@ the examples, the exercises and the Racket functions are new.
 
 {{< include _subfiles/trees/_dfs-tree_exm.qmd >}}
 
+{{< slidebreak >}}
+
+{{< include _subfiles/trees/_further-reading_rem.qmd >}}
+
 # References {.unnumbered}
 
 ::: {#refs}

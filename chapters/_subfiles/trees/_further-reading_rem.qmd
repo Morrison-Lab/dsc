@@ -1,0 +1,12 @@
+::: {#rem-trees-further-reading}
+#### Further reading
+
+- Margaret Fleck's [*Building Blocks for Theoretical Computer Science*](https://mfleck.cs.illinois.edu/building-blocks/index-sp2020.html)
+  covers trees in Chapter 13, after recursive definitions in Chapter 12.
+- Alan Doerr and Kenneth Levasseur's [*Applied Discrete Structures*](https://discretemath.org/)
+  covers trees in Chapter 10.
+- Section 2.3.4 of Harold Abelson and Gerald Jay Sussman's
+  [*Structure and Interpretation of Computer Programs*](https://mitp-content-server.mit.edu/books/content/sectbyfn/books_pres_0/6515/sicp.zip/full-text/book/book.html)
+  builds Huffman encoding trees in Scheme, a language close to Racket.
+
+:::

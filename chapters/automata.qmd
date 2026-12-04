@@ -226,6 +226,10 @@ The examples, the exercises, the Racket functions and the proofs are new.
 
 {{< include _subfiles/automata/_racket-numeral_exm.qmd >}}
 
+{{< slidebreak >}}
+
+{{< include _subfiles/automata/_further-reading_rem.qmd >}}
+
 # References {.unnumbered}
 
 ::: {#refs}

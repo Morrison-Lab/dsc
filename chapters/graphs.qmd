@@ -487,6 +487,10 @@ The examples, the exercises, the Racket functions and the other proofs are new.
 
 {{< include _subfiles/graphs/_racket-dfs_exm.qmd >}}
 
+{{< slidebreak >}}
+
+{{< include _subfiles/graphs/_further-reading_rem.qmd >}}
+
 # References {.unnumbered}
 
 ::: {#refs}
