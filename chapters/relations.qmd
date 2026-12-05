@@ -145,6 +145,10 @@ The exercises, the other examples, the Racket functions and all the proofs are n
 
 {{< slidebreak >}}
 
+{{< include ../_subfiles/algebra/_transitive_exm.qmd >}}
+
+{{< slidebreak >}}
+
 {{< include _subfiles/relations/_transitive_exm.qmd >}}
 
 {{< slidebreak >}}
