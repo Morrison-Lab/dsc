@@ -39,7 +39,14 @@ The exercises, the other examples and the proofs are new.
 
 {{< slidebreak >}}
 
-{{< include ../mcs/_subfiles/functions/_inverse-function_def.qmd >}}
+This part uses these definitions and remarks from *Math for Computer Science*:
+
+- Inverse function (@def-inverse-function)
+- Composition (@def-composition)
+- Operation (@def-operation)
+- One symbol for matching operations on different sets (@rem-operation-same-symbol)
+- Closed under an operation (@def-closed-under)
+- Logistic function, sigmoid, expit (@def-logistic-function)
 
 {{< slidebreak >}}
 
@@ -47,23 +54,7 @@ The exercises, the other examples and the proofs are new.
 
 {{< slidebreak >}}
 
-{{< include ../mcs/_subfiles/functions/_inverse-function_exm.qmd >}}
-
-{{< slidebreak >}}
-
-{{< include ../mcs/_subfiles/functions/_inverse-function_fig.qmd >}}
-
-{{< slidebreak >}}
-
-{{< include ../mcs/_subfiles/functions/_not-invertible_fig.qmd >}}
-
-{{< slidebreak >}}
-
 {{< include _subfiles/relations/_inverse-bijective_thm.qmd >}}
-
-{{< slidebreak >}}
-
-{{< include ../mcs/_subfiles/functions/_composition_def.qmd >}}
 
 {{< slidebreak >}}
 
@@ -72,46 +63,6 @@ The exercises, the other examples and the proofs are new.
 {{< slidebreak >}}
 
 {{< include _subfiles/relations/_function-composition_exm.qmd >}}
-
-{{< slidebreak >}}
-
-{{< include ../mcs/_subfiles/functions/_composition_exm.qmd >}}
-
-{{< slidebreak >}}
-
-{{< include ../mcs/_subfiles/functions/_composition_fig.qmd >}}
-
-{{< slidebreak >}}
-
-{{< include ../mcs/_subfiles/functions/_operation_def.qmd >}}
-
-{{< slidebreak >}}
-
-{{< include ../mcs/_subfiles/functions/_operation_exm.qmd >}}
-
-{{< slidebreak >}}
-
-{{< include ../mcs/_subfiles/functions/_operation-same-symbol_rem.qmd >}}
-
-{{< slidebreak >}}
-
-{{< include ../mcs/_subfiles/functions/_closed-under_def.qmd >}}
-
-{{< slidebreak >}}
-
-{{< include ../mcs/_subfiles/functions/_closed-under_exm.qmd >}}
-
-{{< slidebreak >}}
-
-{{< include ../mcs/_subfiles/functions/_logistic-function_def.qmd >}}
-
-{{< slidebreak >}}
-
-{{< include ../mcs/_subfiles/functions/_logistic-function_exm.qmd >}}
-
-{{< slidebreak >}}
-
-{{< include ../mcs/_subfiles/functions/_logistic-function_fig.qmd >}}
 
 # References {.unnumbered}
 

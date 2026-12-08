@@ -33,19 +33,10 @@ The examples, the exercises and the Racket functions are new.
 
 {{< slidebreak >}}
 
-{{< include ../mcs/_subfiles/expressions-algorithms/_parse-tree_def.qmd >}}
+This part uses these definitions and remarks from *Math for Computer Science*:
 
-{{< slidebreak >}}
-
-{{< include ../mcs/_subfiles/expressions-algorithms/_parse-tree_exm.qmd >}}
-
-{{< slidebreak >}}
-
-{{< include ../mcs/_subfiles/expressions-algorithms/_parse-trees_fig.qmd >}}
-
-{{< slidebreak >}}
-
-{{< include ../mcs/_subfiles/expressions-algorithms/_expression-parse-tree_rem.qmd >}}
+- Parse tree (@def-parse-tree)
+- Expressions, precedence and parse trees (@rem-expression-parse-tree)
 
 {{< slidebreak >}}
 
