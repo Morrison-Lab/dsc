@@ -68,7 +68,10 @@ Mirrors [`.github/copilot-instructions.md`](.github/copilot-instructions.md). Ke
 - **Lists of 3+ items**: use bullet lists rather than comma-separated prose. Always leave a blank line before a markdown bullet list (especially in `.qmd` files).
 - **Code chunks**: HTML output folds code by default: `_quarto-website.yml` sets `code-fold: true` (with `code-tools: true`, so readers can show all code at once), as rme does. Keep the default when the *output* (plot, table) is the point and the code is incidental. Set `#| code-fold: false` on tutorial code, short examples, code that is the main focus, and chunks where the console output is the main content.
 - **R style**: respect `.lintr.R`. Run `lintr::lint_dir()` before declaring R changes done.
-- **Navigation**: `_quarto-website.yml` defines a docked sidebar because `page-navigation: true` builds its previous/next links from the sidebar. Add each new page to both the navbar and the sidebar, in the same order. Keep Home as the first sidebar entry and keep `page-navigation.html` included, which fixes the navbar highlighting that entry would otherwise break (see the comments in `_quarto-website.yml` and `page-navigation.html`).
+- **Navigation**: `_quarto-website.yml` defines a docked sidebar because `page-navigation: true` builds its previous/next links from the sidebar.
+  Add each new page to both the navbar and the sidebar, in the same order.
+  Keep Home as the first sidebar entry and keep `page-navigation.html` included,
+  which fixes the navbar highlighting that entry would otherwise break (see the comments in `_quarto-website.yml` and `page-navigation.html`).
 - **Quarto chunks**: prefer chunk options as YAML-style `#|` directives, not as inline `r, opt = val` arguments.
 
 ## Working in this repo
@@ -76,9 +79,13 @@ Mirrors [`.github/copilot-instructions.md`](.github/copilot-instructions.md). Ke
 - **Don't edit generated files**: `_site/` and `_freeze/` are build outputs.
   `README.md` is written by hand (there is no `README.Rmd`).
 - **Local preview**: `quarto preview` (live reload). Full build: `quarto render`. When verifying a single edited page, render just that page (`quarto render <file>.qmd --to html`) rather than the whole site --- the `/render` command is for the full build.
-- **Submodules**: `latex-macros/`, `mcs/`, `mds/` are the git submodules (see `.gitmodules`). Run `git submodule update --init --recursive` after cloning.
-- **Racket**: rendering a chapter with `{racket}` chunks needs `racket` on `PATH` (Debian/Ubuntu: `apt-get install racket`; the preview, publish and Copilot setup workflows install it).
-  Write Racket code that a page shows as a `{racket}` chunk, not a plain `racket` fence, and show what it returns through the chunk's output rather than typing the value in the prose.
+- **Submodules**: `latex-macros/`, `mcs/`, `mds/` are the git submodules (see `.gitmodules`).
+  Run `git submodule update --init --recursive` after cloning.
+- **Racket**: rendering a chapter with `{racket}` chunks needs `racket` on `PATH`
+  (Debian/Ubuntu: `apt-get install racket`;
+  the preview, publish and Copilot setup workflows install it).
+  Write Racket code that a page shows as a `{racket}` chunk, not a plain `racket` fence,
+  and show what it returns through the chunk's output rather than typing the value in the prose.
 - **Spell check**: words go in `inst/WORDLIST` (see `.github/workflows/check-spelling.yaml`). Update the wordlist instead of disabling the check.
 - **Link check**: tuned in `lychee.toml`; prefer fixing broken links over adding exceptions.
 - **Other CI checks**: `check-quarto-website.yml` runs gha's standard suite, which also verifies bibliography DOIs and flags non-standard characters.
