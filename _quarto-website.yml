@@ -6,6 +6,10 @@ project:
   # on to the page that holds it now.
   post-render:
     - anchor-index.py
+  # A third-party extension with no license is fetched, not vendored.
+  # See tools/install-extensions.py.
+  pre-render:
+    - tools/install-extensions.py
   render:
     - "*.qmd"
     - "chapters/*.qmd"
@@ -17,15 +21,25 @@ project:
     # directly: macros-table.qmd uses DT::datatable() (an HTML widget) that
     # errors when the project also renders to PDF.
     - "!latex-macros/"
+    # The `mcs` git submodule supplies shared subfiles that chapters include;
+    # its own pages belong to the mcs site, not this one.
+    - "!mcs/"
+    # The `mds` git submodule supplies shared subfiles that chapters include;
+    # its own pages belong to the mds site, not this one.
+    - "!mds/"
 
 website:
-  title: "Quarto Website Template"
-  site-url: https://morrison-lab.github.io/qwt/
-  description: "A template for creating websites with Quarto"
+  title: "Discrete Structures for Computing"
+  site-url: https://morrison-lab.github.io/dsc/
+  description: "Lecture notes on discrete structures for CSCI 201 (relations, graphs, state machines and trees), as taught by Douglas Ezra Morrison at Western Washington University, Winter 2027"
   # https://quarto.org/docs/websites/website-llms.html --- use `llms-txt:`, not `llms:` (schema error)
   llms-txt: true
   page-footer:
-    center: "Built with [Quarto](https://quarto.org/)"
+    left:
+      - text: "Douglas Ezra Morrison, adapting materials by Kameron Decker Harris, Scott Wehrwein, and others as acknowledged throughout"
+    right:
+      - text: "Found a typo or error, or have a request or suggestion? Open an issue."
+        href: https://github.com/Morrison-Lab/dsc/issues/new/choose
   back-to-top-navigation: true
   # Previous/next links at the foot of each page follow the sidebar's order,
   # so page-navigation does nothing without the sidebar below.
@@ -36,23 +50,33 @@ website:
   # Ctrl/Cmd-F (find in page) and Ctrl/Cmd-S (save). Keep only "/".
   search:
     keyboard-shortcut: ["/"]
-  repo-url: https://github.com/Morrison-Lab/qwt
+  repo-url: https://github.com/Morrison-Lab/dsc
   repo-actions: [edit, issue, source]
   navbar:
     left:
       - text: "Home"
         href: index.qmd
+      - text: "Course Logistics"
+        menu:
+          - text: "Calendar (on the csci201 site)"
+            href: https://morrison-lab.github.io/csci201/chapters/calendar.html
+          - text: "Syllabus (on the csci201 site)"
+            href: https://morrison-lab.github.io/csci201/chapters/syllabus.html
+          - text: "Math for Computer Science (mcs)"
+            href: https://morrison-lab.github.io/mcs/
       - text: "Chapters"
         menu:
-          - text: "Chapter 1: Introduction"
-            href: chapters/chapter1.qmd
-          - text: "Chapter 2: Advanced Topics"
-            href: chapters/chapter2.qmd
-          - text: "Theorem Examples"
-            href: chapters/theorem-examples.qmd
+          - text: "Relations"
+            href: chapters/relations.qmd
+          - text: "Graphs"
+            href: chapters/graphs.qmd
+          - text: "State Machines and Finite Automata"
+            href: chapters/automata.qmd
+          - text: "Trees"
+            href: chapters/trees.qmd
     right:
       - icon: github
-        href: https://github.com/Morrison-Lab/qwt
+        href: https://github.com/Morrison-Lab/dsc
         aria-label: GitHub
 
   # The sidebar sets the previous/next page links, so keep it in the same
@@ -73,9 +97,10 @@ website:
         href: index.qmd
       - section: "Chapters"
         contents:
-          - chapters/chapter1.qmd
-          - chapters/chapter2.qmd
-          - chapters/theorem-examples.qmd
+          - chapters/relations.qmd
+          - chapters/graphs.qmd
+          - chapters/automata.qmd
+          - chapters/trees.qmd
 
 callouty-theorem:
   thm:
@@ -174,7 +199,11 @@ format:
   html:
     filters:
       - Morrison-Lab/callouty-theorem
-      - coatless-quarto/custom-callout
+      # custom-callout is listed by path, not as an extension name: Quarto looks
+      # extensions up before a `pre-render` script runs, so the copy that
+      # tools/install-extensions.py fetches would not be found by name.
+      - _extensions/coatless-quarto/custom-callout/customcallout.lua
+      - _extensions/coatless-quarto/custom-callout/fa.lua
     theme:
       light: [cosmo, offwhite.scss]
       dark: darkly
@@ -186,6 +215,8 @@ format:
     include-after-body:
       - page-navigation.html
       - anchor-landing.html
+      # Puts each folded code cell inside the language tab it belongs to.
+      - tabset-code-in-tabs.html
     css: styles.css
     toc: true
     anchor-sections: true
@@ -194,7 +225,7 @@ format:
     code-fold: true
     code-tools: true
     code-link: true
-    code-summary: "Show R code"
+    code-summary: "Show code"
     highlight-style: arrow
     lightbox: true
     link-external-icon: true
@@ -204,6 +235,9 @@ format:
     number-sections: true
     number-depth: 3
     df-print: paged
+    # Each page ends with a linked list of its #def- divs (def-list.lua, bundled
+    # with callouty-theorem 1.5.0). HTML only: decks and handouts are unchanged.
+    def-list: true
   docx:
     number-sections: true
     number-depth: 3
@@ -234,7 +268,7 @@ format:
     margin: 0.0
     code-fold: true
     code-link: true
-    code-summary: "[R code]"
+    code-summary: "[Code]"
     auto-stretch: true
     fig-height: 5
     fig-width: 7

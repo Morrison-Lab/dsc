@@ -79,3 +79,6 @@ renv/staging/
 # Lychee link checker
 .lycheecache/
 lychee-output/
+
+# Fetched at render time by tools/install-extensions.py (no license to vendor it under).
+/_extensions/coatless-quarto/

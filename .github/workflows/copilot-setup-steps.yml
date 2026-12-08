@@ -85,6 +85,7 @@ jobs:
       # - PDF processing tools (poppler-utils) for working with PDF documents
       # - OCR tools (tesseract-ocr) for optical character recognition tasks
       # - A computer algebra system (maxima) for symbolic math computations
+      # - Racket, which the racket chunks run under (tools/racket-engine.R)
       # - Python pip for additional tooling
       - name: Install system dependencies
         if: steps.check_label.outputs.skip != 'true'
@@ -106,7 +107,8 @@ jobs:
             tesseract-ocr \
             tesseract-ocr-eng \
             maxima \
-            python3-pip
+            python3-pip \
+            racket
 
 
       # Set up pandoc for documentation

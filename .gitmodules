@@ -1,3 +1,9 @@
 [submodule "latex-macros"]
 	path = latex-macros
 	url = https://github.com/Morrison-Lab/macros
+[submodule "mcs"]
+	path = mcs
+	url = https://github.com/Morrison-Lab/mcs.git
+[submodule "mds"]
+	path = mds
+	url = https://github.com/Morrison-Lab/mds.git

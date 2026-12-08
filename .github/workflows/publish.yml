@@ -27,7 +27,14 @@ jobs:
         any::knitr
         any::rmarkdown
         any::tibble
+        any::ggplot2
+        any::plotly
+        any::htmltools
+        any::downlit
+        any::xml2
       tinytex: true
+      # Racket runs the pages' racket chunks (tools/racket-engine.R, mcs#131).
+      apt-packages: racket
       # One bare `quarto render` of every declared format, as before.
       formats: ''
       timezone: America/Los_Angeles

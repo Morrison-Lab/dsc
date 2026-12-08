@@ -4,8 +4,12 @@ Project guidance for Claude Code (CLI, IDE, and the GitHub Action). The same con
 
 ## Project context
 
-`qwt` (Quarto Website Template) is a template repository for [Quarto](https://quarto.org/) websites maintained by the Morrison Lab.
-Downstream repos are created from this template via the GitHub "Use this template" button, so changes here propagate to new books.
+`dsc` holds the CSCI 201 lecture notes on the chapters on relations, graphs, state machines and finite automata, and trees, as a [Quarto](https://quarto.org/) website: *Discrete Structures for Computing*.
+These chapters moved here with their git history from [`Morrison-Lab/mcs`](https://github.com/Morrison-Lab/mcs) on 2026-12-08;
+mcs keeps the core math (logic, proofs, sets, induction, recursion, recurrences) and the general definitions that these pages cite.
+The site was created from the [`Morrison-Lab/qwt`](https://github.com/Morrison-Lab/qwt) template.
+Assessments, solutions and labs belong in the private `Morrison-Lab/mcsg` repository, never here.
+The syllabus, calendar and Canvas sync belong in [`Morrison-Lab/csci201`](https://github.com/Morrison-Lab/csci201).
 
 Authoritative style guides:
 
@@ -21,6 +25,21 @@ Authoritative style guides:
 - `_quarto.yml`, `_quarto-website.yml` --- Quarto project + website config
 - `_extensions/` --- vendored Quarto extensions (including `code-language-labels`, which labels each code block with its language in HTML and revealjs output; vendored from [`d-morrison/code-language-labels`](https://github.com/d-morrison/code-language-labels))
 - `latex-macros/` --- git submodule for shortcode/macro definitions (see `.gitmodules`)
+- `mcs/` --- git submodule of [`Morrison-Lab/mcs`](https://github.com/Morrison-Lab/mcs), whose shared subfiles (`mcs/_subfiles/...`) the chapters include rather than copy;
+  excluded from the render (`!mcs/`)
+- `mds/` --- git submodule of [`Morrison-Lab/mds`](https://github.com/Morrison-Lab/mds), for the definitions that mcs's included subfiles cite but mcs does not hold;
+  excluded from the render (`!mds/`), with `mds/references.bib` in the bibliography
+- `chapters/<topic>.qmd` --- one chapter per topic, a spine of headings, slide breaks and includes;
+  its units live in `chapters/_subfiles/<topic>/`, one div per file named `_<stem>_<type>.qmd`
+- `cross-page-refs.lua` --- turns `@def-foo` or `[text](#def-foo)` for an id on another page into a link to that page;
+  an id no page here defines goes to the published page of the first submodule site under `cross-page-refs: fallbacks:` in `_quarto.yml` that defines it.
+  The same file serves mcs, fp and dsc; change it in all three
+- `tools/racket-engine.R`, `tools/racket-pieces.R`, `tools/racket-eval.rkt`, `chapters/_subfiles/_racket-setup.qmd` --- the knitr engine that runs `{racket}` chunks, copied from mcs (mcs#131);
+  a chapter with racket chunks includes `_racket-setup.qmd` once, after the macros include.
+  mcs is the source: change these there and copy them back
+- `tools/install-extensions.py` --- `pre-render` step that fetches `coatless-quarto/custom-callout`, which publishes no license, so it is not vendored
+- `label-first.lua` --- PDF only: moves each remark's and solution's `\label` next to its title, so a split callout box cannot drop it
+- `tabset-code-in-tabs.html` --- puts each folded code cell inside the language tab it belongs to
 - `R/`, `man/`, `DESCRIPTION`, `NAMESPACE` --- the project is also a small R package
 - `references.bib` --- BibTeX bibliography
 - `offwhite.scss`, `theme-picker.html` --- the website's Light / Off-white / Parchment / Dark theme dropdown (`theme-picker.html` builds it, `offwhite.scss` styles the two tinted palettes);
@@ -49,18 +68,18 @@ Mirrors [`.github/copilot-instructions.md`](.github/copilot-instructions.md). Ke
 - **Lists of 3+ items**: use bullet lists rather than comma-separated prose. Always leave a blank line before a markdown bullet list (especially in `.qmd` files).
 - **Code chunks**: HTML output folds code by default: `_quarto-website.yml` sets `code-fold: true` (with `code-tools: true`, so readers can show all code at once), as rme does. Keep the default when the *output* (plot, table) is the point and the code is incidental. Set `#| code-fold: false` on tutorial code, short examples, code that is the main focus, and chunks where the console output is the main content.
 - **R style**: respect `.lintr.R`. Run `lintr::lint_dir()` before declaring R changes done.
-- **Navigation**: `_quarto-website.yml` defines a docked sidebar because `page-navigation: true` builds its previous/next links from the sidebar. Add each new page to both the navbar and the sidebar, in the same order. Keep Home as the first sidebar entry and keep `page-navigation.html` included, which fixes the navbar highlighting that entry would otherwise break (see the README's "Page navigation" section).
+- **Navigation**: `_quarto-website.yml` defines a docked sidebar because `page-navigation: true` builds its previous/next links from the sidebar. Add each new page to both the navbar and the sidebar, in the same order. Keep Home as the first sidebar entry and keep `page-navigation.html` included, which fixes the navbar highlighting that entry would otherwise break (see the comments in `_quarto-website.yml` and `page-navigation.html`).
 - **Quarto chunks**: prefer chunk options as YAML-style `#|` directives, not as inline `r, opt = val` arguments.
 
 ## Working in this repo
 
-- **Don't edit generated files**: `README.md` is built from `README.Rmd`; `_site/` and `_freeze/` are build outputs.
-  After rendering `README.Rmd`, read `git diff README.md`: a Pandoc that differs from the one that built the committed file rewrites every straight quote as a curly one and re-wraps unrelated paragraphs (seen 2026-11-20).
-  When it does, keep only the hunks for the section you changed.
+- **Don't edit generated files**: `_site/` and `_freeze/` are build outputs.
+  `README.md` is written by hand (there is no `README.Rmd`).
 - **Local preview**: `quarto preview` (live reload). Full build: `quarto render`. When verifying a single edited page, render just that page (`quarto render <file>.qmd --to html`) rather than the whole site --- the `/render` command is for the full build.
-- **Submodules**: `latex-macros/` is the only git submodule (see `.gitmodules`). Run `git submodule update --init --recursive` after cloning.
+- **Submodules**: `latex-macros/`, `mcs/`, `mds/` are the git submodules (see `.gitmodules`). Run `git submodule update --init --recursive` after cloning.
+- **Racket**: rendering a chapter with `{racket}` chunks needs `racket` on `PATH` (Debian/Ubuntu: `apt-get install racket`; the preview, publish and Copilot setup workflows install it).
+  Write Racket code that a page shows as a `{racket}` chunk, not a plain `racket` fence, and show what it returns through the chunk's output rather than typing the value in the prose.
 - **Spell check**: words go in `inst/WORDLIST` (see `.github/workflows/check-spelling.yaml`). Update the wordlist instead of disabling the check.
-  `typos` does not stand in for it: before pushing a README change, run `Rscript -e 'spelling::spell_check_files(c("README.md", "README.Rmd"), ignore = readLines("inst/WORDLIST"))'` (it flagged a possessive that `typos` passed, 2026-11-20).
 - **Link check**: tuned in `lychee.toml`; prefer fixing broken links over adding exceptions.
 - **Other CI checks**: `check-quarto-website.yml` runs gha's standard suite, which also verifies bibliography DOIs and flags non-standard characters.
   Fix the flagged source rather than relaxing the check.
@@ -71,12 +90,11 @@ Mirrors [`.github/copilot-instructions.md`](.github/copilot-instructions.md). Ke
 `.claude/settings.json` declares the `Morrison-Lab` marketplace (source:
 [`Morrison-Lab/ai-config`](https://github.com/Morrison-Lab/ai-config)) and enables
 its `ai-config@Morrison-Lab` plugin, along with the `posit-dev-skills` and `sembr`
-marketplaces this template also carries, matching
+marketplaces the qwt template also carries, matching
 [`Morrison-Lab/qbt`](https://github.com/Morrison-Lab/qbt). Declaring is not
 installing: a local session still needs `claude plugin install ai-config@Morrison-Lab`
-once. Because this is a template repository, this declaration is copied once into
-every repo created from it --- an omission here silently ships to every downstream
-site.
+once.
+This declaration came from the qwt template.
 
 ## Pull request expectations
 
@@ -87,7 +105,8 @@ site.
 
 ## Things to avoid
 
-- Adding new top-level dependencies (R packages, Quarto extensions) without a clear reason; this is a template, so every dependency lands in every downstream book.
+- Adding new top-level dependencies (R packages, Quarto extensions) without a clear reason;
+  each dependency is one more thing to keep updated.
 - Reformatting unrelated files.
 - Inventing URLs or citations --- only use sources actually present in `references.bib` or explicitly provided.
 
@@ -102,4 +121,9 @@ the ai-config plugin), read
 before starting work, and follow it alongside this file.
 This file's own instructions add to those rules, and win only where they are
 more specific.
+
+Also follow [*Principles of Scientific Computing*](https://morrison-lab.github.io/psc/)
+(source: <https://github.com/Morrison-Lab/psc>) for code and, for prose,
+[*Principles of Scientific Writing*](https://morrison-lab.github.io/psw/)
+(source: <https://github.com/Morrison-Lab/psw>).
 <!-- ai-config:end -->
