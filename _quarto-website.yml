@@ -64,16 +64,34 @@ website:
             href: https://morrison-lab.github.io/csci201/chapters/syllabus.html
           - text: "Math for Computer Science (mcs)"
             href: https://morrison-lab.github.io/mcs/
-      - text: "Chapters"
+      - text: "Relations"
         menu:
-          - text: "Relations"
-            href: chapters/relations.qmd
-          - text: "Graphs"
-            href: chapters/graphs.qmd
-          - text: "State Machines and Finite Automata"
-            href: chapters/automata.qmd
-          - text: "Trees"
-            href: chapters/trees.qmd
+          - chapters/relations.qmd
+          - chapters/relation-properties.qmd
+          - chapters/relation-composition.qmd
+          - chapters/equivalence-relations.qmd
+          - chapters/functions-as-relations.qmd
+          - chapters/inverse-functions.qmd
+      - text: "Graphs"
+        menu:
+          - chapters/graphs.qmd
+          - chapters/special-graphs.qmd
+          - chapters/walks.qmd
+          - chapters/euler-hamiltonian.qmd
+          - chapters/graph-search.qmd
+      - text: "State Machines and Finite Automata"
+        menu:
+          - chapters/automata.qmd
+          - chapters/dfa.qmd
+          - chapters/transition-tables.qmd
+      - text: "Trees"
+        menu:
+          - chapters/trees.qmd
+          - chapters/rooted-trees.qmd
+          - chapters/binary-trees.qmd
+          - chapters/tree-traversals.qmd
+          - chapters/expression-trees.qmd
+          - chapters/spanning-trees.qmd
     right:
       - icon: github
         href: https://github.com/Morrison-Lab/dsc
@@ -95,12 +113,34 @@ website:
     contents:
       - text: "Home"
         href: index.qmd
-      - section: "Chapters"
+      - section: "Relations"
         contents:
           - chapters/relations.qmd
+          - chapters/relation-properties.qmd
+          - chapters/relation-composition.qmd
+          - chapters/equivalence-relations.qmd
+          - chapters/functions-as-relations.qmd
+          - chapters/inverse-functions.qmd
+      - section: "Graphs"
+        contents:
           - chapters/graphs.qmd
+          - chapters/special-graphs.qmd
+          - chapters/walks.qmd
+          - chapters/euler-hamiltonian.qmd
+          - chapters/graph-search.qmd
+      - section: "State Machines and Finite Automata"
+        contents:
           - chapters/automata.qmd
+          - chapters/dfa.qmd
+          - chapters/transition-tables.qmd
+      - section: "Trees"
+        contents:
           - chapters/trees.qmd
+          - chapters/rooted-trees.qmd
+          - chapters/binary-trees.qmd
+          - chapters/tree-traversals.qmd
+          - chapters/expression-trees.qmd
+          - chapters/spanning-trees.qmd
 
 callouty-theorem:
   thm:

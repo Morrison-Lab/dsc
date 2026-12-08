@@ -1,0 +1,76 @@
+---
+title: "State-Transition Tables"
+subtitle: "State-transition tables, and running automata in Racket"
+format:
+  html: default
+  revealjs:
+    output-file: transition-tables-slides.html
+  pdf:
+    output-file: transition-tables-handout.pdf
+  docx:
+    output-file: transition-tables.docx
+---
+
+{{< include ../latex-macros/macros.qmd >}}
+
+{{< include _subfiles/_racket-setup.qmd >}}
+
+::: {.callout-note appearance='simple' collapse=true}
+## Source
+
+State-transition tables are added here, beyond Kameron Decker Harris's Fall 2026 lecture notes and the course's handout on graph extensions.
+The examples, the exercises and the Racket functions are new.
+:::
+
+# State-transition tables {#sec-transition-tables}
+
+{{< include _subfiles/automata/_table-trace_exr.qmd >}}
+
+{{< slidebreak >}}
+
+{{< include _subfiles/automata/_table-trace_sol.qmd >}}
+
+{{< slidebreak >}}
+
+{{< include _subfiles/automata/_transition-table_def.qmd >}}
+
+{{< slidebreak >}}
+
+{{< include _subfiles/automata/_pairs-table_exm.qmd >}}
+
+{{< slidebreak >}}
+
+{{< include _subfiles/automata/_door-table_exm.qmd >}}
+
+{{< slidebreak >}}
+
+{{< include _subfiles/automata/_table-language_exm.qmd >}}
+
+{{< slidebreak >}}
+
+{{< include _subfiles/automata/_table-adjacency_rem.qmd >}}
+
+# Automata in Racket {#sec-racket-automata}
+
+{{< include _subfiles/automata/_racket-step_exr.qmd >}}
+
+{{< slidebreak >}}
+
+{{< include _subfiles/automata/_racket-step_sol.qmd >}}
+
+{{< slidebreak >}}
+
+{{< include _subfiles/automata/_racket-run_exm.qmd >}}
+
+{{< slidebreak >}}
+
+{{< include _subfiles/automata/_racket-numeral_exm.qmd >}}
+
+{{< slidebreak >}}
+
+{{< include _subfiles/automata/_further-reading_rem.qmd >}}
+
+# References {.unnumbered}
+
+::: {#refs}
+:::

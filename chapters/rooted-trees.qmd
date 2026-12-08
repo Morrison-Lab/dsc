@@ -1,0 +1,153 @@
+---
+title: "Rooted Trees"
+subtitle: "Roots, parents and children, leaves, subtrees, levels and height, and counting edges"
+format:
+  html: default
+  revealjs:
+    output-file: rooted-trees-slides.html
+  pdf:
+    output-file: rooted-trees-handout.pdf
+  docx:
+    output-file: rooted-trees.docx
+---
+
+{{< include ../latex-macros/macros.qmd >}}
+
+::: {.callout-note appearance='simple' collapse=true}
+## Source
+
+These come from Kameron Decker Harris's Fall 2026 lecture notes on trees:
+
+- rooted trees, with the root, parents, children, ancestors, descendants, leaves, internal vertices and subtrees,
+  and the fact that choosing a different root gives a different rooted tree;
+- the level of a vertex and the height of a rooted tree;
+- the theorem that a tree with $n$ vertices has $n - 1$ edges.
+
+Siblings are left out.
+The proof that a tree with $n$ vertices has $n - 1$ edges, the other proofs, the examples and the exercises are new.
+:::
+
+# Rooted trees {#sec-rooted-trees}
+
+{{< include _subfiles/trees/_phone-calls_exr.qmd >}}
+
+{{< slidebreak >}}
+
+{{< include _subfiles/trees/_phone-calls_sol.qmd >}}
+
+{{< slidebreak >}}
+
+{{< include _subfiles/trees/_rooted-tree_def.qmd >}}
+
+{{< slidebreak >}}
+
+{{< include _subfiles/trees/_phone-tree_exm.qmd >}}
+
+{{< slidebreak >}}
+
+{{< include _subfiles/trees/_tree-parent_def.qmd >}}
+
+{{< slidebreak >}}
+
+{{< include _subfiles/trees/_tree-parent_exm.qmd >}}
+
+{{< slidebreak >}}
+
+{{< include _subfiles/trees/_tree-child_def.qmd >}}
+
+{{< slidebreak >}}
+
+{{< include _subfiles/trees/_tree-child_exm.qmd >}}
+
+{{< slidebreak >}}
+
+{{< include _subfiles/trees/_parent-edge_lem.qmd >}}
+
+{{< slidebreak >}}
+
+{{< include _subfiles/trees/_ancestor_def.qmd >}}
+
+{{< slidebreak >}}
+
+{{< include _subfiles/trees/_ancestor_exm.qmd >}}
+
+{{< slidebreak >}}
+
+{{< include _subfiles/trees/_descendant_def.qmd >}}
+
+{{< slidebreak >}}
+
+{{< include _subfiles/trees/_descendant_exm.qmd >}}
+
+{{< slidebreak >}}
+
+{{< include _subfiles/trees/_tree-leaf_def.qmd >}}
+
+{{< slidebreak >}}
+
+{{< include _subfiles/trees/_tree-leaf_exm.qmd >}}
+
+{{< slidebreak >}}
+
+{{< include _subfiles/trees/_internal-vertex_def.qmd >}}
+
+{{< slidebreak >}}
+
+{{< include _subfiles/trees/_internal-vertex_exm.qmd >}}
+
+{{< slidebreak >}}
+
+{{< include _subfiles/trees/_subtree_def.qmd >}}
+
+{{< slidebreak >}}
+
+{{< include _subfiles/trees/_subtree_exm.qmd >}}
+
+{{< slidebreak >}}
+
+{{< include _subfiles/trees/_subtree-tree_rem.qmd >}}
+
+{{< slidebreak >}}
+
+{{< include _subfiles/trees/_tree-level_def.qmd >}}
+
+{{< slidebreak >}}
+
+{{< include _subfiles/trees/_tree-level_exm.qmd >}}
+
+{{< slidebreak >}}
+
+{{< include _subfiles/trees/_level-parent_lem.qmd >}}
+
+{{< slidebreak >}}
+
+{{< include _subfiles/trees/_tree-height_def.qmd >}}
+
+{{< slidebreak >}}
+
+{{< include _subfiles/trees/_tree-height_exm.qmd >}}
+
+{{< slidebreak >}}
+
+{{< include _subfiles/trees/_rerooted_exm.qmd >}}
+
+# Counting edges {#sec-tree-edges}
+
+{{< include _subfiles/trees/_all-calls_exr.qmd >}}
+
+{{< slidebreak >}}
+
+{{< include _subfiles/trees/_all-calls_sol.qmd >}}
+
+{{< slidebreak >}}
+
+{{< include _subfiles/trees/_tree-edges_thm.qmd >}}
+
+{{< slidebreak >}}
+
+{{< include _subfiles/trees/_tree-edges_exm.qmd >}}
+
+# References {.unnumbered}
+
+::: {#refs}
+:::

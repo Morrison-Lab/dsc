@@ -1,0 +1,99 @@
+---
+title: "Equivalence Relations and Partitions"
+subtitle: "Equivalence relations, equivalence classes, and the partitions they make"
+format:
+  html: default
+  revealjs:
+    output-file: equivalence-relations-slides.html
+  pdf:
+    output-file: equivalence-relations-handout.pdf
+  docx:
+    output-file: equivalence-relations.docx
+---
+
+{{< include ../latex-macros/macros.qmd >}}
+
+::: {.callout-note appearance='simple' collapse=true}
+## Source
+
+Equivalence relations and equivalence classes come from Kameron Decker Harris's Fall 2026 lecture notes on relations.
+The definition of a partition follows the standard one cited with it.
+The exercises, the examples and the proofs are new.
+:::
+
+# Equivalence relations {#sec-equivalence-relations}
+
+{{< include _subfiles/relations/_same-length_exr.qmd >}}
+
+{{< slidebreak >}}
+
+{{< include _subfiles/relations/_same-length_sol.qmd >}}
+
+{{< slidebreak >}}
+
+{{< include ../mcs/_subfiles/relations/_equivalence-relation_def.qmd >}}
+
+{{< slidebreak >}}
+
+{{< include _subfiles/relations/_same-length_exm.qmd >}}
+
+{{< slidebreak >}}
+
+{{< include _subfiles/relations/_same-value_thm.qmd >}}
+
+{{< slidebreak >}}
+
+{{< include _subfiles/relations/_integer-difference_exm.qmd >}}
+
+{{< slidebreak >}}
+
+{{< include ../mcs/_subfiles/relations/_equivalence-relation_exm.qmd >}}
+
+{{< slidebreak >}}
+
+{{< include ../mcs/_subfiles/relations/_equivalence-class_def.qmd >}}
+
+{{< slidebreak >}}
+
+{{< include _subfiles/relations/_equivalence-class_exm.qmd >}}
+
+{{< slidebreak >}}
+
+{{< include ../mcs/_subfiles/relations/_equivalence-class_exm.qmd >}}
+
+{{< slidebreak >}}
+
+{{< include _subfiles/relations/_related-classes_thm.qmd >}}
+
+# Partitions {#sec-partitions}
+
+{{< include _subfiles/relations/_first-letter_exr.qmd >}}
+
+{{< slidebreak >}}
+
+{{< include _subfiles/relations/_first-letter_sol.qmd >}}
+
+{{< slidebreak >}}
+
+{{< include _subfiles/relations/_set-partition_def.qmd >}}
+
+{{< slidebreak >}}
+
+{{< include _subfiles/relations/_set-partition_exm.qmd >}}
+
+{{< slidebreak >}}
+
+{{< include _subfiles/relations/_classes-partition_thm.qmd >}}
+
+{{< slidebreak >}}
+
+{{< include _subfiles/relations/_partition-equivalence_thm.qmd >}}
+
+{{< slidebreak >}}
+
+{{< include _subfiles/relations/_first-letter_exm.qmd >}}
+
+# References {.unnumbered}
+
+::: {#refs}
+:::

@@ -1,0 +1,119 @@
+---
+title: "Inverse Functions and Composition"
+subtitle: "The identity function, inverse functions, and composing functions"
+format:
+  html: default
+  revealjs:
+    output-file: inverse-functions-slides.html
+  pdf:
+    output-file: inverse-functions-handout.pdf
+  docx:
+    output-file: inverse-functions.docx
+---
+
+{{< include ../latex-macros/macros.qmd >}}
+
+::: {.callout-note appearance='simple' collapse=true}
+## Source
+
+The identity function, and the fact that a function has an inverse function exactly when it is bijective,
+come from Kameron Decker Harris's Fall 2026 lecture notes on relations.
+The exercises, the other examples and the proofs are new.
+:::
+
+# Inverse functions and composition {#sec-inverse-functions}
+
+{{< include _subfiles/relations/_flip-twice_exr.qmd >}}
+
+{{< slidebreak >}}
+
+{{< include _subfiles/relations/_flip-twice_sol.qmd >}}
+
+{{< slidebreak >}}
+
+{{< include _subfiles/relations/_identity-function_def.qmd >}}
+
+{{< slidebreak >}}
+
+{{< include _subfiles/relations/_identity-function_exm.qmd >}}
+
+{{< slidebreak >}}
+
+{{< include ../mcs/_subfiles/functions/_inverse-function_def.qmd >}}
+
+{{< slidebreak >}}
+
+{{< include _subfiles/relations/_inverse-function_exm.qmd >}}
+
+{{< slidebreak >}}
+
+{{< include ../mcs/_subfiles/functions/_inverse-function_exm.qmd >}}
+
+{{< slidebreak >}}
+
+{{< include ../mcs/_subfiles/functions/_inverse-function_fig.qmd >}}
+
+{{< slidebreak >}}
+
+{{< include ../mcs/_subfiles/functions/_not-invertible_fig.qmd >}}
+
+{{< slidebreak >}}
+
+{{< include _subfiles/relations/_inverse-bijective_thm.qmd >}}
+
+{{< slidebreak >}}
+
+{{< include ../mcs/_subfiles/functions/_composition_def.qmd >}}
+
+{{< slidebreak >}}
+
+{{< include _subfiles/relations/_composition-graph_thm.qmd >}}
+
+{{< slidebreak >}}
+
+{{< include _subfiles/relations/_function-composition_exm.qmd >}}
+
+{{< slidebreak >}}
+
+{{< include ../mcs/_subfiles/functions/_composition_exm.qmd >}}
+
+{{< slidebreak >}}
+
+{{< include ../mcs/_subfiles/functions/_composition_fig.qmd >}}
+
+{{< slidebreak >}}
+
+{{< include ../mcs/_subfiles/functions/_operation_def.qmd >}}
+
+{{< slidebreak >}}
+
+{{< include ../mcs/_subfiles/functions/_operation_exm.qmd >}}
+
+{{< slidebreak >}}
+
+{{< include ../mcs/_subfiles/functions/_operation-same-symbol_rem.qmd >}}
+
+{{< slidebreak >}}
+
+{{< include ../mcs/_subfiles/functions/_closed-under_def.qmd >}}
+
+{{< slidebreak >}}
+
+{{< include ../mcs/_subfiles/functions/_closed-under_exm.qmd >}}
+
+{{< slidebreak >}}
+
+{{< include ../mcs/_subfiles/functions/_logistic-function_def.qmd >}}
+
+{{< slidebreak >}}
+
+{{< include ../mcs/_subfiles/functions/_logistic-function_exm.qmd >}}
+
+{{< slidebreak >}}
+
+{{< include ../mcs/_subfiles/functions/_logistic-function_fig.qmd >}}
+
+# References {.unnumbered}
+
+::: {#refs}
+:::

@@ -1,0 +1,113 @@
+---
+title: "Graph Search"
+subtitle: "Graphs in Racket, breadth-first search and depth-first search"
+format:
+  html: default
+  revealjs:
+    output-file: graph-search-slides.html
+  pdf:
+    output-file: graph-search-handout.pdf
+  docx:
+    output-file: graph-search.docx
+---
+
+{{< include ../latex-macros/macros.qmd >}}
+
+{{< include _subfiles/_racket-setup.qmd >}}
+
+::: {.callout-note appearance='simple' collapse=true}
+## Source
+
+The pseudocode for breadth-first and depth-first search, and the use of a queue and of recursion in them,
+follow the course's handout on graph extensions.
+The examples, the exercises, the Racket functions and the proofs are new.
+:::
+
+# Graphs in Racket {#sec-racket-graphs}
+
+{{< include _subfiles/graphs/_racket-assoc_exr.qmd >}}
+
+{{< slidebreak >}}
+
+{{< include _subfiles/graphs/_racket-assoc_sol.qmd >}}
+
+{{< slidebreak >}}
+
+{{< include _subfiles/graphs/_racket-neighbors_exm.qmd >}}
+
+# Breadth-first search {#sec-bfs}
+
+{{< include _subfiles/graphs/_office-distance_exr.qmd >}}
+
+{{< slidebreak >}}
+
+{{< include _subfiles/graphs/_office-distance_sol.qmd >}}
+
+{{< slidebreak >}}
+
+{{< include _subfiles/graphs/_graph-distance_def.qmd >}}
+
+{{< slidebreak >}}
+
+{{< include _subfiles/graphs/_office-distance_exm.qmd >}}
+
+{{< slidebreak >}}
+
+{{< include _subfiles/graphs/_queue_def.qmd >}}
+
+{{< slidebreak >}}
+
+{{< include _subfiles/graphs/_bfs_def.qmd >}}
+
+{{< slidebreak >}}
+
+{{< include _subfiles/graphs/_bfs-trace_exm.qmd >}}
+
+{{< slidebreak >}}
+
+{{< include _subfiles/graphs/_bfs-distance_thm.qmd >}}
+
+{{< slidebreak >}}
+
+{{< include _subfiles/graphs/_racket-bfs_exm.qmd >}}
+
+# Depth-first search {#sec-dfs}
+
+{{< include _subfiles/graphs/_follow-first_exr.qmd >}}
+
+{{< slidebreak >}}
+
+{{< include _subfiles/graphs/_follow-first_sol.qmd >}}
+
+{{< slidebreak >}}
+
+{{< include _subfiles/graphs/_dfs_def.qmd >}}
+
+{{< slidebreak >}}
+
+{{< include _subfiles/graphs/_dfs-trace_exm.qmd >}}
+
+{{< slidebreak >}}
+
+{{< include _subfiles/graphs/_dfs-reachable_thm.qmd >}}
+
+{{< slidebreak >}}
+
+{{< include _subfiles/graphs/_dfs-connected_cor.qmd >}}
+
+{{< slidebreak >}}
+
+{{< include _subfiles/graphs/_dfs-connected_exm.qmd >}}
+
+{{< slidebreak >}}
+
+{{< include _subfiles/graphs/_racket-dfs_exm.qmd >}}
+
+{{< slidebreak >}}
+
+{{< include _subfiles/graphs/_further-reading_rem.qmd >}}
+
+# References {.unnumbered}
+
+::: {#refs}
+:::

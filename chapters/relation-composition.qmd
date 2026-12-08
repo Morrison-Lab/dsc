@@ -1,0 +1,75 @@
+---
+title: "Inverses and Composition of Relations"
+subtitle: "The inverse of a relation, composing relations, and the powers of a relation"
+format:
+  html: default
+  revealjs:
+    output-file: relation-composition-slides.html
+  pdf:
+    output-file: relation-composition-handout.pdf
+  docx:
+    output-file: relation-composition.docx
+---
+
+{{< include ../latex-macros/macros.qmd >}}
+
+::: {.callout-note appearance='simple' collapse=true}
+## Source
+
+These come from Kameron Decker Harris's Fall 2026 lecture notes on relations:
+
+- the inverse of a relation, and the powers of a relation;
+- the powers of a relation whose arrows go around a cycle, adapted here from a cycle of four elements to rock, paper, scissors.
+
+The definition of the composition of relations follows the standard one cited with it.
+The exercises, the other examples and the proofs are new.
+:::
+
+# Inverses and composition {#sec-inverse-composition}
+
+{{< include _subfiles/relations/_grandparent_exr.qmd >}}
+
+{{< slidebreak >}}
+
+{{< include _subfiles/relations/_grandparent_sol.qmd >}}
+
+{{< slidebreak >}}
+
+{{< include _subfiles/relations/_inverse-relation_def.qmd >}}
+
+{{< slidebreak >}}
+
+{{< include _subfiles/relations/_inverse-relation_exm.qmd >}}
+
+{{< slidebreak >}}
+
+{{< include _subfiles/relations/_symmetric-inverse_thm.qmd >}}
+
+{{< slidebreak >}}
+
+{{< include _subfiles/relations/_relation-composition_def.qmd >}}
+
+{{< slidebreak >}}
+
+{{< include _subfiles/relations/_relation-composition_exm.qmd >}}
+
+{{< slidebreak >}}
+
+{{< include _subfiles/relations/_relation-power_def.qmd >}}
+
+{{< slidebreak >}}
+
+{{< include _subfiles/relations/_relation-power_exm.qmd >}}
+
+{{< slidebreak >}}
+
+{{< include _subfiles/relations/_transitive-composition_thm.qmd >}}
+
+{{< slidebreak >}}
+
+{{< include _subfiles/relations/_transitive-composition_exm.qmd >}}
+
+# References {.unnumbered}
+
+::: {#refs}
+:::

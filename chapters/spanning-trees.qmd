@@ -1,0 +1,91 @@
+---
+title: "Spanning Trees"
+subtitle: "Spanning trees, and the spanning trees that breadth-first and depth-first search build"
+format:
+  html: default
+  revealjs:
+    output-file: spanning-trees-slides.html
+  pdf:
+    output-file: spanning-trees-handout.pdf
+  docx:
+    output-file: spanning-trees.docx
+---
+
+{{< include ../latex-macros/macros.qmd >}}
+
+::: {.callout-note appearance='simple' collapse=true}
+## Source
+
+These come from Kameron Decker Harris's Fall 2026 lecture notes on trees:
+
+- spanning trees, and the theorem that a graph is connected if and only if it has a spanning tree;
+- the spanning trees that depth-first and breadth-first search build.
+
+Back edges and spanning forests of directed graphs are left out.
+The proofs, the examples and the exercises are new.
+:::
+
+# Spanning trees {#sec-spanning-trees}
+
+{{< include _subfiles/trees/_fewest-roads_exr.qmd >}}
+
+{{< slidebreak >}}
+
+{{< include _subfiles/trees/_fewest-roads_sol.qmd >}}
+
+{{< slidebreak >}}
+
+{{< include _subfiles/trees/_spanning-tree_def.qmd >}}
+
+{{< slidebreak >}}
+
+{{< include _subfiles/trees/_spanning-tree_exm.qmd >}}
+
+{{< slidebreak >}}
+
+{{< include _subfiles/trees/_spanning-tree_thm.qmd >}}
+
+{{< slidebreak >}}
+
+{{< include _subfiles/trees/_connected-edges_cor.qmd >}}
+
+{{< slidebreak >}}
+
+{{< include _subfiles/trees/_connected-edges_exm.qmd >}}
+
+{{< slidebreak >}}
+
+{{< include _subfiles/trees/_bfs-tree_def.qmd >}}
+
+{{< slidebreak >}}
+
+{{< include _subfiles/trees/_bfs-tree_thm.qmd >}}
+
+{{< slidebreak >}}
+
+{{< include _subfiles/trees/_bfs-tree_exm.qmd >}}
+
+{{< slidebreak >}}
+
+{{< include _subfiles/trees/_dfs-one-call_lem.qmd >}}
+
+{{< slidebreak >}}
+
+{{< include _subfiles/trees/_dfs-tree_def.qmd >}}
+
+{{< slidebreak >}}
+
+{{< include _subfiles/trees/_dfs-tree_thm.qmd >}}
+
+{{< slidebreak >}}
+
+{{< include _subfiles/trees/_dfs-tree_exm.qmd >}}
+
+{{< slidebreak >}}
+
+{{< include _subfiles/trees/_further-reading_rem.qmd >}}
+
+# References {.unnumbered}
+
+::: {#refs}
+:::

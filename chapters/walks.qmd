@@ -1,0 +1,131 @@
+---
+title: "Walks and Connected Graphs"
+subtitle: "Walks, trails, paths, circuits and cycles, counting walks, and connected graphs"
+format:
+  html: default
+  revealjs:
+    output-file: walks-slides.html
+  pdf:
+    output-file: walks-handout.pdf
+  docx:
+    output-file: walks.docx
+---
+
+{{< include ../latex-macros/macros.qmd >}}
+
+::: {.callout-note appearance='simple' collapse=true}
+## Source
+
+These come from Kameron Decker Harris's Fall 2026 lecture notes on graphs:
+
+- walks (which the notes call paths), circuits and cycles, connected graphs and connected components, and strongly connected directed graphs;
+- counting walks with the powers of the adjacency matrix, proved by induction on the length.
+
+Weakly connected directed graphs are added here.
+The examples, the exercises and the other proofs are new.
+:::
+
+# Walks, trails and paths {#sec-walks}
+
+{{< include _subfiles/graphs/_office-route_exr.qmd >}}
+
+{{< slidebreak >}}
+
+{{< include _subfiles/graphs/_office-route_sol.qmd >}}
+
+{{< slidebreak >}}
+
+{{< include _subfiles/graphs/_walk_def.qmd >}}
+
+{{< slidebreak >}}
+
+{{< include _subfiles/graphs/_walk_exm.qmd >}}
+
+{{< slidebreak >}}
+
+{{< include _subfiles/graphs/_trail_def.qmd >}}
+
+{{< slidebreak >}}
+
+{{< include _subfiles/graphs/_graph-path_def.qmd >}}
+
+{{< slidebreak >}}
+
+{{< include _subfiles/graphs/_trail-path_exm.qmd >}}
+
+{{< slidebreak >}}
+
+{{< include _subfiles/graphs/_circuit_def.qmd >}}
+
+{{< slidebreak >}}
+
+{{< include _subfiles/graphs/_graph-cycle_def.qmd >}}
+
+{{< slidebreak >}}
+
+{{< include _subfiles/graphs/_cycle-graph-name_rem.qmd >}}
+
+{{< slidebreak >}}
+
+{{< include _subfiles/graphs/_triangles_exm.qmd >}}
+
+{{< slidebreak >}}
+
+{{< include _subfiles/graphs/_walk-names_rem.qmd >}}
+
+{{< slidebreak >}}
+
+{{< include _subfiles/graphs/_walk-path_thm.qmd >}}
+
+{{< slidebreak >}}
+
+{{< include _subfiles/graphs/_count-walks_thm.qmd >}}
+
+{{< slidebreak >}}
+
+{{< include _subfiles/graphs/_count-walks_exm.qmd >}}
+
+# Connected graphs {#sec-connected}
+
+{{< include _subfiles/graphs/_cut-cables_exr.qmd >}}
+
+{{< slidebreak >}}
+
+{{< include _subfiles/graphs/_cut-cables_sol.qmd >}}
+
+{{< slidebreak >}}
+
+{{< include _subfiles/graphs/_connected_def.qmd >}}
+
+{{< slidebreak >}}
+
+{{< include _subfiles/graphs/_connected_exm.qmd >}}
+
+{{< slidebreak >}}
+
+{{< include _subfiles/graphs/_connected-component_def.qmd >}}
+
+{{< slidebreak >}}
+
+{{< include _subfiles/graphs/_connected-component_exm.qmd >}}
+
+{{< slidebreak >}}
+
+{{< include _subfiles/graphs/_strongly-connected_def.qmd >}}
+
+{{< slidebreak >}}
+
+{{< include _subfiles/graphs/_strongly-connected_exm.qmd >}}
+
+{{< slidebreak >}}
+
+{{< include _subfiles/graphs/_weakly-connected_def.qmd >}}
+
+{{< slidebreak >}}
+
+{{< include _subfiles/graphs/_weakly-connected_exm.qmd >}}
+
+# References {.unnumbered}
+
+::: {#refs}
+:::

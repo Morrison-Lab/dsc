@@ -1,0 +1,106 @@
+---
+title: "Special Graphs and Representations"
+subtitle: "Complete, cycle and bipartite graphs, subgraphs, and adjacency lists and matrices"
+format:
+  html: default
+  revealjs:
+    output-file: special-graphs-slides.html
+  pdf:
+    output-file: special-graphs-handout.pdf
+  docx:
+    output-file: special-graphs.docx
+---
+
+{{< include ../latex-macros/macros.qmd >}}
+
+::: {.callout-note appearance='simple' collapse=true}
+## Source
+
+These come from Kameron Decker Harris's Fall 2026 lecture notes on graphs:
+
+- complete graphs $K_n$, cycle graphs $C_n$, bipartite graphs and subgraphs;
+- adjacency lists and adjacency matrices, with parallel edges counted in the matrix, and when a list takes less space than a matrix.
+
+The examples and the exercises are new.
+:::
+
+# Special graphs and subgraphs {#sec-special-graphs}
+
+{{< include _subfiles/graphs/_round-robin_exr.qmd >}}
+
+{{< slidebreak >}}
+
+{{< include _subfiles/graphs/_round-robin_sol.qmd >}}
+
+{{< slidebreak >}}
+
+{{< include _subfiles/graphs/_complete-graph_def.qmd >}}
+
+{{< slidebreak >}}
+
+{{< include _subfiles/graphs/_round-robin_exm.qmd >}}
+
+{{< slidebreak >}}
+
+{{< include _subfiles/graphs/_cycle-graph_def.qmd >}}
+
+{{< slidebreak >}}
+
+{{< include _subfiles/graphs/_round-table_exm.qmd >}}
+
+{{< slidebreak >}}
+
+{{< include _subfiles/graphs/_bipartite_def.qmd >}}
+
+{{< slidebreak >}}
+
+{{< include _subfiles/graphs/_cube-bipartite_exm.qmd >}}
+
+{{< slidebreak >}}
+
+{{< include _subfiles/graphs/_subgraph_def.qmd >}}
+
+{{< slidebreak >}}
+
+{{< include _subfiles/graphs/_subgraph_exm.qmd >}}
+
+# Representing graphs {#sec-graph-representations}
+
+{{< include _subfiles/graphs/_list-or-table_exr.qmd >}}
+
+{{< slidebreak >}}
+
+{{< include _subfiles/graphs/_list-or-table_sol.qmd >}}
+
+{{< slidebreak >}}
+
+{{< include _subfiles/graphs/_adjacency-list_def.qmd >}}
+
+{{< slidebreak >}}
+
+{{< include _subfiles/graphs/_adjacency-list_exm.qmd >}}
+
+{{< slidebreak >}}
+
+{{< include _subfiles/graphs/_adjacency-matrix_def.qmd >}}
+
+{{< slidebreak >}}
+
+{{< include _subfiles/graphs/_adjacency-matrix_exm.qmd >}}
+
+{{< slidebreak >}}
+
+{{< include _subfiles/graphs/_konigsberg-matrix_exm.qmd >}}
+
+{{< slidebreak >}}
+
+{{< include _subfiles/graphs/_web-matrix_exm.qmd >}}
+
+{{< slidebreak >}}
+
+{{< include _subfiles/graphs/_matrix-reading_rem.qmd >}}
+
+# References {.unnumbered}
+
+::: {#refs}
+:::

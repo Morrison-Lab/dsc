@@ -1,0 +1,105 @@
+---
+title: "Properties of Relations"
+subtitle: "Reflexive, symmetric, antisymmetric and transitive relations, and checking them in Racket"
+format:
+  html: default
+  revealjs:
+    output-file: relation-properties-slides.html
+  pdf:
+    output-file: relation-properties-handout.pdf
+  docx:
+    output-file: relation-properties.docx
+---
+
+{{< include ../latex-macros/macros.qmd >}}
+
+{{< include _subfiles/_racket-setup.qmd >}}
+
+::: {.callout-note appearance='simple' collapse=true}
+## Source
+
+Reading reflexivity and symmetry from a matrix or a directed graph comes from Kameron Decker Harris's Fall 2026 lecture notes on relations.
+The definition of an antisymmetric relation follows the standard one cited with it.
+The exercises, the other examples, the Racket functions and the proofs are new.
+:::
+
+# Properties of relations {#sec-relation-properties}
+
+{{< include _subfiles/relations/_beats-transitive_exr.qmd >}}
+
+{{< slidebreak >}}
+
+{{< include _subfiles/relations/_beats-transitive_sol.qmd >}}
+
+{{< slidebreak >}}
+
+{{< include _subfiles/relations/_shares-letter_exm.qmd >}}
+
+{{< slidebreak >}}
+
+{{< include ../mcs/_subfiles/relations/_reflexive_def.qmd >}}
+
+{{< slidebreak >}}
+
+{{< include _subfiles/relations/_reflexive_exm.qmd >}}
+
+{{< slidebreak >}}
+
+{{< include ../mcs/_subfiles/relations/_reflexive_exm.qmd >}}
+
+{{< slidebreak >}}
+
+{{< include ../mcs/_subfiles/relations/_symmetric-relation_def.qmd >}}
+
+{{< slidebreak >}}
+
+{{< include _subfiles/relations/_symmetric_exm.qmd >}}
+
+{{< slidebreak >}}
+
+{{< include ../mcs/_subfiles/relations/_symmetric-relation_exm.qmd >}}
+
+{{< slidebreak >}}
+
+{{< include _subfiles/relations/_antisymmetric_def.qmd >}}
+
+{{< slidebreak >}}
+
+{{< include _subfiles/relations/_antisymmetric_exm.qmd >}}
+
+{{< slidebreak >}}
+
+{{< include ../mcs/_subfiles/algebra/_transitive_def.qmd >}}
+
+{{< slidebreak >}}
+
+{{< include ../mcs/_subfiles/algebra/_transitive_exm.qmd >}}
+
+{{< slidebreak >}}
+
+{{< include _subfiles/relations/_transitive_exm.qmd >}}
+
+{{< slidebreak >}}
+
+{{< include _subfiles/relations/_symmetric-antisymmetric_rem.qmd >}}
+
+{{< slidebreak >}}
+
+{{< include _subfiles/relations/_properties-pictures_rem.qmd >}}
+
+# Relations in Racket {#sec-racket-relations}
+
+{{< include _subfiles/relations/_racket-member_exr.qmd >}}
+
+{{< slidebreak >}}
+
+{{< include _subfiles/relations/_racket-member_sol.qmd >}}
+
+{{< slidebreak >}}
+
+{{< include _subfiles/relations/_racket-properties_exm.qmd >}}
+
+# References {.unnumbered}
+
+::: {#refs}
+:::
