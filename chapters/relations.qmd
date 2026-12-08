@@ -125,11 +125,19 @@ The exercises, the other examples, the Racket functions and all the proofs are n
 
 {{< slidebreak >}}
 
+{{< include ../_subfiles/relations/_reflexive_exm.qmd >}}
+
+{{< slidebreak >}}
+
 {{< include ../_subfiles/relations/_symmetric-relation_def.qmd >}}
 
 {{< slidebreak >}}
 
 {{< include _subfiles/relations/_symmetric_exm.qmd >}}
+
+{{< slidebreak >}}
+
+{{< include ../_subfiles/relations/_symmetric-relation_exm.qmd >}}
 
 {{< slidebreak >}}
 
@@ -241,11 +249,19 @@ The exercises, the other examples, the Racket functions and all the proofs are n
 
 {{< slidebreak >}}
 
+{{< include ../_subfiles/relations/_equivalence-relation_exm.qmd >}}
+
+{{< slidebreak >}}
+
 {{< include ../_subfiles/relations/_equivalence-class_def.qmd >}}
 
 {{< slidebreak >}}
 
 {{< include _subfiles/relations/_equivalence-class_exm.qmd >}}
+
+{{< slidebreak >}}
+
+{{< include ../_subfiles/relations/_equivalence-class_exm.qmd >}}
 
 {{< slidebreak >}}
 
