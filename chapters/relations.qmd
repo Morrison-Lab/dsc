@@ -32,7 +32,10 @@ These come from those notes:
 - the domain, codomain and range of a function;
 - injective, surjective and bijective functions, the identity function, and the fact that a function has an inverse function exactly when it is bijective.
 
-The definitions of an antisymmetric relation, the composition of relations and a partition follow the standard ones cited with them.
+The definitions of an antisymmetric relation,
+the composition of relations
+and a partition
+follow the standard ones cited with them.
 The exercises, the other examples, the Racket functions and all the proofs are new.
 :::
 
