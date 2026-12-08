@@ -6,7 +6,7 @@ Trees and forests, rooted trees, binary trees, preorder, inorder, postorder and 
 
 Published
 
-Last modified: 2026-12-08 00:33:47 (PST)
+Last modified: 2026-12-08 01:00:07 (PST)
 
 > **NOTE:**
 >
