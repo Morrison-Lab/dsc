@@ -1,0 +1,12 @@
+::: {#rem-automata-further-reading}
+#### Further reading
+
+- Margaret Fleck's [*Building Blocks for Theoretical Computer Science*](https://mfleck.cs.illinois.edu/building-blocks/index-sp2020.html)
+  covers state diagrams in Chapter 19.
+- Jeff Erickson's [*Models of Computation* notes](https://jeffe.cs.illinois.edu/teaching/algorithms/),
+  for the University of Illinois course CS 374,
+  cover strings, regular languages, and deterministic and nondeterministic finite automata in more depth.
+- Alan Doerr and Kenneth Levasseur's [*Applied Discrete Structures*](https://discretemath.org/)
+  treats automata as algebraic structures in Chapter 14.
+
+:::

@@ -1,0 +1,34 @@
+::: {#exm-racket-neighbors}
+#### Neighbors and degrees in Racket
+
+With `office` as in @exr-racket-assoc,
+these functions return the neighbors (@def-adjacent) and the degree (@def-degree) of a vertex of a graph with no loops or parallel edges:
+
+```{racket}
+#| code-fold: false
+(define (neighbors G v)
+  (rest (assoc v G)))
+
+(define (degree G v)
+  (length (neighbors G v)))
+```
+
+For the vertex $b$:
+
+```{racket}
+#| code-fold: false
+(neighbors office 'b)
+(degree office 'b)
+```
+
+`(for/sum ([x L]) body)` adds up the values of `body` for each element `x` of the list `L`,
+so this chunk adds up the degrees of the six vertices.
+By @thm-handshake, that sum is $2 \card{E}$:
+
+```{racket}
+#| code-fold: false
+(for/sum ([row office])
+  (degree office (first row)))
+```
+
+:::

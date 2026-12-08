@@ -1,0 +1,31 @@
+::: {#exm-racket-height}
+#### Size and height in Racket
+
+The recursive formulas of @rem-size-height become
+
+```{racket}
+#| code-fold: false
+(define (size T)
+  (if (empty? T)
+      0
+      (+ 1 (size (second T)) (size (third T)))))
+
+(define (height T)
+  (if (empty? T)
+      -1
+      (+ 1 (max (height (second T)) (height (third T))))))
+```
+
+Here `(max a b)` returns the larger of the numbers `a` and `b`.
+
+With `B` as in @exr-racket-tree,
+these calls give the size and the height of $B$, and the height of the empty tree:
+
+```{racket}
+#| code-fold: false
+(size B)
+(height B)
+(height '())
+```
+
+:::
