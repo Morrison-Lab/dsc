@@ -12,15 +12,16 @@
 <link href="../site_libs/quarto-contrib/rainbow-parens-0.1.0/rainbow-parens.css" rel="stylesheet">
 <script src="../site_libs/quarto-contrib/glightbox/glightbox.min.js"></script>
 <link href="../site_libs/quarto-contrib/glightbox/glightbox.min.css" rel="stylesheet">
-<link href="../site_libs/quarto-contrib/glightbox/lightbox.css" rel="stylesheet"><meta charset="UTF-8">
-<meta name="generator" content="quarto-1.11.9">
-<title>Discrete Structures for Computing – State Machines and Finite Automata</title>
-<meta name="apple-mobile-web-app-capable" content="yes">
-<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
-<link rel="stylesheet" href="../site_libs/revealjs/dist/reset.css">
-<link rel="stylesheet" href="../site_libs/revealjs/dist/reveal.css">
-<style>
+<link href="../site_libs/quarto-contrib/glightbox/lightbox.css" rel="stylesheet"><meta charset="utf-8">
+  <meta name="generator" content="quarto-1.11.9">
+
+  <title>Discrete Structures for Computing – State Machines</title>
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="stylesheet" href="../site_libs/revealjs/dist/reset.css">
+  <link rel="stylesheet" href="../site_libs/revealjs/dist/reveal.css">
+  <style>
     /* Default styles provided by pandoc.
     ** See https://pandoc.org/MANUAL.html#variables-for-html for config info.
     */
@@ -38,72 +39,6 @@
       margin: 0 0.8em 0.2em -1em; /* quarto-specific, see https://github.com/quarto-dev/quarto-cli/issues/4556 */ 
       vertical-align: middle;
     }
-    /* CSS for syntax highlighting */
-    html { -webkit-text-size-adjust: 100%; }
-    pre > code.sourceCode { white-space: pre; position: relative; }
-    pre > code.sourceCode > span { display: inline-block; line-height: 1.25; }
-    pre > code.sourceCode > span:empty { height: 1.2em; }
-    .sourceCode { overflow: visible; }
-    code.sourceCode > span { color: inherit; text-decoration: inherit; }
-    div.sourceCode { margin: 1em 0; }
-    pre.sourceCode { margin: 0; }
-    @media screen {
-    div.sourceCode { overflow: auto; }
-    }
-    @media print {
-    pre > code.sourceCode { white-space: pre-wrap; }
-    pre > code.sourceCode > span { text-indent: -5em; padding-left: 5em; }
-    }
-    pre.numberSource code
-      { counter-reset: source-line 0; }
-    pre.numberSource code > span
-      { position: relative; left: -4em; counter-increment: source-line; }
-    pre.numberSource code > span > a:first-child::before
-      { content: counter(source-line);
-        position: relative; left: -1em; text-align: right; vertical-align: baseline;
-        border: none; display: inline-block;
-        -webkit-touch-callout: none; -webkit-user-select: none;
-        -khtml-user-select: none; -moz-user-select: none;
-        -ms-user-select: none; user-select: none;
-        padding: 0 4px; width: 4em;
-        color: #aaaaaa;
-      }
-    pre.numberSource { margin-left: 3em; border-left: 1px solid #aaaaaa;  padding-left: 4px; }
-    div.sourceCode
-      { color: #003b4f; background-color: #f1f3f5; }
-    @media screen {
-    pre > code.sourceCode > span > a:first-child::before { text-decoration: underline; }
-    }
-    code span { color: #003b4f; } /* Normal */
-    code span.al { color: #ad0000; } /* Alert */
-    code span.an { color: #5e5e5e; } /* Annotation */
-    code span.at { color: #657422; } /* Attribute */
-    code span.bn { color: #ad0000; } /* BaseN */
-    code span.bu { } /* BuiltIn */
-    code span.cf { color: #003b4f; font-weight: bold; } /* ControlFlow */
-    code span.ch { color: #20794d; } /* Char */
-    code span.cn { color: #8f5902; } /* Constant */
-    code span.co { color: #5e5e5e; } /* Comment */
-    code span.cv { color: #5e5e5e; font-style: italic; } /* CommentVar */
-    code span.do { color: #5e5e5e; font-style: italic; } /* Documentation */
-    code span.dt { color: #ad0000; } /* DataType */
-    code span.dv { color: #ad0000; } /* DecVal */
-    code span.er { color: #ad0000; } /* Error */
-    code span.ex { } /* Extension */
-    code span.fl { color: #ad0000; } /* Float */
-    code span.fu { color: #4758ab; } /* Function */
-    code span.im { color: #00769e; } /* Import */
-    code span.in { color: #5e5e5e; } /* Information */
-    code span.kw { color: #003b4f; font-weight: bold; } /* Keyword */
-    code span.op { color: #5e5e5e; } /* Operator */
-    code span.ot { color: #003b4f; } /* Other */
-    code span.pp { color: #ad0000; } /* Preprocessor */
-    code span.sc { color: #5e5e5e; } /* SpecialChar */
-    code span.ss { color: #20794d; } /* SpecialString */
-    code span.st { color: #20794d; } /* String */
-    code span.va { color: #111111; } /* Variable */
-    code span.vs { color: #20794d; } /* VerbatimString */
-    code span.wa { color: #5e5e5e; font-style: italic; } /* Warning */
     /* CSS for citations */
     div.csl-bib-body { }
     div.csl-entry {
@@ -124,12 +59,12 @@
     div.csl-indent {
       margin-left: 2em;
     }  </style>
-<link rel="stylesheet" href="../site_libs/revealjs/dist/theme/quarto-2f864dea3a88ad6a30a035ab8c618cbd.css">
-<link href="../site_libs/revealjs/plugin/quarto-line-highlight/line-highlight.css" rel="stylesheet">
-<link href="../site_libs/revealjs/plugin/reveal-menu/menu.css" rel="stylesheet">
-<link href="../site_libs/revealjs/plugin/reveal-menu/quarto-menu.css" rel="stylesheet">
-<link href="../site_libs/revealjs/plugin/quarto-support/footer.css" rel="stylesheet">
-<style type="text/css">
+  <link rel="stylesheet" href="../site_libs/revealjs/dist/theme/quarto-2f864dea3a88ad6a30a035ab8c618cbd.css">
+  <link href="../site_libs/revealjs/plugin/quarto-line-highlight/line-highlight.css" rel="stylesheet">
+  <link href="../site_libs/revealjs/plugin/reveal-menu/menu.css" rel="stylesheet">
+  <link href="../site_libs/revealjs/plugin/reveal-menu/quarto-menu.css" rel="stylesheet">
+  <link href="../site_libs/revealjs/plugin/quarto-support/footer.css" rel="stylesheet">
+  <style type="text/css">
     .reveal div.sourceCode {
       margin: 0;
       overflow: auto;
@@ -217,7 +152,7 @@
       margin-right: 0; 
     }
   </style>
-<!--
+  <!--
     Colour-theme dropdown for the qwt revealjs format: Light, Off-white,
     Parchment, Dark. Pulled into every slide deck via the `include-in-header`
     entry in the `revealjs:` block of `_quarto-website.yml`. Pairs with
@@ -229,7 +164,8 @@
     dropdown (theme-picker.html) uses, so it carries across the site and the
     decks. First-time visitors get Dark if their system prefers it, and
     Off-white otherwise.
-  --><style>
+  -->
+  <style>
     #qwt-theme-select {
       position: fixed;
       bottom: 8px;
@@ -258,7 +194,7 @@
     }
     @media print { #qwt-theme-select { display: none; } }
   </style>
-<script>
+  <script>
   (function () {
     "use strict";
     var KEY = "lds-theme";
@@ -323,23 +259,25 @@
       init();
     }
   })();
-  </script><link href="../site_libs/pagedtable-1.1/css/pagedtable.css" rel="stylesheet">
-<script src="../site_libs/pagedtable-1.1/js/pagedtable.js"></script><meta name="rainbow-parens" data-math="true" data-code="*">
+  </script>
+  <meta name="rainbow-parens" data-math="true" data-code="*">
 </head>
 <body class="quarto-light">
   <div class="reveal">
     <div class="slides">
 
-<section id="title-slide" class="quarto-title-block center"><h1 class="title">State Machines and Finite Automata</h1>
-  <p class="subtitle">State machines and their state diagrams, runs, deterministic finite automata and their languages, designing automata, and state-transition tables</p>
+<section id="title-slide" class="quarto-title-block center">
+  <h1 class="title">State Machines</h1>
+  <p class="subtitle">State machines and their state diagrams, and runs</p>
 
 <div class="quarto-title-authors">
 </div>
 
-  <p class="date">Last modified: 2026-12-08 11:16:56 (PST)</p>
-</section><section class="slide level2"><!-- Registers the knitr engine for `racket` chunks (tools/racket-engine.R).
-Include it once, near the top of a chapter, before its first racket chunk.
-The paths are relative to chapters/, where knitr runs a chapter's chunks. --><div class="callout callout-note callout-titled callout-style-simple">
+  <p class="date">Last modified: 2026-12-08 13:12:56 (PST)</p>
+</section>
+<section class="slide level2">
+
+<div class="callout callout-note callout-titled callout-style-simple">
 <div class="callout-body">
 <div class="callout-title">
 <div class="callout-icon-container">
@@ -348,7 +286,7 @@ The paths are relative to chapters/, where knitr runs a chapter's chunks. --><di
 <p><strong>Source</strong></p>
 </div>
 <div class="callout-content">
-<p>The topics of this chapter follow the course calendar, and their order follows Kameron Decker Harris’s Fall 2026 lecture notes introducing the theory of computation. These come from those notes:</p>
+<p>The topics of the State Machines and Finite Automata pages follow the course calendar, and their order follows Kameron Decker Harris’s Fall 2026 lecture notes introducing the theory of computation. These on this page come from those notes:</p>
 <ul>
 <li>the three parts of the theory of computation, computability, complexity and automata theory, with the halting problem and the P versus NP problem as examples of the first two;</li>
 <li>automata as the precise form of “computer”, and the question of whether a machine accepts a string as the precise form of “problem”;</li>
@@ -357,26 +295,27 @@ The paths are relative to chapters/, where knitr runs a chapter's chunks. --><di
 <p>These follow the course’s handout on graph extensions:</p>
 <ul>
 <li>a finite automaton seen as a directed graph whose vertices are states and whose labeled edges are transitions, with a start state and accepting states;</li>
-<li>reading a string one symbol at a time, following the edge labeled with each symbol, and accepting the string when the machine ends in an accepting state.</li>
+<li>reading a string one symbol at a time, following the edge labeled with each symbol.</li>
 </ul>
-<p>The transition function, runs, the extended transition function, languages, dead states, complements and state-transition tables are added here. The notes do not cover nondeterministic automata or regular expressions, so this chapter does not either. The examples, the exercises, the Racket functions and the proofs are new.</p>
+<p>The transition function, runs and the extended transition function are added here. The examples, the exercises and the proofs are new.</p>
 </div>
 </div>
 </div>
-</section><section><section id="sec-state-machines" class="title-slide slide level1 center" data-number="1"><h1>
-<span class="header-section-number">1</span> State machines</h1>
+</section>
+<section>
+<section id="sec-state-machines" class="title-slide slide level1 center" data-number="1">
+<h1><span class="header-section-number">1</span> State machines</h1>
 
-</section><section class="slide level2"><div id="exr-door-presses" class="theorem exercise">
+</section>
+<section class="slide level2">
+
+<div id="exr-door-presses" class="theorem exercise">
 <p><span class="theorem-title"><strong>Exercise 1 (A door with a lock)</strong></span> A door is always in one of three conditions: closed, open or locked. Four actions can be done to it:</p>
 <ul>
-<li>
-<code>o</code>: push it open, which opens a closed door and does nothing to a locked or an open one;</li>
-<li>
-<code>c</code>: shut it, which closes an open door and does nothing otherwise;</li>
-<li>
-<code>l</code>: turn the key to lock, which locks a closed door and does nothing otherwise;</li>
-<li>
-<code>u</code>: turn the key to unlock, which unlocks a locked door, leaving it closed, and does nothing otherwise.</li>
+<li><code>o</code>: push it open, which opens a closed door and does nothing to a locked or an open one;</li>
+<li><code>c</code>: shut it, which closes an open door and does nothing otherwise;</li>
+<li><code>l</code>: turn the key to lock, which locks a closed door and does nothing otherwise;</li>
+<li><code>u</code>: turn the key to unlock, which unlocks a locked door, leaving it closed, and does nothing otherwise.</li>
 </ul>
 <p>The door starts closed, and these actions are done in this order:</p>
 <p><span class="math display">\[
@@ -384,7 +323,10 @@ The paths are relative to chapters/, where knitr runs a chapter's chunks. --><di
 \]</span></p>
 <p>In which condition is the door at the end?</p>
 </div>
-</section><section class="slide level2"><div id="sol-door-presses" class="proof solution">
+</section>
+<section class="slide level2">
+
+<div id="sol-door-presses" class="proof solution">
 <p><span class="proof-title"><em>Solution 1</em>. </span>Follow the door one action at a time:</p>
 <table class="caption-top">
 <colgroup>
@@ -398,7 +340,8 @@ The paths are relative to chapters/, where knitr runs a chapter's chunks. --><di
 <col style="width: 11%">
 <col style="width: 11%">
 </colgroup>
-<thead><tr class="header">
+<thead>
+<tr class="header">
 <th style="text-align: left;">action</th>
 <th style="text-align: center;"></th>
 <th style="text-align: center;"><code>o</code></th>
@@ -408,8 +351,10 @@ The paths are relative to chapters/, where knitr runs a chapter's chunks. --><di
 <th style="text-align: center;"><code>o</code></th>
 <th style="text-align: center;"><code>u</code></th>
 <th style="text-align: center;"><code>o</code></th>
-</tr></thead>
-<tbody><tr class="odd">
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
 <td style="text-align: left;">condition</td>
 <td style="text-align: center;">closed</td>
 <td style="text-align: center;">open</td>
@@ -419,23 +364,27 @@ The paths are relative to chapters/, where knitr runs a chapter's chunks. --><di
 <td style="text-align: center;">locked</td>
 <td style="text-align: center;">closed</td>
 <td style="text-align: center;">open</td>
-</tr></tbody>
+</tr>
+</tbody>
 </table>
 <p>The first <code>l</code> does nothing, because the door is open, and the second <code>o</code> does nothing, because the door is locked. At the end the door is open.</p>
 </div>
-</section><section class="slide level2"><div id="rem-theory-of-computation" class="proof remark">
-<p><span class="proof-title"><em>Remark 1</em> (Where state machines come from). </span>The theory of computation <span class="citation" data-cites="wikipedia_theory_of_computation">(<a href="#/references" role="doc-biblioref" onclick="">Wikipedia contributors 2026h</a>)</span> asks what computers can do. It has three parts:</p>
+</section>
+<section class="slide level2">
+
+<div id="rem-theory-of-computation" class="proof remark">
+<p><span class="proof-title"><em>Remark 1</em> (Where state machines come from). </span>The theory of computation <span class="citation" data-cites="wikipedia_theory_of_computation">(<a href="#/references" role="doc-biblioref" onclick="">Wikipedia contributors 2026f</a>)</span> asks what computers can do. It has three parts:</p>
 <ul>
-<li>
-<em>computability theory</em> asks which problems a computer can solve at all. For example, no program can decide, for every program <span class="math inline">\(P\)</span> and input <span class="math inline">\(I\)</span>, whether <span class="math inline">\(P\)</span> stops when it runs on <span class="math inline">\(I\)</span>; this is the halting problem <span class="citation" data-cites="wikipedia_halting_problem">(<a href="#/references" role="doc-biblioref" onclick="">Wikipedia contributors 2026d</a>)</span>.</li>
-<li>
-<em>complexity theory</em> asks how much time the problems that can be solved need. Whether every problem whose answers can be checked quickly can also be solved quickly is the P versus NP problem <span class="citation" data-cites="wikipedia_p_versus_np_problem">(<a href="#/references" role="doc-biblioref" onclick="">Wikipedia contributors 2026e</a>)</span>, which no one had solved as of 2026.</li>
-<li>
-<em>automata theory</em> makes “computer” and “problem” precise, so that the other two parts can prove things about them. A computer becomes an abstract machine, called an <em>automaton</em> (plural <em>automata</em>), and a problem becomes the question of which strings (<a href="https://morrison-lab.github.io/mcs/chapters/recursion.html#def-string">Definition: String</a>) the machine answers yes for.</li>
+<li><em>computability theory</em> asks which problems a computer can solve at all. For example, no program can decide, for every program <span class="math inline">\(P\)</span> and input <span class="math inline">\(I\)</span>, whether <span class="math inline">\(P\)</span> stops when it runs on <span class="math inline">\(I\)</span>; this is the halting problem <span class="citation" data-cites="wikipedia_halting_problem">(<a href="#/references" role="doc-biblioref" onclick="">Wikipedia contributors 2026c</a>)</span>.</li>
+<li><em>complexity theory</em> asks how much time the problems that can be solved need. Whether every problem whose answers can be checked quickly can also be solved quickly is the P versus NP problem <span class="citation" data-cites="wikipedia_p_versus_np_problem">(<a href="#/references" role="doc-biblioref" onclick="">Wikipedia contributors 2026d</a>)</span>, which no one had solved as of 2026.</li>
+<li><em>automata theory</em> makes “computer” and “problem” precise, so that the other two parts can prove things about them. A computer becomes an abstract machine, called an <em>automaton</em> (plural <em>automata</em>), and a problem becomes the question of which strings (<a href="https://morrison-lab.github.io/mcs/chapters/recursion.html#def-string">Definition: String</a>) the machine answers yes for.</li>
 </ul>
-<p>The halting problem and the P versus NP problem are about machines that can do anything a general program can, called Turing machines <span class="citation" data-cites="wikipedia_turing_machine">(<a href="#/references" role="doc-biblioref" onclick="">Wikipedia contributors 2026i</a>)</span>. This chapter studies the simplest automata, which remember only one of finitely many situations. They are far less powerful than Turing machines, and cannot model a general program.</p>
+<p>The halting problem and the P versus NP problem are about machines that can do anything a general program can, called Turing machines <span class="citation" data-cites="wikipedia_turing_machine">(<a href="#/references" role="doc-biblioref" onclick="">Wikipedia contributors 2026g</a>)</span>. This chapter studies the simplest automata, which remember only one of finitely many situations. They are far less powerful than Turing machines, and cannot model a general program.</p>
 </div>
-</section><section class="slide level2"><div id="def-state-machine" class="theorem definition">
+</section>
+<section class="slide level2">
+
+<div id="def-state-machine" class="theorem definition">
 <p><span class="theorem-title"><strong>Definition 1 (State machine)</strong></span> A <strong>state machine</strong> <span class="math inline">\(M = (S, \Sigma, \delta, s_0)\)</span> consists of</p>
 <ul>
 <li>a nonempty finite set <span class="math inline">\(S\)</span> (<a href="https://morrison-lab.github.io/mcs/chapters/sets.html#def-set">Definition: Set</a>), whose elements are called <em>states</em>;</li>
@@ -445,7 +394,10 @@ The paths are relative to chapters/, where knitr runs a chapter's chunks. --><di
 </ul>
 <p>When <span class="math inline">\(M\)</span> is in state <span class="math inline">\(s\)</span> and reads the input <span class="math inline">\(x\)</span>, it moves to the state <span class="math inline">\(\delta(s, x)\)</span>. Names and tuples for these machines vary between sources: for example, the finite-state machines of <span class="citation" data-cites="wikipedia_finite_state_machine">(<a href="#/references" role="doc-biblioref" onclick="">Wikipedia contributors 2026b</a>)</span> also carry a set of final states in the tuple.</p>
 </div>
-</section><section class="slide level2"><div id="exm-door-machine" class="theorem example">
+</section>
+<section class="slide level2">
+
+<div id="exm-door-machine" class="theorem example">
 <p><span class="theorem-title"><strong>Example 1 (The door as a state machine)</strong></span> The door of <a href="#/exr-door-presses" class="quarto-xref">Exercise&nbsp;1</a> is a state machine (<a href="#/def-state-machine" class="quarto-xref">Definition&nbsp;1</a>) with</p>
 <ul>
 <li>states <span class="math inline">\(S = {\mathopen{}\left\{\text{closed}, \text{open}, \text{locked}\right\}\mathclose{}}\)</span>;</li>
@@ -476,39 +428,58 @@ The paths are relative to chapters/, where knitr runs a chapter's chunks. --><di
 \]</span></p>
 <p>The set <span class="math inline">\(S \times \Sigma\)</span> has <span class="math inline">\(3 \cdot 4 = 12\)</span> pairs, and <span class="math inline">\(\delta\)</span> gives one state for each of them, including the pairs where the action does nothing, such as <span class="math inline">\(\delta(\text{locked}, \mathtt{o}) = \text{locked}\)</span>.</p>
 </div>
-</section><section class="slide level2"><div id="def-state-diagram" class="theorem definition">
-<p><span class="theorem-title"><strong>Definition 2 (State diagram)</strong></span> The <strong>state diagram</strong> <span class="citation" data-cites="wikipedia_state_diagram">(<a href="#/references" role="doc-biblioref" onclick="">Wikipedia contributors 2026f</a>)</span> of a state machine <span class="math inline">\(M = (S, \Sigma, \delta, s_0)\)</span> (<a href="#/def-state-machine" class="quarto-xref">Definition&nbsp;1</a>) is the directed graph (<a href="../chapters/graphs.html#def-directed-graph">Definition: Directed graph (digraph)</a>) with</p>
+</section>
+<section class="slide level2">
+
+<div id="def-state-diagram" class="theorem definition">
+<p><span class="theorem-title"><strong>Definition 2 (State diagram)</strong></span> The <strong>state diagram</strong> <span class="citation" data-cites="wikipedia_state_diagram">(<a href="#/references" role="doc-biblioref" onclick="">Wikipedia contributors 2026e</a>)</span> of a state machine <span class="math inline">\(M = (S, \Sigma, \delta, s_0)\)</span> (<a href="#/def-state-machine" class="quarto-xref">Definition&nbsp;1</a>) is the directed graph (<a href="../chapters/graphs.html#def-directed-graph">Definition: Directed graph (digraph)</a>) with</p>
 <ul>
 <li>vertex set <span class="math inline">\(S\)</span>;</li>
 <li>for each state <span class="math inline">\(s\)</span> and each input <span class="math inline">\(x\)</span>, one edge from <span class="math inline">\(s\)</span> to <span class="math inline">\(\delta(s, x)\)</span>, labeled <span class="math inline">\(x\)</span>.</li>
 </ul>
 <p>The labels are extra data attached to the edges: the directed graph itself is only its vertices and edges. It is drawn with an extra arrow, which starts at no state, pointing to the initial state <span class="math inline">\(s_0\)</span>. Two inputs <span class="math inline">\(x \ne y\)</span> with <span class="math inline">\(\delta(s, x) = \delta(s, y)\)</span> give parallel edges (<a href="../chapters/graphs.html#def-parallel-edges">Definition: Parallel edges</a>) of the directed graph, which are drawn as one arrow labeled with all of their inputs.</p>
 </div>
-</section><section class="slide level2"><div id="exm-door-diagram" class="theorem example">
+</section>
+<section class="slide level2">
+
+<div id="exm-door-diagram" class="theorem example">
 <p><span class="theorem-title"><strong>Example 2 (The state diagram of the door)</strong></span> <a href="#/fig-door" class="quarto-xref">Figure&nbsp;1</a> is the state diagram (<a href="#/def-state-diagram" class="quarto-xref">Definition&nbsp;2</a>) of the door (<a href="#/exm-door-machine" class="quarto-xref">Example&nbsp;1</a>). The loop at closed is labeled <span class="math inline">\(\mathtt{c}, \mathtt{u}\)</span>: it stands for two parallel loops, one labeled <span class="math inline">\(\mathtt{c}\)</span> and one labeled <span class="math inline">\(\mathtt{u}\)</span>, since <span class="math inline">\(\delta(\text{closed}, \mathtt{c}) = \delta(\text{closed}, \mathtt{u}) = \text{closed}\)</span>.</p>
 <div id="fig-door" class="quarto-float quarto-figure quarto-figure-center" alt="Three circles in a row labeled locked, closed and open, with closed in the middle. An arrow from below, starting at no circle, points to closed. Arrows labeled o go from closed to open, c from open to closed, l from closed to locked, and u from locked to closed. Closed has a loop labeled c,u, open has a loop labeled o,l,u, and locked has a loop labeled o,c,l.">
-<figure class="quarto-float quarto-float-fig"><figcaption class="quarto-float-caption-top quarto-float-caption quarto-float-fig" id="fig-door-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+<figure class="quarto-float quarto-float-fig">
+<figcaption class="quarto-float-caption-top quarto-float-caption quarto-float-fig" id="fig-door-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
 Figure&nbsp;1: The state diagram of the door.
-</figcaption><div aria-describedby="fig-door-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+</figcaption>
+<div aria-describedby="fig-door-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
 <a href="../images/automata-door.png" class="lightbox" data-gallery="quarto-lightbox-gallery-1" title="Figure&nbsp;1: The state diagram of the door."><img data-src="../images/automata-door.png" style="width:80.0%" alt="Three circles in a row labeled locked, closed and open, with closed in the middle. An arrow from below, starting at no circle, points to closed. Arrows labeled o go from closed to open, c from open to closed, l from closed to locked, and u from locked to closed. Closed has a loop labeled c,u, open has a loop labeled o,l,u, and locked has a loop labeled o,c,l."></a>
 </div>
 </figure>
 </div>
 </div>
-</section><section class="slide level2"><div id="rem-out-degree-inputs" class="proof remark">
+</section>
+<section class="slide level2">
+
+<div id="rem-out-degree-inputs" class="proof remark">
 <p><span class="proof-title"><em>Remark 2</em> (Every state has one edge for each input). </span>In the state diagram (<a href="#/def-state-diagram" class="quarto-xref">Definition&nbsp;2</a>) of a state machine with inputs <span class="math inline">\(\Sigma\)</span>, each state <span class="math inline">\(s\)</span> is the start of exactly one edge labeled <span class="math inline">\(x\)</span> for each input <span class="math inline">\(x\)</span>, because <span class="math inline">\(\delta(s, x)\)</span> is one state. So every state has out-degree (<a href="../chapters/graphs.html#def-out-degree">Definition: Out-degree</a>) <span class="math inline">\({\mathopen{}\left|\Sigma\right|\mathclose{}}\)</span>, counting each label of a drawn arrow as its own edge. In <a href="#/fig-door" class="quarto-xref">Figure&nbsp;1</a> every state has out-degree 4. The in-degrees (<a href="../chapters/graphs.html#def-in-degree">Definition: In-degree</a>) add up to the same total, <span class="math inline">\(3 \cdot 4 = 12\)</span>, as <a href="../chapters/graphs.html#thm-directed-degrees">Theorem: Degrees in a directed graph</a> says.</p>
 </div>
-</section></section><section><section id="sec-runs" class="title-slide slide level1 center" data-number="2"><h1>
-<span class="header-section-number">2</span> Runs</h1>
+</section></section>
+<section>
+<section id="sec-runs" class="title-slide slide level1 center" data-number="2">
+<h1><span class="header-section-number">2</span> Runs</h1>
 
-</section><section class="slide level2"><div id="exr-door-run" class="theorem exercise">
+</section>
+<section class="slide level2">
+
+<div id="exr-door-run" class="theorem exercise">
 <p><span class="theorem-title"><strong>Exercise 2 (Following the door)</strong></span> The door (<a href="#/exm-door-machine" class="quarto-xref">Example&nbsp;1</a>) starts closed, and these actions are done in this order:</p>
 <p><span class="math display">\[
 \mathtt{l}, \mathtt{o}, \mathtt{u}, \mathtt{o}, \mathtt{l}.
 \]</span></p>
 <p>Write down the whole sequence of conditions the door passes through, starting with the condition it is in before the first action.</p>
 </div>
-</section><section class="slide level2"><div id="sol-door-run" class="proof solution">
+</section>
+<section class="slide level2">
+
+<div id="sol-door-run" class="proof solution">
 <p><span class="proof-title"><em>Solution 2</em>. </span>The sequence starts with closed, and each later condition is <span class="math inline">\(\delta\)</span> of the condition before it and the action:</p>
 <p><span class="math display">\[
 \begin{aligned}
@@ -529,28 +500,40 @@ Figure&nbsp;1: The state diagram of the door.
 \]</span></p>
 <p>six conditions for five actions. In <a href="#/fig-door" class="quarto-xref">Figure&nbsp;1</a>, they are the states met by following, from closed, the arrows labeled <span class="math inline">\(\mathtt{l}\)</span>, <span class="math inline">\(\mathtt{o}\)</span>, <span class="math inline">\(\mathtt{u}\)</span>, <span class="math inline">\(\mathtt{o}\)</span> and <span class="math inline">\(\mathtt{l}\)</span> in turn.</p>
 </div>
-</section><section class="slide level2"><div id="def-run" class="theorem definition">
+</section>
+<section class="slide level2">
+
+<div id="def-run" class="theorem definition">
 <p><span class="theorem-title"><strong>Definition 3 (Run)</strong></span> Let <span class="math inline">\(M = (S, \Sigma, \delta, s_0)\)</span> be a state machine (<a href="#/def-state-machine" class="quarto-xref">Definition&nbsp;1</a>), let <span class="math inline">\(s \in S\)</span>, and let <span class="math inline">\(w = x_1 x_2 \cdots x_n\)</span> be a string (<a href="https://morrison-lab.github.io/mcs/chapters/recursion.html#def-string">Definition: String</a>) of <span class="math inline">\(n \ge 0\)</span> inputs <span class="math inline">\(x_i \in \Sigma\)</span>. The <strong>run</strong> of <span class="math inline">\(M\)</span> on <span class="math inline">\(w\)</span> from <span class="math inline">\(s\)</span> <span class="citation" data-cites="wikipedia_deterministic_finite_automaton">(<a href="#/references" role="doc-biblioref" onclick="">Wikipedia contributors 2026a</a>)</span> is the sequence of states</p>
 <p><span class="math display">\[
 r_0, r_1, \ldots, r_n
 \]</span></p>
 <p>with <span class="math inline">\(r_0 = s\)</span> and <span class="math inline">\(r_i = \delta(r_{i - 1}, x_i)\)</span> for <span class="math inline">\(i = 1, \ldots, n\)</span>. The run of <span class="math inline">\(M\)</span> on <span class="math inline">\(w\)</span>, with no state named, is the run from the initial state <span class="math inline">\(s_0\)</span>.</p>
 </div>
-</section><section class="slide level2"><div id="exm-door-run" class="theorem example">
+</section>
+<section class="slide level2">
+
+<div id="exm-door-run" class="theorem example">
 <p><span class="theorem-title"><strong>Example 3 (A run of the door)</strong></span> The run (<a href="#/def-run" class="quarto-xref">Definition&nbsp;3</a>) of the door (<a href="#/exm-door-machine" class="quarto-xref">Example&nbsp;1</a>) on the string <span class="math inline">\(\mathtt{oclu}\)</span> is</p>
 <p><span class="math display">\[
 \text{closed}, \text{open}, \text{closed}, \text{locked}, \text{closed},
 \]</span></p>
 <p>since <span class="math inline">\(\delta(\text{closed}, \mathtt{o}) = \text{open}\)</span>, <span class="math inline">\(\delta(\text{open}, \mathtt{c}) = \text{closed}\)</span>, <span class="math inline">\(\delta(\text{closed}, \mathtt{l}) = \text{locked}\)</span> and <span class="math inline">\(\delta(\text{locked}, \mathtt{u}) = \text{closed}\)</span>. The string has 4 inputs, and the run has 5 states. The run on the empty string <span class="math inline">\(\lambda\)</span> is the one state closed.</p>
 </div>
-</section><section class="slide level2"><div id="def-extended-transition" class="theorem definition">
+</section>
+<section class="slide level2">
+
+<div id="def-extended-transition" class="theorem definition">
 <p><span class="theorem-title"><strong>Definition 4 (Extended transition function)</strong></span> Let <span class="math inline">\(M = (S, \Sigma, \delta, s_0)\)</span> be a state machine (<a href="#/def-state-machine" class="quarto-xref">Definition&nbsp;1</a>). Its <strong>extended transition function</strong> <span class="math inline">\(\delta^* : S \times \Sigma^* \to S\)</span> <span class="citation" data-cites="wikipedia_deterministic_finite_automaton">(<a href="#/references" role="doc-biblioref" onclick="">Wikipedia contributors 2026a</a>)</span> gives the state that <span class="math inline">\(M\)</span> reaches from a state <span class="math inline">\(s\)</span> by reading a string <span class="math inline">\(w \in \Sigma^*\)</span> (<a href="https://morrison-lab.github.io/mcs/chapters/recursion.html#def-string">Definition: String</a>). It is defined recursively (<a href="https://morrison-lab.github.io/mcs/chapters/recursion.html#def-recursive-definition">Definition: Recursive definition</a>), following the recursive definition of <span class="math inline">\(\Sigma^*\)</span>:</p>
 <ul>
 <li>base case: <span class="math inline">\(\delta^*(s, \lambda) = s\)</span>;</li>
 <li>recursive rule: if <span class="math inline">\(w \in \Sigma^*\)</span> and <span class="math inline">\(x \in \Sigma\)</span>, then <span class="math inline">\(\delta^*(s, w x) = \delta\mathopen{}\left(\delta^*(s, w), x\right)\mathclose{}\)</span>.</li>
 </ul>
 </div>
-</section><section class="slide level2"><div id="exm-extended-transition" class="theorem example">
+</section>
+<section class="slide level2">
+
+<div id="exm-extended-transition" class="theorem example">
 <p><span class="theorem-title"><strong>Example 4 (Unfolding the extended transition function)</strong></span> For the door (<a href="#/exm-door-machine" class="quarto-xref">Example&nbsp;1</a>), the recursive rule of <a href="#/def-extended-transition" class="quarto-xref">Definition&nbsp;4</a> peels off the last input three times:</p>
 <p><span class="math display">\[
 \begin{aligned}
@@ -571,524 +554,51 @@ r_0, r_1, \ldots, r_n
 \]</span></p>
 <p>So <span class="math inline">\(\delta^*(\text{closed}, \mathtt{lou}) = \text{closed}\)</span>.</p>
 </div>
-</section><section class="slide level2"><div id="thm-run-last" class="theorem">
+</section>
+<section class="slide level2">
+
+<div id="thm-run-last" class="theorem">
 <p><span class="theorem-title"><strong>Theorem 1 (A run ends where the extended transition function says)</strong></span> Let <span class="math inline">\(M = (S, \Sigma, \delta, s_0)\)</span> be a state machine (<a href="#/def-state-machine" class="quarto-xref">Definition&nbsp;1</a>), let <span class="math inline">\(s \in S\)</span>, and let <span class="math inline">\(r_0, \ldots, r_n\)</span> be the run (<a href="#/def-run" class="quarto-xref">Definition&nbsp;3</a>) of <span class="math inline">\(M\)</span> on a string <span class="math inline">\(w = x_1 \cdots x_n\)</span> from <span class="math inline">\(s\)</span>. Then</p>
 <p><span class="math display">\[
 r_n = \delta^*(s, w),
 \]</span></p>
 <p>where <span class="math inline">\(\delta^*\)</span> is the extended transition function (<a href="#/def-extended-transition" class="quarto-xref">Definition&nbsp;4</a>).</p>
 </div>
-</section><section class="slide level2"><div id="thm-run-walk" class="theorem">
-<p><span class="theorem-title"><strong>Theorem 2 (A run is the only walk that spells its string)</strong></span> Let <span class="math inline">\(M = (S, \Sigma, \delta, s_0)\)</span> be a state machine (<a href="#/def-state-machine" class="quarto-xref">Definition&nbsp;1</a>), let <span class="math inline">\(s \in S\)</span>, and let <span class="math inline">\(w = x_1 \cdots x_n\)</span> be a string over <span class="math inline">\(\Sigma\)</span>. In the state diagram (<a href="#/def-state-diagram" class="quarto-xref">Definition&nbsp;2</a>) of <span class="math inline">\(M\)</span>, there is exactly one walk (<a href="../chapters/graphs.html#def-walk">Definition: Walk</a>) <span class="math inline">\(v_0, e_1, v_1, \ldots, e_n, v_n\)</span> from <span class="math inline">\(s\)</span> in which each edge <span class="math inline">\(e_i\)</span> is labeled <span class="math inline">\(x_i\)</span>, and its vertices <span class="math inline">\(v_0, v_1, \ldots, v_n\)</span> are the run (<a href="#/def-run" class="quarto-xref">Definition&nbsp;3</a>) of <span class="math inline">\(M\)</span> on <span class="math inline">\(w\)</span> from <span class="math inline">\(s\)</span>.</p>
-</div>
-</section></section><section><section id="sec-dfa" class="title-slide slide level1 center" data-number="3"><h1>
-<span class="header-section-number">3</span> Deterministic finite automata</h1>
+</section>
+<section class="slide level2">
 
-</section><section class="slide level2"><div id="exr-pairs" class="theorem exercise">
-<p><span class="theorem-title"><strong>Exercise 3 (Every a needs a b)</strong></span> A program reads a string (<a href="https://morrison-lab.github.io/mcs/chapters/recursion.html#def-string">Definition: String</a>) of the symbols <span class="math inline">\(\mathtt{a}\)</span> and <span class="math inline">\(\mathtt{b}\)</span>, and must check that every <span class="math inline">\(\mathtt{a}\)</span> in it is immediately followed by a <span class="math inline">\(\mathtt{b}\)</span>. Which of these strings pass the check?</p>
-<p><span class="math display">\[
-\mathtt{abab}, \quad \mathtt{aab}, \quad \mathtt{ba}, \quad \mathtt{bbab}, \quad \lambda
-\]</span></p>
+<div id="thm-run-walk" class="theorem">
+<p><span class="theorem-title"><strong>Theorem 2 (A run is the only walk that spells its string)</strong></span> Let <span class="math inline">\(M = (S, \Sigma, \delta, s_0)\)</span> be a state machine (<a href="#/def-state-machine" class="quarto-xref">Definition&nbsp;1</a>), let <span class="math inline">\(s \in S\)</span>, and let <span class="math inline">\(w = x_1 \cdots x_n\)</span> be a string over <span class="math inline">\(\Sigma\)</span>. In the state diagram (<a href="#/def-state-diagram" class="quarto-xref">Definition&nbsp;2</a>) of <span class="math inline">\(M\)</span>, there is exactly one walk (<a href="../chapters/walks.html#def-walk">Definition: Walk</a>) <span class="math inline">\(v_0, e_1, v_1, \ldots, e_n, v_n\)</span> from <span class="math inline">\(s\)</span> in which each edge <span class="math inline">\(e_i\)</span> is labeled <span class="math inline">\(x_i\)</span>, and its vertices <span class="math inline">\(v_0, v_1, \ldots, v_n\)</span> are the run (<a href="#/def-run" class="quarto-xref">Definition&nbsp;3</a>) of <span class="math inline">\(M\)</span> on <span class="math inline">\(w\)</span> from <span class="math inline">\(s\)</span>.</p>
 </div>
-</section><section class="slide level2"><div id="sol-pairs" class="proof solution">
-<p><span class="proof-title"><em>Solution 3</em>. </span>The strings <span class="math inline">\(\mathtt{abab}\)</span> and <span class="math inline">\(\mathtt{bbab}\)</span> pass: each of their <span class="math inline">\(\mathtt{a}\)</span>s has a <span class="math inline">\(\mathtt{b}\)</span> right after it. The empty string <span class="math inline">\(\lambda\)</span> passes too, since it has no <span class="math inline">\(\mathtt{a}\)</span> that could fail. The string <span class="math inline">\(\mathtt{aab}\)</span> fails, because its first <span class="math inline">\(\mathtt{a}\)</span> is followed by an <span class="math inline">\(\mathtt{a}\)</span>, and <span class="math inline">\(\mathtt{ba}\)</span> fails, because its <span class="math inline">\(\mathtt{a}\)</span> is followed by nothing.</p>
-<p>To check a string from left to right, the program only has to remember one of three things about what it has read so far: that every <span class="math inline">\(\mathtt{a}\)</span> so far has its <span class="math inline">\(\mathtt{b}\)</span>, that the last symbol was an <span class="math inline">\(\mathtt{a}\)</span> still waiting for its <span class="math inline">\(\mathtt{b}\)</span>, or that the check has already failed.</p>
-</div>
-</section><section class="slide level2"><div id="def-dfa" class="theorem definition">
-<p><span class="theorem-title"><strong>Definition 5 (Deterministic finite automaton (DFA))</strong></span> A <strong>deterministic finite automaton</strong>, or <strong>DFA</strong>, <span class="citation" data-cites="wikipedia_deterministic_finite_automaton">(<a href="#/references" role="doc-biblioref" onclick="">Wikipedia contributors 2026a</a>)</span> <span class="math inline">\(M = (S, \Sigma, \delta, s_0, F)\)</span> is a state machine <span class="math inline">\((S, \Sigma, \delta, s_0)\)</span> (<a href="#/def-state-machine" class="quarto-xref">Definition&nbsp;1</a>) together with a subset (<a href="https://morrison-lab.github.io/mcs/chapters/sets.html#def-subset">Definition: Subset</a>) <span class="math inline">\(F \subseteq S\)</span>, whose elements are called <em>accepting states</em>. Its state diagram is the state diagram (<a href="#/def-state-diagram" class="quarto-xref">Definition&nbsp;2</a>) of the state machine, with each accepting state drawn as a double circle.</p>
-<p>It is <em>deterministic</em> because each state and input give exactly one next state, <span class="math inline">\(\delta(s, x)\)</span>.</p>
-</div>
-</section><section class="slide level2"><div id="exm-pairs-dfa" class="theorem example">
-<p><span class="theorem-title"><strong>Example 5 (A DFA for every a needing a b)</strong></span> <a href="#/fig-pairs" class="quarto-xref">Figure&nbsp;2</a> is the state diagram of the DFA (<a href="#/def-dfa" class="quarto-xref">Definition&nbsp;5</a>) <span class="math inline">\(A = (S, \Sigma, \delta, q_0, F)\)</span> with <span class="math inline">\(S = {\mathopen{}\left\{q_0, q_1, q_2\right\}\mathclose{}}\)</span>, <span class="math inline">\(\Sigma = {\mathopen{}\left\{\mathtt{a}, \mathtt{b}\right\}\mathclose{}}\)</span>, <span class="math inline">\(F = {\mathopen{}\left\{q_0\right\}\mathclose{}}\)</span> and</p>
-<p><span class="math display">\[
-\begin{aligned}
-\delta(q_0, \mathtt{a}) &amp;= q_1, &amp; \delta(q_0, \mathtt{b}) &amp;= q_0,
-\\
-\delta(q_1, \mathtt{a}) &amp;= q_2, &amp; \delta(q_1, \mathtt{b}) &amp;= q_0,
-\\
-\delta(q_2, \mathtt{a}) &amp;= q_2, &amp; \delta(q_2, \mathtt{b}) &amp;= q_2.
-\end{aligned}
-\]</span></p>
-<p>Its states are the three things to remember in <a href="#/sol-pairs" class="quarto-xref">Solution&nbsp;3</a>: <span class="math inline">\(q_0\)</span> for “every <span class="math inline">\(\mathtt{a}\)</span> so far has its <span class="math inline">\(\mathtt{b}\)</span>”, <span class="math inline">\(q_1\)</span> for “the last symbol was an <span class="math inline">\(\mathtt{a}\)</span> still waiting”, and <span class="math inline">\(q_2\)</span> for “the check has failed”.</p>
-<div id="fig-pairs" class="quarto-float quarto-figure quarto-figure-center" alt="Three circles in a row labeled q0, q1 and q2. An arrow from the left, starting at no circle, points to q0, which is drawn as a double circle. q0 has a loop labeled b. An arrow labeled a goes from q0 to q1, and an arrow labeled b goes back from q1 to q0. An arrow labeled a goes from q1 to q2, and q2 has a loop labeled a,b.">
-<figure class="quarto-float quarto-float-fig"><figcaption class="quarto-float-caption-top quarto-float-caption quarto-float-fig" id="fig-pairs-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
-Figure&nbsp;2: The DFA <span class="math inline">\(A\)</span>, which checks that every <span class="math inline">\(\mathtt{a}\)</span> is followed by a <span class="math inline">\(\mathtt{b}\)</span>.
-</figcaption><div aria-describedby="fig-pairs-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
-<a href="../images/automata-pairs.png" class="lightbox" data-gallery="quarto-lightbox-gallery-2" title="Figure&nbsp;2: The DFA A, which checks that every \mathtt{a} is followed by a \mathtt{b}."><img data-src="../images/automata-pairs.png" style="width:70.0%" alt="Three circles in a row labeled q0, q1 and q2. An arrow from the left, starting at no circle, points to q0, which is drawn as a double circle. q0 has a loop labeled b. An arrow labeled a goes from q0 to q1, and an arrow labeled b goes back from q1 to q0. An arrow labeled a goes from q1 to q2, and q2 has a loop labeled a,b."></a>
-</div>
-</figure>
-</div>
-</div>
-</section><section class="slide level2"><div id="def-accept" class="theorem definition">
-<p><span class="theorem-title"><strong>Definition 6 (Accepting a string)</strong></span> A DFA (<a href="#/def-dfa" class="quarto-xref">Definition&nbsp;5</a>) <span class="math inline">\(M = (S, \Sigma, \delta, s_0, F)\)</span> <strong>accepts</strong> a string <span class="math inline">\(w \in \Sigma^*\)</span> (<a href="https://morrison-lab.github.io/mcs/chapters/recursion.html#def-string">Definition: String</a>) <span class="citation" data-cites="wikipedia_deterministic_finite_automaton">(<a href="#/references" role="doc-biblioref" onclick="">Wikipedia contributors 2026a</a>)</span> if <span class="math inline">\(\delta^*(s_0, w) \in F\)</span>, where <span class="math inline">\(\delta^*\)</span> is the extended transition function (<a href="#/def-extended-transition" class="quarto-xref">Definition&nbsp;4</a>). Otherwise <span class="math inline">\(M\)</span> <em>rejects</em> <span class="math inline">\(w\)</span>. By <a href="#/thm-run-last" class="quarto-xref">Theorem&nbsp;1</a>, <span class="math inline">\(M\)</span> accepts <span class="math inline">\(w\)</span> exactly when the run (<a href="#/def-run" class="quarto-xref">Definition&nbsp;3</a>) of <span class="math inline">\(M\)</span> on <span class="math inline">\(w\)</span> ends at an accepting state.</p>
-</div>
-</section><section class="slide level2"><div id="exm-pairs-accept" class="theorem example">
-<p><span class="theorem-title"><strong>Example 6 (Tracing three strings)</strong></span> These are the runs (<a href="#/def-run" class="quarto-xref">Definition&nbsp;3</a>) of the DFA <span class="math inline">\(A\)</span> of <a href="#/exm-pairs-dfa" class="quarto-xref">Example&nbsp;5</a> on three strings of <a href="#/exr-pairs" class="quarto-xref">Exercise&nbsp;3</a>:</p>
-<table class="caption-top">
-<thead><tr class="header">
-<th style="text-align: left;">string</th>
-<th style="text-align: left;">run</th>
-<th style="text-align: center;">last state</th>
-<th style="text-align: left;">verdict</th>
-</tr></thead>
-<tbody>
-<tr class="odd">
-<td style="text-align: left;"><span class="math inline">\(\mathtt{abab}\)</span></td>
-<td style="text-align: left;"><span class="math inline">\(q_0, q_1, q_0, q_1, q_0\)</span></td>
-<td style="text-align: center;"><span class="math inline">\(q_0\)</span></td>
-<td style="text-align: left;">accepts</td>
-</tr>
-<tr class="even">
-<td style="text-align: left;"><span class="math inline">\(\mathtt{aab}\)</span></td>
-<td style="text-align: left;"><span class="math inline">\(q_0, q_1, q_2, q_2\)</span></td>
-<td style="text-align: center;"><span class="math inline">\(q_2\)</span></td>
-<td style="text-align: left;">rejects</td>
-</tr>
-<tr class="odd">
-<td style="text-align: left;"><span class="math inline">\(\mathtt{ba}\)</span></td>
-<td style="text-align: left;"><span class="math inline">\(q_0, q_0, q_1\)</span></td>
-<td style="text-align: center;"><span class="math inline">\(q_1\)</span></td>
-<td style="text-align: left;">rejects</td>
-</tr>
-</tbody>
-</table>
-<p>So <span class="math inline">\(A\)</span> accepts (<a href="#/def-accept" class="quarto-xref">Definition&nbsp;6</a>) <span class="math inline">\(\mathtt{abab}\)</span>, which passes the check of <a href="#/exr-pairs" class="quarto-xref">Exercise&nbsp;3</a>, and rejects <span class="math inline">\(\mathtt{aab}\)</span> and <span class="math inline">\(\mathtt{ba}\)</span>, which fail it. Its run on <span class="math inline">\(\lambda\)</span> is <span class="math inline">\(q_0\)</span> alone, so it accepts <span class="math inline">\(\lambda\)</span>.</p>
-</div>
-</section><section class="slide level2"><div id="exm-door-dfa" class="theorem example">
-<p><span class="theorem-title"><strong>Example 7 (The door as a DFA)</strong></span> Choosing the accepting states <span class="math inline">\(F = {\mathopen{}\left\{\text{open}\right\}\mathclose{}}\)</span> makes the door (<a href="#/exm-door-machine" class="quarto-xref">Example&nbsp;1</a>) a DFA (<a href="#/def-dfa" class="quarto-xref">Definition&nbsp;5</a>), <span class="math inline">\(D\)</span>, drawn in <a href="#/fig-door-dfa" class="quarto-xref">Figure&nbsp;3</a>. It accepts (<a href="#/def-accept" class="quarto-xref">Definition&nbsp;6</a>) the strings after which the door is open. For example, it accepts <span class="math inline">\(\mathtt{o}\)</span>, <span class="math inline">\(\mathtt{luo}\)</span> and <span class="math inline">\(\mathtt{ol}\)</span>, whose runs end at open, and rejects <span class="math inline">\(\lambda\)</span>, <span class="math inline">\(\mathtt{oc}\)</span> and <span class="math inline">\(\mathtt{lo}\)</span>, whose runs end at closed, closed and locked.</p>
-<div id="fig-door-dfa" class="quarto-float quarto-figure quarto-figure-center" alt="The state diagram of the door again: three circles labeled locked, closed and open, with the same arrows and loops as before, and an arrow from below pointing to closed. Now the circle labeled open is a double circle.">
-<figure class="quarto-float quarto-float-fig"><figcaption class="quarto-float-caption-top quarto-float-caption quarto-float-fig" id="fig-door-dfa-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
-Figure&nbsp;3: The door as a DFA whose one accepting state is open.
-</figcaption><div aria-describedby="fig-door-dfa-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
-<a href="../images/automata-door-dfa.png" class="lightbox" data-gallery="quarto-lightbox-gallery-3" title="Figure&nbsp;3: The door as a DFA whose one accepting state is open."><img data-src="../images/automata-door-dfa.png" style="width:80.0%" alt="The state diagram of the door again: three circles labeled locked, closed and open, with the same arrows and loops as before, and an arrow from below pointing to closed. Now the circle labeled open is a double circle."></a>
-</div>
-</figure>
-</div>
-</div>
-</section><section class="slide level2"><div id="def-formal-language" class="theorem definition">
-<p><span class="theorem-title"><strong>Definition 7 (Language)</strong></span> A <strong>language</strong> over an alphabet <span class="math inline">\(\Sigma\)</span> (<a href="https://morrison-lab.github.io/mcs/chapters/recursion.html#def-alphabet">Definition: Alphabet</a>) <span class="citation" data-cites="wikipedia_formal_language">(<a href="#/references" role="doc-biblioref" onclick="">Wikipedia contributors 2026c</a>)</span> is a subset (<a href="https://morrison-lab.github.io/mcs/chapters/sets.html#def-subset">Definition: Subset</a>) of <span class="math inline">\(\Sigma^*\)</span>, the set of all strings over <span class="math inline">\(\Sigma\)</span> (<a href="https://morrison-lab.github.io/mcs/chapters/recursion.html#def-string">Definition: String</a>).</p>
-</div>
-</section><section class="slide level2"><div id="exm-formal-language" class="theorem example">
-<p><span class="theorem-title"><strong>Example 8 (Languages over a and b)</strong></span> Let <span class="math inline">\(\Sigma = {\mathopen{}\left\{\mathtt{a}, \mathtt{b}\right\}\mathclose{}}\)</span>. Each of these sets is a language (<a href="#/def-formal-language" class="quarto-xref">Definition&nbsp;7</a>) over <span class="math inline">\(\Sigma\)</span>:</p>
-<ul>
-<li>the empty set <span class="math inline">\(\emptyset\)</span> (<a href="https://morrison-lab.github.io/mcs/chapters/sets.html#def-empty-set">Definition: Empty set</a>), which has no strings;</li>
-<li>
-<span class="math inline">\({\mathopen{}\left\{\lambda\right\}\mathclose{}}\)</span>, which has one string, the empty string;</li>
-<li>
-<span class="math inline">\({\mathopen{}\left\{\mathtt{b}, \mathtt{ba}, \mathtt{baa}\right\}\mathclose{}}\)</span>, which has three strings;</li>
-<li>the set of strings with an even number of symbols, which is infinite;</li>
-<li>
-<span class="math inline">\(\Sigma^*\)</span> itself.</li>
-</ul>
-<p>The first two are different languages: <span class="math inline">\(\emptyset\)</span> has no elements, and <span class="math inline">\({\mathopen{}\left\{\lambda\right\}\mathclose{}}\)</span> has one.</p>
-</div>
-</section><section class="slide level2"><div id="def-automaton-language" class="theorem definition">
-<p><span class="theorem-title"><strong>Definition 8 (Language of an automaton)</strong></span> The <strong>language</strong> of a DFA <span class="math inline">\(M = (S, \Sigma, \delta, s_0, F)\)</span> (<a href="#/def-dfa" class="quarto-xref">Definition&nbsp;5</a>) <span class="citation" data-cites="wikipedia_deterministic_finite_automaton">(<a href="#/references" role="doc-biblioref" onclick="">Wikipedia contributors 2026a</a>)</span> is the language (<a href="#/def-formal-language" class="quarto-xref">Definition&nbsp;7</a>)</p>
-<p><span class="math display">\[
-L(M) = {\mathopen{}\left\{w \in \Sigma^* : M \text{ accepts } w\right\}\mathclose{}}
-\]</span></p>
-<p>of the strings that <span class="math inline">\(M\)</span> accepts (<a href="#/def-accept" class="quarto-xref">Definition&nbsp;6</a>).</p>
-</div>
-</section><section class="slide level2"><div id="exm-door-language" class="theorem example">
-<p><span class="theorem-title"><strong>Example 9 (The language of the door)</strong></span> The language (<a href="#/def-automaton-language" class="quarto-xref">Definition&nbsp;8</a>) <span class="math inline">\(L(D)\)</span> of the door DFA (<a href="#/exm-door-dfa" class="quarto-xref">Example&nbsp;7</a>) is the set of strings over <span class="math inline">\({\mathopen{}\left\{\mathtt{o}, \mathtt{c}, \mathtt{l}, \mathtt{u}\right\}\mathclose{}}\)</span> after which the door is open. So <span class="math inline">\(\mathtt{o}, \mathtt{luo}, \mathtt{ol} \in L(D)\)</span> and <span class="math inline">\(\lambda, \mathtt{oc}, \mathtt{lo} \notin L(D)\)</span>. Every string in <span class="math inline">\(L(D)\)</span> contains an <span class="math inline">\(\mathtt{o}\)</span>, since a run starts at closed, and the only arrow into open from another state is labeled <span class="math inline">\(\mathtt{o}\)</span>. The converse fails: <span class="math inline">\(\mathtt{oc}\)</span> contains an <span class="math inline">\(\mathtt{o}\)</span> but is not in <span class="math inline">\(L(D)\)</span>.</p>
-</div>
-</section><section class="slide level2"><div id="thm-pairs-language" class="theorem">
-<p><span class="theorem-title"><strong>Theorem 3 (The language of the a-and-b checker)</strong></span> The language (<a href="#/def-automaton-language" class="quarto-xref">Definition&nbsp;8</a>) of the DFA <span class="math inline">\(A\)</span> of <a href="#/exm-pairs-dfa" class="quarto-xref">Example&nbsp;5</a> is</p>
-<p><span class="math display">\[
-L(A) = {\mathopen{}\left\{w \in {\mathopen{}\left\{\mathtt{a}, \mathtt{b}\right\}\mathclose{}}^* : \text{every } \mathtt{a} \text{ in } w \text{ is immediately followed by a } \mathtt{b}\right\}\mathclose{}}.
-\]</span></p>
-</div>
-</section><section class="slide level2"><div id="def-dead-state" class="theorem definition">
-<p><span class="theorem-title"><strong>Definition 9 (Dead state)</strong></span> A <strong>dead state</strong> of a DFA <span class="math inline">\(M = (S, \Sigma, \delta, s_0, F)\)</span> (<a href="#/def-dfa" class="quarto-xref">Definition&nbsp;5</a>) is a state <span class="math inline">\(d \notin F\)</span> with <span class="math inline">\(\delta(d, x) = d\)</span> for every input <span class="math inline">\(x \in \Sigma\)</span>.</p>
-</div>
-</section><section class="slide level2"><div id="exm-dead-state" class="theorem example">
-<p><span class="theorem-title"><strong>Example 10 (The dead state of the checker)</strong></span> In the DFA <span class="math inline">\(A\)</span> of <a href="#/exm-pairs-dfa" class="quarto-xref">Example&nbsp;5</a>, <span class="math inline">\(q_2\)</span> is a dead state (<a href="#/def-dead-state" class="quarto-xref">Definition&nbsp;9</a>): it is not accepting, and both of its arrows lead back to it. Once a run (<a href="#/def-run" class="quarto-xref">Definition&nbsp;3</a>) reaches <span class="math inline">\(q_2\)</span>, every later state of the run is <span class="math inline">\(q_2\)</span>, so the run ends at <span class="math inline">\(q_2\)</span> and <span class="math inline">\(A\)</span> rejects the string. For example, <span class="math inline">\(A\)</span> rejects every string that starts with <span class="math inline">\(\mathtt{aa}\)</span>, whatever comes after it.</p>
-</div>
-</section><section class="slide level2"><div id="thm-complement-dfa" class="theorem">
-<p><span class="theorem-title"><strong>Theorem 4 (Swapping the accepting states)</strong></span> Let <span class="math inline">\(M = (S, \Sigma, \delta, s_0, F)\)</span> be a DFA (<a href="#/def-dfa" class="quarto-xref">Definition&nbsp;5</a>), and let</p>
-<p><span class="math display">\[
-M' = (S, \Sigma, \delta, s_0, S \setminus F)
-\]</span></p>
-<p>be the DFA with the same states, inputs, transitions and initial state, whose accepting states are the states that are not accepting in <span class="math inline">\(M\)</span>. Then <span class="math inline">\(L(M')\)</span> (<a href="#/def-automaton-language" class="quarto-xref">Definition&nbsp;8</a>) is the complement (<a href="https://morrison-lab.github.io/mcs/chapters/sets.html#def-complement">Definition: Complement</a>) <span class="math inline">\(\Sigma^* \setminus L(M)\)</span> of <span class="math inline">\(L(M)\)</span> in <span class="math inline">\(\Sigma^*\)</span>.</p>
-</div>
-</section><section class="slide level2"><div id="exm-pairs-complement" class="theorem example">
-<p><span class="theorem-title"><strong>Example 11 (The strings that fail the check)</strong></span> Swapping the accepting states of the DFA <span class="math inline">\(A\)</span> of <a href="#/exm-pairs-dfa" class="quarto-xref">Example&nbsp;5</a> gives the DFA <span class="math inline">\(A'\)</span> of <a href="#/fig-pairs-complement" class="quarto-xref">Figure&nbsp;4</a>, whose accepting states are <span class="math inline">\(q_1\)</span> and <span class="math inline">\(q_2\)</span>. By <a href="#/thm-complement-dfa" class="quarto-xref">Theorem&nbsp;4</a> and <a href="#/thm-pairs-language" class="quarto-xref">Theorem&nbsp;3</a>, <span class="math inline">\(A'\)</span> accepts exactly the strings in which some <span class="math inline">\(\mathtt{a}\)</span> is not immediately followed by a <span class="math inline">\(\mathtt{b}\)</span>: those with two <span class="math inline">\(\mathtt{a}\)</span>s in a row, and those that end in <span class="math inline">\(\mathtt{a}\)</span>. It accepts <span class="math inline">\(\mathtt{aab}\)</span> and <span class="math inline">\(\mathtt{ba}\)</span> and rejects <span class="math inline">\(\mathtt{abab}\)</span> and <span class="math inline">\(\lambda\)</span>. In <span class="math inline">\(A'\)</span>, the state <span class="math inline">\(q_2\)</span> is no longer a dead state (<a href="#/def-dead-state" class="quarto-xref">Definition&nbsp;9</a>), since it is accepting.</p>
-<div id="fig-pairs-complement" class="quarto-float quarto-figure quarto-figure-center" alt="The same three circles and arrows as the checker A: an arrow from the left points to q0, q0 has a loop labeled b, arrows labeled a and b go from q0 to q1 and back, an arrow labeled a goes from q1 to q2, and q2 has a loop labeled a,b. Now q0 is a single circle, and q1 and q2 are double circles.">
-<figure class="quarto-float quarto-float-fig"><figcaption class="quarto-float-caption-top quarto-float-caption quarto-float-fig" id="fig-pairs-complement-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
-Figure&nbsp;4: The DFA <span class="math inline">\(A'\)</span>, which accepts the strings that <span class="math inline">\(A\)</span> rejects.
-</figcaption><div aria-describedby="fig-pairs-complement-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
-<a href="../images/automata-pairs-complement.png" class="lightbox" data-gallery="quarto-lightbox-gallery-4" title="Figure&nbsp;4: The DFA A', which accepts the strings that A rejects."><img data-src="../images/automata-pairs-complement.png" style="width:70.0%" alt="The same three circles and arrows as the checker A: an arrow from the left points to q0, q0 has a loop labeled b, arrows labeled a and b go from q0 to q1 and back, an arrow labeled a goes from q1 to q2, and q2 has a loop labeled a,b. Now q0 is a single circle, and q1 and q2 are double circles."></a>
-</div>
-</figure>
-</div>
-</div>
-</section></section><section><section id="sec-dfa-design" class="title-slide slide level1 center" data-number="4"><h1>
-<span class="header-section-number">4</span> Designing a DFA</h1>
+</section></section>
+<section>
+<section id="references" class="title-slide slide level1 unnumbered center">
+<h1>References</h1>
 
-</section><section class="slide level2"><div id="exr-decimal-numeral" class="theorem exercise">
-<p><span class="theorem-title"><strong>Exercise 4 (Recognizing decimal numerals)</strong></span> A program reads numbers written with digits and at most one decimal point. To keep the alphabet small, write <span class="math inline">\(\mathtt{d}\)</span> for any one of the ten digits, so the alphabet (<a href="https://morrison-lab.github.io/mcs/chapters/recursion.html#def-alphabet">Definition: Alphabet</a>) is <span class="math inline">\(\Sigma = {\mathopen{}\left\{\mathtt{d}, \mathtt{.}\right\}\mathclose{}}\)</span>. A <em>numeral</em> is one or more <span class="math inline">\(\mathtt{d}\)</span>s, optionally followed by a point <span class="math inline">\(\mathtt{.}\)</span> and one or more <span class="math inline">\(\mathtt{d}\)</span>s. So <span class="math inline">\(\mathtt{d}\)</span>, <span class="math inline">\(\mathtt{ddd}\)</span> and <span class="math inline">\(\mathtt{dd.d}\)</span> are numerals, and <span class="math inline">\(\lambda\)</span>, <span class="math inline">\(\mathtt{.d}\)</span>, <span class="math inline">\(\mathtt{d.}\)</span> and <span class="math inline">\(\mathtt{d.d.d}\)</span> are not.</p>
-<p>Draw the state diagram of a DFA (<a href="#/def-dfa" class="quarto-xref">Definition&nbsp;5</a>) whose language (<a href="#/def-automaton-language" class="quarto-xref">Definition&nbsp;8</a>) is the set of numerals.</p>
-</div>
-</section><section class="slide level2"><div id="sol-decimal-numeral" class="proof solution">
-<p><span class="proof-title"><em>Solution 4</em>. </span>Read from left to right, a numeral goes through four stages, and a string that is not a numeral can go wrong at any point. Give the DFA one state for each thing it has to remember:</p>
-<ul>
-<li>
-<span class="math inline">\(n_0\)</span>: nothing has been read yet;</li>
-<li>
-<span class="math inline">\(n_1\)</span>: one or more <span class="math inline">\(\mathtt{d}\)</span>s and nothing else, which is a numeral, so <span class="math inline">\(n_1\)</span> is accepting;</li>
-<li>
-<span class="math inline">\(n_2\)</span>: one or more <span class="math inline">\(\mathtt{d}\)</span>s and then a point, which is not a numeral yet;</li>
-<li>
-<span class="math inline">\(n_3\)</span>: one or more <span class="math inline">\(\mathtt{d}\)</span>s, a point and one or more <span class="math inline">\(\mathtt{d}\)</span>s, which is a numeral, so <span class="math inline">\(n_3\)</span> is accepting;</li>
-<li>
-<span class="math inline">\(n_4\)</span>: the string has already gone wrong, which is a dead state (<a href="#/def-dead-state" class="quarto-xref">Definition&nbsp;9</a>).</li>
-</ul>
-<p>A <span class="math inline">\(\mathtt{d}\)</span> moves <span class="math inline">\(n_0\)</span> to <span class="math inline">\(n_1\)</span> and <span class="math inline">\(n_2\)</span> to <span class="math inline">\(n_3\)</span>, and keeps <span class="math inline">\(n_1\)</span> at <span class="math inline">\(n_1\)</span> and <span class="math inline">\(n_3\)</span> at <span class="math inline">\(n_3\)</span>. A point moves <span class="math inline">\(n_1\)</span> to <span class="math inline">\(n_2\)</span>. A point anywhere else goes wrong: at the start, right after another point, or after the digits that follow a point. <a href="#/fig-numeral" class="quarto-xref">Figure&nbsp;5</a> draws this DFA. For example, its run (<a href="#/def-run" class="quarto-xref">Definition&nbsp;3</a>) on <span class="math inline">\(\mathtt{dd.d}\)</span> is <span class="math inline">\(n_0, n_1, n_1, n_2, n_3\)</span>, which ends at an accepting state, and its run on <span class="math inline">\(\mathtt{d.}\)</span> is <span class="math inline">\(n_0, n_1, n_2\)</span>, which does not.</p>
-<div id="fig-numeral" class="quarto-float quarto-figure quarto-figure-center" alt="Five circles. Four of them are in a row labeled n0, n1, n2 and n3, and n4 is below the middle of the row. An arrow from the left, starting at no circle, points to n0. Arrows go from n0 to n1 labeled d, from n1 to n2 labeled with a point, and from n2 to n3 labeled d. n1 and n3 are double circles, and each has a loop labeled d. Arrows labeled with a point go from n0, n2 and n3 down to n4, and n4 has a loop labeled d and point.">
-<figure class="quarto-float quarto-float-fig"><figcaption class="quarto-float-caption-top quarto-float-caption quarto-float-fig" id="fig-numeral-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
-Figure&nbsp;5: A DFA whose language is the set of numerals.
-</figcaption><div aria-describedby="fig-numeral-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
-<a href="../images/automata-numeral.png" class="lightbox" data-gallery="quarto-lightbox-gallery-5" title="Figure&nbsp;5: A DFA whose language is the set of numerals."><img data-src="../images/automata-numeral.png" style="width:75.0%" alt="Five circles. Four of them are in a row labeled n0, n1, n2 and n3, and n4 is below the middle of the row. An arrow from the left, starting at no circle, points to n0. Arrows go from n0 to n1 labeled d, from n1 to n2 labeled with a point, and from n2 to n3 labeled d. n1 and n3 are double circles, and each has a loop labeled d. Arrows labeled with a point go from n0, n2 and n3 down to n4, and n4 has a loop labeled d and point."></a>
-</div>
-</figure>
-</div>
-</div>
-</section><section class="slide level2 scrollable"><div id="rem-design-states" class="proof remark">
-<p><span class="proof-title"><em>Remark 3</em> (Designing a DFA). </span><a href="#/sol-decimal-numeral" class="quarto-xref">Solution&nbsp;4</a> follows a method that works for many languages (<a href="#/def-formal-language" class="quarto-xref">Definition&nbsp;7</a>):</p>
-<ol type="1">
-<li>Read a string from left to right, and ask what has to be remembered about the part read so far to decide the rest.</li>
-<li>Make one state for each different thing to remember, and add a dead state (<a href="#/def-dead-state" class="quarto-xref">Definition&nbsp;9</a>) if a string can go wrong in a way that no later input repairs.</li>
-<li>Make a state accepting when the part read so far, on its own, is in the language.</li>
-<li>For each state and each input, decide which state the input leads to.</li>
-<li>Check the DFA on short strings that should be accepted and on short strings that should be rejected.</li>
-</ol>
-<p>A DFA has finitely many states, so this works only when finitely many things need to be remembered.</p>
-</div>
-</section><section class="slide level2"><div id="exm-zeros-mod-3" class="theorem example">
-<p><span class="theorem-title"><strong>Example 12 (Counting 0s modulo 3)</strong></span> Consider the strings over <span class="math inline">\({\mathopen{}\left\{\mathtt{0}, \mathtt{1}\right\}\mathclose{}}\)</span> whose number of <span class="math inline">\(\mathtt{0}\)</span>s leaves remainder 2 when it is divided by 3: 2, 5, 8, and so on. To design a DFA (<a href="#/def-dfa" class="quarto-xref">Definition&nbsp;5</a>) whose language is this set of strings, it is enough to remember the remainder of the number of <span class="math inline">\(\mathtt{0}\)</span>s read so far when it is divided by 3. So the DFA <span class="math inline">\(T\)</span> of <a href="#/fig-zeros-mod-3" class="quarto-xref">Figure&nbsp;6</a> has three states, <span class="math inline">\(t_0\)</span>, <span class="math inline">\(t_1\)</span> and <span class="math inline">\(t_2\)</span>, with <span class="math inline">\(t_k\)</span> standing for “the remainder is <span class="math inline">\(k\)</span>”. A <span class="math inline">\(\mathtt{1}\)</span> does not change the count, so it keeps each state where it is. A <span class="math inline">\(\mathtt{0}\)</span> adds one to the count, so it moves <span class="math inline">\(t_0\)</span> to <span class="math inline">\(t_1\)</span>, <span class="math inline">\(t_1\)</span> to <span class="math inline">\(t_2\)</span>, and <span class="math inline">\(t_2\)</span> back to <span class="math inline">\(t_0\)</span>. The initial state is <span class="math inline">\(t_0\)</span>, since no <span class="math inline">\(\mathtt{0}\)</span>s have been read, and <span class="math inline">\(t_2\)</span> is the one accepting state.</p>
-<p>The run (<a href="#/def-run" class="quarto-xref">Definition&nbsp;3</a>) of <span class="math inline">\(T\)</span> on <span class="math inline">\(\mathtt{1001}\)</span> is <span class="math inline">\(t_0, t_0, t_1, t_2, t_2\)</span>, so <span class="math inline">\(T\)</span> accepts that string, which has two <span class="math inline">\(\mathtt{0}\)</span>s. The run on <span class="math inline">\(\mathtt{0100}\)</span> is <span class="math inline">\(t_0, t_1, t_1, t_2, t_0\)</span>, so <span class="math inline">\(T\)</span> rejects it, since it has three <span class="math inline">\(\mathtt{0}\)</span>s. <span class="math inline">\(T\)</span> rejects <span class="math inline">\(\lambda\)</span>, which has no <span class="math inline">\(\mathtt{0}\)</span>s, and accepts <span class="math inline">\(\mathtt{00000}\)</span>, which has five. No state of <span class="math inline">\(T\)</span> is a dead state (<a href="#/def-dead-state" class="quarto-xref">Definition&nbsp;9</a>), since <span class="math inline">\(\delta(t_k, \mathtt{0})\)</span> is a different state from <span class="math inline">\(t_k\)</span> for each <span class="math inline">\(k\)</span>.</p>
-<div id="fig-zeros-mod-3" class="quarto-float quarto-figure quarto-figure-center" alt="Three circles at the corners of a triangle: t0 at the bottom left, t1 at the top and t2 at the bottom right. An arrow from the left, starting at no circle, points to t0. t2 is a double circle. Each circle has a loop labeled 1. Arrows labeled 0 go from t0 to t1, from t1 to t2, and from t2 to t0.">
-<figure class="quarto-float quarto-float-fig"><figcaption class="quarto-float-caption-top quarto-float-caption quarto-float-fig" id="fig-zeros-mod-3-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
-Figure&nbsp;6: The DFA <span class="math inline">\(T\)</span>, which accepts the strings whose number of <span class="math inline">\(\mathtt{0}\)</span>s leaves remainder 2 when divided by 3.
-</figcaption><div aria-describedby="fig-zeros-mod-3-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
-<a href="../images/automata-zeros-mod-3.png" class="lightbox" data-gallery="quarto-lightbox-gallery-6" title="Figure&nbsp;6: The DFA T, which accepts the strings whose number of \mathtt{0}s leaves remainder 2 when divided by 3."><img data-src="../images/automata-zeros-mod-3.png" style="width:55.0%" alt="Three circles at the corners of a triangle: t0 at the bottom left, t1 at the top and t2 at the bottom right. An arrow from the left, starting at no circle, points to t0. t2 is a double circle. Each circle has a loop labeled 1. Arrows labeled 0 go from t0 to t1, from t1 to t2, and from t2 to t0."></a>
-</div>
-</figure>
-</div>
-</div>
-</section></section><section><section id="sec-transition-tables" class="title-slide slide level1 center" data-number="5"><h1>
-<span class="header-section-number">5</span> State-transition tables</h1>
+</section>
+<section class="slide level2 smaller scrollable" id="references">
 
-</section><section class="slide level2"><div id="exr-table-trace" class="theorem exercise">
-<p><span class="theorem-title"><strong>Exercise 5 (Reading a DFA from a table)</strong></span> A DFA has states <span class="math inline">\(p_0\)</span>, <span class="math inline">\(p_1\)</span>, <span class="math inline">\(p_2\)</span> and <span class="math inline">\(p_3\)</span>, inputs <span class="math inline">\(\mathtt{0}\)</span> and <span class="math inline">\(\mathtt{1}\)</span>, initial state <span class="math inline">\(p_0\)</span> and one accepting state, <span class="math inline">\(p_3\)</span>. Its transitions are given by this table, in which the entry in the row of a state and the column of an input is the state that the input leads to:</p>
-<table class="caption-top">
-<thead><tr class="header">
-<th style="text-align: center;">state</th>
-<th style="text-align: center;"><span class="math inline">\(\mathtt{0}\)</span></th>
-<th style="text-align: center;"><span class="math inline">\(\mathtt{1}\)</span></th>
-</tr></thead>
-<tbody>
-<tr class="odd">
-<td style="text-align: center;"><span class="math inline">\(p_0\)</span></td>
-<td style="text-align: center;"><span class="math inline">\(p_0\)</span></td>
-<td style="text-align: center;"><span class="math inline">\(p_1\)</span></td>
-</tr>
-<tr class="even">
-<td style="text-align: center;"><span class="math inline">\(p_1\)</span></td>
-<td style="text-align: center;"><span class="math inline">\(p_0\)</span></td>
-<td style="text-align: center;"><span class="math inline">\(p_2\)</span></td>
-</tr>
-<tr class="odd">
-<td style="text-align: center;"><span class="math inline">\(p_2\)</span></td>
-<td style="text-align: center;"><span class="math inline">\(p_3\)</span></td>
-<td style="text-align: center;"><span class="math inline">\(p_2\)</span></td>
-</tr>
-<tr class="even">
-<td style="text-align: center;"><span class="math inline">\(p_3\)</span></td>
-<td style="text-align: center;"><span class="math inline">\(p_3\)</span></td>
-<td style="text-align: center;"><span class="math inline">\(p_3\)</span></td>
-</tr>
-</tbody>
-</table>
-<p>Does this DFA accept the string <span class="math inline">\(\mathtt{0101100}\)</span>?</p>
-</div>
-</section><section class="slide level2"><div id="sol-table-trace" class="proof solution">
-<p><span class="proof-title"><em>Solution 5</em>. </span>Start at <span class="math inline">\(p_0\)</span> and look up one entry for each input:</p>
-<table class="caption-top">
-<colgroup>
-<col style="width: 9%">
-<col style="width: 11%">
-<col style="width: 11%">
-<col style="width: 11%">
-<col style="width: 11%">
-<col style="width: 11%">
-<col style="width: 11%">
-<col style="width: 11%">
-<col style="width: 11%">
-</colgroup>
-<thead><tr class="header">
-<th style="text-align: left;">input</th>
-<th style="text-align: center;"></th>
-<th style="text-align: center;"><span class="math inline">\(\mathtt{0}\)</span></th>
-<th style="text-align: center;"><span class="math inline">\(\mathtt{1}\)</span></th>
-<th style="text-align: center;"><span class="math inline">\(\mathtt{0}\)</span></th>
-<th style="text-align: center;"><span class="math inline">\(\mathtt{1}\)</span></th>
-<th style="text-align: center;"><span class="math inline">\(\mathtt{1}\)</span></th>
-<th style="text-align: center;"><span class="math inline">\(\mathtt{0}\)</span></th>
-<th style="text-align: center;"><span class="math inline">\(\mathtt{0}\)</span></th>
-</tr></thead>
-<tbody><tr class="odd">
-<td style="text-align: left;">state</td>
-<td style="text-align: center;"><span class="math inline">\(p_0\)</span></td>
-<td style="text-align: center;"><span class="math inline">\(p_0\)</span></td>
-<td style="text-align: center;"><span class="math inline">\(p_1\)</span></td>
-<td style="text-align: center;"><span class="math inline">\(p_0\)</span></td>
-<td style="text-align: center;"><span class="math inline">\(p_1\)</span></td>
-<td style="text-align: center;"><span class="math inline">\(p_2\)</span></td>
-<td style="text-align: center;"><span class="math inline">\(p_3\)</span></td>
-<td style="text-align: center;"><span class="math inline">\(p_3\)</span></td>
-</tr></tbody>
-</table>
-<p>The run (<a href="#/def-run" class="quarto-xref">Definition&nbsp;3</a>) ends at <span class="math inline">\(p_3\)</span>, which is accepting, so the DFA accepts <span class="math inline">\(\mathtt{0101100}\)</span> (<a href="#/def-accept" class="quarto-xref">Definition&nbsp;6</a>).</p>
-</div>
-</section><section class="slide level2"><div id="def-transition-table" class="theorem definition">
-<p><span class="theorem-title"><strong>Definition 10 (State-transition table)</strong></span> The <strong>state-transition table</strong> <span class="citation" data-cites="wikipedia_state_transition_table">(<a href="#/references" role="doc-biblioref" onclick="">Wikipedia contributors 2026g</a>)</span> of a DFA <span class="math inline">\(M = (S, \Sigma, \delta, s_0, F)\)</span> (<a href="#/def-dfa" class="quarto-xref">Definition&nbsp;5</a>) has one row for each state and one column for each input, and the entry in the row of <span class="math inline">\(s\)</span> and the column of <span class="math inline">\(x\)</span> is <span class="math inline">\(\delta(s, x)\)</span>. The initial state is marked with <span class="math inline">\(\to\)</span> and each accepting state with <span class="math inline">\(*\)</span>.</p>
-</div>
-</section><section class="slide level2"><div id="exm-pairs-table" class="theorem example">
-<p><span class="theorem-title"><strong>Example 13 (The table of the checker)</strong></span> The state-transition table (<a href="#/def-transition-table" class="quarto-xref">Definition&nbsp;10</a>) of the DFA <span class="math inline">\(A\)</span> of <a href="#/exm-pairs-dfa" class="quarto-xref">Example&nbsp;5</a> is</p>
-<table class="caption-top">
-<thead><tr class="header">
-<th style="text-align: left;">state</th>
-<th style="text-align: center;"><span class="math inline">\(\mathtt{a}\)</span></th>
-<th style="text-align: center;"><span class="math inline">\(\mathtt{b}\)</span></th>
-</tr></thead>
-<tbody>
-<tr class="odd">
-<td style="text-align: left;"><span class="math inline">\(\to * \, q_0\)</span></td>
-<td style="text-align: center;"><span class="math inline">\(q_1\)</span></td>
-<td style="text-align: center;"><span class="math inline">\(q_0\)</span></td>
-</tr>
-<tr class="even">
-<td style="text-align: left;"><span class="math inline">\(q_1\)</span></td>
-<td style="text-align: center;"><span class="math inline">\(q_2\)</span></td>
-<td style="text-align: center;"><span class="math inline">\(q_0\)</span></td>
-</tr>
-<tr class="odd">
-<td style="text-align: left;"><span class="math inline">\(q_2\)</span></td>
-<td style="text-align: center;"><span class="math inline">\(q_2\)</span></td>
-<td style="text-align: center;"><span class="math inline">\(q_2\)</span></td>
-</tr>
-</tbody>
-</table>
-<p>The row of the dead state (<a href="#/def-dead-state" class="quarto-xref">Definition&nbsp;9</a>) <span class="math inline">\(q_2\)</span> is <span class="math inline">\(q_2\)</span> in every column.</p>
-</div>
-</section><section class="slide level2"><div id="exm-door-table" class="theorem example">
-<p><span class="theorem-title"><strong>Example 14 (The table of the door)</strong></span> The state-transition table (<a href="#/def-transition-table" class="quarto-xref">Definition&nbsp;10</a>) of the door DFA <span class="math inline">\(D\)</span> of <a href="#/exm-door-dfa" class="quarto-xref">Example&nbsp;7</a> has four columns, one for each input:</p>
-<table class="caption-top">
-<thead><tr class="header">
-<th style="text-align: left;">state</th>
-<th style="text-align: center;"><span class="math inline">\(\mathtt{o}\)</span></th>
-<th style="text-align: center;"><span class="math inline">\(\mathtt{c}\)</span></th>
-<th style="text-align: center;"><span class="math inline">\(\mathtt{l}\)</span></th>
-<th style="text-align: center;"><span class="math inline">\(\mathtt{u}\)</span></th>
-</tr></thead>
-<tbody>
-<tr class="odd">
-<td style="text-align: left;">
-<span class="math inline">\(\to\)</span> closed</td>
-<td style="text-align: center;">open</td>
-<td style="text-align: center;">closed</td>
-<td style="text-align: center;">locked</td>
-<td style="text-align: center;">closed</td>
-</tr>
-<tr class="even">
-<td style="text-align: left;">
-<span class="math inline">\(*\)</span> open</td>
-<td style="text-align: center;">open</td>
-<td style="text-align: center;">closed</td>
-<td style="text-align: center;">open</td>
-<td style="text-align: center;">open</td>
-</tr>
-<tr class="odd">
-<td style="text-align: left;">locked</td>
-<td style="text-align: center;">locked</td>
-<td style="text-align: center;">locked</td>
-<td style="text-align: center;">locked</td>
-<td style="text-align: center;">closed</td>
-</tr>
-</tbody>
-</table>
-<p>It has <span class="math inline">\(3 \cdot 4 = 12\)</span> entries, one for each pair in <span class="math inline">\(S \times \Sigma\)</span>, the same 12 values of <span class="math inline">\(\delta\)</span> as in <a href="#/exm-door-machine" class="quarto-xref">Example&nbsp;1</a>.</p>
-</div>
-</section><section class="slide level2"><div id="exm-table-language" class="theorem example">
-<p><span class="theorem-title"><strong>Example 15 (What the table’s DFA accepts)</strong></span> <a href="#/fig-110" class="quarto-xref">Figure&nbsp;7</a> draws the DFA <span class="math inline">\(W\)</span> of <a href="#/exr-table-trace" class="quarto-xref">Exercise&nbsp;5</a>. Its language (<a href="#/def-automaton-language" class="quarto-xref">Definition&nbsp;8</a>) is the set of strings over <span class="math inline">\({\mathopen{}\left\{\mathtt{0}, \mathtt{1}\right\}\mathclose{}}\)</span> that contain <span class="math inline">\(\mathtt{110}\)</span> as three symbols in a row. Each state records how much of <span class="math inline">\(\mathtt{110}\)</span> the last symbols read have matched:</p>
-<ul>
-<li>
-<span class="math inline">\(p_0\)</span>: none of it;</li>
-<li>
-<span class="math inline">\(p_1\)</span>: the last symbol read is a <span class="math inline">\(\mathtt{1}\)</span> that follows no other <span class="math inline">\(\mathtt{1}\)</span>, the start of <span class="math inline">\(\mathtt{110}\)</span>;</li>
-<li>
-<span class="math inline">\(p_2\)</span>: the last two symbols read are <span class="math inline">\(\mathtt{11}\)</span>;</li>
-<li>
-<span class="math inline">\(p_3\)</span>: <span class="math inline">\(\mathtt{110}\)</span> has appeared, and <span class="math inline">\(p_3\)</span> is accepting, with both of its arrows leading back to it.</li>
-</ul>
-<p>A <span class="math inline">\(\mathtt{0}\)</span> read at <span class="math inline">\(p_1\)</span> goes back to <span class="math inline">\(p_0\)</span>, since a string ending in <span class="math inline">\(\mathtt{10}\)</span> has matched none of <span class="math inline">\(\mathtt{110}\)</span>, while a <span class="math inline">\(\mathtt{1}\)</span> read at <span class="math inline">\(p_2\)</span> stays at <span class="math inline">\(p_2\)</span>, since a string ending in <span class="math inline">\(\mathtt{111}\)</span> still ends in <span class="math inline">\(\mathtt{11}\)</span>. So <span class="math inline">\(W\)</span> accepts <span class="math inline">\(\mathtt{0101100}\)</span>, as in <a href="#/sol-table-trace" class="quarto-xref">Solution&nbsp;5</a>, and rejects <span class="math inline">\(\mathtt{101011}\)</span>, which does not contain <span class="math inline">\(\mathtt{110}\)</span>.</p>
-<div id="fig-110" class="quarto-float quarto-figure quarto-figure-center" alt="Four circles in a row labeled p0, p1, p2 and p3. An arrow from the left, starting at no circle, points to p0. A curved arrow labeled 1 goes from p0 to p1, and a curved arrow labeled 0 goes from p1 back to p0. A straight arrow labeled 1 goes from p1 to p2, and a straight arrow labeled 0 goes from p2 to p3. p0 has a loop labeled 0, p2 has a loop labeled 1, and p3, a double circle, has a loop labeled 0,1.">
-<figure class="quarto-float quarto-float-fig"><figcaption class="quarto-float-caption-top quarto-float-caption quarto-float-fig" id="fig-110-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
-Figure&nbsp;7: The DFA <span class="math inline">\(W\)</span>, which accepts the strings that contain <span class="math inline">\(\mathtt{110}\)</span>.
-</figcaption><div aria-describedby="fig-110-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
-<a href="../images/automata-110.png" class="lightbox" data-gallery="quarto-lightbox-gallery-7" title="Figure&nbsp;7: The DFA W, which accepts the strings that contain \mathtt{110}."><img data-src="../images/automata-110.png" style="width:75.0%" alt="Four circles in a row labeled p0, p1, p2 and p3. An arrow from the left, starting at no circle, points to p0. A curved arrow labeled 1 goes from p0 to p1, and a curved arrow labeled 0 goes from p1 back to p0. A straight arrow labeled 1 goes from p1 to p2, and a straight arrow labeled 0 goes from p2 to p3. p0 has a loop labeled 0, p2 has a loop labeled 1, and p3, a double circle, has a loop labeled 0,1."></a>
-</div>
-</figure>
-</div>
-</div>
-</section><section class="slide level2"><div id="rem-table-adjacency" class="proof remark">
-<p><span class="proof-title"><em>Remark 4</em> (A table is like a labeled adjacency list). </span>The row of a state <span class="math inline">\(s\)</span> in a state-transition table (<a href="#/def-transition-table" class="quarto-xref">Definition&nbsp;10</a>) lists the ends of the edges that start at <span class="math inline">\(s\)</span> in the state diagram (<a href="#/def-state-diagram" class="quarto-xref">Definition&nbsp;2</a>), one for each input, like the list of <span class="math inline">\(s\)</span> in an adjacency list (<a href="../chapters/graphs.html#def-adjacency-list">Definition: Adjacency list</a>) of a directed graph. The table also says which edge has which label, which an adjacency list does not. Every row has exactly <span class="math inline">\({\mathopen{}\left|\Sigma\right|\mathclose{}}\)</span> entries, as <a href="#/rem-out-degree-inputs" class="quarto-xref">Remark&nbsp;2</a> says.</p>
-<p>The likeness stops when two inputs lead from <span class="math inline">\(s\)</span> to the same state. Then the state diagram has parallel edges (<a href="../chapters/graphs.html#def-parallel-edges">Definition: Parallel edges</a>), for which <a href="../chapters/graphs.html#def-adjacency-list">Definition: Adjacency list</a> does not define an adjacency list, and the row of <span class="math inline">\(s\)</span> names that state more than once, as the row of <span class="math inline">\(q_2\)</span> in <a href="#/exm-pairs-table" class="quarto-xref">Example&nbsp;13</a> does.</p>
-</div>
-</section></section><section><section id="sec-racket-automata" class="title-slide slide level1 center" data-number="6"><h1>
-<span class="header-section-number">6</span> Automata in Racket</h1>
-
-</section><section class="slide level2"><div id="exr-racket-step" class="theorem exercise">
-<p><span class="theorem-title"><strong>Exercise 6 (One step in Racket)</strong></span> In Racket, the table of the DFA <span class="math inline">\(A\)</span> (<a href="#/exm-pairs-table" class="quarto-xref">Example&nbsp;13</a>) can be stored as a list with one list for each state, which starts with the state and goes on with a list <code>(x t)</code> for each input <code>x</code>, where <code>t</code> is the state that <code>x</code> leads to:</p>
-<div class="cell">
-<div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb1"><pre class="sourceCode numberSource racket number-lines code-with-copy"><code class="sourceCode racket"><span id="cb1-1"><a aria-label="1"></a><span class="op">(</span><span class="ex">define</span><span class="fu"> pairs-table</span></span>
-<span id="cb1-2"><a aria-label="2"></a>  '<span class="op">((</span>q0 <span class="op">(</span><span class="ch">#\a</span> q1<span class="op">)</span> <span class="op">(</span><span class="ch">#\b</span> q0<span class="op">))</span></span>
-<span id="cb1-3"><a aria-label="3"></a>    <span class="op">(</span>q1 <span class="op">(</span><span class="ch">#\a</span> q2<span class="op">)</span> <span class="op">(</span><span class="ch">#\b</span> q0<span class="op">))</span></span>
-<span id="cb1-4"><a aria-label="4"></a>    <span class="op">(</span>q2 <span class="op">(</span><span class="ch">#\a</span> q2<span class="op">)</span> <span class="op">(</span><span class="ch">#\b</span> q2<span class="op">))))</span></span>
-<span id="cb1-5"><a aria-label="5"></a></span>
-<span id="cb1-6"><a aria-label="6"></a><span class="op">(</span><span class="ex">define</span><span class="fu"> </span><span class="op">(</span>step table s x<span class="op">)</span></span>
-<span id="cb1-7"><a aria-label="7"></a>  <span class="op">(</span>second <span class="op">(</span><span class="kw">assoc</span> x <span class="op">(</span>rest <span class="op">(</span><span class="kw">assoc</span> s table<span class="op">)))))</span></span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
-</div>
-<p>Here <code>#\a</code> is the character a, and <code>assoc</code> is as in <a href="../chapters/graphs.html#exr-racket-assoc">Exercise: Looking up a vertex</a>. What does <code>(step pairs-table 'q1 #\b)</code> return?</p>
-</div>
-</section><section class="slide level2"><div id="sol-racket-step" class="proof solution">
-<p><span class="proof-title"><em>Solution 6</em>. </span><code>(assoc 'q1 pairs-table)</code> is the row <code>'(q1 (#\a q2) (#\b q0))</code>, and its rest is <code>'((#\a q2) (#\b q0))</code>. <code>(assoc #\b ...)</code> finds <code>'(#\b q0)</code> in that list, and its second element is <code>'q0</code>. So <code>(step pairs-table 'q1 #\b)</code> returns <code>'q0</code>, which is <span class="math inline">\(\delta(q_1, \mathtt{b})\)</span> (<a href="#/exm-pairs-dfa" class="quarto-xref">Example&nbsp;5</a>).</p>
-<p>Racket returns the same values:</p>
-<div class="cell">
-<div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb2"><pre class="sourceCode numberSource racket number-lines code-with-copy"><code class="sourceCode racket"><span id="cb2-1"><a aria-label="1"></a><span class="op">(</span><span class="kw">assoc</span> 'q1 pairs-table<span class="op">)</span></span>
-<span id="cb2-2"><a aria-label="2"></a><span class="co">; '(q1 (#\a q2) (#\b q0))</span></span>
-<span id="cb2-3"><a aria-label="3"></a><span class="op">(</span>rest <span class="op">(</span><span class="kw">assoc</span> 'q1 pairs-table<span class="op">))</span></span>
-<span id="cb2-4"><a aria-label="4"></a><span class="co">; '((#\a q2) (#\b q0))</span></span>
-<span id="cb2-5"><a aria-label="5"></a><span class="op">(</span>step pairs-table 'q1 <span class="ch">#\b</span><span class="op">)</span></span>
-<span id="cb2-6"><a aria-label="6"></a><span class="co">; 'q0</span></span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
-</div>
-</div>
-</section><section class="slide level2"><div id="exm-racket-run" class="theorem example">
-<p><span class="theorem-title"><strong>Example 16 (Running a DFA in Racket)</strong></span> With <code>step</code> as in <a href="#/exr-racket-step" class="quarto-xref">Exercise&nbsp;6</a>, <code>run</code> returns the run (<a href="#/def-run" class="quarto-xref">Definition&nbsp;3</a>) from a state <code>s</code> on a list <code>xs</code> of inputs, and <code>accepts?</code> says whether a DFA accepts (<a href="#/def-accept" class="quarto-xref">Definition&nbsp;6</a>) the string whose inputs are the list <code>xs</code>:</p>
-<div class="cell">
-<div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb3"><pre class="sourceCode numberSource racket number-lines code-with-copy"><code class="sourceCode racket"><span id="cb3-1"><a aria-label="1"></a><span class="op">(</span><span class="ex">define</span><span class="fu"> </span><span class="op">(</span>run table s xs<span class="op">)</span></span>
-<span id="cb3-2"><a aria-label="2"></a>  <span class="op">(</span><span class="kw">if</span> <span class="op">(</span>empty? xs<span class="op">)</span></span>
-<span id="cb3-3"><a aria-label="3"></a>      <span class="op">(</span><span class="kw">list</span> s<span class="op">)</span></span>
-<span id="cb3-4"><a aria-label="4"></a>      <span class="op">(</span><span class="kw">cons</span> s <span class="op">(</span>run table <span class="op">(</span>step table s <span class="op">(</span>first xs<span class="op">))</span> <span class="op">(</span>rest xs<span class="op">)))))</span></span>
-<span id="cb3-5"><a aria-label="5"></a></span>
-<span id="cb3-6"><a aria-label="6"></a><span class="op">(</span><span class="ex">define</span><span class="fu"> </span><span class="op">(</span>accepts? table start accepting xs<span class="op">)</span></span>
-<span id="cb3-7"><a aria-label="7"></a>  <span class="op">(</span><span class="kw">if</span> <span class="op">(</span><span class="kw">member</span> <span class="op">(</span>last <span class="op">(</span>run table start xs<span class="op">))</span> accepting<span class="op">)</span></span>
-<span id="cb3-8"><a aria-label="8"></a>      <span class="dv">#t</span></span>
-<span id="cb3-9"><a aria-label="9"></a>      <span class="dv">#f</span><span class="op">))</span></span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
-</div>
-<ul>
-<li>
-<code>(last L)</code> is the last element of the list <code>L</code>.</li>
-<li>
-<code>(member x L)</code> is <code>#f</code> if <code>x</code> is not in the list <code>L</code>, and a list that is not <code>#f</code> if it is.</li>
-<li>
-<code>(string-&gt;list w)</code> is the list of the characters of the string <code>w</code>.</li>
-</ul>
-<p><code>run</code> returns the runs of <a href="#/exm-pairs-accept" class="quarto-xref">Example&nbsp;6</a> on <code>"abab"</code> and <code>"aab"</code>:</p>
-<div class="cell">
-<div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb4"><pre class="sourceCode numberSource racket number-lines code-with-copy"><code class="sourceCode racket"><span id="cb4-1"><a aria-label="1"></a><span class="op">(</span>run pairs-table 'q0 <span class="op">(</span><span class="kw">string-&gt;list</span> <span class="st">"abab"</span><span class="op">))</span></span>
-<span id="cb4-2"><a aria-label="2"></a><span class="co">; '(q0 q1 q0 q1 q0)</span></span>
-<span id="cb4-3"><a aria-label="3"></a><span class="op">(</span>run pairs-table 'q0 <span class="op">(</span><span class="kw">string-&gt;list</span> <span class="st">"aab"</span><span class="op">))</span></span>
-<span id="cb4-4"><a aria-label="4"></a><span class="co">; '(q0 q1 q2 q2)</span></span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
-</div>
-<p><span class="math inline">\(A\)</span> accepts <code>"abab"</code> and the empty string <span class="math inline">\(\lambda\)</span>, but not <code>"ba"</code>:</p>
-<div class="cell">
-<div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb5"><pre class="sourceCode numberSource racket number-lines code-with-copy"><code class="sourceCode racket"><span id="cb5-1"><a aria-label="1"></a><span class="op">(</span>accepts? pairs-table 'q0 '<span class="op">(</span>q0<span class="op">)</span> <span class="op">(</span><span class="kw">string-&gt;list</span> <span class="st">"abab"</span><span class="op">))</span></span>
-<span id="cb5-2"><a aria-label="2"></a><span class="co">; #t</span></span>
-<span id="cb5-3"><a aria-label="3"></a><span class="op">(</span>accepts? pairs-table 'q0 '<span class="op">(</span>q0<span class="op">)</span> <span class="op">(</span><span class="kw">string-&gt;list</span> <span class="st">""</span><span class="op">))</span></span>
-<span id="cb5-4"><a aria-label="4"></a><span class="co">; #t</span></span>
-<span id="cb5-5"><a aria-label="5"></a><span class="op">(</span>accepts? pairs-table 'q0 '<span class="op">(</span>q0<span class="op">)</span> <span class="op">(</span><span class="kw">string-&gt;list</span> <span class="st">"ba"</span><span class="op">))</span></span>
-<span id="cb5-6"><a aria-label="6"></a><span class="co">; #f</span></span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
-</div>
-<p>Let <span class="math inline">\(w\)</span> be the string whose symbols are the elements of <code>xs</code>, in order. <code>run</code> reads the first symbol of <span class="math inline">\(w\)</span> first, as <a href="#/def-run" class="quarto-xref">Definition&nbsp;3</a> does, so by <a href="#/thm-run-last" class="quarto-xref">Theorem&nbsp;1</a> the last state of <code>(run table s xs)</code> is <span class="math inline">\(\delta^*(s, w)\)</span>.</p>
-</div>
-</section><section class="slide level2"><div id="exm-racket-numeral" class="theorem example">
-<p><span class="theorem-title"><strong>Example 17 (Checking numerals in Racket)</strong></span> In the form of <a href="#/exr-racket-step" class="quarto-xref">Exercise&nbsp;6</a>, the DFA of <a href="#/sol-decimal-numeral" class="quarto-xref">Solution&nbsp;4</a> is the table below, with the symbol <code>'digit</code> for the input <span class="math inline">\(\mathtt{d}\)</span> and the symbol <code>'point</code> for the input <span class="math inline">\(\mathtt{.}\)</span>:</p>
-<div class="cell">
-<div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb6"><pre class="sourceCode numberSource racket number-lines code-with-copy"><code class="sourceCode racket"><span id="cb6-1"><a aria-label="1"></a><span class="op">(</span><span class="ex">define</span><span class="fu"> numeral-table</span></span>
-<span id="cb6-2"><a aria-label="2"></a>  '<span class="op">((</span>n0 <span class="op">(</span>digit n1<span class="op">)</span> <span class="op">(</span>point n4<span class="op">))</span></span>
-<span id="cb6-3"><a aria-label="3"></a>    <span class="op">(</span>n1 <span class="op">(</span>digit n1<span class="op">)</span> <span class="op">(</span>point n2<span class="op">))</span></span>
-<span id="cb6-4"><a aria-label="4"></a>    <span class="op">(</span>n2 <span class="op">(</span>digit n3<span class="op">)</span> <span class="op">(</span>point n4<span class="op">))</span></span>
-<span id="cb6-5"><a aria-label="5"></a>    <span class="op">(</span>n3 <span class="op">(</span>digit n3<span class="op">)</span> <span class="op">(</span>point n4<span class="op">))</span></span>
-<span id="cb6-6"><a aria-label="6"></a>    <span class="op">(</span>n4 <span class="op">(</span>digit n4<span class="op">)</span> <span class="op">(</span>point n4<span class="op">))))</span></span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
-</div>
-<p>To check real text, <code>classify</code> turns each character into an input, and <code>numeral?</code> runs the DFA with <code>accepts?</code> from <a href="#/exm-racket-run" class="quarto-xref">Example&nbsp;16</a>:</p>
-<div class="cell">
-<div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb7"><pre class="sourceCode numberSource racket number-lines code-with-copy"><code class="sourceCode racket"><span id="cb7-1"><a aria-label="1"></a><span class="op">(</span><span class="ex">define</span><span class="fu"> </span><span class="op">(</span>classify c<span class="op">)</span></span>
-<span id="cb7-2"><a aria-label="2"></a>  <span class="op">(</span><span class="kw">cond</span> <span class="op">[(</span><span class="kw">char&lt;=?</span> <span class="ch">#\0</span> c <span class="ch">#\9</span><span class="op">)</span> 'digit<span class="op">]</span></span>
-<span id="cb7-3"><a aria-label="3"></a>        <span class="op">[(</span><span class="kw">char=?</span> c <span class="ch">#\.</span><span class="op">)</span> 'point<span class="op">]</span></span>
-<span id="cb7-4"><a aria-label="4"></a>        <span class="op">[</span><span class="kw">else</span> 'other<span class="op">]))</span></span>
-<span id="cb7-5"><a aria-label="5"></a></span>
-<span id="cb7-6"><a aria-label="6"></a><span class="op">(</span><span class="ex">define</span><span class="fu"> </span><span class="op">(</span>numeral? text<span class="op">)</span></span>
-<span id="cb7-7"><a aria-label="7"></a>  <span class="op">(</span><span class="kw">let</span> <span class="op">([</span>xs <span class="op">(</span><span class="kw">map</span> classify <span class="op">(</span><span class="kw">string-&gt;list</span> text<span class="op">))])</span></span>
-<span id="cb7-8"><a aria-label="8"></a>    <span class="op">(</span><span class="kw">and</span> <span class="op">(</span><span class="kw">not</span> <span class="op">(</span><span class="kw">member</span> 'other xs<span class="op">))</span></span>
-<span id="cb7-9"><a aria-label="9"></a>         <span class="op">(</span>accepts? numeral-table 'n0 '<span class="op">(</span>n1 n3<span class="op">)</span> xs<span class="op">))))</span></span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
-</div>
-<ul>
-<li>
-<code>(char&lt;=? #\0 c #\9)</code> is true when the character <code>c</code> is one of the ten digits 0 to 9.</li>
-<li>
-<code>(cond [test1 a] [test2 b] [else c])</code> returns <code>a</code> if <code>test1</code> is true, otherwise <code>b</code> if <code>test2</code> is true, and otherwise <code>c</code>.</li>
-<li>
-<code>(map f L)</code> applies <code>f</code> to each element of the list <code>L</code>.</li>
-<li>
-<code>(and p q)</code> is <code>#f</code> if <code>p</code> is <code>#f</code>, and is <code>q</code> otherwise.</li>
-</ul>
-<p>A character that is neither a digit nor a point is classified <code>'other</code>, which is not an input of the DFA, so <code>numeral?</code> returns <code>#f</code> for any text that contains one, without running the DFA. Applied to eight strings, <code>numeral?</code> returns:</p>
-<div class="cell">
-<div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb8"><pre class="sourceCode numberSource racket number-lines code-with-copy"><code class="sourceCode racket"><span id="cb8-1"><a aria-label="1"></a><span class="op">(</span><span class="kw">map</span> numeral? '<span class="op">(</span><span class="st">"3.14"</span> <span class="st">"2026"</span> <span class="st">"7."</span> <span class="st">".5"</span> <span class="st">"1.2.3"</span> <span class="st">"d.d"</span> <span class="st">"-3"</span> <span class="st">"</span><span class="ch">\u</span><span class="st">00BD"</span><span class="op">))</span></span>
-<span id="cb8-2"><a aria-label="2"></a><span class="co">; '(#t #t #f #f #f #f #f #f)</span></span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
-</div>
-<p><code>"3.14"</code> and <code>"2026"</code> are numerals, and the others are not. The letter d in <code>"d.d"</code> is classified <code>'other</code>, not <code>'digit</code>, and so is the one character of <code>"\u00BD"</code>, the fraction one half, even though Racket’s <code>char-numeric?</code> counts it as numeric.</p>
-</div>
-</section><section class="slide level2"><div id="rem-automata-further-reading" class="proof remark">
-<p><span class="proof-title"><em>Remark 5</em> (Further reading). </span></p>
-<ul>
-<li>Margaret Fleck’s <a href="https://mfleck.cs.illinois.edu/building-blocks/index-sp2020.html"><em>Building Blocks for Theoretical Computer Science</em></a> covers state diagrams in Chapter 19.</li>
-<li>Jeff Erickson’s <a href="https://jeffe.cs.illinois.edu/teaching/algorithms/"><em>Models of Computation</em> notes</a>, for the University of Illinois course CS 374, cover strings, regular languages, and deterministic and nondeterministic finite automata in more depth.</li>
-<li>Alan Doerr and Kenneth Levasseur’s <a href="https://discretemath.org/"><em>Applied Discrete Structures</em></a> treats automata as algebraic structures in Chapter 14.</li>
-</ul>
-</div>
-</section></section><section><section id="references" class="title-slide slide level1 unnumbered center"><h1>References</h1>
-
-</section><section class="slide level2 smaller scrollable" id="references"><div id="refs" class="references csl-bib-body hanging-indent" role="list">
+<div id="refs" class="references csl-bib-body hanging-indent" role="list">
 <div id="ref-wikipedia_deterministic_finite_automaton" class="csl-entry" role="listitem">
 Wikipedia contributors. 2026a. <em>Deterministic Finite Automaton — <span>Wikipedia</span><span>,</span> the Free Encyclopedia</em>. <a href="https://en.wikipedia.org/wiki/Deterministic_finite_automaton">https://en.wikipedia.org/wiki/Deterministic_finite_automaton</a>.
 </div>
 <div id="ref-wikipedia_finite_state_machine" class="csl-entry" role="listitem">
 Wikipedia contributors. 2026b. <em>Finite-State Machine — <span>Wikipedia</span><span>,</span> the Free Encyclopedia</em>. <a href="https://en.wikipedia.org/wiki/Finite-state_machine">https://en.wikipedia.org/wiki/Finite-state_machine</a>.
 </div>
-<div id="ref-wikipedia_formal_language" class="csl-entry" role="listitem">
-Wikipedia contributors. 2026c. <em>Formal Language — <span>Wikipedia</span><span>,</span> the Free Encyclopedia</em>. <a href="https://en.wikipedia.org/wiki/Formal_language">https://en.wikipedia.org/wiki/Formal_language</a>.
-</div>
 <div id="ref-wikipedia_halting_problem" class="csl-entry" role="listitem">
-Wikipedia contributors. 2026d. <em>Halting Problem — <span>Wikipedia</span><span>,</span> the Free Encyclopedia</em>. <a href="https://en.wikipedia.org/wiki/Halting_problem">https://en.wikipedia.org/wiki/Halting_problem</a>.
+Wikipedia contributors. 2026c. <em>Halting Problem — <span>Wikipedia</span><span>,</span> the Free Encyclopedia</em>. <a href="https://en.wikipedia.org/wiki/Halting_problem">https://en.wikipedia.org/wiki/Halting_problem</a>.
 </div>
 <div id="ref-wikipedia_p_versus_np_problem" class="csl-entry" role="listitem">
-Wikipedia contributors. 2026e. <em>P Versus NP Problem — <span>Wikipedia</span><span>,</span> the Free Encyclopedia</em>. <a href="https://en.wikipedia.org/wiki/P_versus_NP_problem">https://en.wikipedia.org/wiki/P_versus_NP_problem</a>.
+Wikipedia contributors. 2026d. <em>P Versus NP Problem — <span>Wikipedia</span><span>,</span> the Free Encyclopedia</em>. <a href="https://en.wikipedia.org/wiki/P_versus_NP_problem">https://en.wikipedia.org/wiki/P_versus_NP_problem</a>.
 </div>
 <div id="ref-wikipedia_state_diagram" class="csl-entry" role="listitem">
-Wikipedia contributors. 2026f. <em>State Diagram — <span>Wikipedia</span><span>,</span> the Free Encyclopedia</em>. <a href="https://en.wikipedia.org/wiki/State_diagram">https://en.wikipedia.org/wiki/State_diagram</a>.
-</div>
-<div id="ref-wikipedia_state_transition_table" class="csl-entry" role="listitem">
-Wikipedia contributors. 2026g. <em>State-Transition Table — <span>Wikipedia</span><span>,</span> the Free Encyclopedia</em>. <a href="https://en.wikipedia.org/wiki/State-transition_table">https://en.wikipedia.org/wiki/State-transition_table</a>.
+Wikipedia contributors. 2026e. <em>State Diagram — <span>Wikipedia</span><span>,</span> the Free Encyclopedia</em>. <a href="https://en.wikipedia.org/wiki/State_diagram">https://en.wikipedia.org/wiki/State_diagram</a>.
 </div>
 <div id="ref-wikipedia_theory_of_computation" class="csl-entry" role="listitem">
-Wikipedia contributors. 2026h. <em>Theory of Computation — <span>Wikipedia</span><span>,</span> the Free Encyclopedia</em>. <a href="https://en.wikipedia.org/wiki/Theory_of_computation">https://en.wikipedia.org/wiki/Theory_of_computation</a>.
+Wikipedia contributors. 2026f. <em>Theory of Computation — <span>Wikipedia</span><span>,</span> the Free Encyclopedia</em>. <a href="https://en.wikipedia.org/wiki/Theory_of_computation">https://en.wikipedia.org/wiki/Theory_of_computation</a>.
 </div>
 <div id="ref-wikipedia_turing_machine" class="csl-entry" role="listitem">
-Wikipedia contributors. 2026i. <em>Turing Machine — <span>Wikipedia</span><span>,</span> the Free Encyclopedia</em>. <a href="https://en.wikipedia.org/wiki/Turing_machine">https://en.wikipedia.org/wiki/Turing_machine</a>.
+Wikipedia contributors. 2026g. <em>Turing Machine — <span>Wikipedia</span><span>,</span> the Free Encyclopedia</em>. <a href="https://en.wikipedia.org/wiki/Turing_machine">https://en.wikipedia.org/wiki/Turing_machine</a>.
 </div>
 </div>
 
@@ -1165,7 +675,9 @@ document.addEventListener("DOMContentLoaded", function () {
 });
 
 window.addEventListener("load", alignEquationAnchorsWithDefault);
-</script><script>
+</script>
+
+<script>
 (function () {
   var css = [
     "#revealjs-html-link {",
@@ -1279,15 +791,33 @@ window.addEventListener("load", alignEquationAnchorsWithDefault);
     initRevealJsHtmlLink();
   }
 })();
-</script></section></section>
-</div>
+</script>
+
+</section></section>
+    </div>
   <div class="quarto-auto-generated-content" style="display: none;">
 <div class="footer footer-default">
 
 </div>
 </div></div>
 
-  <script>window.backupDefine = window.define; window.define = undefined;</script><script src="../site_libs/revealjs/dist/reveal.js"></script><!-- reveal.js plugins --><script src="../site_libs/revealjs/plugin/quarto-line-highlight/line-highlight.js"></script><script src="../site_libs/revealjs/plugin/pdf-export/pdfexport.js"></script><script src="../site_libs/revealjs/plugin/reveal-menu/menu.js"></script><script src="../site_libs/revealjs/plugin/reveal-menu/quarto-menu.js"></script><script src="../site_libs/revealjs/plugin/quarto-support/support.js"></script><script src="../site_libs/revealjs/plugin/notes/notes.js"></script><script src="../site_libs/revealjs/plugin/search/search.js"></script><script src="../site_libs/revealjs/plugin/zoom/zoom.js"></script><script src="../site_libs/revealjs/plugin/math/math.js"></script><script>window.define = window.backupDefine; window.backupDefine = undefined;</script><script>
+  <script>window.backupDefine = window.define; window.define = undefined;</script>
+  <script src="../site_libs/revealjs/dist/reveal.js"></script>
+  <!-- reveal.js plugins -->
+  <script src="../site_libs/revealjs/plugin/quarto-line-highlight/line-highlight.js"></script>
+  <script src="../site_libs/revealjs/plugin/pdf-export/pdfexport.js"></script>
+  <script src="../site_libs/revealjs/plugin/reveal-menu/menu.js"></script>
+  <script src="../site_libs/revealjs/plugin/reveal-menu/quarto-menu.js"></script>
+  <script src="../site_libs/revealjs/plugin/quarto-support/support.js"></script>
+  
+
+  <script src="../site_libs/revealjs/plugin/notes/notes.js"></script>
+  <script src="../site_libs/revealjs/plugin/search/search.js"></script>
+  <script src="../site_libs/revealjs/plugin/zoom/zoom.js"></script>
+  <script src="../site_libs/revealjs/plugin/math/math.js"></script>
+  <script>window.define = window.backupDefine; window.backupDefine = undefined;</script>
+
+  <script>
 
       // Full list of configuration options available at:
       // https://revealjs.com/config/
@@ -1478,7 +1008,8 @@ window.addEventListener("load", alignEquationAnchorsWithDefault);
           RevealZoom
         ]
       });
-    </script><script>
+    </script>
+    <script>
     // Put each folded code cell inside the tab it belongs to.
     // Quarto hoists the `details.code-fold` of a cross-referenced figure out of the figure,
     // so an R and a Python tab end up with their folds stacked above the whole figure.
@@ -1522,7 +1053,8 @@ window.addEventListener("load", alignEquationAnchorsWithDefault);
         panes[index].insertBefore(fold, panes[index].firstChild);
       });
     });
-    </script><script id="quarto-html-after-body" type="application/javascript">
+    </script>
+    <script id="quarto-html-after-body" type="application/javascript">
       window.document.addEventListener("DOMContentLoaded", function (event) {
         const tabsets =  window.document.querySelectorAll(".panel-tabset-tabby")
         tabsets.forEach(function(tabset) {
@@ -1752,7 +1284,8 @@ window.addEventListener("load", alignEquationAnchorsWithDefault);
           }
         }
       });
-      </script><script>var lightboxQuarto = GLightbox({"closeEffect":"zoom","descPosition":"bottom","loop":false,"openEffect":"zoom","selector":".lightbox"});
+      </script>
+    <script>var lightboxQuarto = GLightbox({"closeEffect":"zoom","descPosition":"bottom","loop":false,"openEffect":"zoom","selector":".lightbox"});
     (function() {
       let previousOnload = window.onload;
       window.onload = () => {
@@ -1784,6 +1317,6 @@ window.addEventListener("load", alignEquationAnchorsWithDefault);
       
     })();
               </script>
-
+    
 
 </body></html>
