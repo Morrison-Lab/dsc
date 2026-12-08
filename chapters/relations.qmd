@@ -325,6 +325,26 @@ The exercises, the other examples, the Racket functions and all the proofs are n
 
 {{< slidebreak >}}
 
+{{< include ../_subfiles/functions/_graph_exm.qmd >}}
+
+{{< slidebreak >}}
+
+{{< include ../_subfiles/functions/_graph-three-points_fig.qmd >}}
+
+{{< slidebreak >}}
+
+{{< include ../_subfiles/functions/_doubling-die_fig.qmd >}}
+
+{{< slidebreak >}}
+
+{{< include ../_subfiles/functions/_graph-real-function_rem.qmd >}}
+
+{{< slidebreak >}}
+
+{{< include ../_subfiles/functions/_graph-real-function_fig.qmd >}}
+
+{{< slidebreak >}}
+
 {{< include _subfiles/relations/_function-relation_thm.qmd >}}
 
 {{< slidebreak >}}
@@ -349,7 +369,31 @@ The exercises, the other examples, the Racket functions and all the proofs are n
 
 {{< slidebreak >}}
 
+{{< include ../_subfiles/functions/_domain-codomain-image_exm.qmd >}}
+
+{{< slidebreak >}}
+
+{{< include ../_subfiles/functions/_preimage_def.qmd >}}
+
+{{< slidebreak >}}
+
+{{< include ../_subfiles/functions/_preimage_exm.qmd >}}
+
+{{< slidebreak >}}
+
+{{< include ../_subfiles/functions/_preimage_fig.qmd >}}
+
+{{< slidebreak >}}
+
 {{< include ../_subfiles/functions/_range_def.qmd >}}
+
+{{< slidebreak >}}
+
+{{< include ../_subfiles/functions/_range_exm.qmd >}}
+
+{{< slidebreak >}}
+
+{{< include ../_subfiles/functions/_image-range_rem.qmd >}}
 
 {{< slidebreak >}}
 
@@ -409,6 +453,18 @@ The exercises, the other examples, the Racket functions and all the proofs are n
 
 {{< slidebreak >}}
 
+{{< include ../_subfiles/functions/_inverse-function_exm.qmd >}}
+
+{{< slidebreak >}}
+
+{{< include ../_subfiles/functions/_inverse-function_fig.qmd >}}
+
+{{< slidebreak >}}
+
+{{< include ../_subfiles/functions/_not-invertible_fig.qmd >}}
+
+{{< slidebreak >}}
+
 {{< include _subfiles/relations/_inverse-bijective_thm.qmd >}}
 
 {{< slidebreak >}}
@@ -422,6 +478,34 @@ The exercises, the other examples, the Racket functions and all the proofs are n
 {{< slidebreak >}}
 
 {{< include _subfiles/relations/_function-composition_exm.qmd >}}
+
+{{< slidebreak >}}
+
+{{< include ../_subfiles/functions/_composition_exm.qmd >}}
+
+{{< slidebreak >}}
+
+{{< include ../_subfiles/functions/_composition_fig.qmd >}}
+
+{{< slidebreak >}}
+
+{{< include ../_subfiles/functions/_closed-under_def.qmd >}}
+
+{{< slidebreak >}}
+
+{{< include ../_subfiles/functions/_closed-under_exm.qmd >}}
+
+{{< slidebreak >}}
+
+{{< include ../_subfiles/functions/_logistic-function_def.qmd >}}
+
+{{< slidebreak >}}
+
+{{< include ../_subfiles/functions/_logistic-function_exm.qmd >}}
+
+{{< slidebreak >}}
+
+{{< include ../_subfiles/functions/_logistic-function_fig.qmd >}}
 
 # References {.unnumbered}
 
