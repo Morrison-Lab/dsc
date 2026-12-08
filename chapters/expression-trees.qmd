@@ -33,13 +33,6 @@ The examples, the exercises and the Racket functions are new.
 
 {{< slidebreak >}}
 
-This part uses these definitions and remarks from *Math for Computer Science*:
-
-- Parse tree (@def-parse-tree)
-- Expressions, precedence and parse trees (@rem-expression-parse-tree)
-
-{{< slidebreak >}}
-
 {{< include _subfiles/trees/_expression-tree_exm.qmd >}}
 
 {{< slidebreak >}}

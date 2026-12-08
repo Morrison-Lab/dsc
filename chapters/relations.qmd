@@ -44,12 +44,6 @@ The exercises and the examples are new.
 
 {{< slidebreak >}}
 
-This part uses these definitions and remarks from *Math for Computer Science*:
-
-- Relation (@def-relation)
-
-{{< slidebreak >}}
-
 {{< include _subfiles/relations/_relation-on-set_rem.qmd >}}
 
 {{< slidebreak >}}

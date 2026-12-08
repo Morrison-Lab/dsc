@@ -39,17 +39,6 @@ The exercises, the other examples and the proofs are new.
 
 {{< slidebreak >}}
 
-This part uses these definitions and remarks from *Math for Computer Science*:
-
-- Inverse function (@def-inverse-function)
-- Composition (@def-composition)
-- Operation (@def-operation)
-- One symbol for matching operations on different sets (@rem-operation-same-symbol)
-- Closed under an operation (@def-closed-under)
-- Logistic function, sigmoid, expit (@def-logistic-function)
-
-{{< slidebreak >}}
-
 {{< include _subfiles/relations/_inverse-function_exm.qmd >}}
 
 {{< slidebreak >}}

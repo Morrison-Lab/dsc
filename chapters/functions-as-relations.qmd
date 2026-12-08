@@ -37,20 +37,6 @@ The exercises, the other examples, the Racket functions and the proofs are new.
 
 {{< slidebreak >}}
 
-This part uses these definitions and remarks from *Math for Computer Science*:
-
-- Domain (@def-domain)
-- Codomain (@def-codomain)
-- Graph of a function (@def-graph)
-- The graph of a real function is a curve (@rem-graph-real-function)
-- What a function is fundamentally (@rem-function-as-set-of-pairs)
-- Image (@def-image)
-- Preimage, inverse image (@def-preimage)
-- Range (@def-range)
-- Image and range (@rem-image-range)
-
-{{< slidebreak >}}
-
 {{< include _subfiles/relations/_graph-length_exm.qmd >}}
 
 {{< slidebreak >}}
