@@ -489,6 +489,18 @@ The exercises, the other examples, the Racket functions and all the proofs are n
 
 {{< slidebreak >}}
 
+{{< include ../_subfiles/functions/_operation_def.qmd >}}
+
+{{< slidebreak >}}
+
+{{< include ../_subfiles/functions/_operation_exm.qmd >}}
+
+{{< slidebreak >}}
+
+{{< include ../_subfiles/functions/_operation-same-symbol_rem.qmd >}}
+
+{{< slidebreak >}}
+
 {{< include ../_subfiles/functions/_closed-under_def.qmd >}}
 
 {{< slidebreak >}}
