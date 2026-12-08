@@ -1,10 +1,11 @@
-# Quarto Website Template
+# Discrete Structures for Computing
 
-> A template for creating websites with Quarto
+> Lecture notes on discrete structures for CSCI 201 (relations, graphs, state machines and trees), as taught by Douglas Ezra Morrison at Western Washington University, Winter 2027
 
 ## Pages
 
-- [Quarto Website Template](https://morrison-lab.github.io/qwt/index.llms.md)
-- [Chapter 2: Advanced Topics](https://morrison-lab.github.io/qwt/chapters/chapter2.llms.md)
-- [Chapter 1: Introduction](https://morrison-lab.github.io/qwt/chapters/chapter1.llms.md)
-- [Theorem Examples](https://morrison-lab.github.io/qwt/chapters/theorem-examples.llms.md)
+- [Discrete Structures for Computing](https://morrison-lab.github.io/dsc/index.llms.md)
+- [Relations](https://morrison-lab.github.io/dsc/chapters/relations.llms.md)
+- [State Machines and Finite Automata](https://morrison-lab.github.io/dsc/chapters/automata.llms.md)
+- [Graphs](https://morrison-lab.github.io/dsc/chapters/graphs.llms.md)
+- [Trees](https://morrison-lab.github.io/dsc/chapters/trees.llms.md)

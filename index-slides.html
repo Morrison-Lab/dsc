@@ -7,10 +7,12 @@
 <link href="site_libs/quarto-html/tippy.css" rel="stylesheet">
 <link href="site_libs/quarto-html/light-border.css" rel="stylesheet">
 <link href="site_libs/quarto-html/quarto-syntax-highlighting-63b5708e65d6cd79cd7618c58d0c21e7.css" rel="stylesheet" id="quarto-text-highlighting-styles">
-<link href="site_libs/quarto-contrib/code-language-labels-1.0.2/code-language-labels.css" rel="stylesheet"><meta charset="utf-8">
+<link href="site_libs/quarto-contrib/code-language-labels-1.0.2/code-language-labels.css" rel="stylesheet">
+<script src="site_libs/quarto-contrib/rainbow-parens-0.1.0/rainbow-parens.js"></script>
+<link href="site_libs/quarto-contrib/rainbow-parens-0.1.0/rainbow-parens.css" rel="stylesheet"><meta charset="utf-8">
   <meta name="generator" content="quarto-1.11.9">
 
-  <title>Quarto Website Template</title>
+  <title>Discrete Structures for Computing</title>
   <meta name="apple-mobile-web-app-capable" content="yes">
   <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
@@ -34,72 +36,6 @@
       margin: 0 0.8em 0.2em -1em; /* quarto-specific, see https://github.com/quarto-dev/quarto-cli/issues/4556 */ 
       vertical-align: middle;
     }
-    /* CSS for syntax highlighting */
-    html { -webkit-text-size-adjust: 100%; }
-    pre > code.sourceCode { white-space: pre; position: relative; }
-    pre > code.sourceCode > span { display: inline-block; line-height: 1.25; }
-    pre > code.sourceCode > span:empty { height: 1.2em; }
-    .sourceCode { overflow: visible; }
-    code.sourceCode > span { color: inherit; text-decoration: inherit; }
-    div.sourceCode { margin: 1em 0; }
-    pre.sourceCode { margin: 0; }
-    @media screen {
-    div.sourceCode { overflow: auto; }
-    }
-    @media print {
-    pre > code.sourceCode { white-space: pre-wrap; }
-    pre > code.sourceCode > span { text-indent: -5em; padding-left: 5em; }
-    }
-    pre.numberSource code
-      { counter-reset: source-line 0; }
-    pre.numberSource code > span
-      { position: relative; left: -4em; counter-increment: source-line; }
-    pre.numberSource code > span > a:first-child::before
-      { content: counter(source-line);
-        position: relative; left: -1em; text-align: right; vertical-align: baseline;
-        border: none; display: inline-block;
-        -webkit-touch-callout: none; -webkit-user-select: none;
-        -khtml-user-select: none; -moz-user-select: none;
-        -ms-user-select: none; user-select: none;
-        padding: 0 4px; width: 4em;
-        color: #aaaaaa;
-      }
-    pre.numberSource { margin-left: 3em; border-left: 1px solid #aaaaaa;  padding-left: 4px; }
-    div.sourceCode
-      { color: #003b4f; background-color: #f1f3f5; }
-    @media screen {
-    pre > code.sourceCode > span > a:first-child::before { text-decoration: underline; }
-    }
-    code span { color: #003b4f; } /* Normal */
-    code span.al { color: #ad0000; } /* Alert */
-    code span.an { color: #5e5e5e; } /* Annotation */
-    code span.at { color: #657422; } /* Attribute */
-    code span.bn { color: #ad0000; } /* BaseN */
-    code span.bu { } /* BuiltIn */
-    code span.cf { color: #003b4f; font-weight: bold; } /* ControlFlow */
-    code span.ch { color: #20794d; } /* Char */
-    code span.cn { color: #8f5902; } /* Constant */
-    code span.co { color: #5e5e5e; } /* Comment */
-    code span.cv { color: #5e5e5e; font-style: italic; } /* CommentVar */
-    code span.do { color: #5e5e5e; font-style: italic; } /* Documentation */
-    code span.dt { color: #ad0000; } /* DataType */
-    code span.dv { color: #ad0000; } /* DecVal */
-    code span.er { color: #ad0000; } /* Error */
-    code span.ex { } /* Extension */
-    code span.fl { color: #ad0000; } /* Float */
-    code span.fu { color: #4758ab; } /* Function */
-    code span.im { color: #00769e; } /* Import */
-    code span.in { color: #5e5e5e; } /* Information */
-    code span.kw { color: #003b4f; font-weight: bold; } /* Keyword */
-    code span.op { color: #5e5e5e; } /* Operator */
-    code span.ot { color: #003b4f; } /* Other */
-    code span.pp { color: #ad0000; } /* Preprocessor */
-    code span.sc { color: #5e5e5e; } /* SpecialChar */
-    code span.ss { color: #20794d; } /* SpecialString */
-    code span.st { color: #20794d; } /* String */
-    code span.va { color: #111111; } /* Variable */
-    code span.vs { color: #20794d; } /* VerbatimString */
-    code span.wa { color: #5e5e5e; font-style: italic; } /* Warning */
     /* CSS for citations */
     div.csl-bib-body { }
     div.csl-entry {
@@ -321,18 +257,19 @@
     }
   })();
   </script>
+  <meta name="rainbow-parens" data-math="true" data-code="*">
 </head>
 <body class="quarto-light">
   <div class="reveal">
     <div class="slides">
 
 <section id="title-slide" class="quarto-title-block center">
-  <h1 class="title">Quarto Website Template</h1>
+  <h1 class="title">Discrete Structures for Computing</h1>
 
 <div class="quarto-title-authors">
 </div>
 
-  <p class="date">Last modified: 2026-12-08 00:11:36 (PST)</p>
+  <p class="date">Last modified: 2026-12-08 11:16:56 (PST)</p>
 </section>
 <section>
 <section id="welcome" class="title-slide slide level1 unnumbered center">
@@ -341,7 +278,10 @@
 </section>
 <section class="slide level2">
 
-<p>This is a Quarto website template that you can use to create your own website.</p>
+<p>This website collects the discrete structures lecture notes for <a href="https://catalog.wwu.edu/search_advanced.php?cur_cat_oid=23&amp;search_database=Search&amp;search_db=Search&amp;cpage=1&amp;ecpage=1&amp;ppage=1&amp;spage=1&amp;tpage=1&amp;location=3&amp;filter%5Bkeyword%5D=CSCI%20201">CSCI 201</a>, “Discrete Math and Functional Programming for Computer Scientists”, as taught in Winter Quarter 2027 at <a href="https://www.wwu.edu/">Western Washington University</a> by <a href="https://d-morrison.github.io/">Douglas Ezra Morrison</a>.</p>
+<p>These notes cover the discrete structures part of the course: relations, graphs, state machines and finite automata, and trees. Many examples are also written in <a href="https://racket-lang.org/">Racket</a>, the language of the course labs.</p>
+<p>The course’s other notes, on logic, proofs, sets, induction and recursion, are on the <a href="https://morrison-lab.github.io/mcs/">Math for Computer Science</a> site, which also holds the general definitions, such as those of a set and a function, that these pages cite and link to. The syllabus and calendar are on the <a href="https://morrison-lab.github.io/csci201/">CSCI 201</a> site.</p>
+<p>The notes adapt <a href="https://cs.wwu.edu/harri267">Kameron Decker Harris</a>’s Fall 2026 lecture notes for the course. Each chapter’s collapsed <strong>Source</strong> note records what it draws on.</p>
 <p>The notes are available in multiple formats:</p>
 <ul>
 <li><strong>HTML Website</strong>: Navigate using the navbar for easy access to all pages</li>
@@ -350,59 +290,12 @@
 <li><strong>DOCX Documents</strong>: Each chapter can generate a Microsoft Word document with <code>.docx</code> extension</li>
 </ul>
 </section>
-<section id="about-this-website" class="slide level2" data-number="0.1">
-<h2><span class="header-section-number">0.1</span> About this website</h2>
+<section id="license" class="slide level2" data-number="0.1">
+<h2><span class="header-section-number">0.1</span> License</h2>
 </section>
 <section class="slide level2">
 
-<p>This website is built with <a href="https://quarto.org/">Quarto</a>, an open-source scientific and technical publishing system. You can use Quarto to create books, websites, blogs, presentations, and more from markdown files.</p>
-</section>
-<section id="getting-started" class="slide level2" data-number="0.2">
-<h2><span class="header-section-number">0.2</span> Getting Started</h2>
-</section>
-<section class="slide level2 scrollable">
-
-<p>To use this template:</p>
-<ol type="1">
-<li><p><strong>Update the configuration</strong>: Edit <code>_quarto-website.yml</code> to change the website title, site URL, and navigation menu.</p></li>
-<li><p><strong>Add your content</strong>: Create new <code>.qmd</code> files for each page and add them to the navigation menu and the sidebar in <code>_quarto-website.yml</code> (the sidebar order sets the previous/next page links).</p></li>
-<li><p><strong>Customize the style</strong>: Modify <code>styles.css</code> to change the appearance of your website.</p></li>
-<li><p><strong>Add references</strong>: Update <code>references.bib</code> with your citations.</p></li>
-</ol>
-</section>
-<section id="building-the-website" class="slide level2" data-number="0.3">
-<h2><span class="header-section-number">0.3</span> Building the website</h2>
-</section>
-<section class="slide level2">
-
-<p>To render the website locally:</p>
-<div class="code-copy-outer-scaffold"><div class="sourceCode" id="cb1"><pre class="sourceCode numberSource bash number-lines code-with-copy"><code class="sourceCode bash"><span id="cb1-1"><a aria-label="1"></a><span class="ex">quarto</span> render</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
-<p>To preview the website with live reload:</p>
-<div class="code-copy-outer-scaffold"><div class="sourceCode" id="cb2"><pre class="sourceCode numberSource bash number-lines code-with-copy"><code class="sourceCode bash"><span id="cb2-1"><a aria-label="1"></a><span class="ex">quarto</span> preview</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
-<p>The rendered output will be in the <code>_site/</code> directory, which can be published to GitHub Pages.</p>
-</section>
-<section id="publishing-to-github-pages" class="slide level2" data-number="0.4">
-<h2><span class="header-section-number">0.4</span> Publishing to GitHub Pages</h2>
-</section>
-<section class="slide level2 scrollable">
-
-<p>This template includes a GitHub Actions workflow that automatically builds and publishes your website to GitHub Pages when you push to the main branch.</p>
-<p>To enable GitHub Pages:</p>
-<ol type="1">
-<li>Go to your repository settings</li>
-<li>Navigate to “Pages” in the left sidebar</li>
-<li>Under “Build and deployment”, set Source to “GitHub Actions”</li>
-<li>Push your changes to the main branch</li>
-<li>The workflow will automatically build and deploy your website</li>
-</ol>
-<p>Your website will be available at <code>https://YOUR-USERNAME.github.io/YOUR-REPO/</code></p>
-</section>
-<section id="license" class="slide level2" data-number="0.5">
-<h2><span class="header-section-number">0.5</span> License</h2>
-</section>
-<section class="slide level2">
-
-<p>Add your license information here.</p>
+<p>The notes are released under the <a href="https://creativecommons.org/licenses/by/4.0/">Creative Commons Attribution 4.0 International</a> license (CC BY 4.0), and their code under the MIT License; the <code>LICENSE.md</code> file in the <a href="https://github.com/Morrison-Lab/dsc">repository</a> says which covers what.</p>
 </section>
 <section id="references" class="slide level2 unnumbered">
 <h2>References</h2>
@@ -820,6 +713,51 @@ window.addEventListener("load", alignEquationAnchorsWithDefault);
         ]
       });
     </script>
+    <script>
+    // Put each folded code cell inside the tab it belongs to.
+    // Quarto hoists the `details.code-fold` of a cross-referenced figure out of the figure,
+    // so an R and a Python tab end up with their folds stacked above the whole figure.
+    // For every language tabset, take the run of folds immediately before it (or before the figure
+    // that holds it), match each fold to a tab by language, and move it to the top of that tab.
+    // The selectors cover both the website tabsets (Bootstrap) and the slide tabsets (tabby).
+    document.querySelectorAll("div.panel-tabset").forEach(function (tabset) {
+      var anchor = tabset.closest("div.quarto-float") || tabset;
+      var panes = Array.prototype.slice.call(tabset.querySelectorAll(":scope > .tab-content > div"));
+      var tabs = Array.prototype.slice.call(tabset.querySelectorAll(":scope > ul > li > a"));
+      var folds = [];
+      var node = anchor.previousElementSibling;
+      while (node && node.matches("details.code-fold")) {
+        folds.unshift(node);
+        node = node.previousElementSibling;
+      }
+      if (folds.length === 0 || folds.length !== panes.length || tabs.length !== panes.length) {
+        return;
+      }
+      var language = function (fold) {
+        var code = fold.querySelector("pre.sourceCode");
+        var found = code && Array.prototype.find.call(code.classList, function (name) {
+          return name !== "sourceCode" && name !== "downlit" && name !== "code-with-copy";
+        });
+        return found ? found.toLowerCase() : "";
+      };
+      var used = {};
+      var unused = function () {
+        return tabs.findIndex(function (tab, j) {
+          return !used[j];
+        });
+      };
+      folds.forEach(function (fold) {
+        var index = tabs.findIndex(function (tab, j) {
+          return !used[j] && tab.textContent.trim().toLowerCase() === language(fold);
+        });
+        if (index < 0) {
+          index = unused();
+        }
+        used[index] = true;
+        panes[index].insertBefore(fold, panes[index].firstChild);
+      });
+    });
+    </script>
     <script id="quarto-html-after-body" type="application/javascript">
       window.document.addEventListener("DOMContentLoaded", function (event) {
         const tabsets =  window.document.querySelectorAll(".panel-tabset-tabby")
@@ -890,7 +828,7 @@ window.addEventListener("load", alignEquationAnchorsWithDefault);
         }
           var localhostRegex = new RegExp(/^(?:http|https):\/\/localhost\:?[0-9]*\//);
           var mailtoRegex = new RegExp(/^mailto:/);
-            var filterRegex = new RegExp("https:\/\/morrison-lab\.github\.io\/qwt\/");
+            var filterRegex = new RegExp("https:\/\/morrison-lab\.github\.io\/dsc\/");
           var isInternal = (href) => {
               return filterRegex.test(href) || localhostRegex.test(href) || mailtoRegex.test(href);
           }
