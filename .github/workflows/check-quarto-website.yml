@@ -48,9 +48,6 @@ jobs:
       typos-base-ref: ${{ github.event.pull_request.base.sha || github.event.before }}
       # Vendored extensions are linted upstream, not here.
       yaml-paths-ignore: '_extensions/**'
-      # README.md is generated from README.Rmd by Pandoc, whose list style
-      # markdownlint rejects; README.Rmd is the file people edit.
-      markdown-paths-ignore: 'README.md'
       # Diff-scope the list-item splice check the same way. Without a base
       # it warns, and the annotation gate fails on the warning, so schedule
       # and manual runs diff against their own commit, which adds no lines.
