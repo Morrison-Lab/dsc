@@ -1,0 +1,76 @@
+---
+title: "Binary Trees"
+subtitle: "Ordered rooted trees, binary trees, and how many vertices a binary tree of a given height can have"
+format:
+  html: default
+  revealjs:
+    output-file: binary-trees-slides.html
+  pdf:
+    output-file: binary-trees-handout.pdf
+  docx:
+    output-file: binary-trees.docx
+---
+
+{{< include ../latex-macros/macros.qmd >}}
+
+::: {.callout-note appearance='simple' collapse=true}
+## Source
+
+Ordered rooted trees, and binary trees with their left and right subtrees, come from Kameron Decker Harris's Fall 2026 lecture notes on trees.
+The notes' $m$-ary trees, full $m$-ary trees, balanced trees, and the counting theorems for them are left out.
+A bound on the number of vertices of a binary tree of a given height is in their place.
+The proofs, the examples and the exercises are new.
+:::
+
+# Binary trees {#sec-binary-trees}
+
+{{< include _subfiles/trees/_three-vertices_exr.qmd >}}
+
+{{< slidebreak >}}
+
+{{< include _subfiles/trees/_three-vertices_sol.qmd >}}
+
+{{< slidebreak >}}
+
+{{< include _subfiles/trees/_ordered-rooted-tree_def.qmd >}}
+
+{{< slidebreak >}}
+
+{{< include _subfiles/trees/_ordered-phone_exm.qmd >}}
+
+{{< slidebreak >}}
+
+{{< include _subfiles/trees/_binary-tree_def.qmd >}}
+
+{{< slidebreak >}}
+
+{{< include _subfiles/trees/_single_rem.qmd >}}
+
+{{< slidebreak >}}
+
+{{< include _subfiles/trees/_binary-tree_exm.qmd >}}
+
+{{< slidebreak >}}
+
+{{< include _subfiles/trees/_binary-drawing_rem.qmd >}}
+
+{{< slidebreak >}}
+
+{{< include _subfiles/trees/_left-right_exm.qmd >}}
+
+{{< slidebreak >}}
+
+{{< include _subfiles/trees/_size-height_rem.qmd >}}
+
+{{< slidebreak >}}
+
+{{< include _subfiles/trees/_binary-size_thm.qmd >}}
+
+{{< slidebreak >}}
+
+{{< include _subfiles/trees/_binary-size_exm.qmd >}}
+
+# References {.unnumbered}
+
+::: {#refs}
+:::

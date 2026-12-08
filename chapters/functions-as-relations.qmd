@@ -1,0 +1,165 @@
+---
+title: "Functions as Relations"
+subtitle: "A function as a relation with one output for each input, and injective, surjective and bijective functions"
+format:
+  html: default
+  revealjs:
+    output-file: functions-as-relations-slides.html
+  pdf:
+    output-file: functions-as-relations-handout.pdf
+  docx:
+    output-file: functions-as-relations.docx
+---
+
+{{< include ../latex-macros/macros.qmd >}}
+
+{{< include _subfiles/_racket-setup.qmd >}}
+
+::: {.callout-note appearance='simple' collapse=true}
+## Source
+
+These come from Kameron Decker Harris's Fall 2026 lecture notes on relations:
+
+- a function from $A$ to $B$ as a relation that relates each element of $A$ to exactly one element of $B$;
+- the domain, codomain and range of a function;
+- injective, surjective and bijective functions.
+
+The exercises, the other examples, the Racket functions and the proofs are new.
+:::
+
+# Functions as relations {#sec-functions-relations}
+
+{{< include _subfiles/relations/_beats-one_exr.qmd >}}
+
+{{< slidebreak >}}
+
+{{< include _subfiles/relations/_beats-one_sol.qmd >}}
+
+{{< slidebreak >}}
+
+{{< include ../mcs/_subfiles/functions/_domain_def.qmd >}}
+
+{{< slidebreak >}}
+
+{{< include ../mcs/_subfiles/functions/_codomain_def.qmd >}}
+
+{{< slidebreak >}}
+
+{{< include ../mcs/_subfiles/functions/_graph_def.qmd >}}
+
+{{< slidebreak >}}
+
+{{< include _subfiles/relations/_graph-length_exm.qmd >}}
+
+{{< slidebreak >}}
+
+{{< include _subfiles/relations/_graph-words_rem.qmd >}}
+
+{{< slidebreak >}}
+
+{{< include ../mcs/_subfiles/functions/_graph_exm.qmd >}}
+
+{{< slidebreak >}}
+
+{{< include ../mcs/_subfiles/functions/_graph-three-points_fig.qmd >}}
+
+{{< slidebreak >}}
+
+{{< include ../mcs/_subfiles/functions/_doubling-die_fig.qmd >}}
+
+{{< slidebreak >}}
+
+{{< include ../mcs/_subfiles/functions/_graph-real-function_rem.qmd >}}
+
+{{< slidebreak >}}
+
+{{< include ../mcs/_subfiles/functions/_graph-real-function_fig.qmd >}}
+
+{{< slidebreak >}}
+
+{{< include _subfiles/relations/_function-relation_thm.qmd >}}
+
+{{< slidebreak >}}
+
+{{< include ../mcs/_subfiles/functions/_function-as-set-of-pairs_rem.qmd >}}
+
+{{< slidebreak >}}
+
+{{< include _subfiles/relations/_function-or-not_exm.qmd >}}
+
+{{< slidebreak >}}
+
+{{< include _subfiles/relations/_racket-function_exm.qmd >}}
+
+{{< slidebreak >}}
+
+{{< include ../mcs/_subfiles/functions/_image_def.qmd >}}
+
+{{< slidebreak >}}
+
+{{< include _subfiles/relations/_domain-image_exm.qmd >}}
+
+{{< slidebreak >}}
+
+{{< include ../mcs/_subfiles/functions/_domain-codomain-image_exm.qmd >}}
+
+{{< slidebreak >}}
+
+{{< include ../mcs/_subfiles/functions/_preimage_def.qmd >}}
+
+{{< slidebreak >}}
+
+{{< include ../mcs/_subfiles/functions/_preimage_exm.qmd >}}
+
+{{< slidebreak >}}
+
+{{< include ../mcs/_subfiles/functions/_preimage_fig.qmd >}}
+
+{{< slidebreak >}}
+
+{{< include ../mcs/_subfiles/functions/_range_def.qmd >}}
+
+{{< slidebreak >}}
+
+{{< include ../mcs/_subfiles/functions/_range_exm.qmd >}}
+
+{{< slidebreak >}}
+
+{{< include ../mcs/_subfiles/functions/_image-range_rem.qmd >}}
+
+{{< slidebreak >}}
+
+{{< include _subfiles/relations/_dup-odd_exr.qmd >}}
+
+{{< slidebreak >}}
+
+{{< include _subfiles/relations/_dup-odd_sol.qmd >}}
+
+{{< slidebreak >}}
+
+{{< include _subfiles/relations/_injective_def.qmd >}}
+
+{{< slidebreak >}}
+
+{{< include _subfiles/relations/_injective_exm.qmd >}}
+
+{{< slidebreak >}}
+
+{{< include _subfiles/relations/_surjective_def.qmd >}}
+
+{{< slidebreak >}}
+
+{{< include _subfiles/relations/_surjective_exm.qmd >}}
+
+{{< slidebreak >}}
+
+{{< include _subfiles/relations/_bijective_def.qmd >}}
+
+{{< slidebreak >}}
+
+{{< include _subfiles/relations/_bijective_exm.qmd >}}
+
+# References {.unnumbered}
+
+::: {#refs}
+:::

@@ -1,0 +1,97 @@
+---
+title: "Expression Trees"
+subtitle: "Expression trees, and the infix, prefix and postfix forms of an expression"
+format:
+  html: default
+  revealjs:
+    output-file: expression-trees-slides.html
+  pdf:
+    output-file: expression-trees-handout.pdf
+  docx:
+    output-file: expression-trees.docx
+---
+
+{{< include ../latex-macros/macros.qmd >}}
+
+{{< include _subfiles/_racket-setup.qmd >}}
+
+::: {.callout-note appearance='simple' collapse=true}
+## Source
+
+Expression trees, and the infix, prefix (Polish) and postfix (reverse Polish) forms of an expression,
+with parentheses needed only in the infix form, come from Kameron Decker Harris's Fall 2026 lecture notes on trees.
+The examples, the exercises and the Racket functions are new.
+:::
+
+# Expression trees {#sec-expression-trees}
+
+{{< include _subfiles/trees/_last-operation_exr.qmd >}}
+
+{{< slidebreak >}}
+
+{{< include _subfiles/trees/_last-operation_sol.qmd >}}
+
+{{< slidebreak >}}
+
+{{< include ../mcs/_subfiles/expressions-algorithms/_parse-tree_def.qmd >}}
+
+{{< slidebreak >}}
+
+{{< include ../mcs/_subfiles/expressions-algorithms/_parse-tree_exm.qmd >}}
+
+{{< slidebreak >}}
+
+{{< include ../mcs/_subfiles/expressions-algorithms/_parse-trees_fig.qmd >}}
+
+{{< slidebreak >}}
+
+{{< include ../mcs/_subfiles/expressions-algorithms/_expression-parse-tree_rem.qmd >}}
+
+{{< slidebreak >}}
+
+{{< include _subfiles/trees/_expression-tree_exm.qmd >}}
+
+{{< slidebreak >}}
+
+{{< include _subfiles/trees/_expression-tree-name_rem.qmd >}}
+
+{{< slidebreak >}}
+
+{{< include _subfiles/trees/_prefix-form_def.qmd >}}
+
+{{< slidebreak >}}
+
+{{< include _subfiles/trees/_prefix-form_exm.qmd >}}
+
+{{< slidebreak >}}
+
+{{< include _subfiles/trees/_postfix-form_def.qmd >}}
+
+{{< slidebreak >}}
+
+{{< include _subfiles/trees/_postfix-form_exm.qmd >}}
+
+{{< slidebreak >}}
+
+{{< include _subfiles/trees/_infix-parentheses_rem.qmd >}}
+
+{{< slidebreak >}}
+
+{{< include _subfiles/trees/_stack_def.qmd >}}
+
+{{< slidebreak >}}
+
+{{< include _subfiles/trees/_postfix-stack_exm.qmd >}}
+
+{{< slidebreak >}}
+
+{{< include _subfiles/trees/_racket-evaluate_exm.qmd >}}
+
+{{< slidebreak >}}
+
+{{< include _subfiles/trees/_racket-postfix_exm.qmd >}}
+
+# References {.unnumbered}
+
+::: {#refs}
+:::

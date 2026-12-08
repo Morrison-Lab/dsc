@@ -1,0 +1,116 @@
+---
+title: "Tree Traversals"
+subtitle: "Preorder, inorder, postorder and level order, and binary trees in Racket"
+format:
+  html: default
+  revealjs:
+    output-file: tree-traversals-slides.html
+  pdf:
+    output-file: tree-traversals-handout.pdf
+  docx:
+    output-file: tree-traversals.docx
+---
+
+{{< include ../latex-macros/macros.qmd >}}
+
+{{< include _subfiles/_racket-setup.qmd >}}
+
+::: {.callout-note appearance='simple' collapse=true}
+## Source
+
+Preorder, inorder and postorder traversal come from Kameron Decker Harris's Fall 2026 lecture notes on trees.
+The notes define the traversals for ordered rooted trees, by pseudocode;
+here they are defined recursively for binary trees, as lists,
+and a remark extends preorder and postorder to ordered rooted trees.
+Level order, as breadth-first search from the root, follows the course calendar's "tree traversal".
+The proofs, the examples, the exercises and the Racket functions are new.
+:::
+
+# Preorder, inorder and postorder {#sec-traversals}
+
+{{< include _subfiles/trees/_root-first_exr.qmd >}}
+
+{{< slidebreak >}}
+
+{{< include _subfiles/trees/_root-first_sol.qmd >}}
+
+{{< slidebreak >}}
+
+{{< include _subfiles/trees/_preorder_def.qmd >}}
+
+{{< slidebreak >}}
+
+{{< include _subfiles/trees/_preorder_exm.qmd >}}
+
+{{< slidebreak >}}
+
+{{< include _subfiles/trees/_inorder_def.qmd >}}
+
+{{< slidebreak >}}
+
+{{< include _subfiles/trees/_inorder_exm.qmd >}}
+
+{{< slidebreak >}}
+
+{{< include _subfiles/trees/_postorder_def.qmd >}}
+
+{{< slidebreak >}}
+
+{{< include _subfiles/trees/_postorder_exm.qmd >}}
+
+{{< slidebreak >}}
+
+{{< include _subfiles/trees/_traversal-length_thm.qmd >}}
+
+{{< slidebreak >}}
+
+{{< include _subfiles/trees/_ordered-traversals_rem.qmd >}}
+
+# Level order {#sec-level-order}
+
+{{< include _subfiles/trees/_level-by-level_exr.qmd >}}
+
+{{< slidebreak >}}
+
+{{< include _subfiles/trees/_level-by-level_sol.qmd >}}
+
+{{< slidebreak >}}
+
+{{< include _subfiles/trees/_level-order_def.qmd >}}
+
+{{< slidebreak >}}
+
+{{< include _subfiles/trees/_level-order_exm.qmd >}}
+
+{{< slidebreak >}}
+
+{{< include _subfiles/trees/_bfs-order_lem.qmd >}}
+
+{{< slidebreak >}}
+
+{{< include _subfiles/trees/_level-order_thm.qmd >}}
+
+# Binary trees in Racket {#sec-racket-trees}
+
+{{< include _subfiles/trees/_racket-tree_exr.qmd >}}
+
+{{< slidebreak >}}
+
+{{< include _subfiles/trees/_racket-tree_sol.qmd >}}
+
+{{< slidebreak >}}
+
+{{< include _subfiles/trees/_racket-traversals_exm.qmd >}}
+
+{{< slidebreak >}}
+
+{{< include _subfiles/trees/_racket-height_exm.qmd >}}
+
+{{< slidebreak >}}
+
+{{< include _subfiles/trees/_racket-level-order_exm.qmd >}}
+
+# References {.unnumbered}
+
+::: {#refs}
+:::

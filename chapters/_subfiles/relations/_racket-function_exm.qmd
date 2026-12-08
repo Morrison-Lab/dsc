@@ -18,6 +18,16 @@ and `function?` uses `for/and` (@exm-racket-properties) to check the condition o
     (= (count-outputs R a) 1)))
 ```
 
+Store the relation $B$ of @exm-beats as in @exr-racket-member:
+
+```{racket}
+#| code-fold: false
+(define beats
+  (list (list 'rock 'scissors)
+        (list 'scissors 'paper)
+        (list 'paper 'rock)))
+```
+
 `(count-outputs beats a)` is 1 for each of the three elements,
 so `function?` returns `#t`, as @exm-function-or-not found:
 

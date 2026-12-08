@@ -29,8 +29,12 @@ Authoritative style guides:
   excluded from the render (`!mcs/`)
 - `mds/` --- git submodule of [`Morrison-Lab/mds`](https://github.com/Morrison-Lab/mds), for the definitions that mcs's included subfiles cite but mcs does not hold;
   excluded from the render (`!mds/`), with `mds/references.bib` in the bibliography
-- `chapters/<topic>.qmd` --- one chapter per topic, a spine of headings, slide breaks and includes;
-  its units live in `chapters/_subfiles/<topic>/`, one div per file named `_<stem>_<type>.qmd`
+- `chapters/<page>.qmd` --- one page per topic, a spine of headings, slide breaks and includes.
+  The pages form four modules (Relations, Graphs, State Machines and Finite Automata, Trees), one sidebar section and navbar menu each;
+  each module's first page keeps the address of the chapter it was split from (`relations`, `graphs`, `automata`, `trees`),
+  and `anchor-landing.html` sends an old link to an id that moved to a later page on to that page.
+  A module's units live in `chapters/_subfiles/<module>/`, one div per file named `_<stem>_<type>.qmd`.
+  A page's racket chunks replay only that page's earlier chunks, so each page defines what its Racket code uses
 - `cross-page-refs.lua` --- turns `@def-foo` or `[text](#def-foo)` for an id on another page into a link to that page;
   an id no page here defines goes to the published page of the first submodule site under `cross-page-refs: fallbacks:` in `_quarto.yml` that defines it.
   The same file serves mcs, fp and dsc; change it in all three

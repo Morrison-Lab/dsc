@@ -1,0 +1,108 @@
+---
+title: "Deterministic Finite Automata"
+subtitle: "Deterministic finite automata, their languages, dead states and complements, and designing one"
+format:
+  html: default
+  revealjs:
+    output-file: dfa-slides.html
+  pdf:
+    output-file: dfa-handout.pdf
+  docx:
+    output-file: dfa.docx
+---
+
+{{< include ../latex-macros/macros.qmd >}}
+
+::: {.callout-note appearance='simple' collapse=true}
+## Source
+
+Accepting a string when the machine ends in an accepting state follows the course's handout on graph extensions.
+Languages, dead states and complements are added here.
+The notes do not cover nondeterministic automata or regular expressions, so these pages do not either.
+The examples, the exercises and the proofs are new.
+:::
+
+# Deterministic finite automata {#sec-dfa}
+
+{{< include _subfiles/automata/_pairs_exr.qmd >}}
+
+{{< slidebreak >}}
+
+{{< include _subfiles/automata/_pairs_sol.qmd >}}
+
+{{< slidebreak >}}
+
+{{< include _subfiles/automata/_dfa_def.qmd >}}
+
+{{< slidebreak >}}
+
+{{< include _subfiles/automata/_pairs-dfa_exm.qmd >}}
+
+{{< slidebreak >}}
+
+{{< include _subfiles/automata/_accept_def.qmd >}}
+
+{{< slidebreak >}}
+
+{{< include _subfiles/automata/_pairs-accept_exm.qmd >}}
+
+{{< slidebreak >}}
+
+{{< include _subfiles/automata/_door-dfa_exm.qmd >}}
+
+{{< slidebreak >}}
+
+{{< include _subfiles/automata/_formal-language_def.qmd >}}
+
+{{< slidebreak >}}
+
+{{< include _subfiles/automata/_formal-language_exm.qmd >}}
+
+{{< slidebreak >}}
+
+{{< include _subfiles/automata/_automaton-language_def.qmd >}}
+
+{{< slidebreak >}}
+
+{{< include _subfiles/automata/_door-language_exm.qmd >}}
+
+{{< slidebreak >}}
+
+{{< include _subfiles/automata/_pairs-language_thm.qmd >}}
+
+{{< slidebreak >}}
+
+{{< include _subfiles/automata/_dead-state_def.qmd >}}
+
+{{< slidebreak >}}
+
+{{< include _subfiles/automata/_dead-state_exm.qmd >}}
+
+{{< slidebreak >}}
+
+{{< include _subfiles/automata/_complement-dfa_thm.qmd >}}
+
+{{< slidebreak >}}
+
+{{< include _subfiles/automata/_pairs-complement_exm.qmd >}}
+
+# Designing a DFA {#sec-dfa-design}
+
+{{< include _subfiles/automata/_decimal-numeral_exr.qmd >}}
+
+{{< slidebreak >}}
+
+{{< include _subfiles/automata/_decimal-numeral_sol.qmd >}}
+
+{{< slidebreak >}}
+
+{{< include _subfiles/automata/_design-states_rem.qmd >}}
+
+{{< slidebreak >}}
+
+{{< include _subfiles/automata/_zeros-mod-3_exm.qmd >}}
+
+# References {.unnumbered}
+
+::: {#refs}
+:::

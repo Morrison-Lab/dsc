@@ -1,0 +1,91 @@
+---
+title: "Euler Circuits and Hamiltonian Cycles"
+subtitle: "Circuits that use each edge once, and cycles that visit each vertex once"
+format:
+  html: default
+  revealjs:
+    output-file: euler-hamiltonian-slides.html
+  pdf:
+    output-file: euler-hamiltonian-handout.pdf
+  docx:
+    output-file: euler-hamiltonian.docx
+---
+
+{{< include ../latex-macros/macros.qmd >}}
+
+::: {.callout-note appearance='simple' collapse=true}
+## Source
+
+Euler circuits and trails and Hamiltonian cycles follow the course calendar,
+with the definitions cited with them.
+The examples, the exercises and the proofs are new.
+:::
+
+# Euler circuits and trails {#sec-euler}
+
+{{< include _subfiles/graphs/_envelope_exr.qmd >}}
+
+{{< slidebreak >}}
+
+{{< include _subfiles/graphs/_envelope_sol.qmd >}}
+
+{{< slidebreak >}}
+
+{{< include _subfiles/graphs/_euler-circuit_def.qmd >}}
+
+{{< slidebreak >}}
+
+{{< include _subfiles/graphs/_euler-trail_def.qmd >}}
+
+{{< slidebreak >}}
+
+{{< include _subfiles/graphs/_euler-examples_exm.qmd >}}
+
+{{< slidebreak >}}
+
+{{< include _subfiles/graphs/_trail-ends_lem.qmd >}}
+
+{{< slidebreak >}}
+
+{{< include _subfiles/graphs/_stuck-trail_lem.qmd >}}
+
+{{< slidebreak >}}
+
+{{< include _subfiles/graphs/_euler-circuit_thm.qmd >}}
+
+{{< slidebreak >}}
+
+{{< include _subfiles/graphs/_konigsberg-euler_exm.qmd >}}
+
+{{< slidebreak >}}
+
+{{< include _subfiles/graphs/_euler-trail_thm.qmd >}}
+
+{{< slidebreak >}}
+
+{{< include _subfiles/graphs/_euler-trail_exm.qmd >}}
+
+# Hamiltonian cycles {#sec-hamiltonian}
+
+{{< include _subfiles/graphs/_office-tour_exr.qmd >}}
+
+{{< slidebreak >}}
+
+{{< include _subfiles/graphs/_office-tour_sol.qmd >}}
+
+{{< slidebreak >}}
+
+{{< include _subfiles/graphs/_hamiltonian-cycle_def.qmd >}}
+
+{{< slidebreak >}}
+
+{{< include _subfiles/graphs/_euler-hamilton_exm.qmd >}}
+
+{{< slidebreak >}}
+
+{{< include _subfiles/graphs/_hamiltonian-hard_rem.qmd >}}
+
+# References {.unnumbered}
+
+::: {#refs}
+:::
