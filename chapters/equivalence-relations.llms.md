@@ -6,7 +6,7 @@ Equivalence relations, equivalence classes, and the partitions they make
 
 Published
 
-Last modified: 2026-12-08 17:30:47 (PST)
+Last modified: 2026-12-08 23:59:55 (PST)
 
 > **NOTE:**
 >
@@ -24,7 +24,7 @@ Last modified: 2026-12-08 17:30:47 (PST)
 
 > **NOTE:**
 >
-> **Definition 1 (Equivalence relation)** Let $\sim$ be a [relation](../chapters/relations.llms.md#def-relation) on a [set](https://morrison-lab.github.io/mcs/chapters/sets.html#def-set) $S$. The relation $\sim$ is an **equivalence relation** ([Wikipedia contributors 2026b](#ref-wikipedia_equivalence_relation)) if it is [reflexive](../chapters/relation-properties.llms.md#def-reflexive), [symmetric](../chapters/relation-properties.llms.md#def-symmetric-relation), and [transitive](../chapters/relation-properties.llms.md#def-transitive).
+> **Definition 1 (Equivalence relation)** Let $\sim$ be a [relation](https://morrison-lab.github.io/mcs/chapters/functions.html#def-relation) on a [set](https://morrison-lab.github.io/mcs/chapters/sets.html#def-set) $S$. The relation $\sim$ is an **equivalence relation** ([Wikipedia contributors 2026b](#ref-wikipedia_equivalence_relation)) if it is [reflexive](../chapters/relation-properties.llms.md#def-reflexive), [symmetric](../chapters/relation-properties.llms.md#def-symmetric-relation), and [transitive](../chapters/relation-properties.llms.md#def-transitive).
 
 > **NOTE:**
 >
@@ -40,7 +40,7 @@ Last modified: 2026-12-08 17:30:47 (PST)
 
 > **NOTE:**
 >
-> **Theorem 1 (Having the same value is an equivalence relation)** Let $f : A \to B$ be a function ([Definition: Function, map, mapping, transformation](https://morrison-lab.github.io/mcs/chapters/functional-programming.html#def-function)), and on $A$ let $a \sim a'$ when $f(a) = f(a')$. Then $\sim$ is an equivalence relation ([Definition 1](#def-equivalence-relation)).
+> **Theorem 1 (Having the same value is an equivalence relation)** Let $f : A \to B$ be a function ([Definition: Function, map, mapping, transformation](https://morrison-lab.github.io/mcs/chapters/functions.html#def-function)), and on $A$ let $a \sim a'$ when $f(a) = f(a')$. Then $\sim$ is an equivalence relation ([Definition 1](#def-equivalence-relation)).
 
 > **NOTE:**
 >
@@ -75,7 +75,7 @@ Last modified: 2026-12-08 17:30:47 (PST)
 
 > **NOTE:**
 >
-> **Example 3 (Integers with an even difference)** On the [integers](https://morrison-lab.github.io/mcs/chapters/direct-proof.html#def-integers), define the [relation](../chapters/relations.llms.md#def-relation) $\sim$ by $a \sim b$ when $a - b$ is [even](https://morrison-lab.github.io/mcs/chapters/direct-proof.html#def-even-odd). For example, $7 \sim 3$, since $7 - 3 = 4 = 2 \cdot 2$, but $7 \not\sim 4$, since $7 - 4 = 3$ is [odd](https://morrison-lab.github.io/mcs/chapters/direct-proof.html#def-odd). The relation $\sim$ is an [equivalence relation](#def-equivalence-relation).
+> **Example 3 (Integers with an even difference)** On the [integers](https://morrison-lab.github.io/mcs/chapters/direct-proof.html#def-integers), define the [relation](https://morrison-lab.github.io/mcs/chapters/functions.html#def-relation) $\sim$ by $a \sim b$ when $a - b$ is [even](https://morrison-lab.github.io/mcs/chapters/direct-proof.html#def-even-odd). For example, $7 \sim 3$, since $7 - 3 = 4 = 2 \cdot 2$, but $7 \not\sim 4$, since $7 - 4 = 3$ is [odd](https://morrison-lab.github.io/mcs/chapters/direct-proof.html#def-odd). The relation $\sim$ is an [equivalence relation](#def-equivalence-relation).
 >
 > **[Reflexive](../chapters/relation-properties.llms.md#def-reflexive).** For every [integer](https://morrison-lab.github.io/mcs/chapters/direct-proof.html#def-integers) $a$, $a - a = 0 = 2 \cdot 0$, so $a \sim a$.
 >

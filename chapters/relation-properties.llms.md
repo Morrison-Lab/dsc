@@ -6,7 +6,7 @@ Reflexive, symmetric, antisymmetric and transitive relations, and checking them 
 
 Published
 
-Last modified: 2026-12-08 17:30:47 (PST)
+Last modified: 2026-12-08 23:59:55 (PST)
 
 > **NOTE:**
 >
@@ -32,7 +32,7 @@ Last modified: 2026-12-08 17:30:47 (PST)
 
 > **NOTE:**
 >
-> **Definition 1 (Reflexive relation)** Let $\sim$ be a [relation](../chapters/relations.llms.md#def-relation) on a [set](https://morrison-lab.github.io/mcs/chapters/sets.html#def-set) $S$. The relation $\sim$ is **reflexive** ([Wikipedia contributors 2026b](#ref-wikipedia_reflexive_relation)) if $a \sim a$ for every $a \in S$.
+> **Definition 1 (Reflexive relation)** Let $\sim$ be a [relation](https://morrison-lab.github.io/mcs/chapters/functions.html#def-relation) on a [set](https://morrison-lab.github.io/mcs/chapters/sets.html#def-set) $S$. The relation $\sim$ is **reflexive** ([Wikipedia contributors 2026b](#ref-wikipedia_reflexive_relation)) if $a \sim a$ for every $a \in S$.
 
 > **NOTE:**
 >
@@ -44,11 +44,11 @@ Last modified: 2026-12-08 17:30:47 (PST)
 
 > **NOTE:**
 >
-> **Example 3 (Reflexive and non-reflexive relations on the real numbers)** On $\mathbb{R}$, the [relation](../chapters/relations.llms.md#def-relation) $=$ is [reflexive](#def-reflexive), since $a = a$ for every [real number](https://morrison-lab.github.io/mcs/chapters/sets.html#def-real-numbers) $a$. The relation $\le$ is also reflexive, since $a \le a$ for every real number $a$. The relation $<$ is not reflexive, since $2 < 2$ is false.
+> **Example 3 (Reflexive and non-reflexive relations on the real numbers)** On $\mathbb{R}$, the [relation](https://morrison-lab.github.io/mcs/chapters/functions.html#def-relation) $=$ is [reflexive](#def-reflexive), since $a = a$ for every [real number](https://morrison-lab.github.io/mcs/chapters/sets.html#def-real-numbers) $a$. The relation $\le$ is also reflexive, since $a \le a$ for every real number $a$. The relation $<$ is not reflexive, since $2 < 2$ is false.
 
 > **NOTE:**
 >
-> **Definition 2 (Symmetric relation)** Let $\sim$ be a [relation](../chapters/relations.llms.md#def-relation) on a [set](https://morrison-lab.github.io/mcs/chapters/sets.html#def-set) $S$. The relation $\sim$ is **symmetric** ([Wikipedia contributors 2026c](#ref-wikipedia_symmetric_relation)) if, [for all](https://morrison-lab.github.io/mcs/chapters/predicates-quantifiers.html#def-universal-quantifier) $a, b \in S$, $a \sim b$ [implies](https://morrison-lab.github.io/mcs/chapters/propositional-logic.html#def-implies) $b \sim a$.
+> **Definition 2 (Symmetric relation)** Let $\sim$ be a [relation](https://morrison-lab.github.io/mcs/chapters/functions.html#def-relation) on a [set](https://morrison-lab.github.io/mcs/chapters/sets.html#def-set) $S$. The relation $\sim$ is **symmetric** ([Wikipedia contributors 2026c](#ref-wikipedia_symmetric_relation)) if, [for all](https://morrison-lab.github.io/mcs/chapters/predicates-quantifiers.html#def-universal-quantifier) $a, b \in S$, $a \sim b$ [implies](https://morrison-lab.github.io/mcs/chapters/propositional-logic.html#def-implies) $b \sim a$.
 
 > **NOTE:**
 >
@@ -60,7 +60,7 @@ Last modified: 2026-12-08 17:30:47 (PST)
 
 > **NOTE:**
 >
-> **Example 5 (Symmetric and non-symmetric relations on the real numbers)** On $\mathbb{R}$, the [relation](../chapters/relations.llms.md#def-relation) $=$ is [symmetric](#def-symmetric-relation): whenever $a = b$, also $b = a$. The relation $\le$ is not symmetric, since $2 \le 5$ is true but $5 \le 2$ is false.
+> **Example 5 (Symmetric and non-symmetric relations on the real numbers)** On $\mathbb{R}$, the [relation](https://morrison-lab.github.io/mcs/chapters/functions.html#def-relation) $=$ is [symmetric](#def-symmetric-relation): whenever $a = b$, also $b = a$. The relation $\le$ is not symmetric, since $2 \le 5$ is true but $5 \le 2$ is false.
 
 > **NOTE:**
 >
@@ -77,7 +77,7 @@ Last modified: 2026-12-08 17:30:47 (PST)
 
 > **NOTE:**
 >
-> **Definition 4 (Transitive relation)** Let $\sim$ be a [relation](../chapters/relations.llms.md#def-relation) on a set $S$. The relation $\sim$ is **transitive** ([Wikipedia contributors 2026d](#ref-wikipedia_transitive_relation)) if, for all $a, b, c \in S$, $a \sim b$ and $b \sim c$ together imply $a \sim c$.
+> **Definition 4 (Transitive relation)** Let $\sim$ be a [relation](https://morrison-lab.github.io/mcs/chapters/functions.html#def-relation) on a set $S$. The relation $\sim$ is **transitive** ([Wikipedia contributors 2026d](#ref-wikipedia_transitive_relation)) if, for all $a, b, c \in S$, $a \sim b$ and $b \sim c$ together imply $a \sim c$.
 
 > **NOTE:**
 >

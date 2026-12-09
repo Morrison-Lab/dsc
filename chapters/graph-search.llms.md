@@ -6,7 +6,7 @@ Graphs in Racket, breadth-first search and depth-first search
 
 Published
 
-Last modified: 2026-12-08 17:30:47 (PST)
+Last modified: 2026-12-08 23:59:55 (PST)
 
 > **NOTE:**
 >
@@ -107,7 +107,7 @@ Last modified: 2026-12-08 17:30:47 (PST)
 
 > **NOTE:**
 >
-> **Definition 3 (Breadth-first search)** Let $G$ be a graph ([Definition: Graph](../chapters/graphs.llms.md#def-graph-vertices-edges)) or a directed graph ([Definition: Directed graph (digraph)](../chapters/graphs.llms.md#def-directed-graph)) with no parallel edges ([Definition: Parallel edges](../chapters/graphs.llms.md#def-parallel-edges)), given by an adjacency list ([Definition: Adjacency list](../chapters/special-graphs.llms.md#def-adjacency-list)), and let $s$ be a vertex of $G$. **Breadth-first search** ([Wikipedia contributors 2026a](#ref-wikipedia_breadth_first_search)) from $s$ is the algorithm ([Definition: Algorithm](https://morrison-lab.github.io/mcs/chapters/functional-programming.html#def-algorithm)) `bfs`, written in the pseudocode of [Remark: How to read the pseudocode in this chapter](https://morrison-lab.github.io/mcs/chapters/loop-invariants.html#rem-pseudocode):
+> **Definition 3 (Breadth-first search)** Let $G$ be a graph ([Definition: Graph](../chapters/graphs.llms.md#def-graph-vertices-edges)) or a directed graph ([Definition: Directed graph (digraph)](../chapters/graphs.llms.md#def-directed-graph)) with no parallel edges ([Definition: Parallel edges](../chapters/graphs.llms.md#def-parallel-edges)), given by an adjacency list ([Definition: Adjacency list](../chapters/special-graphs.llms.md#def-adjacency-list)), and let $s$ be a vertex of $G$. **Breadth-first search** ([Wikipedia contributors 2026a](#ref-wikipedia_breadth_first_search)) from $s$ is the algorithm ([Definition: Algorithm](https://morrison-lab.github.io/mcs/chapters/functions.html#def-algorithm)) `bfs`, written in the pseudocode of [Remark: How to read the pseudocode in this chapter](https://morrison-lab.github.io/mcs/chapters/loop-invariants.html#rem-pseudocode):
 >
 > ``` text
 > procedure bfs(G, s)

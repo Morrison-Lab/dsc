@@ -273,7 +273,7 @@
 <div class="quarto-title-authors">
 </div>
 
-  <p class="date">Last modified: 2026-12-08 17:30:47 (PST)</p>
+  <p class="date">Last modified: 2026-12-08 23:59:55 (PST)</p>
 </section>
 <section class="slide level2">
 
@@ -347,27 +347,15 @@ H = {\mathopen{}\left\{(\text{cat}, \text{c}), (\text{cat}, \text{t}), (\text{do
 </section>
 <section class="slide level2">
 
-<div id="def-relation" class="theorem definition">
-<p><span class="theorem-title"><strong>Definition 2 (Relation)</strong></span> A <strong>relation</strong> <span class="math inline">\(\sim\)</span> on a set <span class="math inline">\(S\)</span> <span class="citation" data-cites="wikipedia_binary_relation">(<a href="#/references" role="doc-biblioref" onclick="">Wikipedia contributors 2026a</a>)</span> is a rule that, for each <a href="https://morrison-lab.github.io/mcs/chapters/sets.html#def-ordered-pair">ordered pair</a> of elements <span class="math inline">\(a, b \in S\)</span>, says whether <span class="math inline">\(a \sim b\)</span> holds (“<span class="math inline">\(a\)</span> is related to <span class="math inline">\(b\)</span>”).</p>
-</div>
-</section>
-<section class="slide level2">
-
-<div id="exm-relation" class="theorem example">
-<p><span class="theorem-title"><strong>Example 2 (Relations on the real numbers)</strong></span> <span class="math inline">\(=\)</span>, <span class="math inline">\(&lt;\)</span> and <span class="math inline">\(\le\)</span> are relations on <span class="math inline">\(\mathbb{R}\)</span>. For <span class="math inline">\(&lt;\)</span>, the pair <span class="math inline">\((2, 5)\)</span> is related, since <span class="math inline">\(2 &lt; 5\)</span>, but the pair <span class="math inline">\((5, 2)\)</span> is not, since <span class="math inline">\(5 &lt; 2\)</span> is false: the order of the pair matters.</p>
-</div>
-</section>
-<section class="slide level2">
-
 <div id="rem-relation-on-set" class="proof remark">
-<p><span class="proof-title"><em>Remark 1</em> (A relation on a set is a set of pairs). </span>A relation <span class="math inline">\(\sim\)</span> on a set <span class="math inline">\(S\)</span> (<a href="#/def-relation" class="quarto-xref">Definition&nbsp;2</a>) decides, for each ordered pair <span class="math inline">\((a, b)\)</span> of elements of <span class="math inline">\(S\)</span>, whether <span class="math inline">\(a \sim b\)</span>. The pairs for which it holds form the set <span class="math inline">\({\mathopen{}\left\{(a, b) \in S \times S : a \sim b\right\}\mathclose{}}\)</span>, which is a relation from <span class="math inline">\(S\)</span> to <span class="math inline">\(S\)</span> (<a href="#/def-binary-relation" class="quarto-xref">Definition&nbsp;1</a>). In the other direction, a subset <span class="math inline">\(R \subseteq S \times S\)</span> decides, for each pair, whether <span class="math inline">\(a \mathrel{R} b\)</span>. So a relation on <span class="math inline">\(S\)</span> is the same as a relation from <span class="math inline">\(S\)</span> to <span class="math inline">\(S\)</span>, and from here on we treat it as a subset of <span class="math inline">\(S \times S\)</span>, named with a letter such as <span class="math inline">\(R\)</span> or with a symbol such as <span class="math inline">\(\sim\)</span>.</p>
-<p>For example, the relation <span class="math inline">\(&lt;\)</span> on <span class="math inline">\(\mathbb{R}\)</span> of <a href="#/exm-relation" class="quarto-xref">Example&nbsp;2</a> is the set of points <span class="math inline">\((x, y)\)</span> of the plane with <span class="math inline">\(x &lt; y\)</span>, which are the points above the line <span class="math inline">\(y = x\)</span>.</p>
+<p><span class="proof-title"><em>Remark 1</em> (A relation on a set is a set of pairs). </span>A relation <span class="math inline">\(\sim\)</span> on a set <span class="math inline">\(S\)</span> (<a href="https://morrison-lab.github.io/mcs/chapters/functions.html#def-relation">Definition: Relation</a>) decides, for each ordered pair <span class="math inline">\((a, b)\)</span> of elements of <span class="math inline">\(S\)</span>, whether <span class="math inline">\(a \sim b\)</span>. The pairs for which it holds form the set <span class="math inline">\({\mathopen{}\left\{(a, b) \in S \times S : a \sim b\right\}\mathclose{}}\)</span>, which is a relation from <span class="math inline">\(S\)</span> to <span class="math inline">\(S\)</span> (<a href="#/def-binary-relation" class="quarto-xref">Definition&nbsp;1</a>). In the other direction, a subset <span class="math inline">\(R \subseteq S \times S\)</span> decides, for each pair, whether <span class="math inline">\(a \mathrel{R} b\)</span>. So a relation on <span class="math inline">\(S\)</span> is the same as a relation from <span class="math inline">\(S\)</span> to <span class="math inline">\(S\)</span>, and from here on we treat it as a subset of <span class="math inline">\(S \times S\)</span>, named with a letter such as <span class="math inline">\(R\)</span> or with a symbol such as <span class="math inline">\(\sim\)</span>.</p>
+<p>For example, the relation <span class="math inline">\(&lt;\)</span> on <span class="math inline">\(\mathbb{R}\)</span> of <a href="https://morrison-lab.github.io/mcs/chapters/functions.html#exm-relation">Example: Relations on the real numbers</a> is the set of points <span class="math inline">\((x, y)\)</span> of the plane with <span class="math inline">\(x &lt; y\)</span>, which are the points above the line <span class="math inline">\(y = x\)</span>.</p>
 </div>
 </section>
 <section class="slide level2">
 
 <div id="exm-parent" class="theorem example">
-<p><span class="theorem-title"><strong>Example 3 (Parents in a family)</strong></span> Let <span class="math inline">\(F = {\mathopen{}\left\{\text{Ada}, \text{Ben}, \text{Cora}, \text{Dev}, \text{Eva}\right\}\mathclose{}}\)</span> be five people in a family, where Ada is the parent of Ben and of Cora, Ben is the parent of Dev, and Cora is the parent of Eva. The relation “is a parent of” on <span class="math inline">\(F\)</span> (<a href="#/rem-relation-on-set" class="quarto-xref">Remark&nbsp;1</a>) is the set of four pairs</p>
+<p><span class="theorem-title"><strong>Example 2 (Parents in a family)</strong></span> Let <span class="math inline">\(F = {\mathopen{}\left\{\text{Ada}, \text{Ben}, \text{Cora}, \text{Dev}, \text{Eva}\right\}\mathclose{}}\)</span> be five people in a family, where Ada is the parent of Ben and of Cora, Ben is the parent of Dev, and Cora is the parent of Eva. The relation “is a parent of” on <span class="math inline">\(F\)</span> (<a href="#/rem-relation-on-set" class="quarto-xref">Remark&nbsp;1</a>) is the set of four pairs</p>
 <p><span class="math display">\[
 P = {\mathopen{}\left\{(\text{Ada}, \text{Ben}), (\text{Ada}, \text{Cora}), (\text{Ben}, \text{Dev}), (\text{Cora}, \text{Eva})\right\}\mathclose{}}.
 \]</span></p>
@@ -398,7 +386,7 @@ B = {\mathopen{}\left\{(\text{rock}, \text{scissors}), (\text{scissors}, \text{p
 <section class="slide level2">
 
 <div id="exm-beats" class="theorem example">
-<p><span class="theorem-title"><strong>Example 4 (The relation “beats”)</strong></span> By <a href="#/sol-beats" class="quarto-xref">Solution&nbsp;2</a>, the relation “beats” on <span class="math inline">\(G = {\mathopen{}\left\{\text{rock}, \text{paper}, \text{scissors}\right\}\mathclose{}}\)</span> (<a href="#/rem-relation-on-set" class="quarto-xref">Remark&nbsp;1</a>) is</p>
+<p><span class="theorem-title"><strong>Example 3 (The relation “beats”)</strong></span> By <a href="#/sol-beats" class="quarto-xref">Solution&nbsp;2</a>, the relation “beats” on <span class="math inline">\(G = {\mathopen{}\left\{\text{rock}, \text{paper}, \text{scissors}\right\}\mathclose{}}\)</span> (<a href="#/rem-relation-on-set" class="quarto-xref">Remark&nbsp;1</a>) is</p>
 <p><span class="math display">\[
 B = {\mathopen{}\left\{(\text{rock}, \text{scissors}), (\text{scissors}, \text{paper}), (\text{paper}, \text{rock})\right\}\mathclose{}}.
 \]</span></p>
@@ -408,13 +396,13 @@ B = {\mathopen{}\left\{(\text{rock}, \text{scissors}), (\text{scissors}, \text{p
 <section class="slide level2">
 
 <div id="def-arrow-diagram" class="theorem definition">
-<p><span class="theorem-title"><strong>Definition 3 (Arrow diagram)</strong></span> Let <span class="math inline">\(R\)</span> be a relation from a set <span class="math inline">\(A\)</span> to a set <span class="math inline">\(B\)</span> (<a href="#/def-binary-relation" class="quarto-xref">Definition&nbsp;1</a>). The <strong>arrow diagram</strong> of <span class="math inline">\(R\)</span> draws the elements of <span class="math inline">\(A\)</span> in one column and the elements of <span class="math inline">\(B\)</span> in another, with an arrow from <span class="math inline">\(a\)</span> to <span class="math inline">\(b\)</span> for each pair <span class="math inline">\((a, b) \in R\)</span>.</p>
+<p><span class="theorem-title"><strong>Definition 2 (Arrow diagram)</strong></span> Let <span class="math inline">\(R\)</span> be a relation from a set <span class="math inline">\(A\)</span> to a set <span class="math inline">\(B\)</span> (<a href="#/def-binary-relation" class="quarto-xref">Definition&nbsp;1</a>). The <strong>arrow diagram</strong> of <span class="math inline">\(R\)</span> draws the elements of <span class="math inline">\(A\)</span> in one column and the elements of <span class="math inline">\(B\)</span> in another, with an arrow from <span class="math inline">\(a\)</span> to <span class="math inline">\(b\)</span> for each pair <span class="math inline">\((a, b) \in R\)</span>.</p>
 </div>
 </section>
 <section class="slide level2">
 
 <div id="exm-arrow-diagram" class="theorem example">
-<p><span class="theorem-title"><strong>Example 5 (An arrow diagram of words and letters)</strong></span> <a href="#/fig-word-letters" class="quarto-xref">Figure&nbsp;1</a> is the arrow diagram (<a href="#/def-arrow-diagram" class="quarto-xref">Definition&nbsp;3</a>) of the relation <span class="math inline">\(H\)</span> of <a href="#/exm-word-letters" class="quarto-xref">Example&nbsp;1</a>. Each of the five pairs of <span class="math inline">\(H\)</span> is one arrow. Two arrows leave cat, and two arrive at o.</p>
+<p><span class="theorem-title"><strong>Example 4 (An arrow diagram of words and letters)</strong></span> <a href="#/fig-word-letters" class="quarto-xref">Figure&nbsp;1</a> is the arrow diagram (<a href="#/def-arrow-diagram" class="quarto-xref">Definition&nbsp;2</a>) of the relation <span class="math inline">\(H\)</span> of <a href="#/exm-word-letters" class="quarto-xref">Example&nbsp;1</a>. Each of the five pairs of <span class="math inline">\(H\)</span> is one arrow. Two arrows leave cat, and two arrive at o.</p>
 <div id="fig-word-letters" class="quarto-float quarto-figure quarto-figure-center" alt="An arrow diagram with the words cat, dog and owl in a column on the left and the letters c, d, o and t in a column on the right, and arrows from cat to c, cat to t, dog to d, dog to o, and owl to o.">
 <figure class="quarto-float quarto-float-fig">
 <figcaption class="quarto-float-caption-top quarto-float-caption quarto-float-fig" id="fig-word-letters-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
@@ -430,13 +418,13 @@ Figure&nbsp;1: The arrow diagram of the relation <span class="math inline">\(H\)
 <section class="slide level2">
 
 <div id="def-relation-digraph" class="theorem definition">
-<p><span class="theorem-title"><strong>Definition 4 (Directed graph of a relation)</strong></span> Let <span class="math inline">\(R\)</span> be a relation on a set <span class="math inline">\(A\)</span> (<a href="#/rem-relation-on-set" class="quarto-xref">Remark&nbsp;1</a>). The <strong>directed graph</strong> of <span class="math inline">\(R\)</span> <span class="citation" data-cites="wikipedia_directed_graph">(<a href="#/references" role="doc-biblioref" onclick="">Wikipedia contributors 2026b</a>)</span> draws each element of <span class="math inline">\(A\)</span> once, as a labeled point, with an arrow from <span class="math inline">\(a\)</span> to <span class="math inline">\(b\)</span> for each pair <span class="math inline">\((a, b) \in R\)</span>. A pair <span class="math inline">\((a, a)\)</span> is drawn as an arrow that leaves <span class="math inline">\(a\)</span> and comes back to <span class="math inline">\(a\)</span>.</p>
+<p><span class="theorem-title"><strong>Definition 3 (Directed graph of a relation)</strong></span> Let <span class="math inline">\(R\)</span> be a relation on a set <span class="math inline">\(A\)</span> (<a href="#/rem-relation-on-set" class="quarto-xref">Remark&nbsp;1</a>). The <strong>directed graph</strong> of <span class="math inline">\(R\)</span> <span class="citation" data-cites="wikipedia_directed_graph">(<a href="#/references" role="doc-biblioref" onclick="">Wikipedia contributors 2026b</a>)</span> draws each element of <span class="math inline">\(A\)</span> once, as a labeled point, with an arrow from <span class="math inline">\(a\)</span> to <span class="math inline">\(b\)</span> for each pair <span class="math inline">\((a, b) \in R\)</span>. A pair <span class="math inline">\((a, a)\)</span> is drawn as an arrow that leaves <span class="math inline">\(a\)</span> and comes back to <span class="math inline">\(a\)</span>.</p>
 </div>
 </section>
 <section class="slide level2">
 
 <div id="exm-relation-digraph" class="theorem example">
-<p><span class="theorem-title"><strong>Example 6 (The directed graph of “beats”)</strong></span> <a href="#/fig-beats" class="quarto-xref">Figure&nbsp;2</a> is the directed graph (<a href="#/def-relation-digraph" class="quarto-xref">Definition&nbsp;4</a>) of the relation <span class="math inline">\(B\)</span> of <a href="#/exm-beats" class="quarto-xref">Example&nbsp;4</a>. Each element of <span class="math inline">\(G\)</span> appears once, where an arrow diagram (<a href="#/def-arrow-diagram" class="quarto-xref">Definition&nbsp;3</a>) of <span class="math inline">\(B\)</span> would draw <span class="math inline">\(G\)</span> twice, once in each column. Starting from any element and following the arrows leads around the triangle, and back to the start after three arrows.</p>
+<p><span class="theorem-title"><strong>Example 5 (The directed graph of “beats”)</strong></span> <a href="#/fig-beats" class="quarto-xref">Figure&nbsp;2</a> is the directed graph (<a href="#/def-relation-digraph" class="quarto-xref">Definition&nbsp;3</a>) of the relation <span class="math inline">\(B\)</span> of <a href="#/exm-beats" class="quarto-xref">Example&nbsp;3</a>. Each element of <span class="math inline">\(G\)</span> appears once, where an arrow diagram (<a href="#/def-arrow-diagram" class="quarto-xref">Definition&nbsp;2</a>) of <span class="math inline">\(B\)</span> would draw <span class="math inline">\(G\)</span> twice, once in each column. Starting from any element and following the arrows leads around the triangle, and back to the start after three arrows.</p>
 <div id="fig-beats" class="quarto-float quarto-figure quarto-figure-center" alt="A directed graph with points rock, paper and scissors at the corners of a triangle, and arrows from rock to scissors, from scissors to paper, and from paper to rock.">
 <figure class="quarto-float quarto-float-fig">
 <figcaption class="quarto-float-caption-top quarto-float-caption quarto-float-fig" id="fig-beats-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
@@ -452,7 +440,7 @@ Figure&nbsp;2: The directed graph of the relation “beats” on <span class="ma
 <section class="slide level2">
 
 <div id="def-relation-matrix" class="theorem definition">
-<p><span class="theorem-title"><strong>Definition 5 (Matrix of a relation)</strong></span> Let <span class="math inline">\(R\)</span> be a relation from a finite set <span class="math inline">\(A\)</span> to a finite set <span class="math inline">\(B\)</span> (<a href="https://morrison-lab.github.io/mcs/chapters/sets.html#def-finite-set">Definition: Finite set</a>), and list their elements in a chosen order as <span class="math inline">\(A = {\mathopen{}\left\{a_1, \ldots, a_m\right\}\mathclose{}}\)</span> and <span class="math inline">\(B = {\mathopen{}\left\{b_1, \ldots, b_n\right\}\mathclose{}}\)</span>. The <strong>matrix</strong> of <span class="math inline">\(R\)</span> <span class="citation" data-cites="wikipedia_logical_matrix">(<a href="#/references" role="doc-biblioref" onclick="">Wikipedia contributors 2026c</a>)</span> is the <span class="math inline">\(m \times n\)</span> matrix (<a href="https://morrison-lab.github.io/mds/linear-algebra-matrices.html#def-matrix">Definition: Matrix</a>) <span class="math inline">\(M_R\)</span> whose entry in row <span class="math inline">\(i\)</span> and column <span class="math inline">\(j\)</span> is</p>
+<p><span class="theorem-title"><strong>Definition 4 (Matrix of a relation)</strong></span> Let <span class="math inline">\(R\)</span> be a relation from a finite set <span class="math inline">\(A\)</span> to a finite set <span class="math inline">\(B\)</span> (<a href="https://morrison-lab.github.io/mcs/chapters/sets.html#def-finite-set">Definition: Finite set</a>), and list their elements in a chosen order as <span class="math inline">\(A = {\mathopen{}\left\{a_1, \ldots, a_m\right\}\mathclose{}}\)</span> and <span class="math inline">\(B = {\mathopen{}\left\{b_1, \ldots, b_n\right\}\mathclose{}}\)</span>. The <strong>matrix</strong> of <span class="math inline">\(R\)</span> <span class="citation" data-cites="wikipedia_logical_matrix">(<a href="#/references" role="doc-biblioref" onclick="">Wikipedia contributors 2026c</a>)</span> is the <span class="math inline">\(m \times n\)</span> matrix (<a href="https://morrison-lab.github.io/mds/linear-algebra-matrices.html#def-matrix">Definition: Matrix</a>) <span class="math inline">\(M_R\)</span> whose entry in row <span class="math inline">\(i\)</span> and column <span class="math inline">\(j\)</span> is</p>
 <p><span class="math display">\[
 m_{ij} \stackrel{\text{def}}{=}
 \begin{cases}
@@ -467,7 +455,7 @@ m_{ij} \stackrel{\text{def}}{=}
 <section class="slide level2">
 
 <div id="exm-relation-matrix" class="theorem example">
-<p><span class="theorem-title"><strong>Example 7 (Matrices of two relations)</strong></span> List the words of <span class="math inline">\(W\)</span> in the order cat, dog, owl, and the letters of <span class="math inline">\(L\)</span> in the order c, d, o, t. The relation <span class="math inline">\(H\)</span> of <a href="#/exm-word-letters" class="quarto-xref">Example&nbsp;1</a> has the matrix (<a href="#/def-relation-matrix" class="quarto-xref">Definition&nbsp;5</a>)</p>
+<p><span class="theorem-title"><strong>Example 6 (Matrices of two relations)</strong></span> List the words of <span class="math inline">\(W\)</span> in the order cat, dog, owl, and the letters of <span class="math inline">\(L\)</span> in the order c, d, o, t. The relation <span class="math inline">\(H\)</span> of <a href="#/exm-word-letters" class="quarto-xref">Example&nbsp;1</a> has the matrix (<a href="#/def-relation-matrix" class="quarto-xref">Definition&nbsp;4</a>)</p>
 <p><span class="math display">\[
 M_H =
 \begin{bmatrix}
@@ -479,7 +467,7 @@ M_H =
 \end{bmatrix}.
 \]</span></p>
 <p>Row 1, for cat, has a 1 in the columns for c and t, the two arrows that leave cat in <a href="#/fig-word-letters" class="quarto-xref">Figure&nbsp;1</a>.</p>
-<p>List <span class="math inline">\(G\)</span> in the order rock, paper, scissors. The relation <span class="math inline">\(B\)</span> of <a href="#/exm-beats" class="quarto-xref">Example&nbsp;4</a> has the matrix</p>
+<p>List <span class="math inline">\(G\)</span> in the order rock, paper, scissors. The relation <span class="math inline">\(B\)</span> of <a href="#/exm-beats" class="quarto-xref">Example&nbsp;3</a> has the matrix</p>
 <p><span class="math display">\[
 M_B =
 \begin{bmatrix}
