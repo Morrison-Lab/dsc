@@ -6,7 +6,7 @@ Graphs in Racket, breadth-first search and depth-first search
 
 Published
 
-Last modified: 2026-12-08 23:59:55 (PST)
+Last modified: 2026-12-09 13:37:56 (PST)
 
 > **NOTE:**
 >
