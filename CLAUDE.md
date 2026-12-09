@@ -37,7 +37,7 @@ Authoritative style guides:
   A page's racket chunks replay only that page's earlier chunks, so each page defines what its Racket code uses
 - `cross-page-refs.lua` --- turns `@def-foo` or `[text](#def-foo)` for an id on another page into a link to that page;
   an id no page here defines goes to the published page of the first submodule site under `cross-page-refs: fallbacks:` in `_quarto.yml` that defines it.
-  The same file serves mcs, fp and dsc; change it in all three
+  The same file serves mcs, ifp and dsc; change it in all three
 - `tools/racket-engine.R`, `tools/racket-pieces.R`, `tools/racket-eval.rkt`, `chapters/_subfiles/_racket-setup.qmd` --- the knitr engine that runs `{racket}` chunks, copied from mcs (mcs#131);
   a chapter with racket chunks includes `_racket-setup.qmd` once, after the macros include.
   mcs is the source: change these there and copy them back
