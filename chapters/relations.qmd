@@ -44,10 +44,6 @@ The exercises and the examples are new.
 
 {{< slidebreak >}}
 
-{{< include ../mcs/_subfiles/functions/_relation_def.qmd >}}
-
-{{< slidebreak >}}
-
 {{< include _subfiles/relations/_relation-on-set_rem.qmd >}}
 
 {{< slidebreak >}}

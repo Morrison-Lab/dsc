@@ -33,22 +33,6 @@ The examples, the exercises and the Racket functions are new.
 
 {{< slidebreak >}}
 
-{{< include ../mcs/_subfiles/expressions-algorithms/_parse-tree_def.qmd >}}
-
-{{< slidebreak >}}
-
-{{< include ../mcs/_subfiles/expressions-algorithms/_parse-tree_exm.qmd >}}
-
-{{< slidebreak >}}
-
-{{< include ../mcs/_subfiles/expressions-algorithms/_parse-trees_fig.qmd >}}
-
-{{< slidebreak >}}
-
-{{< include ../mcs/_subfiles/expressions-algorithms/_expression-parse-tree_rem.qmd >}}
-
-{{< slidebreak >}}
-
 {{< include _subfiles/trees/_expression-tree_exm.qmd >}}
 
 {{< slidebreak >}}
