@@ -6,7 +6,7 @@ State-transition tables, and running automata in Racket
 
 Published
 
-Last modified: 2026-12-08 13:12:56 (PST)
+Last modified: 2026-12-08 16:07:18 (PST)
 
 > **NOTE:**
 >
@@ -209,6 +209,7 @@ Last modified: 2026-12-08 13:12:56 (PST)
 > - Margaret Fleck’s [*Building Blocks for Theoretical Computer Science*](https://mfleck.cs.illinois.edu/building-blocks/index-sp2020.html) covers state diagrams in Chapter 19.
 > - Jeff Erickson’s [*Models of Computation* notes](https://jeffe.cs.illinois.edu/teaching/algorithms/), for the University of Illinois course CS 374, cover strings, regular languages, and deterministic and nondeterministic finite automata in more depth.
 > - Alan Doerr and Kenneth Levasseur’s [*Applied Discrete Structures*](https://discretemath.org/) treats automata as algebraic structures in Chapter 14.
+> - Michael Sipser’s [*Introduction to the Theory of Computation*](https://math.mit.edu/~sipser/book.html) (3rd ed., Cengage, 2012), a standard upper-division textbook, covers finite automata, nondeterminism, regular expressions and nonregular languages in Chapter 1, then goes on to context-free languages, Turing machines, computability and complexity.
 
 # Definitions on this page
 
