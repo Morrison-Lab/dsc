@@ -22,7 +22,7 @@
   (Springer, 2024)
   teaches the theory by programming:
   readers build and test automata in FSM, a language embedded in [Racket](https://racket-lang.org/).
-  It is not free;
-  the Racket website lists it among its [books](https://racket-lang.org/books.html).
+  It is a commercial book, not free.
+  The Racket website lists it among its [books](https://racket-lang.org/books.html).
 
 :::
