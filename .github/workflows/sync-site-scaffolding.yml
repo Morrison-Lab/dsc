@@ -10,7 +10,7 @@ name: Sync site scaffolding
 on:
   workflow_dispatch:
   schedule:
-    - cron: '0 7 * * 1' # Weekly on Monday at 07:00 UTC
+    - cron: '0 7 * * 1'  # Weekly on Monday at 07:00 UTC
 
 jobs:
   sync:
