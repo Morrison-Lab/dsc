@@ -1,0 +1,340 @@
+# Tree Traversals
+
+Code
+
+Preorder, inorder, postorder and level order, and binary trees in Racket
+
+Published
+
+Last modified: 2026-12-10 02:16:44 (PST)
+
+> **NOTE:**
+>
+> Preorder, inorder and postorder traversal come from Kameron Decker Harris’s Fall 2026 lecture notes on trees. The notes define the traversals for ordered rooted trees, by pseudocode; here they are defined recursively for binary trees, as lists, and a remark extends preorder and postorder to ordered rooted trees. Level order, as breadth-first search from the root, follows the course calendar’s “tree traversal”. The proofs, the examples, the exercises and the Racket functions are new.
+
+# 1 Preorder, inorder and postorder
+
+> **NOTE:**
+>
+> **Exercise 1 (Root first)** List the labels of the binary tree $B$ of [Figure](../chapters/binary-trees.llms.md#fig-binary) by this rule: list the root, then list the left subtree by the same rule, then list the right subtree by the same rule. What list do you get?
+
+> **NOTE:**
+>
+> *Solution 1*. $m, f, c, h, j, t, r, p, w$. The root $m$ comes first. Next comes the left subtree, rooted at $f$: first $f$, then its left subtree, $c$, then its right subtree, $h$ followed by $j$. Last comes the right subtree, rooted at $t$: first $t$, then $r$ followed by $p$, then $w$.
+
+> **NOTE:**
+>
+> **Definition 1 (Preorder)** The **[preorder](https://en.wiktionary.org/wiki/preorder)** $\operatorname{preorder}(T)$ of a binary tree $T$ ([Definition: Binary tree](../chapters/binary-trees.llms.md#def-binary-tree)) ([Wikipedia contributors 2026](#ref-wikipedia_tree_traversal)) is the list ([Definition: List](https://morrison-lab.github.io/mcs/chapters/recursion.html#def-list)) of the labels of its vertices defined recursively, following the recursive definition of binary trees:
+>
+> $$\begin{aligned}
+> \operatorname{preorder}(\mathtt{nil}) &= \mathtt{empty},
+> \\ \operatorname{preorder}\mathopen{}\left(\operatorname{node}(x, L, R)\right)\mathclose{} &= \operatorname{cons}\mathopen{}\left(x, \operatorname{app}\mathopen{}\left(\operatorname{preorder}(L), \operatorname{preorder}(R)\right)\mathclose{}\right)\mathclose{},
+> \end{aligned}$$
+>
+> where $\operatorname{app}$ is the append ([Definition: Appending two lists](https://morrison-lab.github.io/mcs/chapters/recursion.html#def-append)). The root comes before its subtrees.
+
+> **NOTE:**
+>
+> **Example 1 (Preorder, step by step)** For the subtree $\operatorname{node}\mathopen{}\left(h, \mathtt{nil}, \operatorname{single}(j)\right)\mathclose{}$ of $B$ ([Example: A binary tree with nine vertices](../chapters/binary-trees.llms.md#exm-binary-tree)), the definition of preorder ([Definition 1](#def-preorder)) gives first
+>
+> $$\begin{aligned}
+> \operatorname{preorder}\mathopen{}\left(\operatorname{single}(j)\right)\mathclose{}
+> &= \operatorname{cons}\mathopen{}\left(j, \operatorname{app}(\mathtt{empty}, \mathtt{empty})\right)\mathclose{}
+> \\&= \operatorname{cons}(j, \mathtt{empty}),
+> \end{aligned}$$
+>
+> and then
+>
+> $$\begin{aligned}
+> & \operatorname{preorder}\mathopen{}\left(\operatorname{node}\mathopen{}\left(h, \mathtt{nil}, \operatorname{single}(j)\right)\mathclose{}\right)\mathclose{}
+> \\&= \operatorname{cons}\mathopen{}\left(h, \operatorname{app}\mathopen{}\left(\mathtt{empty}, \operatorname{cons}(j, \mathtt{empty})\right)\mathclose{}\right)\mathclose{}
+> \\&= \operatorname{cons}\mathopen{}\left(h, \operatorname{cons}(j, \mathtt{empty})\right)\mathclose{},
+> \end{aligned}$$
+>
+> the list $h, j$. In the same way, $\operatorname{preorder}(B)$ is the list $m, f, c, h, j, t, r, p, w$ of [Solution 1](#sol-root-first).
+
+> **NOTE:**
+>
+> **Definition 2 (Inorder)** The **[inorder](https://en.wiktionary.org/wiki/inorder)** $\operatorname{inorder}(T)$ of a binary tree $T$ ([Definition: Binary tree](../chapters/binary-trees.llms.md#def-binary-tree)) ([Wikipedia contributors 2026](#ref-wikipedia_tree_traversal)) is the list ([Definition: List](https://morrison-lab.github.io/mcs/chapters/recursion.html#def-list)) of the labels of its vertices defined recursively by
+>
+> $$\begin{aligned}
+> \operatorname{inorder}(\mathtt{nil}) &= \mathtt{empty},
+> \\ \operatorname{inorder}\mathopen{}\left(\operatorname{node}(x, L, R)\right)\mathclose{} &= \operatorname{app}\mathopen{}\left(\operatorname{inorder}(L), \operatorname{cons}\mathopen{}\left(x, \operatorname{inorder}(R)\right)\mathclose{}\right)\mathclose{}.
+> \end{aligned}$$
+>
+> The root comes between its left subtree and its right subtree.
+
+> **NOTE:**
+>
+> **Example 2 (Inorder of** $B$) The inorder ([Definition 2](#def-inorder)) of the binary tree $B$ of [Example: A binary tree with nine vertices](../chapters/binary-trees.llms.md#exm-binary-tree) is the list
+>
+> $$c, f, h, j, m, p, r, t, w.$$
+>
+> It is the inorder of $B_1$, which is $c, f, h, j$, then the root $m$, then the inorder of $B_2$, which is $p, r, t, w$. The labels come out in alphabetical order, because $B$ was built so that every label in a left subtree comes before the label of its root in the alphabet, and every label in a right subtree comes after it.
+
+> **NOTE:**
+>
+> **Definition 3 (Postorder)** The **[postorder](https://en.wiktionary.org/wiki/postorder)** $\operatorname{postorder}(T)$ of a binary tree $T$ ([Definition: Binary tree](../chapters/binary-trees.llms.md#def-binary-tree)) ([Wikipedia contributors 2026](#ref-wikipedia_tree_traversal)) is the list ([Definition: List](https://morrison-lab.github.io/mcs/chapters/recursion.html#def-list)) of the labels of its vertices defined recursively by
+>
+> $$\begin{aligned}
+> \operatorname{postorder}(\mathtt{nil}) &= \mathtt{empty},
+> \\ \operatorname{postorder}\mathopen{}\left(\operatorname{node}(x, L, R)\right)\mathclose{} &= \operatorname{app}\mathopen{}\left(\operatorname{postorder}(L), \operatorname{app}\mathopen{}\left(\operatorname{postorder}(R), \operatorname{cons}(x, \mathtt{empty})\right)\mathclose{}\right)\mathclose{}.
+> \end{aligned}$$
+>
+> The root comes after its subtrees.
+
+> **NOTE:**
+>
+> **Example 3 (Postorder of** $B$) The postorder ([Definition 3](#def-postorder)) of the binary tree $B$ of [Example: A binary tree with nine vertices](../chapters/binary-trees.llms.md#exm-binary-tree) is the list
+>
+> $$c, j, h, f, p, r, w, t, m.$$
+>
+> Each vertex comes after all of its descendants ([Definition: Descendant](../chapters/rooted-trees.llms.md#def-descendant)). So postorder is the order to use when the work at a vertex needs the results from its subtrees, such as finding the size of each subtree, or deleting the files in a folder before the folder.
+
+> **NOTE:**
+>
+> **Theorem 1 (A traversal has one entry for each vertex)** For every binary tree $T$ ([Definition: Binary tree](../chapters/binary-trees.llms.md#def-binary-tree)),
+>
+> $$\operatorname{len}\mathopen{}\left(\operatorname{preorder}(T)\right)\mathclose{} = \operatorname{len}\mathopen{}\left(\operatorname{inorder}(T)\right)\mathclose{} = \operatorname{len}\mathopen{}\left(\operatorname{postorder}(T)\right)\mathclose{} = \operatorname{size}(T),$$
+>
+> where $\operatorname{len}$ is the length of a list ([Definition: Length of a list](https://morrison-lab.github.io/mcs/chapters/recursion.html#def-list-length)) and $\operatorname{size}(T)$ is the number of vertices ([Remark: Size and height, recursively](../chapters/binary-trees.llms.md#rem-size-height)).
+
+> **NOTE:**
+>
+> *Proof*. We use structural induction ([Definition: Structural induction](https://morrison-lab.github.io/mcs/chapters/recursion.html#def-structural-induction)) on $T$.
+>
+> **Base case.** All three traversals of $\mathtt{nil}$ are $\mathtt{empty}$, of length $0 = \operatorname{size}(\mathtt{nil})$.
+>
+> **Inductive step.** Let $T = \operatorname{node}(x, L, R)$, where the three lengths for $L$ are $\operatorname{size}(L)$ and those for $R$ are $\operatorname{size}(R)$. By [Theorem: Appending adds lengths](https://morrison-lab.github.io/mcs/chapters/recursion.html#thm-append-length) and the definition of $\operatorname{len}$, for the preorder ([Definition 1](#def-preorder)),
+>
+> $$\begin{aligned}
+> & \operatorname{len}\mathopen{}\left(\operatorname{preorder}(T)\right)\mathclose{}
+> \\&= 1 + \operatorname{len}\mathopen{}\left(\operatorname{app}\mathopen{}\left(\operatorname{preorder}(L), \operatorname{preorder}(R)\right)\mathclose{}\right)\mathclose{}
+> \\&= 1 + \operatorname{len}\mathopen{}\left(\operatorname{preorder}(L)\right)\mathclose{} + \operatorname{len}\mathopen{}\left(\operatorname{preorder}(R)\right)\mathclose{}
+> \\&= 1 + \operatorname{size}(L) + \operatorname{size}(R),
+> \end{aligned}$$
+>
+> for the inorder ([Definition 2](#def-inorder)),
+>
+> $$\begin{aligned}
+> & \operatorname{len}\mathopen{}\left(\operatorname{inorder}(T)\right)\mathclose{}
+> \\&= \operatorname{len}\mathopen{}\left(\operatorname{inorder}(L)\right)\mathclose{} + \operatorname{len}\mathopen{}\left(\operatorname{cons}\mathopen{}\left(x, \operatorname{inorder}(R)\right)\mathclose{}\right)\mathclose{}
+> \\&= \operatorname{len}\mathopen{}\left(\operatorname{inorder}(L)\right)\mathclose{} + 1 + \operatorname{len}\mathopen{}\left(\operatorname{inorder}(R)\right)\mathclose{}
+> \\&= \operatorname{size}(L) + 1 + \operatorname{size}(R),
+> \end{aligned}$$
+>
+> and for the postorder ([Definition 3](#def-postorder)),
+>
+> $$\begin{aligned}
+> & \operatorname{len}\mathopen{}\left(\operatorname{postorder}(T)\right)\mathclose{}
+> \\&= \operatorname{len}\mathopen{}\left(\operatorname{postorder}(L)\right)\mathclose{} + \operatorname{len}\mathopen{}\left(\operatorname{app}\mathopen{}\left(\operatorname{postorder}(R), \operatorname{cons}(x, \mathtt{empty})\right)\mathclose{}\right)\mathclose{}
+> \\&= \operatorname{len}\mathopen{}\left(\operatorname{postorder}(L)\right)\mathclose{} + \operatorname{len}\mathopen{}\left(\operatorname{postorder}(R)\right)\mathclose{} + \operatorname{len}\mathopen{}\left(\operatorname{cons}(x, \mathtt{empty})\right)\mathclose{}
+> \\&= \operatorname{size}(L) + \operatorname{size}(R) + 1.
+> \end{aligned}$$
+>
+> Each of these is $\operatorname{size}(T)$, by [Remark: Size and height, recursively](../chapters/binary-trees.llms.md#rem-size-height). By structural induction, the equations hold for every binary tree.
+
+> **NOTE:**
+>
+> *Remark 1* (Preorder and postorder of ordered rooted trees). Preorder ([Definition 1](#def-preorder)) and postorder ([Definition 3](#def-postorder)) make sense for any ordered rooted tree ([Definition: Ordered rooted tree](../chapters/binary-trees.llms.md#def-ordered-rooted-tree)). If the root $x$ has the children $c_1, \ldots, c_k$, in order, the preorder is $x$ followed by the preorders of the subtrees ([Definition: Subtree](../chapters/rooted-trees.llms.md#def-subtree)) rooted at $c_1, \ldots, c_k$, in turn, and the postorder is the postorders of those subtrees, in turn, followed by $x$. For the ordered phone tree of [Example: The order of the calls](../chapters/binary-trees.llms.md#exm-ordered-phone),
+>
+> - the preorder is $a, b, e, f, c, d, g, h$;
+> - the postorder is $e, f, b, c, h, g, d, a$.
+>
+> Inorder has no standard meaning when a vertex has more than two children, since there is no single place for the root among them.
+
+# 2 Level order
+
+> **NOTE:**
+>
+> **Exercise 2 (Level by level)** List the labels of the binary tree $B$ of [Figure](../chapters/binary-trees.llms.md#fig-binary) level by level ([Definition: Level](../chapters/rooted-trees.llms.md#def-tree-level)): first the vertices at level 0, then those at level 1, and so on, each level from left to right as drawn. What list do you get?
+
+> **NOTE:**
+>
+> *Solution 2*. $m, f, t, c, h, r, w, j, p$. Level 0 holds $m$; level 1 holds $f$ and $t$; level 2 holds $c$, $h$, $r$ and $w$; and level 3 holds $j$ and $p$.
+
+> **NOTE:**
+>
+> **Definition 4 (Level order)** Let $B$ be a binary tree ([Definition: Binary tree](../chapters/binary-trees.llms.md#def-binary-tree)) that is not empty, and let $T$ be its drawing ([Remark: A binary tree as a rooted tree](../chapters/binary-trees.llms.md#rem-binary-drawing)), with root $r$. Give $T$ the adjacency list ([Definition: Adjacency list](../chapters/special-graphs.llms.md#def-adjacency-list)) in which the list of each vertex $v$ is its parent ([Definition: Parent](../chapters/rooted-trees.llms.md#def-tree-parent)), if $v$ has one, then the root of its left subtree and the root of its right subtree, if these subtrees are not empty. The **[level order](https://en.wikipedia.org/wiki/Level_order)** of $B$ ([Wikipedia contributors 2026](#ref-wikipedia_tree_traversal)) is the order in which `bfs(T, r)` ([Definition: Breadth-first search](../chapters/graph-search.llms.md#def-bfs)) removes the vertices of $T$ from its queue ([Definition: Queue](../chapters/graph-search.llms.md#def-queue)).
+
+> **NOTE:**
+>
+> **Example 4 (Level order of** $B$) Run `bfs` ([Definition: Breadth-first search](../chapters/graph-search.llms.md#def-bfs)) on the drawing of the binary tree $B$ ([Figure](../chapters/binary-trees.llms.md#fig-binary)) from its root $m$, with the lists of [Definition 4](#def-level-order). Each row of the table is one pass through the `while` loop:
+>
+> | Removed $v$ | Newly marked $u$, with `dist[u]` | $Q$ after the pass |
+> |:-----------:|:--------------------------------:|:------------------:|
+> |     $m$     |         $f$ (1), $t$ (1)         |       $f, t$       |
+> |     $f$     |         $c$ (2), $h$ (2)         |     $t, c, h$      |
+> |     $t$     |         $r$ (2), $w$ (2)         |    $c, h, r, w$    |
+> |     $c$     |               none               |     $h, r, w$      |
+> |     $h$     |             $j$ (3)              |     $r, w, j$      |
+> |     $r$     |             $p$ (3)              |     $w, j, p$      |
+> |     $w$     |               none               |       $j, p$       |
+> |     $j$     |               none               |        $p$         |
+> |     $p$     |               none               |       empty        |
+>
+> When $f$ is removed, its list is $m, c, h$, and $m$ is already marked. The level order ([Definition 4](#def-level-order)) of $B$ is the order of the first column, $m, f, t, c, h, r, w, j, p$, the list of [Solution 2](#sol-level-by-level), and each label `dist[u]` is the level of $u$.
+
+> **NOTE:**
+>
+> **Lemma 1 (Breadth-first search removes vertices in order of their labels)** Let $G$ and $s$ be as in [Definition: Breadth-first search](../chapters/graph-search.llms.md#def-bfs). Then `bfs(G, s)` removes the vertices from its queue ([Definition: Queue](../chapters/graph-search.llms.md#def-queue)) with their labels $\texttt{dist}$ in nondecreasing order.
+
+> **NOTE:**
+>
+> *Proof*. Let $I$ be the statement that, if $x_1, \ldots, x_k$ are the vertices in the queue $Q$ from front to back, then
+>
+> $$\texttt{dist}[x_1] \le \texttt{dist}[x_2] \le \cdots \le \texttt{dist}[x_k] \le \texttt{dist}[x_1] + 1.$$
+>
+> $I$ holds at the first test of the loop. Then $Q$ holds only $s$, and $\texttt{dist}[s] \le \texttt{dist}[s] + 1$.
+>
+> $I$ is a loop invariant. Suppose $I$ holds at a test, and the pass removes $v = x_1$. The vertices $x_2, \ldots, x_k$ that remain have labels in nondecreasing order, each from $\texttt{dist}[v]$ to $\texttt{dist}[v] + 1$. Every vertex the pass adds goes to the back, with the label $\texttt{dist}[v] + 1$, which is at least every label before it. So the labels in $Q$ are still in nondecreasing order. Each of them is at most $\texttt{dist}[v] + 1$, and the new first label is at least $\texttt{dist}[v]$, so the last label is at most the new first label plus 1. So $I$ holds at the next test, and $I$ is a loop invariant, by [Theorem: The loop invariant theorem](https://morrison-lab.github.io/mcs/chapters/loop-invariants.html#thm-loop-invariant).
+>
+> **The labels never decrease.** Suppose a pass removes $v$, and the next pass removes $w$. At the test between them, $I$ holds, and $w$ is at the front of $Q$. Every label in $Q$ at that test is either the label of a vertex that was behind $v$, which is at least $\texttt{dist}[v]$ by $I$ before the pass, or $\texttt{dist}[v] + 1$. So $\texttt{dist}[w] \ge \texttt{dist}[v]$.
+
+> **NOTE:**
+>
+> **Theorem 2 (Level order goes level by level)** In the level order ([Definition 4](#def-level-order)) of a binary tree that is not empty, every vertex at level $k$ ([Definition: Level](../chapters/rooted-trees.llms.md#def-tree-level)) comes before every vertex at level $k + 1$.
+
+> **NOTE:**
+>
+> *Proof*. Let $T$ and $r$ be as in [Definition 4](#def-level-order). For each vertex $v$, a walk ([Definition: Walk](../chapters/walks.llms.md#def-walk)) from $r$ to $v$ of the smallest length is a path ([Theorem: A shortest walk is a path](../chapters/walks.llms.md#thm-walk-path)), and the only path from $r$ to $v$ ([Theorem: A tree has exactly one path between two vertices](../chapters/trees.llms.md#thm-tree-paths)) has length $\operatorname{level}(v)$, so $\operatorname{dist}(r, v) = \operatorname{level}(v)$ ([Definition: Distance](../chapters/graph-search.llms.md#def-graph-distance)). Since $T$ is connected, [Theorem: Breadth-first search finds distances](../chapters/graph-search.llms.md#thm-bfs-distance) says that `bfs(T, r)` marks every vertex $v$, with $\texttt{dist}[v] = \operatorname{dist}(r, v) = \operatorname{level}(v)$. By [Lemma 1](#lem-bfs-order), the vertices leave the queue with their labels $\texttt{dist}$ in nondecreasing order. So the levels of the vertices in the level order never decrease, and every vertex at level $k$ comes before every vertex at level $k + 1$.
+
+# 3 Binary trees in Racket
+
+> **NOTE:**
+>
+> **Exercise 3 (A binary tree in Racket)** In Racket, store the empty tree ([Definition: Binary tree](../chapters/binary-trees.llms.md#def-binary-tree)) as `'()`, and $\operatorname{node}(x, L, R)$ as the list `(list x L R)` of its label and its two subtrees. The binary tree $B$ of [Example: A binary tree with nine vertices](../chapters/binary-trees.llms.md#exm-binary-tree) is then
+>
+> ``` racket
+> (define B
+>   '(m (f (c () ())
+>          (h () (j () ())))
+>       (t (r (p () ()) ())
+>          (w () ()))))
+> ```
+>
+> `(second L)` and `(third L)` return the second and the third element of a list `L`. What does `(first (second (third B)))` return?
+
+> **NOTE:**
+>
+> *Solution 3*. It returns `'r`. `(third B)` is the right subtree of $B$, `'(t (r (p () ()) ()) (w () ()))`. Its second element is its left subtree, `'(r (p () ()) ())`, and the first element of that is its label, `'r`.
+>
+> Racket returns the same values:
+>
+> ``` racket
+> (third B)
+> ; '(t (r (p () ()) ()) (w () ()))
+> (second (third B))
+> ; '(r (p () ()) ())
+> (first (second (third B)))
+> ; 'r
+> ```
+
+> **NOTE:**
+>
+> **Example 5 (The three traversals in Racket)** These functions follow the definitions of preorder ([Definition 1](#def-preorder)), inorder ([Definition 2](#def-inorder)) and postorder ([Definition 3](#def-postorder)), with `B` as in [Exercise 3](#exr-racket-tree):
+>
+> ``` racket
+> (define (preorder T)
+>   (if (empty? T)
+>       empty
+>       (cons (first T)
+>             (append (preorder (second T)) (preorder (third T))))))
+>
+> (define (inorder T)
+>   (if (empty? T)
+>       empty
+>       (append (inorder (second T))
+>               (cons (first T) (inorder (third T))))))
+>
+> (define (postorder T)
+>   (if (empty? T)
+>       empty
+>       (append (postorder (second T))
+>               (postorder (third T))
+>               (list (first T)))))
+> ```
+>
+> `(append L M N)` is the list of the elements of `L`, then `M`, then `N`. The three traversals of `B` are:
+>
+> ``` racket
+> (preorder B)
+> ; '(m f c h j t r p w)
+> (inorder B)
+> ; '(c f h j m p r t w)
+> (postorder B)
+> ; '(c j h f p r w t m)
+> ```
+
+> **NOTE:**
+>
+> **Example 6 (Size and height in Racket)** The recursive formulas of [Remark: Size and height, recursively](../chapters/binary-trees.llms.md#rem-size-height) become
+>
+> ``` racket
+> (define (size T)
+>   (if (empty? T)
+>       0
+>       (+ 1 (size (second T)) (size (third T)))))
+>
+> (define (height T)
+>   (if (empty? T)
+>       -1
+>       (+ 1 (max (height (second T)) (height (third T))))))
+> ```
+>
+> Here `(max a b)` returns the larger of the numbers `a` and `b`.
+>
+> With `B` as in [Exercise 3](#exr-racket-tree), these calls give the size and the height of $B$, and the height of the empty tree:
+>
+> ``` racket
+> (size B)
+> ; 9
+> (height B)
+> ; 3
+> (height '())
+> ; -1
+> ```
+
+> **NOTE:**
+>
+> **Example 7 (Level order in Racket)** The level order ([Definition 4](#def-level-order)) needs a queue ([Definition: Queue](../chapters/graph-search.llms.md#def-queue)). Here the queue holds subtrees rather than vertices: removing a subtree that is not empty lists its root and adds its two subtrees at the back, and removing an empty tree adds nothing.
+>
+> ``` racket
+> (define (level-loop queue)
+>   (if (empty? queue)
+>       empty
+>       (let ([T (first queue)])
+>         (if (empty? T)
+>             (level-loop (rest queue))
+>             (cons (first T)
+>                   (level-loop (append (rest queue)
+>                                       (list (second T) (third T)))))))))
+>
+> (define (level-order T)
+>   (level-loop (list T)))
+> ```
+>
+> - `(let ([name value]) body)` gives `name` the value `value`, and then returns the value of `body`. Here it names the front of the queue `T`.
+> - `(append xs ys)` is the list of the elements of `xs` followed by those of `ys`, so the two subtrees go to the back of the queue.
+>
+> With `B` as in [Exercise 3](#exr-racket-tree), `level-order` returns the level order of [Example 4](#exm-level-order):
+>
+> ``` racket
+> (level-order B)
+> ; '(m f t c h r w j p)
+> ```
+>
+> Each subtree that is not empty enters the queue when its parent’s subtree is removed, just as `bfs` marks a child when it removes the parent.
+
+# Definitions on this page
+
+- [Definition 1 (Preorder)](#def-preorder)
+- [Definition 2 (Inorder)](#def-inorder)
+- [Definition 3 (Postorder)](#def-postorder)
+- [Definition 4 (Level order)](#def-level-order)
+
+# References
+
+Wikipedia contributors. 2026. *Tree Traversal — Wikipedia, the Free Encyclopedia*. <https://en.wikipedia.org/wiki/Tree_traversal>.
+
+Back to top
