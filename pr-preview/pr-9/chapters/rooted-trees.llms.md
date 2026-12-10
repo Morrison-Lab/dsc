@@ -1,0 +1,227 @@
+# Rooted Trees
+
+Code
+
+Roots, parents and children, leaves, subtrees, levels and height, and counting edges
+
+Published
+
+Last modified: 2026-12-09 16:14:33 (PST)
+
+> **NOTE:**
+>
+> These come from Kameron Decker Harris’s Fall 2026 lecture notes on trees:
+>
+> - rooted trees, with the root, parents, children, ancestors, descendants, leaves, internal vertices and subtrees, and the fact that choosing a different root gives a different rooted tree;
+> - the level of a vertex and the height of a rooted tree;
+> - the theorem that a tree with $n$ vertices has $n - 1$ edges.
+>
+> Siblings are left out. The proof that a tree with $n$ vertices has $n - 1$ edges, the other proofs, the examples and the exercises are new.
+
+# 1 Rooted trees
+
+> **NOTE:**
+>
+> **Exercise 1 (Passing the news)** Eight members of a club, $a$, $b$, $c$, $d$, $e$, $f$, $g$ and $h$, pass news by phone. Member $a$ hears it first and calls $b$, $c$ and $d$. Then $b$ calls $e$ and $f$, $d$ calls $g$, and $g$ calls $h$. [Figure 1](#fig-phone) draws the calls, with each caller above the members it calls. How many calls does the news pass through on its way from $a$ to $h$, counting the call to $h$?
+>
+> [![Eight labeled points in four rows, marked level 0 to level 3 on the right. Level 0 holds a. Level 1 holds b, c and d, each joined to a. Level 2 holds e and f, each joined to b, and g, joined to d. Level 3 holds h, joined to g.](../images/trees-phone.png)](../images/trees-phone.png "Figure 1: The calls of Exercise 1.")
+>
+> Figure 1: The calls of [Exercise 1](#exr-phone-calls).
+
+> **NOTE:**
+>
+> *Solution 1*. Three. Member $h$ hears the news only from $g$, $g$ only from $d$, and $d$ only from $a$, so the news goes $a, d, g, h$, through the three calls from $a$ to $d$, from $d$ to $g$ and from $g$ to $h$.
+
+> **NOTE:**
+>
+> **Definition 1 (Rooted tree)** A **[rooted tree](https://en.wiktionary.org/wiki/rooted_tree)** ([Wikipedia contributors 2026](#ref-wikipedia_tree_graph_theory)) is a tree ([Definition: Tree](../chapters/trees.llms.md#def-tree)) $T$ together with one of its vertices $r$, called the *root* of $T$.
+
+> **NOTE:**
+>
+> **Example 1 (The phone tree)** The calls of [Exercise 1](#exr-phone-calls) form a graph ([Definition: Graph](../chapters/graphs.llms.md#def-graph-vertices-edges)) $C$, with the eight members as vertices and an edge for each call:
+>
+> $${\mathopen{}\left\{a, b\right\}\mathclose{}}, {\mathopen{}\left\{a, c\right\}\mathclose{}}, {\mathopen{}\left\{a, d\right\}\mathclose{}}, {\mathopen{}\left\{b, e\right\}\mathclose{}}, {\mathopen{}\left\{b, f\right\}\mathclose{}}, {\mathopen{}\left\{d, g\right\}\mathclose{}}, {\mathopen{}\left\{g, h\right\}\mathclose{}}.$$
+>
+> $C$ is a tree ([Definition: Tree](../chapters/trees.llms.md#def-tree)). It is connected ([Definition: Connected graph](../chapters/walks.llms.md#def-connected)), since the news goes from $a$ to every member along calls, and two of those walks, one read backward, join any two members. It has no cycles, by [Lemma: A vertex of degree 1 is on no cycle](../chapters/trees.llms.md#lem-degree-one): take out $c$, $e$, $f$ and $h$, which have degree 1, then $b$ and $g$, then $a$, and $d$ is left with no edges. With $a$ as its root, $C$ is a rooted tree ([Definition 1](#def-rooted-tree)), the *phone tree*. [Figure 1](#fig-phone) draws it with the root at the top.
+
+> **NOTE:**
+>
+> **Definition 2 (Parent)** Let $T$ be a rooted tree ([Definition 1](#def-rooted-tree)) with root $r$, and let $v \ne r$ be a vertex of $T$. By [Theorem: A tree has exactly one path between two vertices](../chapters/trees.llms.md#thm-tree-paths), there is exactly one path ([Definition: Path](../chapters/walks.llms.md#def-graph-path)) $r = v_0, v_1, \ldots, v_k = v$ from $r$ to $v$, and $k \ge 1$ since $v \ne r$. The **[parent](https://en.wiktionary.org/wiki/parent)** of $v$ ([Wikipedia contributors 2026](#ref-wikipedia_tree_graph_theory)) is the vertex $v_{k - 1}$ just before $v$ on this path. The root has no parent.
+
+> **NOTE:**
+>
+> **Example 2 (Parents in the phone tree)** In the phone tree ([Example 1](#exm-phone-tree)), the path from $a$ to $h$ is $a, d, g, h$, so the parent ([Definition 2](#def-tree-parent)) of $h$ is $g$. The path from $a$ to $b$ is $a, b$, so the parent of $b$ is $a$. The parent of each member other than $a$ is the member who called them.
+
+> **NOTE:**
+>
+> **Definition 3 (Child)** A vertex $v$ of a rooted tree ([Definition 1](#def-rooted-tree)) is a **[child](https://en.wiktionary.org/wiki/child)** of a vertex $u$ ([Wikipedia contributors 2026](#ref-wikipedia_tree_graph_theory)) if $u$ is the parent ([Definition 2](#def-tree-parent)) of $v$.
+
+> **NOTE:**
+>
+> **Example 3 (Children in the phone tree)** In the phone tree ([Example 1](#exm-phone-tree)),
+>
+> - the children ([Definition 3](#def-tree-child)) of $a$ are $b$, $c$ and $d$;
+> - the children of $b$ are $e$ and $f$;
+> - the only child of $d$ is $g$, and the only child of $g$ is $h$;
+> - $c$, $e$, $f$ and $h$ have no children.
+>
+> These are the members each member calls.
+
+> **NOTE:**
+>
+> **Lemma 1 (Every edge joins a vertex to its parent)** Let $T$ be a rooted tree ([Definition 1](#def-rooted-tree)). For every edge ${\mathopen{}\left\{u, w\right\}\mathclose{}}$ of $T$, one of $u$ and $w$ is the parent ([Definition 2](#def-tree-parent)) of the other.
+
+> **NOTE:**
+>
+> *Proof*. Let $r$ be the root, and let $r = p_0, p_1, \ldots, p_m = u$ be the path from $r$ to $u$ ([Theorem: A tree has exactly one path between two vertices](../chapters/trees.llms.md#thm-tree-paths)). Also $w \ne u$, since a tree has no loops ([Remark: A tree is a simple graph](../chapters/trees.llms.md#rem-tree-simple)).
+>
+> - If $w$ is not on this path, then $p_0, \ldots, p_m, w$ is a path from $r$ to $w$, since its vertices are all different and ${\mathopen{}\left\{u, w\right\}\mathclose{}}$ is an edge. By [Theorem: A tree has exactly one path between two vertices](../chapters/trees.llms.md#thm-tree-paths) it is the path from $r$ to $w$, so $u$ is the parent of $w$.
+> - If $w$ is on this path, then $w = p_i$ for some $i < m$. If $i = m - 1$, then $w$ is the parent of $u$. Suppose, for contradiction ([Definition: Proof by contradiction](https://morrison-lab.github.io/mcs/chapters/contrapositive-contradiction.html#def-proof-by-contradiction)), that $i \le m - 2$. Then $p_i, p_{i + 1}, \ldots, p_m, p_i$, whose last step uses the edge ${\mathopen{}\left\{u, w\right\}\mathclose{}}$, is a closed walk of length $m - i + 1 \ge 3$ whose vertices before the last one are all different. As in the proof of [Theorem: A tree has exactly one path between two vertices](../chapters/trees.llms.md#thm-tree-paths), its edges are all different, so it is a cycle ([Definition: Cycle](../chapters/walks.llms.md#def-graph-cycle)), which a tree does not have.
+
+> **NOTE:**
+>
+> **Definition 4 (Ancestor)** Let $T$ be a rooted tree ([Definition 1](#def-rooted-tree)) with root $r$, and let $v$ be a vertex of $T$. A vertex $u \ne v$ is an **[ancestor](https://en.wiktionary.org/wiki/ancestor)** of $v$ ([Wikipedia contributors 2026](#ref-wikipedia_tree_graph_theory)) if $u$ is on the path ([Definition: Path](../chapters/walks.llms.md#def-graph-path)) from $r$ to $v$.
+
+> **NOTE:**
+>
+> **Example 4 (Ancestors in the phone tree)** In the phone tree ([Example 1](#exm-phone-tree)), the path from $a$ to $h$ is $a, d, g, h$, so the ancestors ([Definition 4](#def-ancestor)) of $h$ are $a$, $d$ and $g$. The root $a$ is an ancestor of every other vertex, and has no ancestors itself. The parent of a vertex is always one of its ancestors.
+
+> **NOTE:**
+>
+> **Definition 5 (Descendant)** A vertex $v$ of a rooted tree ([Definition 1](#def-rooted-tree)) is a **[descendant](https://en.wiktionary.org/wiki/descendant)** of a vertex $u$ ([Wikipedia contributors 2026](#ref-wikipedia_tree_graph_theory)) if $u$ is an ancestor ([Definition 4](#def-ancestor)) of $v$.
+
+> **NOTE:**
+>
+> **Example 5 (Descendants in the phone tree)** In the phone tree ([Example 1](#exm-phone-tree)),
+>
+> - the descendants ([Definition 5](#def-descendant)) of $d$ are $g$ and $h$, the members who hear the news through $d$;
+> - the descendants of $a$ are the seven other members;
+> - $c$ has no descendants.
+
+> **NOTE:**
+>
+> **Definition 6 (Leaf)** A **[leaf](https://en.wiktionary.org/wiki/leaf)** of a rooted tree ([Definition 1](#def-rooted-tree)) ([Wikipedia contributors 2026](#ref-wikipedia_tree_graph_theory)) is a vertex with no children ([Definition 3](#def-tree-child)).
+
+> **NOTE:**
+>
+> **Example 6 (Leaves of the phone tree)** The leaves ([Definition 6](#def-tree-leaf)) of the phone tree ([Example 1](#exm-phone-tree)) are $c$, $e$, $f$ and $h$, the members who call no one. In a rooted tree with only one vertex, the root is a leaf.
+
+> **NOTE:**
+>
+> **Definition 7 (Internal vertex)** An **[internal](https://en.wiktionary.org/wiki/internal) [vertex](https://en.wiktionary.org/wiki/vertex)** of a rooted tree ([Definition 1](#def-rooted-tree)) ([Wikipedia contributors 2026](#ref-wikipedia_tree_graph_theory)) is a vertex with at least one child ([Definition 3](#def-tree-child)).
+
+> **NOTE:**
+>
+> **Example 7 (Internal vertices of the phone tree)** The internal vertices ([Definition 7](#def-internal-vertex)) of the phone tree ([Example 1](#exm-phone-tree)) are $a$, $b$, $d$ and $g$, the members who call someone. Each vertex of a rooted tree is either a leaf ([Definition 6](#def-tree-leaf)) or an internal vertex, and not both.
+
+> **NOTE:**
+>
+> **Definition 8 (Subtree)** Let $T$ be a rooted tree ([Definition 1](#def-rooted-tree)), and let $v$ be a vertex of $T$. The **[subtree](https://en.wiktionary.org/wiki/subtree)** of $T$ rooted at $v$ ([Wikipedia contributors 2026](#ref-wikipedia_tree_graph_theory)) is the subgraph ([Definition: Subgraph](../chapters/special-graphs.llms.md#def-subgraph)) of $T$ whose vertices are $v$ and its descendants ([Definition 5](#def-descendant)), and whose edges are the edges of $T$ with both endpoints among those vertices, with $v$ as its root.
+
+> **NOTE:**
+>
+> **Example 8 (A subtree of the phone tree)** In the phone tree ([Example 1](#exm-phone-tree)), the subtree ([Definition 8](#def-subtree)) rooted at $d$ has the vertices $d$, $g$ and $h$ and the edges ${\mathopen{}\left\{d, g\right\}\mathclose{}}$ and ${\mathopen{}\left\{g, h\right\}\mathclose{}}$. It is the part of [Figure 1](#fig-phone) below $d$, together with $d$. The subtree rooted at a leaf, such as $c$, has one vertex and no edges, and the subtree rooted at $a$ is the whole phone tree.
+
+> **NOTE:**
+>
+> *Remark 1* (A subtree is a tree). The subtree ([Definition 8](#def-subtree)) of a rooted tree $T$ rooted at $v$ is a tree ([Definition: Tree](../chapters/trees.llms.md#def-tree)), so it is a rooted tree. It has no cycles, since a cycle in it would be a cycle in $T$. It is connected: let $d$ be a descendant ([Definition 5](#def-descendant)) of $v$, and let $r = x_0, x_1, \ldots, x_k = d$ be the path from the root $r$ of $T$ to $d$, which goes through $v = x_i$. For each $j > i$, the path $x_0, \ldots, x_j$ goes from $r$ to $x_j$ and passes through $v$, so it is the path from $r$ to $x_j$ ([Theorem: A tree has exactly one path between two vertices](../chapters/trees.llms.md#thm-tree-paths)), and $x_j$ is a descendant of $v$. So $x_i, \ldots, x_k$ is a walk from $v$ to $d$ in the subtree.
+
+> **NOTE:**
+>
+> **Definition 9 (Level)** The **[level](https://en.wiktionary.org/wiki/level)** $\operatorname{level}(v)$ of a vertex $v$ of a rooted tree ([Definition 1](#def-rooted-tree)) with root $r$ ([Wikipedia contributors 2026](#ref-wikipedia_tree_graph_theory)) is the length of the path ([Definition: Path](../chapters/walks.llms.md#def-graph-path)) from $r$ to $v$.
+
+> **NOTE:**
+>
+> **Example 9 (Levels in the phone tree)** In the phone tree ([Example 1](#exm-phone-tree)), as [Figure 1](#fig-phone) marks,
+>
+> - the root $a$ is at level ([Definition 9](#def-tree-level)) 0;
+> - $b$, $c$ and $d$ are at level 1;
+> - $e$, $f$ and $g$ are at level 2;
+> - $h$ is at level 3.
+>
+> The level of a member is the number of calls the news passes through to reach that member, which [Solution 1](#sol-phone-calls) found for $h$.
+
+> **NOTE:**
+>
+> **Lemma 2 (A child is one level below its parent)** Let $v$ be a vertex of a rooted tree ([Definition 1](#def-rooted-tree)) other than the root $r$, and let $u$ be its parent ([Definition 2](#def-tree-parent)). Then the path from $r$ to $v$ is the path from $r$ to $u$ followed by $v$, and
+>
+> $$\operatorname{level}(v) = \operatorname{level}(u) + 1.$$
+
+> **NOTE:**
+>
+> *Proof*. Let $r = v_0, v_1, \ldots, v_k = v$ be the path from $r$ to $v$, so that $u = v_{k - 1}$. The vertices $v_0, \ldots, v_{k - 1}$ are all different, so $v_0, \ldots, v_{k - 1}$ is a path from $r$ to $u$, and by [Theorem: A tree has exactly one path between two vertices](../chapters/trees.llms.md#thm-tree-paths) it is the path from $r$ to $u$. Its length is $k - 1$, so $\operatorname{level}(u) = k - 1 = \operatorname{level}(v) - 1$ ([Definition 9](#def-tree-level)).
+
+> **NOTE:**
+>
+> **Definition 10 (Height)** The **[height](https://en.wiktionary.org/wiki/height)** of a rooted tree ([Definition 1](#def-rooted-tree)) ([Wikipedia contributors 2026](#ref-wikipedia_tree_graph_theory)) is the largest level ([Definition 9](#def-tree-level)) of its vertices.
+
+> **NOTE:**
+>
+> **Example 10 (The height of the phone tree)** The phone tree ([Example 1](#exm-phone-tree)) has height ([Definition 10](#def-tree-height)) 3, since its deepest vertex, $h$, is at level 3 ([Example 9](#exm-tree-level)). The news reaches every member within three calls.
+
+> **NOTE:**
+>
+> **Example 11 (Another root)** Suppose that $c$ hears the news first, and it travels along the same seven edges of the tree $C$ of [Example 1](#exm-phone-tree). Then $C$ with root $c$ is a different rooted tree ([Definition 1](#def-rooted-tree)), drawn in [Figure 2](#fig-phone-c).
+>
+> - The parent ([Definition 2](#def-tree-parent)) of $a$ is now $c$, and $a$ has two children, $b$ and $d$.
+> - The path from $c$ to $h$ is $c, a, d, g, h$, so $h$ is at level ([Definition 9](#def-tree-level)) 4, and the height ([Definition 10](#def-tree-height)) is 4.
+> - The leaves ([Definition 6](#def-tree-leaf)) are $e$, $f$ and $h$, and $c$ is now an internal vertex.
+>
+> [![The same eight points and seven edges as the phone tree, drawn with c at the top, marked level 0 to level 4 on the right. Level 0 holds c. Level 1 holds a, joined to c. Level 2 holds b and d, each joined to a. Level 3 holds e and f, each joined to b, and g, joined to d. Level 4 holds h, joined to g.](../images/trees-phone-c.png)](../images/trees-phone-c.png "Figure 2: The tree C with root c.")
+>
+> Figure 2: The tree $C$ with root $c$.
+
+# 2 Counting edges
+
+> **NOTE:**
+>
+> **Exercise 2 (Counting the calls)** A club with 40 members passes news by phone. One member hears it first, and every other member hears it in exactly one call, from a member who already knows it. How many calls are made in all?
+
+> **NOTE:**
+>
+> *Solution 2*. There are 39 calls. Each call goes to exactly one member who did not know the news, and each of the 39 members other than the first gets exactly one call. So there is one call for each of those 39 members.
+
+> **NOTE:**
+>
+> **Theorem 1 (A tree with** $n$ vertices has $n - 1$ edges) Every tree $T = (V, E)$ ([Definition: Tree](../chapters/trees.llms.md#def-tree)) with $n$ vertices has $n - 1$ edges.
+
+> **NOTE:**
+>
+> *Proof*. Choose any vertex $r$ of $T$ as a root ([Definition 1](#def-rooted-tree)). For each vertex $v \ne r$, let $e(v)$ be the edge joining $v$ to its parent ([Definition 2](#def-tree-parent)) $u$, which is an edge since $u$ and $v$ are consecutive vertices of a path.
+>
+> **Every edge is** $e(v)$ for some $v$. By [Lemma 1](#lem-parent-edge), one endpoint of each edge is the parent of the other endpoint $v$, and then the edge is $e(v)$.
+>
+> **Different vertices give different edges.** Suppose, for contradiction ([Definition: Proof by contradiction](https://morrison-lab.github.io/mcs/chapters/contrapositive-contradiction.html#def-proof-by-contradiction)), that $e(v) = e(w)$ for two vertices $v \ne w$. The endpoints of this edge are $v$ and its parent, and also $w$ and its parent, so $w$ is the parent of $v$ and $v$ is the parent of $w$. By [Lemma 2](#lem-level-parent),
+>
+> $$\operatorname{level}(v) = \operatorname{level}(w) + 1 = \operatorname{level}(v) + 2,$$
+>
+> which is false.
+>
+> So, listing the $n - 1$ vertices other than $r$ as $v_1, \ldots, v_{n - 1}$, the list $e(v_1), \ldots, e(v_{n - 1})$ has each edge of $T$ exactly once, and ${\mathopen{}\left|E\right|\mathclose{}} = n - 1$ ([Definition: Cardinality](https://morrison-lab.github.io/mcs/chapters/sets.html#def-cardinality)).
+
+> **NOTE:**
+>
+> **Example 12 (Counting edges)**  
+>
+> - The pipes tree of [Example: The pipes form a tree](../chapters/trees.llms.md#exm-pipes-tree) has 7 vertices and 6 edges, and the phone tree of [Example 1](#exm-phone-tree) has 8 vertices and 7 edges, as [Theorem 1](#thm-tree-edges) says.
+> - Each connected component of the forest $F$ of [Example: A forest of four trees](../chapters/trees.llms.md#exm-forest) is a tree, with 1, 1, 2 and 4 vertices, so it has 0, 0, 1 and 3 edges. $F$ has 8 vertices and $0 + 0 + 1 + 3 = 4$ edges.
+> - The graph $H$ of [Figure](../chapters/trees.llms.md#fig-trees-or-not) is connected and has 5 vertices and 5 edges, so it is not a tree, by [Theorem 1](#thm-tree-edges), without finding its cycle.
+
+# Definitions on this page
+
+- [Definition 1 (Rooted tree)](#def-rooted-tree)
+- [Definition 2 (Parent)](#def-tree-parent)
+- [Definition 3 (Child)](#def-tree-child)
+- [Definition 4 (Ancestor)](#def-ancestor)
+- [Definition 5 (Descendant)](#def-descendant)
+- [Definition 6 (Leaf)](#def-tree-leaf)
+- [Definition 7 (Internal vertex)](#def-internal-vertex)
+- [Definition 8 (Subtree)](#def-subtree)
+- [Definition 9 (Level)](#def-tree-level)
+- [Definition 10 (Height)](#def-tree-height)
+
+# References
+
+Wikipedia contributors. 2026. *Tree (Graph Theory) — Wikipedia, the Free Encyclopedia*. <https://en.wikipedia.org/wiki/Tree_(graph_theory)>.
+
+Back to top
