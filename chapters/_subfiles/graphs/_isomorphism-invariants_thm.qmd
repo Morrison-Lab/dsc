@@ -21,35 +21,53 @@ A property that every two isomorphic graphs share, such as these four, is called
 ::: proof
 
 **Vertices.**
-$f$ is a bijection from $V_G$ to $V_H$, so $\card{V_G} = \card{V_H}$ (@def-cardinality).
+$f$ is a bijection from $V_G$ to $V_H$,
+so $\card{V_G} = \card{V_H}$ (@def-cardinality).
 
 **Edges.**
-In a simple graph each edge is the only edge with its two endpoints,
+In a simple graph, each edge is the only edge with its two endpoints,
 so we name an edge by the set $\set{u, v}$ of its endpoints.
-Let $g$ send the edge $\set{u, v}$ of $G$ to $\set{f(u), f(v)}$, an edge of $H$ by @def-isomorphism.
-$g$ is injective (@def-injective):
-if $\set{f(u), f(v)} = \set{f(x), f(y)}$, then $\set{u, v} = \set{x, y}$, since $f$ is injective.
-$g$ is surjective (@def-surjective):
-an edge $\set{a, b}$ of $H$ has $a = f(u)$ and $b = f(v)$ for some $u$ and $v$, since $f$ is surjective,
-and then $u$ and $v$ are adjacent in $G$ by @def-isomorphism, so $\set{a, b} = g(\set{u, v})$.
-So $g$ is a bijection from $E_G$ to $E_H$, and $\card{E_G} = \card{E_H}$.
+Let $g$ send the edge $\set{u, v}$ of $G$ to $\set{f(u), f(v)}$,
+which is an edge of $H$ by @def-isomorphism.
+
+- $g$ is injective (@def-injective).
+  Suppose $\set{f(u), f(v)} = \set{f(x), f(y)}$.
+  Since $f$ is injective,
+  $\set{u, v} = \set{x, y}$.
+- $g$ is surjective (@def-surjective).
+  Let $\set{a, b}$ be an edge of $H$.
+  Since $f$ is surjective,
+  $a = f(u)$ and $b = f(v)$ for some vertices $u$ and $v$ of $G$.
+  By @def-isomorphism, $u$ and $v$ are adjacent in $G$,
+  so $\set{a, b} = g(\set{u, v})$.
+
+So $g$ is a bijection from $E_G$ to $E_H$,
+and $\card{E_G} = \card{E_H}$.
 
 **Degrees.**
-A simple graph has no loops, and no two edges with the same endpoints,
-so $\deg(v)$ is the number of vertices adjacent to $v$.
+A simple graph has no loops.
+It also has no two edges with the same endpoints.
+So $\deg(v)$ is the number of vertices adjacent to $v$.
 By @def-isomorphism, $f$ sends the vertices adjacent to $v$ in $G$ to vertices adjacent to $f(v)$ in $H$,
 and every vertex adjacent to $f(v)$ is $f(u)$ for some $u$ adjacent to $v$.
-Since $f$ is injective, it is a bijection between the two sets of adjacent vertices, so $\deg(f(v)) = \deg(v)$.
+Since $f$ is injective,
+it is a bijection between the two sets of adjacent vertices.
+So $\deg(f(v)) = \deg(v)$.
 
 **Connected.**
-Suppose $G$ is connected, and let $a$ and $b$ be vertices of $H$.
+Suppose $G$ is connected,
+and let $a$ and $b$ be vertices of $H$.
 Let $u$ and $v$ be the vertices of $G$ with $f(u) = a$ and $f(v) = b$.
-There is a walk (@def-walk) from $u$ to $v$ in $G$; let its vertices be $u = v_0, v_1, \ldots, v_k = v$.
-Each two consecutive vertices $v_{j - 1}$ and $v_j$ are adjacent in $G$, so $f(v_{j - 1})$ and $f(v_j)$ are adjacent in $H$,
-and $f(v_0), f(v_1), \ldots, f(v_k)$, with the edges joining them, is a walk from $a$ to $b$ in $H$.
+There is a walk (@def-walk) from $u$ to $v$ in $G$.
+Let its vertices be $u = v_0, v_1, \ldots, v_k = v$.
+Each two consecutive vertices $v_{j - 1}$ and $v_j$ are adjacent in $G$.
+So $f(v_{j - 1})$ and $f(v_j)$ are adjacent in $H$.
+Then $f(v_0), f(v_1), \ldots, f(v_k)$, with the edges joining them, is a walk from $a$ to $b$ in $H$.
 So $H$ is connected.
-The inverse of $f$ is an isomorphism from $H$ to $G$, since the condition in @def-isomorphism is an "if and only if",
-so the same argument shows that if $H$ is connected, then $G$ is connected.
+
+The condition in @def-isomorphism is an "if and only if".
+So the inverse of $f$ is an isomorphism from $H$ to $G$,
+and the same argument shows that if $H$ is connected, then $G$ is connected.
 
 :::
 

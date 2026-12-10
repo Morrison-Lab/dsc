@@ -3,17 +3,19 @@
 
 <!-- no-figure: two graphs of three edges each, given by their edge lists -->
 
-Let $P$ have the vertices $a$, $b$, $c$ and $d$ and the edges $\set{a, b}$, $\set{b, c}$ and $\set{c, d}$,
-and let $S$ have the vertices $w$, $x$, $y$ and $z$ and the edges $\set{w, x}$, $\set{w, y}$ and $\set{w, z}$.
+Let $P$ have the vertices $a$, $b$, $c$ and $d$ and the edges $\set{a, b}$, $\set{b, c}$ and $\set{c, d}$.
+Let $S$ have the vertices $w$, $x$, $y$ and $z$ and the edges $\set{w, x}$, $\set{w, y}$ and $\set{w, z}$.
 Both have four vertices and three edges.
-But $w$ has degree 3 in $S$ (@def-degree), and no vertex of $P$ has degree 3:
+But $w$ has degree 3 in $S$ (@def-degree).
+No vertex of $P$ has degree 3:
 the degrees in $P$ are $2$, $2$, $1$ and $1$.
 An isomorphism $f$ from $P$ to $S$ would need a vertex $v$ of $P$ with $f(v) = w$,
 and then $\deg(v) = \deg(w) = 3$ by @thm-isomorphism-invariants.
 So $P$ and $S$ are not isomorphic.
 
 To show that two graphs are isomorphic, give an isomorphism and check it.
-To show that they are not, find an invariant on which they differ, as here;
-trying every bijection takes too long, since four vertices already have $4! = 24$ of them.
+To show that they are not, find an invariant on which they differ, as here.
+Trying every bijection takes too long:
+four vertices already have $4! = 24$ of them.
 
 :::

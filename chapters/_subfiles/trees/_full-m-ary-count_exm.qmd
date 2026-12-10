@@ -1,10 +1,13 @@
 ::: {#exm-full-m-ary-count}
 #### Counting games from players
 
-In the full 3-ary tree of @exm-m-ary-tree, the internal vertices are the games and the $l = 81$ leaves are the players.
-By @thm-full-m-ary-count, $81 = (3 - 1) i + 1$, so there are $i = 40$ games,
-as @sol-three-player-games found,
-and the tree has $n = 3 \cdot 40 + 1 = 121$ vertices.
+Take the full 3-ary tree of the tournament in @exm-full-m-ary-tree.
+Its internal vertices are the games,
+and its $l = 81$ leaves are the players.
+By @thm-full-m-ary-count, $81 = (3 - 1) i + 1$,
+so there are $i = 40$ games,
+as @sol-three-player-games found.
+The tree has $n = 3 \cdot 40 + 1 = 121$ vertices.
 The same count works for any number of players that a full 3-ary tree can have as leaves,
 without listing the rounds.
 

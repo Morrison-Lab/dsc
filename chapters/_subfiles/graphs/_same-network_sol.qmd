@@ -3,8 +3,8 @@
 Yes.
 In the first list, the cables join the computers in the order $1, 2, 3, 4, 5$ and back to $1$.
 In the second list, they join $p, r, t, q, s$ and back to $p$.
-So naming $1, 2, 3, 4, 5$ as $p, r, t, q, s$, in that order,
-turns each cable of the first list into a cable of the second:
+Name $1, 2, 3, 4, 5$ as $p, r, t, q, s$, in that order.
+Then each cable of the first list becomes a cable of the second:
 
 $$
 \set{1, 2} \mapsto \set{p, r}, \quad
@@ -14,6 +14,8 @@ $$
 \set{5, 1} \mapsto \set{s, p}.
 $$
 
-Both lists have five cables, so every cable of the second list is the image of one of the first.
+These are five different cables of the second list,
+and it has only five,
+so every cable of the second list comes from one of the first.
 
 :::

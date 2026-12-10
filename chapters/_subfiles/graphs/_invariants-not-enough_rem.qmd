@@ -5,10 +5,12 @@
 
 Two graphs can share some invariants and still not be isomorphic.
 The cycle graph $C_6$ (@def-cycle-graph) and a graph made of two triangles with no edge between them
-each have six vertices, six edges, and every degree equal to 2,
-but $C_6$ is connected (@def-connected) and the two triangles are not,
+each have six vertices, six edges, and every degree equal to 2.
+But $C_6$ is connected (@def-connected),
+and the two triangles are not,
 so by @thm-isomorphism-invariants they are not isomorphic.
-When the invariants we check all agree, the graphs may or may not be isomorphic,
+When the invariants we check all agree,
+the graphs may or may not be isomorphic,
 and only an isomorphism shows that they are.
 
 :::

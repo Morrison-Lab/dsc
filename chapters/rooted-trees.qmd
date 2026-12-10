@@ -166,6 +166,14 @@ The proof that a tree with $n$ vertices has $n - 1$ edges, the other proofs, the
 
 {{< slidebreak >}}
 
+{{< include _subfiles/trees/_full-m-ary-tree_def.qmd >}}
+
+{{< slidebreak >}}
+
+{{< include _subfiles/trees/_full-m-ary-tree_exm.qmd >}}
+
+{{< slidebreak >}}
+
 {{< include _subfiles/trees/_full-m-ary-count_thm.qmd >}}
 
 {{< slidebreak >}}
