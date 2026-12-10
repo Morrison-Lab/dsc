@@ -1,0 +1,41 @@
+::: {#thm-full-m-ary-count}
+#### Counting the vertices of a full $m$-ary tree
+
+A full $m$-ary tree (@def-m-ary-tree) with $i$ internal vertices (@def-internal-vertex) has
+
+$$
+n = m i + 1 \text{ vertices}
+\quad\text{and}\quad
+l = (m - 1) i + 1 \text{ leaves}
+$$
+
+(@def-tree-leaf).
+
+:::
+
+::: {.content-hidden when-format="revealjs"}
+
+{{< slidebreak >}}
+
+::: proof
+
+Every vertex other than the root $r$ has exactly one parent (@def-tree-parent),
+and that parent has a child, so it is an internal vertex.
+So the sets of children of the $i$ internal vertices have no vertex in common, and together they hold every vertex except $r$.
+Each of these $i$ sets has $m$ vertices, so $n - 1 = m i$, and $n = m i + 1$.
+
+Every vertex is either a leaf, with no children, or an internal vertex, with at least one, and not both.
+So
+
+$$
+\ba
+l
+&= n - i
+\\&= (m i + 1) - i
+\\&= (m - 1) i + 1.
+\ea
+$$
+
+:::
+
+:::

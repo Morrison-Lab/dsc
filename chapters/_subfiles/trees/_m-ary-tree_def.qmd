@@ -1,0 +1,11 @@
+::: {#def-m-ary-tree}
+#### $m$-ary tree
+
+Let $m$ be a positive integer.
+A rooted tree (@def-rooted-tree) is an **[$m$-ary tree](https://en.wikipedia.org/wiki/M-ary_tree)** [@wikipedia_m_ary_tree]
+if every vertex has at most $m$ children (@def-tree-child).
+It is a **[full](https://en.wiktionary.org/wiki/full) [$m$-ary tree](https://en.wikipedia.org/wiki/M-ary_tree)**
+if every internal vertex (@def-internal-vertex) has exactly $m$ children.
+The name follows *binary* ($m = 2$) and *ternary* ($m = 3$), from the Latin suffix *-arius*, "of so many".
+
+:::

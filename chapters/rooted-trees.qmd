@@ -1,6 +1,6 @@
 ---
 title: "Rooted Trees"
-subtitle: "Roots, parents and children, leaves, subtrees, levels and height, and counting edges"
+subtitle: "Roots, parents and children, leaves, subtrees, levels and height, counting edges, and full m-ary trees"
 format:
   html: default
   revealjs:
@@ -21,7 +21,8 @@ These come from Kameron Decker Harris's Fall 2026 lecture notes on trees:
 - rooted trees, with the root, parents, children, ancestors, descendants, leaves, internal vertices and subtrees,
   and the fact that choosing a different root gives a different rooted tree;
 - the level of a vertex and the height of a rooted tree;
-- the theorem that a tree with $n$ vertices has $n - 1$ edges.
+- the theorem that a tree with $n$ vertices has $n - 1$ edges;
+- $m$-ary and full $m$-ary trees, and the counts of vertices and leaves of a full $m$-ary tree from its internal vertices.
 
 Siblings are left out.
 The proof that a tree with $n$ vertices has $n - 1$ edges, the other proofs, the examples and the exercises are new.
@@ -146,6 +147,30 @@ The proof that a tree with $n$ vertices has $n - 1$ edges, the other proofs, the
 {{< slidebreak >}}
 
 {{< include _subfiles/trees/_tree-edges_exm.qmd >}}
+
+# Full $m$-ary trees {#sec-m-ary-trees}
+
+{{< include _subfiles/trees/_three-player-games_exr.qmd >}}
+
+{{< slidebreak >}}
+
+{{< include _subfiles/trees/_three-player-games_sol.qmd >}}
+
+{{< slidebreak >}}
+
+{{< include _subfiles/trees/_m-ary-tree_def.qmd >}}
+
+{{< slidebreak >}}
+
+{{< include _subfiles/trees/_m-ary-tree_exm.qmd >}}
+
+{{< slidebreak >}}
+
+{{< include _subfiles/trees/_full-m-ary-count_thm.qmd >}}
+
+{{< slidebreak >}}
+
+{{< include _subfiles/trees/_full-m-ary-count_exm.qmd >}}
 
 # References {.unnumbered}
 
