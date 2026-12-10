@@ -12,5 +12,10 @@
   a standard upper-division textbook,
   covers finite automata, nondeterminism, regular expressions and nonregular languages in Chapter 1,
   then goes on to context-free languages, Turing machines, computability and complexity.
+- Anil Maheshwari and Michiel Smid's [*Introduction to Theory of Computation*](http://cglab.ca/~michiel/TheoryOfComputation/),
+  a free textbook for their course at Carleton University,
+  covers deterministic and nondeterministic finite automata, regular expressions and the pumping lemma in Chapter 2,
+  with exercises at the end of the chapter,
+  then goes on to context-free languages, Turing machines, decidability and complexity.
 
 :::
