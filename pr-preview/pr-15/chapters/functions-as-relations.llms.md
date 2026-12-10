@@ -1,0 +1,164 @@
+# Functions as Relations
+
+Code
+
+A function as a relation with one output for each input, and injective, surjective and bijective functions
+
+Published
+
+Last modified: 2026-12-10 00:12:31 (PST)
+
+> **NOTE:**
+>
+> These come from Kameron Decker Harris’s Fall 2026 lecture notes on relations:
+>
+> - a function from $A$ to $B$ as a relation that relates each element of $A$ to exactly one element of $B$;
+> - the domain, codomain and range of a function;
+> - injective, surjective and bijective functions.
+>
+> The exercises, the other examples, the Racket functions and the proofs are new.
+
+# 1 Functions as relations
+
+> **NOTE:**
+>
+> **Exercise 1 (How many does each one beat?)** In the relation $B$ of [Example: The relation “beats”](../chapters/relations.llms.md#exm-beats), how many elements of $G$ does each element of $G$ beat?
+
+> **NOTE:**
+>
+> *Solution 1*. Exactly one each: rock beats only scissors, paper beats only rock, and scissors beats only paper. So “the element that $a$ beats” names one element of $G$ for each $a \in G$, which is what a function ([Definition: Function, map, mapping, transformation](https://morrison-lab.github.io/mcs/chapters/functions.html#def-function)) from $G$ to $G$ does.
+
+> **NOTE:**
+>
+> **Example 1 (The graph of a length function)** Let $\operatorname{len}_K : K \to \mathbb{N}$ ([Definition: Function, map, mapping, transformation](https://morrison-lab.github.io/mcs/chapters/functions.html#def-function), [Definition: Natural numbers](https://morrison-lab.github.io/mcs/chapters/sets.html#def-natural-numbers)) give the length of each word of the set $K$ of [Exercise: Words of the same length](../chapters/equivalence-relations.llms.md#exr-same-length), so $\operatorname{len}_K(a) = \operatorname{len}(a)$, as in [Example: Having the same length is an equivalence relation](../chapters/equivalence-relations.llms.md#exm-same-length). Its [domain](https://morrison-lab.github.io/mcs/chapters/functions.html#def-domain) is $K$ and its [codomain](https://morrison-lab.github.io/mcs/chapters/functions.html#def-codomain) is $\mathbb{N}$. Its graph ([Definition: Graph of a function](https://morrison-lab.github.io/mcs/chapters/functions.html#def-graph)) is the set of six pairs
+>
+> $${\mathopen{}\left\{(\text{if}, 2), (\text{let}, 3), (\text{cond}, 4), (\text{list}, 4), (\text{cons}, 4), (\text{define}, 6)\right\}\mathclose{}},$$
+>
+> a subset of $K \times \mathbb{N}$, and so a relation from $K$ to $\mathbb{N}$ ([Definition: Relation from one set to another](../chapters/relations.llms.md#def-binary-relation)). Each word appears as the first entry of exactly one pair.
+
+> **NOTE:**
+>
+> *Remark 1* (Two uses of the word “graph”). The graph of a function ([Definition: Graph of a function](https://morrison-lab.github.io/mcs/chapters/functions.html#def-graph)) is a set of ordered pairs: the relation that the function gives. The directed graph of a relation ([Definition: Directed graph of a relation](../chapters/relations.llms.md#def-relation-digraph)) is a drawing of a relation on a set, with points and arrows. The two share a word but are different things. For a function from a set to itself, the directed graph of its graph draws one arrow from each point.
+
+> **NOTE:**
+>
+> **Theorem 1 (Functions are relations with one output per input)** Let $A$ and $B$ be sets, and let $R$ be a relation from $A$ to $B$ ([Definition: Relation from one set to another](../chapters/relations.llms.md#def-binary-relation)). Then $R$ is the graph ([Definition: Graph of a function](https://morrison-lab.github.io/mcs/chapters/functions.html#def-graph)) of a function $f : A \to B$ ([Definition: Function, map, mapping, transformation](https://morrison-lab.github.io/mcs/chapters/functions.html#def-function)) if and only if each $a \in A$ is related by $R$ to exactly one $b \in B$. That function is then the only one whose graph is $R$.
+
+> **NOTE:**
+>
+> *Proof*. ($\Rightarrow$) Suppose $R = {\mathopen{}\left\{(a, f(a)) : a \in A\right\}\mathclose{}}$ for a function $f : A \to B$, and let $a \in A$. Then $a \mathrel{R} f(a)$. If also $a \mathrel{R} b$, then $(a, b) = (a', f(a'))$ for some $a' \in A$, so $a' = a$ and $b = f(a)$ ([Definition: Ordered pair](https://morrison-lab.github.io/mcs/chapters/sets.html#def-ordered-pair)). So $f(a)$ is the only element of $B$ related to $a$.
+>
+> ($\Leftarrow$) Suppose each $a \in A$ is related to exactly one element of $B$, and let $f(a)$ be that element. Then $f$ assigns exactly one element of $B$ to each $a \in A$, so it is a function $f : A \to B$. Its graph is $R$, since $(a, b) \in R$ exactly when $b$ is the element related to $a$, which is $f(a)$.
+>
+> Two functions $f, g : A \to B$ with the same graph $R$ have $f(a) = g(a)$ for every $a \in A$, since each is the one element related to $a$ by $R$. So they are the same function.
+
+> **NOTE:**
+>
+> **Example 2 (Relations that are functions and relations that are not)**  
+>
+> - The relation $B$ of [Example: The relation “beats”](../chapters/relations.llms.md#exm-beats) relates each element of $G$ to exactly one element, as [Solution 1](#sol-beats-one) found. By [Theorem 1](#thm-function-relation), it is the graph of a function $b : G \to G$, with $b(\text{rock}) = \text{scissors}$, $b(\text{scissors}) = \text{paper}$ and $b(\text{paper}) = \text{rock}$.
+> - The relation $H$ of [Example: Words and their letters](../chapters/relations.llms.md#exm-word-letters) is not the graph of a function from $W$ to $L$, since cat is related to two letters, c and t.
+> - The relation $P$ of [Example: Parents in a family](../chapters/relations.llms.md#exm-parent) is not the graph of a function from $F$ to $F$, for two reasons: Ada is related to two people, and Dev is related to none.
+
+> **NOTE:**
+>
+> **Example 3 (Checking for one output per input in Racket)** `(for/sum ([x L]) body)` evaluates `body` once for each element `x` of the list `L`, and returns the sum of the values. With a finite relation stored as a list of pairs, as in [Exercise: Looking up a pair](../chapters/relation-properties.llms.md#exr-racket-member), `count-outputs` uses it to count the pairs whose first entry is `a`, and `function?` uses `for/and` ([Example: Checking properties in Racket](../chapters/relation-properties.llms.md#exm-racket-properties)) to check the condition of [Theorem 1](#thm-function-relation) for each element of the list `A`:
+>
+> ``` racket
+> (define (count-outputs R a)
+>   (for/sum ([p R])
+>     (if (equal? (first p) a) 1 0)))
+>
+> (define (function? A R)
+>   (for/and ([a A])
+>     (= (count-outputs R a) 1)))
+> ```
+>
+> Store the relation $B$ of [Example: The relation “beats”](../chapters/relations.llms.md#exm-beats) as in [Exercise: Looking up a pair](../chapters/relation-properties.llms.md#exr-racket-member):
+>
+> ``` racket
+> (define beats
+>   (list (list 'rock 'scissors)
+>         (list 'scissors 'paper)
+>         (list 'paper 'rock)))
+> ```
+>
+> `(count-outputs beats a)` is 1 for each of the three elements, so `function?` returns `#t`, as [Example 2](#exm-function-or-not) found:
+>
+> ``` racket
+> (count-outputs beats 'rock)
+> ; 1
+> (count-outputs beats 'paper)
+> ; 1
+> (count-outputs beats 'scissors)
+> ; 1
+> (function? (list 'rock 'paper 'scissors) beats)
+> ; #t
+> ```
+
+> **NOTE:**
+>
+> **Example 4 (The images of two functions)**  
+>
+> - The function $\operatorname{len}_K : K \to \mathbb{N}$ of [Example 1](#exm-graph-length) has the image ([Definition: Image](https://morrison-lab.github.io/mcs/chapters/functions.html#def-image)) $\operatorname{len}_K(K) = {\mathopen{}\left\{2, 3, 4, 6\right\}\mathclose{}}$, the lengths that occur. Most natural numbers, such as 1 and 5, are in its codomain ([Definition: Codomain](https://morrison-lab.github.io/mcs/chapters/functions.html#def-codomain)) $\mathbb{N}$ but not in its image.
+> - The function $b : G \to G$ of [Example 2](#exm-function-or-not) has [domain](https://morrison-lab.github.io/mcs/chapters/functions.html#def-domain) and codomain $G$, and its image is all of $G$, since each element of $G$ is beaten by some element.
+
+> **NOTE:**
+>
+> **Exercise 2 (Writing a string twice)** Let ${\mathopen{}\left\{0, 1\right\}\mathclose{}}^*$ be the set of strings over the alphabet ${\mathopen{}\left\{0, 1\right\}\mathclose{}}$ ([Definition: String](https://morrison-lab.github.io/mcs/chapters/recursion.html#def-string), [Definition: Alphabet](https://morrison-lab.github.io/mcs/chapters/recursion.html#def-alphabet)), and let $\operatorname{dup} : {\mathopen{}\left\{0, 1\right\}\mathclose{}}^* \to {\mathopen{}\left\{0, 1\right\}\mathclose{}}^*$ write a string twice: $\operatorname{dup}(s) = s s$, the string $s$ followed by $s$. For example, $\operatorname{dup}(01) = 0101$. Is there a string $s \in {\mathopen{}\left\{0, 1\right\}\mathclose{}}^*$ with $\operatorname{dup}(s) = 010$?
+
+> **NOTE:**
+>
+> *Solution 2*. No. If $s$ has $n$ symbols, then $\operatorname{dup}(s) = s s$ has $2n$ symbols, an even number. The string $010$ has 3 symbols, an odd number, so it is not $\operatorname{dup}(s)$ for any $s$. So $010$ is in the codomain ${\mathopen{}\left\{0, 1\right\}\mathclose{}}^*$ of $\operatorname{dup}$ but not in its image ([Definition: Image](https://morrison-lab.github.io/mcs/chapters/functions.html#def-image)).
+
+> **NOTE:**
+>
+> **Definition 1 (Injective function (one-to-one function))** A function $f : A \to B$ ([Definition: Function, map, mapping, transformation](https://morrison-lab.github.io/mcs/chapters/functions.html#def-function)) is **injective** ([Wikipedia contributors 2026b](#ref-wikipedia_injective_function)) (also called **one-to-one**) if, for all $a, a' \in A$, $f(a) = f(a')$ implies $a = a'$.
+
+> **NOTE:**
+>
+> **Example 5 (Injective or not)** By its contrapositive ([Definition: Contrapositive](https://morrison-lab.github.io/mcs/chapters/contrapositive-contradiction.html#def-contrapositive)), a function is injective ([Definition 1](#def-injective)) exactly when different inputs always give different outputs.
+>
+> - The function $\operatorname{dup}$ of [Exercise 2](#exr-dup-odd) is injective. Suppose $\operatorname{dup}(s) = \operatorname{dup}(t)$, so $s s = t t$. The two sides have the same length, so $s$ and $t$ have the same length $n$, and the first $n$ symbols of each side are $s$ on the left and $t$ on the right. So $s = t$.
+> - The function $\operatorname{len}_K$ of [Example 1](#exm-graph-length) is not injective, since $\operatorname{len}_K(\text{cond}) = \operatorname{len}_K(\text{list}) = 4$ but $\text{cond} \ne \text{list}$.
+> - The function $\operatorname{len} : {\mathopen{}\left\{0, 1\right\}\mathclose{}}^* \to \mathbb{N}$ that gives the length of a [string](https://morrison-lab.github.io/mcs/chapters/recursion.html#def-string), its number of symbols, as for the length of a list ([Definition: Length of a list](https://morrison-lab.github.io/mcs/chapters/recursion.html#def-list-length)), is not injective, since $\operatorname{len}(01) = \operatorname{len}(10) = 2$.
+
+> **NOTE:**
+>
+> **Definition 2 (Surjective function (onto function))** A function $f : A \to B$ ([Definition: Function, map, mapping, transformation](https://morrison-lab.github.io/mcs/chapters/functions.html#def-function)) is **surjective** ([Wikipedia contributors 2026c](#ref-wikipedia_surjective_function)) (also called **onto**) if, for every $b \in B$, there is some $a \in A$ with $f(a) = b$.
+
+> **NOTE:**
+>
+> **Example 6 (Surjective or not)** A function is surjective ([Definition 2](#def-surjective)) exactly when its image ([Definition: Image](https://morrison-lab.github.io/mcs/chapters/functions.html#def-image)) is its whole codomain ([Definition: Codomain](https://morrison-lab.github.io/mcs/chapters/functions.html#def-codomain)).
+>
+> - The function $\operatorname{len} : {\mathopen{}\left\{0, 1\right\}\mathclose{}}^* \to \mathbb{N}$ of [Example 5](#exm-injective-or-not) is surjective: for each $n \ge 0$, the string of $n$ zeros has length $n$.
+> - The function $\operatorname{dup}$ of [Exercise 2](#exr-dup-odd) is not surjective, since $010$ is not in its image ([Solution 2](#sol-dup-odd)).
+> - The function $\operatorname{len}_K$ of [Example 1](#exm-graph-length) is not surjective, since no word of $K$ has length 5.
+
+> **NOTE:**
+>
+> **Definition 3 (Bijective function (bijection))** A function $f : A \to B$ ([Definition: Function, map, mapping, transformation](https://morrison-lab.github.io/mcs/chapters/functions.html#def-function)) is **bijective** ([Wikipedia contributors 2026a](#ref-wikipedia_bijection)) (also called a **bijection**) if it is injective ([Definition 1](#def-injective)) and surjective ([Definition 2](#def-surjective)).
+
+> **NOTE:**
+>
+> **Example 7 (Bijective or not)**  
+>
+> - Let $\operatorname{flip} : {\mathopen{}\left\{0, 1\right\}\mathclose{}}^* \to {\mathopen{}\left\{0, 1\right\}\mathclose{}}^*$ change every 0 of a string to 1 and every 1 to 0, so that $\operatorname{flip}(0010) = 1101$. Flipping twice changes each symbol back, so $\operatorname{flip}(\operatorname{flip}(s)) = s$ for every $s \in {\mathopen{}\left\{0, 1\right\}\mathclose{}}^*$. It follows that $\operatorname{flip}$ is bijective ([Definition 3](#def-bijective)). It is injective, since $\operatorname{flip}(s) = \operatorname{flip}(t)$ gives $s = \operatorname{flip}(\operatorname{flip}(s)) = \operatorname{flip}(\operatorname{flip}(t)) = t$. It is surjective, since each $s \in {\mathopen{}\left\{0, 1\right\}\mathclose{}}^*$ is $\operatorname{flip}(t)$ for $t = \operatorname{flip}(s)$.
+> - The function $b : G \to G$ of [Example 2](#exm-function-or-not) is bijective: its three values are the three different elements of $G$.
+> - The functions $\operatorname{dup}$, $\operatorname{len}$ and $\operatorname{len}_K$ of [Example 5](#exm-injective-or-not) are not bijective, since each fails to be injective or fails to be surjective.
+
+# Definitions on this page
+
+- [Definition 1 (Injective function (one-to-one function))](#def-injective)
+- [Definition 2 (Surjective function (onto function))](#def-surjective)
+- [Definition 3 (Bijective function (bijection))](#def-bijective)
+
+# References
+
+Wikipedia contributors. 2026a. *Bijection — Wikipedia, the Free Encyclopedia*. <https://en.wikipedia.org/wiki/Bijection>.
+
+Wikipedia contributors. 2026b. *Injective Function — Wikipedia, the Free Encyclopedia*. <https://en.wikipedia.org/wiki/Injective_function>.
+
+Wikipedia contributors. 2026c. *Surjective Function — Wikipedia, the Free Encyclopedia*. <https://en.wikipedia.org/wiki/Surjective_function>.
+
+Back to top
