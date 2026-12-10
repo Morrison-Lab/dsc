@@ -1,8 +1,9 @@
 # Thin caller of Morrison-Lab/gha's definition Wiktionary-link check.
 #
 # psw's defining-terms rule links the bolded term of each `#def-` div to its
-# Wiktionary entry, and for a defined phrase links each meaningful word and
-# subphrase to its own entry (Ezra, 2026-11-06 and 2026-12-09).
+# Wiktionary entry; for a defined phrase, it links the longest whole-word
+# subphrases that have entries, down to single words, and a phrase with its
+# own entry is linked whole (Ezra, 2026-11-06 and 2026-12-09).
 # The check flags a definition a PR edits whose bolded term lacks those links,
 # whose content word with no entry is not marked
 # `<!-- wiktionary-link: no-entry: <word> -->`,
