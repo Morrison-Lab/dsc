@@ -6,7 +6,7 @@ Vertices and edges, loops and parallel edges, directed graphs, and degree
 
 Published
 
-Last modified: 2026-12-09 17:09:48 (PST)
+Last modified: 2026-12-09 17:23:53 (PST)
 
 > **NOTE:**
 >
