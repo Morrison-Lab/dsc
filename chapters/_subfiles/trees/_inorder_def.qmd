@@ -1,7 +1,7 @@
 ::: {#def-inorder}
 #### Inorder
 
-The **inorder** $\operatorname{inorder}(T)$ of a binary tree $T$ (@def-binary-tree) [@wikipedia_tree_traversal]
+The **[inorder](https://en.wiktionary.org/wiki/inorder)** $\operatorname{inorder}(T)$ of a binary tree $T$ (@def-binary-tree) [@wikipedia_tree_traversal]
 is the list (@def-list) of the labels of its vertices defined recursively by
 
 $$

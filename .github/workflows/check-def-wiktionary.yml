@@ -1,0 +1,40 @@
+# Thin caller of Morrison-Lab/gha's definition Wiktionary-link check.
+#
+# psw's defining-terms rule links the bolded term of each `#def-` div to its
+# Wiktionary entry. For a defined phrase, read from the first word, it links
+# the longest run of words with a Wiktionary entry or, failing that, a
+# Wikipedia article, then repeats from the next word; a phrase with its own
+# entry or article gets one link (Ezra, 2026-11-06, 2026-12-09 and 2026-12-10).
+# The check flags a definition a PR edits whose bolded term lacks those links,
+# whose content word with neither is not marked
+# `<!-- wiktionary-link: no-entry: <word> -->`,
+# or that links a Wiktionary page or Wikipedia article that does not exist.
+# Blocking. A phrase whose entry has another meaning takes
+# `<!-- wiktionary-link: wrong-sense: <phrase> -->`.
+#
+# Why it exists: before December 2026 almost no definition linked
+# Wiktionary, because the rule was prose only and no repo ran the check
+# (https://github.com/Morrison-Lab/gha/pull/2381).
+# A manual run scans the whole tree.
+
+name: Check definition Wiktionary links
+
+on:
+  pull_request:
+  workflow_dispatch:
+
+concurrency:
+  group: ${{ github.workflow }}-${{ github.event.pull_request.number || github.ref }}
+  cancel-in-progress: ${{ github.event_name == 'pull_request' }}
+
+jobs:
+  check:
+    permissions:
+      contents: read
+    uses: Morrison-Lab/gha/.github/workflows/check-def-wiktionary.yml@v3
+    with:
+      # Vendored and submodule files are not ours to edit.
+      globs: "*.qmd :(exclude)_extensions :(exclude)latex-macros :(exclude)mds :(exclude)mcs"
+      fail: true
+      # A manual run has no PR to diff against; make it report the whole tree.
+      whole-tree: ${{ github.event_name == 'workflow_dispatch' }}

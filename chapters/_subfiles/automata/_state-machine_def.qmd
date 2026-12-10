@@ -1,7 +1,7 @@
 ::: {#def-state-machine}
 #### State machine
 
-A **state machine** $M = (S, \Sigma, \delta, s_0)$ consists of
+A **[state machine](https://en.wiktionary.org/wiki/state_machine)** $M = (S, \Sigma, \delta, s_0)$ consists of
 
 - a nonempty finite set $S$ (@def-set), whose elements are called *states*;
 - an alphabet $\Sigma$ (@def-alphabet), whose symbols are called *inputs*;
