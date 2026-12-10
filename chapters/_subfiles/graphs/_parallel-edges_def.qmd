@@ -1,7 +1,7 @@
 ::: {#def-parallel-edges}
 #### Parallel edges
 
-Two different edges of a graph (@def-graph-vertices-edges) are **parallel edges** [@wikipedia_multiple_edges]
+Two different edges of a graph (@def-graph-vertices-edges) are **[parallel](https://en.wiktionary.org/wiki/parallel) [edges](https://en.wiktionary.org/wiki/edges)** [@wikipedia_multiple_edges]
 if they have the same set of endpoints.
 
 :::

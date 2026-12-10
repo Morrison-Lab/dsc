@@ -1,7 +1,7 @@
 ::: {#def-graph-vertices-edges}
 #### Graph
 
-A **graph** $G = (V, E)$ [@wikipedia_graph_discrete_mathematics] consists of
+A **[graph](https://en.wiktionary.org/wiki/graph)** $G = (V, E)$ [@wikipedia_graph_discrete_mathematics] consists of
 
 - a nonempty finite set $V$ (@def-finite-set), whose elements are called the *vertices* of $G$;
 - a finite set $E$, whose elements are called the *edges* of $G$;

@@ -2,7 +2,7 @@
 #### Walk
 
 Let $G$ be a graph (@def-graph-vertices-edges) and let $n \ge 0$ be an integer.
-A **walk** of length $n$ from a vertex $u$ to a vertex $v$ [@wikipedia_path_graph_theory] is a sequence
+A **[walk](https://en.wiktionary.org/wiki/walk)** of length $n$ from a vertex $u$ to a vertex $v$ [@wikipedia_path_graph_theory] is a sequence
 
 $$
 v_0, e_1, v_1, e_2, v_2, \ldots, e_n, v_n
