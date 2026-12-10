@@ -1,14 +1,16 @@
 # Thin caller of Morrison-Lab/gha's definition Wiktionary-link check.
 #
 # psw's defining-terms rule links the bolded term of each `#def-` div to its
-# Wiktionary entry; for a defined phrase, it links the longest whole-word
-# subphrases that have entries, down to single words, and a phrase with its
-# own entry is linked whole (Ezra, 2026-11-06 and 2026-12-09).
+# Wiktionary entry. For a defined phrase, read from the first word, it links
+# the longest run of words with a Wiktionary entry or, failing that, a
+# Wikipedia article, then repeats from the next word; a phrase with its own
+# entry or article gets one link (Ezra, 2026-11-06, 2026-12-09 and 2026-12-10).
 # The check flags a definition a PR edits whose bolded term lacks those links,
-# whose content word with no entry is not marked
+# whose content word with neither is not marked
 # `<!-- wiktionary-link: no-entry: <word> -->`,
-# or that links a Wiktionary page that does not exist. Blocking.
-# Mark a wrong-sense entry with `<!-- wiktionary-link: allow: <reason> -->`.
+# or that links a Wiktionary page or Wikipedia article that does not exist.
+# Blocking. A phrase whose entry has another meaning takes
+# `<!-- wiktionary-link: wrong-sense: <phrase> -->`.
 #
 # Why it exists: before December 2026 almost no definition linked
 # Wiktionary, because the rule was prose only and no repo ran the check
