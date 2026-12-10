@@ -10,8 +10,9 @@
 # or that links a Wiktionary page that does not exist. Blocking.
 # Mark a wrong-sense entry with `<!-- wiktionary-link: allow: <reason> -->`.
 #
-# Why it exists: in December 2026 mcs had only 1 of 155 definitions linking
-# Wiktionary, because the rule was prose only.
+# Why it exists: before December 2026 almost no definition linked
+# Wiktionary, because the rule was prose only and no repo ran the check
+# (https://github.com/Morrison-Lab/gha/pull/2381).
 # A manual run scans the whole tree.
 
 name: Check definition Wiktionary links
