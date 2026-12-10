@@ -6,7 +6,7 @@ State-transition tables, and running automata in Racket
 
 Published
 
-Last modified: 2026-12-09 20:46:18 (PST)
+Last modified: 2026-12-10 00:40:48 (PST)
 
 > **NOTE:**
 >
@@ -210,6 +210,7 @@ Last modified: 2026-12-09 20:46:18 (PST)
 > - Jeff Erickson’s [*Models of Computation* notes](https://jeffe.cs.illinois.edu/teaching/algorithms/), for the University of Illinois course CS 374, cover strings, regular languages, and deterministic and nondeterministic finite automata in more depth.
 > - Alan Doerr and Kenneth Levasseur’s [*Applied Discrete Structures*](https://discretemath.org/) treats automata as algebraic structures in Chapter 14.
 > - Michael Sipser’s [*Introduction to the Theory of Computation*](https://math.mit.edu/~sipser/book.html) (3rd ed., Cengage, 2012), a standard upper-division textbook, covers finite automata, nondeterminism, regular expressions and nonregular languages in Chapter 1, then goes on to context-free languages, Turing machines, computability and complexity.
+> - Anil Maheshwari and Michiel Smid’s [*Introduction to Theory of Computation*](https://cglab.ca/~michiel/TheoryOfComputation/), a free textbook for their course at Carleton University, covers deterministic and nondeterministic finite automata, regular expressions and the pumping lemma in Chapter 2, with exercises at the end of the chapter, then goes on to context-free languages, Turing machines, decidability and complexity.
 
 # Definitions on this page
 
