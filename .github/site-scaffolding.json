@@ -3,6 +3,13 @@
   "source_ref": "main",
   "files": [
     {
+      "path": "topic-neighborhoods.lua",
+      "source_path": "topic-neighborhoods.lua",
+      "commit": "f5cce2e049adbc00351ce9c65ad78c2e6e996a94",
+      "sha256": "bac0392eb4815ca1dd20f467a86d2b5aaa4f12b663dc6f2f497a381f969bd893",
+      "source_url": "https://github.com/Morrison-Lab/qwt/blob/f5cce2e049adbc00351ce9c65ad78c2e6e996a94/topic-neighborhoods.lua"
+    },
+    {
       "path": ".github/ISSUE_TEMPLATE/report-an-error.yml",
       "source_path": ".github/ISSUE_TEMPLATE/report-an-error.yml",
       "commit": "0cfef5de551ce2671434ce083c3d26030ea98dcb",
