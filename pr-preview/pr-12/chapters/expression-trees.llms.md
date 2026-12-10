@@ -6,7 +6,7 @@ Expression trees, and the infix, prefix and postfix forms of an expression
 
 Published
 
-Last modified: 2026-12-09 18:02:00 (PST)
+Last modified: 2026-12-09 18:17:15 (PST)
 
 > **NOTE:**
 >
@@ -70,7 +70,7 @@ Last modified: 2026-12-09 18:02:00 (PST)
 
 > **NOTE:**
 >
-> **Definition 3 (Stack)** A **stack** ([Wikipedia contributors 2026c](#ref-wikipedia_stack_abstract_data_type)) is a list that a program changes in only two ways: it adds an element at the front of the list, which is called *pushing* the element, and it removes the element at the front, which is called *popping* it. So the last element pushed is the first one popped, as with a stack of plates. A queue ([Definition: Queue](../chapters/graph-search.llms.md#def-queue)), in contrast, adds at the back.
+> **Definition 3 (Stack)** A **[stack](https://en.wiktionary.org/wiki/stack)** ([Wikipedia contributors 2026c](#ref-wikipedia_stack_abstract_data_type)) is a list that a program changes in only two ways: it adds an element at the front of the list, which is called *pushing* the element, and it removes the element at the front, which is called *popping* it. So the last element pushed is the first one popped, as with a stack of plates. A queue ([Definition: Queue](../chapters/graph-search.llms.md#def-queue)), in contrast, adds at the back.
 
 > **NOTE:**
 >

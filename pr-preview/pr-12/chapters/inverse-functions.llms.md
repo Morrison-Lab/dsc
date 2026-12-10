@@ -6,7 +6,7 @@ The identity function, inverse functions, and composing functions
 
 Published
 
-Last modified: 2026-12-09 18:02:00 (PST)
+Last modified: 2026-12-09 18:17:15 (PST)
 
 > **NOTE:**
 >
@@ -24,7 +24,7 @@ Last modified: 2026-12-09 18:02:00 (PST)
 
 > **NOTE:**
 >
-> **Definition 1 (Identity function)** The **identity function** on a set $A$ ([Wikipedia contributors 2026](#ref-wikipedia_identity_function)) is the function $\operatorname{id}_A : A \to A$ ([Definition: Function, map, mapping, transformation](https://morrison-lab.github.io/mcs/chapters/functions.html#def-function)) with $\operatorname{id}_A(a) = a$ for every $a \in A$.
+> **Definition 1 (Identity function)** The **[identity function](https://en.wiktionary.org/wiki/identity_function)** on a set $A$ ([Wikipedia contributors 2026](#ref-wikipedia_identity_function)) is the function $\operatorname{id}_A : A \to A$ ([Definition: Function, map, mapping, transformation](https://morrison-lab.github.io/mcs/chapters/functions.html#def-function)) with $\operatorname{id}_A(a) = a$ for every $a \in A$.
 
 > **NOTE:**
 >

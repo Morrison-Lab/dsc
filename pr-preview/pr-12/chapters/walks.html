@@ -207,6 +207,26 @@ div.csl-indent {
 <meta name="rainbow-parens" data-math="true" data-code="*">
 <script type="application/json" id="xref-previews-config">{"kinds":["def","thm","lem","cor","prp","cnj","exm","exr","sol","rem","alg","fig","tbl","lst","eq","sec"],"sites":["https://morrison-lab.github.io/"]}</script>
 <style>
+div.callout-cnj.callout {
+  border-left-color: #558B2F;
+}
+div.callout-cnj.callout-style-default .callout-header {
+  background-color: rgba(85, 139, 47, 0.13);
+}
+div.callout-cnj .callout-toggle::before {  background-image: url('data:image/svg+xml,<svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="rgb(33, 37, 41)" class="bi bi-chevron-down" viewBox="0 0 16 16"><path fill-rule="evenodd" d="M1.646 4.646a.5.5 0 0 1 .708 0L8 10.293l5.646-5.647a.5.5 0 0 1 .708.708l-6 6a.5.5 0 0 1-.708 0l-6-6a.5.5 0 0 1 0-.708z"/></svg>');}
+div.callout-cnj.callout-style-default .callout-icon::before, div.callout-cnj.callout-titled .callout-icon::before {
+  background-image: url('data:image/svg+xml,<svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="%23558B2F" class="bi bi-exclamation-triangle" viewBox="0 0 16 16"><path d="M7.938 2.016A.13.13 0 0 1 8.002 2a.13.13 0 0 1 .063.016.146.146 0 0 1 .054.057l6.857 11.667c.036.06.035.124.002.183a.163.163 0 0 1-.054.06.116.116 0 0 1-.066.017H1.146a.115.115 0 0 1-.066-.017.163.163 0 0 1-.054-.06.176.176 0 0 1 .002-.183L7.884 2.073a.147.147 0 0 1 .054-.057zm1.044-.45a1.13 1.13 0 0 0-1.96 0L.165 13.233c-.457.778.091 1.767.98 1.767h13.713c.889 0 1.438-.99.98-1.767L8.982 1.566z"/></svg>');
+}
+div.callout-exr.callout {
+  border-left-color: #FFA500;
+}
+div.callout-exr.callout-style-default .callout-header {
+  background-color: rgba(255, 165, 0, 0.13);
+}
+div.callout-exr .callout-toggle::before {  background-image: url('data:image/svg+xml,<svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="rgb(33, 37, 41)" class="bi bi-chevron-down" viewBox="0 0 16 16"><path fill-rule="evenodd" d="M1.646 4.646a.5.5 0 0 1 .708 0L8 10.293l5.646-5.647a.5.5 0 0 1 .708.708l-6 6a.5.5 0 0 1-.708 0l-6-6a.5.5 0 0 1 0-.708z"/></svg>');}
+div.callout-exr.callout-style-default .callout-icon::before, div.callout-exr.callout-titled .callout-icon::before {
+  background-image: url('data:image/svg+xml,<svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="%23FFA500" class="bi bi-exclamation-triangle" viewBox="0 0 16 16"><path d="M7.938 2.016A.13.13 0 0 1 8.002 2a.13.13 0 0 1 .063.016.146.146 0 0 1 .054.057l6.857 11.667c.036.06.035.124.002.183a.163.163 0 0 1-.054.06.116.116 0 0 1-.066.017H1.146a.115.115 0 0 1-.066-.017.163.163 0 0 1-.054-.06.176.176 0 0 1 .002-.183L7.884 2.073a.147.147 0 0 1 .054-.057zm1.044-.45a1.13 1.13 0 0 0-1.96 0L.165 13.233c-.457.778.091 1.767.98 1.767h13.713c.889 0 1.438-.99.98-1.767L8.982 1.566z"/></svg>');
+}
 div.callout-exm.callout {
   border-left-color: #6A1B9A;
 }
@@ -226,16 +246,6 @@ div.callout-prp.callout-style-default .callout-header {
 div.callout-prp .callout-toggle::before {  background-image: url('data:image/svg+xml,<svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="rgb(33, 37, 41)" class="bi bi-chevron-down" viewBox="0 0 16 16"><path fill-rule="evenodd" d="M1.646 4.646a.5.5 0 0 1 .708 0L8 10.293l5.646-5.647a.5.5 0 0 1 .708.708l-6 6a.5.5 0 0 1-.708 0l-6-6a.5.5 0 0 1 0-.708z"/></svg>');}
 div.callout-prp.callout-style-default .callout-icon::before, div.callout-prp.callout-titled .callout-icon::before {
   background-image: url('data:image/svg+xml,<svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="%23827717" class="bi bi-exclamation-triangle" viewBox="0 0 16 16"><path d="M7.938 2.016A.13.13 0 0 1 8.002 2a.13.13 0 0 1 .063.016.146.146 0 0 1 .054.057l6.857 11.667c.036.06.035.124.002.183a.163.163 0 0 1-.054.06.116.116 0 0 1-.066.017H1.146a.115.115 0 0 1-.066-.017.163.163 0 0 1-.054-.06.176.176 0 0 1 .002-.183L7.884 2.073a.147.147 0 0 1 .054-.057zm1.044-.45a1.13 1.13 0 0 0-1.96 0L.165 13.233c-.457.778.091 1.767.98 1.767h13.713c.889 0 1.438-.99.98-1.767L8.982 1.566z"/></svg>');
-}
-div.callout-exr.callout {
-  border-left-color: #FFA500;
-}
-div.callout-exr.callout-style-default .callout-header {
-  background-color: rgba(255, 165, 0, 0.13);
-}
-div.callout-exr .callout-toggle::before {  background-image: url('data:image/svg+xml,<svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="rgb(33, 37, 41)" class="bi bi-chevron-down" viewBox="0 0 16 16"><path fill-rule="evenodd" d="M1.646 4.646a.5.5 0 0 1 .708 0L8 10.293l5.646-5.647a.5.5 0 0 1 .708.708l-6 6a.5.5 0 0 1-.708 0l-6-6a.5.5 0 0 1 0-.708z"/></svg>');}
-div.callout-exr.callout-style-default .callout-icon::before, div.callout-exr.callout-titled .callout-icon::before {
-  background-image: url('data:image/svg+xml,<svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="%23FFA500" class="bi bi-exclamation-triangle" viewBox="0 0 16 16"><path d="M7.938 2.016A.13.13 0 0 1 8.002 2a.13.13 0 0 1 .063.016.146.146 0 0 1 .054.057l6.857 11.667c.036.06.035.124.002.183a.163.163 0 0 1-.054.06.116.116 0 0 1-.066.017H1.146a.115.115 0 0 1-.066-.017.163.163 0 0 1-.054-.06.176.176 0 0 1 .002-.183L7.884 2.073a.147.147 0 0 1 .054-.057zm1.044-.45a1.13 1.13 0 0 0-1.96 0L.165 13.233c-.457.778.091 1.767.98 1.767h13.713c.889 0 1.438-.99.98-1.767L8.982 1.566z"/></svg>');
 }
 div.callout-cor.callout {
   border-left-color: #00838F;
@@ -257,15 +267,15 @@ div.callout-remark .callout-toggle::before {  background-image: url('data:image/
 div.callout-remark.callout-style-default .callout-icon::before, div.callout-remark.callout-titled .callout-icon::before {
   background-image: url('data:image/svg+xml,<svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="%23AD1457" class="bi bi-exclamation-triangle" viewBox="0 0 16 16"><path d="M7.938 2.016A.13.13 0 0 1 8.002 2a.13.13 0 0 1 .063.016.146.146 0 0 1 .054.057l6.857 11.667c.036.06.035.124.002.183a.163.163 0 0 1-.054.06.116.116 0 0 1-.066.017H1.146a.115.115 0 0 1-.066-.017.163.163 0 0 1-.054-.06.176.176 0 0 1 .002-.183L7.884 2.073a.147.147 0 0 1 .054-.057zm1.044-.45a1.13 1.13 0 0 0-1.96 0L.165 13.233c-.457.778.091 1.767.98 1.767h13.713c.889 0 1.438-.99.98-1.767L8.982 1.566z"/></svg>');
 }
-div.callout-proof.callout {
-  border-left-color: #37474F;
+div.callout-solution.callout {
+  border-left-color: #4E342E;
 }
-div.callout-proof.callout-style-default .callout-header {
-  background-color: rgba(55, 71, 79, 0.13);
+div.callout-solution.callout-style-default .callout-header {
+  background-color: rgba(78, 52, 46, 0.13);
 }
-div.callout-proof .callout-toggle::before {  background-image: url('data:image/svg+xml,<svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="rgb(33, 37, 41)" class="bi bi-chevron-down" viewBox="0 0 16 16"><path fill-rule="evenodd" d="M1.646 4.646a.5.5 0 0 1 .708 0L8 10.293l5.646-5.647a.5.5 0 0 1 .708.708l-6 6a.5.5 0 0 1-.708 0l-6-6a.5.5 0 0 1 0-.708z"/></svg>');}
-div.callout-proof.callout-style-default .callout-icon::before, div.callout-proof.callout-titled .callout-icon::before {
-  background-image: url('data:image/svg+xml,<svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="%2337474F" class="bi bi-exclamation-triangle" viewBox="0 0 16 16"><path d="M7.938 2.016A.13.13 0 0 1 8.002 2a.13.13 0 0 1 .063.016.146.146 0 0 1 .054.057l6.857 11.667c.036.06.035.124.002.183a.163.163 0 0 1-.054.06.116.116 0 0 1-.066.017H1.146a.115.115 0 0 1-.066-.017.163.163 0 0 1-.054-.06.176.176 0 0 1 .002-.183L7.884 2.073a.147.147 0 0 1 .054-.057zm1.044-.45a1.13 1.13 0 0 0-1.96 0L.165 13.233c-.457.778.091 1.767.98 1.767h13.713c.889 0 1.438-.99.98-1.767L8.982 1.566z"/></svg>');
+div.callout-solution .callout-toggle::before {  background-image: url('data:image/svg+xml,<svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="rgb(33, 37, 41)" class="bi bi-chevron-down" viewBox="0 0 16 16"><path fill-rule="evenodd" d="M1.646 4.646a.5.5 0 0 1 .708 0L8 10.293l5.646-5.647a.5.5 0 0 1 .708.708l-6 6a.5.5 0 0 1-.708 0l-6-6a.5.5 0 0 1 0-.708z"/></svg>');}
+div.callout-solution.callout-style-default .callout-icon::before, div.callout-solution.callout-titled .callout-icon::before {
+  background-image: url('data:image/svg+xml,<svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="%234E342E" class="bi bi-exclamation-triangle" viewBox="0 0 16 16"><path d="M7.938 2.016A.13.13 0 0 1 8.002 2a.13.13 0 0 1 .063.016.146.146 0 0 1 .054.057l6.857 11.667c.036.06.035.124.002.183a.163.163 0 0 1-.054.06.116.116 0 0 1-.066.017H1.146a.115.115 0 0 1-.066-.017.163.163 0 0 1-.054-.06.176.176 0 0 1 .002-.183L7.884 2.073a.147.147 0 0 1 .054-.057zm1.044-.45a1.13 1.13 0 0 0-1.96 0L.165 13.233c-.457.778.091 1.767.98 1.767h13.713c.889 0 1.438-.99.98-1.767L8.982 1.566z"/></svg>');
 }
 div.callout-def.callout {
   border-left-color: #1B5E20;
@@ -277,26 +287,6 @@ div.callout-def .callout-toggle::before {  background-image: url('data:image/svg
 div.callout-def.callout-style-default .callout-icon::before, div.callout-def.callout-titled .callout-icon::before {
   background-image: url('data:image/svg+xml,<svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="%231B5E20" class="bi bi-exclamation-triangle" viewBox="0 0 16 16"><path d="M7.938 2.016A.13.13 0 0 1 8.002 2a.13.13 0 0 1 .063.016.146.146 0 0 1 .054.057l6.857 11.667c.036.06.035.124.002.183a.163.163 0 0 1-.054.06.116.116 0 0 1-.066.017H1.146a.115.115 0 0 1-.066-.017.163.163 0 0 1-.054-.06.176.176 0 0 1 .002-.183L7.884 2.073a.147.147 0 0 1 .054-.057zm1.044-.45a1.13 1.13 0 0 0-1.96 0L.165 13.233c-.457.778.091 1.767.98 1.767h13.713c.889 0 1.438-.99.98-1.767L8.982 1.566z"/></svg>');
 }
-div.callout-cnj.callout {
-  border-left-color: #558B2F;
-}
-div.callout-cnj.callout-style-default .callout-header {
-  background-color: rgba(85, 139, 47, 0.13);
-}
-div.callout-cnj .callout-toggle::before {  background-image: url('data:image/svg+xml,<svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="rgb(33, 37, 41)" class="bi bi-chevron-down" viewBox="0 0 16 16"><path fill-rule="evenodd" d="M1.646 4.646a.5.5 0 0 1 .708 0L8 10.293l5.646-5.647a.5.5 0 0 1 .708.708l-6 6a.5.5 0 0 1-.708 0l-6-6a.5.5 0 0 1 0-.708z"/></svg>');}
-div.callout-cnj.callout-style-default .callout-icon::before, div.callout-cnj.callout-titled .callout-icon::before {
-  background-image: url('data:image/svg+xml,<svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="%23558B2F" class="bi bi-exclamation-triangle" viewBox="0 0 16 16"><path d="M7.938 2.016A.13.13 0 0 1 8.002 2a.13.13 0 0 1 .063.016.146.146 0 0 1 .054.057l6.857 11.667c.036.06.035.124.002.183a.163.163 0 0 1-.054.06.116.116 0 0 1-.066.017H1.146a.115.115 0 0 1-.066-.017.163.163 0 0 1-.054-.06.176.176 0 0 1 .002-.183L7.884 2.073a.147.147 0 0 1 .054-.057zm1.044-.45a1.13 1.13 0 0 0-1.96 0L.165 13.233c-.457.778.091 1.767.98 1.767h13.713c.889 0 1.438-.99.98-1.767L8.982 1.566z"/></svg>');
-}
-div.callout-solution.callout {
-  border-left-color: #4E342E;
-}
-div.callout-solution.callout-style-default .callout-header {
-  background-color: rgba(78, 52, 46, 0.13);
-}
-div.callout-solution .callout-toggle::before {  background-image: url('data:image/svg+xml,<svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="rgb(33, 37, 41)" class="bi bi-chevron-down" viewBox="0 0 16 16"><path fill-rule="evenodd" d="M1.646 4.646a.5.5 0 0 1 .708 0L8 10.293l5.646-5.647a.5.5 0 0 1 .708.708l-6 6a.5.5 0 0 1-.708 0l-6-6a.5.5 0 0 1 0-.708z"/></svg>');}
-div.callout-solution.callout-style-default .callout-icon::before, div.callout-solution.callout-titled .callout-icon::before {
-  background-image: url('data:image/svg+xml,<svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="%234E342E" class="bi bi-exclamation-triangle" viewBox="0 0 16 16"><path d="M7.938 2.016A.13.13 0 0 1 8.002 2a.13.13 0 0 1 .063.016.146.146 0 0 1 .054.057l6.857 11.667c.036.06.035.124.002.183a.163.163 0 0 1-.054.06.116.116 0 0 1-.066.017H1.146a.115.115 0 0 1-.066-.017.163.163 0 0 1-.054-.06.176.176 0 0 1 .002-.183L7.884 2.073a.147.147 0 0 1 .054-.057zm1.044-.45a1.13 1.13 0 0 0-1.96 0L.165 13.233c-.457.778.091 1.767.98 1.767h13.713c.889 0 1.438-.99.98-1.767L8.982 1.566z"/></svg>');
-}
 div.callout-lem.callout {
   border-left-color: #1565C0;
 }
@@ -306,6 +296,16 @@ div.callout-lem.callout-style-default .callout-header {
 div.callout-lem .callout-toggle::before {  background-image: url('data:image/svg+xml,<svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="rgb(33, 37, 41)" class="bi bi-chevron-down" viewBox="0 0 16 16"><path fill-rule="evenodd" d="M1.646 4.646a.5.5 0 0 1 .708 0L8 10.293l5.646-5.647a.5.5 0 0 1 .708.708l-6 6a.5.5 0 0 1-.708 0l-6-6a.5.5 0 0 1 0-.708z"/></svg>');}
 div.callout-lem.callout-style-default .callout-icon::before, div.callout-lem.callout-titled .callout-icon::before {
   background-image: url('data:image/svg+xml,<svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="%231565C0" class="bi bi-exclamation-triangle" viewBox="0 0 16 16"><path d="M7.938 2.016A.13.13 0 0 1 8.002 2a.13.13 0 0 1 .063.016.146.146 0 0 1 .054.057l6.857 11.667c.036.06.035.124.002.183a.163.163 0 0 1-.054.06.116.116 0 0 1-.066.017H1.146a.115.115 0 0 1-.066-.017.163.163 0 0 1-.054-.06.176.176 0 0 1 .002-.183L7.884 2.073a.147.147 0 0 1 .054-.057zm1.044-.45a1.13 1.13 0 0 0-1.96 0L.165 13.233c-.457.778.091 1.767.98 1.767h13.713c.889 0 1.438-.99.98-1.767L8.982 1.566z"/></svg>');
+}
+div.callout-proof.callout {
+  border-left-color: #37474F;
+}
+div.callout-proof.callout-style-default .callout-header {
+  background-color: rgba(55, 71, 79, 0.13);
+}
+div.callout-proof .callout-toggle::before {  background-image: url('data:image/svg+xml,<svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="rgb(33, 37, 41)" class="bi bi-chevron-down" viewBox="0 0 16 16"><path fill-rule="evenodd" d="M1.646 4.646a.5.5 0 0 1 .708 0L8 10.293l5.646-5.647a.5.5 0 0 1 .708.708l-6 6a.5.5 0 0 1-.708 0l-6-6a.5.5 0 0 1 0-.708z"/></svg>');}
+div.callout-proof.callout-style-default .callout-icon::before, div.callout-proof.callout-titled .callout-icon::before {
+  background-image: url('data:image/svg+xml,<svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="%2337474F" class="bi bi-exclamation-triangle" viewBox="0 0 16 16"><path d="M7.938 2.016A.13.13 0 0 1 8.002 2a.13.13 0 0 1 .063.016.146.146 0 0 1 .054.057l6.857 11.667c.036.06.035.124.002.183a.163.163 0 0 1-.054.06.116.116 0 0 1-.066.017H1.146a.115.115 0 0 1-.066-.017.163.163 0 0 1-.054-.06.176.176 0 0 1 .002-.183L7.884 2.073a.147.147 0 0 1 .054-.057zm1.044-.45a1.13 1.13 0 0 0-1.96 0L.165 13.233c-.457.778.091 1.767.98 1.767h13.713c.889 0 1.438-.99.98-1.767L8.982 1.566z"/></svg>');
 }
 </style>
 
@@ -904,7 +904,7 @@ window.Quarto = {
     <div>
     <div class="quarto-title-meta-heading">Published</div>
     <div class="quarto-title-meta-contents">
-      <p class="date">Last modified: 2026-12-09 18:02:00 (PST)</p>
+      <p class="date">Last modified: 2026-12-09 18:17:15 (PST)</p>
     </div>
   </div>
   
@@ -976,7 +976,7 @@ window.Quarto = {
 </div>
 <div class="callout-body-container">
 <div id="def-walk" class="theorem definition">
-<p><span class="theorem-title"><strong>Definition 1 (Walk)</strong></span> Let <span class="math inline">\(G\)</span> be a graph (<a href="../chapters/graphs.html#def-graph-vertices-edges">Definition: Graph</a>) and let <span class="math inline">\(n \ge 0\)</span> be an integer. A <strong>walk</strong> of length <span class="math inline">\(n\)</span> from a vertex <span class="math inline">\(u\)</span> to a vertex <span class="math inline">\(v\)</span> <span class="citation" data-cites="wikipedia_path_graph_theory">(<a href="#ref-wikipedia_path_graph_theory" role="doc-biblioref">Wikipedia contributors 2026d</a>)</span> is a sequence</p>
+<p><span class="theorem-title"><strong>Definition 1 (Walk)</strong></span> Let <span class="math inline">\(G\)</span> be a graph (<a href="../chapters/graphs.html#def-graph-vertices-edges">Definition: Graph</a>) and let <span class="math inline">\(n \ge 0\)</span> be an integer. A <strong><a href="https://en.wiktionary.org/wiki/walk">walk</a></strong> of length <span class="math inline">\(n\)</span> from a vertex <span class="math inline">\(u\)</span> to a vertex <span class="math inline">\(v\)</span> <span class="citation" data-cites="wikipedia_path_graph_theory">(<a href="#ref-wikipedia_path_graph_theory" role="doc-biblioref">Wikipedia contributors 2026d</a>)</span> is a sequence</p>
 <p><span class="math display">\[
 v_0, e_1, v_1, e_2, v_2, \ldots, e_n, v_n
 \]</span></p>
@@ -1008,7 +1008,7 @@ a, b, c, a, b, d
 </div>
 <div class="callout-body-container">
 <div id="def-trail" class="theorem definition">
-<p><span class="theorem-title"><strong>Definition 2 (Trail)</strong></span> A <strong>trail</strong> <span class="citation" data-cites="wikipedia_path_graph_theory">(<a href="#ref-wikipedia_path_graph_theory" role="doc-biblioref">Wikipedia contributors 2026d</a>)</span> is a walk (<a href="#def-walk" class="quarto-xref">Definition&nbsp;1</a>) whose edges <span class="math inline">\(e_1, \ldots, e_n\)</span> are all different.</p>
+<p><span class="theorem-title"><strong>Definition 2 (Trail)</strong></span> A <strong><a href="https://en.wiktionary.org/wiki/trail">trail</a></strong> <span class="citation" data-cites="wikipedia_path_graph_theory">(<a href="#ref-wikipedia_path_graph_theory" role="doc-biblioref">Wikipedia contributors 2026d</a>)</span> is a walk (<a href="#def-walk" class="quarto-xref">Definition&nbsp;1</a>) whose edges <span class="math inline">\(e_1, \ldots, e_n\)</span> are all different.</p>
 </div>
 </div>
 </div>
@@ -1020,7 +1020,7 @@ a, b, c, a, b, d
 </div>
 <div class="callout-body-container">
 <div id="def-graph-path" class="theorem definition">
-<p><span class="theorem-title"><strong>Definition 3 (Path)</strong></span> A <strong>path</strong> <span class="citation" data-cites="wikipedia_path_graph_theory">(<a href="#ref-wikipedia_path_graph_theory" role="doc-biblioref">Wikipedia contributors 2026d</a>)</span> is a walk (<a href="#def-walk" class="quarto-xref">Definition&nbsp;1</a>) whose vertices <span class="math inline">\(v_0, \ldots, v_n\)</span> are all different.</p>
+<p><span class="theorem-title"><strong>Definition 3 (Path)</strong></span> A <strong><a href="https://en.wiktionary.org/wiki/path">path</a></strong> <span class="citation" data-cites="wikipedia_path_graph_theory">(<a href="#ref-wikipedia_path_graph_theory" role="doc-biblioref">Wikipedia contributors 2026d</a>)</span> is a walk (<a href="#def-walk" class="quarto-xref">Definition&nbsp;1</a>) whose vertices <span class="math inline">\(v_0, \ldots, v_n\)</span> are all different.</p>
 </div>
 </div>
 </div>
@@ -1050,7 +1050,7 @@ a, b, c, a, b, d
 </div>
 <div class="callout-body-container">
 <div id="def-circuit" class="theorem definition">
-<p><span class="theorem-title"><strong>Definition 4 (Circuit)</strong></span> A <strong>circuit</strong> <span class="citation" data-cites="wikipedia_cycle_graph_theory">(<a href="#ref-wikipedia_cycle_graph_theory" role="doc-biblioref">Wikipedia contributors 2026c</a>)</span> is a trail (<a href="#def-trail" class="quarto-xref">Definition&nbsp;2</a>) of length at least 1 that starts and ends at the same vertex.</p>
+<p><span class="theorem-title"><strong>Definition 4 (Circuit)</strong></span> A <strong><a href="https://en.wiktionary.org/wiki/circuit">circuit</a></strong> <span class="citation" data-cites="wikipedia_cycle_graph_theory">(<a href="#ref-wikipedia_cycle_graph_theory" role="doc-biblioref">Wikipedia contributors 2026c</a>)</span> is a trail (<a href="#def-trail" class="quarto-xref">Definition&nbsp;2</a>) of length at least 1 that starts and ends at the same vertex.</p>
 </div>
 </div>
 </div>
@@ -1062,7 +1062,7 @@ a, b, c, a, b, d
 </div>
 <div class="callout-body-container">
 <div id="def-graph-cycle" class="theorem definition">
-<p><span class="theorem-title"><strong>Definition 5 (Cycle)</strong></span> A <strong>cycle</strong> <span class="citation" data-cites="wikipedia_cycle_graph_theory">(<a href="#ref-wikipedia_cycle_graph_theory" role="doc-biblioref">Wikipedia contributors 2026c</a>)</span> is a circuit (<a href="#def-circuit" class="quarto-xref">Definition&nbsp;4</a>) <span class="math inline">\(v_0, e_1, v_1, \ldots, e_n, v_n\)</span> whose vertices <span class="math inline">\(v_0, v_1, \ldots, v_{n - 1}\)</span> are all different. Its only repeated vertex is <span class="math inline">\(v_n = v_0\)</span>.</p>
+<p><span class="theorem-title"><strong>Definition 5 (Cycle)</strong></span> A <strong><a href="https://en.wiktionary.org/wiki/cycle">cycle</a></strong> <span class="citation" data-cites="wikipedia_cycle_graph_theory">(<a href="#ref-wikipedia_cycle_graph_theory" role="doc-biblioref">Wikipedia contributors 2026c</a>)</span> is a circuit (<a href="#def-circuit" class="quarto-xref">Definition&nbsp;4</a>) <span class="math inline">\(v_0, e_1, v_1, \ldots, e_n, v_n\)</span> whose vertices <span class="math inline">\(v_0, v_1, \ldots, v_{n - 1}\)</span> are all different. Its only repeated vertex is <span class="math inline">\(v_n = v_0\)</span>.</p>
 </div>
 </div>
 </div>
@@ -1299,7 +1299,7 @@ a, b \qquad a, c \qquad a, b, d \qquad a, c, e \qquad a, b, d, f
 </div>
 <div class="callout-body-container">
 <div id="def-connected-component" class="theorem definition">
-<p><span class="theorem-title"><strong>Definition 7 (Connected component)</strong></span> A <strong>connected component</strong> of a graph <span class="math inline">\(G\)</span> (<a href="../chapters/graphs.html#def-graph-vertices-edges">Definition: Graph</a>) <span class="citation" data-cites="wikipedia_component_graph_theory">(<a href="#ref-wikipedia_component_graph_theory" role="doc-biblioref">Wikipedia contributors 2026a</a>)</span> is a connected (<a href="#def-connected" class="quarto-xref">Definition&nbsp;6</a>) subgraph (<a href="../chapters/special-graphs.html#def-subgraph">Definition: Subgraph</a>) of <span class="math inline">\(G\)</span> that is not a subgraph of any other connected subgraph of <span class="math inline">\(G\)</span>.</p>
+<p><span class="theorem-title"><strong>Definition 7 (Connected component)</strong></span> A <strong><a href="https://en.wiktionary.org/wiki/connected_component">connected component</a></strong> of a graph <span class="math inline">\(G\)</span> (<a href="../chapters/graphs.html#def-graph-vertices-edges">Definition: Graph</a>) <span class="citation" data-cites="wikipedia_component_graph_theory">(<a href="#ref-wikipedia_component_graph_theory" role="doc-biblioref">Wikipedia contributors 2026a</a>)</span> is a connected (<a href="#def-connected" class="quarto-xref">Definition&nbsp;6</a>) subgraph (<a href="../chapters/special-graphs.html#def-subgraph">Definition: Subgraph</a>) of <span class="math inline">\(G\)</span> that is not a subgraph of any other connected subgraph of <span class="math inline">\(G\)</span>.</p>
 </div>
 </div>
 </div>

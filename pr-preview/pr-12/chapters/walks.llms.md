@@ -6,7 +6,7 @@ Walks, trails, paths, circuits and cycles, counting walks, and connected graphs
 
 Published
 
-Last modified: 2026-12-09 18:02:00 (PST)
+Last modified: 2026-12-09 18:17:15 (PST)
 
 > **NOTE:**
 >
@@ -29,7 +29,7 @@ Last modified: 2026-12-09 18:02:00 (PST)
 
 > **NOTE:**
 >
-> **Definition 1 (Walk)** Let $G$ be a graph ([Definition: Graph](../chapters/graphs.llms.md#def-graph-vertices-edges)) and let $n \ge 0$ be an integer. A **walk** of length $n$ from a vertex $u$ to a vertex $v$ ([Wikipedia contributors 2026d](#ref-wikipedia_path_graph_theory)) is a sequence
+> **Definition 1 (Walk)** Let $G$ be a graph ([Definition: Graph](../chapters/graphs.llms.md#def-graph-vertices-edges)) and let $n \ge 0$ be an integer. A **[walk](https://en.wiktionary.org/wiki/walk)** of length $n$ from a vertex $u$ to a vertex $v$ ([Wikipedia contributors 2026d](#ref-wikipedia_path_graph_theory)) is a sequence
 >
 > $$v_0, e_1, v_1, e_2, v_2, \ldots, e_n, v_n$$
 >
@@ -45,11 +45,11 @@ Last modified: 2026-12-09 18:02:00 (PST)
 
 > **NOTE:**
 >
-> **Definition 2 (Trail)** A **trail** ([Wikipedia contributors 2026d](#ref-wikipedia_path_graph_theory)) is a walk ([Definition 1](#def-walk)) whose edges $e_1, \ldots, e_n$ are all different.
+> **Definition 2 (Trail)** A **[trail](https://en.wiktionary.org/wiki/trail)** ([Wikipedia contributors 2026d](#ref-wikipedia_path_graph_theory)) is a walk ([Definition 1](#def-walk)) whose edges $e_1, \ldots, e_n$ are all different.
 
 > **NOTE:**
 >
-> **Definition 3 (Path)** A **path** ([Wikipedia contributors 2026d](#ref-wikipedia_path_graph_theory)) is a walk ([Definition 1](#def-walk)) whose vertices $v_0, \ldots, v_n$ are all different.
+> **Definition 3 (Path)** A **[path](https://en.wiktionary.org/wiki/path)** ([Wikipedia contributors 2026d](#ref-wikipedia_path_graph_theory)) is a walk ([Definition 1](#def-walk)) whose vertices $v_0, \ldots, v_n$ are all different.
 
 > **NOTE:**
 >
@@ -63,11 +63,11 @@ Last modified: 2026-12-09 18:02:00 (PST)
 
 > **NOTE:**
 >
-> **Definition 4 (Circuit)** A **circuit** ([Wikipedia contributors 2026c](#ref-wikipedia_cycle_graph_theory)) is a trail ([Definition 2](#def-trail)) of length at least 1 that starts and ends at the same vertex.
+> **Definition 4 (Circuit)** A **[circuit](https://en.wiktionary.org/wiki/circuit)** ([Wikipedia contributors 2026c](#ref-wikipedia_cycle_graph_theory)) is a trail ([Definition 2](#def-trail)) of length at least 1 that starts and ends at the same vertex.
 
 > **NOTE:**
 >
-> **Definition 5 (Cycle)** A **cycle** ([Wikipedia contributors 2026c](#ref-wikipedia_cycle_graph_theory)) is a circuit ([Definition 4](#def-circuit)) $v_0, e_1, v_1, \ldots, e_n, v_n$ whose vertices $v_0, v_1, \ldots, v_{n - 1}$ are all different. Its only repeated vertex is $v_n = v_0$.
+> **Definition 5 (Cycle)** A **[cycle](https://en.wiktionary.org/wiki/cycle)** ([Wikipedia contributors 2026c](#ref-wikipedia_cycle_graph_theory)) is a circuit ([Definition 4](#def-circuit)) $v_0, e_1, v_1, \ldots, e_n, v_n$ whose vertices $v_0, v_1, \ldots, v_{n - 1}$ are all different. Its only repeated vertex is $v_n = v_0$.
 
 > **NOTE:**
 >
@@ -175,7 +175,7 @@ Last modified: 2026-12-09 18:02:00 (PST)
 
 > **NOTE:**
 >
-> **Definition 7 (Connected component)** A **connected component** of a graph $G$ ([Definition: Graph](../chapters/graphs.llms.md#def-graph-vertices-edges)) ([Wikipedia contributors 2026a](#ref-wikipedia_component_graph_theory)) is a connected ([Definition 6](#def-connected)) subgraph ([Definition: Subgraph](../chapters/special-graphs.llms.md#def-subgraph)) of $G$ that is not a subgraph of any other connected subgraph of $G$.
+> **Definition 7 (Connected component)** A **[connected component](https://en.wiktionary.org/wiki/connected_component)** of a graph $G$ ([Definition: Graph](../chapters/graphs.llms.md#def-graph-vertices-edges)) ([Wikipedia contributors 2026a](#ref-wikipedia_component_graph_theory)) is a connected ([Definition 6](#def-connected)) subgraph ([Definition: Subgraph](../chapters/special-graphs.llms.md#def-subgraph)) of $G$ that is not a subgraph of any other connected subgraph of $G$.
 
 > **NOTE:**
 >

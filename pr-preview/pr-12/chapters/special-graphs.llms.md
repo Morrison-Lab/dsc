@@ -6,7 +6,7 @@ Complete, cycle and bipartite graphs, subgraphs, isomorphic graphs, and adjacenc
 
 Published
 
-Last modified: 2026-12-09 18:02:00 (PST)
+Last modified: 2026-12-09 18:17:15 (PST)
 
 > **NOTE:**
 >
@@ -30,7 +30,7 @@ Last modified: 2026-12-09 18:02:00 (PST)
 
 > **NOTE:**
 >
-> **Definition 1 (Complete graph)** For a positive integer $n$, a **complete graph** $K_n$ ([Wikipedia contributors 2026d](#ref-wikipedia_complete_graph)) is a simple graph ([Definition: Simple graph](../chapters/graphs.llms.md#def-simple-graph)) with $n$ vertices in which every two different vertices are adjacent ([Definition: Adjacent vertices (neighbors)](../chapters/graphs.llms.md#def-adjacent)). Two complete graphs with $n$ vertices differ only in the names of their vertices, so we write $K_n$ for any of them.
+> **Definition 1 (Complete graph)** For a positive integer $n$, a **[complete graph](https://en.wiktionary.org/wiki/complete_graph)** $K_n$ ([Wikipedia contributors 2026d](#ref-wikipedia_complete_graph)) is a simple graph ([Definition: Simple graph](../chapters/graphs.llms.md#def-simple-graph)) with $n$ vertices in which every two different vertices are adjacent ([Definition: Adjacent vertices (neighbors)](../chapters/graphs.llms.md#def-adjacent)). Two complete graphs with $n$ vertices differ only in the names of their vertices, so we write $K_n$ for any of them.
 
 > **NOTE:**
 >
@@ -38,7 +38,7 @@ Last modified: 2026-12-09 18:02:00 (PST)
 
 > **NOTE:**
 >
-> **Definition 2 (Cycle graph)** For an integer $n \ge 3$, a **cycle graph** $C_n$ ([Wikipedia contributors 2026e](#ref-wikipedia_cycle_graph)) is a simple graph ([Definition: Simple graph](../chapters/graphs.llms.md#def-simple-graph)) with vertices $v_1, \ldots, v_n$ and the $n$ edges
+> **Definition 2 (Cycle graph)** For an integer $n \ge 3$, a **[cycle graph](https://en.wikipedia.org/wiki/Cycle_graph)** $C_n$ ([Wikipedia contributors 2026e](#ref-wikipedia_cycle_graph)) is a simple graph ([Definition: Simple graph](../chapters/graphs.llms.md#def-simple-graph)) with vertices $v_1, \ldots, v_n$ and the $n$ edges
 >
 > $${\mathopen{}\left\{v_1, v_2\right\}\mathclose{}}, {\mathopen{}\left\{v_2, v_3\right\}\mathclose{}}, \ldots, {\mathopen{}\left\{v_{n - 1}, v_n\right\}\mathclose{}}, {\mathopen{}\left\{v_n, v_1\right\}\mathclose{}}.$$
 >
@@ -68,7 +68,7 @@ Last modified: 2026-12-09 18:02:00 (PST)
 
 > **NOTE:**
 >
-> **Definition 4 (Subgraph)** A **subgraph** of a graph $G = (V, E)$ ([Definition: Graph](../chapters/graphs.llms.md#def-graph-vertices-edges)) is a graph $H = (W, F)$ with $W \subseteq V$ and $F \subseteq E$ ([Definition: Subset](https://morrison-lab.github.io/mcs/chapters/sets.html#def-subset)), where each edge of $F$ has the same endpoints in $H$ as in $G$. Since $H$ is a graph, the endpoints of each edge of $F$ are in $W$.
+> **Definition 4 (Subgraph)** A **[subgraph](https://en.wiktionary.org/wiki/subgraph)** of a graph $G = (V, E)$ ([Definition: Graph](../chapters/graphs.llms.md#def-graph-vertices-edges)) is a graph $H = (W, F)$ with $W \subseteq V$ and $F \subseteq E$ ([Definition: Subset](https://morrison-lab.github.io/mcs/chapters/sets.html#def-subset)), where each edge of $F$ has the same endpoints in $H$ as in $G$. Since $H$ is a graph, the endpoints of each edge of $F$ are in $W$.
 
 > **NOTE:**
 >
@@ -94,7 +94,7 @@ Last modified: 2026-12-09 18:02:00 (PST)
 
 > **NOTE:**
 >
-> *Solution 2*. Yes. In the first list, the cables join the computers in the order $1, 2, 3, 4, 5$ and back to $1$. In the second list, they join $p, r, t, q, s$ and back to $p$. So naming $1, 2, 3, 4, 5$ as $p, r, t, q, s$, in that order, turns each cable of the first list into a cable of the second:
+> *Solution 2*. Yes. In the first list, the cables join the computers in the order $1, 2, 3, 4, 5$ and back to $1$. In the second list, they join $p, r, t, q, s$ and back to $p$. Name $1, 2, 3, 4, 5$ as $p, r, t, q, s$, in that order. Then each cable of the first list becomes a cable of the second:
 >
 > $${\mathopen{}\left\{1, 2\right\}\mathclose{}} \mapsto {\mathopen{}\left\{p, r\right\}\mathclose{}}, \quad
 > {\mathopen{}\left\{2, 3\right\}\mathclose{}} \mapsto {\mathopen{}\left\{r, t\right\}\mathclose{}}, \quad
@@ -102,7 +102,7 @@ Last modified: 2026-12-09 18:02:00 (PST)
 > {\mathopen{}\left\{4, 5\right\}\mathclose{}} \mapsto {\mathopen{}\left\{q, s\right\}\mathclose{}}, \quad
 > {\mathopen{}\left\{5, 1\right\}\mathclose{}} \mapsto {\mathopen{}\left\{s, p\right\}\mathclose{}}.$$
 >
-> Both lists have five cables, so every cable of the second list is the image of one of the first.
+> These are five different cables of the second list, and it has only five, so every cable of the second list comes from one of the first.
 
 > **NOTE:**
 >
@@ -120,9 +120,9 @@ Last modified: 2026-12-09 18:02:00 (PST)
 >
 > $$f(1) = p, \quad f(2) = r, \quad f(3) = t, \quad f(4) = q, \quad f(5) = s.$$
 >
-> $f$ is bijective ([Definition: Bijective function (bijection)](../chapters/functions-as-relations.llms.md#def-bijective)), since it gives the five numbers five different letters. [Solution 2](#sol-same-network) checks that $f$ sends each edge of $G$ to an edge of $H$. For the converse, each of the five edges of $H$ is ${\mathopen{}\left\{f(u), f(v)\right\}\mathclose{}}$ for one of the five edges ${\mathopen{}\left\{u, v\right\}\mathclose{}}$ of $G$, so if $f(u)$ and $f(v)$ are adjacent in $H$, then $u$ and $v$ are adjacent in $G$. So $f$ is an isomorphism ([Definition 5](#def-isomorphism)), and $G \cong H$.
+> $f$ is bijective ([Definition: Bijective function (bijection)](../chapters/functions-as-relations.llms.md#def-bijective)), since it gives the five numbers five different letters. [Solution 2](#sol-same-network) checks that $f$ sends each edge of $G$ to an edge of $H$. For the converse, suppose $f(u)$ and $f(v)$ are adjacent in $H$. The edge ${\mathopen{}\left\{f(u), f(v)\right\}\mathclose{}}$ is one of the five edges of $H$, and each of those is the image of one of the five edges of $G$. Since $f$ is injective, that edge of $G$ is ${\mathopen{}\left\{u, v\right\}\mathclose{}}$, so $u$ and $v$ are adjacent in $G$. So $f$ is an isomorphism ([Definition 5](#def-isomorphism)), and $G \cong H$.
 >
-> Both graphs are cycle graphs $C_5$ ([Definition 2](#def-cycle-graph)): the order $p, r, t, q, s$ in which $H$’s edges join its vertices is hidden by its alphabetical names.
+> Both graphs are cycle graphs $C_5$ ([Definition 2](#def-cycle-graph)). The edges of $H$ join its vertices in the order $p, r, t, q, s$, and its alphabetical names hide that order.
 
 > **NOTE:**
 >
@@ -139,25 +139,32 @@ Last modified: 2026-12-09 18:02:00 (PST)
 >
 > *Proof*. **Vertices.** $f$ is a bijection from $V_G$ to $V_H$, so ${\mathopen{}\left|V_G\right|\mathclose{}} = {\mathopen{}\left|V_H\right|\mathclose{}}$ ([Definition: Cardinality](https://morrison-lab.github.io/mcs/chapters/sets.html#def-cardinality)).
 >
-> **Edges.** In a simple graph each edge is the only edge with its two endpoints, so we name an edge by the set ${\mathopen{}\left\{u, v\right\}\mathclose{}}$ of its endpoints. Let $g$ send the edge ${\mathopen{}\left\{u, v\right\}\mathclose{}}$ of $G$ to ${\mathopen{}\left\{f(u), f(v)\right\}\mathclose{}}$, an edge of $H$ by [Definition 5](#def-isomorphism). $g$ is injective ([Definition: Injective function (one-to-one function)](../chapters/functions-as-relations.llms.md#def-injective)): if ${\mathopen{}\left\{f(u), f(v)\right\}\mathclose{}} = {\mathopen{}\left\{f(x), f(y)\right\}\mathclose{}}$, then ${\mathopen{}\left\{u, v\right\}\mathclose{}} = {\mathopen{}\left\{x, y\right\}\mathclose{}}$, since $f$ is injective. $g$ is surjective ([Definition: Surjective function (onto function)](../chapters/functions-as-relations.llms.md#def-surjective)): an edge ${\mathopen{}\left\{a, b\right\}\mathclose{}}$ of $H$ has $a = f(u)$ and $b = f(v)$ for some $u$ and $v$, since $f$ is surjective, and then $u$ and $v$ are adjacent in $G$ by [Definition 5](#def-isomorphism), so ${\mathopen{}\left\{a, b\right\}\mathclose{}} = g({\mathopen{}\left\{u, v\right\}\mathclose{}})$. So $g$ is a bijection from $E_G$ to $E_H$, and ${\mathopen{}\left|E_G\right|\mathclose{}} = {\mathopen{}\left|E_H\right|\mathclose{}}$.
+> **Edges.** In a simple graph, each edge is the only edge with its two endpoints, so we name an edge by the set ${\mathopen{}\left\{u, v\right\}\mathclose{}}$ of its endpoints. Let $g$ send the edge ${\mathopen{}\left\{u, v\right\}\mathclose{}}$ of $G$ to ${\mathopen{}\left\{f(u), f(v)\right\}\mathclose{}}$, which is an edge of $H$ by [Definition 5](#def-isomorphism).
 >
-> **Degrees.** A simple graph has no loops, and no two edges with the same endpoints, so $\deg(v)$ is the number of vertices adjacent to $v$. By [Definition 5](#def-isomorphism), $f$ sends the vertices adjacent to $v$ in $G$ to vertices adjacent to $f(v)$ in $H$, and every vertex adjacent to $f(v)$ is $f(u)$ for some $u$ adjacent to $v$. Since $f$ is injective, it is a bijection between the two sets of adjacent vertices, so $\deg(f(v)) = \deg(v)$.
+> - $g$ is injective ([Definition: Injective function (one-to-one function)](../chapters/functions-as-relations.llms.md#def-injective)). Suppose ${\mathopen{}\left\{f(u), f(v)\right\}\mathclose{}} = {\mathopen{}\left\{f(x), f(y)\right\}\mathclose{}}$. Since $f$ is injective, ${\mathopen{}\left\{u, v\right\}\mathclose{}} = {\mathopen{}\left\{x, y\right\}\mathclose{}}$.
+> - $g$ is surjective ([Definition: Surjective function (onto function)](../chapters/functions-as-relations.llms.md#def-surjective)). Let ${\mathopen{}\left\{a, b\right\}\mathclose{}}$ be an edge of $H$. Since $f$ is surjective, $a = f(u)$ and $b = f(v)$ for some vertices $u$ and $v$ of $G$. By [Definition 5](#def-isomorphism), $u$ and $v$ are adjacent in $G$, so ${\mathopen{}\left\{a, b\right\}\mathclose{}} = g({\mathopen{}\left\{u, v\right\}\mathclose{}})$.
 >
-> **Connected.** Suppose $G$ is connected, and let $a$ and $b$ be vertices of $H$. Let $u$ and $v$ be the vertices of $G$ with $f(u) = a$ and $f(v) = b$. There is a walk ([Definition: Walk](../chapters/walks.llms.md#def-walk)) from $u$ to $v$ in $G$; let its vertices be $u = v_0, v_1, \ldots, v_k = v$. Each two consecutive vertices $v_{j - 1}$ and $v_j$ are adjacent in $G$, so $f(v_{j - 1})$ and $f(v_j)$ are adjacent in $H$, and $f(v_0), f(v_1), \ldots, f(v_k)$, with the edges joining them, is a walk from $a$ to $b$ in $H$. So $H$ is connected. The inverse of $f$ is an isomorphism from $H$ to $G$, since the condition in [Definition 5](#def-isomorphism) is an “if and only if”, so the same argument shows that if $H$ is connected, then $G$ is connected.
+> So $g$ is a bijection from $E_G$ to $E_H$, and ${\mathopen{}\left|E_G\right|\mathclose{}} = {\mathopen{}\left|E_H\right|\mathclose{}}$.
+>
+> **Degrees.** A simple graph has no loops. It also has no two edges with the same endpoints. So $\deg(v)$ is the number of vertices adjacent to $v$. By [Definition 5](#def-isomorphism), $f$ sends the vertices adjacent to $v$ in $G$ to vertices adjacent to $f(v)$ in $H$, and every vertex adjacent to $f(v)$ is $f(u)$ for some $u$ adjacent to $v$. Since $f$ is injective, it is a bijection between the two sets of adjacent vertices. So $\deg(f(v)) = \deg(v)$.
+>
+> **Connected.** Suppose $G$ is connected, and let $a$ and $b$ be vertices of $H$. Let $u$ and $v$ be the vertices of $G$ with $f(u) = a$ and $f(v) = b$. There is a walk ([Definition: Walk](../chapters/walks.llms.md#def-walk)) from $u$ to $v$ in $G$. Let its vertices be $u = v_0, v_1, \ldots, v_k = v$. Each two consecutive vertices $v_{j - 1}$ and $v_j$ are adjacent in $G$. So $f(v_{j - 1})$ and $f(v_j)$ are adjacent in $H$. Then $f(v_0), f(v_1), \ldots, f(v_k)$, with the edges joining them, is a walk from $a$ to $b$ in $H$. So $H$ is connected.
+>
+> The condition in [Definition 5](#def-isomorphism) is an “if and only if”. So the inverse of $f$ is an isomorphism from $H$ to $G$, and the same argument shows that if $H$ is connected, then $G$ is connected.
 
 > **NOTE:**
 >
 > **Example 6 (A path and a star are not isomorphic)**  
 >
-> Let $P$ have the vertices $a$, $b$, $c$ and $d$ and the edges ${\mathopen{}\left\{a, b\right\}\mathclose{}}$, ${\mathopen{}\left\{b, c\right\}\mathclose{}}$ and ${\mathopen{}\left\{c, d\right\}\mathclose{}}$, and let $S$ have the vertices $w$, $x$, $y$ and $z$ and the edges ${\mathopen{}\left\{w, x\right\}\mathclose{}}$, ${\mathopen{}\left\{w, y\right\}\mathclose{}}$ and ${\mathopen{}\left\{w, z\right\}\mathclose{}}$. Both have four vertices and three edges. But $w$ has degree 3 in $S$ ([Definition: Degree](../chapters/graphs.llms.md#def-degree)), and no vertex of $P$ has degree 3: the degrees in $P$ are $2$, $2$, $1$ and $1$. An isomorphism $f$ from $P$ to $S$ would need a vertex $v$ of $P$ with $f(v) = w$, and then $\deg(v) = \deg(w) = 3$ by [Theorem 1](#thm-isomorphism-invariants). So $P$ and $S$ are not isomorphic.
+> Let $P$ have the vertices $a$, $b$, $c$ and $d$ and the edges ${\mathopen{}\left\{a, b\right\}\mathclose{}}$, ${\mathopen{}\left\{b, c\right\}\mathclose{}}$ and ${\mathopen{}\left\{c, d\right\}\mathclose{}}$. Let $S$ have the vertices $w$, $x$, $y$ and $z$ and the edges ${\mathopen{}\left\{w, x\right\}\mathclose{}}$, ${\mathopen{}\left\{w, y\right\}\mathclose{}}$ and ${\mathopen{}\left\{w, z\right\}\mathclose{}}$. Both have four vertices and three edges. But $w$ has degree 3 in $S$ ([Definition: Degree](../chapters/graphs.llms.md#def-degree)). No vertex of $P$ has degree 3: the degrees in $P$ are $2$, $2$, $1$ and $1$. An isomorphism $f$ from $P$ to $S$ would need a vertex $v$ of $P$ with $f(v) = w$, and then $\deg(v) = \deg(w) = 3$ by [Theorem 1](#thm-isomorphism-invariants). So $P$ and $S$ are not isomorphic.
 >
-> To show that two graphs are isomorphic, give an isomorphism and check it. To show that they are not, find an invariant on which they differ, as here; trying every bijection takes too long, since four vertices already have $4! = 24$ of them.
+> To show that two graphs are isomorphic, give an isomorphism and check it. To show that they are not, find an invariant on which they differ, as here. Trying every bijection takes too long: four vertices already have $4! = 24$ of them.
 
 > **NOTE:**
 >
 > *Remark 1* (Equal invariants do not make graphs isomorphic).
 >
-> Two graphs can share some invariants and still not be isomorphic. The cycle graph $C_6$ ([Definition 2](#def-cycle-graph)) and a graph made of two triangles with no edge between them each have six vertices, six edges, and every degree equal to 2, but $C_6$ is connected ([Definition: Connected graph](../chapters/walks.llms.md#def-connected)) and the two triangles are not, so by [Theorem 1](#thm-isomorphism-invariants) they are not isomorphic. When the invariants we check all agree, the graphs may or may not be isomorphic, and only an isomorphism shows that they are.
+> Two graphs can share some invariants and still not be isomorphic. The cycle graph $C_6$ ([Definition 2](#def-cycle-graph)) and a graph made of two triangles with no edge between them each have six vertices, six edges, and every degree equal to 2. But $C_6$ is connected ([Definition: Connected graph](../chapters/walks.llms.md#def-connected)), and the two triangles are not, so by [Theorem 1](#thm-isomorphism-invariants) they are not isomorphic. When the invariants we check all agree, the graphs may or may not be isomorphic, and only an isomorphism shows that they are.
 
 # 3 Representing graphs
 
@@ -176,7 +183,7 @@ Last modified: 2026-12-09 18:02:00 (PST)
 
 > **NOTE:**
 >
-> **Definition 6 (Adjacency list)** Let $G$ be a graph ([Definition: Graph](../chapters/graphs.llms.md#def-graph-vertices-edges)) or a directed graph ([Definition: Directed graph (digraph)](../chapters/graphs.llms.md#def-directed-graph)) with no parallel edges ([Definition: Parallel edges](../chapters/graphs.llms.md#def-parallel-edges)). An **adjacency list** of $G$ ([Wikipedia contributors 2026a](#ref-wikipedia_adjacency_list)) lists, for each vertex $v$,
+> **Definition 6 (Adjacency list)** Let $G$ be a graph ([Definition: Graph](../chapters/graphs.llms.md#def-graph-vertices-edges)) or a directed graph ([Definition: Directed graph (digraph)](../chapters/graphs.llms.md#def-directed-graph)) with no parallel edges ([Definition: Parallel edges](../chapters/graphs.llms.md#def-parallel-edges)). An **[adjacency list](https://en.wiktionary.org/wiki/adjacency_list)** of $G$ ([Wikipedia contributors 2026a](#ref-wikipedia_adjacency_list)) lists, for each vertex $v$,
 >
 > - if $G$ is a graph, the neighbors of $v$ ([Definition: Adjacent vertices (neighbors)](../chapters/graphs.llms.md#def-adjacent));
 > - if $G$ is a directed graph, the vertices $u$ with an edge $(v, u)$ from $v$ to $u$.
@@ -205,7 +212,7 @@ Last modified: 2026-12-09 18:02:00 (PST)
 
 > **NOTE:**
 >
-> **Definition 7 (Adjacency matrix)** Let $G$ be a graph ([Definition: Graph](../chapters/graphs.llms.md#def-graph-vertices-edges)) or a directed graph ([Definition: Directed graph (digraph)](../chapters/graphs.llms.md#def-directed-graph)), and list its vertices in a chosen order as $v_1, \ldots, v_n$. The **adjacency matrix** of $G$ ([Wikipedia contributors 2026b](#ref-wikipedia_adjacency_matrix)) is the $n \times n$ matrix ([Definition: Matrix](https://morrison-lab.github.io/mds/linear-algebra-matrices.html#def-matrix)) $A_G$ whose entry $a_{ij}$ in row $i$ and column $j$ is
+> **Definition 7 (Adjacency matrix)** Let $G$ be a graph ([Definition: Graph](../chapters/graphs.llms.md#def-graph-vertices-edges)) or a directed graph ([Definition: Directed graph (digraph)](../chapters/graphs.llms.md#def-directed-graph)), and list its vertices in a chosen order as $v_1, \ldots, v_n$. The **[adjacency matrix](https://en.wiktionary.org/wiki/adjacency_matrix)** of $G$ ([Wikipedia contributors 2026b](#ref-wikipedia_adjacency_matrix)) is the $n \times n$ matrix ([Definition: Matrix](https://morrison-lab.github.io/mds/linear-algebra-matrices.html#def-matrix)) $A_G$ whose entry $a_{ij}$ in row $i$ and column $j$ is
 >
 > - if $G$ is a graph, the number of edges with endpoints $v_i$ and $v_j$;
 > - if $G$ is a directed graph, the number of edges from $v_i$ to $v_j$.

@@ -6,7 +6,7 @@ Spanning trees, and the spanning trees that breadth-first and depth-first search
 
 Published
 
-Last modified: 2026-12-09 18:02:00 (PST)
+Last modified: 2026-12-09 18:17:15 (PST)
 
 > **NOTE:**
 >
@@ -33,7 +33,7 @@ Last modified: 2026-12-09 18:02:00 (PST)
 
 > **NOTE:**
 >
-> **Definition 1 (Spanning tree)** A **spanning tree** of a graph $G$ ([Definition: Graph](../chapters/graphs.llms.md#def-graph-vertices-edges)) ([Wikipedia contributors 2026c](#ref-wikipedia_spanning_tree)) is a subgraph ([Definition: Subgraph](../chapters/special-graphs.llms.md#def-subgraph)) of $G$ that is a tree ([Definition: Tree](../chapters/trees.llms.md#def-tree)) and has every vertex of $G$.
+> **Definition 1 (Spanning tree)** A **[spanning tree](https://en.wiktionary.org/wiki/spanning_tree)** of a graph $G$ ([Definition: Graph](../chapters/graphs.llms.md#def-graph-vertices-edges)) ([Wikipedia contributors 2026c](#ref-wikipedia_spanning_tree)) is a subgraph ([Definition: Subgraph](../chapters/special-graphs.llms.md#def-subgraph)) of $G$ that is a tree ([Definition: Tree](../chapters/trees.llms.md#def-tree)) and has every vertex of $G$.
 
 > **NOTE:**
 >
@@ -81,7 +81,7 @@ Last modified: 2026-12-09 18:02:00 (PST)
 
 > **NOTE:**
 >
-> **Definition 2 (Breadth-first search tree)** Let $G$ be a connected ([Definition: Connected graph](../chapters/walks.llms.md#def-connected)) graph with no parallel edges ([Definition: Parallel edges](../chapters/graphs.llms.md#def-parallel-edges)), given by an adjacency list ([Definition: Adjacency list](../chapters/special-graphs.llms.md#def-adjacency-list)), and let $s$ be a vertex of $G$. By [Theorem: Breadth-first search finds distances](../chapters/graph-search.llms.md#thm-bfs-distance), `bfs(G, s)` ([Definition: Breadth-first search](../chapters/graph-search.llms.md#def-bfs)) marks every vertex, and it marks each vertex $u \ne s$ in the pass through its loop that removes some vertex $v$ from its queue. The **breadth-first search tree** of $G$ from $s$ ([Wikipedia contributors 2026a](#ref-wikipedia_breadth_first_search)) is the subgraph ([Definition: Subgraph](../chapters/special-graphs.llms.md#def-subgraph)) of $G$ with every vertex of $G$ and, for each vertex $u \ne s$, the edge ${\mathopen{}\left\{v, u\right\}\mathclose{}}$.
+> **Definition 2 (Breadth-first search tree)** Let $G$ be a connected ([Definition: Connected graph](../chapters/walks.llms.md#def-connected)) graph with no parallel edges ([Definition: Parallel edges](../chapters/graphs.llms.md#def-parallel-edges)), given by an adjacency list ([Definition: Adjacency list](../chapters/special-graphs.llms.md#def-adjacency-list)), and let $s$ be a vertex of $G$. By [Theorem: Breadth-first search finds distances](../chapters/graph-search.llms.md#thm-bfs-distance), `bfs(G, s)` ([Definition: Breadth-first search](../chapters/graph-search.llms.md#def-bfs)) marks every vertex, and it marks each vertex $u \ne s$ in the pass through its loop that removes some vertex $v$ from its queue. The **[breadth-first search](https://en.wiktionary.org/wiki/breadth-first_search) [tree](https://en.wiktionary.org/wiki/tree)** of $G$ from $s$ ([Wikipedia contributors 2026a](#ref-wikipedia_breadth_first_search)) is the subgraph ([Definition: Subgraph](../chapters/special-graphs.llms.md#def-subgraph)) of $G$ with every vertex of $G$ and, for each vertex $u \ne s$, the edge ${\mathopen{}\left\{v, u\right\}\mathclose{}}$.
 
 > **NOTE:**
 >
@@ -147,7 +147,7 @@ Last modified: 2026-12-09 18:02:00 (PST)
 
 > **NOTE:**
 >
-> **Definition 3 (Depth-first search tree)** Let $G$ be a connected ([Definition: Connected graph](../chapters/walks.llms.md#def-connected)) graph with no parallel edges ([Definition: Parallel edges](../chapters/graphs.llms.md#def-parallel-edges)), given by an adjacency list ([Definition: Adjacency list](../chapters/special-graphs.llms.md#def-adjacency-list)), and let $s$ be a vertex of $G$. By [Lemma 1](#lem-dfs-one-call), `dfs(G, s)` ([Definition: Depth-first search](../chapters/graph-search.llms.md#def-dfs)) makes exactly one call `dfs(G, u)` on each vertex $u$, and for $u \ne s$ that call is made by a call `dfs(G, v)` for some vertex $v$. The **depth-first search tree** of $G$ from $s$ ([Wikipedia contributors 2026b](#ref-wikipedia_depth_first_search)) is the subgraph ([Definition: Subgraph](../chapters/special-graphs.llms.md#def-subgraph)) of $G$ with every vertex of $G$ and, for each vertex $u \ne s$, the edge ${\mathopen{}\left\{v, u\right\}\mathclose{}}$.
+> **Definition 3 (Depth-first search tree)** Let $G$ be a connected ([Definition: Connected graph](../chapters/walks.llms.md#def-connected)) graph with no parallel edges ([Definition: Parallel edges](../chapters/graphs.llms.md#def-parallel-edges)), given by an adjacency list ([Definition: Adjacency list](../chapters/special-graphs.llms.md#def-adjacency-list)), and let $s$ be a vertex of $G$. By [Lemma 1](#lem-dfs-one-call), `dfs(G, s)` ([Definition: Depth-first search](../chapters/graph-search.llms.md#def-dfs)) makes exactly one call `dfs(G, u)` on each vertex $u$, and for $u \ne s$ that call is made by a call `dfs(G, v)` for some vertex $v$. The **[depth-first search](https://en.wiktionary.org/wiki/depth-first_search) [tree](https://en.wiktionary.org/wiki/tree)** of $G$ from $s$ ([Wikipedia contributors 2026b](#ref-wikipedia_depth_first_search)) is the subgraph ([Definition: Subgraph](../chapters/special-graphs.llms.md#def-subgraph)) of $G$ with every vertex of $G$ and, for each vertex $u \ne s$, the edge ${\mathopen{}\left\{v, u\right\}\mathclose{}}$.
 
 > **NOTE:**
 >

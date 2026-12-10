@@ -6,7 +6,7 @@ Graphs in Racket, breadth-first search and depth-first search
 
 Published
 
-Last modified: 2026-12-09 18:02:00 (PST)
+Last modified: 2026-12-09 18:17:15 (PST)
 
 > **NOTE:**
 >
@@ -84,7 +84,7 @@ Last modified: 2026-12-09 18:02:00 (PST)
 
 > **NOTE:**
 >
-> **Definition 1 (Distance)** Let $u$ and $v$ be vertices of a graph ([Definition: Graph](../chapters/graphs.llms.md#def-graph-vertices-edges)) or a directed graph ([Definition: Directed graph (digraph)](../chapters/graphs.llms.md#def-directed-graph)), with a walk ([Definition: Walk](../chapters/walks.llms.md#def-walk)) from $u$ to $v$. The **distance** $\operatorname{dist}(u, v)$ from $u$ to $v$ ([Wikipedia contributors 2026c](#ref-wikipedia_distance_graph_theory)) is the smallest length of a walk from $u$ to $v$.
+> **Definition 1 (Distance)** Let $u$ and $v$ be vertices of a graph ([Definition: Graph](../chapters/graphs.llms.md#def-graph-vertices-edges)) or a directed graph ([Definition: Directed graph (digraph)](../chapters/graphs.llms.md#def-directed-graph)), with a walk ([Definition: Walk](../chapters/walks.llms.md#def-walk)) from $u$ to $v$. The **[distance](https://en.wiktionary.org/wiki/distance)** $\operatorname{dist}(u, v)$ from $u$ to $v$ ([Wikipedia contributors 2026c](#ref-wikipedia_distance_graph_theory)) is the smallest length of a walk from $u$ to $v$.
 
 > **NOTE:**
 >
@@ -103,11 +103,11 @@ Last modified: 2026-12-09 18:02:00 (PST)
 
 > **NOTE:**
 >
-> **Definition 2 (Queue)** A **queue** ([Wikipedia contributors 2026d](#ref-wikipedia_queue_abstract_data_type)) is a [list](https://morrison-lab.github.io/mcs/chapters/recursion.html#def-list) that a program changes in only two ways: it adds an element to the back of the list, and it removes the element at the front. So the elements leave in the order in which they arrived, as people do from a line at a counter.
+> **Definition 2 (Queue)** A **[queue](https://en.wiktionary.org/wiki/queue)** ([Wikipedia contributors 2026d](#ref-wikipedia_queue_abstract_data_type)) is a [list](https://morrison-lab.github.io/mcs/chapters/recursion.html#def-list) that a program changes in only two ways: it adds an element to the back of the list, and it removes the element at the front. So the elements leave in the order in which they arrived, as people do from a line at a counter.
 
 > **NOTE:**
 >
-> **Definition 3 (Breadth-first search)** Let $G$ be a graph ([Definition: Graph](../chapters/graphs.llms.md#def-graph-vertices-edges)) or a directed graph ([Definition: Directed graph (digraph)](../chapters/graphs.llms.md#def-directed-graph)) with no parallel edges ([Definition: Parallel edges](../chapters/graphs.llms.md#def-parallel-edges)), given by an adjacency list ([Definition: Adjacency list](../chapters/special-graphs.llms.md#def-adjacency-list)), and let $s$ be a vertex of $G$. **Breadth-first search** ([Wikipedia contributors 2026a](#ref-wikipedia_breadth_first_search)) from $s$ is the algorithm ([Definition: Algorithm](https://morrison-lab.github.io/mcs/chapters/functions.html#def-algorithm)) `bfs`, written in the pseudocode of [Remark: How to read the pseudocode in this chapter](https://morrison-lab.github.io/mcs/chapters/loop-invariants.html#rem-pseudocode):
+> **Definition 3 (Breadth-first search)** Let $G$ be a graph ([Definition: Graph](../chapters/graphs.llms.md#def-graph-vertices-edges)) or a directed graph ([Definition: Directed graph (digraph)](../chapters/graphs.llms.md#def-directed-graph)) with no parallel edges ([Definition: Parallel edges](../chapters/graphs.llms.md#def-parallel-edges)), given by an adjacency list ([Definition: Adjacency list](../chapters/special-graphs.llms.md#def-adjacency-list)), and let $s$ be a vertex of $G$. **[Breadth-first search](https://en.wiktionary.org/wiki/breadth-first_search)** ([Wikipedia contributors 2026a](#ref-wikipedia_breadth_first_search)) from $s$ is the algorithm ([Definition: Algorithm](https://morrison-lab.github.io/mcs/chapters/functions.html#def-algorithm)) `bfs`, written in the pseudocode of [Remark: How to read the pseudocode in this chapter](https://morrison-lab.github.io/mcs/chapters/loop-invariants.html#rem-pseudocode):
 >
 > ``` text
 > procedure bfs(G, s)
@@ -223,7 +223,7 @@ Last modified: 2026-12-09 18:02:00 (PST)
 
 > **NOTE:**
 >
-> **Definition 4 (Depth-first search)** Let $G$ be a graph ([Definition: Graph](../chapters/graphs.llms.md#def-graph-vertices-edges)) or a directed graph ([Definition: Directed graph (digraph)](../chapters/graphs.llms.md#def-directed-graph)) with no parallel edges ([Definition: Parallel edges](../chapters/graphs.llms.md#def-parallel-edges)), given by an adjacency list ([Definition: Adjacency list](../chapters/special-graphs.llms.md#def-adjacency-list)), and let $s$ be a vertex of $G$. **Depth-first search** ([Wikipedia contributors 2026b](#ref-wikipedia_depth_first_search)) from $s$ is the recursive algorithm ([Definition: Recursive algorithm](https://morrison-lab.github.io/mcs/chapters/recursion.html#def-recursive-algorithm)) `dfs`, called as `dfs(G, s)` with no vertex marked:
+> **Definition 4 (Depth-first search)** Let $G$ be a graph ([Definition: Graph](../chapters/graphs.llms.md#def-graph-vertices-edges)) or a directed graph ([Definition: Directed graph (digraph)](../chapters/graphs.llms.md#def-directed-graph)) with no parallel edges ([Definition: Parallel edges](../chapters/graphs.llms.md#def-parallel-edges)), given by an adjacency list ([Definition: Adjacency list](../chapters/special-graphs.llms.md#def-adjacency-list)), and let $s$ be a vertex of $G$. **[Depth-first search](https://en.wiktionary.org/wiki/depth-first_search)** ([Wikipedia contributors 2026b](#ref-wikipedia_depth_first_search)) from $s$ is the recursive algorithm ([Definition: Recursive algorithm](https://morrison-lab.github.io/mcs/chapters/recursion.html#def-recursive-algorithm)) `dfs`, called as `dfs(G, s)` with no vertex marked:
 >
 > ``` text
 > procedure dfs(G, v)

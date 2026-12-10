@@ -6,7 +6,7 @@ Roots, parents and children, leaves, subtrees, levels and height, counting edges
 
 Published
 
-Last modified: 2026-12-09 18:02:00 (PST)
+Last modified: 2026-12-09 18:17:15 (PST)
 
 > **NOTE:**
 >
@@ -35,7 +35,7 @@ Last modified: 2026-12-09 18:02:00 (PST)
 
 > **NOTE:**
 >
-> **Definition 1 (Rooted tree)** A **rooted tree** ([Wikipedia contributors 2026b](#ref-wikipedia_tree_graph_theory)) is a tree ([Definition: Tree](../chapters/trees.llms.md#def-tree)) $T$ together with one of its vertices $r$, called the *root* of $T$.
+> **Definition 1 (Rooted tree)** A **[rooted tree](https://en.wiktionary.org/wiki/rooted_tree)** ([Wikipedia contributors 2026b](#ref-wikipedia_tree_graph_theory)) is a tree ([Definition: Tree](../chapters/trees.llms.md#def-tree)) $T$ together with one of its vertices $r$, called the *root* of $T$.
 
 > **NOTE:**
 >
@@ -47,7 +47,7 @@ Last modified: 2026-12-09 18:02:00 (PST)
 
 > **NOTE:**
 >
-> **Definition 2 (Parent)** Let $T$ be a rooted tree ([Definition 1](#def-rooted-tree)) with root $r$, and let $v \ne r$ be a vertex of $T$. By [Theorem: A tree has exactly one path between two vertices](../chapters/trees.llms.md#thm-tree-paths), there is exactly one path ([Definition: Path](../chapters/walks.llms.md#def-graph-path)) $r = v_0, v_1, \ldots, v_k = v$ from $r$ to $v$, and $k \ge 1$ since $v \ne r$. The **parent** of $v$ ([Wikipedia contributors 2026b](#ref-wikipedia_tree_graph_theory)) is the vertex $v_{k - 1}$ just before $v$ on this path. The root has no parent.
+> **Definition 2 (Parent)** Let $T$ be a rooted tree ([Definition 1](#def-rooted-tree)) with root $r$, and let $v \ne r$ be a vertex of $T$. By [Theorem: A tree has exactly one path between two vertices](../chapters/trees.llms.md#thm-tree-paths), there is exactly one path ([Definition: Path](../chapters/walks.llms.md#def-graph-path)) $r = v_0, v_1, \ldots, v_k = v$ from $r$ to $v$, and $k \ge 1$ since $v \ne r$. The **[parent](https://en.wiktionary.org/wiki/parent)** of $v$ ([Wikipedia contributors 2026b](#ref-wikipedia_tree_graph_theory)) is the vertex $v_{k - 1}$ just before $v$ on this path. The root has no parent.
 
 > **NOTE:**
 >
@@ -55,7 +55,7 @@ Last modified: 2026-12-09 18:02:00 (PST)
 
 > **NOTE:**
 >
-> **Definition 3 (Child)** A vertex $v$ of a rooted tree ([Definition 1](#def-rooted-tree)) is a **child** of a vertex $u$ ([Wikipedia contributors 2026b](#ref-wikipedia_tree_graph_theory)) if $u$ is the parent ([Definition 2](#def-tree-parent)) of $v$.
+> **Definition 3 (Child)** A vertex $v$ of a rooted tree ([Definition 1](#def-rooted-tree)) is a **[child](https://en.wiktionary.org/wiki/child)** of a vertex $u$ ([Wikipedia contributors 2026b](#ref-wikipedia_tree_graph_theory)) if $u$ is the parent ([Definition 2](#def-tree-parent)) of $v$.
 
 > **NOTE:**
 >
@@ -81,7 +81,7 @@ Last modified: 2026-12-09 18:02:00 (PST)
 
 > **NOTE:**
 >
-> **Definition 4 (Ancestor)** Let $T$ be a rooted tree ([Definition 1](#def-rooted-tree)) with root $r$, and let $v$ be a vertex of $T$. A vertex $u \ne v$ is an **ancestor** of $v$ ([Wikipedia contributors 2026b](#ref-wikipedia_tree_graph_theory)) if $u$ is on the path ([Definition: Path](../chapters/walks.llms.md#def-graph-path)) from $r$ to $v$.
+> **Definition 4 (Ancestor)** Let $T$ be a rooted tree ([Definition 1](#def-rooted-tree)) with root $r$, and let $v$ be a vertex of $T$. A vertex $u \ne v$ is an **[ancestor](https://en.wiktionary.org/wiki/ancestor)** of $v$ ([Wikipedia contributors 2026b](#ref-wikipedia_tree_graph_theory)) if $u$ is on the path ([Definition: Path](../chapters/walks.llms.md#def-graph-path)) from $r$ to $v$.
 
 > **NOTE:**
 >
@@ -89,7 +89,7 @@ Last modified: 2026-12-09 18:02:00 (PST)
 
 > **NOTE:**
 >
-> **Definition 5 (Descendant)** A vertex $v$ of a rooted tree ([Definition 1](#def-rooted-tree)) is a **descendant** of a vertex $u$ ([Wikipedia contributors 2026b](#ref-wikipedia_tree_graph_theory)) if $u$ is an ancestor ([Definition 4](#def-ancestor)) of $v$.
+> **Definition 5 (Descendant)** A vertex $v$ of a rooted tree ([Definition 1](#def-rooted-tree)) is a **[descendant](https://en.wiktionary.org/wiki/descendant)** of a vertex $u$ ([Wikipedia contributors 2026b](#ref-wikipedia_tree_graph_theory)) if $u$ is an ancestor ([Definition 4](#def-ancestor)) of $v$.
 
 > **NOTE:**
 >
@@ -101,7 +101,7 @@ Last modified: 2026-12-09 18:02:00 (PST)
 
 > **NOTE:**
 >
-> **Definition 6 (Leaf)** A **leaf** of a rooted tree ([Definition 1](#def-rooted-tree)) ([Wikipedia contributors 2026b](#ref-wikipedia_tree_graph_theory)) is a vertex with no children ([Definition 3](#def-tree-child)).
+> **Definition 6 (Leaf)** A **[leaf](https://en.wiktionary.org/wiki/leaf)** of a rooted tree ([Definition 1](#def-rooted-tree)) ([Wikipedia contributors 2026b](#ref-wikipedia_tree_graph_theory)) is a vertex with no children ([Definition 3](#def-tree-child)).
 
 > **NOTE:**
 >
@@ -109,7 +109,7 @@ Last modified: 2026-12-09 18:02:00 (PST)
 
 > **NOTE:**
 >
-> **Definition 7 (Internal vertex)** An **internal vertex** of a rooted tree ([Definition 1](#def-rooted-tree)) ([Wikipedia contributors 2026b](#ref-wikipedia_tree_graph_theory)) is a vertex with at least one child ([Definition 3](#def-tree-child)).
+> **Definition 7 (Internal vertex)** An **[internal](https://en.wiktionary.org/wiki/internal) [vertex](https://en.wiktionary.org/wiki/vertex)** of a rooted tree ([Definition 1](#def-rooted-tree)) ([Wikipedia contributors 2026b](#ref-wikipedia_tree_graph_theory)) is a vertex with at least one child ([Definition 3](#def-tree-child)).
 
 > **NOTE:**
 >
@@ -117,7 +117,7 @@ Last modified: 2026-12-09 18:02:00 (PST)
 
 > **NOTE:**
 >
-> **Definition 8 (Subtree)** Let $T$ be a rooted tree ([Definition 1](#def-rooted-tree)), and let $v$ be a vertex of $T$. The **subtree** of $T$ rooted at $v$ ([Wikipedia contributors 2026b](#ref-wikipedia_tree_graph_theory)) is the subgraph ([Definition: Subgraph](../chapters/special-graphs.llms.md#def-subgraph)) of $T$ whose vertices are $v$ and its descendants ([Definition 5](#def-descendant)), and whose edges are the edges of $T$ with both endpoints among those vertices, with $v$ as its root.
+> **Definition 8 (Subtree)** Let $T$ be a rooted tree ([Definition 1](#def-rooted-tree)), and let $v$ be a vertex of $T$. The **[subtree](https://en.wiktionary.org/wiki/subtree)** of $T$ rooted at $v$ ([Wikipedia contributors 2026b](#ref-wikipedia_tree_graph_theory)) is the subgraph ([Definition: Subgraph](../chapters/special-graphs.llms.md#def-subgraph)) of $T$ whose vertices are $v$ and its descendants ([Definition 5](#def-descendant)), and whose edges are the edges of $T$ with both endpoints among those vertices, with $v$ as its root.
 
 > **NOTE:**
 >
@@ -129,7 +129,7 @@ Last modified: 2026-12-09 18:02:00 (PST)
 
 > **NOTE:**
 >
-> **Definition 9 (Level)** The **level** $\operatorname{level}(v)$ of a vertex $v$ of a rooted tree ([Definition 1](#def-rooted-tree)) with root $r$ ([Wikipedia contributors 2026b](#ref-wikipedia_tree_graph_theory)) is the length of the path ([Definition: Path](../chapters/walks.llms.md#def-graph-path)) from $r$ to $v$.
+> **Definition 9 (Level)** The **[level](https://en.wiktionary.org/wiki/level)** $\operatorname{level}(v)$ of a vertex $v$ of a rooted tree ([Definition 1](#def-rooted-tree)) with root $r$ ([Wikipedia contributors 2026b](#ref-wikipedia_tree_graph_theory)) is the length of the path ([Definition: Path](../chapters/walks.llms.md#def-graph-path)) from $r$ to $v$.
 
 > **NOTE:**
 >
@@ -154,7 +154,7 @@ Last modified: 2026-12-09 18:02:00 (PST)
 
 > **NOTE:**
 >
-> **Definition 10 (Height)** The **height** of a rooted tree ([Definition 1](#def-rooted-tree)) ([Wikipedia contributors 2026b](#ref-wikipedia_tree_graph_theory)) is the largest level ([Definition 9](#def-tree-level)) of its vertices.
+> **Definition 10 (Height)** The **[height](https://en.wiktionary.org/wiki/height)** of a rooted tree ([Definition 1](#def-rooted-tree)) ([Wikipedia contributors 2026b](#ref-wikipedia_tree_graph_theory)) is the largest level ([Definition 9](#def-tree-level)) of its vertices.
 
 > **NOTE:**
 >
@@ -220,18 +220,25 @@ Last modified: 2026-12-09 18:02:00 (PST)
 
 > **NOTE:**
 >
-> **Definition 11 (**$m$-ary tree) Let $m$ be a positive integer. A rooted tree ([Definition 1](#def-rooted-tree)) is an $m$-ary tree ([Wikipedia contributors 2026a](#ref-wikipedia_m_ary_tree)) if every vertex has at most $m$ children ([Definition 3](#def-tree-child)). It is a **[full](https://en.wiktionary.org/wiki/full)** $m$-ary tree if every internal vertex ([Definition 7](#def-internal-vertex)) has exactly $m$ children. The name follows *binary* ($m = 2$) and *ternary* ($m = 3$), from the Latin suffix *-arius*, “of so many”.
+> **Definition 11 (**$m$-ary tree) Let $m$ be a positive integer. A rooted tree ([Definition 1](#def-rooted-tree)) is an $m$-ary tree ([Wikipedia contributors 2026a](#ref-wikipedia_m_ary_tree)) if every vertex has at most $m$ children ([Definition 3](#def-tree-child)). The name follows *binary* ($m = 2$) and *ternary* ($m = 3$), from the Latin suffix *-arius*, “of so many”.
 
 > **NOTE:**
 >
-> **Example 13 (Which trees are full)**  
->
-> - In the phone tree of [Example 1](#exm-phone-tree), $a$ has 3 children, $b$ has 2, and $d$ and $g$ have 1 each. Every vertex has at most 3 children, so it is a 3-ary tree ([Definition 11](#def-m-ary-tree)), but not a full $m$-ary tree for any $m$, since its internal vertices have different numbers of children.
-> - The games of [Exercise 3](#exr-three-player-games) form a rooted tree, with the final game as the root. The children of a game in round 2 or later are the three games of the round before whose winners play in it, and the children of a game in round 1 are its three players, which are the leaves ([Definition 6](#def-tree-leaf)). Every internal vertex, a game, has exactly 3 children, so it is a full 3-ary tree.
+> **Example 13 (The phone tree is 3-ary)** In the phone tree of [Example 1](#exm-phone-tree), $a$ has 3 children, $b$ has 2, and $d$ and $g$ have 1 each. Every vertex has at most 3 children, so it is a 3-ary tree ([Definition 11](#def-m-ary-tree)).
 
 > **NOTE:**
 >
-> **Theorem 2 (Counting the vertices of a full** $m$-ary tree) A full $m$-ary tree ([Definition 11](#def-m-ary-tree)) with $i$ internal vertices ([Definition 7](#def-internal-vertex)) has
+> **Definition 12 (Full** $m$-ary tree) Let $m$ be a positive integer. A rooted tree ([Definition 1](#def-rooted-tree)) is a **[full](https://en.wiktionary.org/wiki/full)** $m$-ary tree ([Wikipedia contributors 2026a](#ref-wikipedia_m_ary_tree)) if every internal vertex ([Definition 7](#def-internal-vertex)) has exactly $m$ children ([Definition 3](#def-tree-child)). A full $m$-ary tree is an $m$-ary tree ([Definition 11](#def-m-ary-tree)), since a leaf has no children.
+
+> **NOTE:**
+>
+> **Example 14 (Which trees are full)** **Not full:** the internal vertices of the phone tree of [Example 13](#exm-m-ary-tree) have 3, 2, 1 and 1 children. They have different numbers of children, so it is not a full $m$-ary tree ([Definition 12](#def-full-m-ary-tree)) for any $m$.
+>
+> **Full:** the games of [Exercise 3](#exr-three-player-games) form a rooted tree, with the final game as the root. The children of a game in round 2 or later are the three games of the round before whose winners play in it. The children of a game in round 1 are its three players, which are the leaves ([Definition 6](#def-tree-leaf)). Every internal vertex is a game with exactly 3 children, so the tree is a full 3-ary tree.
+
+> **NOTE:**
+>
+> **Theorem 2 (Counting the vertices of a full** $m$-ary tree) A full $m$-ary tree ([Definition 12](#def-full-m-ary-tree)) with $i$ internal vertices ([Definition 7](#def-internal-vertex)) has
 >
 > $$n = m i + 1 \text{ vertices}
 > \quad\text{and}\quad
@@ -241,9 +248,9 @@ Last modified: 2026-12-09 18:02:00 (PST)
 
 > **NOTE:**
 >
-> *Proof*. Every vertex other than the root $r$ has exactly one parent ([Definition 2](#def-tree-parent)), and that parent has a child, so it is an internal vertex. So the sets of children of the $i$ internal vertices have no vertex in common, and together they hold every vertex except $r$. Each of these $i$ sets has $m$ vertices, so $n - 1 = m i$, and $n = m i + 1$.
+> *Proof*. Let $r$ be the root. Every vertex other than $r$ has exactly one parent ([Definition 2](#def-tree-parent)). That parent has a child, so it is an internal vertex. So the sets of children of the $i$ internal vertices have no vertex in common, and together they hold every vertex except $r$. Each of these $i$ sets has $m$ vertices, so $n - 1 = m i$, and $n = m i + 1$.
 >
-> Every vertex is either a leaf, with no children, or an internal vertex, with at least one, and not both. So
+> A leaf has no children, and an internal vertex has at least one. So every vertex is exactly one of the two, and
 >
 > $$\begin{aligned}
 > l
@@ -254,7 +261,7 @@ Last modified: 2026-12-09 18:02:00 (PST)
 
 > **NOTE:**
 >
-> **Example 14 (Counting games from players)** In the full 3-ary tree of [Example 13](#exm-m-ary-tree), the internal vertices are the games and the $l = 81$ leaves are the players. By [Theorem 2](#thm-full-m-ary-count), $81 = (3 - 1) i + 1$, so there are $i = 40$ games, as [Solution 3](#sol-three-player-games) found, and the tree has $n = 3 \cdot 40 + 1 = 121$ vertices. The same count works for any number of players that a full 3-ary tree can have as leaves, without listing the rounds.
+> **Example 15 (Counting games from players)** Take the full 3-ary tree of the tournament in [Example 14](#exm-full-m-ary-tree). Its internal vertices are the games, and its $l = 81$ leaves are the players. By [Theorem 2](#thm-full-m-ary-count), $81 = (3 - 1) i + 1$, so there are $i = 40$ games, as [Solution 3](#sol-three-player-games) found. The tree has $n = 3 \cdot 40 + 1 = 121$ vertices. The same count works for any number of players that a full 3-ary tree can have as leaves, without listing the rounds.
 
 # Definitions on this page
 
@@ -269,6 +276,7 @@ Last modified: 2026-12-09 18:02:00 (PST)
 - [Definition 9 (Level)](#def-tree-level)
 - [Definition 10 (Height)](#def-tree-height)
 - [Definition 11 (](#def-m-ary-tree)$m$-ary tree)
+- [Definition 12 (Full](#def-full-m-ary-tree) $m$-ary tree)
 
 # References
 
