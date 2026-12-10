@@ -1,0 +1,18 @@
+::: {#exm-full-m-ary-tree}
+#### Which trees are full
+
+**Not full:**
+the internal vertices of the phone tree of @exm-m-ary-tree have 3, 2, 1 and 1 children.
+They have different numbers of children,
+so it is not a full $m$-ary tree (@def-full-m-ary-tree) for any $m$.
+
+**Full:**
+the games of @exr-three-player-games form a rooted tree,
+with the final game as the root.
+The children of a game in round 2 or later are the three games of the round before whose winners play in it.
+The children of a game in round 1 are its three players,
+which are the leaves (@def-tree-leaf).
+Every internal vertex is a game with exactly 3 children,
+so the tree is a full 3-ary tree.
+
+:::

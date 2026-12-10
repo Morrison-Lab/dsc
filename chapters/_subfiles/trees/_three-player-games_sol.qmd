@@ -1,0 +1,7 @@
+::: {#sol-three-player-games}
+
+Each game puts exactly two players out, and every player except the champion goes out in exactly one game.
+So the $81 - 1 = 80$ players who go out take $80 / 2 = 40$ games.
+Round by round, there are $27 + 9 + 3 + 1 = 40$ games.
+
+:::

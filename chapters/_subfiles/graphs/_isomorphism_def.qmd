@@ -1,0 +1,19 @@
+::: {#def-isomorphism}
+#### Graph isomorphism
+
+Let $G = (V_G, E_G)$ and $H = (V_H, E_H)$ be simple graphs (@def-simple-graph).
+An **[isomorphism](https://en.wiktionary.org/wiki/isomorphism)** from $G$ to $H$ [@wikipedia_graph_isomorphism] is a bijective function (@def-bijective) $f : V_G \to V_H$
+such that, for every two vertices $u$ and $v$ of $G$,
+
+$$
+u \text{ and } v \text{ are adjacent in } G
+\quad\text{if and only if}\quad
+f(u) \text{ and } f(v) \text{ are adjacent in } H
+$$
+
+(@def-adjacent).
+$G$ and $H$ are *isomorphic*, written $G \cong H$, when there is an isomorphism from $G$ to $H$.
+The word comes from the Greek *isos*, "equal", and *morphē*, "form":
+isomorphic graphs have the same form and differ only in the names of their vertices.
+
+:::

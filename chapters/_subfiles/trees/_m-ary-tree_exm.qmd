@@ -1,0 +1,8 @@
+::: {#exm-m-ary-tree}
+#### The phone tree is 3-ary
+
+In the phone tree of @exm-phone-tree, $a$ has 3 children, $b$ has 2, and $d$ and $g$ have 1 each.
+Every vertex has at most 3 children,
+so it is a 3-ary tree (@def-m-ary-tree).
+
+:::

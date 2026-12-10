@@ -1,0 +1,27 @@
+::: {#exm-same-network}
+#### The two networks are isomorphic
+
+Let $G$ and $H$ be the graphs of the two cable lists in @exr-same-network,
+and let $f$ be the renaming of @sol-same-network:
+
+$$
+f(1) = p, \quad f(2) = r, \quad f(3) = t, \quad f(4) = q, \quad f(5) = s.
+$$
+
+$f$ is bijective (@def-bijective),
+since it gives the five numbers five different letters.
+@sol-same-network checks that $f$ sends each edge of $G$ to an edge of $H$.
+For the converse, suppose $f(u)$ and $f(v)$ are adjacent in $H$.
+The edge $\set{f(u), f(v)}$ is one of the five edges of $H$,
+and each of those is the image of one of the five edges of $G$.
+Since $f$ is injective,
+that edge of $G$ is $\set{u, v}$,
+so $u$ and $v$ are adjacent in $G$.
+So $f$ is an isomorphism (@def-isomorphism),
+and $G \cong H$.
+
+Both graphs are cycle graphs $C_5$ (@def-cycle-graph).
+The edges of $H$ join its vertices in the order $p, r, t, q, s$,
+and its alphabetical names hide that order.
+
+:::

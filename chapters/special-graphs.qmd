@@ -1,6 +1,6 @@
 ---
 title: "Special Graphs and Representations"
-subtitle: "Complete, cycle and bipartite graphs, subgraphs, and adjacency lists and matrices"
+subtitle: "Complete, cycle and bipartite graphs, subgraphs, isomorphic graphs, and adjacency lists and matrices"
 format:
   html: default
   revealjs:
@@ -19,6 +19,7 @@ format:
 These come from Kameron Decker Harris's Fall 2026 lecture notes on graphs:
 
 - complete graphs $K_n$, cycle graphs $C_n$, bipartite graphs and subgraphs;
+- isomorphic graphs, and invariants (numbers of vertices and edges, degrees, connectedness) that show two graphs are not isomorphic;
 - adjacency lists and adjacency matrices, with parallel edges counted in the matrix, and when a list takes less space than a matrix.
 
 The examples and the exercises are new.
@@ -63,6 +64,34 @@ The examples and the exercises are new.
 {{< slidebreak >}}
 
 {{< include _subfiles/graphs/_subgraph_exm.qmd >}}
+
+# Isomorphic graphs {#sec-graph-isomorphism}
+
+{{< include _subfiles/graphs/_same-network_exr.qmd >}}
+
+{{< slidebreak >}}
+
+{{< include _subfiles/graphs/_same-network_sol.qmd >}}
+
+{{< slidebreak >}}
+
+{{< include _subfiles/graphs/_isomorphism_def.qmd >}}
+
+{{< slidebreak >}}
+
+{{< include _subfiles/graphs/_same-network_exm.qmd >}}
+
+{{< slidebreak >}}
+
+{{< include _subfiles/graphs/_isomorphism-invariants_thm.qmd >}}
+
+{{< slidebreak >}}
+
+{{< include _subfiles/graphs/_path-or-star_exm.qmd >}}
+
+{{< slidebreak >}}
+
+{{< include _subfiles/graphs/_invariants-not-enough_rem.qmd >}}
 
 # Representing graphs {#sec-graph-representations}
 

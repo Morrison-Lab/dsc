@@ -1,0 +1,9 @@
+::: {#exr-three-player-games}
+#### A tournament of three-player games
+
+A game club holds a knockout tournament for 81 players of a three-player game.
+Each game has three players, the winner goes on to a game in the next round, and the other two are out.
+The first round has 27 games, and the tournament ends with one game whose winner is the champion.
+How many games are played in all?
+
+:::
