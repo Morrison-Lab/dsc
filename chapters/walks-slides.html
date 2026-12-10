@@ -273,7 +273,7 @@
 <div class="quarto-title-authors">
 </div>
 
-  <p class="date">Last modified: 2026-12-09 17:37:55 (PST)</p>
+  <p class="date">Last modified: 2026-12-09 18:02:51 (PST)</p>
 </section>
 <section class="slide level2">
 
@@ -316,7 +316,7 @@
 <section class="slide level2">
 
 <div id="def-walk" class="theorem definition">
-<p><span class="theorem-title"><strong>Definition 1 (Walk)</strong></span> Let <span class="math inline">\(G\)</span> be a graph (<a href="../chapters/graphs.html#def-graph-vertices-edges">Definition: Graph</a>) and let <span class="math inline">\(n \ge 0\)</span> be an integer. A <strong>walk</strong> of length <span class="math inline">\(n\)</span> from a vertex <span class="math inline">\(u\)</span> to a vertex <span class="math inline">\(v\)</span> <span class="citation" data-cites="wikipedia_path_graph_theory">(<a href="#/references" role="doc-biblioref" onclick="">Wikipedia contributors 2026d</a>)</span> is a sequence</p>
+<p><span class="theorem-title"><strong>Definition 1 (Walk)</strong></span> Let <span class="math inline">\(G\)</span> be a graph (<a href="../chapters/graphs.html#def-graph-vertices-edges">Definition: Graph</a>) and let <span class="math inline">\(n \ge 0\)</span> be an integer. A <strong><a href="https://en.wiktionary.org/wiki/walk">walk</a></strong> of length <span class="math inline">\(n\)</span> from a vertex <span class="math inline">\(u\)</span> to a vertex <span class="math inline">\(v\)</span> <span class="citation" data-cites="wikipedia_path_graph_theory">(<a href="#/references" role="doc-biblioref" onclick="">Wikipedia contributors 2026d</a>)</span> is a sequence</p>
 <p><span class="math display">\[
 v_0, e_1, v_1, e_2, v_2, \ldots, e_n, v_n
 \]</span></p>
@@ -336,13 +336,13 @@ a, b, c, a, b, d
 <section class="slide level2">
 
 <div id="def-trail" class="theorem definition">
-<p><span class="theorem-title"><strong>Definition 2 (Trail)</strong></span> A <strong>trail</strong> <span class="citation" data-cites="wikipedia_path_graph_theory">(<a href="#/references" role="doc-biblioref" onclick="">Wikipedia contributors 2026d</a>)</span> is a walk (<a href="#/def-walk" class="quarto-xref">Definition&nbsp;1</a>) whose edges <span class="math inline">\(e_1, \ldots, e_n\)</span> are all different.</p>
+<p><span class="theorem-title"><strong>Definition 2 (Trail)</strong></span> A <strong><a href="https://en.wiktionary.org/wiki/trail">trail</a></strong> <span class="citation" data-cites="wikipedia_path_graph_theory">(<a href="#/references" role="doc-biblioref" onclick="">Wikipedia contributors 2026d</a>)</span> is a walk (<a href="#/def-walk" class="quarto-xref">Definition&nbsp;1</a>) whose edges <span class="math inline">\(e_1, \ldots, e_n\)</span> are all different.</p>
 </div>
 </section>
 <section class="slide level2">
 
 <div id="def-graph-path" class="theorem definition">
-<p><span class="theorem-title"><strong>Definition 3 (Path)</strong></span> A <strong>path</strong> <span class="citation" data-cites="wikipedia_path_graph_theory">(<a href="#/references" role="doc-biblioref" onclick="">Wikipedia contributors 2026d</a>)</span> is a walk (<a href="#/def-walk" class="quarto-xref">Definition&nbsp;1</a>) whose vertices <span class="math inline">\(v_0, \ldots, v_n\)</span> are all different.</p>
+<p><span class="theorem-title"><strong>Definition 3 (Path)</strong></span> A <strong><a href="https://en.wiktionary.org/wiki/path">path</a></strong> <span class="citation" data-cites="wikipedia_path_graph_theory">(<a href="#/references" role="doc-biblioref" onclick="">Wikipedia contributors 2026d</a>)</span> is a walk (<a href="#/def-walk" class="quarto-xref">Definition&nbsp;1</a>) whose vertices <span class="math inline">\(v_0, \ldots, v_n\)</span> are all different.</p>
 </div>
 </section>
 <section class="slide level2">
@@ -360,13 +360,13 @@ a, b, c, a, b, d
 <section class="slide level2">
 
 <div id="def-circuit" class="theorem definition">
-<p><span class="theorem-title"><strong>Definition 4 (Circuit)</strong></span> A <strong>circuit</strong> <span class="citation" data-cites="wikipedia_cycle_graph_theory">(<a href="#/references" role="doc-biblioref" onclick="">Wikipedia contributors 2026c</a>)</span> is a trail (<a href="#/def-trail" class="quarto-xref">Definition&nbsp;2</a>) of length at least 1 that starts and ends at the same vertex.</p>
+<p><span class="theorem-title"><strong>Definition 4 (Circuit)</strong></span> A <strong><a href="https://en.wiktionary.org/wiki/circuit">circuit</a></strong> <span class="citation" data-cites="wikipedia_cycle_graph_theory">(<a href="#/references" role="doc-biblioref" onclick="">Wikipedia contributors 2026c</a>)</span> is a trail (<a href="#/def-trail" class="quarto-xref">Definition&nbsp;2</a>) of length at least 1 that starts and ends at the same vertex.</p>
 </div>
 </section>
 <section class="slide level2">
 
 <div id="def-graph-cycle" class="theorem definition">
-<p><span class="theorem-title"><strong>Definition 5 (Cycle)</strong></span> A <strong>cycle</strong> <span class="citation" data-cites="wikipedia_cycle_graph_theory">(<a href="#/references" role="doc-biblioref" onclick="">Wikipedia contributors 2026c</a>)</span> is a circuit (<a href="#/def-circuit" class="quarto-xref">Definition&nbsp;4</a>) <span class="math inline">\(v_0, e_1, v_1, \ldots, e_n, v_n\)</span> whose vertices <span class="math inline">\(v_0, v_1, \ldots, v_{n - 1}\)</span> are all different. Its only repeated vertex is <span class="math inline">\(v_n = v_0\)</span>.</p>
+<p><span class="theorem-title"><strong>Definition 5 (Cycle)</strong></span> A <strong><a href="https://en.wiktionary.org/wiki/cycle">cycle</a></strong> <span class="citation" data-cites="wikipedia_cycle_graph_theory">(<a href="#/references" role="doc-biblioref" onclick="">Wikipedia contributors 2026c</a>)</span> is a circuit (<a href="#/def-circuit" class="quarto-xref">Definition&nbsp;4</a>) <span class="math inline">\(v_0, e_1, v_1, \ldots, e_n, v_n\)</span> whose vertices <span class="math inline">\(v_0, v_1, \ldots, v_{n - 1}\)</span> are all different. Its only repeated vertex is <span class="math inline">\(v_n = v_0\)</span>.</p>
 </div>
 </section>
 <section class="slide level2">
@@ -486,7 +486,7 @@ a, b \qquad a, c \qquad a, b, d \qquad a, c, e \qquad a, b, d, f
 <section class="slide level2">
 
 <div id="def-connected-component" class="theorem definition">
-<p><span class="theorem-title"><strong>Definition 7 (Connected component)</strong></span> A <strong>connected component</strong> of a graph <span class="math inline">\(G\)</span> (<a href="../chapters/graphs.html#def-graph-vertices-edges">Definition: Graph</a>) <span class="citation" data-cites="wikipedia_component_graph_theory">(<a href="#/references" role="doc-biblioref" onclick="">Wikipedia contributors 2026a</a>)</span> is a connected (<a href="#/def-connected" class="quarto-xref">Definition&nbsp;6</a>) subgraph (<a href="../chapters/special-graphs.html#def-subgraph">Definition: Subgraph</a>) of <span class="math inline">\(G\)</span> that is not a subgraph of any other connected subgraph of <span class="math inline">\(G\)</span>.</p>
+<p><span class="theorem-title"><strong>Definition 7 (Connected component)</strong></span> A <strong><a href="https://en.wiktionary.org/wiki/connected_component">connected component</a></strong> of a graph <span class="math inline">\(G\)</span> (<a href="../chapters/graphs.html#def-graph-vertices-edges">Definition: Graph</a>) <span class="citation" data-cites="wikipedia_component_graph_theory">(<a href="#/references" role="doc-biblioref" onclick="">Wikipedia contributors 2026a</a>)</span> is a connected (<a href="#/def-connected" class="quarto-xref">Definition&nbsp;6</a>) subgraph (<a href="../chapters/special-graphs.html#def-subgraph">Definition: Subgraph</a>) of <span class="math inline">\(G\)</span> that is not a subgraph of any other connected subgraph of <span class="math inline">\(G\)</span>.</p>
 </div>
 </section>
 <section class="slide level2">

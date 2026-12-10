@@ -6,7 +6,7 @@ Ordered rooted trees, binary trees, and how many vertices a binary tree of a giv
 
 Published
 
-Last modified: 2026-12-09 17:37:55 (PST)
+Last modified: 2026-12-09 18:02:51 (PST)
 
 > **NOTE:**
 >
@@ -28,7 +28,7 @@ Last modified: 2026-12-09 17:37:55 (PST)
 
 > **NOTE:**
 >
-> **Definition 1 (Ordered rooted tree)** An **ordered rooted tree** ([Wikipedia contributors 2026b](#ref-wikipedia_tree_graph_theory)) is a rooted tree ([Definition: Rooted tree](../chapters/rooted-trees.llms.md#def-rooted-tree)) in which the children ([Definition: Child](../chapters/rooted-trees.llms.md#def-tree-child)) of each vertex are listed in an order: a first child, a second child, and so on. We draw the children of each vertex from left to right in their order.
+> **Definition 1 (Ordered rooted tree)** An **[ordered](https://en.wiktionary.org/wiki/ordered) [rooted tree](https://en.wiktionary.org/wiki/rooted_tree)** ([Wikipedia contributors 2026b](#ref-wikipedia_tree_graph_theory)) is a rooted tree ([Definition: Rooted tree](../chapters/rooted-trees.llms.md#def-rooted-tree)) in which the children ([Definition: Child](../chapters/rooted-trees.llms.md#def-tree-child)) of each vertex are listed in an order: a first child, a second child, and so on. We draw the children of each vertex from left to right in their order.
 
 > **NOTE:**
 >

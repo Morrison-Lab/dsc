@@ -273,7 +273,7 @@
 <div class="quarto-title-authors">
 </div>
 
-  <p class="date">Last modified: 2026-12-09 17:37:55 (PST)</p>
+  <p class="date">Last modified: 2026-12-09 18:02:51 (PST)</p>
 </section>
 <section class="slide level2">
 
@@ -385,7 +385,7 @@
 <section class="slide level2">
 
 <div id="def-state-machine" class="theorem definition">
-<p><span class="theorem-title"><strong>Definition 1 (State machine)</strong></span> A <strong>state machine</strong> <span class="math inline">\(M = (S, \Sigma, \delta, s_0)\)</span> consists of</p>
+<p><span class="theorem-title"><strong>Definition 1 (State machine)</strong></span> A <strong><a href="https://en.wiktionary.org/wiki/state_machine">state machine</a></strong> <span class="math inline">\(M = (S, \Sigma, \delta, s_0)\)</span> consists of</p>
 <ul>
 <li>a nonempty finite set <span class="math inline">\(S\)</span> (<a href="https://morrison-lab.github.io/mcs/chapters/sets.html#def-set">Definition: Set</a>), whose elements are called <em>states</em>;</li>
 <li>an alphabet <span class="math inline">\(\Sigma\)</span> (<a href="https://morrison-lab.github.io/mcs/chapters/recursion.html#def-alphabet">Definition: Alphabet</a>), whose symbols are called <em>inputs</em>;</li>
@@ -432,7 +432,7 @@
 <section class="slide level2">
 
 <div id="def-state-diagram" class="theorem definition">
-<p><span class="theorem-title"><strong>Definition 2 (State diagram)</strong></span> The <strong>state diagram</strong> <span class="citation" data-cites="wikipedia_state_diagram">(<a href="#/references" role="doc-biblioref" onclick="">Wikipedia contributors 2026e</a>)</span> of a state machine <span class="math inline">\(M = (S, \Sigma, \delta, s_0)\)</span> (<a href="#/def-state-machine" class="quarto-xref">Definition&nbsp;1</a>) is the directed graph (<a href="../chapters/graphs.html#def-directed-graph">Definition: Directed graph (digraph)</a>) with</p>
+<p><span class="theorem-title"><strong>Definition 2 (State diagram)</strong></span> The <strong><a href="https://en.wiktionary.org/wiki/state_diagram">state diagram</a></strong> <span class="citation" data-cites="wikipedia_state_diagram">(<a href="#/references" role="doc-biblioref" onclick="">Wikipedia contributors 2026e</a>)</span> of a state machine <span class="math inline">\(M = (S, \Sigma, \delta, s_0)\)</span> (<a href="#/def-state-machine" class="quarto-xref">Definition&nbsp;1</a>) is the directed graph (<a href="../chapters/graphs.html#def-directed-graph">Definition: Directed graph (digraph)</a>) with</p>
 <ul>
 <li>vertex set <span class="math inline">\(S\)</span>;</li>
 <li>for each state <span class="math inline">\(s\)</span> and each input <span class="math inline">\(x\)</span>, one edge from <span class="math inline">\(s\)</span> to <span class="math inline">\(\delta(s, x)\)</span>, labeled <span class="math inline">\(x\)</span>.</li>
@@ -504,7 +504,7 @@ Figure&nbsp;1: The state diagram of the door.
 <section class="slide level2">
 
 <div id="def-run" class="theorem definition">
-<p><span class="theorem-title"><strong>Definition 3 (Run)</strong></span> Let <span class="math inline">\(M = (S, \Sigma, \delta, s_0)\)</span> be a state machine (<a href="#/def-state-machine" class="quarto-xref">Definition&nbsp;1</a>), let <span class="math inline">\(s \in S\)</span>, and let <span class="math inline">\(w = x_1 x_2 \cdots x_n\)</span> be a string (<a href="https://morrison-lab.github.io/mcs/chapters/recursion.html#def-string">Definition: String</a>) of <span class="math inline">\(n \ge 0\)</span> inputs <span class="math inline">\(x_i \in \Sigma\)</span>. The <strong>run</strong> of <span class="math inline">\(M\)</span> on <span class="math inline">\(w\)</span> from <span class="math inline">\(s\)</span> <span class="citation" data-cites="wikipedia_deterministic_finite_automaton">(<a href="#/references" role="doc-biblioref" onclick="">Wikipedia contributors 2026a</a>)</span> is the sequence of states</p>
+<p><span class="theorem-title"><strong>Definition 3 (Run)</strong></span> Let <span class="math inline">\(M = (S, \Sigma, \delta, s_0)\)</span> be a state machine (<a href="#/def-state-machine" class="quarto-xref">Definition&nbsp;1</a>), let <span class="math inline">\(s \in S\)</span>, and let <span class="math inline">\(w = x_1 x_2 \cdots x_n\)</span> be a string (<a href="https://morrison-lab.github.io/mcs/chapters/recursion.html#def-string">Definition: String</a>) of <span class="math inline">\(n \ge 0\)</span> inputs <span class="math inline">\(x_i \in \Sigma\)</span>. The <strong><a href="https://en.wiktionary.org/wiki/run">run</a></strong> of <span class="math inline">\(M\)</span> on <span class="math inline">\(w\)</span> from <span class="math inline">\(s\)</span> <span class="citation" data-cites="wikipedia_deterministic_finite_automaton">(<a href="#/references" role="doc-biblioref" onclick="">Wikipedia contributors 2026a</a>)</span> is the sequence of states</p>
 <p><span class="math display">\[
 r_0, r_1, \ldots, r_n
 \]</span></p>
@@ -524,7 +524,7 @@ r_0, r_1, \ldots, r_n
 <section class="slide level2">
 
 <div id="def-extended-transition" class="theorem definition">
-<p><span class="theorem-title"><strong>Definition 4 (Extended transition function)</strong></span> Let <span class="math inline">\(M = (S, \Sigma, \delta, s_0)\)</span> be a state machine (<a href="#/def-state-machine" class="quarto-xref">Definition&nbsp;1</a>). Its <strong>extended transition function</strong> <span class="math inline">\(\delta^* : S \times \Sigma^* \to S\)</span> <span class="citation" data-cites="wikipedia_deterministic_finite_automaton">(<a href="#/references" role="doc-biblioref" onclick="">Wikipedia contributors 2026a</a>)</span> gives the state that <span class="math inline">\(M\)</span> reaches from a state <span class="math inline">\(s\)</span> by reading a string <span class="math inline">\(w \in \Sigma^*\)</span> (<a href="https://morrison-lab.github.io/mcs/chapters/recursion.html#def-string">Definition: String</a>). It is defined recursively (<a href="https://morrison-lab.github.io/mcs/chapters/recursion.html#def-recursive-definition">Definition: Recursive definition</a>), following the recursive definition of <span class="math inline">\(\Sigma^*\)</span>:</p>
+<p><span class="theorem-title"><strong>Definition 4 (Extended transition function)</strong></span> Let <span class="math inline">\(M = (S, \Sigma, \delta, s_0)\)</span> be a state machine (<a href="#/def-state-machine" class="quarto-xref">Definition&nbsp;1</a>). Its <strong><a href="https://en.wikipedia.org/wiki/Extended_transition_function">extended transition function</a></strong> <span class="math inline">\(\delta^* : S \times \Sigma^* \to S\)</span> <span class="citation" data-cites="wikipedia_deterministic_finite_automaton">(<a href="#/references" role="doc-biblioref" onclick="">Wikipedia contributors 2026a</a>)</span> gives the state that <span class="math inline">\(M\)</span> reaches from a state <span class="math inline">\(s\)</span> by reading a string <span class="math inline">\(w \in \Sigma^*\)</span> (<a href="https://morrison-lab.github.io/mcs/chapters/recursion.html#def-string">Definition: String</a>). It is defined recursively (<a href="https://morrison-lab.github.io/mcs/chapters/recursion.html#def-recursive-definition">Definition: Recursive definition</a>), following the recursive definition of <span class="math inline">\(\Sigma^*\)</span>:</p>
 <ul>
 <li>base case: <span class="math inline">\(\delta^*(s, \lambda) = s\)</span>;</li>
 <li>recursive rule: if <span class="math inline">\(w \in \Sigma^*\)</span> and <span class="math inline">\(x \in \Sigma\)</span>, then <span class="math inline">\(\delta^*(s, w x) = \delta\mathopen{}\left(\delta^*(s, w), x\right)\mathclose{}\)</span>.</li>

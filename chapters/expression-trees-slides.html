@@ -336,7 +336,7 @@
 <div class="quarto-title-authors">
 </div>
 
-  <p class="date">Last modified: 2026-12-09 17:37:55 (PST)</p>
+  <p class="date">Last modified: 2026-12-09 18:02:51 (PST)</p>
 </section><section class="slide level2"><!-- Registers the knitr engine for `racket` chunks (tools/racket-engine.R).
 Include it once, near the top of a chapter, before its first racket chunk.
 The paths are relative to chapters/, where knitr runs a chapter's chunks. --><div class="callout callout-note callout-titled callout-style-simple">
@@ -406,7 +406,7 @@ Figure&nbsp;1: The parse tree of <span class="math inline">\((7 - 2) \times (3 +
 <p>the symbols of the expression in their order, without the parentheses. With the usual precedence (<a href="https://morrison-lab.github.io/mcs/chapters/functions.html#rem-expression-parse-tree">Remark: Expressions, precedence and parse trees</a>), this string groups as <span class="math inline">\((7 - (2 \times 3)) + (4 \times 2)\)</span>, whose parse tree has <span class="math inline">\(+\)</span> at its root and whose value is 9, not 55. So the inorder needs parentheses to give back the expression, for example a pair around each operation: <span class="math inline">\(((7 - 2) \times (3 + (4 \times 2)))\)</span>. The prefix form (<a href="#/def-prefix-form" class="quarto-xref">Definition&nbsp;1</a>) and the postfix form (<a href="#/def-postfix-form" class="quarto-xref">Definition&nbsp;2</a>) need no parentheses, since each operation has exactly two operands.</p>
 </div>
 </section><section class="slide level2"><div id="def-stack" class="theorem definition">
-<p><span class="theorem-title"><strong>Definition 3 (Stack)</strong></span> A <strong>stack</strong> <span class="citation" data-cites="wikipedia_stack_abstract_data_type">(<a href="#/references" role="doc-biblioref" onclick="">Wikipedia contributors 2026c</a>)</span> is a list that a program changes in only two ways: it adds an element at the front of the list, which is called <em>pushing</em> the element, and it removes the element at the front, which is called <em>popping</em> it. So the last element pushed is the first one popped, as with a stack of plates. A queue (<a href="../chapters/graph-search.html#def-queue">Definition: Queue</a>), in contrast, adds at the back.</p>
+<p><span class="theorem-title"><strong>Definition 3 (Stack)</strong></span> A <strong><a href="https://en.wiktionary.org/wiki/stack">stack</a></strong> <span class="citation" data-cites="wikipedia_stack_abstract_data_type">(<a href="#/references" role="doc-biblioref" onclick="">Wikipedia contributors 2026c</a>)</span> is a list that a program changes in only two ways: it adds an element at the front of the list, which is called <em>pushing</em> the element, and it removes the element at the front, which is called <em>popping</em> it. So the last element pushed is the first one popped, as with a stack of plates. A queue (<a href="../chapters/graph-search.html#def-queue">Definition: Queue</a>), in contrast, adds at the back.</p>
 </div>
 </section><section class="slide level2"><div id="exm-postfix-stack" class="theorem example">
 <p><span class="theorem-title"><strong>Example 4 (Computing a postfix form with a stack)</strong></span> To compute the value of a postfix form (<a href="#/def-postfix-form" class="quarto-xref">Definition&nbsp;2</a>), read it from left to right with a stack (<a href="#/def-stack" class="quarto-xref">Definition&nbsp;3</a>) that starts empty:</p>

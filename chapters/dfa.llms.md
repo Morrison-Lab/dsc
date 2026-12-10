@@ -6,7 +6,7 @@ Deterministic finite automata, their languages, dead states and complements, and
 
 Published
 
-Last modified: 2026-12-09 17:37:55 (PST)
+Last modified: 2026-12-09 18:02:51 (PST)
 
 > **NOTE:**
 >
@@ -76,7 +76,7 @@ Last modified: 2026-12-09 17:37:55 (PST)
 
 > **NOTE:**
 >
-> **Definition 3 (Language)** A **language** over an alphabet $\Sigma$ ([Definition: Alphabet](https://morrison-lab.github.io/mcs/chapters/recursion.html#def-alphabet)) ([Wikipedia contributors 2026b](#ref-wikipedia_formal_language)) is a subset ([Definition: Subset](https://morrison-lab.github.io/mcs/chapters/sets.html#def-subset)) of $\Sigma^*$, the set of all strings over $\Sigma$ ([Definition: String](https://morrison-lab.github.io/mcs/chapters/recursion.html#def-string)).
+> **Definition 3 (Language)** A **[language](https://en.wiktionary.org/wiki/language)** over an alphabet $\Sigma$ ([Definition: Alphabet](https://morrison-lab.github.io/mcs/chapters/recursion.html#def-alphabet)) ([Wikipedia contributors 2026b](#ref-wikipedia_formal_language)) is a subset ([Definition: Subset](https://morrison-lab.github.io/mcs/chapters/sets.html#def-subset)) of $\Sigma^*$, the set of all strings over $\Sigma$ ([Definition: String](https://morrison-lab.github.io/mcs/chapters/recursion.html#def-string)).
 
 > **NOTE:**
 >
@@ -136,7 +136,7 @@ Last modified: 2026-12-09 17:37:55 (PST)
 
 > **NOTE:**
 >
-> **Definition 5 (Dead state)** A **dead state** of a DFA $M = (S, \Sigma, \delta, s_0, F)$ ([Definition 1](#def-dfa)) is a state $d \notin F$ with $\delta(d, x) = d$ for every input $x \in \Sigma$.
+> **Definition 5 (Dead state)** A **[dead](https://en.wiktionary.org/wiki/dead) [state](https://en.wiktionary.org/wiki/state)** of a DFA $M = (S, \Sigma, \delta, s_0, F)$ ([Definition 1](#def-dfa)) is a state $d \notin F$ with $\delta(d, x) = d$ for every input $x \in \Sigma$.
 
 > **NOTE:**
 >

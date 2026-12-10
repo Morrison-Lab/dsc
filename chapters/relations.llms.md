@@ -6,7 +6,7 @@ Relations between sets, and three ways to draw them
 
 Published
 
-Last modified: 2026-12-09 17:37:55 (PST)
+Last modified: 2026-12-09 18:02:51 (PST)
 
 > **NOTE:**
 >
@@ -94,7 +94,7 @@ Last modified: 2026-12-09 17:37:55 (PST)
 
 > **NOTE:**
 >
-> **Definition 2 (Arrow diagram)** Let $R$ be a relation from a set $A$ to a set $B$ ([Definition 1](#def-binary-relation)). The **arrow diagram** of $R$ draws the elements of $A$ in one column and the elements of $B$ in another, with an arrow from $a$ to $b$ for each pair $(a, b) \in R$.
+> **Definition 2 (Arrow diagram)** Let $R$ be a relation from a set $A$ to a set $B$ ([Definition 1](#def-binary-relation)). The **[arrow](https://en.wiktionary.org/wiki/arrow) [diagram](https://en.wiktionary.org/wiki/diagram)** of $R$ draws the elements of $A$ in one column and the elements of $B$ in another, with an arrow from $a$ to $b$ for each pair $(a, b) \in R$.
 
 > **NOTE:**
 >

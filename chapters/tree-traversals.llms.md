@@ -6,7 +6,7 @@ Preorder, inorder, postorder and level order, and binary trees in Racket
 
 Published
 
-Last modified: 2026-12-09 17:37:55 (PST)
+Last modified: 2026-12-09 18:02:51 (PST)
 
 > **NOTE:**
 >
@@ -24,7 +24,7 @@ Last modified: 2026-12-09 17:37:55 (PST)
 
 > **NOTE:**
 >
-> **Definition 1 (Preorder)** The **preorder** $\operatorname{preorder}(T)$ of a binary tree $T$ ([Definition: Binary tree](../chapters/binary-trees.llms.md#def-binary-tree)) ([Wikipedia contributors 2026](#ref-wikipedia_tree_traversal)) is the list ([Definition: List](https://morrison-lab.github.io/mcs/chapters/recursion.html#def-list)) of the labels of its vertices defined recursively, following the recursive definition of binary trees:
+> **Definition 1 (Preorder)** The **[preorder](https://en.wiktionary.org/wiki/preorder)** $\operatorname{preorder}(T)$ of a binary tree $T$ ([Definition: Binary tree](../chapters/binary-trees.llms.md#def-binary-tree)) ([Wikipedia contributors 2026](#ref-wikipedia_tree_traversal)) is the list ([Definition: List](https://morrison-lab.github.io/mcs/chapters/recursion.html#def-list)) of the labels of its vertices defined recursively, following the recursive definition of binary trees:
 >
 > $$\begin{aligned}
 > \operatorname{preorder}(\mathtt{nil}) &= \mathtt{empty},
@@ -55,7 +55,7 @@ Last modified: 2026-12-09 17:37:55 (PST)
 
 > **NOTE:**
 >
-> **Definition 2 (Inorder)** The **inorder** $\operatorname{inorder}(T)$ of a binary tree $T$ ([Definition: Binary tree](../chapters/binary-trees.llms.md#def-binary-tree)) ([Wikipedia contributors 2026](#ref-wikipedia_tree_traversal)) is the list ([Definition: List](https://morrison-lab.github.io/mcs/chapters/recursion.html#def-list)) of the labels of its vertices defined recursively by
+> **Definition 2 (Inorder)** The **[inorder](https://en.wiktionary.org/wiki/inorder)** $\operatorname{inorder}(T)$ of a binary tree $T$ ([Definition: Binary tree](../chapters/binary-trees.llms.md#def-binary-tree)) ([Wikipedia contributors 2026](#ref-wikipedia_tree_traversal)) is the list ([Definition: List](https://morrison-lab.github.io/mcs/chapters/recursion.html#def-list)) of the labels of its vertices defined recursively by
 >
 > $$\begin{aligned}
 > \operatorname{inorder}(\mathtt{nil}) &= \mathtt{empty},
@@ -74,7 +74,7 @@ Last modified: 2026-12-09 17:37:55 (PST)
 
 > **NOTE:**
 >
-> **Definition 3 (Postorder)** The **postorder** $\operatorname{postorder}(T)$ of a binary tree $T$ ([Definition: Binary tree](../chapters/binary-trees.llms.md#def-binary-tree)) ([Wikipedia contributors 2026](#ref-wikipedia_tree_traversal)) is the list ([Definition: List](https://morrison-lab.github.io/mcs/chapters/recursion.html#def-list)) of the labels of its vertices defined recursively by
+> **Definition 3 (Postorder)** The **[postorder](https://en.wiktionary.org/wiki/postorder)** $\operatorname{postorder}(T)$ of a binary tree $T$ ([Definition: Binary tree](../chapters/binary-trees.llms.md#def-binary-tree)) ([Wikipedia contributors 2026](#ref-wikipedia_tree_traversal)) is the list ([Definition: List](https://morrison-lab.github.io/mcs/chapters/recursion.html#def-list)) of the labels of its vertices defined recursively by
 >
 > $$\begin{aligned}
 > \operatorname{postorder}(\mathtt{nil}) &= \mathtt{empty},
@@ -155,7 +155,7 @@ Last modified: 2026-12-09 17:37:55 (PST)
 
 > **NOTE:**
 >
-> **Definition 4 (Level order)** Let $B$ be a binary tree ([Definition: Binary tree](../chapters/binary-trees.llms.md#def-binary-tree)) that is not empty, and let $T$ be its drawing ([Remark: A binary tree as a rooted tree](../chapters/binary-trees.llms.md#rem-binary-drawing)), with root $r$. Give $T$ the adjacency list ([Definition: Adjacency list](../chapters/special-graphs.llms.md#def-adjacency-list)) in which the list of each vertex $v$ is its parent ([Definition: Parent](../chapters/rooted-trees.llms.md#def-tree-parent)), if $v$ has one, then the root of its left subtree and the root of its right subtree, if these subtrees are not empty. The **level order** of $B$ ([Wikipedia contributors 2026](#ref-wikipedia_tree_traversal)) is the order in which `bfs(T, r)` ([Definition: Breadth-first search](../chapters/graph-search.llms.md#def-bfs)) removes the vertices of $T$ from its queue ([Definition: Queue](../chapters/graph-search.llms.md#def-queue)).
+> **Definition 4 (Level order)** Let $B$ be a binary tree ([Definition: Binary tree](../chapters/binary-trees.llms.md#def-binary-tree)) that is not empty, and let $T$ be its drawing ([Remark: A binary tree as a rooted tree](../chapters/binary-trees.llms.md#rem-binary-drawing)), with root $r$. Give $T$ the adjacency list ([Definition: Adjacency list](../chapters/special-graphs.llms.md#def-adjacency-list)) in which the list of each vertex $v$ is its parent ([Definition: Parent](../chapters/rooted-trees.llms.md#def-tree-parent)), if $v$ has one, then the root of its left subtree and the root of its right subtree, if these subtrees are not empty. The **[level order](https://en.wikipedia.org/wiki/Level_order)** of $B$ ([Wikipedia contributors 2026](#ref-wikipedia_tree_traversal)) is the order in which `bfs(T, r)` ([Definition: Breadth-first search](../chapters/graph-search.llms.md#def-bfs)) removes the vertices of $T$ from its queue ([Definition: Queue](../chapters/graph-search.llms.md#def-queue)).
 
 > **NOTE:**
 >

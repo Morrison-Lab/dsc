@@ -6,7 +6,7 @@ State machines and their state diagrams, and runs
 
 Published
 
-Last modified: 2026-12-09 17:37:55 (PST)
+Last modified: 2026-12-09 18:02:51 (PST)
 
 > **NOTE:**
 >
@@ -62,7 +62,7 @@ Last modified: 2026-12-09 17:37:55 (PST)
 
 > **NOTE:**
 >
-> **Definition 1 (State machine)** A **state machine** $M = (S, \Sigma, \delta, s_0)$ consists of
+> **Definition 1 (State machine)** A **[state machine](https://en.wiktionary.org/wiki/state_machine)** $M = (S, \Sigma, \delta, s_0)$ consists of
 >
 > - a nonempty finite set $S$ ([Definition: Set](https://morrison-lab.github.io/mcs/chapters/sets.html#def-set)), whose elements are called *states*;
 > - an alphabet $\Sigma$ ([Definition: Alphabet](https://morrison-lab.github.io/mcs/chapters/recursion.html#def-alphabet)), whose symbols are called *inputs*;
@@ -104,7 +104,7 @@ Last modified: 2026-12-09 17:37:55 (PST)
 
 > **NOTE:**
 >
-> **Definition 2 (State diagram)** The **state diagram** ([Wikipedia contributors 2026e](#ref-wikipedia_state_diagram)) of a state machine $M = (S, \Sigma, \delta, s_0)$ ([Definition 1](#def-state-machine)) is the directed graph ([Definition: Directed graph (digraph)](../chapters/graphs.llms.md#def-directed-graph)) with
+> **Definition 2 (State diagram)** The **[state diagram](https://en.wiktionary.org/wiki/state_diagram)** ([Wikipedia contributors 2026e](#ref-wikipedia_state_diagram)) of a state machine $M = (S, \Sigma, \delta, s_0)$ ([Definition 1](#def-state-machine)) is the directed graph ([Definition: Directed graph (digraph)](../chapters/graphs.llms.md#def-directed-graph)) with
 >
 > - vertex set $S$;
 > - for each state $s$ and each input $x$, one edge from $s$ to $\delta(s, x)$, labeled $x$.
@@ -157,7 +157,7 @@ Last modified: 2026-12-09 17:37:55 (PST)
 
 > **NOTE:**
 >
-> **Definition 3 (Run)** Let $M = (S, \Sigma, \delta, s_0)$ be a state machine ([Definition 1](#def-state-machine)), let $s \in S$, and let $w = x_1 x_2 \cdots x_n$ be a string ([Definition: String](https://morrison-lab.github.io/mcs/chapters/recursion.html#def-string)) of $n \ge 0$ inputs $x_i \in \Sigma$. The **run** of $M$ on $w$ from $s$ ([Wikipedia contributors 2026a](#ref-wikipedia_deterministic_finite_automaton)) is the sequence of states
+> **Definition 3 (Run)** Let $M = (S, \Sigma, \delta, s_0)$ be a state machine ([Definition 1](#def-state-machine)), let $s \in S$, and let $w = x_1 x_2 \cdots x_n$ be a string ([Definition: String](https://morrison-lab.github.io/mcs/chapters/recursion.html#def-string)) of $n \ge 0$ inputs $x_i \in \Sigma$. The **[run](https://en.wiktionary.org/wiki/run)** of $M$ on $w$ from $s$ ([Wikipedia contributors 2026a](#ref-wikipedia_deterministic_finite_automaton)) is the sequence of states
 >
 > $$r_0, r_1, \ldots, r_n$$
 >
@@ -173,7 +173,7 @@ Last modified: 2026-12-09 17:37:55 (PST)
 
 > **NOTE:**
 >
-> **Definition 4 (Extended transition function)** Let $M = (S, \Sigma, \delta, s_0)$ be a state machine ([Definition 1](#def-state-machine)). Its **extended transition function** $\delta^* : S \times \Sigma^* \to S$ ([Wikipedia contributors 2026a](#ref-wikipedia_deterministic_finite_automaton)) gives the state that $M$ reaches from a state $s$ by reading a string $w \in \Sigma^*$ ([Definition: String](https://morrison-lab.github.io/mcs/chapters/recursion.html#def-string)). It is defined recursively ([Definition: Recursive definition](https://morrison-lab.github.io/mcs/chapters/recursion.html#def-recursive-definition)), following the recursive definition of $\Sigma^*$:
+> **Definition 4 (Extended transition function)** Let $M = (S, \Sigma, \delta, s_0)$ be a state machine ([Definition 1](#def-state-machine)). Its **[extended transition function](https://en.wikipedia.org/wiki/Extended_transition_function)** $\delta^* : S \times \Sigma^* \to S$ ([Wikipedia contributors 2026a](#ref-wikipedia_deterministic_finite_automaton)) gives the state that $M$ reaches from a state $s$ by reading a string $w \in \Sigma^*$ ([Definition: String](https://morrison-lab.github.io/mcs/chapters/recursion.html#def-string)). It is defined recursively ([Definition: Recursive definition](https://morrison-lab.github.io/mcs/chapters/recursion.html#def-recursive-definition)), following the recursive definition of $\Sigma^*$:
 >
 > - base case: $\delta^*(s, \lambda) = s$;
 > - recursive rule: if $w \in \Sigma^*$ and $x \in \Sigma$, then $\delta^*(s, w x) = \delta\mathopen{}\left(\delta^*(s, w), x\right)\mathclose{}$.

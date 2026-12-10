@@ -6,7 +6,7 @@ Trees as connected graphs with no cycles, the unique path between two vertices, 
 
 Published
 
-Last modified: 2026-12-09 17:37:55 (PST)
+Last modified: 2026-12-09 18:02:51 (PST)
 
 > **NOTE:**
 >
@@ -49,7 +49,7 @@ Last modified: 2026-12-09 17:37:55 (PST)
 
 > **NOTE:**
 >
-> **Definition 1 (Tree)** A **tree** ([Wikipedia contributors 2026](#ref-wikipedia_tree_graph_theory)) is a connected ([Definition: Connected graph](../chapters/walks.llms.md#def-connected)) graph ([Definition: Graph](../chapters/graphs.llms.md#def-graph-vertices-edges)) with no cycles ([Definition: Cycle](../chapters/walks.llms.md#def-graph-cycle)).
+> **Definition 1 (Tree)** A **[tree](https://en.wiktionary.org/wiki/tree)** ([Wikipedia contributors 2026](#ref-wikipedia_tree_graph_theory)) is a connected ([Definition: Connected graph](../chapters/walks.llms.md#def-connected)) graph ([Definition: Graph](../chapters/graphs.llms.md#def-graph-vertices-edges)) with no cycles ([Definition: Cycle](../chapters/walks.llms.md#def-graph-cycle)).
 
 > **NOTE:**
 >
@@ -112,7 +112,7 @@ Last modified: 2026-12-09 17:37:55 (PST)
 
 > **NOTE:**
 >
-> **Definition 2 (Forest)** A **forest** ([Wikipedia contributors 2026](#ref-wikipedia_tree_graph_theory)) is a graph ([Definition: Graph](../chapters/graphs.llms.md#def-graph-vertices-edges)) with no cycles ([Definition: Cycle](../chapters/walks.llms.md#def-graph-cycle)).
+> **Definition 2 (Forest)** A **[forest](https://en.wiktionary.org/wiki/forest)** ([Wikipedia contributors 2026](#ref-wikipedia_tree_graph_theory)) is a graph ([Definition: Graph](../chapters/graphs.llms.md#def-graph-vertices-edges)) with no cycles ([Definition: Cycle](../chapters/walks.llms.md#def-graph-cycle)).
 
 > **NOTE:**
 >
