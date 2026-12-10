@@ -1,0 +1,20 @@
+{
+  "source_repo": "Morrison-Lab/qwt",
+  "source_ref": "main",
+  "files": [
+    {
+      "path": ".github/ISSUE_TEMPLATE/report-an-error.yml",
+      "source_path": ".github/ISSUE_TEMPLATE/report-an-error.yml",
+      "commit": "0cfef5de551ce2671434ce083c3d26030ea98dcb",
+      "sha256": "0de80920517311f92feec6d8025f12bf1f91b4da81e460b26ebe69930679a0c4",
+      "source_url": "https://github.com/Morrison-Lab/qwt/blob/0cfef5de551ce2671434ce083c3d26030ea98dcb/.github/ISSUE_TEMPLATE/report-an-error.yml"
+    },
+    {
+      "path": ".github/ISSUE_TEMPLATE/request-a-change.yml",
+      "source_path": ".github/ISSUE_TEMPLATE/request-a-change.yml",
+      "commit": "0cfef5de551ce2671434ce083c3d26030ea98dcb",
+      "sha256": "409945e1a7b01f4852fee0ecac80c2f39d01a222ff06ed9c498e6ef90172aa75",
+      "source_url": "https://github.com/Morrison-Lab/qwt/blob/0cfef5de551ce2671434ce083c3d26030ea98dcb/.github/ISSUE_TEMPLATE/request-a-change.yml"
+    }
+  ]
+}
