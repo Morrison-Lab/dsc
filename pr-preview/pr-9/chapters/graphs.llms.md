@@ -6,7 +6,7 @@ Vertices and edges, loops and parallel edges, directed graphs, and degree
 
 Published
 
-Last modified: 2026-12-09 16:21:49 (PST)
+Last modified: 2026-12-09 16:48:44 (PST)
 
 > **NOTE:**
 >
@@ -71,7 +71,7 @@ Last modified: 2026-12-09 16:21:49 (PST)
 
 > **NOTE:**
 >
-> **Definition 3 (Parallel edges)** Two different edges of a graph ([Definition 1](#def-graph-vertices-edges)) are **[parallel](https://en.wiktionary.org/wiki/parallel) [edges](https://en.wiktionary.org/wiki/edges)** ([Wikipedia contributors 2026f](#ref-wikipedia_multiple_edges)) if they have the same set of endpoints.
+> **Definition 3 (Parallel edges)** Two different edges of a graph ([Definition 1](#def-graph-vertices-edges)) are **[parallel edges](https://en.wikipedia.org/wiki/Parallel_edges)** ([Wikipedia contributors 2026f](#ref-wikipedia_multiple_edges)) if they have the same set of endpoints.
 
 > **NOTE:**
 >
@@ -238,15 +238,11 @@ Last modified: 2026-12-09 16:21:49 (PST)
 
 > **NOTE:**
 >
-> **Definition 10 (Out-degree)**  
->
-> The **out-degree** $\deg^+(v)$ of a vertex $v$ of a directed graph ([Definition 5](#def-directed-graph)) ([Wikipedia contributors 2026b](#ref-wikipedia_directed_graph)) is the number of edges that start at $v$.
+> **Definition 10 (Out-degree)** The **[out-degree](https://en.wikipedia.org/wiki/Out-degree)** $\deg^+(v)$ of a vertex $v$ of a directed graph ([Definition 5](#def-directed-graph)) ([Wikipedia contributors 2026b](#ref-wikipedia_directed_graph)) is the number of edges that start at $v$.
 
 > **NOTE:**
 >
-> **Definition 11 (In-degree)**  
->
-> The **in-degree** $\deg^-(v)$ of a vertex $v$ of a directed graph ([Definition 5](#def-directed-graph)) ([Wikipedia contributors 2026b](#ref-wikipedia_directed_graph)) is the number of edges that end at $v$.
+> **Definition 11 (In-degree)** The **[in-degree](https://en.wikipedia.org/wiki/In-degree)** $\deg^-(v)$ of a vertex $v$ of a directed graph ([Definition 5](#def-directed-graph)) ([Wikipedia contributors 2026b](#ref-wikipedia_directed_graph)) is the number of edges that end at $v$.
 
 > **NOTE:**
 >

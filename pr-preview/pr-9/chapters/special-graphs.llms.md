@@ -6,7 +6,7 @@ Complete, cycle and bipartite graphs, subgraphs, and adjacency lists and matrice
 
 Published
 
-Last modified: 2026-12-09 16:21:49 (PST)
+Last modified: 2026-12-09 16:48:44 (PST)
 
 > **NOTE:**
 >
@@ -37,7 +37,7 @@ Last modified: 2026-12-09 16:21:49 (PST)
 
 > **NOTE:**
 >
-> **Definition 2 (Cycle graph)** For an integer $n \ge 3$, a **[cycle](https://en.wiktionary.org/wiki/cycle) [graph](https://en.wiktionary.org/wiki/graph)** $C_n$ ([Wikipedia contributors 2026e](#ref-wikipedia_cycle_graph)) is a simple graph ([Definition: Simple graph](../chapters/graphs.llms.md#def-simple-graph)) with vertices $v_1, \ldots, v_n$ and the $n$ edges
+> **Definition 2 (Cycle graph)** For an integer $n \ge 3$, a **[cycle graph](https://en.wikipedia.org/wiki/Cycle_graph)** $C_n$ ([Wikipedia contributors 2026e](#ref-wikipedia_cycle_graph)) is a simple graph ([Definition: Simple graph](../chapters/graphs.llms.md#def-simple-graph)) with vertices $v_1, \ldots, v_n$ and the $n$ edges
 >
 > $${\mathopen{}\left\{v_1, v_2\right\}\mathclose{}}, {\mathopen{}\left\{v_2, v_3\right\}\mathclose{}}, \ldots, {\mathopen{}\left\{v_{n - 1}, v_n\right\}\mathclose{}}, {\mathopen{}\left\{v_n, v_1\right\}\mathclose{}}.$$
 >

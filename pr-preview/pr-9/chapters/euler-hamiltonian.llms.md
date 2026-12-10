@@ -6,7 +6,7 @@ Circuits that use each edge once, and cycles that visit each vertex once
 
 Published
 
-Last modified: 2026-12-09 16:21:49 (PST)
+Last modified: 2026-12-09 16:48:44 (PST)
 
 > **NOTE:**
 >
@@ -32,11 +32,11 @@ Last modified: 2026-12-09 16:21:49 (PST)
 
 > **NOTE:**
 >
-> **Definition 1 (Euler circuit)** An **[Euler](https://en.wiktionary.org/wiki/Euler) [circuit](https://en.wiktionary.org/wiki/circuit)** of a graph ([Definition: Graph](../chapters/graphs.llms.md#def-graph-vertices-edges)) ([Wikipedia contributors 2026a](#ref-wikipedia_eulerian_path)) is a circuit ([Definition: Circuit](../chapters/walks.llms.md#def-circuit)) that contains every edge of the graph. Since a circuit is a trail, it contains each edge exactly once.
+> **Definition 1 (Euler circuit)** An **[Euler circuit](https://en.wikipedia.org/wiki/Euler_circuit)** of a graph ([Definition: Graph](../chapters/graphs.llms.md#def-graph-vertices-edges)) ([Wikipedia contributors 2026a](#ref-wikipedia_eulerian_path)) is a circuit ([Definition: Circuit](../chapters/walks.llms.md#def-circuit)) that contains every edge of the graph. Since a circuit is a trail, it contains each edge exactly once.
 
 > **NOTE:**
 >
-> **Definition 2 (Euler trail)** An **[Euler](https://en.wiktionary.org/wiki/Euler) [trail](https://en.wiktionary.org/wiki/trail)** of a graph ([Definition: Graph](../chapters/graphs.llms.md#def-graph-vertices-edges)) ([Wikipedia contributors 2026a](#ref-wikipedia_eulerian_path)) is a trail ([Definition: Trail](../chapters/walks.llms.md#def-trail)) from a vertex $u$ to a different vertex $v$ that contains every edge of the graph.
+> **Definition 2 (Euler trail)** An **[Euler trail](https://en.wikipedia.org/wiki/Euler_trail)** of a graph ([Definition: Graph](../chapters/graphs.llms.md#def-graph-vertices-edges)) ([Wikipedia contributors 2026a](#ref-wikipedia_eulerian_path)) is a trail ([Definition: Trail](../chapters/walks.llms.md#def-trail)) from a vertex $u$ to a different vertex $v$ that contains every edge of the graph.
 
 > **NOTE:**
 >

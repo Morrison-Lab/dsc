@@ -6,7 +6,7 @@ State machines and their state diagrams, and runs
 
 Published
 
-Last modified: 2026-12-09 16:21:49 (PST)
+Last modified: 2026-12-09 16:48:44 (PST)
 
 > **NOTE:**
 >
@@ -173,7 +173,7 @@ Last modified: 2026-12-09 16:21:49 (PST)
 
 > **NOTE:**
 >
-> **Definition 4 (Extended transition function)** Let $M = (S, \Sigma, \delta, s_0)$ be a state machine ([Definition 1](#def-state-machine)). Its **[extended](https://en.wiktionary.org/wiki/extended) [transition function](https://en.wiktionary.org/wiki/transition_function)** $\delta^* : S \times \Sigma^* \to S$ ([Wikipedia contributors 2026a](#ref-wikipedia_deterministic_finite_automaton)) gives the state that $M$ reaches from a state $s$ by reading a string $w \in \Sigma^*$ ([Definition: String](https://morrison-lab.github.io/mcs/chapters/recursion.html#def-string)). It is defined recursively ([Definition: Recursive definition](https://morrison-lab.github.io/mcs/chapters/recursion.html#def-recursive-definition)), following the recursive definition of $\Sigma^*$:
+> **Definition 4 (Extended transition function)** Let $M = (S, \Sigma, \delta, s_0)$ be a state machine ([Definition 1](#def-state-machine)). Its **[extended transition function](https://en.wikipedia.org/wiki/Extended_transition_function)** $\delta^* : S \times \Sigma^* \to S$ ([Wikipedia contributors 2026a](#ref-wikipedia_deterministic_finite_automaton)) gives the state that $M$ reaches from a state $s$ by reading a string $w \in \Sigma^*$ ([Definition: String](https://morrison-lab.github.io/mcs/chapters/recursion.html#def-string)). It is defined recursively ([Definition: Recursive definition](https://morrison-lab.github.io/mcs/chapters/recursion.html#def-recursive-definition)), following the recursive definition of $\Sigma^*$:
 >
 > - base case: $\delta^*(s, \lambda) = s$;
 > - recursive rule: if $w \in \Sigma^*$ and $x \in \Sigma$, then $\delta^*(s, w x) = \delta\mathopen{}\left(\delta^*(s, w), x\right)\mathclose{}$.

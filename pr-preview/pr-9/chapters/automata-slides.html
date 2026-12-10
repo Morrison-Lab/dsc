@@ -273,7 +273,7 @@
 <div class="quarto-title-authors">
 </div>
 
-  <p class="date">Last modified: 2026-12-09 16:21:49 (PST)</p>
+  <p class="date">Last modified: 2026-12-09 16:48:44 (PST)</p>
 </section>
 <section class="slide level2">
 
@@ -524,7 +524,7 @@ r_0, r_1, \ldots, r_n
 <section class="slide level2">
 
 <div id="def-extended-transition" class="theorem definition">
-<p><span class="theorem-title"><strong>Definition 4 (Extended transition function)</strong></span> Let <span class="math inline">\(M = (S, \Sigma, \delta, s_0)\)</span> be a state machine (<a href="#/def-state-machine" class="quarto-xref">Definition&nbsp;1</a>). Its <strong><a href="https://en.wiktionary.org/wiki/extended">extended</a> <a href="https://en.wiktionary.org/wiki/transition_function">transition function</a></strong> <span class="math inline">\(\delta^* : S \times \Sigma^* \to S\)</span> <span class="citation" data-cites="wikipedia_deterministic_finite_automaton">(<a href="#/references" role="doc-biblioref" onclick="">Wikipedia contributors 2026a</a>)</span> gives the state that <span class="math inline">\(M\)</span> reaches from a state <span class="math inline">\(s\)</span> by reading a string <span class="math inline">\(w \in \Sigma^*\)</span> (<a href="https://morrison-lab.github.io/mcs/chapters/recursion.html#def-string">Definition: String</a>). It is defined recursively (<a href="https://morrison-lab.github.io/mcs/chapters/recursion.html#def-recursive-definition">Definition: Recursive definition</a>), following the recursive definition of <span class="math inline">\(\Sigma^*\)</span>:</p>
+<p><span class="theorem-title"><strong>Definition 4 (Extended transition function)</strong></span> Let <span class="math inline">\(M = (S, \Sigma, \delta, s_0)\)</span> be a state machine (<a href="#/def-state-machine" class="quarto-xref">Definition&nbsp;1</a>). Its <strong><a href="https://en.wikipedia.org/wiki/Extended_transition_function">extended transition function</a></strong> <span class="math inline">\(\delta^* : S \times \Sigma^* \to S\)</span> <span class="citation" data-cites="wikipedia_deterministic_finite_automaton">(<a href="#/references" role="doc-biblioref" onclick="">Wikipedia contributors 2026a</a>)</span> gives the state that <span class="math inline">\(M\)</span> reaches from a state <span class="math inline">\(s\)</span> by reading a string <span class="math inline">\(w \in \Sigma^*\)</span> (<a href="https://morrison-lab.github.io/mcs/chapters/recursion.html#def-string">Definition: String</a>). It is defined recursively (<a href="https://morrison-lab.github.io/mcs/chapters/recursion.html#def-recursive-definition">Definition: Recursive definition</a>), following the recursive definition of <span class="math inline">\(\Sigma^*\)</span>:</p>
 <ul>
 <li>base case: <span class="math inline">\(\delta^*(s, \lambda) = s\)</span>;</li>
 <li>recursive rule: if <span class="math inline">\(w \in \Sigma^*\)</span> and <span class="math inline">\(x \in \Sigma\)</span>, then <span class="math inline">\(\delta^*(s, w x) = \delta\mathopen{}\left(\delta^*(s, w), x\right)\mathclose{}\)</span>.</li>
