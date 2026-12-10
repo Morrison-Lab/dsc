@@ -6,7 +6,7 @@ Deterministic finite automata, their languages, dead states and complements, and
 
 Published
 
-Last modified: 2026-12-09 18:17:15 (PST)
+Last modified: 2026-12-09 18:23:43 (PST)
 
 > **NOTE:**
 >
