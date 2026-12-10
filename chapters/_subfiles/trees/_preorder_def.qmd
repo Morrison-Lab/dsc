@@ -1,7 +1,7 @@
 ::: {#def-preorder}
 #### Preorder
 
-The **preorder** $\operatorname{preorder}(T)$ of a binary tree $T$ (@def-binary-tree) [@wikipedia_tree_traversal]
+The **[preorder](https://en.wiktionary.org/wiki/preorder)** $\operatorname{preorder}(T)$ of a binary tree $T$ (@def-binary-tree) [@wikipedia_tree_traversal]
 is the list (@def-list) of the labels of its vertices defined recursively,
 following the recursive definition of binary trees:
 

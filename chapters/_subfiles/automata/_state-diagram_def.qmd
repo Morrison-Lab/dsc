@@ -1,7 +1,7 @@
 ::: {#def-state-diagram}
 #### State diagram
 
-The **state diagram** [@wikipedia_state_diagram] of a state machine $M = (S, \Sigma, \delta, s_0)$ (@def-state-machine)
+The **[state diagram](https://en.wiktionary.org/wiki/state_diagram)** [@wikipedia_state_diagram] of a state machine $M = (S, \Sigma, \delta, s_0)$ (@def-state-machine)
 is the directed graph (@def-directed-graph) with
 
 - vertex set $S$;

@@ -1,6 +1,6 @@
 ::: {#def-trail}
 #### Trail
 
-A **trail** [@wikipedia_path_graph_theory] is a walk (@def-walk) whose edges $e_1, \ldots, e_n$ are all different.
+A **[trail](https://en.wiktionary.org/wiki/trail)** [@wikipedia_path_graph_theory] is a walk (@def-walk) whose edges $e_1, \ldots, e_n$ are all different.
 
 :::

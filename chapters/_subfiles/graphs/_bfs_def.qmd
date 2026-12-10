@@ -3,7 +3,7 @@
 
 Let $G$ be a graph (@def-graph-vertices-edges) or a directed graph (@def-directed-graph) with no parallel edges (@def-parallel-edges),
 given by an adjacency list (@def-adjacency-list), and let $s$ be a vertex of $G$.
-**Breadth-first search** [@wikipedia_breadth_first_search] from $s$ is the algorithm (@def-algorithm) `bfs`,
+**[Breadth-first search](https://en.wiktionary.org/wiki/breadth-first_search)** [@wikipedia_breadth_first_search] from $s$ is the algorithm (@def-algorithm) `bfs`,
 written in the pseudocode of @rem-pseudocode:
 
 ```text
