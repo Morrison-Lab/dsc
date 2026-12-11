@@ -1,0 +1,11 @@
+:::{#def-equivalence-relation}
+#### Equivalence relation
+
+Let $\sim$ be a [relation](#def-relation) on a [set](#def-set) $S$.
+The relation $\sim$ is an **[equivalence relation](https://en.wiktionary.org/wiki/equivalence_relation)**
+[@wikipedia_equivalence_relation]
+if it is [reflexive](#def-reflexive),
+[symmetric](#def-symmetric-relation),
+and [transitive](relation-properties.qmd#def-transitive).
+
+:::

@@ -37,7 +37,7 @@ The exercises, the other examples, the Racket functions and the proofs are new.
 
 {{< slidebreak >}}
 
-{{< include ../mcs/_subfiles/relations/_reflexive_def.qmd >}}
+{{< include _subfiles/relations/_reflexive_def.qmd >}}
 
 {{< slidebreak >}}
 
@@ -45,11 +45,11 @@ The exercises, the other examples, the Racket functions and the proofs are new.
 
 {{< slidebreak >}}
 
-{{< include ../mcs/_subfiles/relations/_reflexive_exm.qmd >}}
+{{< include _subfiles/relations/_reflexive-reals_exm.qmd >}}
 
 {{< slidebreak >}}
 
-{{< include ../mcs/_subfiles/relations/_symmetric-relation_def.qmd >}}
+{{< include _subfiles/relations/_symmetric-relation_def.qmd >}}
 
 {{< slidebreak >}}
 
@@ -57,7 +57,7 @@ The exercises, the other examples, the Racket functions and the proofs are new.
 
 {{< slidebreak >}}
 
-{{< include ../mcs/_subfiles/relations/_symmetric-relation_exm.qmd >}}
+{{< include _subfiles/relations/_symmetric-relation_exm.qmd >}}
 
 {{< slidebreak >}}
 
@@ -69,11 +69,11 @@ The exercises, the other examples, the Racket functions and the proofs are new.
 
 {{< slidebreak >}}
 
-{{< include ../mcs/_subfiles/algebra/_transitive_def.qmd >}}
+{{< include _subfiles/relations/_transitive_def.qmd >}}
 
 {{< slidebreak >}}
 
-{{< include ../mcs/_subfiles/algebra/_transitive_exm.qmd >}}
+{{< include _subfiles/relations/_transitive-order_exm.qmd >}}
 
 {{< slidebreak >}}
 

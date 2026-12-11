@@ -31,7 +31,7 @@ The exercises, the examples and the proofs are new.
 
 {{< slidebreak >}}
 
-{{< include ../mcs/_subfiles/relations/_equivalence-relation_def.qmd >}}
+{{< include _subfiles/relations/_equivalence-relation_def.qmd >}}
 
 {{< slidebreak >}}
 
@@ -47,11 +47,11 @@ The exercises, the examples and the proofs are new.
 
 {{< slidebreak >}}
 
-{{< include ../mcs/_subfiles/relations/_equivalence-relation_exm.qmd >}}
+{{< include _subfiles/relations/_equivalence-relation_exm.qmd >}}
 
 {{< slidebreak >}}
 
-{{< include ../mcs/_subfiles/relations/_equivalence-class_def.qmd >}}
+{{< include _subfiles/relations/_equivalence-class_def.qmd >}}
 
 {{< slidebreak >}}
 
@@ -59,7 +59,7 @@ The exercises, the examples and the proofs are new.
 
 {{< slidebreak >}}
 
-{{< include ../mcs/_subfiles/relations/_equivalence-class_exm.qmd >}}
+{{< include _subfiles/relations/_equivalence-class-parity_exm.qmd >}}
 
 {{< slidebreak >}}
 
