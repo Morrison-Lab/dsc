@@ -6,7 +6,7 @@ Relations between sets, and three ways to draw them
 
 Published
 
-Last modified: 2026-12-11 00:57:47 (PST)
+Last modified: 2026-12-11 10:36:33 (PST)
 
 What this page builds on in CSCI 201: arrows lead from earlier topics to this page's topics, in bold. See the [full topic map](https://morrison-lab.github.io/csci201/chapters/topic-map.html).
 
@@ -186,6 +186,12 @@ flowchart TB
   style t_graphs fill:#FCE6CF,stroke:#E65100,stroke-width:2px
   click t_graphs "https://morrison-lab.github.io/dsc/chapters/graphs.html" "Open the notes" _blank
 ```
+
+> **NOTE:**
+>
+> - **After this:** [CSCI 330](https://web4u.banner.wwu.edu/pls/wwis/bwckctlg.p_disp_course_detail?cat_term_in=202710&subj_code_in=CSCI&crse_numb_in=330), [CSCI 430](https://web4u.banner.wwu.edu/pls/wwis/bwckctlg.p_disp_course_detail?cat_term_in=202710&subj_code_in=CSCI&crse_numb_in=430)
+>
+> Each link opens the course's catalog entry. The topic-by-topic links are on [Where CSCI 201 Fits](https://morrison-lab.github.io/csci201/chapters/course-connections.html).
 
 # Definitions on this page
 

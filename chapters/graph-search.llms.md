@@ -6,7 +6,7 @@ Graphs in Racket, breadth-first search and depth-first search
 
 Published
 
-Last modified: 2026-12-11 00:57:47 (PST)
+Last modified: 2026-12-11 10:36:33 (PST)
 
 What this page builds on in CSCI 201: arrows lead from earlier topics to this page's topics, in bold. See the [full topic map](https://morrison-lab.github.io/csci201/chapters/topic-map.html).
 
@@ -343,6 +343,13 @@ flowchart TB
 > - Oscar Levin’s [*Discrete Mathematics: An Open Introduction*](https://discrete.openmathbooks.org/dmoi4.html), Chapter 2, covers graph theory, including Euler paths, coloring and matching.
 > - James Aspnes’s [*Notes on Discrete Mathematics*](http://www.cs.yale.edu/homes/aspnes/classes/202/notes.pdf), for Yale’s CPSC 202, cover graphs in Chapter 10.
 > - Alan Doerr and Kenneth Levasseur’s [*Applied Discrete Structures*](https://discretemath.org/) covers graphs in Chapter 9, with computations in SageMath.
+
+> **NOTE:**
+>
+> - **Before this:** [CSCI 145](https://web4u.banner.wwu.edu/pls/wwis/bwckctlg.p_disp_course_detail?cat_term_in=202710&subj_code_in=CSCI&crse_numb_in=145)
+> - **After this:** [CSCI 405](https://web4u.banner.wwu.edu/pls/wwis/bwckctlg.p_disp_course_detail?cat_term_in=202710&subj_code_in=CSCI&crse_numb_in=405), [CSCI 402](https://web4u.banner.wwu.edu/pls/wwis/bwckctlg.p_disp_course_detail?cat_term_in=202710&subj_code_in=CSCI&crse_numb_in=402)
+>
+> Each link opens the course's catalog entry. The topic-by-topic links are on [Where CSCI 201 Fits](https://morrison-lab.github.io/csci201/chapters/course-connections.html).
 
 # Definitions on this page
 

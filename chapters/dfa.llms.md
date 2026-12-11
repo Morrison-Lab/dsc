@@ -6,7 +6,7 @@ Deterministic finite automata, their languages, dead states and complements, and
 
 Published
 
-Last modified: 2026-12-11 00:57:47 (PST)
+Last modified: 2026-12-11 10:36:33 (PST)
 
 What this page builds on in CSCI 201: arrows lead from earlier topics to this page's topics, in bold. See the [full topic map](https://morrison-lab.github.io/csci201/chapters/topic-map.html).
 
@@ -245,6 +245,12 @@ flowchart TB
 > [![Three circles at the corners of a triangle: t0 at the bottom left, t1 at the top and t2 at the bottom right. An arrow from the left, starting at no circle, points to t0. t2 is a double circle. Each circle has a loop labeled 1. Arrows labeled 0 go from t0 to t1, from t1 to t2, and from t2 to t0.](../images/automata-zeros-mod-3.png)](../images/automata-zeros-mod-3.png "Figure 5: The DFA T, which accepts the strings whose number of \mathtt{0}s leaves remainder 2 when divided by 3.")
 >
 > Figure 5: The DFA $T$, which accepts the strings whose number of $\mathtt{0}$s leaves remainder 2 when divided by 3.
+
+> **NOTE:**
+>
+> - **After this:** [CSCI 401](https://web4u.banner.wwu.edu/pls/wwis/bwckctlg.p_disp_course_detail?cat_term_in=202710&subj_code_in=CSCI&crse_numb_in=401), [CSCI 510](https://web4u.banner.wwu.edu/pls/wwis/bwckctlg.p_disp_course_detail?cat_term_in=202710&subj_code_in=CSCI&crse_numb_in=510), [CSCI 450](https://web4u.banner.wwu.edu/pls/wwis/bwckctlg.p_disp_course_detail?cat_term_in=202710&subj_code_in=CSCI&crse_numb_in=450)
+>
+> Each link opens the course's catalog entry. The topic-by-topic links are on [Where CSCI 201 Fits](https://morrison-lab.github.io/csci201/chapters/course-connections.html).
 
 # Definitions on this page
 
