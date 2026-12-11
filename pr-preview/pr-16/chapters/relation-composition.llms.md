@@ -6,7 +6,7 @@ The inverse of a relation, composing relations, and the powers of a relation
 
 Published
 
-Last modified: 2026-12-10 02:13:38 (PST)
+Last modified: 2026-12-10 21:15:22 (PST)
 
 > **NOTE:**
 >
@@ -65,7 +65,7 @@ Last modified: 2026-12-10 02:13:38 (PST)
 
 > **NOTE:**
 >
-> *Proof*. ($\Rightarrow$) Suppose $R$ is symmetric. We show $R^{-1} = R$ by double inclusion ([Theorem: Equal sets are subsets of each other](https://morrison-lab.github.io/mcs/chapters/set-proofs.html#thm-double-inclusion)).
+> *Proof*. ($\Rightarrow$) Suppose $R$ is symmetric. We show $R^{-1} = R$ by double inclusion ([Theorem 2 in Proofs with Sets (Math for Computer Science)](https://morrison-lab.github.io/mcs/chapters/set-proofs.html#thm-double-inclusion)).
 >
 > - Let $(a, b) \in R^{-1}$. Then $(b, a) \in R$, by the definition of $R^{-1}$. Since $R$ is symmetric, $(a, b) \in R$. So $R^{-1} \subseteq R$.
 > - Let $(a, b) \in R$. Since $R$ is symmetric, $(b, a) \in R$, so $(a, b) \in R^{-1}$, by the definition of $R^{-1}$. So $R \subseteq R^{-1}$.
@@ -100,7 +100,7 @@ Last modified: 2026-12-10 02:13:38 (PST)
 
 > **NOTE:**
 >
-> **Definition 3 (Power of a relation)** Let $R$ be a relation on a set $S$ ([Remark: A relation on a set is a set of pairs](../chapters/relations.llms.md#rem-relation-on-set)). The **powers** of $R$ are the relations $R^n$ on $S$, for integers $n \ge 1$, given by the recursive definition ([Definition: Recursive definition](https://morrison-lab.github.io/mcs/chapters/recursion.html#def-recursive-definition))
+> **Definition 3 (Power of a relation)** Let $R$ be a relation on a set $S$ ([Remark: A relation on a set is a set of pairs](../chapters/relations.llms.md#rem-relation-on-set)). The **powers** of $R$ are the relations $R^n$ on $S$, for integers $n \ge 1$, given by the recursive definition ([Definition 1 in Recursion (Math for Computer Science)](https://morrison-lab.github.io/mcs/chapters/recursion.html#def-recursive-definition))
 >
 > - base case: $R^1 = R$;
 > - recursive rule: $R^{n + 1} = R^n \circ R$ for $n \ge 1$ ([Definition 2](#def-relation-composition)).
@@ -125,7 +125,7 @@ Last modified: 2026-12-10 02:13:38 (PST)
 
 > **NOTE:**
 >
-> *Proof*. ($\Rightarrow$) Suppose $R$ is transitive, and let $(a, c) \in R^2 = R \circ R$. By the definition of composition ([Definition 2](#def-relation-composition)), $a \mathrel{R} b$ and $b \mathrel{R} c$ for some $b \in S$. Since $R$ is transitive, $a \mathrel{R} c$. So $R^2 \subseteq R$ ([Definition: Subset](https://morrison-lab.github.io/mcs/chapters/sets.html#def-subset)).
+> *Proof*. ($\Rightarrow$) Suppose $R$ is transitive, and let $(a, c) \in R^2 = R \circ R$. By the definition of composition ([Definition 2](#def-relation-composition)), $a \mathrel{R} b$ and $b \mathrel{R} c$ for some $b \in S$. Since $R$ is transitive, $a \mathrel{R} c$. So $R^2 \subseteq R$ ([Definition 15 in Sets (Math for Computer Science)](https://morrison-lab.github.io/mcs/chapters/sets.html#def-subset)).
 >
 > ($\Leftarrow$) Suppose $R^2 \subseteq R$, and let $a \mathrel{R} b$ and $b \mathrel{R} c$. Then $(a, c) \in R \circ R = R^2$, by the definition of composition, so $(a, c) \in R$. So $R$ is transitive.
 

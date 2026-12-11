@@ -6,7 +6,7 @@ Circuits that use each edge once, and cycles that visit each vertex once
 
 Published
 
-Last modified: 2026-12-10 02:13:38 (PST)
+Last modified: 2026-12-10 21:15:22 (PST)
 
 > **NOTE:**
 >
@@ -69,7 +69,7 @@ Last modified: 2026-12-10 02:13:38 (PST)
 
 > **NOTE:**
 >
-> *Proof*. Suppose, for contradiction ([Definition: Proof by contradiction](https://morrison-lab.github.io/mcs/chapters/contrapositive-contradiction.html#def-proof-by-contradiction)), that $v_n \ne v_0$. By [Lemma 1](#lem-trail-ends), the edges of the trail have an odd number of ends at $v_n$. The degree $\deg(v_n)$ is the number of ends at $v_n$ of all the edges of $G$, and it is even. So some end at $v_n$ belongs to an edge that is not in the trail. That edge has endpoint $v_n$ and is not one of $e_1, \ldots, e_n$, which contradicts the assumption that the trail cannot be extended.
+> *Proof*. Suppose, for contradiction ([Definition 3 in Contrapositive and Contradiction (Math for Computer Science)](https://morrison-lab.github.io/mcs/chapters/contrapositive-contradiction.html#def-proof-by-contradiction)), that $v_n \ne v_0$. By [Lemma 1](#lem-trail-ends), the edges of the trail have an odd number of ends at $v_n$. The degree $\deg(v_n)$ is the number of ends at $v_n$ of all the edges of $G$, and it is even. So some end at $v_n$ belongs to an edge that is not in the trail. That edge has endpoint $v_n$ and is not one of $e_1, \ldots, e_n$, which contradicts the assumption that the trail cannot be extended.
 
 > **NOTE:**
 >
@@ -79,7 +79,7 @@ Last modified: 2026-12-10 02:13:38 (PST)
 >
 > *Proof*. **Only if.** Let $C$ be an Euler circuit, and let $w$ be a vertex. Every edge of $G$ is an edge of $C$, so the ends at $w$ of the edges of $C$ are all the ends at $w$, and there are $\deg(w)$ of them. By [Lemma 1](#lem-trail-ends), that number is even.
 >
-> **If.** Suppose every vertex has even degree. A trail has at most ${\mathopen{}\left|E\right|\mathclose{}}$ edges, since its edges are all different. So, given an edge and one of its endpoints, there is a trail of greatest length among the trails that start at that endpoint with that edge. That trail cannot be extended, so it is a circuit, by [Lemma 2](#lem-stuck-trail). So $G$ has at least one circuit. Let $C$ be a circuit $v_0, e_1, v_1, \ldots, e_n, v_n$ of greatest length in $G$. Suppose, for contradiction ([Definition: Proof by contradiction](https://morrison-lab.github.io/mcs/chapters/contrapositive-contradiction.html#def-proof-by-contradiction)), that some edge $h$ is not in $C$.
+> **If.** Suppose every vertex has even degree. A trail has at most ${\mathopen{}\left|E\right|\mathclose{}}$ edges, since its edges are all different. So, given an edge and one of its endpoints, there is a trail of greatest length among the trails that start at that endpoint with that edge. That trail cannot be extended, so it is a circuit, by [Lemma 2](#lem-stuck-trail). So $G$ has at least one circuit. Let $C$ be a circuit $v_0, e_1, v_1, \ldots, e_n, v_n$ of greatest length in $G$. Suppose, for contradiction ([Definition 3 in Contrapositive and Contradiction (Math for Computer Science)](https://morrison-lab.github.io/mcs/chapters/contrapositive-contradiction.html#def-proof-by-contradiction)), that some edge $h$ is not in $C$.
 >
 > *Some edge that is not in* $C$ has an endpoint on $C$. Let $y$ be an endpoint of $h$. If $y$ is a vertex of $C$, take $g = h$. Otherwise, since $G$ is connected, there is a path ([Definition: Path](../chapters/walks.llms.md#def-graph-path)) $y = w_0, w_1, \ldots, w_m = v_0$, by [Theorem: A shortest walk is a path](../chapters/walks.llms.md#thm-walk-path). Let $j$ be the smallest index with $w_j$ a vertex of $C$, so that $j \ge 1$. Let $g$ be the edge of the path between $w_{j - 1}$ and $w_j$. It is not in $C$, since its endpoint $w_{j - 1}$ is not a vertex of $C$, and its endpoint $w_j$ is a vertex of $C$.
 >

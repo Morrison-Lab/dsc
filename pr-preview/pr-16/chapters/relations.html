@@ -107,6 +107,8 @@ div.csl-indent {
 <link href="../site_libs/bootstrap/bootstrap-f50b23cbd4f49061faf5f7dbc4364508.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme" id="quarto-bootstrap" data-mode="light">
 <link href="../site_libs/bootstrap/bootstrap-dark-e3d608924d8f07ebdc6daf50948dfd29.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme quarto-color-alternate" id="quarto-bootstrap" data-mode="dark">
 <link href="../site_libs/bootstrap/bootstrap-f50b23cbd4f49061faf5f7dbc4364508.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme-extra" id="quarto-bootstrap" data-mode="light">
+<script src="../site_libs/quarto-contrib/quarto-diagram/mermaid.min.js"></script>
+<link href="../site_libs/quarto-contrib/quarto-diagram/mermaid.css" rel="stylesheet">
 <link href="../site_libs/quarto-contrib/code-language-labels-1.0.2/code-language-labels.css" rel="stylesheet">
 <script src="../site_libs/quarto-contrib/rainbow-parens-0.1.0/rainbow-parens.js"></script>
 <link href="../site_libs/quarto-contrib/rainbow-parens-0.1.0/rainbow-parens.css" rel="stylesheet">
@@ -207,45 +209,15 @@ div.csl-indent {
 <meta name="rainbow-parens" data-math="true" data-code="*">
 <script type="application/json" id="xref-previews-config">{"kinds":["def","thm","lem","cor","prp","cnj","exm","exr","sol","rem","alg","fig","tbl","lst","eq","sec"],"sites":["https://morrison-lab.github.io/"]}</script>
 <style>
-div.callout-prp.callout {
-  border-left-color: #827717;
+div.callout-lem.callout {
+  border-left-color: #1565C0;
 }
-div.callout-prp.callout-style-default .callout-header {
-  background-color: rgba(130, 119, 23, 0.13);
+div.callout-lem.callout-style-default .callout-header {
+  background-color: rgba(21, 101, 192, 0.13);
 }
-div.callout-prp .callout-toggle::before {  background-image: url('data:image/svg+xml,<svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="rgb(33, 37, 41)" class="bi bi-chevron-down" viewBox="0 0 16 16"><path fill-rule="evenodd" d="M1.646 4.646a.5.5 0 0 1 .708 0L8 10.293l5.646-5.647a.5.5 0 0 1 .708.708l-6 6a.5.5 0 0 1-.708 0l-6-6a.5.5 0 0 1 0-.708z"/></svg>');}
-div.callout-prp.callout-style-default .callout-icon::before, div.callout-prp.callout-titled .callout-icon::before {
-  background-image: url('data:image/svg+xml,<svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="%23827717" class="bi bi-exclamation-triangle" viewBox="0 0 16 16"><path d="M7.938 2.016A.13.13 0 0 1 8.002 2a.13.13 0 0 1 .063.016.146.146 0 0 1 .054.057l6.857 11.667c.036.06.035.124.002.183a.163.163 0 0 1-.054.06.116.116 0 0 1-.066.017H1.146a.115.115 0 0 1-.066-.017.163.163 0 0 1-.054-.06.176.176 0 0 1 .002-.183L7.884 2.073a.147.147 0 0 1 .054-.057zm1.044-.45a1.13 1.13 0 0 0-1.96 0L.165 13.233c-.457.778.091 1.767.98 1.767h13.713c.889 0 1.438-.99.98-1.767L8.982 1.566z"/></svg>');
-}
-div.callout-cor.callout {
-  border-left-color: #00838F;
-}
-div.callout-cor.callout-style-default .callout-header {
-  background-color: rgba(0, 131, 143, 0.13);
-}
-div.callout-cor .callout-toggle::before {  background-image: url('data:image/svg+xml,<svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="rgb(33, 37, 41)" class="bi bi-chevron-down" viewBox="0 0 16 16"><path fill-rule="evenodd" d="M1.646 4.646a.5.5 0 0 1 .708 0L8 10.293l5.646-5.647a.5.5 0 0 1 .708.708l-6 6a.5.5 0 0 1-.708 0l-6-6a.5.5 0 0 1 0-.708z"/></svg>');}
-div.callout-cor.callout-style-default .callout-icon::before, div.callout-cor.callout-titled .callout-icon::before {
-  background-image: url('data:image/svg+xml,<svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="%2300838F" class="bi bi-exclamation-triangle" viewBox="0 0 16 16"><path d="M7.938 2.016A.13.13 0 0 1 8.002 2a.13.13 0 0 1 .063.016.146.146 0 0 1 .054.057l6.857 11.667c.036.06.035.124.002.183a.163.163 0 0 1-.054.06.116.116 0 0 1-.066.017H1.146a.115.115 0 0 1-.066-.017.163.163 0 0 1-.054-.06.176.176 0 0 1 .002-.183L7.884 2.073a.147.147 0 0 1 .054-.057zm1.044-.45a1.13 1.13 0 0 0-1.96 0L.165 13.233c-.457.778.091 1.767.98 1.767h13.713c.889 0 1.438-.99.98-1.767L8.982 1.566z"/></svg>');
-}
-div.callout-remark.callout {
-  border-left-color: #AD1457;
-}
-div.callout-remark.callout-style-default .callout-header {
-  background-color: rgba(173, 20, 87, 0.13);
-}
-div.callout-remark .callout-toggle::before {  background-image: url('data:image/svg+xml,<svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="rgb(33, 37, 41)" class="bi bi-chevron-down" viewBox="0 0 16 16"><path fill-rule="evenodd" d="M1.646 4.646a.5.5 0 0 1 .708 0L8 10.293l5.646-5.647a.5.5 0 0 1 .708.708l-6 6a.5.5 0 0 1-.708 0l-6-6a.5.5 0 0 1 0-.708z"/></svg>');}
-div.callout-remark.callout-style-default .callout-icon::before, div.callout-remark.callout-titled .callout-icon::before {
-  background-image: url('data:image/svg+xml,<svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="%23AD1457" class="bi bi-exclamation-triangle" viewBox="0 0 16 16"><path d="M7.938 2.016A.13.13 0 0 1 8.002 2a.13.13 0 0 1 .063.016.146.146 0 0 1 .054.057l6.857 11.667c.036.06.035.124.002.183a.163.163 0 0 1-.054.06.116.116 0 0 1-.066.017H1.146a.115.115 0 0 1-.066-.017.163.163 0 0 1-.054-.06.176.176 0 0 1 .002-.183L7.884 2.073a.147.147 0 0 1 .054-.057zm1.044-.45a1.13 1.13 0 0 0-1.96 0L.165 13.233c-.457.778.091 1.767.98 1.767h13.713c.889 0 1.438-.99.98-1.767L8.982 1.566z"/></svg>');
-}
-div.callout-exm.callout {
-  border-left-color: #6A1B9A;
-}
-div.callout-exm.callout-style-default .callout-header {
-  background-color: rgba(106, 27, 154, 0.13);
-}
-div.callout-exm .callout-toggle::before {  background-image: url('data:image/svg+xml,<svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="rgb(33, 37, 41)" class="bi bi-chevron-down" viewBox="0 0 16 16"><path fill-rule="evenodd" d="M1.646 4.646a.5.5 0 0 1 .708 0L8 10.293l5.646-5.647a.5.5 0 0 1 .708.708l-6 6a.5.5 0 0 1-.708 0l-6-6a.5.5 0 0 1 0-.708z"/></svg>');}
-div.callout-exm.callout-style-default .callout-icon::before, div.callout-exm.callout-titled .callout-icon::before {
-  background-image: url('data:image/svg+xml,<svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="%236A1B9A" class="bi bi-exclamation-triangle" viewBox="0 0 16 16"><path d="M7.938 2.016A.13.13 0 0 1 8.002 2a.13.13 0 0 1 .063.016.146.146 0 0 1 .054.057l6.857 11.667c.036.06.035.124.002.183a.163.163 0 0 1-.054.06.116.116 0 0 1-.066.017H1.146a.115.115 0 0 1-.066-.017.163.163 0 0 1-.054-.06.176.176 0 0 1 .002-.183L7.884 2.073a.147.147 0 0 1 .054-.057zm1.044-.45a1.13 1.13 0 0 0-1.96 0L.165 13.233c-.457.778.091 1.767.98 1.767h13.713c.889 0 1.438-.99.98-1.767L8.982 1.566z"/></svg>');
+div.callout-lem .callout-toggle::before {  background-image: url('data:image/svg+xml,<svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="rgb(33, 37, 41)" class="bi bi-chevron-down" viewBox="0 0 16 16"><path fill-rule="evenodd" d="M1.646 4.646a.5.5 0 0 1 .708 0L8 10.293l5.646-5.647a.5.5 0 0 1 .708.708l-6 6a.5.5 0 0 1-.708 0l-6-6a.5.5 0 0 1 0-.708z"/></svg>');}
+div.callout-lem.callout-style-default .callout-icon::before, div.callout-lem.callout-titled .callout-icon::before {
+  background-image: url('data:image/svg+xml,<svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="%231565C0" class="bi bi-exclamation-triangle" viewBox="0 0 16 16"><path d="M7.938 2.016A.13.13 0 0 1 8.002 2a.13.13 0 0 1 .063.016.146.146 0 0 1 .054.057l6.857 11.667c.036.06.035.124.002.183a.163.163 0 0 1-.054.06.116.116 0 0 1-.066.017H1.146a.115.115 0 0 1-.066-.017.163.163 0 0 1-.054-.06.176.176 0 0 1 .002-.183L7.884 2.073a.147.147 0 0 1 .054-.057zm1.044-.45a1.13 1.13 0 0 0-1.96 0L.165 13.233c-.457.778.091 1.767.98 1.767h13.713c.889 0 1.438-.99.98-1.767L8.982 1.566z"/></svg>');
 }
 div.callout-solution.callout {
   border-left-color: #4E342E;
@@ -257,15 +229,25 @@ div.callout-solution .callout-toggle::before {  background-image: url('data:imag
 div.callout-solution.callout-style-default .callout-icon::before, div.callout-solution.callout-titled .callout-icon::before {
   background-image: url('data:image/svg+xml,<svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="%234E342E" class="bi bi-exclamation-triangle" viewBox="0 0 16 16"><path d="M7.938 2.016A.13.13 0 0 1 8.002 2a.13.13 0 0 1 .063.016.146.146 0 0 1 .054.057l6.857 11.667c.036.06.035.124.002.183a.163.163 0 0 1-.054.06.116.116 0 0 1-.066.017H1.146a.115.115 0 0 1-.066-.017.163.163 0 0 1-.054-.06.176.176 0 0 1 .002-.183L7.884 2.073a.147.147 0 0 1 .054-.057zm1.044-.45a1.13 1.13 0 0 0-1.96 0L.165 13.233c-.457.778.091 1.767.98 1.767h13.713c.889 0 1.438-.99.98-1.767L8.982 1.566z"/></svg>');
 }
-div.callout-proof.callout {
-  border-left-color: #37474F;
+div.callout-exm.callout {
+  border-left-color: #6A1B9A;
 }
-div.callout-proof.callout-style-default .callout-header {
-  background-color: rgba(55, 71, 79, 0.13);
+div.callout-exm.callout-style-default .callout-header {
+  background-color: rgba(106, 27, 154, 0.13);
 }
-div.callout-proof .callout-toggle::before {  background-image: url('data:image/svg+xml,<svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="rgb(33, 37, 41)" class="bi bi-chevron-down" viewBox="0 0 16 16"><path fill-rule="evenodd" d="M1.646 4.646a.5.5 0 0 1 .708 0L8 10.293l5.646-5.647a.5.5 0 0 1 .708.708l-6 6a.5.5 0 0 1-.708 0l-6-6a.5.5 0 0 1 0-.708z"/></svg>');}
-div.callout-proof.callout-style-default .callout-icon::before, div.callout-proof.callout-titled .callout-icon::before {
-  background-image: url('data:image/svg+xml,<svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="%2337474F" class="bi bi-exclamation-triangle" viewBox="0 0 16 16"><path d="M7.938 2.016A.13.13 0 0 1 8.002 2a.13.13 0 0 1 .063.016.146.146 0 0 1 .054.057l6.857 11.667c.036.06.035.124.002.183a.163.163 0 0 1-.054.06.116.116 0 0 1-.066.017H1.146a.115.115 0 0 1-.066-.017.163.163 0 0 1-.054-.06.176.176 0 0 1 .002-.183L7.884 2.073a.147.147 0 0 1 .054-.057zm1.044-.45a1.13 1.13 0 0 0-1.96 0L.165 13.233c-.457.778.091 1.767.98 1.767h13.713c.889 0 1.438-.99.98-1.767L8.982 1.566z"/></svg>');
+div.callout-exm .callout-toggle::before {  background-image: url('data:image/svg+xml,<svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="rgb(33, 37, 41)" class="bi bi-chevron-down" viewBox="0 0 16 16"><path fill-rule="evenodd" d="M1.646 4.646a.5.5 0 0 1 .708 0L8 10.293l5.646-5.647a.5.5 0 0 1 .708.708l-6 6a.5.5 0 0 1-.708 0l-6-6a.5.5 0 0 1 0-.708z"/></svg>');}
+div.callout-exm.callout-style-default .callout-icon::before, div.callout-exm.callout-titled .callout-icon::before {
+  background-image: url('data:image/svg+xml,<svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="%236A1B9A" class="bi bi-exclamation-triangle" viewBox="0 0 16 16"><path d="M7.938 2.016A.13.13 0 0 1 8.002 2a.13.13 0 0 1 .063.016.146.146 0 0 1 .054.057l6.857 11.667c.036.06.035.124.002.183a.163.163 0 0 1-.054.06.116.116 0 0 1-.066.017H1.146a.115.115 0 0 1-.066-.017.163.163 0 0 1-.054-.06.176.176 0 0 1 .002-.183L7.884 2.073a.147.147 0 0 1 .054-.057zm1.044-.45a1.13 1.13 0 0 0-1.96 0L.165 13.233c-.457.778.091 1.767.98 1.767h13.713c.889 0 1.438-.99.98-1.767L8.982 1.566z"/></svg>');
+}
+div.callout-cor.callout {
+  border-left-color: #00838F;
+}
+div.callout-cor.callout-style-default .callout-header {
+  background-color: rgba(0, 131, 143, 0.13);
+}
+div.callout-cor .callout-toggle::before {  background-image: url('data:image/svg+xml,<svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="rgb(33, 37, 41)" class="bi bi-chevron-down" viewBox="0 0 16 16"><path fill-rule="evenodd" d="M1.646 4.646a.5.5 0 0 1 .708 0L8 10.293l5.646-5.647a.5.5 0 0 1 .708.708l-6 6a.5.5 0 0 1-.708 0l-6-6a.5.5 0 0 1 0-.708z"/></svg>');}
+div.callout-cor.callout-style-default .callout-icon::before, div.callout-cor.callout-titled .callout-icon::before {
+  background-image: url('data:image/svg+xml,<svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="%2300838F" class="bi bi-exclamation-triangle" viewBox="0 0 16 16"><path d="M7.938 2.016A.13.13 0 0 1 8.002 2a.13.13 0 0 1 .063.016.146.146 0 0 1 .054.057l6.857 11.667c.036.06.035.124.002.183a.163.163 0 0 1-.054.06.116.116 0 0 1-.066.017H1.146a.115.115 0 0 1-.066-.017.163.163 0 0 1-.054-.06.176.176 0 0 1 .002-.183L7.884 2.073a.147.147 0 0 1 .054-.057zm1.044-.45a1.13 1.13 0 0 0-1.96 0L.165 13.233c-.457.778.091 1.767.98 1.767h13.713c.889 0 1.438-.99.98-1.767L8.982 1.566z"/></svg>');
 }
 div.callout-cnj.callout {
   border-left-color: #558B2F;
@@ -277,6 +259,16 @@ div.callout-cnj .callout-toggle::before {  background-image: url('data:image/svg
 div.callout-cnj.callout-style-default .callout-icon::before, div.callout-cnj.callout-titled .callout-icon::before {
   background-image: url('data:image/svg+xml,<svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="%23558B2F" class="bi bi-exclamation-triangle" viewBox="0 0 16 16"><path d="M7.938 2.016A.13.13 0 0 1 8.002 2a.13.13 0 0 1 .063.016.146.146 0 0 1 .054.057l6.857 11.667c.036.06.035.124.002.183a.163.163 0 0 1-.054.06.116.116 0 0 1-.066.017H1.146a.115.115 0 0 1-.066-.017.163.163 0 0 1-.054-.06.176.176 0 0 1 .002-.183L7.884 2.073a.147.147 0 0 1 .054-.057zm1.044-.45a1.13 1.13 0 0 0-1.96 0L.165 13.233c-.457.778.091 1.767.98 1.767h13.713c.889 0 1.438-.99.98-1.767L8.982 1.566z"/></svg>');
 }
+div.callout-prp.callout {
+  border-left-color: #827717;
+}
+div.callout-prp.callout-style-default .callout-header {
+  background-color: rgba(130, 119, 23, 0.13);
+}
+div.callout-prp .callout-toggle::before {  background-image: url('data:image/svg+xml,<svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="rgb(33, 37, 41)" class="bi bi-chevron-down" viewBox="0 0 16 16"><path fill-rule="evenodd" d="M1.646 4.646a.5.5 0 0 1 .708 0L8 10.293l5.646-5.647a.5.5 0 0 1 .708.708l-6 6a.5.5 0 0 1-.708 0l-6-6a.5.5 0 0 1 0-.708z"/></svg>');}
+div.callout-prp.callout-style-default .callout-icon::before, div.callout-prp.callout-titled .callout-icon::before {
+  background-image: url('data:image/svg+xml,<svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="%23827717" class="bi bi-exclamation-triangle" viewBox="0 0 16 16"><path d="M7.938 2.016A.13.13 0 0 1 8.002 2a.13.13 0 0 1 .063.016.146.146 0 0 1 .054.057l6.857 11.667c.036.06.035.124.002.183a.163.163 0 0 1-.054.06.116.116 0 0 1-.066.017H1.146a.115.115 0 0 1-.066-.017.163.163 0 0 1-.054-.06.176.176 0 0 1 .002-.183L7.884 2.073a.147.147 0 0 1 .054-.057zm1.044-.45a1.13 1.13 0 0 0-1.96 0L.165 13.233c-.457.778.091 1.767.98 1.767h13.713c.889 0 1.438-.99.98-1.767L8.982 1.566z"/></svg>');
+}
 div.callout-def.callout {
   border-left-color: #1B5E20;
 }
@@ -287,6 +279,26 @@ div.callout-def .callout-toggle::before {  background-image: url('data:image/svg
 div.callout-def.callout-style-default .callout-icon::before, div.callout-def.callout-titled .callout-icon::before {
   background-image: url('data:image/svg+xml,<svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="%231B5E20" class="bi bi-exclamation-triangle" viewBox="0 0 16 16"><path d="M7.938 2.016A.13.13 0 0 1 8.002 2a.13.13 0 0 1 .063.016.146.146 0 0 1 .054.057l6.857 11.667c.036.06.035.124.002.183a.163.163 0 0 1-.054.06.116.116 0 0 1-.066.017H1.146a.115.115 0 0 1-.066-.017.163.163 0 0 1-.054-.06.176.176 0 0 1 .002-.183L7.884 2.073a.147.147 0 0 1 .054-.057zm1.044-.45a1.13 1.13 0 0 0-1.96 0L.165 13.233c-.457.778.091 1.767.98 1.767h13.713c.889 0 1.438-.99.98-1.767L8.982 1.566z"/></svg>');
 }
+div.callout-remark.callout {
+  border-left-color: #AD1457;
+}
+div.callout-remark.callout-style-default .callout-header {
+  background-color: rgba(173, 20, 87, 0.13);
+}
+div.callout-remark .callout-toggle::before {  background-image: url('data:image/svg+xml,<svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="rgb(33, 37, 41)" class="bi bi-chevron-down" viewBox="0 0 16 16"><path fill-rule="evenodd" d="M1.646 4.646a.5.5 0 0 1 .708 0L8 10.293l5.646-5.647a.5.5 0 0 1 .708.708l-6 6a.5.5 0 0 1-.708 0l-6-6a.5.5 0 0 1 0-.708z"/></svg>');}
+div.callout-remark.callout-style-default .callout-icon::before, div.callout-remark.callout-titled .callout-icon::before {
+  background-image: url('data:image/svg+xml,<svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="%23AD1457" class="bi bi-exclamation-triangle" viewBox="0 0 16 16"><path d="M7.938 2.016A.13.13 0 0 1 8.002 2a.13.13 0 0 1 .063.016.146.146 0 0 1 .054.057l6.857 11.667c.036.06.035.124.002.183a.163.163 0 0 1-.054.06.116.116 0 0 1-.066.017H1.146a.115.115 0 0 1-.066-.017.163.163 0 0 1-.054-.06.176.176 0 0 1 .002-.183L7.884 2.073a.147.147 0 0 1 .054-.057zm1.044-.45a1.13 1.13 0 0 0-1.96 0L.165 13.233c-.457.778.091 1.767.98 1.767h13.713c.889 0 1.438-.99.98-1.767L8.982 1.566z"/></svg>');
+}
+div.callout-proof.callout {
+  border-left-color: #37474F;
+}
+div.callout-proof.callout-style-default .callout-header {
+  background-color: rgba(55, 71, 79, 0.13);
+}
+div.callout-proof .callout-toggle::before {  background-image: url('data:image/svg+xml,<svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="rgb(33, 37, 41)" class="bi bi-chevron-down" viewBox="0 0 16 16"><path fill-rule="evenodd" d="M1.646 4.646a.5.5 0 0 1 .708 0L8 10.293l5.646-5.647a.5.5 0 0 1 .708.708l-6 6a.5.5 0 0 1-.708 0l-6-6a.5.5 0 0 1 0-.708z"/></svg>');}
+div.callout-proof.callout-style-default .callout-icon::before, div.callout-proof.callout-titled .callout-icon::before {
+  background-image: url('data:image/svg+xml,<svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="%2337474F" class="bi bi-exclamation-triangle" viewBox="0 0 16 16"><path d="M7.938 2.016A.13.13 0 0 1 8.002 2a.13.13 0 0 1 .063.016.146.146 0 0 1 .054.057l6.857 11.667c.036.06.035.124.002.183a.163.163 0 0 1-.054.06.116.116 0 0 1-.066.017H1.146a.115.115 0 0 1-.066-.017.163.163 0 0 1-.054-.06.176.176 0 0 1 .002-.183L7.884 2.073a.147.147 0 0 1 .054-.057zm1.044-.45a1.13 1.13 0 0 0-1.96 0L.165 13.233c-.457.778.091 1.767.98 1.767h13.713c.889 0 1.438-.99.98-1.767L8.982 1.566z"/></svg>');
+}
 div.callout-exr.callout {
   border-left-color: #FFA500;
 }
@@ -296,16 +308,6 @@ div.callout-exr.callout-style-default .callout-header {
 div.callout-exr .callout-toggle::before {  background-image: url('data:image/svg+xml,<svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="rgb(33, 37, 41)" class="bi bi-chevron-down" viewBox="0 0 16 16"><path fill-rule="evenodd" d="M1.646 4.646a.5.5 0 0 1 .708 0L8 10.293l5.646-5.647a.5.5 0 0 1 .708.708l-6 6a.5.5 0 0 1-.708 0l-6-6a.5.5 0 0 1 0-.708z"/></svg>');}
 div.callout-exr.callout-style-default .callout-icon::before, div.callout-exr.callout-titled .callout-icon::before {
   background-image: url('data:image/svg+xml,<svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="%23FFA500" class="bi bi-exclamation-triangle" viewBox="0 0 16 16"><path d="M7.938 2.016A.13.13 0 0 1 8.002 2a.13.13 0 0 1 .063.016.146.146 0 0 1 .054.057l6.857 11.667c.036.06.035.124.002.183a.163.163 0 0 1-.054.06.116.116 0 0 1-.066.017H1.146a.115.115 0 0 1-.066-.017.163.163 0 0 1-.054-.06.176.176 0 0 1 .002-.183L7.884 2.073a.147.147 0 0 1 .054-.057zm1.044-.45a1.13 1.13 0 0 0-1.96 0L.165 13.233c-.457.778.091 1.767.98 1.767h13.713c.889 0 1.438-.99.98-1.767L8.982 1.566z"/></svg>');
-}
-div.callout-lem.callout {
-  border-left-color: #1565C0;
-}
-div.callout-lem.callout-style-default .callout-header {
-  background-color: rgba(21, 101, 192, 0.13);
-}
-div.callout-lem .callout-toggle::before {  background-image: url('data:image/svg+xml,<svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="rgb(33, 37, 41)" class="bi bi-chevron-down" viewBox="0 0 16 16"><path fill-rule="evenodd" d="M1.646 4.646a.5.5 0 0 1 .708 0L8 10.293l5.646-5.647a.5.5 0 0 1 .708.708l-6 6a.5.5 0 0 1-.708 0l-6-6a.5.5 0 0 1 0-.708z"/></svg>');}
-div.callout-lem.callout-style-default .callout-icon::before, div.callout-lem.callout-titled .callout-icon::before {
-  background-image: url('data:image/svg+xml,<svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="%231565C0" class="bi bi-exclamation-triangle" viewBox="0 0 16 16"><path d="M7.938 2.016A.13.13 0 0 1 8.002 2a.13.13 0 0 1 .063.016.146.146 0 0 1 .054.057l6.857 11.667c.036.06.035.124.002.183a.163.163 0 0 1-.054.06.116.116 0 0 1-.066.017H1.146a.115.115 0 0 1-.066-.017.163.163 0 0 1-.054-.06.176.176 0 0 1 .002-.183L7.884 2.073a.147.147 0 0 1 .054-.057zm1.044-.45a1.13 1.13 0 0 0-1.96 0L.165 13.233c-.457.778.091 1.767.98 1.767h13.713c.889 0 1.438-.99.98-1.767L8.982 1.566z"/></svg>');
 }
 </style>
 
@@ -888,6 +890,19 @@ window.Quarto = {
     </p>
 </div>
 
+<!-- gha-preview-page-banner:start -->
+<div class="preview-page-changes-banner" style="background: #f8f9fa; border-left: 4px solid #0d6efd; padding: 10px 15px; margin: 15px 0; border-radius: 4px;">
+    <p style="margin: 0;">
+        <strong>📝 Preview Changes:</strong> This page has been modified in this pull request (~2% of content changed).
+        <br>
+        <strong>🎨 Highlighting Legend:</strong> 
+        <mark class="preview-text-changed" style="background-color: #fff3cd; color: inherit; padding: 1px 3px; border-radius: 2px;">Modified text (yellow)</mark> shows changed words/phrases, 
+        <mark class="preview-text-added" style="background-color: #d1e7dd; color: inherit; padding: 1px 3px; border-radius: 2px;">added text (green)</mark> shows new content, and 
+        <mark class="preview-element-added" style="background-color: #cff4fc; color: inherit; padding: 1px 3px; border-radius: 2px;">new sections (blue)</mark> highlight entirely new paragraphs.
+    </p>
+</div>
+<!-- gha-preview-page-banner:end -->
+
 
 
 <header id="title-block-header" class="quarto-title-block default"><nav class="quarto-page-breadcrumbs quarto-title-breadcrumbs d-none d-lg-block" aria-label="Breadcrumbs"><ol class="breadcrumb"><li class="breadcrumb-item"><a href="../chapters/relations.html">Relations</a></li><li class="breadcrumb-item"><a href="../chapters/relations.html">Relations</a></li></ol></nav>
@@ -904,7 +919,7 @@ window.Quarto = {
     <div>
     <div class="quarto-title-meta-heading">Published</div>
     <div class="quarto-title-meta-contents">
-      <p class="date">Last modified: 2026-12-10 02:13:38 (PST)</p>
+      <p class="date">Last modified: 2026-12-10 21:15:22 (PST)</p>
     </div>
   </div>
   
@@ -916,6 +931,26 @@ window.Quarto = {
 </header>
 
 
+<div class="topic-neighborhood">
+<p><mark class="preview-element-added" style="background-color: #cff4fc; color: inherit; padding: 1px 2px; border-radius: 2px;">How this page connects to the rest of CSCI 201: its topics are in bold, with the topics just before and after them. See the <a href="https://morrison-lab.github.io/csci201/chapters/topic-map.html">full topic map</a>.</mark></p>
+<pre class="mermaid mermaid-js">%% generated by tools/course_connections.py from data/course-connections.yml; do not edit
+flowchart TB
+  t_sets["sets"]
+  t_functions["functions"]
+  t_relations["relations"]
+  t_graphs["graphs"]
+  t_functions --&gt; t_relations
+  t_relations --&gt; t_graphs
+  t_sets -.-&gt; t_relations
+  style t_sets fill:#DCEAF9,stroke:#1565C0,stroke-width:2px
+  style t_functions fill:#DCEAF9,stroke:#1565C0,stroke-width:2px
+  style t_relations fill:#FCE6CF,stroke:#E65100,stroke-width:4px,font-weight:bold
+  style t_graphs fill:#FCE6CF,stroke:#E65100,stroke-width:2px
+  click t_sets "https://morrison-lab.github.io/mcs/chapters/sets.html" "Open the notes" _blank
+  click t_functions "https://morrison-lab.github.io/mcs/chapters/functions.html" "Open the notes" _blank
+  click t_graphs "https://morrison-lab.github.io/dsc/chapters/graphs.html" "Open the notes" _blank
+</pre>
+</div>
 <div class="callout callout-style-simple callout-note callout-titled">
 <div class="callout-header d-flex align-content-center collapsed" data-bs-toggle="collapse" data-bs-target=".callout-1-contents" aria-controls="callout-1" aria-expanded="false" aria-label="Toggle callout">
 <div class="callout-icon-container">
@@ -947,7 +982,7 @@ window.Quarto = {
 </div>
 <div class="callout-body-container">
 <div id="exr-word-letters" class="theorem exercise">
-<p><span class="theorem-title"><strong>Exercise 1 (Letters in words)</strong></span> Let <span class="math inline">\(W = {\mathopen{}\left\{\text{cat}, \text{dog}, \text{owl}\right\}\mathclose{}}\)</span> be a set of words and <span class="math inline">\(L = {\mathopen{}\left\{\text{c}, \text{d}, \text{o}, \text{t}\right\}\mathclose{}}\)</span> a set of letters. List the ordered pairs <span class="math inline">\((w, x)\)</span> in the Cartesian product <span class="math inline">\(W \times L\)</span> (<a href="https://morrison-lab.github.io/mcs/chapters/sets.html#def-cartesian-product">Definition: Cartesian product</a>) for which the letter <span class="math inline">\(x\)</span> appears in the word <span class="math inline">\(w\)</span>.</p>
+<p><span class="theorem-title"><strong>Exercise 1 (Letters in words)</strong></span> Let <span class="math inline">\(W = {\mathopen{}\left\{\text{cat}, \text{dog}, \text{owl}\right\}\mathclose{}}\)</span> be a set of words and <span class="math inline">\(L = {\mathopen{}\left\{\text{c}, \text{d}, \text{o}, \text{t}\right\}\mathclose{}}\)</span> a set of letters. List the ordered pairs <span class="math inline">\((w, x)\)</span> in the Cartesian product <span class="math inline">\(W \times L\)</span> (<a href="https://morrison-lab.github.io/mcs/chapters/sets.html#def-cartesian-product" class="cross-site-xref">Definition&nbsp;33 in Sets (Math for Computer Science)</a>) for which the letter <span class="math inline">\(x\)</span> appears in the word <span class="math inline">\(w\)</span>.</p>
 </div>
 </div>
 </div>
@@ -991,7 +1026,7 @@ window.Quarto = {
 </div>
 <div class="callout-body-container">
 <div id="def-binary-relation" class="theorem definition">
-<p><span class="theorem-title"><strong>Definition 1 (Relation from one set to another)</strong></span> Let <span class="math inline">\(A\)</span> and <span class="math inline">\(B\)</span> be sets (<a href="https://morrison-lab.github.io/mcs/chapters/sets.html#def-set">Definition: Set</a>). A <strong>relation from <span class="math inline">\(A\)</span> to <span class="math inline">\(B\)</span></strong> <span class="citation" data-cites="wikipedia_binary_relation">(<a href="#ref-wikipedia_binary_relation" role="doc-biblioref">Wikipedia contributors 2026a</a>)</span> is a subset (<a href="https://morrison-lab.github.io/mcs/chapters/sets.html#def-subset">Definition: Subset</a>) <span class="math inline">\(R\)</span> of the Cartesian product <span class="math inline">\(A \times B\)</span> (<a href="https://morrison-lab.github.io/mcs/chapters/sets.html#def-cartesian-product">Definition: Cartesian product</a>). When <span class="math inline">\((a, b) \in R\)</span>, we write <span class="math inline">\(a \mathrel{R} b\)</span> and say that <span class="math inline">\(a\)</span> is related to <span class="math inline">\(b\)</span>.</p>
+<p><span class="theorem-title"><strong>Definition 1 (Relation from one set to another)</strong></span> Let <span class="math inline">\(A\)</span> and <span class="math inline">\(B\)</span> be sets (<a href="https://morrison-lab.github.io/mcs/chapters/sets.html#def-set" class="cross-site-xref">Definition&nbsp;1 in Sets (Math for Computer Science)</a>). A <strong>relation from <span class="math inline">\(A\)</span> to <span class="math inline">\(B\)</span></strong> <span class="citation" data-cites="wikipedia_binary_relation">(<a href="#ref-wikipedia_binary_relation" role="doc-biblioref">Wikipedia contributors 2026a</a>)</span> is a subset (<a href="https://morrison-lab.github.io/mcs/chapters/sets.html#def-subset" class="cross-site-xref">Definition&nbsp;15 in Sets (Math for Computer Science)</a>) <span class="math inline">\(R\)</span> of the Cartesian product <span class="math inline">\(A \times B\)</span> (<a href="https://morrison-lab.github.io/mcs/chapters/sets.html#def-cartesian-product" class="cross-site-xref">Definition&nbsp;33 in Sets (Math for Computer Science)</a>). When <span class="math inline">\((a, b) \in R\)</span>, we write <span class="math inline">\(a \mathrel{R} b\)</span> and say that <span class="math inline">\(a\)</span> is related to <span class="math inline">\(b\)</span>.</p>
 </div>
 </div>
 </div>
@@ -1020,8 +1055,8 @@ H = {\mathopen{}\left\{(\text{cat}, \text{c}), (\text{cat}, \text{t}), (\text{do
 </div>
 <div class="callout-body-container">
 <div id="rem-relation-on-set" class="proof remark">
-<p><span class="proof-title"><em>Remark 1</em> (A relation on a set is a set of pairs). </span>A relation <span class="math inline">\(\sim\)</span> on a set <span class="math inline">\(S\)</span> (<a href="https://morrison-lab.github.io/mcs/chapters/functions.html#def-relation">Definition: Relation</a>) decides, for each ordered pair <span class="math inline">\((a, b)\)</span> of elements of <span class="math inline">\(S\)</span>, whether <span class="math inline">\(a \sim b\)</span>. The pairs for which it holds form the set <span class="math inline">\({\mathopen{}\left\{(a, b) \in S \times S : a \sim b\right\}\mathclose{}}\)</span>, which is a relation from <span class="math inline">\(S\)</span> to <span class="math inline">\(S\)</span> (<a href="#def-binary-relation" class="quarto-xref">Definition&nbsp;1</a>). In the other direction, a subset <span class="math inline">\(R \subseteq S \times S\)</span> decides, for each pair, whether <span class="math inline">\(a \mathrel{R} b\)</span>. So a relation on <span class="math inline">\(S\)</span> is the same as a relation from <span class="math inline">\(S\)</span> to <span class="math inline">\(S\)</span>, and from here on we treat it as a subset of <span class="math inline">\(S \times S\)</span>, named with a letter such as <span class="math inline">\(R\)</span> or with a symbol such as <span class="math inline">\(\sim\)</span>.</p>
-<p>For example, the relation <span class="math inline">\(&lt;\)</span> on <span class="math inline">\(\mathbb{R}\)</span> of <a href="https://morrison-lab.github.io/mcs/chapters/functions.html#exm-relation">Example: Relations on the real numbers</a> is the set of points <span class="math inline">\((x, y)\)</span> of the plane with <span class="math inline">\(x &lt; y\)</span>, which are the points above the line <span class="math inline">\(y = x\)</span>.</p>
+<p><span class="proof-title"><em>Remark 1</em> (A relation on a set is a set of pairs). </span>A relation <span class="math inline">\(\sim\)</span> on a set <span class="math inline">\(S\)</span> (<a href="https://morrison-lab.github.io/mcs/chapters/functions.html#def-relation" class="cross-site-xref">Definition&nbsp;7 in Functions (Math for Computer Science)</a>) decides, for each ordered pair <span class="math inline">\((a, b)\)</span> of elements of <span class="math inline">\(S\)</span>, whether <span class="math inline">\(a \sim b\)</span>. The pairs for which it holds form the set <span class="math inline">\({\mathopen{}\left\{(a, b) \in S \times S : a \sim b\right\}\mathclose{}}\)</span>, which is a relation from <span class="math inline">\(S\)</span> to <span class="math inline">\(S\)</span> (<a href="#def-binary-relation" class="quarto-xref">Definition&nbsp;1</a>). In the other direction, a subset <span class="math inline">\(R \subseteq S \times S\)</span> decides, for each pair, whether <span class="math inline">\(a \mathrel{R} b\)</span>. So a relation on <span class="math inline">\(S\)</span> is the same as a relation from <span class="math inline">\(S\)</span> to <span class="math inline">\(S\)</span>, and from here on we treat it as a subset of <span class="math inline">\(S \times S\)</span>, named with a letter such as <span class="math inline">\(R\)</span> or with a symbol such as <span class="math inline">\(\sim\)</span>.</p>
+<p>For example, the relation <span class="math inline">\(&lt;\)</span> on <span class="math inline">\(\mathbb{R}\)</span> of <a href="https://morrison-lab.github.io/mcs/chapters/functions.html#exm-relation" class="cross-site-xref">Example&nbsp;7 in Functions (Math for Computer Science)</a> is the set of points <span class="math inline">\((x, y)\)</span> of the plane with <span class="math inline">\(x &lt; y\)</span>, which are the points above the line <span class="math inline">\(y = x\)</span>.</p>
 </div>
 </div>
 </div>
@@ -1170,7 +1205,7 @@ Figure&nbsp;2: The directed graph of the relation “beats” on <span class="ma
 </div>
 <div class="callout-body-container">
 <div id="def-relation-matrix" class="theorem definition">
-<p><span class="theorem-title"><strong>Definition 4 (Matrix of a relation)</strong></span> Let <span class="math inline">\(R\)</span> be a relation from a finite set <span class="math inline">\(A\)</span> to a finite set <span class="math inline">\(B\)</span> (<a href="https://morrison-lab.github.io/mcs/chapters/sets.html#def-finite-set">Definition: Finite set</a>), and list their elements in a chosen order as <span class="math inline">\(A = {\mathopen{}\left\{a_1, \ldots, a_m\right\}\mathclose{}}\)</span> and <span class="math inline">\(B = {\mathopen{}\left\{b_1, \ldots, b_n\right\}\mathclose{}}\)</span>. The <strong>matrix</strong> of <span class="math inline">\(R\)</span> <span class="citation" data-cites="wikipedia_logical_matrix">(<a href="#ref-wikipedia_logical_matrix" role="doc-biblioref">Wikipedia contributors 2026c</a>)</span> is the <span class="math inline">\(m \times n\)</span> matrix (<a href="https://morrison-lab.github.io/mds/linear-algebra-matrices.html#def-matrix">Definition: Matrix</a>) <span class="math inline">\(M_R\)</span> whose entry in row <span class="math inline">\(i\)</span> and column <span class="math inline">\(j\)</span> is</p>
+<p><span class="theorem-title"><strong>Definition 4 (Matrix of a relation)</strong></span> Let <span class="math inline">\(R\)</span> be a relation from a finite set <span class="math inline">\(A\)</span> to a finite set <span class="math inline">\(B\)</span> (<a href="https://morrison-lab.github.io/mcs/chapters/sets.html#def-finite-set" class="cross-site-xref">Definition&nbsp;10 in Sets (Math for Computer Science)</a>), and list their elements in a chosen order as <span class="math inline">\(A = {\mathopen{}\left\{a_1, \ldots, a_m\right\}\mathclose{}}\)</span> and <span class="math inline">\(B = {\mathopen{}\left\{b_1, \ldots, b_n\right\}\mathclose{}}\)</span>. The <strong>matrix</strong> of <span class="math inline">\(R\)</span> <span class="citation" data-cites="wikipedia_logical_matrix">(<a href="#ref-wikipedia_logical_matrix" role="doc-biblioref">Wikipedia contributors 2026c</a>)</span> is the <span class="math inline">\(m \times n\)</span> matrix (<a href="https://morrison-lab.github.io/mds/linear-algebra-matrices.html#def-matrix">Definition: Matrix</a>) <span class="math inline">\(M_R\)</span> whose entry in row <span class="math inline">\(i\)</span> and column <span class="math inline">\(j\)</span> is</p>
 <p><span class="math display">\[
 m_{ij} \stackrel{\text{def}}{=}
 \begin{cases}
@@ -2589,4 +2624,5 @@ document.querySelectorAll("div.panel-tabset").forEach(function (tabset) {
 
 
 
+<script src="../site_libs/quarto-contrib/quarto-diagram/mermaid-init.js"></script>
 </body></html>

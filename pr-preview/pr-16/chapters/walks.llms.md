@@ -6,7 +6,7 @@ Walks, trails, paths, circuits and cycles, counting walks, and connected graphs
 
 Published
 
-Last modified: 2026-12-10 02:13:38 (PST)
+Last modified: 2026-12-10 21:15:22 (PST)
 
 > **NOTE:**
 >
@@ -96,9 +96,9 @@ Last modified: 2026-12-10 02:13:38 (PST)
 
 > **NOTE:**
 >
-> *Proof*. The lengths of the walks from $u$ to $v$, each plus 1, form a nonempty set of positive integers, so that set has a smallest element ([Remark: Smallest elements](https://morrison-lab.github.io/mcs/chapters/contrapositive-contradiction.html#rem-well-ordering)), and subtracting 1 from it gives the smallest length of a walk from $u$ to $v$. Let $v_0, e_1, v_1, \ldots, e_n, v_n$ be a walk from $u$ to $v$ of that smallest length $n$.
+> *Proof*. The lengths of the walks from $u$ to $v$, each plus 1, form a nonempty set of positive integers, so that set has a smallest element ([Remark 4 in Contrapositive and Contradiction (Math for Computer Science)](https://morrison-lab.github.io/mcs/chapters/contrapositive-contradiction.html#rem-well-ordering)), and subtracting 1 from it gives the smallest length of a walk from $u$ to $v$. Let $v_0, e_1, v_1, \ldots, e_n, v_n$ be a walk from $u$ to $v$ of that smallest length $n$.
 >
-> Suppose, for contradiction ([Definition: Proof by contradiction](https://morrison-lab.github.io/mcs/chapters/contrapositive-contradiction.html#def-proof-by-contradiction)), that it is not a path. Then $v_i = v_j$ for some $i < j$. Leaving out the part between them gives the sequence
+> Suppose, for contradiction ([Definition 3 in Contrapositive and Contradiction (Math for Computer Science)](https://morrison-lab.github.io/mcs/chapters/contrapositive-contradiction.html#def-proof-by-contradiction)), that it is not a path. Then $v_i = v_j$ for some $i < j$. Leaving out the part between them gives the sequence
 >
 > $$v_0, e_1, \ldots, e_i, v_i, e_{j + 1}, v_{j + 1}, \ldots, e_n, v_n,$$
 >
@@ -110,7 +110,7 @@ Last modified: 2026-12-10 02:13:38 (PST)
 
 > **NOTE:**
 >
-> *Proof*. Write $(M)_{ij}$ for the entry in row $i$ and column $j$ of a matrix $M$, and $a_{ij} = (A_G)_{ij}$. We use induction ([Definition: Proof by induction](https://morrison-lab.github.io/mcs/chapters/induction.html#def-proof-by-induction)) on $r$.
+> *Proof*. Write $(M)_{ij}$ for the entry in row $i$ and column $j$ of a matrix $M$, and $a_{ij} = (A_G)_{ij}$. We use induction ([Definition 1 in Mathematical Induction (Math for Computer Science)](https://morrison-lab.github.io/mcs/chapters/induction.html#def-proof-by-induction)) on $r$.
 >
 > **Base case.** A walk of length 1 from $v_i$ to $v_j$ is a sequence $v_i, g, v_j$, where $g$ is an edge with endpoints $v_i$ and $v_j$ (from $v_i$ to $v_j$, in a directed graph). There is one such walk for each such edge, so there are $a_{ij}$ of them, by [Definition: Adjacency matrix](../chapters/special-graphs.llms.md#def-adjacency-matrix). A loop $g$ at $v_i$ gives one walk $v_i, g, v_i$, and adds 1 to $a_{ii}$.
 >
@@ -155,7 +155,7 @@ Last modified: 2026-12-10 02:13:38 (PST)
 
 > **NOTE:**
 >
-> *Solution 2*. No. Every edge of $H$ that has an endpoint in ${\mathopen{}\left\{a, b, c\right\}\mathclose{}}$ has both endpoints in ${\mathopen{}\left\{a, b, c\right\}\mathclose{}}$. So a walk that starts at $a$ stays in ${\mathopen{}\left\{a, b, c\right\}\mathclose{}}$: by induction on $i$ ([Definition: Proof by induction](https://morrison-lab.github.io/mcs/chapters/induction.html#def-proof-by-induction)), each vertex $v_i$ of the walk is in ${\mathopen{}\left\{a, b, c\right\}\mathclose{}}$. Since $f$ is not in that set, no walk from $a$ ends at $f$.
+> *Solution 2*. No. Every edge of $H$ that has an endpoint in ${\mathopen{}\left\{a, b, c\right\}\mathclose{}}$ has both endpoints in ${\mathopen{}\left\{a, b, c\right\}\mathclose{}}$. So a walk that starts at $a$ stays in ${\mathopen{}\left\{a, b, c\right\}\mathclose{}}$: by induction on $i$ ([Definition 1 in Mathematical Induction (Math for Computer Science)](https://morrison-lab.github.io/mcs/chapters/induction.html#def-proof-by-induction)), each vertex $v_i$ of the walk is in ${\mathopen{}\left\{a, b, c\right\}\mathclose{}}$. Since $f$ is not in that set, no walk from $a$ ends at $f$.
 
 > **NOTE:**
 >

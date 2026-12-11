@@ -6,7 +6,7 @@ State-transition tables, and running automata in Racket
 
 Published
 
-Last modified: 2026-12-10 02:13:38 (PST)
+Last modified: 2026-12-10 21:15:22 (PST)
 
 > **NOTE:**
 >
@@ -211,6 +211,7 @@ Last modified: 2026-12-10 02:13:38 (PST)
 > - Alan Doerr and Kenneth Levasseur’s [*Applied Discrete Structures*](https://discretemath.org/) treats automata as algebraic structures in Chapter 14.
 > - Michael Sipser’s [*Introduction to the Theory of Computation*](https://math.mit.edu/~sipser/book.html) (3rd ed., Cengage, 2012), a standard upper-division textbook, covers finite automata, nondeterminism, regular expressions and nonregular languages in Chapter 1, then goes on to context-free languages, Turing machines, computability and complexity.
 > - Anil Maheshwari and Michiel Smid’s [*Introduction to Theory of Computation*](https://cglab.ca/~michiel/TheoryOfComputation/), a free textbook for their course at Carleton University, covers deterministic and nondeterministic finite automata, regular expressions and the pumping lemma in Chapter 2, with exercises at the end of the chapter, then goes on to context-free languages, Turing machines, decidability and complexity.
+> - Marco Morazán’s [*Programming-Based Formal Languages and Automata Theory: Design, Implement, Validate, and Prove*](https://doi.org/10.1007/978-3-031-43973-5) (Springer, 2024) teaches the theory by programming: readers build and test automata in FSM, a language embedded in [Racket](https://racket-lang.org/). It is a commercial book, not free. The Racket website lists it among its [books](https://racket-lang.org/books.html).
 
 # Definitions on this page
 

@@ -6,7 +6,7 @@ Reflexive, symmetric, antisymmetric and transitive relations, and checking them 
 
 Published
 
-Last modified: 2026-12-10 02:13:38 (PST)
+Last modified: 2026-12-10 21:15:22 (PST)
 
 > **NOTE:**
 >
@@ -68,16 +68,16 @@ Last modified: 2026-12-10 02:13:38 (PST)
 
 > **NOTE:**
 >
-> **Example 6 (Antisymmetric or not)** By its contrapositive ([Definition: Contrapositive](https://morrison-lab.github.io/mcs/chapters/contrapositive-contradiction.html#def-contrapositive)), a relation $R$ is antisymmetric ([Definition 3](#def-antisymmetric)) exactly when, for any two different elements $a \ne b$, at most one of $a \mathrel{R} b$ and $b \mathrel{R} a$ holds.
+> **Example 6 (Antisymmetric or not)** By its contrapositive ([Definition 1 in Contrapositive and Contradiction (Math for Computer Science)](https://morrison-lab.github.io/mcs/chapters/contrapositive-contradiction.html#def-contrapositive)), a relation $R$ is antisymmetric ([Definition 3](#def-antisymmetric)) exactly when, for any two different elements $a \ne b$, at most one of $a \mathrel{R} b$ and $b \mathrel{R} a$ holds.
 >
 > - The relation $B$ of [Example: The relation “beats”](../chapters/relations.llms.md#exm-beats) is antisymmetric: no two different elements of $G$ beat each other.
 > - The relation $P$ of [Example: Parents in a family](../chapters/relations.llms.md#exm-parent) is antisymmetric: no two people of $F$ are each other’s parent.
 > - The relation $T$ of [Example 1](#exm-shares-letter) is not antisymmetric: $\text{cat} \mathrel{T} \text{cow}$ and $\text{cow} \mathrel{T} \text{cat}$, but cat and cow are different words.
-> - For a set $U$, the relation $\subseteq$ ([Definition: Subset](https://morrison-lab.github.io/mcs/chapters/sets.html#def-subset)) on the power set $\mathcal{P}(U)$ ([Definition: Power set](https://morrison-lab.github.io/mcs/chapters/sets.html#def-power-set)) is antisymmetric: if $X \subseteq Y$ and $Y \subseteq X$, then $X = Y$, by [Theorem: Equal sets are subsets of each other](https://morrison-lab.github.io/mcs/chapters/set-proofs.html#thm-double-inclusion).
+> - For a set $U$, the relation $\subseteq$ ([Definition 15 in Sets (Math for Computer Science)](https://morrison-lab.github.io/mcs/chapters/sets.html#def-subset)) on the power set $\mathcal{P}(U)$ ([Definition 26 in Sets (Math for Computer Science)](https://morrison-lab.github.io/mcs/chapters/sets.html#def-power-set)) is antisymmetric: if $X \subseteq Y$ and $Y \subseteq X$, then $X = Y$, by [Theorem 2 in Proofs with Sets (Math for Computer Science)](https://morrison-lab.github.io/mcs/chapters/set-proofs.html#thm-double-inclusion).
 
 > **NOTE:**
 >
-> **Definition 4 (Transitive relation)** Let $\sim$ be a [relation](https://morrison-lab.github.io/mcs/chapters/functions.html#def-relation) on a set $S$. The relation $\sim$ is **transitive** ([Wikipedia contributors 2026d](#ref-wikipedia_transitive_relation)) if, for all $a, b, c \in S$, $a \sim b$ and $b \sim c$ together imply $a \sim c$.
+> **Definition 4 (Transitive relation)** Let $\sim$ be a [relation](https://morrison-lab.github.io/mcs/chapters/functions.html#def-relation) on a [set](https://morrison-lab.github.io/mcs/chapters/sets.html#def-set) $S$. The relation $\sim$ is **transitive** ([Wikipedia contributors 2026d](#ref-wikipedia_transitive_relation)) if, for all $a, b, c \in S$, $a \sim b$ and $b \sim c$ together imply $a \sim c$.
 
 > **NOTE:**
 >
@@ -93,7 +93,7 @@ Last modified: 2026-12-10 02:13:38 (PST)
 > - The relation $B$ of [Example: The relation “beats”](../chapters/relations.llms.md#exm-beats) is not transitive ([Definition 4](#def-transitive)), as [Solution 1](#sol-beats-transitive) found.
 > - The relation $T$ of [Example 1](#exm-shares-letter) is not transitive: $\text{cat} \mathrel{T} \text{cow}$ and $\text{cow} \mathrel{T} \text{dog}$, but $(\text{cat}, \text{dog}) \notin T$.
 > - The relation $P$ of [Example: Parents in a family](../chapters/relations.llms.md#exm-parent) is not transitive: Ada is a parent of Ben and Ben is a parent of Dev, but Ada is not a parent of Dev.
-> - For a set $U$, the relation $\subseteq$ on $\mathcal{P}(U)$ is transitive, by [Theorem: Subsets of subsets](https://morrison-lab.github.io/mcs/chapters/set-proofs.html#thm-subset-transitive).
+> - For a set $U$, the relation $\subseteq$ on $\mathcal{P}(U)$ is transitive, by [Theorem 1 in Proofs with Sets (Math for Computer Science)](https://morrison-lab.github.io/mcs/chapters/set-proofs.html#thm-subset-transitive).
 
 > **NOTE:**
 >
@@ -151,7 +151,7 @@ Last modified: 2026-12-10 02:13:38 (PST)
 >   (if (member (list a b) R) #t #f))
 > ```
 >
-> `(for/and ([x L]) body)` evaluates `body` once for each element `x` of the list `L`, and returns `#f` as soon as `body` returns `#f`, and `#t` if it never does. `for*/and`, which [Remark: Checking an equivalence in Racket](https://morrison-lab.github.io/mcs/chapters/equivalence-negation.html#rem-racket-equivalence) uses to go through the rows of a truth table, does the same for every combination of values of its variables, here every two pairs of a relation:
+> `(for/and ([x L]) body)` evaluates `body` once for each element `x` of the list `L`, and returns `#f` as soon as `body` returns `#f`, and `#t` if it never does. `for*/and`, which [Remark 3 in Logical Equivalence and Negation (Math for Computer Science)](https://morrison-lab.github.io/mcs/chapters/equivalence-negation.html#rem-racket-equivalence) uses to go through the rows of a truth table, does the same for every combination of values of its variables, here every two pairs of a relation:
 >
 > ``` racket
 > (define (reflexive? S R)
@@ -171,7 +171,7 @@ Last modified: 2026-12-10 02:13:38 (PST)
 >
 > - `reflexive?` checks $a \mathrel{R} a$ for each element $a$ of the set `S` ([Definition 1](#def-reflexive)). It needs `S`, because the list `R` says nothing about an element that is in no pair.
 > - `symmetric?` checks, for each pair $(a, b)$ in `R`, that $(b, a)$ is in `R` too ([Definition 2](#def-symmetric-relation)).
-> - `transitive?` checks, for every two pairs $(a, b)$ and $(b', c)$ of `R`, the conditional “if $b = b'$, then $a \mathrel{R} c$” ([Definition 4](#def-transitive)), written as an `or` by [Corollary: A conditional without the arrow](https://morrison-lab.github.io/mcs/chapters/equivalence-negation.html#cor-conditional-as-or).
+> - `transitive?` checks, for every two pairs $(a, b)$ and $(b', c)$ of `R`, the conditional “if $b = b'$, then $a \mathrel{R} c$” ([Definition 4](#def-transitive)), written as an `or` by [Corollary 1 in Logical Equivalence and Negation (Math for Computer Science)](https://morrison-lab.github.io/mcs/chapters/equivalence-negation.html#cor-conditional-as-or).
 >
 > All three return `#f` for `beats`, as [Example 2](#exm-reflexive-or-not), [Example 4](#exm-symmetric-or-not) and [Example 8](#exm-transitive-or-not) found:
 >

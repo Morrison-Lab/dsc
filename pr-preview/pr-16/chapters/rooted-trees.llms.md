@@ -6,7 +6,7 @@ Roots, parents and children, leaves, subtrees, levels and height, counting edges
 
 Published
 
-Last modified: 2026-12-10 02:13:38 (PST)
+Last modified: 2026-12-10 21:15:22 (PST)
 
 > **NOTE:**
 >
@@ -77,7 +77,7 @@ Last modified: 2026-12-10 02:13:38 (PST)
 > *Proof*. Let $r$ be the root, and let $r = p_0, p_1, \ldots, p_m = u$ be the path from $r$ to $u$ ([Theorem: A tree has exactly one path between two vertices](../chapters/trees.llms.md#thm-tree-paths)). Also $w \ne u$, since a tree has no loops ([Remark: A tree is a simple graph](../chapters/trees.llms.md#rem-tree-simple)).
 >
 > - If $w$ is not on this path, then $p_0, \ldots, p_m, w$ is a path from $r$ to $w$, since its vertices are all different and ${\mathopen{}\left\{u, w\right\}\mathclose{}}$ is an edge. By [Theorem: A tree has exactly one path between two vertices](../chapters/trees.llms.md#thm-tree-paths) it is the path from $r$ to $w$, so $u$ is the parent of $w$.
-> - If $w$ is on this path, then $w = p_i$ for some $i < m$. If $i = m - 1$, then $w$ is the parent of $u$. Suppose, for contradiction ([Definition: Proof by contradiction](https://morrison-lab.github.io/mcs/chapters/contrapositive-contradiction.html#def-proof-by-contradiction)), that $i \le m - 2$. Then $p_i, p_{i + 1}, \ldots, p_m, p_i$, whose last step uses the edge ${\mathopen{}\left\{u, w\right\}\mathclose{}}$, is a closed walk of length $m - i + 1 \ge 3$ whose vertices before the last one are all different. As in the proof of [Theorem: A tree has exactly one path between two vertices](../chapters/trees.llms.md#thm-tree-paths), its edges are all different, so it is a cycle ([Definition: Cycle](../chapters/walks.llms.md#def-graph-cycle)), which a tree does not have.
+> - If $w$ is on this path, then $w = p_i$ for some $i < m$. If $i = m - 1$, then $w$ is the parent of $u$. Suppose, for contradiction ([Definition 3 in Contrapositive and Contradiction (Math for Computer Science)](https://morrison-lab.github.io/mcs/chapters/contrapositive-contradiction.html#def-proof-by-contradiction)), that $i \le m - 2$. Then $p_i, p_{i + 1}, \ldots, p_m, p_i$, whose last step uses the edge ${\mathopen{}\left\{u, w\right\}\mathclose{}}$, is a closed walk of length $m - i + 1 \ge 3$ whose vertices before the last one are all different. As in the proof of [Theorem: A tree has exactly one path between two vertices](../chapters/trees.llms.md#thm-tree-paths), its edges are all different, so it is a cycle ([Definition: Cycle](../chapters/walks.llms.md#def-graph-cycle)), which a tree does not have.
 
 > **NOTE:**
 >
@@ -192,13 +192,13 @@ Last modified: 2026-12-10 02:13:38 (PST)
 >
 > **Every edge is** $e(v)$ for some $v$. By [Lemma 1](#lem-parent-edge), one endpoint of each edge is the parent of the other endpoint $v$, and then the edge is $e(v)$.
 >
-> **Different vertices give different edges.** Suppose, for contradiction ([Definition: Proof by contradiction](https://morrison-lab.github.io/mcs/chapters/contrapositive-contradiction.html#def-proof-by-contradiction)), that $e(v) = e(w)$ for two vertices $v \ne w$. The endpoints of this edge are $v$ and its parent, and also $w$ and its parent, so $w$ is the parent of $v$ and $v$ is the parent of $w$. By [Lemma 2](#lem-level-parent),
+> **Different vertices give different edges.** Suppose, for contradiction ([Definition 3 in Contrapositive and Contradiction (Math for Computer Science)](https://morrison-lab.github.io/mcs/chapters/contrapositive-contradiction.html#def-proof-by-contradiction)), that $e(v) = e(w)$ for two vertices $v \ne w$. The endpoints of this edge are $v$ and its parent, and also $w$ and its parent, so $w$ is the parent of $v$ and $v$ is the parent of $w$. By [Lemma 2](#lem-level-parent),
 >
 > $$\operatorname{level}(v) = \operatorname{level}(w) + 1 = \operatorname{level}(v) + 2,$$
 >
 > which is false.
 >
-> So, listing the $n - 1$ vertices other than $r$ as $v_1, \ldots, v_{n - 1}$, the list $e(v_1), \ldots, e(v_{n - 1})$ has each edge of $T$ exactly once, and ${\mathopen{}\left|E\right|\mathclose{}} = n - 1$ ([Definition: Cardinality](https://morrison-lab.github.io/mcs/chapters/sets.html#def-cardinality)).
+> So, listing the $n - 1$ vertices other than $r$ as $v_1, \ldots, v_{n - 1}$, the list $e(v_1), \ldots, e(v_{n - 1})$ has each edge of $T$ exactly once, and ${\mathopen{}\left|E\right|\mathclose{}} = n - 1$ ([Definition 11 in Sets (Math for Computer Science)](https://morrison-lab.github.io/mcs/chapters/sets.html#def-cardinality)).
 
 > **NOTE:**
 >

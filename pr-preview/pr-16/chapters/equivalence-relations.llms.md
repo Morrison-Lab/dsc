@@ -6,7 +6,7 @@ Equivalence relations, equivalence classes, and the partitions they make
 
 Published
 
-Last modified: 2026-12-10 02:13:38 (PST)
+Last modified: 2026-12-10 21:15:22 (PST)
 
 > **NOTE:**
 >
@@ -24,11 +24,11 @@ Last modified: 2026-12-10 02:13:38 (PST)
 
 > **NOTE:**
 >
-> **Definition 1 (Equivalence relation)** Let $\sim$ be a [relation](https://morrison-lab.github.io/mcs/chapters/functions.html#def-relation) on a [set](https://morrison-lab.github.io/mcs/chapters/sets.html#def-set) $S$. The relation $\sim$ is an **equivalence relation** ([Wikipedia contributors 2026b](#ref-wikipedia_equivalence_relation)) if it is [reflexive](../chapters/relation-properties.llms.md#def-reflexive), [symmetric](../chapters/relation-properties.llms.md#def-symmetric-relation), and [transitive](../chapters/relation-properties.llms.md#def-transitive).
+> **Definition 1 (Equivalence relation)** Let $\sim$ be a [relation](https://morrison-lab.github.io/mcs/chapters/functions.html#def-relation) on a [set](https://morrison-lab.github.io/mcs/chapters/sets.html#def-set) $S$. The relation $\sim$ is an **[equivalence relation](https://en.wiktionary.org/wiki/equivalence_relation)** ([Wikipedia contributors 2026b](#ref-wikipedia_equivalence_relation)) if it is [reflexive](../chapters/relation-properties.llms.md#def-reflexive), [symmetric](../chapters/relation-properties.llms.md#def-symmetric-relation), and [transitive](../chapters/relation-properties.llms.md#def-transitive).
 
 > **NOTE:**
 >
-> **Example 1 (Having the same length is an equivalence relation)** The relation $\sim$ of [Exercise 1](#exr-same-length) is an equivalence relation ([Definition 1](#def-equivalence-relation)). Write $\operatorname{len}(a)$ for the length of the word $a$, its number of letters, as for the length of a list ([Definition: Length of a list](https://morrison-lab.github.io/mcs/chapters/recursion.html#def-list-length)), so that $a \sim b$ means $\operatorname{len}(a) = \operatorname{len}(b)$.
+> **Example 1 (Having the same length is an equivalence relation)** The relation $\sim$ of [Exercise 1](#exr-same-length) is an equivalence relation ([Definition 1](#def-equivalence-relation)). Write $\operatorname{len}(a)$ for the length of the word $a$, its number of letters, as for the length of a list ([Definition 7 in Recursion (Math for Computer Science)](https://morrison-lab.github.io/mcs/chapters/recursion.html#def-list-length)), so that $a \sim b$ means $\operatorname{len}(a) = \operatorname{len}(b)$.
 >
 > **Reflexive.** For each word $a$, $\operatorname{len}(a) = \operatorname{len}(a)$, so $a \sim a$ ([Definition: Reflexive relation](../chapters/relation-properties.llms.md#def-reflexive)).
 >
@@ -40,7 +40,7 @@ Last modified: 2026-12-10 02:13:38 (PST)
 
 > **NOTE:**
 >
-> **Theorem 1 (Having the same value is an equivalence relation)** Let $f : A \to B$ be a function ([Definition: Function, map, mapping, transformation](https://morrison-lab.github.io/mcs/chapters/functions.html#def-function)), and on $A$ let $a \sim a'$ when $f(a) = f(a')$. Then $\sim$ is an equivalence relation ([Definition 1](#def-equivalence-relation)).
+> **Theorem 1 (Having the same value is an equivalence relation)** Let $f : A \to B$ be a function ([Definition 1 in Functions (Math for Computer Science)](https://morrison-lab.github.io/mcs/chapters/functions.html#def-function)), and on $A$ let $a \sim a'$ when $f(a) = f(a')$. Then $\sim$ is an equivalence relation ([Definition 1](#def-equivalence-relation)).
 
 > **NOTE:**
 >
@@ -54,7 +54,7 @@ Last modified: 2026-12-10 02:13:38 (PST)
 
 > **NOTE:**
 >
-> **Example 2 (Real numbers that differ by an integer)** On the real numbers $\mathbb{R}$, let $x \sim y$ when $x - y$ is an integer ([Definition: Integers](https://morrison-lab.github.io/mcs/chapters/direct-proof.html#def-integers)). For example, $3.25 \sim 0.25$, since $3.25 - 0.25 = 3$, but $0.75 \not\sim 0.25$, since $0.75 - 0.25 = 0.5$. The relation $\sim$ is an equivalence relation ([Definition 1](#def-equivalence-relation)).
+> **Example 2 (Real numbers that differ by an integer)** On the real numbers $\mathbb{R}$, let $x \sim y$ when $x - y$ is an integer ([Definition 6 in Inference and Direct Proof (Math for Computer Science)](https://morrison-lab.github.io/mcs/chapters/direct-proof.html#def-integers)). For example, $3.25 \sim 0.25$, since $3.25 - 0.25 = 3$, but $0.75 \not\sim 0.25$, since $0.75 - 0.25 = 0.5$. The relation $\sim$ is an equivalence relation ([Definition 1](#def-equivalence-relation)).
 >
 > **Reflexive.** For every real number $x$, $x - x = 0$, which is an integer, so $x \sim x$.
 >
@@ -113,7 +113,7 @@ Last modified: 2026-12-10 02:13:38 (PST)
 
 > **NOTE:**
 >
-> **Definition 2 (Equivalence class)** Let $\sim$ be an [equivalence relation](#def-equivalence-relation) on a [set](https://morrison-lab.github.io/mcs/chapters/sets.html#def-set) $S$, and let $a \in S$. The **equivalence class** ([Wikipedia contributors 2026a](#ref-wikipedia_equivalence_class)) of $a$ is the set of elements of $S$ related to $a$:
+> **Definition 2 (Equivalence class)** Let $\sim$ be an [equivalence relation](#def-equivalence-relation) on a [set](https://morrison-lab.github.io/mcs/chapters/sets.html#def-set) $S$, and let $a \in S$. The **[equivalence class](https://en.wiktionary.org/wiki/equivalence_class)** ([Wikipedia contributors 2026a](#ref-wikipedia_equivalence_class)) of $a$ is the set of elements of $S$ related to $a$:
 >
 > $$[a] \stackrel{\text{def}}{=}{\mathopen{}\left\{b \in S : b \sim a\right\}\mathclose{}}.$$
 
@@ -145,7 +145,7 @@ Last modified: 2026-12-10 02:13:38 (PST)
 >
 > *Proof*. ($\Leftarrow$) Suppose $[a] = [b]$. Since $\sim$ is reflexive, $a \sim a$, so $a \in [a]$. So $a \in [b]$, which means $a \sim b$.
 >
-> ($\Rightarrow$) Suppose $a \sim b$. We show $[a] = [b]$ by double inclusion ([Theorem: Equal sets are subsets of each other](https://morrison-lab.github.io/mcs/chapters/set-proofs.html#thm-double-inclusion)).
+> ($\Rightarrow$) Suppose $a \sim b$. We show $[a] = [b]$ by double inclusion ([Theorem 2 in Proofs with Sets (Math for Computer Science)](https://morrison-lab.github.io/mcs/chapters/set-proofs.html#thm-double-inclusion)).
 >
 > - Let $x \in [a]$, so $x \sim a$. Since $a \sim b$ and $\sim$ is transitive, $x \sim b$, so $x \in [b]$. So $[a] \subseteq [b]$.
 > - Let $x \in [b]$, so $x \sim b$. Since $\sim$ is symmetric, $a \sim b$ gives $b \sim a$, and then transitivity gives $x \sim a$, so $x \in [a]$. So $[b] \subseteq [a]$.
@@ -166,10 +166,10 @@ Last modified: 2026-12-10 02:13:38 (PST)
 
 > **NOTE:**
 >
-> **Definition 3 (Partition of a set)** Let $S$ be a set. A **partition** of $S$ ([Wikipedia contributors 2026c](#ref-wikipedia_partition_of_a_set)) is a collection $\mathcal{C}$ ([Definition: Collection of sets, family of sets](https://morrison-lab.github.io/mcs/chapters/sets.html#def-collection)) of subsets of $S$ such that
+> **Definition 3 (Partition of a set)** Let $S$ be a set. A **partition** of $S$ ([Wikipedia contributors 2026c](#ref-wikipedia_partition_of_a_set)) is a collection $\mathcal{C}$ ([Definition 27 in Sets (Math for Computer Science)](https://morrison-lab.github.io/mcs/chapters/sets.html#def-collection)) of subsets of $S$ such that
 >
 > - every set in $\mathcal{C}$ is nonempty;
-> - any two different sets in $\mathcal{C}$ are disjoint: their intersection ([Definition: Intersection](https://morrison-lab.github.io/mcs/chapters/sets.html#def-intersection)) is empty;
+> - any two different sets in $\mathcal{C}$ are disjoint: their intersection ([Definition 37 in Sets (Math for Computer Science)](https://morrison-lab.github.io/mcs/chapters/sets.html#def-intersection)) is empty;
 > - every element of $S$ is in some set in $\mathcal{C}$.
 >
 > So each element of $S$ is in exactly one set in $\mathcal{C}$.
@@ -181,7 +181,7 @@ Last modified: 2026-12-10 02:13:38 (PST)
 > - The four groups of [Solution 2](#sol-first-letter) are a partition ([Definition 3](#def-set-partition)) of $K$.
 > - The collection ${\mathopen{}\left\{{\mathopen{}\left\{\text{if}, \text{let}\right\}\mathclose{}}, {\mathopen{}\left\{\text{let}, \text{list}, \text{cond}, \text{cons}, \text{define}\right\}\mathclose{}}\right\}\mathclose{}}$ is not a partition of $K$, since let is in both of its sets.
 > - The collection ${\mathopen{}\left\{{\mathopen{}\left\{\text{if}\right\}\mathclose{}}, {\mathopen{}\left\{\text{let}, \text{list}\right\}\mathclose{}}, {\mathopen{}\left\{\text{cond}, \text{cons}\right\}\mathclose{}}\right\}\mathclose{}}$ is not a partition of $K$, since define is in none of its sets.
-> - The set of even integers and the set of odd integers ([Definition: Even integer](https://morrison-lab.github.io/mcs/chapters/direct-proof.html#def-even-odd)) form a partition of $\mathbb{Z}$, since every integer is even or odd, and none is both.
+> - The set of even integers and the set of odd integers ([Definition 10 in Inference and Direct Proof (Math for Computer Science)](https://morrison-lab.github.io/mcs/chapters/direct-proof.html#def-even-odd)) form a partition of $\mathbb{Z}$, since every integer is even or odd, and none is both.
 
 > **NOTE:**
 >

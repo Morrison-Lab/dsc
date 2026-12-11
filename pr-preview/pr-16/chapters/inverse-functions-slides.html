@@ -270,7 +270,7 @@
 <div class="quarto-title-authors">
 </div>
 
-  <p class="date">Last modified: 2026-12-10 02:13:38 (PST)</p>
+  <p class="date">Last modified: 2026-12-10 21:15:22 (PST)</p>
 </section>
 <section class="slide level2">
 
@@ -308,7 +308,7 @@
 <section class="slide level2">
 
 <div id="def-identity-function" class="theorem definition">
-<p><span class="theorem-title"><strong>Definition 1 (Identity function)</strong></span> The <strong><a href="https://en.wiktionary.org/wiki/identity_function">identity function</a></strong> on a set <span class="math inline">\(A\)</span> <span class="citation" data-cites="wikipedia_identity_function">(<a href="#/references" role="doc-biblioref" onclick="">Wikipedia contributors 2026</a>)</span> is the function <span class="math inline">\(\operatorname{id}_A : A \to A\)</span> (<a href="https://morrison-lab.github.io/mcs/chapters/functions.html#def-function">Definition: Function, map, mapping, transformation</a>) with <span class="math inline">\(\operatorname{id}_A(a) = a\)</span> for every <span class="math inline">\(a \in A\)</span>.</p>
+<p><span class="theorem-title"><strong>Definition 1 (Identity function)</strong></span> The <strong><a href="https://en.wiktionary.org/wiki/identity_function">identity function</a></strong> on a set <span class="math inline">\(A\)</span> <span class="citation" data-cites="wikipedia_identity_function">(<a href="#/references" role="doc-biblioref" onclick="">Wikipedia contributors 2026</a>)</span> is the function <span class="math inline">\(\operatorname{id}_A : A \to A\)</span> (<a href="https://morrison-lab.github.io/mcs/chapters/functions.html#def-function" class="cross-site-xref">Definition&nbsp;1 in Functions (Math for Computer Science)</a>) with <span class="math inline">\(\operatorname{id}_A(a) = a\)</span> for every <span class="math inline">\(a \in A\)</span>.</p>
 </div>
 </section>
 <section class="slide level2">
@@ -317,7 +317,7 @@
 <p><span class="theorem-title"><strong>Example 1 (Identity functions)</strong></span> &nbsp;</p>
 <ul>
 <li>Flipping twice is the identity function (<a href="#/def-identity-function" class="quarto-xref">Definition&nbsp;1</a>) on <span class="math inline">\({\mathopen{}\left\{0, 1\right\}\mathclose{}}^*\)</span>: <span class="math inline">\(\operatorname{flip}(\operatorname{flip}(s)) = s\)</span> for every <span class="math inline">\(s \in {\mathopen{}\left\{0, 1\right\}\mathclose{}}^*\)</span>, as <a href="#/sol-flip-twice" class="quarto-xref">Solution&nbsp;1</a> found for <span class="math inline">\(s = 0110\)</span>.</li>
-<li>The graph (<a href="https://morrison-lab.github.io/mcs/chapters/functions.html#def-graph">Definition: Graph of a function</a>) of <span class="math inline">\(\operatorname{id}_G\)</span> is the relation <span class="math inline">\(B^3\)</span> of <a href="../chapters/relation-composition.html#exm-relation-power">Example: Powers of “beats”</a>, which relates each element of <span class="math inline">\(G\)</span> to itself.</li>
+<li>The graph (<a href="https://morrison-lab.github.io/mcs/chapters/functions.html#def-graph" class="cross-site-xref">Definition&nbsp;10 in Functions (Math for Computer Science)</a>) of <span class="math inline">\(\operatorname{id}_G\)</span> is the relation <span class="math inline">\(B^3\)</span> of <a href="../chapters/relation-composition.html#exm-relation-power">Example: Powers of “beats”</a>, which relates each element of <span class="math inline">\(G\)</span> to itself.</li>
 </ul>
 </div>
 </section>
@@ -326,7 +326,7 @@
 <div id="exm-inverse-strings" class="theorem example">
 <p><span class="theorem-title"><strong>Example 2 (Inverse functions of strings and games)</strong></span> &nbsp;</p>
 <ul>
-<li><span class="math inline">\(\operatorname{flip}\)</span> is its own inverse function (<a href="https://morrison-lab.github.io/mcs/chapters/functions.html#def-inverse-function">Definition: Inverse function</a>), <span class="math inline">\(\operatorname{flip}^{-1} = \operatorname{flip}\)</span>, since <span class="math inline">\(\operatorname{flip}(\operatorname{flip}(s)) = s\)</span> for every <span class="math inline">\(s \in {\mathopen{}\left\{0, 1\right\}\mathclose{}}^*\)</span> (<a href="#/exm-identity-function" class="quarto-xref">Example&nbsp;1</a>).</li>
+<li><span class="math inline">\(\operatorname{flip}\)</span> is its own inverse function (<a href="https://morrison-lab.github.io/mcs/chapters/functions.html#def-inverse-function" class="cross-site-xref">Definition&nbsp;14 in Functions (Math for Computer Science)</a>), <span class="math inline">\(\operatorname{flip}^{-1} = \operatorname{flip}\)</span>, since <span class="math inline">\(\operatorname{flip}(\operatorname{flip}(s)) = s\)</span> for every <span class="math inline">\(s \in {\mathopen{}\left\{0, 1\right\}\mathclose{}}^*\)</span> (<a href="#/exm-identity-function" class="quarto-xref">Example&nbsp;1</a>).</li>
 <li>The function <span class="math inline">\(b : G \to G\)</span> of <a href="../chapters/functions-as-relations.html#exm-function-or-not">Example: Relations that are functions and relations that are not</a> has the inverse function “the element that beats <span class="math inline">\(a\)</span>”, with <span class="math inline">\(b^{-1}(\text{scissors}) = \text{rock}\)</span>, <span class="math inline">\(b^{-1}(\text{paper}) = \text{scissors}\)</span> and <span class="math inline">\(b^{-1}(\text{rock}) = \text{paper}\)</span>. Its graph is the inverse relation <span class="math inline">\(B^{-1}\)</span> of <a href="../chapters/relation-composition.html#exm-inverse-relation">Example: Reversing pairs</a>.</li>
 <li>The function <span class="math inline">\(\operatorname{len}_K\)</span> of <a href="../chapters/functions-as-relations.html#exm-graph-length">Example: The graph of a length function</a> has no inverse function, since an inverse <span class="math inline">\(g\)</span> would need <span class="math inline">\(g(4)\)</span> to be cond, list and cons at once.</li>
 </ul>
@@ -335,13 +335,13 @@
 <section class="slide level2">
 
 <div id="thm-inverse-bijective" class="theorem">
-<p><span class="theorem-title"><strong>Theorem 1 (A function has an inverse exactly when it is a bijection)</strong></span> A function <span class="math inline">\(f : A \to B\)</span> (<a href="https://morrison-lab.github.io/mcs/chapters/functions.html#def-function">Definition: Function, map, mapping, transformation</a>) has an inverse function (<a href="https://morrison-lab.github.io/mcs/chapters/functions.html#def-inverse-function">Definition: Inverse function</a>) if and only if <span class="math inline">\(f\)</span> is bijective (<a href="../chapters/functions-as-relations.html#def-bijective">Definition: Bijective function (bijection)</a>). The graph (<a href="https://morrison-lab.github.io/mcs/chapters/functions.html#def-graph">Definition: Graph of a function</a>) of the inverse function is then the inverse relation (<a href="../chapters/relation-composition.html#def-inverse-relation">Definition: Inverse relation (converse relation)</a>) of the graph of <span class="math inline">\(f\)</span>.</p>
+<p><span class="theorem-title"><strong>Theorem 1 (A function has an inverse exactly when it is a bijection)</strong></span> A function <span class="math inline">\(f : A \to B\)</span> (<a href="https://morrison-lab.github.io/mcs/chapters/functions.html#def-function" class="cross-site-xref">Definition&nbsp;1 in Functions (Math for Computer Science)</a>) has an inverse function (<a href="https://morrison-lab.github.io/mcs/chapters/functions.html#def-inverse-function" class="cross-site-xref">Definition&nbsp;14 in Functions (Math for Computer Science)</a>) if and only if <span class="math inline">\(f\)</span> is bijective (<a href="../chapters/functions-as-relations.html#def-bijective">Definition: Bijective function (bijection)</a>). The graph (<a href="https://morrison-lab.github.io/mcs/chapters/functions.html#def-graph" class="cross-site-xref">Definition&nbsp;10 in Functions (Math for Computer Science)</a>) of the inverse function is then the inverse relation (<a href="../chapters/relation-composition.html#def-inverse-relation">Definition: Inverse relation (converse relation)</a>) of the graph of <span class="math inline">\(f\)</span>.</p>
 </div>
 </section>
 <section class="slide level2">
 
 <div id="thm-composition-graph" class="theorem">
-<p><span class="theorem-title"><strong>Theorem 2 (The graph of a composition is a composition of graphs)</strong></span> Let <span class="math inline">\(g : A \to B\)</span> and <span class="math inline">\(f : B \to C\)</span> be functions (<a href="https://morrison-lab.github.io/mcs/chapters/functions.html#def-function">Definition: Function, map, mapping, transformation</a>), and write <span class="math inline">\(\Gamma_f\)</span> for the graph (<a href="https://morrison-lab.github.io/mcs/chapters/functions.html#def-graph">Definition: Graph of a function</a>) of <span class="math inline">\(f\)</span>. Then the graph of the composition <span class="math inline">\(f \circ g\)</span> (<a href="https://morrison-lab.github.io/mcs/chapters/functions.html#def-composition">Definition: Composition</a>) is the composition of relations (<a href="../chapters/relation-composition.html#def-relation-composition">Definition: Composition of relations</a>)</p>
+<p><span class="theorem-title"><strong>Theorem 2 (The graph of a composition is a composition of graphs)</strong></span> Let <span class="math inline">\(g : A \to B\)</span> and <span class="math inline">\(f : B \to C\)</span> be functions (<a href="https://morrison-lab.github.io/mcs/chapters/functions.html#def-function" class="cross-site-xref">Definition&nbsp;1 in Functions (Math for Computer Science)</a>), and write <span class="math inline">\(\Gamma_f\)</span> for the graph (<a href="https://morrison-lab.github.io/mcs/chapters/functions.html#def-graph" class="cross-site-xref">Definition&nbsp;10 in Functions (Math for Computer Science)</a>) of <span class="math inline">\(f\)</span>. Then the graph of the composition <span class="math inline">\(f \circ g\)</span> (<a href="https://morrison-lab.github.io/mcs/chapters/functions.html#def-composition" class="cross-site-xref">Definition&nbsp;15 in Functions (Math for Computer Science)</a>) is the composition of relations (<a href="../chapters/relation-composition.html#def-relation-composition">Definition: Composition of relations</a>)</p>
 <p><span class="math display">\[
 \Gamma_{f \circ g} = \Gamma_f \circ \Gamma_g.
 \]</span></p>
@@ -352,7 +352,7 @@
 <div id="exm-function-composition" class="theorem example">
 <p><span class="theorem-title"><strong>Example 3 (Composing functions of strings and games)</strong></span> &nbsp;</p>
 <ul>
-<li><p>Let <span class="math inline">\(\operatorname{pad} : {\mathopen{}\left\{0, 1\right\}\mathclose{}}^* \to {\mathopen{}\left\{0, 1\right\}\mathclose{}}^*\)</span> put a 0 at the end of a string, so <span class="math inline">\(\operatorname{pad}(s) = s 0\)</span>, the string <span class="math inline">\(s\)</span> followed by <span class="math inline">\(0\)</span>. The order of a composition (<a href="https://morrison-lab.github.io/mcs/chapters/functions.html#def-composition">Definition: Composition</a>) matters:</p>
+<li><p>Let <span class="math inline">\(\operatorname{pad} : {\mathopen{}\left\{0, 1\right\}\mathclose{}}^* \to {\mathopen{}\left\{0, 1\right\}\mathclose{}}^*\)</span> put a 0 at the end of a string, so <span class="math inline">\(\operatorname{pad}(s) = s 0\)</span>, the string <span class="math inline">\(s\)</span> followed by <span class="math inline">\(0\)</span>. The order of a composition (<a href="https://morrison-lab.github.io/mcs/chapters/functions.html#def-composition" class="cross-site-xref">Definition&nbsp;15 in Functions (Math for Computer Science)</a>) matters:</p>
 <p><span class="math display">\[
 \begin{aligned}
 (\operatorname{flip} \circ \operatorname{pad})(1) &amp;= \operatorname{flip}(10) = 01,

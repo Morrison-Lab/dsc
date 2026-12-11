@@ -6,7 +6,7 @@ Expression trees, and the infix, prefix and postfix forms of an expression
 
 Published
 
-Last modified: 2026-12-10 02:13:38 (PST)
+Last modified: 2026-12-10 21:15:22 (PST)
 
 > **NOTE:**
 >
@@ -24,7 +24,7 @@ Last modified: 2026-12-10 02:13:38 (PST)
 
 > **NOTE:**
 >
-> **Example 1 (The parse tree of** $(7 - 2) \times (3 + 4 \times 2)$) The parse tree ([Definition: Parse tree](https://morrison-lab.github.io/mcs/chapters/functions.html#def-parse-tree)) of $(7 - 2) \times (3 + 4 \times 2)$ is the binary tree ([Definition: Binary tree](../chapters/binary-trees.llms.md#def-binary-tree))
+> **Example 1 (The parse tree of** $(7 - 2) \times (3 + 4 \times 2)$) The parse tree ([Definition 3 in Expressions and Algorithms (Math for Computer Science)](https://morrison-lab.github.io/mcs/chapters/expressions-algorithms.html#def-parse-tree)) of $(7 - 2) \times (3 + 4 \times 2)$ is the binary tree ([Definition: Binary tree](../chapters/binary-trees.llms.md#def-binary-tree))
 >
 > $$\operatorname{node}\mathopen{}\left(\times, \operatorname{node}\mathopen{}\left(-, \operatorname{single}(7), \operatorname{single}(2)\right)\mathclose{}, \operatorname{node}\mathopen{}\left(+, \operatorname{single}(3), \operatorname{node}\mathopen{}\left(\times, \operatorname{single}(4), \operatorname{single}(2)\right)\mathclose{}\right)\mathclose{}\right)\mathclose{},$$
 >
@@ -36,11 +36,11 @@ Last modified: 2026-12-10 02:13:38 (PST)
 
 > **NOTE:**
 >
-> *Remark 1* (Expression trees). A parse tree ([Definition: Parse tree](https://morrison-lab.github.io/mcs/chapters/functions.html#def-parse-tree)) in which every operation has two operands is a binary tree ([Definition: Binary tree](../chapters/binary-trees.llms.md#def-binary-tree)) whose leaves ([Definition: Leaf](../chapters/rooted-trees.llms.md#def-tree-leaf)) are the constants and variables and whose internal vertices ([Definition: Internal vertex](../chapters/rooted-trees.llms.md#def-internal-vertex)) are the operations, each with two children. The *internal nodes* of [Definition: Parse tree](https://morrison-lab.github.io/mcs/chapters/functions.html#def-parse-tree) are these internal vertices: the two names mean the same. It is also called an *expression tree*. The [traversals](../chapters/tree-traversals.llms.md#sec-traversals) turn it back into a string of symbols, in three different ways.
+> *Remark 1* (Expression trees). A parse tree ([Definition 3 in Expressions and Algorithms (Math for Computer Science)](https://morrison-lab.github.io/mcs/chapters/expressions-algorithms.html#def-parse-tree)) in which every operation has two operands is a binary tree ([Definition: Binary tree](../chapters/binary-trees.llms.md#def-binary-tree)) whose leaves ([Definition: Leaf](../chapters/rooted-trees.llms.md#def-tree-leaf)) are the constants and variables and whose internal vertices ([Definition: Internal vertex](../chapters/rooted-trees.llms.md#def-internal-vertex)) are the operations, each with two children. The *internal nodes* of [Definition 3 in Expressions and Algorithms (Math for Computer Science)](https://morrison-lab.github.io/mcs/chapters/expressions-algorithms.html#def-parse-tree) are these internal vertices: the two names mean the same. It is also called an *expression tree*. The [traversals](../chapters/tree-traversals.llms.md#sec-traversals) turn it back into a string of symbols, in three different ways.
 
 > **NOTE:**
 >
-> **Definition 1 (Prefix form (Polish notation))** The **prefix form**, or **Polish notation** ([Wikipedia contributors 2026a](#ref-wikipedia_polish_notation)), of an expression whose operations each have two operands is the preorder ([Definition: Preorder](../chapters/tree-traversals.llms.md#def-preorder)) of its parse tree ([Definition: Parse tree](https://morrison-lab.github.io/mcs/chapters/functions.html#def-parse-tree)). Each operation comes before its two operands.
+> **Definition 1 (Prefix form (Polish notation))** The **prefix form**, or **Polish notation** ([Wikipedia contributors 2026a](#ref-wikipedia_polish_notation)), of an expression whose operations each have two operands is the preorder ([Definition: Preorder](../chapters/tree-traversals.llms.md#def-preorder)) of its parse tree ([Definition 3 in Expressions and Algorithms (Math for Computer Science)](https://morrison-lab.github.io/mcs/chapters/expressions-algorithms.html#def-parse-tree)). Each operation comes before its two operands.
 
 > **NOTE:**
 >
@@ -52,7 +52,7 @@ Last modified: 2026-12-10 02:13:38 (PST)
 
 > **NOTE:**
 >
-> **Definition 2 (Postfix form (reverse Polish notation))** The **postfix form**, or **reverse Polish notation** ([Wikipedia contributors 2026b](#ref-wikipedia_reverse_polish_notation)), of an expression whose operations each have two operands is the postorder ([Definition: Postorder](../chapters/tree-traversals.llms.md#def-postorder)) of its parse tree ([Definition: Parse tree](https://morrison-lab.github.io/mcs/chapters/functions.html#def-parse-tree)). Each operation comes after its two operands.
+> **Definition 2 (Postfix form (reverse Polish notation))** The **postfix form**, or **reverse Polish notation** ([Wikipedia contributors 2026b](#ref-wikipedia_reverse_polish_notation)), of an expression whose operations each have two operands is the postorder ([Definition: Postorder](../chapters/tree-traversals.llms.md#def-postorder)) of its parse tree ([Definition 3 in Expressions and Algorithms (Math for Computer Science)](https://morrison-lab.github.io/mcs/chapters/expressions-algorithms.html#def-parse-tree)). Each operation comes after its two operands.
 
 > **NOTE:**
 >
@@ -66,7 +66,7 @@ Last modified: 2026-12-10 02:13:38 (PST)
 >
 > $$7 - 2 \times 3 + 4 \times 2,$$
 >
-> the symbols of the expression in their order, without the parentheses. With the usual precedence ([Remark: Expressions, precedence and parse trees](https://morrison-lab.github.io/mcs/chapters/functions.html#rem-expression-parse-tree)), this string groups as $(7 - (2 \times 3)) + (4 \times 2)$, whose parse tree has $+$ at its root and whose value is 9, not 55. So the inorder needs parentheses to give back the expression, for example a pair around each operation: $((7 - 2) \times (3 + (4 \times 2)))$. The prefix form ([Definition 1](#def-prefix-form)) and the postfix form ([Definition 2](#def-postfix-form)) need no parentheses, since each operation has exactly two operands.
+> the symbols of the expression in their order, without the parentheses. With the usual precedence ([Remark 1 in Expressions and Algorithms (Math for Computer Science)](https://morrison-lab.github.io/mcs/chapters/expressions-algorithms.html#rem-expression-parse-tree)), this string groups as $(7 - (2 \times 3)) + (4 \times 2)$, whose parse tree has $+$ at its root and whose value is 9, not 55. So the inorder needs parentheses to give back the expression, for example a pair around each operation: $((7 - 2) \times (3 + (4 \times 2)))$. The prefix form ([Definition 1](#def-prefix-form)) and the postfix form ([Definition 2](#def-postfix-form)) need no parentheses, since each operation has exactly two operands.
 
 > **NOTE:**
 >
@@ -97,7 +97,7 @@ Last modified: 2026-12-10 02:13:38 (PST)
 
 > **NOTE:**
 >
-> **Example 5 (Evaluating a parse tree in Racket)** In Racket, store a parse tree ([Definition: Parse tree](https://morrison-lab.github.io/mcs/chapters/functions.html#def-parse-tree)) as a number for a leaf, and as a list `(op a b)` for an operation `op` with operands `a` and `b`. The tree of [Figure 1](#fig-expression) is `'(* (- 7 2) (+ 3 (* 4 2)))`. These functions compute its value, working from the leaves up:
+> **Example 5 (Evaluating a parse tree in Racket)** In Racket, store a parse tree ([Definition 3 in Expressions and Algorithms (Math for Computer Science)](https://morrison-lab.github.io/mcs/chapters/expressions-algorithms.html#def-parse-tree)) as a number for a leaf, and as a list `(op a b)` for an operation `op` with operands `a` and `b`. The tree of [Figure 1](#fig-expression) is `'(* (- 7 2) (+ 3 (* 4 2)))`. These functions compute its value, working from the leaves up:
 >
 > ``` racket
 > (define (apply-op op a b)
