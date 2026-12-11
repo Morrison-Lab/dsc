@@ -23,6 +23,12 @@ execute:
 topic-neighborhoods:
   url: "https://morrison-lab.github.io/csci201/topic-neighborhoods.json"
 
+# Read by the course-notes extension (Morrison-Lab/course-notes): a page's
+# address is this plus its path, matched against the topics' url in
+# csci201's data/course-connections.yml.
+course-notes:
+  site-url: "https://morrison-lab.github.io/dsc/"
+
 filters:
   # First, so the filters after it see @site:label references as the links they become.
   - cross-site-xrefs.lua
@@ -33,6 +39,8 @@ filters:
   # Puts a "how this page connects" diagram, from the CSCI 201 topic map,
   # at the top of each page that teaches a CSCI 201 topic (HTML only).
   - topic-neighborhoods.lua
+  # Adds a "WWU courses" note from the CSCI 201 course-connections data (HTML only).
+  - course-notes
   - div-anchors
   - slidebreak
   - equation-anchors
