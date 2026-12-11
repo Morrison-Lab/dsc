@@ -19,7 +19,7 @@ where $\delta^*$ is the extended transition function (@def-extended-transition).
 
 ::: proof
 
-We show, by induction (@def-proof-by-induction) on $k = 0, 1, \ldots, n$,
+We show, by induction (@mcs:def-proof-by-induction) on $k = 0, 1, \ldots, n$,
 that $r_k = \delta^*(s, x_1 \cdots x_k)$, where $x_1 \cdots x_0$ is the empty string $\lambda$.
 
 **Base case.**

@@ -1,0 +1,11 @@
+:::{#def-symmetric-relation}
+#### Symmetric relation
+
+Let $\sim$ be a [relation](@mcs:def-relation) on a [set](@mcs:def-set) $S$.
+The relation $\sim$ is **symmetric**
+[@wikipedia_symmetric_relation]
+if,
+[for all](@mcs:def-universal-quantifier) $a, b \in S$,
+$a \sim b$ [implies](@mcs:def-implies) $b \sim a$.
+
+:::

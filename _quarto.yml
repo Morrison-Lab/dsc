@@ -84,4 +84,4 @@ knitr:
 # The submodules whose pages cross-page-refs.lua links to when a cited or
 # linked id is on none of this site's pages, in the order they are tried.
 cross-page-refs:
-  fallbacks: [mcs, mds]
+  fallbacks: [mds]

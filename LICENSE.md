@@ -11,7 +11,7 @@ Not covered by either license, and not ours to license:
 
 - **Quotations, cited figures and excerpts** belong to their authors.
   Material the notes only link to, such as Stanford's CS 107 handouts, is not part of this repository.
-- **Submodules**: `mcs/`, `mds/` and `latex-macros/` carry their own licenses.
+- **Submodules**: `mds/` and `latex-macros/` carry their own licenses.
 - **Vendored extensions** in `_extensions/` carry their own licenses where they include one.
   `_extensions/code-language-labels` and `_extensions/Morrison-Lab/callouty-theorem` have their own MIT `LICENSE` files.
   `coatless-quarto/custom-callout`, by James Joseph Balamuta, publishes no license, so no license here covers it.

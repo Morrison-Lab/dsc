@@ -15,7 +15,7 @@ Then $v_n = v_0$, so the trail is a circuit (@def-circuit).
 
 ::: proof
 
-Suppose, for contradiction (@def-proof-by-contradiction), that $v_n \ne v_0$.
+Suppose, for contradiction (@mcs:def-proof-by-contradiction), that $v_n \ne v_0$.
 By @lem-trail-ends, the edges of the trail have an odd number of ends at $v_n$.
 The degree $\deg(v_n)$ is the number of ends at $v_n$ of all the edges of $G$, and it is even.
 So some end at $v_n$ belongs to an edge that is not in the trail.

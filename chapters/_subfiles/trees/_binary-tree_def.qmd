@@ -1,8 +1,8 @@
 ::: {#def-binary-tree}
 #### Binary tree
 
-Let $A$ be a set (@def-set) of labels.
-The set of **binary trees** with labels in $A$ [@wikipedia_binary_tree] is the recursively defined set (@def-recursive-set) with
+Let $A$ be a set (@mcs:def-set) of labels.
+The set of **binary trees** with labels in $A$ [@wikipedia_binary_tree] is the recursively defined set (@mcs:def-recursive-set) with
 
 - base case: the *empty tree*, written $\mathtt{nil}$, is a binary tree;
 - recursive rule: if $x \in A$ and $L$ and $R$ are binary trees, then $\operatorname{node}(x, L, R)$ is a binary tree,

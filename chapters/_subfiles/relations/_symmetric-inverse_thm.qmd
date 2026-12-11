@@ -14,7 +14,7 @@ Then $R$ is symmetric (@def-symmetric-relation) if and only if $R^{-1} = R$ (@de
 
 ($\Rightarrow$)
 Suppose $R$ is symmetric.
-We show $R^{-1} = R$ by double inclusion (@thm-double-inclusion).
+We show $R^{-1} = R$ by double inclusion (@mcs:thm-double-inclusion).
 
 - Let $(a, b) \in R^{-1}$.
   Then $(b, a) \in R$, by the definition of $R^{-1}$.

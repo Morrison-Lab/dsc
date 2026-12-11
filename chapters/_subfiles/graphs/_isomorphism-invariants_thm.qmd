@@ -22,7 +22,7 @@ A property that every two isomorphic graphs share, such as these four, is called
 
 **Vertices.**
 $f$ is a bijection from $V_G$ to $V_H$,
-so $\card{V_G} = \card{V_H}$ (@def-cardinality).
+so $\card{V_G} = \card{V_H}$ (@mcs:def-cardinality).
 
 **Edges.**
 In a simple graph, each edge is the only edge with its two endpoints,

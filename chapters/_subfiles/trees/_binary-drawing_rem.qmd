@@ -20,7 +20,7 @@ and the drawing of $L_v$ is the subtree (@def-subtree) of the drawing of $T$ roo
 since the descendants (@def-descendant) of that child are the vertices of $L_v$.
 The same holds for $R_v$.
 
-The drawing is a tree, by structural induction (@def-structural-induction).
+The drawing is a tree, by structural induction (@mcs:def-structural-induction).
 It is connected, since the root is joined to the roots of the subtrees that are not empty,
 whose drawings are connected.
 Every edge of the drawing of $\operatorname{node}(x, L, R)$ lies in the drawing of $L$, lies in the drawing of $R$,

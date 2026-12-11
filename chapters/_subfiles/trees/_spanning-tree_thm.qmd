@@ -17,7 +17,7 @@ They are vertices of $S$, which is connected, so there is a walk from $u$ to $v$
 and it is also a walk in $G$.
 
 **A connected graph has a spanning tree.**
-We use strong induction (@def-strong-induction) on the number $m \ge 0$ of edges,
+We use strong induction (@mcs:def-strong-induction) on the number $m \ge 0$ of edges,
 proving that every connected graph with $m$ edges has a spanning tree.
 Let $G$ be a connected graph with $m$ edges,
 and suppose that every connected graph with fewer than $m$ edges has a spanning tree.

@@ -30,7 +30,7 @@ $$
 \text{if } w \text{ is in class } k, \text{ then } \delta^*(q_0, w) = q_k.
 $$
 
-We prove $P(w)$ for every $w$ by structural induction (@def-structural-induction) on the recursive definition of strings (@def-string).
+We prove $P(w)$ for every $w$ by structural induction (@mcs:def-structural-induction) on the recursive definition of strings (@mcs:def-string).
 
 **Base case.**
 The empty string $\lambda$ is in class 0,

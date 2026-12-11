@@ -23,7 +23,7 @@ Each pass through the loop removes one of them,
 so there are at most $\card{V}$ passes.
 
 **Each label is the length of a walk.**
-We show, by induction (@def-proof-by-induction) on the order in which the vertices are marked,
+We show, by induction (@mcs:def-proof-by-induction) on the order in which the vertices are marked,
 that for each marked $u$ there is a walk from $s$ to $u$ of length $\texttt{dist}[u]$.
 For $s$, the walk $s$ has length $0 = \texttt{dist}[s]$.
 Any other $u$ is marked in the pass that removes some $v$ from $Q$, where $v$ was marked earlier and $u$ is in the list of $v$.
@@ -44,13 +44,13 @@ Suppose $I$ is true at a test, and the pass removes $v = x_1$.
 The vertices $x_2, \ldots, x_k$ that remain have labels from $\texttt{dist}[v]$ to $\texttt{dist}[v] + 1$, in order,
 and every vertex added in the pass gets the label $\texttt{dist}[v] + 1$.
 So the labels are still in order, and the last is at most $\texttt{dist}[v] + 1$, which is at most the new first label plus 1.
-So $I$ is a loop invariant, by @thm-loop-invariant.
+So $I$ is a loop invariant, by @mcs:thm-loop-invariant.
 Every label in $Q$ after the pass is at least $\texttt{dist}[v]$,
 so the next vertex removed has a label at least $\texttt{dist}[v]$.
 So the vertices leave $Q$ with labels in nondecreasing order.
 
 **Each label is the distance.**
-We show, by strong induction (@def-strong-induction) on $k \ge 0$,
+We show, by strong induction (@mcs:def-strong-induction) on $k \ge 0$,
 that every vertex $v$ with a walk from $s$ and $\operatorname{dist}(s, v) = k$ is marked with $\texttt{dist}[v] \le k$.
 If $k = 0$, then $v = s$, which is marked with label 0.
 Let $k \ge 1$, and let $s = w_0, w_1, \ldots, w_k = v$ be a walk of length $k$ from $s$ to $v$.

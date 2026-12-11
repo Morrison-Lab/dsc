@@ -6,7 +6,7 @@
   since let is in both of its sets.
 - The collection $\set{\set{\text{if}}, \set{\text{let}, \text{list}}, \set{\text{cond}, \text{cons}}}$ is not a partition of $K$,
   since define is in none of its sets.
-- The set of even integers and the set of odd integers (@def-even-odd) form a partition of $\bbZ$,
+- The set of even integers and the set of odd integers (@mcs:def-even-odd) form a partition of $\bbZ$,
   since every integer is even or odd, and none is both.
 
 :::

@@ -1,7 +1,7 @@
 ::: {#exm-surjective-or-not}
 #### Surjective or not
 
-A function is surjective (@def-surjective) exactly when its image (@def-image) is its whole codomain (@def-codomain).
+A function is surjective (@def-surjective) exactly when its image (@mcs:def-image) is its whole codomain (@mcs:def-codomain).
 
 - The function $\operatorname{len} : \set{0, 1}^* \to \Nat$ of @exm-injective-or-not is surjective:
   for each $n \ge 0$, the string of $n$ zeros has length $n$.

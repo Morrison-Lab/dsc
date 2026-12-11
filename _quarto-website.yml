@@ -21,11 +21,8 @@ project:
     # directly: macros-table.qmd uses DT::datatable() (an HTML widget) that
     # errors when the project also renders to PDF.
     - "!latex-macros/"
-    # The `mcs` git submodule supplies shared subfiles that chapters include;
-    # its own pages belong to the mcs site, not this one.
-    - "!mcs/"
-    # The `mds` git submodule supplies shared subfiles that chapters include;
-    # its own pages belong to the mds site, not this one.
+    # The `mds` git submodule supplies the bibliography and the fallback site
+    # for cross-page-refs; its own pages belong to the mds site, not this one.
     - "!mds/"
 
 website:

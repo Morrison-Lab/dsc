@@ -32,7 +32,7 @@ So the labels in $Q$ are still in nondecreasing order.
 Each of them is at most $\texttt{dist}[v] + 1$,
 and the new first label is at least $\texttt{dist}[v]$,
 so the last label is at most the new first label plus 1.
-So $I$ holds at the next test, and $I$ is a loop invariant, by @thm-loop-invariant.
+So $I$ holds at the next test, and $I$ is a loop invariant, by @mcs:thm-loop-invariant.
 
 **The labels never decrease.**
 Suppose a pass removes $v$, and the next pass removes $w$.

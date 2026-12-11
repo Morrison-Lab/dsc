@@ -1,0 +1,14 @@
+:::{#def-equivalence-class}
+#### Equivalence class
+
+Let $\sim$ be an [equivalence relation](#def-equivalence-relation) on a [set](@mcs:def-set) $S$,
+and let $a \in S$.
+The **[equivalence class](https://en.wiktionary.org/wiki/equivalence_class)**
+[@wikipedia_equivalence_class]
+of $a$ is the set of elements of $S$ related to $a$:
+
+$$
+[a] \eqdef \set{b \in S : b \sim a}.
+$$
+
+:::

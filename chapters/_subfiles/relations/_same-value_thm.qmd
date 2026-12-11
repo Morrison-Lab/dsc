@@ -1,7 +1,7 @@
 ::: {#thm-same-value}
 #### Having the same value is an equivalence relation
 
-Let $f : A \to B$ be a function (@def-function),
+Let $f : A \to B$ be a function (@mcs:def-function),
 and on $A$ let $a \sim a'$ when $f(a) = f(a')$.
 Then $\sim$ is an equivalence relation (@def-equivalence-relation).
 

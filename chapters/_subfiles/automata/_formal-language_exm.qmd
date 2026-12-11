@@ -4,7 +4,7 @@
 Let $\Sigma = \set{\mathtt{a}, \mathtt{b}}$.
 Each of these sets is a language (@def-formal-language) over $\Sigma$:
 
-- the empty set $\emptyset$ (@def-empty-set), which has no strings;
+- the empty set $\emptyset$ (@mcs:def-empty-set), which has no strings;
 - $\set{\lambda}$, which has one string, the empty string;
 - $\set{\mathtt{b}, \mathtt{ba}, \mathtt{baa}}$, which has three strings;
 - the set of strings with an even number of symbols, which is infinite;

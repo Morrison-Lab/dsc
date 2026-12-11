@@ -1,0 +1,9 @@
+:::{#def-reflexive}
+#### Reflexive relation
+
+Let $\sim$ be a [relation](@mcs:def-relation) on a [set](@mcs:def-set) $S$.
+The relation $\sim$ is **reflexive**
+[@wikipedia_reflexive_relation]
+if $a \sim a$ for every $a \in S$.
+
+:::

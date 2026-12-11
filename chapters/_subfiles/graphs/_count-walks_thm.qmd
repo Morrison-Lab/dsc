@@ -15,7 +15,7 @@ is the number of walks (@def-walk) of length $r$ from $v_i$ to $v_j$.
 ::: proof
 
 Write $(M)_{ij}$ for the entry in row $i$ and column $j$ of a matrix $M$, and $a_{ij} = (A_G)_{ij}$.
-We use induction (@def-proof-by-induction) on $r$.
+We use induction (@mcs:def-proof-by-induction) on $r$.
 
 **Base case.**
 A walk of length 1 from $v_i$ to $v_j$ is a sequence $v_i, g, v_j$,

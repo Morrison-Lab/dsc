@@ -1,9 +1,9 @@
 ::: {#thm-composition-graph}
 #### The graph of a composition is a composition of graphs
 
-Let $g : A \to B$ and $f : B \to C$ be functions (@def-function),
-and write $\Gamma_f$ for the graph (@def-graph) of $f$.
-Then the graph of the composition $f \circ g$ (@def-composition) is the composition of relations (@def-relation-composition)
+Let $g : A \to B$ and $f : B \to C$ be functions (@mcs:def-function),
+and write $\Gamma_f$ for the graph (@mcs:def-graph) of $f$.
+Then the graph of the composition $f \circ g$ (@mcs:def-composition) is the composition of relations (@def-relation-composition)
 
 $$
 \Gamma_{f \circ g} = \Gamma_f \circ \Gamma_g.

@@ -8,6 +8,6 @@
 - The relation $P$ of @exm-parent is not transitive:
   Ada is a parent of Ben and Ben is a parent of Dev,
   but Ada is not a parent of Dev.
-- For a set $U$, the relation $\subseteq$ on $\mathcal{P}(U)$ is transitive, by @thm-subset-transitive.
+- For a set $U$, the relation $\subseteq$ on $\mathcal{P}(U)$ is transitive, by @mcs:thm-subset-transitive.
 
 :::

@@ -1,7 +1,7 @@
 ::: {#exm-injective-or-not}
 #### Injective or not
 
-By its contrapositive (@def-contrapositive), a function is injective (@def-injective) exactly when different inputs always give different outputs.
+By its contrapositive (@mcs:def-contrapositive), a function is injective (@def-injective) exactly when different inputs always give different outputs.
 
 - The function $\operatorname{dup}$ of @exr-dup-odd is injective.
   Suppose $\operatorname{dup}(s) = \operatorname{dup}(t)$, so $s s = t t$.
@@ -10,8 +10,8 @@ By its contrapositive (@def-contrapositive), a function is injective (@def-injec
   So $s = t$.
 - The function $\operatorname{len}_K$ of @exm-graph-length is not injective,
   since $\operatorname{len}_K(\text{cond}) = \operatorname{len}_K(\text{list}) = 4$ but $\text{cond} \ne \text{list}$.
-- The function $\operatorname{len} : \set{0, 1}^* \to \Nat$ that gives the length of a [string](#def-string),
-  its number of symbols, as for the length of a list (@def-list-length),
+- The function $\operatorname{len} : \set{0, 1}^* \to \Nat$ that gives the length of a [string](@mcs:def-string),
+  its number of symbols, as for the length of a list (@mcs:def-list-length),
   is not injective, since $\operatorname{len}(01) = \operatorname{len}(10) = 2$.
 
 <!-- no-figure: short yes-or-no cases; nothing to plot -->

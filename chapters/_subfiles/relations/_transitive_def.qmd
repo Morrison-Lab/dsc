@@ -1,0 +1,11 @@
+:::{#def-transitive}
+#### Transitive relation
+
+Let $\sim$ be a [relation](@mcs:def-relation) on a [set](@mcs:def-set) $S$.
+The relation $\sim$ is **transitive**
+[@wikipedia_transitive_relation]
+if,
+for all $a, b, c \in S$,
+$a \sim b$ and $b \sim c$ together imply $a \sim c$.
+
+:::
