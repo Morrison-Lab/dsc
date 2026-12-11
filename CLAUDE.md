@@ -37,6 +37,11 @@ Authoritative style guides:
 - `cross-page-refs.lua` --- turns `@def-foo` or `[text](#def-foo)` for an id on another page into a link to that page;
   an id no page here defines goes to the published page of the first submodule site under `cross-page-refs: fallbacks:` in `_quarto.yml` that defines it.
   The same file serves mcs, ifp and dsc; change it in all three
+- `topic-neighborhoods.lua` --- filter, vendored from qwt by `.github/workflows/sync-site-scaffolding.yml` (do not edit it here),
+  that puts a diagram of a page's topics, and the topics just before and after them,
+  at the top of each page that the CSCI 201 topic map names;
+  it fetches the diagrams from csci201's `topic-neighborhoods.json` (the `topic-neighborhoods: url:` in `_quarto.yml`), which csci201's `tools/course_connections.py` writes from its `data/course-connections.yml`.
+  To change a page's diagram, change that YAML in csci201
 - `tools/racket-engine.R`, `tools/racket-pieces.R`, `tools/racket-eval.rkt`, `chapters/_subfiles/_racket-setup.qmd` --- the knitr engine that runs `{racket}` chunks, copied from mcs (mcs#131);
   a chapter with racket chunks includes `_racket-setup.qmd` once, after the macros include.
   mcs is the source: change these there and copy them back
