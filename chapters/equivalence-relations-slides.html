@@ -270,7 +270,7 @@
 <div class="quarto-title-authors">
 </div>
 
-  <p class="date">Last modified: 2026-12-11 10:36:33 (PST)</p>
+  <p class="date">Last modified: 2026-12-11 10:52:29 (PST)</p>
 </section>
 <section class="slide level2">
 
@@ -482,8 +482,30 @@ a - c
 </section>
 <section class="slide level2">
 
+<div id="thm-fundamental-equivalence" class="theorem">
+<p><span class="theorem-title"><strong>Theorem 5 (Fundamental theorem of equivalence relations)</strong></span> Let <span class="math inline">\(S\)</span> be a set. The equivalence classes of an equivalence relation on <span class="math inline">\(S\)</span> form a partition of <span class="math inline">\(S\)</span> (<a href="#/thm-classes-partition" class="quarto-xref">Theorem&nbsp;3</a>), and every partition of <span class="math inline">\(S\)</span> is the collection of classes of exactly one equivalence relation on <span class="math inline">\(S\)</span> (<a href="#/def-equivalence-relation" class="quarto-xref">Definition&nbsp;1</a>, <a href="#/def-set-partition" class="quarto-xref">Definition&nbsp;3</a>). So equivalence relations on <span class="math inline">\(S\)</span> and partitions of <span class="math inline">\(S\)</span> match up one to one.</p>
+</div>
+</section>
+<section class="slide level2">
+
+<div id="exm-congruence-mod-three-classes" class="theorem example">
+<p><span class="theorem-title"><strong>Example 7 (The three classes of congruence modulo 3)</strong></span> &nbsp;</p>
+<!-- no-figure: three infinite sets listed in roster notation; nothing to plot -->
+<p>By <a href="https://morrison-lab.github.io/mcs/chapters/direct-proof.html#thm-quotient-remainder" class="cross-site-xref">Theorem&nbsp;8 in Inference and Direct Proof (Math for Computer Science)</a>, every <a href="https://morrison-lab.github.io/mcs/chapters/direct-proof.html#def-integers" class="cross-site-xref">integer</a> has exactly one <a href="https://morrison-lab.github.io/mcs/chapters/direct-proof.html#def-remainder" class="cross-site-xref">remainder</a> modulo <span class="math inline">\(3\)</span>, and it is <span class="math inline">\(0\)</span>, <span class="math inline">\(1\)</span> or <span class="math inline">\(2\)</span>. So the sets</p>
+<p><span id="eq-mod-three-classes"><span class="math display">\[
+\begin{aligned}
+R_0 &amp;= \mathopen{}\left\{\ldots, -6, -3, 0, 3, 6, \ldots\right\}\mathclose{}, \\
+R_1 &amp;= \mathopen{}\left\{\ldots, -5, -2, 1, 4, 7, \ldots\right\}\mathclose{}, \\
+R_2 &amp;= \mathopen{}\left\{\ldots, -4, -1, 2, 5, 8, \ldots\right\}\mathclose{}
+\end{aligned}
+\tag{1}\]</span></span></p>
+<p>of the integers with remainder <span class="math inline">\(0\)</span>, <span class="math inline">\(1\)</span> and <span class="math inline">\(2\)</span> form a <a href="#/def-set-partition">partition</a> of the integers. Two integers are in the same one of these sets exactly when they have the same remainder modulo <span class="math inline">\(3\)</span>, that is, when they are <a href="https://morrison-lab.github.io/mcs/chapters/direct-proof.html#def-congruence" class="cross-site-xref">congruent modulo <span class="math inline">\(3\)</span></a>. So by <a href="#/thm-fundamental-equivalence" class="quarto-xref">Theorem&nbsp;5</a>, congruence modulo <span class="math inline">\(3\)</span> is an <a href="#/def-equivalence-relation">equivalence relation</a>, the only one whose <a href="#/def-equivalence-class">classes</a> are <span class="math inline">\(R_0\)</span>, <span class="math inline">\(R_1\)</span> and <span class="math inline">\(R_2\)</span>: <span class="math inline">\([0] = R_0\)</span>, <span class="math inline">\([1] = R_1\)</span> and <span class="math inline">\([2] = R_2\)</span>.</p>
+</div>
+</section>
+<section class="slide level2">
+
 <div id="exm-first-letter" class="theorem example">
-<p><span class="theorem-title"><strong>Example 7 (Starting with the same letter)</strong></span> By <a href="#/thm-partition-equivalence" class="quarto-xref">Theorem&nbsp;4</a>, the partition of <span class="math inline">\(K\)</span> in <a href="#/sol-first-letter" class="quarto-xref">Solution&nbsp;2</a> gives the equivalence relation “starts with the same letter as”, whose equivalence classes are the four groups. For example, <span class="math inline">\([\text{let}] = {\mathopen{}\left\{\text{let}, \text{list}\right\}\mathclose{}}\)</span>. By <a href="#/thm-classes-partition" class="quarto-xref">Theorem&nbsp;3</a>, the relation “has the same length as” of <a href="#/exm-same-length" class="quarto-xref">Example&nbsp;1</a> gives the partition of <span class="math inline">\(K\)</span> into its four classes from <a href="#/exm-equivalence-classes" class="quarto-xref">Example&nbsp;4</a>, which is a different partition of the same set.</p>
+<p><span class="theorem-title"><strong>Example 8 (Starting with the same letter)</strong></span> By <a href="#/thm-partition-equivalence" class="quarto-xref">Theorem&nbsp;4</a>, the partition of <span class="math inline">\(K\)</span> in <a href="#/sol-first-letter" class="quarto-xref">Solution&nbsp;2</a> gives the equivalence relation “starts with the same letter as”, whose equivalence classes are the four groups. For example, <span class="math inline">\([\text{let}] = {\mathopen{}\left\{\text{let}, \text{list}\right\}\mathclose{}}\)</span>. By <a href="#/thm-classes-partition" class="quarto-xref">Theorem&nbsp;3</a>, the relation “has the same length as” of <a href="#/exm-same-length" class="quarto-xref">Example&nbsp;1</a> gives the partition of <span class="math inline">\(K\)</span> into its four classes from <a href="#/exm-equivalence-classes" class="quarto-xref">Example&nbsp;4</a>, which is a different partition of the same set.</p>
 </div>
 </section></section>
 <section>

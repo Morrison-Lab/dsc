@@ -6,7 +6,7 @@ Equivalence relations, equivalence classes, and the partitions they make
 
 Published
 
-Last modified: 2026-12-11 10:36:33 (PST)
+Last modified: 2026-12-11 10:52:29 (PST)
 
 > **NOTE:**
 >
@@ -215,7 +215,34 @@ Last modified: 2026-12-11 10:36:33 (PST)
 
 > **NOTE:**
 >
-> **Example 7 (Starting with the same letter)** By [Theorem 4](#thm-partition-equivalence), the partition of $K$ in [Solution 2](#sol-first-letter) gives the equivalence relation “starts with the same letter as”, whose equivalence classes are the four groups. For example, $[\text{let}] = {\mathopen{}\left\{\text{let}, \text{list}\right\}\mathclose{}}$. By [Theorem 3](#thm-classes-partition), the relation “has the same length as” of [Example 1](#exm-same-length) gives the partition of $K$ into its four classes from [Example 4](#exm-equivalence-classes), which is a different partition of the same set.
+> **Theorem 5 (Fundamental theorem of equivalence relations)** Let $S$ be a set. The equivalence classes of an equivalence relation on $S$ form a partition of $S$ ([Theorem 3](#thm-classes-partition)), and every partition of $S$ is the collection of classes of exactly one equivalence relation on $S$ ([Definition 1](#def-equivalence-relation), [Definition 3](#def-set-partition)). So equivalence relations on $S$ and partitions of $S$ match up one to one.
+
+> **NOTE:**
+>
+> *Proof*. The first part is [Theorem 3](#thm-classes-partition).
+>
+> Let $\mathcal{C}$ be a partition of $S$. By [Theorem 4](#thm-partition-equivalence), the relation “$a$ and $b$ are in the same set in $\mathcal{C}$” is an equivalence relation whose classes are exactly the sets in $\mathcal{C}$. So at least one equivalence relation has $\mathcal{C}$ as its classes.
+>
+> For uniqueness, let $\sim$ be any equivalence relation on $S$ whose classes are exactly the sets in $\mathcal{C}$, and let $a, b \in S$. By [Theorem 2](#thm-related-classes), $a \sim b$ if and only if $[a] = [b]$. Since $\sim$ is reflexive, $a \in [a]$, and $[a]$ is a set in $\mathcal{C}$. The sets in $\mathcal{C}$ are disjoint, so $[a]$ is the only set in $\mathcal{C}$ that holds $a$. Likewise, $[b]$ is the only set in $\mathcal{C}$ that holds $b$, so $[a] = [b]$ exactly when $a$ and $b$ are in the same set in $\mathcal{C}$. So $\sim$ relates the same pairs as the relation of [Theorem 4](#thm-partition-equivalence), and the two are the same relation.
+
+> **NOTE:**
+>
+> **Example 7 (The three classes of congruence modulo 3)**  
+>
+> By [Theorem 8 in Inference and Direct Proof (Math for Computer Science)](https://morrison-lab.github.io/mcs/chapters/direct-proof.html#thm-quotient-remainder), every [integer](https://morrison-lab.github.io/mcs/chapters/direct-proof.html#def-integers) has exactly one [remainder](https://morrison-lab.github.io/mcs/chapters/direct-proof.html#def-remainder) modulo $3$, and it is $0$, $1$ or $2$. So the sets
+>
+> $$\begin{aligned}
+> R_0 &= \mathopen{}\left\{\ldots, -6, -3, 0, 3, 6, \ldots\right\}\mathclose{}, \\
+> R_1 &= \mathopen{}\left\{\ldots, -5, -2, 1, 4, 7, \ldots\right\}\mathclose{}, \\
+> R_2 &= \mathopen{}\left\{\ldots, -4, -1, 2, 5, 8, \ldots\right\}\mathclose{}
+> \end{aligned}
+> \tag{1}$$
+>
+> of the integers with remainder $0$, $1$ and $2$ form a [partition](#def-set-partition) of the integers. Two integers are in the same one of these sets exactly when they have the same remainder modulo $3$, that is, when they are [congruent modulo](https://morrison-lab.github.io/mcs/chapters/direct-proof.html#def-congruence) $3$. So by [Theorem 5](#thm-fundamental-equivalence), congruence modulo $3$ is an [equivalence relation](#def-equivalence-relation), the only one whose [classes](#def-equivalence-class) are $R_0$, $R_1$ and $R_2$: $[0] = R_0$, $[1] = R_1$ and $[2] = R_2$.
+
+> **NOTE:**
+>
+> **Example 8 (Starting with the same letter)** By [Theorem 4](#thm-partition-equivalence), the partition of $K$ in [Solution 2](#sol-first-letter) gives the equivalence relation “starts with the same letter as”, whose equivalence classes are the four groups. For example, $[\text{let}] = {\mathopen{}\left\{\text{let}, \text{list}\right\}\mathclose{}}$. By [Theorem 3](#thm-classes-partition), the relation “has the same length as” of [Example 1](#exm-same-length) gives the partition of $K$ into its four classes from [Example 4](#exm-equivalence-classes), which is a different partition of the same set.
 
 # Definitions on this page
 
