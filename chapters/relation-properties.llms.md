@@ -6,7 +6,7 @@ Reflexive, symmetric, antisymmetric and transitive relations, and checking them 
 
 Published
 
-Last modified: 2026-12-10 02:35:06 (PST)
+Last modified: 2026-12-10 16:52:05 (PST)
 
 > **NOTE:**
 >
@@ -77,7 +77,7 @@ Last modified: 2026-12-10 02:35:06 (PST)
 
 > **NOTE:**
 >
-> **Definition 4 (Transitive relation)** Let $\sim$ be a [relation](https://morrison-lab.github.io/mcs/chapters/functions.html#def-relation) on a set $S$. The relation $\sim$ is **transitive** ([Wikipedia contributors 2026d](#ref-wikipedia_transitive_relation)) if, for all $a, b, c \in S$, $a \sim b$ and $b \sim c$ together imply $a \sim c$.
+> **Definition 4 (Transitive relation)** Let $\sim$ be a [relation](https://morrison-lab.github.io/mcs/chapters/functions.html#def-relation) on a [set](https://morrison-lab.github.io/mcs/chapters/sets.html#def-set) $S$. The relation $\sim$ is **transitive** ([Wikipedia contributors 2026d](#ref-wikipedia_transitive_relation)) if, for all $a, b, c \in S$, $a \sim b$ and $b \sim c$ together imply $a \sim c$.
 
 > **NOTE:**
 >

@@ -6,7 +6,7 @@ Equivalence relations, equivalence classes, and the partitions they make
 
 Published
 
-Last modified: 2026-12-10 02:35:06 (PST)
+Last modified: 2026-12-10 16:52:05 (PST)
 
 > **NOTE:**
 >
@@ -24,7 +24,7 @@ Last modified: 2026-12-10 02:35:06 (PST)
 
 > **NOTE:**
 >
-> **Definition 1 (Equivalence relation)** Let $\sim$ be a [relation](https://morrison-lab.github.io/mcs/chapters/functions.html#def-relation) on a [set](https://morrison-lab.github.io/mcs/chapters/sets.html#def-set) $S$. The relation $\sim$ is an **equivalence relation** ([Wikipedia contributors 2026b](#ref-wikipedia_equivalence_relation)) if it is [reflexive](../chapters/relation-properties.llms.md#def-reflexive), [symmetric](../chapters/relation-properties.llms.md#def-symmetric-relation), and [transitive](../chapters/relation-properties.llms.md#def-transitive).
+> **Definition 1 (Equivalence relation)** Let $\sim$ be a [relation](https://morrison-lab.github.io/mcs/chapters/functions.html#def-relation) on a [set](https://morrison-lab.github.io/mcs/chapters/sets.html#def-set) $S$. The relation $\sim$ is an **[equivalence relation](https://en.wiktionary.org/wiki/equivalence_relation)** ([Wikipedia contributors 2026b](#ref-wikipedia_equivalence_relation)) if it is [reflexive](../chapters/relation-properties.llms.md#def-reflexive), [symmetric](../chapters/relation-properties.llms.md#def-symmetric-relation), and [transitive](../chapters/relation-properties.llms.md#def-transitive).
 
 > **NOTE:**
 >
@@ -113,7 +113,7 @@ Last modified: 2026-12-10 02:35:06 (PST)
 
 > **NOTE:**
 >
-> **Definition 2 (Equivalence class)** Let $\sim$ be an [equivalence relation](#def-equivalence-relation) on a [set](https://morrison-lab.github.io/mcs/chapters/sets.html#def-set) $S$, and let $a \in S$. The **equivalence class** ([Wikipedia contributors 2026a](#ref-wikipedia_equivalence_class)) of $a$ is the set of elements of $S$ related to $a$:
+> **Definition 2 (Equivalence class)** Let $\sim$ be an [equivalence relation](#def-equivalence-relation) on a [set](https://morrison-lab.github.io/mcs/chapters/sets.html#def-set) $S$, and let $a \in S$. The **[equivalence class](https://en.wiktionary.org/wiki/equivalence_class)** ([Wikipedia contributors 2026a](#ref-wikipedia_equivalence_class)) of $a$ is the set of elements of $S$ related to $a$:
 >
 > $$[a] \stackrel{\text{def}}{=}{\mathopen{}\left\{b \in S : b \sim a\right\}\mathclose{}}.$$
 
