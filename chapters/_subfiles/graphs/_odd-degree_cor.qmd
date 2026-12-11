@@ -20,7 +20,7 @@ $$
 \sum_{v \in O} \deg(v) = 2 \card{E} - \sum_{v \in N} \deg(v).
 $$
 
-The right side is an even number minus a sum of even numbers, so it is even (@def-even-odd).
+The right side is an even number minus a sum of even numbers, so it is even (@mcs:def-even-odd).
 The left side is a sum of $\card{O}$ odd numbers.
 Pair the odd numbers off two at a time.
 The sum of each pair is even.

@@ -7,7 +7,7 @@ $$
 \operatorname{len}\paren{\operatorname{preorder}(T)} = \operatorname{len}\paren{\operatorname{inorder}(T)} = \operatorname{len}\paren{\operatorname{postorder}(T)} = \operatorname{size}(T),
 $$
 
-where $\operatorname{len}$ is the length of a list (@def-list-length) and $\operatorname{size}(T)$ is the number of vertices (@rem-size-height).
+where $\operatorname{len}$ is the length of a list (@mcs:def-list-length) and $\operatorname{size}(T)$ is the number of vertices (@rem-size-height).
 
 :::
 
@@ -17,14 +17,14 @@ where $\operatorname{len}$ is the length of a list (@def-list-length) and $\oper
 
 ::: proof
 
-We use structural induction (@def-structural-induction) on $T$.
+We use structural induction (@mcs:def-structural-induction) on $T$.
 
 **Base case.**
 All three traversals of $\mathtt{nil}$ are $\mathtt{empty}$, of length $0 = \operatorname{size}(\mathtt{nil})$.
 
 **Inductive step.**
 Let $T = \operatorname{node}(x, L, R)$, where the three lengths for $L$ are $\operatorname{size}(L)$ and those for $R$ are $\operatorname{size}(R)$.
-By @thm-append-length and the definition of $\operatorname{len}$, for the preorder (@def-preorder),
+By @mcs:thm-append-length and the definition of $\operatorname{len}$, for the preorder (@def-preorder),
 
 $$
 \ba

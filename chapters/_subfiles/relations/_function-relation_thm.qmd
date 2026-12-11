@@ -2,7 +2,7 @@
 #### Functions are relations with one output per input
 
 Let $A$ and $B$ be sets, and let $R$ be a relation from $A$ to $B$ (@def-binary-relation).
-Then $R$ is the graph (@def-graph) of a function $f : A \to B$ (@def-function)
+Then $R$ is the graph (@mcs:def-graph) of a function $f : A \to B$ (@mcs:def-function)
 if and only if each $a \in A$ is related by $R$ to exactly one $b \in B$.
 That function is then the only one whose graph is $R$.
 
@@ -18,7 +18,7 @@ That function is then the only one whose graph is $R$.
 Suppose $R = \set{(a, f(a)) : a \in A}$ for a function $f : A \to B$, and let $a \in A$.
 Then $a \mathrel{R} f(a)$.
 If also $a \mathrel{R} b$, then $(a, b) = (a', f(a'))$ for some $a' \in A$,
-so $a' = a$ and $b = f(a)$ (@def-ordered-pair).
+so $a' = a$ and $b = f(a)$ (@mcs:def-ordered-pair).
 So $f(a)$ is the only element of $B$ related to $a$.
 
 ($\Leftarrow$)

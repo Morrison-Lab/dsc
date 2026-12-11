@@ -1,15 +1,15 @@
 :::{#exm-equivalence-relation}
 #### Integers with an even difference
 
-On the [integers](#def-integers),
-define the [relation](#def-relation) $\sim$ by
-$a \sim b$ when $a - b$ is [even](#def-even-odd).
+On the [integers](@mcs:def-integers),
+define the [relation](@mcs:def-relation) $\sim$ by
+$a \sim b$ when $a - b$ is [even](@mcs:def-even-odd).
 For example, $7 \sim 3$, since $7 - 3 = 4 = 2 \cdot 2$,
-but $7 \not\sim 4$, since $7 - 4 = 3$ is [odd](#def-odd).
+but $7 \not\sim 4$, since $7 - 4 = 3$ is [odd](@mcs:def-odd).
 The relation $\sim$ is an [equivalence relation](#def-equivalence-relation).
 
 **[Reflexive](#def-reflexive).**
-For every [integer](#def-integers) $a$, $a - a = 0 = 2 \cdot 0$, so $a \sim a$.
+For every [integer](@mcs:def-integers) $a$, $a - a = 0 = 2 \cdot 0$, so $a \sim a$.
 
 **[Symmetric](#def-symmetric-relation).**
 Suppose $a \sim b$, so $a - b = 2k$ for some integer $k$.

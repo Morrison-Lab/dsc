@@ -8,7 +8,7 @@ M' = (S, \Sigma, \delta, s_0, S \setminus F)
 $$
 
 be the DFA with the same states, inputs, transitions and initial state, whose accepting states are the states that are not accepting in $M$.
-Then $L(M')$ (@def-automaton-language) is the complement (@def-complement) $\Sigma^* \setminus L(M)$ of $L(M)$ in $\Sigma^*$.
+Then $L(M')$ (@def-automaton-language) is the complement (@mcs:def-complement) $\Sigma^* \setminus L(M)$ of $L(M)$ in $\Sigma^*$.
 
 :::
 

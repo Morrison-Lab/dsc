@@ -2,7 +2,7 @@
 #### Preorder
 
 The **[preorder](https://en.wiktionary.org/wiki/preorder)** $\operatorname{preorder}(T)$ of a binary tree $T$ (@def-binary-tree) [@wikipedia_tree_traversal]
-is the list (@def-list) of the labels of its vertices defined recursively,
+is the list (@mcs:def-list) of the labels of its vertices defined recursively,
 following the recursive definition of binary trees:
 
 $$
@@ -12,7 +12,7 @@ $$
 \ea
 $$
 
-where $\operatorname{app}$ is the append (@def-append).
+where $\operatorname{app}$ is the append (@mcs:def-append).
 The root comes before its subtrees.
 
 :::

@@ -2,7 +2,7 @@
 #### Real numbers that differ by an integer
 
 On the real numbers $\reals$,
-let $x \sim y$ when $x - y$ is an integer (@def-integers).
+let $x \sim y$ when $x - y$ is an integer (@mcs:def-integers).
 For example, $3.25 \sim 0.25$, since $3.25 - 0.25 = 3$,
 but $0.75 \not\sim 0.25$, since $0.75 - 0.25 = 0.5$.
 The relation $\sim$ is an equivalence relation (@def-equivalence-relation).

@@ -3,7 +3,7 @@
 
 - Let $\operatorname{pad} : \set{0, 1}^* \to \set{0, 1}^*$ put a 0 at the end of a string,
   so $\operatorname{pad}(s) = s 0$, the string $s$ followed by $0$.
-  The order of a composition (@def-composition) matters:
+  The order of a composition (@mcs:def-composition) matters:
 
   $$
   \ba

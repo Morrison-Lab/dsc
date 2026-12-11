@@ -1,9 +1,9 @@
 ::: {#thm-inverse-bijective}
 #### A function has an inverse exactly when it is a bijection
 
-A function $f : A \to B$ (@def-function) has an inverse function (@def-inverse-function)
+A function $f : A \to B$ (@mcs:def-function) has an inverse function (@mcs:def-inverse-function)
 if and only if $f$ is bijective (@def-bijective).
-The graph (@def-graph) of the inverse function is then the inverse relation (@def-inverse-relation) of the graph of $f$.
+The graph (@mcs:def-graph) of the inverse function is then the inverse relation (@def-inverse-relation) of the graph of $f$.
 
 :::
 

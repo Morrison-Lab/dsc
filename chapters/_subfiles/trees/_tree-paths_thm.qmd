@@ -18,7 +18,7 @@ Let $G$ be a tree, and let $u$ and $v$ be vertices of $G$.
 Since $G$ is connected (@def-connected), there is a walk from $u$ to $v$,
 so there is a path from $u$ to $v$, by @thm-walk-path.
 
-Suppose, for contradiction (@def-proof-by-contradiction), that there are two different paths from $u$ to $v$,
+Suppose, for contradiction (@mcs:def-proof-by-contradiction), that there are two different paths from $u$ to $v$,
 written by their vertices (@rem-tree-simple) as
 
 $$

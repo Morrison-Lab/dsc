@@ -20,13 +20,13 @@ Since $v(u)$ was marked before $u$, $v(u) \ne u$.
 
 **$S$ has $n - 1$ edges.**
 There is one edge for each of the $n - 1$ vertices $u \ne s$.
-Suppose, for contradiction (@def-proof-by-contradiction), that two vertices $u \ne w$ give the same edge.
+Suppose, for contradiction (@mcs:def-proof-by-contradiction), that two vertices $u \ne w$ give the same edge.
 Then $w = v(u)$ and $u = v(w)$,
 so $w$ was marked before $u$ and $u$ was marked before $w$, which is impossible.
 So these $n - 1$ edges are all different.
 
 **$S$ is connected, and each level is the distance.**
-We show, by strong induction (@def-strong-induction) on the order in which the vertices are marked,
+We show, by strong induction (@mcs:def-strong-induction) on the order in which the vertices are marked,
 that for each vertex $u$ there is a path (@def-graph-path) in $S$ from $s$ to $u$ of length $\texttt{dist}[u]$,
 whose vertices were marked in the order of the path.
 For $s$, the path $s$ has length $0 = \texttt{dist}[s]$.

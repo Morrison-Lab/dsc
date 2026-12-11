@@ -2,7 +2,7 @@
 #### Postorder
 
 The **[postorder](https://en.wiktionary.org/wiki/postorder)** $\operatorname{postorder}(T)$ of a binary tree $T$ (@def-binary-tree) [@wikipedia_tree_traversal]
-is the list (@def-list) of the labels of its vertices defined recursively by
+is the list (@mcs:def-list) of the labels of its vertices defined recursively by
 
 $$
 \ba
