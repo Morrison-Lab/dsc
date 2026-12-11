@@ -1,0 +1,23 @@
+:::{#exm-congruence-mod-three-classes}
+#### The three classes of congruence modulo 3
+<!-- no-figure: three infinite sets listed in roster notation; nothing to plot -->
+
+By @mcs:thm-quotient-remainder, every [integer](@mcs:def-integers) has exactly one [remainder](@mcs:def-remainder) modulo $3$, and it is $0$, $1$ or $2$.
+So the sets
+
+$$
+\begin{aligned}
+R_0 &= \cb{\ldots, -6, -3, 0, 3, 6, \ldots}, \\
+R_1 &= \cb{\ldots, -5, -2, 1, 4, 7, \ldots}, \\
+R_2 &= \cb{\ldots, -4, -1, 2, 5, 8, \ldots}
+\end{aligned}
+$$ {#eq-mod-three-classes}
+
+of the integers with remainder $0$, $1$ and $2$ form a [partition](#def-set-partition) of the integers.
+Two integers are in the same one of these sets exactly when they have the same remainder modulo $3$,
+that is, when they are [congruent modulo $3$](@mcs:def-congruence).
+So by @thm-fundamental-equivalence, congruence modulo $3$ is an [equivalence relation](#def-equivalence-relation),
+the only one whose [classes](#def-equivalence-class) are $R_0$, $R_1$ and $R_2$:
+$[0] = R_0$, $[1] = R_1$ and $[2] = R_2$.
+
+:::
