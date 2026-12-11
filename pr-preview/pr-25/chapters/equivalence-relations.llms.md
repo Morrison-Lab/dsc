@@ -1,0 +1,234 @@
+# Equivalence Relations and Partitions
+
+Code
+
+Equivalence relations, equivalence classes, and the partitions they make
+
+Published
+
+Last modified: 2026-12-11 02:14:13 (PST)
+
+> **NOTE:**
+>
+> Equivalence relations and equivalence classes come from Kameron Decker Harris’s Fall 2026 lecture notes on relations. The definition of a partition follows the standard one cited with it. The exercises, the examples and the proofs are new.
+
+# 1 Equivalence relations
+
+> **NOTE:**
+>
+> **Exercise 1 (Words of the same length)** Let $K = {\mathopen{}\left\{\text{if}, \text{let}, \text{cond}, \text{list}, \text{cons}, \text{define}\right\}\mathclose{}}$, six words used in Racket, and on $K$ let $a \sim b$ when the words $a$ and $b$ have the same number of letters. Which words $a \in K$ have $a \sim \text{cond}$?
+
+> **NOTE:**
+>
+> *Solution 1*. The word cond has 4 letters. The words of $K$ with 4 letters are cond, list and cons, so these three are the words related to cond. The list includes cond itself, since cond has as many letters as cond.
+
+> **NOTE:**
+>
+> **Definition 1 (Equivalence relation)** Let $\sim$ be a [relation](https://morrison-lab.github.io/mcs/chapters/functions.html#def-relation) on a [set](https://morrison-lab.github.io/mcs/chapters/sets.html#def-set) $S$. The relation $\sim$ is an **[equivalence relation](https://en.wiktionary.org/wiki/equivalence_relation)** ([Wikipedia contributors 2026b](#ref-wikipedia_equivalence_relation)) if it is [reflexive](../chapters/relation-properties.llms.md#def-reflexive), [symmetric](../chapters/relation-properties.llms.md#def-symmetric-relation), and [transitive](../chapters/relation-properties.llms.md#def-transitive).
+
+> **NOTE:**
+>
+> **Example 1 (Having the same length is an equivalence relation)** The relation $\sim$ of [Exercise 1](#exr-same-length) is an equivalence relation ([Definition 1](#def-equivalence-relation)). Write $\operatorname{len}(a)$ for the length of the word $a$, its number of letters, as for the length of a list ([Definition 7 in Recursion (Math for Computer Science)](https://morrison-lab.github.io/mcs/chapters/recursion.html#def-list-length)), so that $a \sim b$ means $\operatorname{len}(a) = \operatorname{len}(b)$.
+>
+> **Reflexive.** For each word $a$, $\operatorname{len}(a) = \operatorname{len}(a)$, so $a \sim a$ ([Definition: Reflexive relation](../chapters/relation-properties.llms.md#def-reflexive)).
+>
+> **Symmetric.** If $\operatorname{len}(a) = \operatorname{len}(b)$, then $\operatorname{len}(b) = \operatorname{len}(a)$, so $a \sim b$ implies $b \sim a$ ([Definition: Symmetric relation](../chapters/relation-properties.llms.md#def-symmetric-relation)).
+>
+> **Transitive.** If $\operatorname{len}(a) = \operatorname{len}(b)$ and $\operatorname{len}(b) = \operatorname{len}(c)$, then $\operatorname{len}(a) = \operatorname{len}(c)$ ([Theorem: Equalities are transitive](https://morrison-lab.github.io/mds/algebra-basics.html#thm-equal-trans)), so $a \sim b$ and $b \sim c$ imply $a \sim c$ ([Definition: Transitive relation](../chapters/relation-properties.llms.md#def-transitive)).
+>
+> The relation $T$ of [Example: Words that share a letter](../chapters/relation-properties.llms.md#exm-shares-letter) is not an equivalence relation, since it is not transitive ([Example: Transitive or not](../chapters/relation-properties.llms.md#exm-transitive-or-not)).
+
+> **NOTE:**
+>
+> **Theorem 1 (Having the same value is an equivalence relation)** Let $f : A \to B$ be a function ([Definition 1 in Functions (Math for Computer Science)](https://morrison-lab.github.io/mcs/chapters/functions.html#def-function)), and on $A$ let $a \sim a'$ when $f(a) = f(a')$. Then $\sim$ is an equivalence relation ([Definition 1](#def-equivalence-relation)).
+
+> **NOTE:**
+>
+> *Proof*. The steps of [Example 1](#exm-same-length) work for any function in place of $\operatorname{len}$.
+>
+> **Reflexive.** For each $a \in A$, $f(a) = f(a)$, so $a \sim a$.
+>
+> **Symmetric.** If $a \sim a'$, then $f(a) = f(a')$, so $f(a') = f(a)$, and $a' \sim a$.
+>
+> **Transitive.** If $a \sim a'$ and $a' \sim a''$, then $f(a) = f(a')$ and $f(a') = f(a'')$, so $f(a) = f(a'')$ ([Theorem: Equalities are transitive](https://morrison-lab.github.io/mds/algebra-basics.html#thm-equal-trans)), and $a \sim a''$.
+
+> **NOTE:**
+>
+> **Example 2 (Real numbers that differ by an integer)** On the real numbers $\mathbb{R}$, let $x \sim y$ when $x - y$ is an integer ([Definition 6 in Inference and Direct Proof (Math for Computer Science)](https://morrison-lab.github.io/mcs/chapters/direct-proof.html#def-integers)). For example, $3.25 \sim 0.25$, since $3.25 - 0.25 = 3$, but $0.75 \not\sim 0.25$, since $0.75 - 0.25 = 0.5$. The relation $\sim$ is an equivalence relation ([Definition 1](#def-equivalence-relation)).
+>
+> **Reflexive.** For every real number $x$, $x - x = 0$, which is an integer, so $x \sim x$.
+>
+> **Symmetric.** Suppose $x \sim y$, so $x - y = n$ for some integer $n$. Then $y - x = -(x - y) = -n$, which is an integer, so $y \sim x$.
+>
+> **Transitive.** Suppose $x \sim y$ and $y \sim z$, so $x - y = m$ and $y - z = n$ for some integers $m$ and $n$. Then
+>
+> $$\begin{aligned}
+> x - z
+> &= (x - y) + (y - z)
+> && \text{(the } y \text{ terms cancel)}
+> \\
+> &= m + n,
+> && \text{(} x - y = m \text{ and } y - z = n \text{)}
+> \end{aligned}$$
+>
+> which is an integer, so $x \sim z$.
+
+> **NOTE:**
+>
+> **Example 3 (Integers with an even difference)** On the [integers](https://morrison-lab.github.io/mcs/chapters/direct-proof.html#def-integers), define the [relation](https://morrison-lab.github.io/mcs/chapters/functions.html#def-relation) $\sim$ by $a \sim b$ when $a - b$ is [even](https://morrison-lab.github.io/mcs/chapters/direct-proof.html#def-even-odd). For example, $7 \sim 3$, since $7 - 3 = 4 = 2 \cdot 2$, but $7 \not\sim 4$, since $7 - 4 = 3$ is [odd](https://morrison-lab.github.io/mcs/chapters/direct-proof.html#def-odd). The relation $\sim$ is an [equivalence relation](#def-equivalence-relation).
+>
+> **[Reflexive](../chapters/relation-properties.llms.md#def-reflexive).** For every [integer](https://morrison-lab.github.io/mcs/chapters/direct-proof.html#def-integers) $a$, $a - a = 0 = 2 \cdot 0$, so $a \sim a$.
+>
+> **[Symmetric](../chapters/relation-properties.llms.md#def-symmetric-relation).** Suppose $a \sim b$, so $a - b = 2k$ for some integer $k$. Then
+>
+> $$\begin{aligned}
+> b - a
+> &= -(a - b)
+> && \text{(negate the difference)}
+> \\
+> &= -2k
+> && \text{(} a - b = 2k \text{)}
+> \\
+> &= 2(-k),
+> && \text{(factor out } 2 \text{)}
+> \end{aligned}$$
+>
+> and $-k$ is an integer, so $b \sim a$.
+>
+> **[Transitive](../chapters/relation-properties.llms.md#def-transitive).** Suppose $a \sim b$ and $b \sim c$, so $a - b = 2j$ and $b - c = 2k$ for some integers $j$ and $k$. Then
+>
+> $$\begin{aligned}
+> a - c
+> &= (a - b) + (b - c)
+> && \text{(the } b \text{ terms cancel)}
+> \\
+> &= 2j + 2k
+> && \text{(} a - b = 2j \text{ and } b - c = 2k \text{)}
+> \\
+> &= 2(j + k),
+> && \text{(distributive law)}
+> \end{aligned}$$
+>
+> and $j + k$ is an integer, so $a \sim c$.
+
+> **NOTE:**
+>
+> **Definition 2 (Equivalence class)** Let $\sim$ be an [equivalence relation](#def-equivalence-relation) on a [set](https://morrison-lab.github.io/mcs/chapters/sets.html#def-set) $S$, and let $a \in S$. The **[equivalence class](https://en.wiktionary.org/wiki/equivalence_class)** ([Wikipedia contributors 2026a](#ref-wikipedia_equivalence_class)) of $a$ is the set of elements of $S$ related to $a$:
+>
+> $$[a] \stackrel{\text{def}}{=}{\mathopen{}\left\{b \in S : b \sim a\right\}\mathclose{}}.$$
+
+> **NOTE:**
+>
+> **Example 4 (Equivalence classes of two relations)**  
+>
+> - For the relation $\sim$ of [Example 1](#exm-same-length), the equivalence class ([Definition 2](#def-equivalence-class)) of cond is the set found in [Solution 1](#sol-same-length),
+>
+>   $$[\text{cond}] = {\mathopen{}\left\{\text{cond}, \text{list}, \text{cons}\right\}\mathclose{}},$$
+>
+>   and $[\text{list}]$ and $[\text{cons}]$ are the same set. The other classes are $[\text{if}] = {\mathopen{}\left\{\text{if}\right\}\mathclose{}}$, $[\text{let}] = {\mathopen{}\left\{\text{let}\right\}\mathclose{}}$ and $[\text{define}] = {\mathopen{}\left\{\text{define}\right\}\mathclose{}}$, so the relation has four different equivalence classes.
+>
+> - For the relation $\sim$ of [Example 2](#exm-integer-difference), the class of $0.25$ holds the real numbers $y$ with $y - 0.25$ an integer:
+>
+>   $$[0.25] = {\mathopen{}\left\{0.25 + n : n \in \mathbb{Z}\right\}\mathclose{}} = {\mathopen{}\left\{\ldots, -1.75, -0.75, 0.25, 1.25, 2.25, \ldots\right\}\mathclose{}}.$$
+>
+>   The class $[3.25]$ is the same set, and the class $[0]$ is the set of integers.
+
+> **NOTE:**
+>
+> **Example 5 (Equivalence classes of integers with an even difference)** Let $\sim$ be the [equivalence relation](#def-equivalence-relation) of [Example 3](#exm-equivalence-relation) on the [integers](https://morrison-lab.github.io/mcs/chapters/direct-proof.html#def-integers). The [equivalence class](#def-equivalence-class) $[0]$ holds the integers $b$ with $b - 0$ even, which are the [even integers](https://morrison-lab.github.io/mcs/chapters/direct-proof.html#def-even-odd): $[0] = \mathopen{}\left\{\ldots, -4, -2, 0, 2, 4, \ldots\right\}\mathclose{}$. The class $[1]$ holds the integers $b$ with $b - 1$ even, which are the [odd integers](https://morrison-lab.github.io/mcs/chapters/direct-proof.html#def-odd): $[1] = \mathopen{}\left\{\ldots, -3, -1, 1, 3, 5, \ldots\right\}\mathclose{}$. The class $[2]$ is the same [set](https://morrison-lab.github.io/mcs/chapters/sets.html#def-set) as $[0]$, since $2 \sim 0$.
+
+> **NOTE:**
+>
+> **Theorem 2 (Related elements have the same class)** Let $\sim$ be an equivalence relation on a set $S$ ([Definition 1](#def-equivalence-relation)), and let $a, b \in S$. Then $a \sim b$ if and only if $[a] = [b]$ ([Definition 2](#def-equivalence-class)).
+
+> **NOTE:**
+>
+> *Proof*. ($\Leftarrow$) Suppose $[a] = [b]$. Since $\sim$ is reflexive, $a \sim a$, so $a \in [a]$. So $a \in [b]$, which means $a \sim b$.
+>
+> ($\Rightarrow$) Suppose $a \sim b$. We show $[a] = [b]$ by double inclusion ([Theorem 2 in Proofs with Sets (Math for Computer Science)](https://morrison-lab.github.io/mcs/chapters/set-proofs.html#thm-double-inclusion)).
+>
+> - Let $x \in [a]$, so $x \sim a$. Since $a \sim b$ and $\sim$ is transitive, $x \sim b$, so $x \in [b]$. So $[a] \subseteq [b]$.
+> - Let $x \in [b]$, so $x \sim b$. Since $\sim$ is symmetric, $a \sim b$ gives $b \sim a$, and then transitivity gives $x \sim a$, so $x \in [a]$. So $[b] \subseteq [a]$.
+
+# 2 Partitions
+
+> **NOTE:**
+>
+> **Exercise 2 (Grouping words by their first letter)** Split the words of the set $K$ of [Exercise 1](#exr-same-length) into groups, so that each word is in exactly one group, and two words are in the same group exactly when they start with the same letter. List the groups.
+
+> **NOTE:**
+>
+> *Solution 2*. The first letters are i, l, c and d, which give four groups:
+>
+> $${\mathopen{}\left\{\text{if}\right\}\mathclose{}}, \quad {\mathopen{}\left\{\text{let}, \text{list}\right\}\mathclose{}}, \quad {\mathopen{}\left\{\text{cond}, \text{cons}\right\}\mathclose{}}, \quad {\mathopen{}\left\{\text{define}\right\}\mathclose{}}.$$
+>
+> Every word of $K$ is in one of them, and no word is in two.
+
+> **NOTE:**
+>
+> **Definition 3 (Partition of a set)** Let $S$ be a set. A **partition** of $S$ ([Wikipedia contributors 2026c](#ref-wikipedia_partition_of_a_set)) is a collection $\mathcal{C}$ ([Definition 27 in Sets (Math for Computer Science)](https://morrison-lab.github.io/mcs/chapters/sets.html#def-collection)) of subsets of $S$ such that
+>
+> - every set in $\mathcal{C}$ is nonempty;
+> - any two different sets in $\mathcal{C}$ are disjoint: their intersection ([Definition 37 in Sets (Math for Computer Science)](https://morrison-lab.github.io/mcs/chapters/sets.html#def-intersection)) is empty;
+> - every element of $S$ is in some set in $\mathcal{C}$.
+>
+> So each element of $S$ is in exactly one set in $\mathcal{C}$.
+
+> **NOTE:**
+>
+> **Example 6 (Partitions and collections that are not partitions)**  
+>
+> - The four groups of [Solution 2](#sol-first-letter) are a partition ([Definition 3](#def-set-partition)) of $K$.
+> - The collection ${\mathopen{}\left\{{\mathopen{}\left\{\text{if}, \text{let}\right\}\mathclose{}}, {\mathopen{}\left\{\text{let}, \text{list}, \text{cond}, \text{cons}, \text{define}\right\}\mathclose{}}\right\}\mathclose{}}$ is not a partition of $K$, since let is in both of its sets.
+> - The collection ${\mathopen{}\left\{{\mathopen{}\left\{\text{if}\right\}\mathclose{}}, {\mathopen{}\left\{\text{let}, \text{list}\right\}\mathclose{}}, {\mathopen{}\left\{\text{cond}, \text{cons}\right\}\mathclose{}}\right\}\mathclose{}}$ is not a partition of $K$, since define is in none of its sets.
+> - The set of even integers and the set of odd integers ([Definition 10 in Inference and Direct Proof (Math for Computer Science)](https://morrison-lab.github.io/mcs/chapters/direct-proof.html#def-even-odd)) form a partition of $\mathbb{Z}$, since every integer is even or odd, and none is both.
+
+> **NOTE:**
+>
+> **Theorem 3 (Equivalence classes form a partition)** Let $\sim$ be an equivalence relation on a set $S$ ([Definition 1](#def-equivalence-relation)). Then the collection of the different equivalence classes $[a]$, for $a \in S$ ([Definition 2](#def-equivalence-class)), is a partition of $S$ ([Definition 3](#def-set-partition)).
+
+> **NOTE:**
+>
+> *Proof*. Each class $[a]$ is a subset of $S$, by [Definition 2](#def-equivalence-class). We check the three conditions of [Definition 3](#def-set-partition).
+>
+> **Nonempty.** Since $\sim$ is reflexive, $a \sim a$, so $a \in [a]$.
+>
+> **Different classes are disjoint.** Let $[a]$ and $[b]$ be two classes that share an element $x$. Then $x \sim a$ and $x \sim b$. Since $\sim$ is symmetric, $a \sim x$, and since $\sim$ is transitive, $a \sim b$. So $[a] = [b]$, by [Theorem 2](#thm-related-classes). So two different classes share no element.
+>
+> **Every element is in a class.** Each $a \in S$ is in its own class $[a]$, as in the first step.
+
+> **NOTE:**
+>
+> **Theorem 4 (A partition gives an equivalence relation)** Let $\mathcal{C}$ be a partition of a set $S$ ([Definition 3](#def-set-partition)), and on $S$ let $a \sim b$ when $a$ and $b$ are in the same set in $\mathcal{C}$. Then $\sim$ is an equivalence relation ([Definition 1](#def-equivalence-relation)), and its equivalence classes ([Definition 2](#def-equivalence-class)) are exactly the sets in $\mathcal{C}$.
+
+> **NOTE:**
+>
+> *Proof*. **Reflexive.** Each $a \in S$ is in some set in $\mathcal{C}$, so $a$ and $a$ are in the same set, and $a \sim a$.
+>
+> **Symmetric.** If $a$ and $b$ are in the same set in $\mathcal{C}$, then so are $b$ and $a$.
+>
+> **Transitive.** Suppose $a \sim b$ and $b \sim c$: $a$ and $b$ are in a set $X \in \mathcal{C}$, and $b$ and $c$ are in a set $Y \in \mathcal{C}$. Then $b \in X \cap Y$. Different sets in $\mathcal{C}$ are disjoint, so $X = Y$, and $a$ and $c$ are both in $X$, so $a \sim c$.
+>
+> **Each class is a set in** $\mathcal{C}$. Let $a \in S$, and let $X$ be the set in $\mathcal{C}$ that holds $a$. An element $b$ has $b \sim a$ exactly when $b$ is in the set that holds $a$, which is $X$. So $[a] = X$.
+>
+> **Each set in** $\mathcal{C}$ is a class. Let $X \in \mathcal{C}$. Since $X$ is nonempty, it holds some element $a$, and then $X = [a]$, by the previous step.
+
+> **NOTE:**
+>
+> **Example 7 (Starting with the same letter)** By [Theorem 4](#thm-partition-equivalence), the partition of $K$ in [Solution 2](#sol-first-letter) gives the equivalence relation “starts with the same letter as”, whose equivalence classes are the four groups. For example, $[\text{let}] = {\mathopen{}\left\{\text{let}, \text{list}\right\}\mathclose{}}$. By [Theorem 3](#thm-classes-partition), the relation “has the same length as” of [Example 1](#exm-same-length) gives the partition of $K$ into its four classes from [Example 4](#exm-equivalence-classes), which is a different partition of the same set.
+
+# Definitions on this page
+
+- [Definition 1 (Equivalence relation)](#def-equivalence-relation)
+- [Definition 2 (Equivalence class)](#def-equivalence-class)
+- [Definition 3 (Partition of a set)](#def-set-partition)
+
+# References
+
+Wikipedia contributors. 2026a. *Equivalence Class — Wikipedia, the Free Encyclopedia*. <https://en.wikipedia.org/wiki/Equivalence_class>.
+
+Wikipedia contributors. 2026b. *Equivalence Relation — Wikipedia, the Free Encyclopedia*. <https://en.wikipedia.org/wiki/Equivalence_relation>.
+
+Wikipedia contributors. 2026c. *Partition of a Set — Wikipedia, the Free Encyclopedia*. <https://en.wikipedia.org/wiki/Partition_of_a_set>.
+
+Back to top
