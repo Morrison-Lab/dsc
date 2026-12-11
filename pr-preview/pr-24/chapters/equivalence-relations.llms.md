@@ -6,7 +6,7 @@ Equivalence relations, equivalence classes, and the partitions they make
 
 Published
 
-Last modified: 2026-12-11 02:07:49 (PST)
+Last modified: 2026-12-11 02:13:54 (PST)
 
 > **NOTE:**
 >
@@ -223,7 +223,7 @@ Last modified: 2026-12-11 02:07:49 (PST)
 >
 > Let $\mathcal{C}$ be a partition of $S$. By [Theorem 4](#thm-partition-equivalence), the relation “$a$ and $b$ are in the same set in $\mathcal{C}$” is an equivalence relation whose classes are exactly the sets in $\mathcal{C}$. So at least one equivalence relation has $\mathcal{C}$ as its classes.
 >
-> For uniqueness, let $\sim$ be any equivalence relation on $S$ whose classes are exactly the sets in $\mathcal{C}$, and let $a, b \in S$. By [Theorem 2](#thm-related-classes), $a \sim b$ if and only if $[a] = [b]$. The class $[a]$ is the set in $\mathcal{C}$ that holds $a$, and $[b]$ is the set in $\mathcal{C}$ that holds $b$, so $[a] = [b]$ exactly when $a$ and $b$ are in the same set in $\mathcal{C}$. So $\sim$ relates the same pairs as the relation of [Theorem 4](#thm-partition-equivalence), and the two are the same relation.
+> For uniqueness, let $\sim$ be any equivalence relation on $S$ whose classes are exactly the sets in $\mathcal{C}$, and let $a, b \in S$. By [Theorem 2](#thm-related-classes), $a \sim b$ if and only if $[a] = [b]$. Since $\sim$ is reflexive, $a \in [a]$, and $[a]$ is a set in $\mathcal{C}$. The sets in $\mathcal{C}$ are disjoint, so $[a]$ is the only set in $\mathcal{C}$ that holds $a$. Likewise, $[b]$ is the only set in $\mathcal{C}$ that holds $b$, so $[a] = [b]$ exactly when $a$ and $b$ are in the same set in $\mathcal{C}$. So $\sim$ relates the same pairs as the relation of [Theorem 4](#thm-partition-equivalence), and the two are the same relation.
 
 > **NOTE:**
 >
