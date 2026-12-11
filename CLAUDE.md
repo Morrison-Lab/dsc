@@ -43,6 +43,13 @@ Authoritative style guides:
   and one at the end, of the later topics that build on them;
   it fetches the diagrams from csci201's `topic-neighborhoods.json` (the `topic-neighborhoods: url:` in `_quarto.yml`), which csci201's `tools/course_connections.py` writes from its `data/course-connections.yml`.
   To change a page's diagram, change that YAML in csci201
+- `_extensions/Morrison-Lab/course-notes/` --- HTML only: adds a "WWU courses" note to the end of each page that the CSCI 201 topic map names,
+  listing the courses whose topics link to the page's topics, each linked to its catalog entry
+  (from [`Morrison-Lab/course-notes`](https://github.com/Morrison-Lab/course-notes), which mcs vendors too;
+  update it with `quarto add Morrison-Lab/course-notes`, not by hand).
+  It reads csci201's `data/course-connections.yml` at render time (cached for an hour in `.quarto/course-notes/`)
+  and matches a page by the topics' `url` against `course-notes: site-url:` in `_quarto.yml`;
+  to change a page's note, change that YAML in csci201
 - `tools/racket-engine.R`, `tools/racket-pieces.R`, `tools/racket-eval.rkt`, `chapters/_subfiles/_racket-setup.qmd` --- the knitr engine that runs `{racket}` chunks, copied from mcs (mcs#131);
   a chapter with racket chunks includes `_racket-setup.qmd` once, after the macros include.
   mcs is the source: change these there and copy them back
