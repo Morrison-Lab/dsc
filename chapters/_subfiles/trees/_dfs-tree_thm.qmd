@@ -22,7 +22,7 @@ If two vertices $u \ne w$ gave the same edge, then $w = v(u)$ and $u = v(w)$,
 so the call on $w$ started before the call on $u$, and the call on $u$ started before the call on $w$, which is impossible.
 
 **$S$ is connected.**
-By strong induction (@def-strong-induction) on the order in which the calls start,
+By strong induction (@mcs:def-strong-induction) on the order in which the calls start,
 there is a walk in $S$ from $s$ to each vertex $u$:
 for $u = s$ the walk $s$, and for $u \ne s$ a walk from $s$ to $v(u)$, whose call started earlier,
 followed by the edge $\set{v(u), u}$.

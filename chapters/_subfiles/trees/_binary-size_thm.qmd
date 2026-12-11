@@ -15,7 +15,7 @@ $$
 
 ::: proof
 
-We use structural induction (@def-structural-induction) on $T$.
+We use structural induction (@mcs:def-structural-induction) on $T$.
 
 **Base case.**
 $\operatorname{size}(\mathtt{nil}) = 0 = 2^{-1 + 1} - 1$.

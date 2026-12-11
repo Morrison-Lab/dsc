@@ -25,7 +25,7 @@ So, given an edge and one of its endpoints, there is a trail of greatest length 
 That trail cannot be extended, so it is a circuit, by @lem-stuck-trail.
 So $G$ has at least one circuit.
 Let $C$ be a circuit $v_0, e_1, v_1, \ldots, e_n, v_n$ of greatest length in $G$.
-Suppose, for contradiction (@def-proof-by-contradiction), that some edge $h$ is not in $C$.
+Suppose, for contradiction (@mcs:def-proof-by-contradiction), that some edge $h$ is not in $C$.
 
 *Some edge that is not in $C$ has an endpoint on $C$.*
 Let $y$ be an endpoint of $h$.

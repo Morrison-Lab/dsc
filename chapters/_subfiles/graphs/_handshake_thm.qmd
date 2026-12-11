@@ -7,7 +7,7 @@ $$
 \sum_{v \in V} \deg(v) = 2 \card{E},
 $$
 
-where $\deg(v)$ is the degree (@def-degree) of $v$ and $\card{E}$ is the number of edges (@def-cardinality).
+where $\deg(v)$ is the degree (@def-degree) of $v$ and $\card{E}$ is the number of edges (@mcs:def-cardinality).
 It is called the handshake theorem [@wikipedia_handshaking_lemma]
 because, when the vertices are the people at a party and the edges are the handshakes between them,
 it says that the numbers of hands that the people shook add up to twice the number of handshakes.

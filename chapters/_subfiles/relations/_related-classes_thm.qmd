@@ -19,7 +19,7 @@ So $a \in [b]$, which means $a \sim b$.
 
 ($\Rightarrow$)
 Suppose $a \sim b$.
-We show $[a] = [b]$ by double inclusion (@thm-double-inclusion).
+We show $[a] = [b]$ by double inclusion (@mcs:thm-double-inclusion).
 
 - Let $x \in [a]$, so $x \sim a$.
   Since $a \sim b$ and $\sim$ is transitive, $x \sim b$, so $x \in [b]$.

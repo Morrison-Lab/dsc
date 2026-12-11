@@ -1,7 +1,7 @@
 ::: {#exm-racket-evaluate}
 #### Evaluating a parse tree in Racket
 
-In Racket, store a parse tree (@def-parse-tree) as a number for a leaf,
+In Racket, store a parse tree (@mcs:def-parse-tree) as a number for a leaf,
 and as a list `(op a b)` for an operation `op` with operands `a` and `b`.
 The tree of @fig-expression is `'(* (- 7 2) (+ 3 (* 4 2)))`.
 These functions compute its value, working from the leaves up:

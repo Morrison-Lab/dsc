@@ -12,7 +12,7 @@ It has three parts:
   is the P versus NP problem [@wikipedia_p_versus_np_problem], which no one had solved as of 2026.
 - *automata theory* makes "computer" and "problem" precise, so that the other two parts can prove things about them.
   A computer becomes an abstract machine, called an *automaton* (plural *automata*),
-  and a problem becomes the question of which strings (@def-string) the machine answers yes for.
+  and a problem becomes the question of which strings (@mcs:def-string) the machine answers yes for.
 
 The halting problem and the P versus NP problem are about machines that can do anything a general program can,
 called Turing machines [@wikipedia_turing_machine].

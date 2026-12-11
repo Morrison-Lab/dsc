@@ -14,11 +14,11 @@ In particular, there is then a path from $u$ to $v$.
 ::: proof
 
 The lengths of the walks from $u$ to $v$, each plus 1, form a nonempty set of positive integers,
-so that set has a smallest element (@rem-well-ordering),
+so that set has a smallest element (@mcs:rem-well-ordering),
 and subtracting 1 from it gives the smallest length of a walk from $u$ to $v$.
 Let $v_0, e_1, v_1, \ldots, e_n, v_n$ be a walk from $u$ to $v$ of that smallest length $n$.
 
-Suppose, for contradiction (@def-proof-by-contradiction), that it is not a path.
+Suppose, for contradiction (@mcs:def-proof-by-contradiction), that it is not a path.
 Then $v_i = v_j$ for some $i < j$.
 Leaving out the part between them gives the sequence
 

@@ -3,7 +3,7 @@
 
 Let $M = (S, \Sigma, \delta, s_0)$ be a state machine (@def-state-machine),
 let $s \in S$,
-and let $w = x_1 x_2 \cdots x_n$ be a string (@def-string) of $n \ge 0$ inputs $x_i \in \Sigma$.
+and let $w = x_1 x_2 \cdots x_n$ be a string (@mcs:def-string) of $n \ge 0$ inputs $x_i \in \Sigma$.
 The **[run](https://en.wiktionary.org/wiki/run)** of $M$ on $w$ from $s$ [@wikipedia_deterministic_finite_automaton] is the sequence of states
 
 $$

@@ -3,7 +3,7 @@
 
 Let $G$ be a graph (@def-graph-vertices-edges) or a directed graph (@def-directed-graph) with no parallel edges (@def-parallel-edges),
 given by an adjacency list (@def-adjacency-list), and let $s$ be a vertex of $G$.
-**[Depth-first search](https://en.wiktionary.org/wiki/depth-first_search)** [@wikipedia_depth_first_search] from $s$ is the recursive algorithm (@def-recursive-algorithm) `dfs`,
+**[Depth-first search](https://en.wiktionary.org/wiki/depth-first_search)** [@wikipedia_depth_first_search] from $s$ is the recursive algorithm (@mcs:def-recursive-algorithm) `dfs`,
 called as `dfs(G, s)` with no vertex marked:
 
 ```text

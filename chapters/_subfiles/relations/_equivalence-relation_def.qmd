@@ -1,7 +1,7 @@
 :::{#def-equivalence-relation}
 #### Equivalence relation
 
-Let $\sim$ be a [relation](#def-relation) on a [set](#def-set) $S$.
+Let $\sim$ be a [relation](@mcs:def-relation) on a [set](@mcs:def-set) $S$.
 The relation $\sim$ is an **[equivalence relation](https://en.wiktionary.org/wiki/equivalence_relation)**
 [@wikipedia_equivalence_relation]
 if it is [reflexive](#def-reflexive),

@@ -20,7 +20,7 @@ Also $w \ne u$, since a tree has no loops (@rem-tree-simple).
   By @thm-tree-paths it is the path from $r$ to $w$, so $u$ is the parent of $w$.
 - If $w$ is on this path, then $w = p_i$ for some $i < m$.
   If $i = m - 1$, then $w$ is the parent of $u$.
-  Suppose, for contradiction (@def-proof-by-contradiction), that $i \le m - 2$.
+  Suppose, for contradiction (@mcs:def-proof-by-contradiction), that $i \le m - 2$.
   Then $p_i, p_{i + 1}, \ldots, p_m, p_i$, whose last step uses the edge $\set{u, w}$,
   is a closed walk of length $m - i + 1 \ge 3$
   whose vertices before the last one are all different.

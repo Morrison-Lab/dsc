@@ -1,7 +1,7 @@
 :::{#def-transitive}
 #### Transitive relation
 
-Let $\sim$ be a [relation](#def-relation) on a [set](#def-set) $S$.
+Let $\sim$ be a [relation](@mcs:def-relation) on a [set](@mcs:def-set) $S$.
 The relation $\sim$ is **transitive**
 [@wikipedia_transitive_relation]
 if,

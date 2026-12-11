@@ -3,7 +3,7 @@
 
 The relation $\sim$ of @exr-same-length is an equivalence relation (@def-equivalence-relation).
 Write $\operatorname{len}(a)$ for the length of the word $a$, its number of letters,
-as for the length of a list (@def-list-length),
+as for the length of a list (@mcs:def-list-length),
 so that $a \sim b$ means $\operatorname{len}(a) = \operatorname{len}(b)$.
 
 **Reflexive.**

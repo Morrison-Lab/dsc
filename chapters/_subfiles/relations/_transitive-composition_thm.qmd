@@ -17,7 +17,7 @@ Suppose $R$ is transitive, and let $(a, c) \in R^2 = R \circ R$.
 By the definition of composition (@def-relation-composition),
 $a \mathrel{R} b$ and $b \mathrel{R} c$ for some $b \in S$.
 Since $R$ is transitive, $a \mathrel{R} c$.
-So $R^2 \subseteq R$ (@def-subset).
+So $R^2 \subseteq R$ (@mcs:def-subset).
 
 ($\Leftarrow$)
 Suppose $R^2 \subseteq R$,
