@@ -6,7 +6,7 @@ Vertices and edges, loops and parallel edges, directed graphs, and degree
 
 Published
 
-Last modified: 2026-12-10 18:27:22 (PST)
+Last modified: 2026-12-10 19:04:32 (PST)
 
 > **NOTE:**
 >
@@ -41,7 +41,7 @@ Last modified: 2026-12-10 18:27:22 (PST)
 >
 > **Definition 1 (Graph)** A **[graph](https://en.wiktionary.org/wiki/graph)** $G = (V, E)$ ([Wikipedia contributors 2026c](#ref-wikipedia_graph_discrete_mathematics)) consists of
 >
-> - a nonempty finite set $V$ ([Definition: Finite set](https://morrison-lab.github.io/mcs/chapters/sets.html#def-finite-set)), whose elements are called the *vertices* of $G$;
+> - a nonempty finite set $V$ ([Definition 10 in Sets (Math for Computer Science)](https://morrison-lab.github.io/mcs/chapters/sets.html#def-finite-set)), whose elements are called the *vertices* of $G$;
 > - a finite set $E$, whose elements are called the *edges* of $G$;
 > - for each edge, a set of one or two vertices, called the *endpoints* of the edge.
 >
@@ -63,7 +63,7 @@ Last modified: 2026-12-10 18:27:22 (PST)
 >
 > *Remark 1* (A drawing is not the graph). A graph ([Definition 1](#def-graph-vertices-edges)) says only which vertices are the endpoints of which edges. A drawing of it adds things that are not part of the graph: where the points are, how long and how curved the lines are, and whether two lines cross. Two drawings that put the points in different places draw the same graph, as long as they join the same pairs of points.
 >
-> Graphs here are different objects from graphs of functions ([Definition: Graph of a function](https://morrison-lab.github.io/mcs/chapters/functions.html#def-graph)), just as directed graphs of relations were ([Remark: Two uses of the word “graph”](../chapters/functions-as-relations.llms.md#rem-graph-words)).
+> Graphs here are different objects from graphs of functions ([Definition 10 in Functions (Math for Computer Science)](https://morrison-lab.github.io/mcs/chapters/functions.html#def-graph)), just as directed graphs of relations were ([Remark: Two uses of the word “graph”](../chapters/functions-as-relations.llms.md#rem-graph-words)).
 
 > **NOTE:**
 >
@@ -120,7 +120,7 @@ Last modified: 2026-12-10 18:27:22 (PST)
 > - a finite set $E$ of edges;
 > - for each edge, a vertex where it *starts* and a vertex where it *ends*.
 >
-> An edge that starts at $u$ and ends at $v$ goes *from* $u$ *to* $v$. Two different edges of a directed graph are parallel edges ([Definition 3](#def-parallel-edges)) if they start at the same vertex and end at the same vertex. When $G$ has no parallel edges, we write each edge from $u$ to $v$ as the ordered pair $(u, v)$ ([Definition: Ordered pair](https://morrison-lab.github.io/mcs/chapters/sets.html#def-ordered-pair)). An edge that starts and ends at the same vertex is a loop, as in [Definition 2](#def-graph-loop).
+> An edge that starts at $u$ and ends at $v$ goes *from* $u$ *to* $v$. Two different edges of a directed graph are parallel edges ([Definition 3](#def-parallel-edges)) if they start at the same vertex and end at the same vertex. When $G$ has no parallel edges, we write each edge from $u$ to $v$ as the ordered pair $(u, v)$ ([Definition 31 in Sets (Math for Computer Science)](https://morrison-lab.github.io/mcs/chapters/sets.html#def-ordered-pair)). An edge that starts and ends at the same vertex is a loop, as in [Definition 2](#def-graph-loop).
 
 > **NOTE:**
 >
@@ -204,7 +204,7 @@ Last modified: 2026-12-10 18:27:22 (PST)
 >
 > $$\sum_{v \in V} \deg(v) = 2 {\mathopen{}\left|E\right|\mathclose{}},$$
 >
-> where $\deg(v)$ is the degree ([Definition 9](#def-degree)) of $v$ and ${\mathopen{}\left|E\right|\mathclose{}}$ is the number of edges ([Definition: Cardinality](https://morrison-lab.github.io/mcs/chapters/sets.html#def-cardinality)). It is called the handshake theorem ([Wikipedia contributors 2026d](#ref-wikipedia_handshaking_lemma)) because, when the vertices are the people at a party and the edges are the handshakes between them, it says that the numbers of hands that the people shook add up to twice the number of handshakes.
+> where $\deg(v)$ is the degree ([Definition 9](#def-degree)) of $v$ and ${\mathopen{}\left|E\right|\mathclose{}}$ is the number of edges ([Definition 11 in Sets (Math for Computer Science)](https://morrison-lab.github.io/mcs/chapters/sets.html#def-cardinality)). It is called the handshake theorem ([Wikipedia contributors 2026d](#ref-wikipedia_handshaking_lemma)) because, when the vertices are the people at a party and the edges are the handshakes between them, it says that the numbers of hands that the people shook add up to twice the number of handshakes.
 
 > **NOTE:**
 >
@@ -230,7 +230,7 @@ Last modified: 2026-12-10 18:27:22 (PST)
 >
 > $$\sum_{v \in O} \deg(v) = 2 {\mathopen{}\left|E\right|\mathclose{}} - \sum_{v \in N} \deg(v).$$
 >
-> The right side is an even number minus a sum of even numbers, so it is even ([Definition: Even integer](https://morrison-lab.github.io/mcs/chapters/direct-proof.html#def-even-odd)). The left side is a sum of ${\mathopen{}\left|O\right|\mathclose{}}$ odd numbers. Pair the odd numbers off two at a time. The sum of each pair is even. If ${\mathopen{}\left|O\right|\mathclose{}}$ were odd, one odd number would be left over, and the left side would be an even number plus an odd number, which is odd. So ${\mathopen{}\left|O\right|\mathclose{}}$ cannot be odd, and it is even.
+> The right side is an even number minus a sum of even numbers, so it is even ([Definition 10 in Inference and Direct Proof (Math for Computer Science)](https://morrison-lab.github.io/mcs/chapters/direct-proof.html#def-even-odd)). The left side is a sum of ${\mathopen{}\left|O\right|\mathclose{}}$ odd numbers. Pair the odd numbers off two at a time. The sum of each pair is even. If ${\mathopen{}\left|O\right|\mathclose{}}$ were odd, one odd number would be left over, and the left side would be an even number plus an odd number, which is odd. So ${\mathopen{}\left|O\right|\mathclose{}}$ cannot be odd, and it is even.
 
 > **NOTE:**
 >

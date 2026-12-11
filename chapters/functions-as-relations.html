@@ -196,6 +196,16 @@ div.csl-indent {
 </script><link href="../site_libs/pagedtable-1.1/css/pagedtable.css" rel="stylesheet">
 <script src="../site_libs/pagedtable-1.1/js/pagedtable.js"></script><meta name="rainbow-parens" data-math="true" data-code="*">
 <script type="application/json" id="xref-previews-config">{"kinds":["def","thm","lem","cor","prp","cnj","exm","exr","sol","rem","alg","fig","tbl","lst","eq","sec"],"sites":["https://morrison-lab.github.io/"]}</script><style>
+div.callout-exr.callout {
+  border-left-color: #FFA500;
+}
+div.callout-exr.callout-style-default .callout-header {
+  background-color: rgba(255, 165, 0, 0.13);
+}
+div.callout-exr .callout-toggle::before {  background-image: url('data:image/svg+xml,<svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="rgb(33, 37, 41)" class="bi bi-chevron-down" viewBox="0 0 16 16"><path fill-rule="evenodd" d="M1.646 4.646a.5.5 0 0 1 .708 0L8 10.293l5.646-5.647a.5.5 0 0 1 .708.708l-6 6a.5.5 0 0 1-.708 0l-6-6a.5.5 0 0 1 0-.708z"/></svg>');}
+div.callout-exr.callout-style-default .callout-icon::before, div.callout-exr.callout-titled .callout-icon::before {
+  background-image: url('data:image/svg+xml,<svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="%23FFA500" class="bi bi-exclamation-triangle" viewBox="0 0 16 16"><path d="M7.938 2.016A.13.13 0 0 1 8.002 2a.13.13 0 0 1 .063.016.146.146 0 0 1 .054.057l6.857 11.667c.036.06.035.124.002.183a.163.163 0 0 1-.054.06.116.116 0 0 1-.066.017H1.146a.115.115 0 0 1-.066-.017.163.163 0 0 1-.054-.06.176.176 0 0 1 .002-.183L7.884 2.073a.147.147 0 0 1 .054-.057zm1.044-.45a1.13 1.13 0 0 0-1.96 0L.165 13.233c-.457.778.091 1.767.98 1.767h13.713c.889 0 1.438-.99.98-1.767L8.982 1.566z"/></svg>');
+}
 div.callout-lem.callout {
   border-left-color: #1565C0;
 }
@@ -205,16 +215,6 @@ div.callout-lem.callout-style-default .callout-header {
 div.callout-lem .callout-toggle::before {  background-image: url('data:image/svg+xml,<svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="rgb(33, 37, 41)" class="bi bi-chevron-down" viewBox="0 0 16 16"><path fill-rule="evenodd" d="M1.646 4.646a.5.5 0 0 1 .708 0L8 10.293l5.646-5.647a.5.5 0 0 1 .708.708l-6 6a.5.5 0 0 1-.708 0l-6-6a.5.5 0 0 1 0-.708z"/></svg>');}
 div.callout-lem.callout-style-default .callout-icon::before, div.callout-lem.callout-titled .callout-icon::before {
   background-image: url('data:image/svg+xml,<svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="%231565C0" class="bi bi-exclamation-triangle" viewBox="0 0 16 16"><path d="M7.938 2.016A.13.13 0 0 1 8.002 2a.13.13 0 0 1 .063.016.146.146 0 0 1 .054.057l6.857 11.667c.036.06.035.124.002.183a.163.163 0 0 1-.054.06.116.116 0 0 1-.066.017H1.146a.115.115 0 0 1-.066-.017.163.163 0 0 1-.054-.06.176.176 0 0 1 .002-.183L7.884 2.073a.147.147 0 0 1 .054-.057zm1.044-.45a1.13 1.13 0 0 0-1.96 0L.165 13.233c-.457.778.091 1.767.98 1.767h13.713c.889 0 1.438-.99.98-1.767L8.982 1.566z"/></svg>');
-}
-div.callout-remark.callout {
-  border-left-color: #AD1457;
-}
-div.callout-remark.callout-style-default .callout-header {
-  background-color: rgba(173, 20, 87, 0.13);
-}
-div.callout-remark .callout-toggle::before {  background-image: url('data:image/svg+xml,<svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="rgb(33, 37, 41)" class="bi bi-chevron-down" viewBox="0 0 16 16"><path fill-rule="evenodd" d="M1.646 4.646a.5.5 0 0 1 .708 0L8 10.293l5.646-5.647a.5.5 0 0 1 .708.708l-6 6a.5.5 0 0 1-.708 0l-6-6a.5.5 0 0 1 0-.708z"/></svg>');}
-div.callout-remark.callout-style-default .callout-icon::before, div.callout-remark.callout-titled .callout-icon::before {
-  background-image: url('data:image/svg+xml,<svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="%23AD1457" class="bi bi-exclamation-triangle" viewBox="0 0 16 16"><path d="M7.938 2.016A.13.13 0 0 1 8.002 2a.13.13 0 0 1 .063.016.146.146 0 0 1 .054.057l6.857 11.667c.036.06.035.124.002.183a.163.163 0 0 1-.054.06.116.116 0 0 1-.066.017H1.146a.115.115 0 0 1-.066-.017.163.163 0 0 1-.054-.06.176.176 0 0 1 .002-.183L7.884 2.073a.147.147 0 0 1 .054-.057zm1.044-.45a1.13 1.13 0 0 0-1.96 0L.165 13.233c-.457.778.091 1.767.98 1.767h13.713c.889 0 1.438-.99.98-1.767L8.982 1.566z"/></svg>');
 }
 div.callout-solution.callout {
   border-left-color: #4E342E;
@@ -226,16 +226,6 @@ div.callout-solution .callout-toggle::before {  background-image: url('data:imag
 div.callout-solution.callout-style-default .callout-icon::before, div.callout-solution.callout-titled .callout-icon::before {
   background-image: url('data:image/svg+xml,<svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="%234E342E" class="bi bi-exclamation-triangle" viewBox="0 0 16 16"><path d="M7.938 2.016A.13.13 0 0 1 8.002 2a.13.13 0 0 1 .063.016.146.146 0 0 1 .054.057l6.857 11.667c.036.06.035.124.002.183a.163.163 0 0 1-.054.06.116.116 0 0 1-.066.017H1.146a.115.115 0 0 1-.066-.017.163.163 0 0 1-.054-.06.176.176 0 0 1 .002-.183L7.884 2.073a.147.147 0 0 1 .054-.057zm1.044-.45a1.13 1.13 0 0 0-1.96 0L.165 13.233c-.457.778.091 1.767.98 1.767h13.713c.889 0 1.438-.99.98-1.767L8.982 1.566z"/></svg>');
 }
-div.callout-cnj.callout {
-  border-left-color: #558B2F;
-}
-div.callout-cnj.callout-style-default .callout-header {
-  background-color: rgba(85, 139, 47, 0.13);
-}
-div.callout-cnj .callout-toggle::before {  background-image: url('data:image/svg+xml,<svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="rgb(33, 37, 41)" class="bi bi-chevron-down" viewBox="0 0 16 16"><path fill-rule="evenodd" d="M1.646 4.646a.5.5 0 0 1 .708 0L8 10.293l5.646-5.647a.5.5 0 0 1 .708.708l-6 6a.5.5 0 0 1-.708 0l-6-6a.5.5 0 0 1 0-.708z"/></svg>');}
-div.callout-cnj.callout-style-default .callout-icon::before, div.callout-cnj.callout-titled .callout-icon::before {
-  background-image: url('data:image/svg+xml,<svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="%23558B2F" class="bi bi-exclamation-triangle" viewBox="0 0 16 16"><path d="M7.938 2.016A.13.13 0 0 1 8.002 2a.13.13 0 0 1 .063.016.146.146 0 0 1 .054.057l6.857 11.667c.036.06.035.124.002.183a.163.163 0 0 1-.054.06.116.116 0 0 1-.066.017H1.146a.115.115 0 0 1-.066-.017.163.163 0 0 1-.054-.06.176.176 0 0 1 .002-.183L7.884 2.073a.147.147 0 0 1 .054-.057zm1.044-.45a1.13 1.13 0 0 0-1.96 0L.165 13.233c-.457.778.091 1.767.98 1.767h13.713c.889 0 1.438-.99.98-1.767L8.982 1.566z"/></svg>');
-}
 div.callout-proof.callout {
   border-left-color: #37474F;
 }
@@ -245,6 +235,16 @@ div.callout-proof.callout-style-default .callout-header {
 div.callout-proof .callout-toggle::before {  background-image: url('data:image/svg+xml,<svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="rgb(33, 37, 41)" class="bi bi-chevron-down" viewBox="0 0 16 16"><path fill-rule="evenodd" d="M1.646 4.646a.5.5 0 0 1 .708 0L8 10.293l5.646-5.647a.5.5 0 0 1 .708.708l-6 6a.5.5 0 0 1-.708 0l-6-6a.5.5 0 0 1 0-.708z"/></svg>');}
 div.callout-proof.callout-style-default .callout-icon::before, div.callout-proof.callout-titled .callout-icon::before {
   background-image: url('data:image/svg+xml,<svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="%2337474F" class="bi bi-exclamation-triangle" viewBox="0 0 16 16"><path d="M7.938 2.016A.13.13 0 0 1 8.002 2a.13.13 0 0 1 .063.016.146.146 0 0 1 .054.057l6.857 11.667c.036.06.035.124.002.183a.163.163 0 0 1-.054.06.116.116 0 0 1-.066.017H1.146a.115.115 0 0 1-.066-.017.163.163 0 0 1-.054-.06.176.176 0 0 1 .002-.183L7.884 2.073a.147.147 0 0 1 .054-.057zm1.044-.45a1.13 1.13 0 0 0-1.96 0L.165 13.233c-.457.778.091 1.767.98 1.767h13.713c.889 0 1.438-.99.98-1.767L8.982 1.566z"/></svg>');
+}
+div.callout-prp.callout {
+  border-left-color: #827717;
+}
+div.callout-prp.callout-style-default .callout-header {
+  background-color: rgba(130, 119, 23, 0.13);
+}
+div.callout-prp .callout-toggle::before {  background-image: url('data:image/svg+xml,<svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="rgb(33, 37, 41)" class="bi bi-chevron-down" viewBox="0 0 16 16"><path fill-rule="evenodd" d="M1.646 4.646a.5.5 0 0 1 .708 0L8 10.293l5.646-5.647a.5.5 0 0 1 .708.708l-6 6a.5.5 0 0 1-.708 0l-6-6a.5.5 0 0 1 0-.708z"/></svg>');}
+div.callout-prp.callout-style-default .callout-icon::before, div.callout-prp.callout-titled .callout-icon::before {
+  background-image: url('data:image/svg+xml,<svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="%23827717" class="bi bi-exclamation-triangle" viewBox="0 0 16 16"><path d="M7.938 2.016A.13.13 0 0 1 8.002 2a.13.13 0 0 1 .063.016.146.146 0 0 1 .054.057l6.857 11.667c.036.06.035.124.002.183a.163.163 0 0 1-.054.06.116.116 0 0 1-.066.017H1.146a.115.115 0 0 1-.066-.017.163.163 0 0 1-.054-.06.176.176 0 0 1 .002-.183L7.884 2.073a.147.147 0 0 1 .054-.057zm1.044-.45a1.13 1.13 0 0 0-1.96 0L.165 13.233c-.457.778.091 1.767.98 1.767h13.713c.889 0 1.438-.99.98-1.767L8.982 1.566z"/></svg>');
 }
 div.callout-def.callout {
   border-left-color: #1B5E20;
@@ -256,25 +256,15 @@ div.callout-def .callout-toggle::before {  background-image: url('data:image/svg
 div.callout-def.callout-style-default .callout-icon::before, div.callout-def.callout-titled .callout-icon::before {
   background-image: url('data:image/svg+xml,<svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="%231B5E20" class="bi bi-exclamation-triangle" viewBox="0 0 16 16"><path d="M7.938 2.016A.13.13 0 0 1 8.002 2a.13.13 0 0 1 .063.016.146.146 0 0 1 .054.057l6.857 11.667c.036.06.035.124.002.183a.163.163 0 0 1-.054.06.116.116 0 0 1-.066.017H1.146a.115.115 0 0 1-.066-.017.163.163 0 0 1-.054-.06.176.176 0 0 1 .002-.183L7.884 2.073a.147.147 0 0 1 .054-.057zm1.044-.45a1.13 1.13 0 0 0-1.96 0L.165 13.233c-.457.778.091 1.767.98 1.767h13.713c.889 0 1.438-.99.98-1.767L8.982 1.566z"/></svg>');
 }
-div.callout-exr.callout {
-  border-left-color: #FFA500;
+div.callout-cnj.callout {
+  border-left-color: #558B2F;
 }
-div.callout-exr.callout-style-default .callout-header {
-  background-color: rgba(255, 165, 0, 0.13);
+div.callout-cnj.callout-style-default .callout-header {
+  background-color: rgba(85, 139, 47, 0.13);
 }
-div.callout-exr .callout-toggle::before {  background-image: url('data:image/svg+xml,<svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="rgb(33, 37, 41)" class="bi bi-chevron-down" viewBox="0 0 16 16"><path fill-rule="evenodd" d="M1.646 4.646a.5.5 0 0 1 .708 0L8 10.293l5.646-5.647a.5.5 0 0 1 .708.708l-6 6a.5.5 0 0 1-.708 0l-6-6a.5.5 0 0 1 0-.708z"/></svg>');}
-div.callout-exr.callout-style-default .callout-icon::before, div.callout-exr.callout-titled .callout-icon::before {
-  background-image: url('data:image/svg+xml,<svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="%23FFA500" class="bi bi-exclamation-triangle" viewBox="0 0 16 16"><path d="M7.938 2.016A.13.13 0 0 1 8.002 2a.13.13 0 0 1 .063.016.146.146 0 0 1 .054.057l6.857 11.667c.036.06.035.124.002.183a.163.163 0 0 1-.054.06.116.116 0 0 1-.066.017H1.146a.115.115 0 0 1-.066-.017.163.163 0 0 1-.054-.06.176.176 0 0 1 .002-.183L7.884 2.073a.147.147 0 0 1 .054-.057zm1.044-.45a1.13 1.13 0 0 0-1.96 0L.165 13.233c-.457.778.091 1.767.98 1.767h13.713c.889 0 1.438-.99.98-1.767L8.982 1.566z"/></svg>');
-}
-div.callout-prp.callout {
-  border-left-color: #827717;
-}
-div.callout-prp.callout-style-default .callout-header {
-  background-color: rgba(130, 119, 23, 0.13);
-}
-div.callout-prp .callout-toggle::before {  background-image: url('data:image/svg+xml,<svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="rgb(33, 37, 41)" class="bi bi-chevron-down" viewBox="0 0 16 16"><path fill-rule="evenodd" d="M1.646 4.646a.5.5 0 0 1 .708 0L8 10.293l5.646-5.647a.5.5 0 0 1 .708.708l-6 6a.5.5 0 0 1-.708 0l-6-6a.5.5 0 0 1 0-.708z"/></svg>');}
-div.callout-prp.callout-style-default .callout-icon::before, div.callout-prp.callout-titled .callout-icon::before {
-  background-image: url('data:image/svg+xml,<svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="%23827717" class="bi bi-exclamation-triangle" viewBox="0 0 16 16"><path d="M7.938 2.016A.13.13 0 0 1 8.002 2a.13.13 0 0 1 .063.016.146.146 0 0 1 .054.057l6.857 11.667c.036.06.035.124.002.183a.163.163 0 0 1-.054.06.116.116 0 0 1-.066.017H1.146a.115.115 0 0 1-.066-.017.163.163 0 0 1-.054-.06.176.176 0 0 1 .002-.183L7.884 2.073a.147.147 0 0 1 .054-.057zm1.044-.45a1.13 1.13 0 0 0-1.96 0L.165 13.233c-.457.778.091 1.767.98 1.767h13.713c.889 0 1.438-.99.98-1.767L8.982 1.566z"/></svg>');
+div.callout-cnj .callout-toggle::before {  background-image: url('data:image/svg+xml,<svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="rgb(33, 37, 41)" class="bi bi-chevron-down" viewBox="0 0 16 16"><path fill-rule="evenodd" d="M1.646 4.646a.5.5 0 0 1 .708 0L8 10.293l5.646-5.647a.5.5 0 0 1 .708.708l-6 6a.5.5 0 0 1-.708 0l-6-6a.5.5 0 0 1 0-.708z"/></svg>');}
+div.callout-cnj.callout-style-default .callout-icon::before, div.callout-cnj.callout-titled .callout-icon::before {
+  background-image: url('data:image/svg+xml,<svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="%23558B2F" class="bi bi-exclamation-triangle" viewBox="0 0 16 16"><path d="M7.938 2.016A.13.13 0 0 1 8.002 2a.13.13 0 0 1 .063.016.146.146 0 0 1 .054.057l6.857 11.667c.036.06.035.124.002.183a.163.163 0 0 1-.054.06.116.116 0 0 1-.066.017H1.146a.115.115 0 0 1-.066-.017.163.163 0 0 1-.054-.06.176.176 0 0 1 .002-.183L7.884 2.073a.147.147 0 0 1 .054-.057zm1.044-.45a1.13 1.13 0 0 0-1.96 0L.165 13.233c-.457.778.091 1.767.98 1.767h13.713c.889 0 1.438-.99.98-1.767L8.982 1.566z"/></svg>');
 }
 div.callout-exm.callout {
   border-left-color: #6A1B9A;
@@ -295,6 +285,16 @@ div.callout-cor.callout-style-default .callout-header {
 div.callout-cor .callout-toggle::before {  background-image: url('data:image/svg+xml,<svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="rgb(33, 37, 41)" class="bi bi-chevron-down" viewBox="0 0 16 16"><path fill-rule="evenodd" d="M1.646 4.646a.5.5 0 0 1 .708 0L8 10.293l5.646-5.647a.5.5 0 0 1 .708.708l-6 6a.5.5 0 0 1-.708 0l-6-6a.5.5 0 0 1 0-.708z"/></svg>');}
 div.callout-cor.callout-style-default .callout-icon::before, div.callout-cor.callout-titled .callout-icon::before {
   background-image: url('data:image/svg+xml,<svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="%2300838F" class="bi bi-exclamation-triangle" viewBox="0 0 16 16"><path d="M7.938 2.016A.13.13 0 0 1 8.002 2a.13.13 0 0 1 .063.016.146.146 0 0 1 .054.057l6.857 11.667c.036.06.035.124.002.183a.163.163 0 0 1-.054.06.116.116 0 0 1-.066.017H1.146a.115.115 0 0 1-.066-.017.163.163 0 0 1-.054-.06.176.176 0 0 1 .002-.183L7.884 2.073a.147.147 0 0 1 .054-.057zm1.044-.45a1.13 1.13 0 0 0-1.96 0L.165 13.233c-.457.778.091 1.767.98 1.767h13.713c.889 0 1.438-.99.98-1.767L8.982 1.566z"/></svg>');
+}
+div.callout-remark.callout {
+  border-left-color: #AD1457;
+}
+div.callout-remark.callout-style-default .callout-header {
+  background-color: rgba(173, 20, 87, 0.13);
+}
+div.callout-remark .callout-toggle::before {  background-image: url('data:image/svg+xml,<svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="rgb(33, 37, 41)" class="bi bi-chevron-down" viewBox="0 0 16 16"><path fill-rule="evenodd" d="M1.646 4.646a.5.5 0 0 1 .708 0L8 10.293l5.646-5.647a.5.5 0 0 1 .708.708l-6 6a.5.5 0 0 1-.708 0l-6-6a.5.5 0 0 1 0-.708z"/></svg>');}
+div.callout-remark.callout-style-default .callout-icon::before, div.callout-remark.callout-titled .callout-icon::before {
+  background-image: url('data:image/svg+xml,<svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="%23AD1457" class="bi bi-exclamation-triangle" viewBox="0 0 16 16"><path d="M7.938 2.016A.13.13 0 0 1 8.002 2a.13.13 0 0 1 .063.016.146.146 0 0 1 .054.057l6.857 11.667c.036.06.035.124.002.183a.163.163 0 0 1-.054.06.116.116 0 0 1-.066.017H1.146a.115.115 0 0 1-.066-.017.163.163 0 0 1-.054-.06.176.176 0 0 1 .002-.183L7.884 2.073a.147.147 0 0 1 .054-.057zm1.044-.45a1.13 1.13 0 0 0-1.96 0L.165 13.233c-.457.778.091 1.767.98 1.767h13.713c.889 0 1.438-.99.98-1.767L8.982 1.566z"/></svg>');
 }
 </style>
 <script src="https://cdnjs.cloudflare.com/polyfill/v3/polyfill.min.js?features=es6"></script><script defer="" src="https://cdn.jsdelivr.net/npm/mathjax@4/tex-chtml.js" type="text/javascript"></script><script type="text/javascript">
@@ -855,7 +855,7 @@ window.Quarto = {
     <div>
     <div class="quarto-title-meta-heading">Published</div>
     <div class="quarto-title-meta-contents">
-      <p class="date">Last modified: 2026-12-10 18:27:22 (PST)</p>
+      <p class="date">Last modified: 2026-12-10 19:04:32 (PST)</p>
     </div>
   </div>
   
@@ -915,7 +915,7 @@ The paths are relative to chapters/, where knitr runs a chapter's chunks. --><di
 <div id="callout-2" class="callout-2-contents callout-collapse collapse">
 <div class="callout-body-container callout-body">
 <div id="sol-beats-one" class="proof solution">
-<p><span class="proof-title"><em>Solution 1</em>. </span>Exactly one each: rock beats only scissors, paper beats only rock, and scissors beats only paper. So “the element that <span class="math inline">\(a\)</span> beats” names one element of <span class="math inline">\(G\)</span> for each <span class="math inline">\(a \in G\)</span>, which is what a function (<a href="https://morrison-lab.github.io/mcs/chapters/functions.html#def-function">Definition: Function, map, mapping, transformation</a>) from <span class="math inline">\(G\)</span> to <span class="math inline">\(G\)</span> does.</p>
+<p><span class="proof-title"><em>Solution 1</em>. </span>Exactly one each: rock beats only scissors, paper beats only rock, and scissors beats only paper. So “the element that <span class="math inline">\(a\)</span> beats” names one element of <span class="math inline">\(G\)</span> for each <span class="math inline">\(a \in G\)</span>, which is what a function (<a href="https://morrison-lab.github.io/mcs/chapters/functions.html#def-function" class="cross-site-xref">Definition&nbsp;1 in Functions (Math for Computer Science)</a>) from <span class="math inline">\(G\)</span> to <span class="math inline">\(G\)</span> does.</p>
 </div>
 </div>
 </div>
@@ -927,7 +927,7 @@ The paths are relative to chapters/, where knitr runs a chapter's chunks. --><di
 </div>
 <div class="callout-body-container">
 <div id="exm-graph-length" class="theorem example">
-<p><span class="theorem-title"><strong>Example 1 (The graph of a length function)</strong></span> Let <span class="math inline">\(\operatorname{len}_K : K \to \mathbb{N}\)</span> (<a href="https://morrison-lab.github.io/mcs/chapters/functions.html#def-function">Definition: Function, map, mapping, transformation</a>, <a href="https://morrison-lab.github.io/mcs/chapters/sets.html#def-natural-numbers">Definition: Natural numbers</a>) give the length of each word of the set <span class="math inline">\(K\)</span> of <a href="../chapters/equivalence-relations.html#exr-same-length">Exercise: Words of the same length</a>, so <span class="math inline">\(\operatorname{len}_K(a) = \operatorname{len}(a)\)</span>, as in <a href="../chapters/equivalence-relations.html#exm-same-length">Example: Having the same length is an equivalence relation</a>. Its <a href="https://morrison-lab.github.io/mcs/chapters/functions.html#def-domain">domain</a> is <span class="math inline">\(K\)</span> and its <a href="https://morrison-lab.github.io/mcs/chapters/functions.html#def-codomain">codomain</a> is <span class="math inline">\(\mathbb{N}\)</span>. Its graph (<a href="https://morrison-lab.github.io/mcs/chapters/functions.html#def-graph">Definition: Graph of a function</a>) is the set of six pairs</p>
+<p><span class="theorem-title"><strong>Example 1 (The graph of a length function)</strong></span> Let <span class="math inline">\(\operatorname{len}_K : K \to \mathbb{N}\)</span> (<a href="https://morrison-lab.github.io/mcs/chapters/functions.html#def-function" class="cross-site-xref">Definition&nbsp;1 in Functions (Math for Computer Science)</a>, <a href="https://morrison-lab.github.io/mcs/chapters/sets.html#def-natural-numbers" class="cross-site-xref">Definition&nbsp;3 in Sets (Math for Computer Science)</a>) give the length of each word of the set <span class="math inline">\(K\)</span> of <a href="../chapters/equivalence-relations.html#exr-same-length">Exercise: Words of the same length</a>, so <span class="math inline">\(\operatorname{len}_K(a) = \operatorname{len}(a)\)</span>, as in <a href="../chapters/equivalence-relations.html#exm-same-length">Example: Having the same length is an equivalence relation</a>. Its <a href="https://morrison-lab.github.io/mcs/chapters/functions.html#def-domain" class="cross-site-xref">domain</a> is <span class="math inline">\(K\)</span> and its <a href="https://morrison-lab.github.io/mcs/chapters/functions.html#def-codomain" class="cross-site-xref">codomain</a> is <span class="math inline">\(\mathbb{N}\)</span>. Its graph (<a href="https://morrison-lab.github.io/mcs/chapters/functions.html#def-graph" class="cross-site-xref">Definition&nbsp;10 in Functions (Math for Computer Science)</a>) is the set of six pairs</p>
 <p><span class="math display">\[
 {\mathopen{}\left\{(\text{if}, 2), (\text{let}, 3), (\text{cond}, 4), (\text{list}, 4), (\text{cons}, 4), (\text{define}, 6)\right\}\mathclose{}},
 \]</span></p>
@@ -943,7 +943,7 @@ The paths are relative to chapters/, where knitr runs a chapter's chunks. --><di
 </div>
 <div class="callout-body-container">
 <div id="rem-graph-words" class="proof remark">
-<p><span class="proof-title"><em>Remark 1</em> (Two uses of the word “graph”). </span>The graph of a function (<a href="https://morrison-lab.github.io/mcs/chapters/functions.html#def-graph">Definition: Graph of a function</a>) is a set of ordered pairs: the relation that the function gives. The directed graph of a relation (<a href="../chapters/relations.html#def-relation-digraph">Definition: Directed graph of a relation</a>) is a drawing of a relation on a set, with points and arrows. The two share a word but are different things. For a function from a set to itself, the directed graph of its graph draws one arrow from each point.</p>
+<p><span class="proof-title"><em>Remark 1</em> (Two uses of the word “graph”). </span>The graph of a function (<a href="https://morrison-lab.github.io/mcs/chapters/functions.html#def-graph" class="cross-site-xref">Definition&nbsp;10 in Functions (Math for Computer Science)</a>) is a set of ordered pairs: the relation that the function gives. The directed graph of a relation (<a href="../chapters/relations.html#def-relation-digraph">Definition: Directed graph of a relation</a>) is a drawing of a relation on a set, with points and arrows. The two share a word but are different things. For a function from a set to itself, the directed graph of its graph draws one arrow from each point.</p>
 </div>
 </div>
 </div>
@@ -955,7 +955,7 @@ The paths are relative to chapters/, where knitr runs a chapter's chunks. --><di
 </div>
 <div class="callout-body-container">
 <div id="thm-function-relation" class="theorem">
-<p><span class="theorem-title"><strong>Theorem 1 (Functions are relations with one output per input)</strong></span> Let <span class="math inline">\(A\)</span> and <span class="math inline">\(B\)</span> be sets, and let <span class="math inline">\(R\)</span> be a relation from <span class="math inline">\(A\)</span> to <span class="math inline">\(B\)</span> (<a href="../chapters/relations.html#def-binary-relation">Definition: Relation from one set to another</a>). Then <span class="math inline">\(R\)</span> is the graph (<a href="https://morrison-lab.github.io/mcs/chapters/functions.html#def-graph">Definition: Graph of a function</a>) of a function <span class="math inline">\(f : A \to B\)</span> (<a href="https://morrison-lab.github.io/mcs/chapters/functions.html#def-function">Definition: Function, map, mapping, transformation</a>) if and only if each <span class="math inline">\(a \in A\)</span> is related by <span class="math inline">\(R\)</span> to exactly one <span class="math inline">\(b \in B\)</span>. That function is then the only one whose graph is <span class="math inline">\(R\)</span>.</p>
+<p><span class="theorem-title"><strong>Theorem 1 (Functions are relations with one output per input)</strong></span> Let <span class="math inline">\(A\)</span> and <span class="math inline">\(B\)</span> be sets, and let <span class="math inline">\(R\)</span> be a relation from <span class="math inline">\(A\)</span> to <span class="math inline">\(B\)</span> (<a href="../chapters/relations.html#def-binary-relation">Definition: Relation from one set to another</a>). Then <span class="math inline">\(R\)</span> is the graph (<a href="https://morrison-lab.github.io/mcs/chapters/functions.html#def-graph" class="cross-site-xref">Definition&nbsp;10 in Functions (Math for Computer Science)</a>) of a function <span class="math inline">\(f : A \to B\)</span> (<a href="https://morrison-lab.github.io/mcs/chapters/functions.html#def-function" class="cross-site-xref">Definition&nbsp;1 in Functions (Math for Computer Science)</a>) if and only if each <span class="math inline">\(a \in A\)</span> is related by <span class="math inline">\(R\)</span> to exactly one <span class="math inline">\(b \in B\)</span>. That function is then the only one whose graph is <span class="math inline">\(R\)</span>.</p>
 </div>
 </div>
 </div>
@@ -973,7 +973,7 @@ The paths are relative to chapters/, where knitr runs a chapter's chunks. --><di
 <div id="callout-3" class="callout-3-contents callout-collapse collapse">
 <div class="callout-body-container callout-body">
 <div class="proof">
-<p><span class="proof-title"><em>Proof</em>. </span>(<span class="math inline">\(\Rightarrow\)</span>) Suppose <span class="math inline">\(R = {\mathopen{}\left\{(a, f(a)) : a \in A\right\}\mathclose{}}\)</span> for a function <span class="math inline">\(f : A \to B\)</span>, and let <span class="math inline">\(a \in A\)</span>. Then <span class="math inline">\(a \mathrel{R} f(a)\)</span>. If also <span class="math inline">\(a \mathrel{R} b\)</span>, then <span class="math inline">\((a, b) = (a', f(a'))\)</span> for some <span class="math inline">\(a' \in A\)</span>, so <span class="math inline">\(a' = a\)</span> and <span class="math inline">\(b = f(a)\)</span> (<a href="https://morrison-lab.github.io/mcs/chapters/sets.html#def-ordered-pair">Definition: Ordered pair</a>). So <span class="math inline">\(f(a)\)</span> is the only element of <span class="math inline">\(B\)</span> related to <span class="math inline">\(a\)</span>.</p>
+<p><span class="proof-title"><em>Proof</em>. </span>(<span class="math inline">\(\Rightarrow\)</span>) Suppose <span class="math inline">\(R = {\mathopen{}\left\{(a, f(a)) : a \in A\right\}\mathclose{}}\)</span> for a function <span class="math inline">\(f : A \to B\)</span>, and let <span class="math inline">\(a \in A\)</span>. Then <span class="math inline">\(a \mathrel{R} f(a)\)</span>. If also <span class="math inline">\(a \mathrel{R} b\)</span>, then <span class="math inline">\((a, b) = (a', f(a'))\)</span> for some <span class="math inline">\(a' \in A\)</span>, so <span class="math inline">\(a' = a\)</span> and <span class="math inline">\(b = f(a)\)</span> (<a href="https://morrison-lab.github.io/mcs/chapters/sets.html#def-ordered-pair" class="cross-site-xref">Definition&nbsp;31 in Sets (Math for Computer Science)</a>). So <span class="math inline">\(f(a)\)</span> is the only element of <span class="math inline">\(B\)</span> related to <span class="math inline">\(a\)</span>.</p>
 <p>(<span class="math inline">\(\Leftarrow\)</span>) Suppose each <span class="math inline">\(a \in A\)</span> is related to exactly one element of <span class="math inline">\(B\)</span>, and let <span class="math inline">\(f(a)\)</span> be that element. Then <span class="math inline">\(f\)</span> assigns exactly one element of <span class="math inline">\(B\)</span> to each <span class="math inline">\(a \in A\)</span>, so it is a function <span class="math inline">\(f : A \to B\)</span>. Its graph is <span class="math inline">\(R\)</span>, since <span class="math inline">\((a, b) \in R\)</span> exactly when <span class="math inline">\(b\)</span> is the element related to <span class="math inline">\(a\)</span>, which is <span class="math inline">\(f(a)\)</span>.</p>
 <p>Two functions <span class="math inline">\(f, g : A \to B\)</span> with the same graph <span class="math inline">\(R\)</span> have <span class="math inline">\(f(a) = g(a)\)</span> for every <span class="math inline">\(a \in A\)</span>, since each is the one element related to <span class="math inline">\(a\)</span> by <span class="math inline">\(R\)</span>. So they are the same function.</p>
 </div>
@@ -1045,8 +1045,8 @@ The paths are relative to chapters/, where knitr runs a chapter's chunks. --><di
 <div id="exm-domain-image" class="theorem example">
 <p><span class="theorem-title"><strong>Example 4 (The images of two functions)</strong></span> &nbsp;</p>
 <ul>
-<li>The function <span class="math inline">\(\operatorname{len}_K : K \to \mathbb{N}\)</span> of <a href="#exm-graph-length" class="quarto-xref">Example&nbsp;1</a> has the image (<a href="https://morrison-lab.github.io/mcs/chapters/functions.html#def-image">Definition: Image</a>) <span class="math inline">\(\operatorname{len}_K(K) = {\mathopen{}\left\{2, 3, 4, 6\right\}\mathclose{}}\)</span>, the lengths that occur. Most natural numbers, such as 1 and 5, are in its codomain (<a href="https://morrison-lab.github.io/mcs/chapters/functions.html#def-codomain">Definition: Codomain</a>) <span class="math inline">\(\mathbb{N}\)</span> but not in its image.</li>
-<li>The function <span class="math inline">\(b : G \to G\)</span> of <a href="#exm-function-or-not" class="quarto-xref">Example&nbsp;2</a> has <a href="https://morrison-lab.github.io/mcs/chapters/functions.html#def-domain">domain</a> and codomain <span class="math inline">\(G\)</span>, and its image is all of <span class="math inline">\(G\)</span>, since each element of <span class="math inline">\(G\)</span> is beaten by some element.</li>
+<li>The function <span class="math inline">\(\operatorname{len}_K : K \to \mathbb{N}\)</span> of <a href="#exm-graph-length" class="quarto-xref">Example&nbsp;1</a> has the image (<a href="https://morrison-lab.github.io/mcs/chapters/functions.html#def-image" class="cross-site-xref">Definition&nbsp;11 in Functions (Math for Computer Science)</a>) <span class="math inline">\(\operatorname{len}_K(K) = {\mathopen{}\left\{2, 3, 4, 6\right\}\mathclose{}}\)</span>, the lengths that occur. Most natural numbers, such as 1 and 5, are in its codomain (<a href="https://morrison-lab.github.io/mcs/chapters/functions.html#def-codomain" class="cross-site-xref">Definition&nbsp;9 in Functions (Math for Computer Science)</a>) <span class="math inline">\(\mathbb{N}\)</span> but not in its image.</li>
+<li>The function <span class="math inline">\(b : G \to G\)</span> of <a href="#exm-function-or-not" class="quarto-xref">Example&nbsp;2</a> has <a href="https://morrison-lab.github.io/mcs/chapters/functions.html#def-domain" class="cross-site-xref">domain</a> and codomain <span class="math inline">\(G\)</span>, and its image is all of <span class="math inline">\(G\)</span>, since each element of <span class="math inline">\(G\)</span> is beaten by some element.</li>
 </ul>
 </div>
 </div>
@@ -1059,7 +1059,7 @@ The paths are relative to chapters/, where knitr runs a chapter's chunks. --><di
 </div>
 <div class="callout-body-container">
 <div id="exr-dup-odd" class="theorem exercise">
-<p><span class="theorem-title"><strong>Exercise 2 (Writing a string twice)</strong></span> Let <span class="math inline">\({\mathopen{}\left\{0, 1\right\}\mathclose{}}^*\)</span> be the set of strings over the alphabet <span class="math inline">\({\mathopen{}\left\{0, 1\right\}\mathclose{}}\)</span> (<a href="https://morrison-lab.github.io/mcs/chapters/recursion.html#def-string">Definition: String</a>, <a href="https://morrison-lab.github.io/mcs/chapters/recursion.html#def-alphabet">Definition: Alphabet</a>), and let <span class="math inline">\(\operatorname{dup} : {\mathopen{}\left\{0, 1\right\}\mathclose{}}^* \to {\mathopen{}\left\{0, 1\right\}\mathclose{}}^*\)</span> write a string twice: <span class="math inline">\(\operatorname{dup}(s) = s s\)</span>, the string <span class="math inline">\(s\)</span> followed by <span class="math inline">\(s\)</span>. For example, <span class="math inline">\(\operatorname{dup}(01) = 0101\)</span>. Is there a string <span class="math inline">\(s \in {\mathopen{}\left\{0, 1\right\}\mathclose{}}^*\)</span> with <span class="math inline">\(\operatorname{dup}(s) = 010\)</span>?</p>
+<p><span class="theorem-title"><strong>Exercise 2 (Writing a string twice)</strong></span> Let <span class="math inline">\({\mathopen{}\left\{0, 1\right\}\mathclose{}}^*\)</span> be the set of strings over the alphabet <span class="math inline">\({\mathopen{}\left\{0, 1\right\}\mathclose{}}\)</span> (<a href="https://morrison-lab.github.io/mcs/chapters/recursion.html#def-string" class="cross-site-xref">Definition&nbsp;4 in Recursion (Math for Computer Science)</a>, <a href="https://morrison-lab.github.io/mcs/chapters/recursion.html#def-alphabet" class="cross-site-xref">Definition&nbsp;3 in Recursion (Math for Computer Science)</a>), and let <span class="math inline">\(\operatorname{dup} : {\mathopen{}\left\{0, 1\right\}\mathclose{}}^* \to {\mathopen{}\left\{0, 1\right\}\mathclose{}}^*\)</span> write a string twice: <span class="math inline">\(\operatorname{dup}(s) = s s\)</span>, the string <span class="math inline">\(s\)</span> followed by <span class="math inline">\(s\)</span>. For example, <span class="math inline">\(\operatorname{dup}(01) = 0101\)</span>. Is there a string <span class="math inline">\(s \in {\mathopen{}\left\{0, 1\right\}\mathclose{}}^*\)</span> with <span class="math inline">\(\operatorname{dup}(s) = 010\)</span>?</p>
 </div>
 </div>
 </div>
@@ -1077,7 +1077,7 @@ The paths are relative to chapters/, where knitr runs a chapter's chunks. --><di
 <div id="callout-4" class="callout-4-contents callout-collapse collapse">
 <div class="callout-body-container callout-body">
 <div id="sol-dup-odd" class="proof solution">
-<p><span class="proof-title"><em>Solution 2</em>. </span>No. If <span class="math inline">\(s\)</span> has <span class="math inline">\(n\)</span> symbols, then <span class="math inline">\(\operatorname{dup}(s) = s s\)</span> has <span class="math inline">\(2n\)</span> symbols, an even number. The string <span class="math inline">\(010\)</span> has 3 symbols, an odd number, so it is not <span class="math inline">\(\operatorname{dup}(s)\)</span> for any <span class="math inline">\(s\)</span>. So <span class="math inline">\(010\)</span> is in the codomain <span class="math inline">\({\mathopen{}\left\{0, 1\right\}\mathclose{}}^*\)</span> of <span class="math inline">\(\operatorname{dup}\)</span> but not in its image (<a href="https://morrison-lab.github.io/mcs/chapters/functions.html#def-image">Definition: Image</a>).</p>
+<p><span class="proof-title"><em>Solution 2</em>. </span>No. If <span class="math inline">\(s\)</span> has <span class="math inline">\(n\)</span> symbols, then <span class="math inline">\(\operatorname{dup}(s) = s s\)</span> has <span class="math inline">\(2n\)</span> symbols, an even number. The string <span class="math inline">\(010\)</span> has 3 symbols, an odd number, so it is not <span class="math inline">\(\operatorname{dup}(s)\)</span> for any <span class="math inline">\(s\)</span>. So <span class="math inline">\(010\)</span> is in the codomain <span class="math inline">\({\mathopen{}\left\{0, 1\right\}\mathclose{}}^*\)</span> of <span class="math inline">\(\operatorname{dup}\)</span> but not in its image (<a href="https://morrison-lab.github.io/mcs/chapters/functions.html#def-image" class="cross-site-xref">Definition&nbsp;11 in Functions (Math for Computer Science)</a>).</p>
 </div>
 </div>
 </div>
@@ -1089,7 +1089,7 @@ The paths are relative to chapters/, where knitr runs a chapter's chunks. --><di
 </div>
 <div class="callout-body-container">
 <div id="def-injective" class="theorem definition">
-<p><span class="theorem-title"><strong>Definition 1 (Injective function (one-to-one function))</strong></span> A function <span class="math inline">\(f : A \to B\)</span> (<a href="https://morrison-lab.github.io/mcs/chapters/functions.html#def-function">Definition: Function, map, mapping, transformation</a>) is <strong>injective</strong> <span class="citation" data-cites="wikipedia_injective_function">(<a href="#ref-wikipedia_injective_function" role="doc-biblioref">Wikipedia contributors 2026b</a>)</span> (also called <strong>one-to-one</strong>) if, for all <span class="math inline">\(a, a' \in A\)</span>, <span class="math inline">\(f(a) = f(a')\)</span> implies <span class="math inline">\(a = a'\)</span>.</p>
+<p><span class="theorem-title"><strong>Definition 1 (Injective function (one-to-one function))</strong></span> A function <span class="math inline">\(f : A \to B\)</span> (<a href="https://morrison-lab.github.io/mcs/chapters/functions.html#def-function" class="cross-site-xref">Definition&nbsp;1 in Functions (Math for Computer Science)</a>) is <strong>injective</strong> <span class="citation" data-cites="wikipedia_injective_function">(<a href="#ref-wikipedia_injective_function" role="doc-biblioref">Wikipedia contributors 2026b</a>)</span> (also called <strong>one-to-one</strong>) if, for all <span class="math inline">\(a, a' \in A\)</span>, <span class="math inline">\(f(a) = f(a')\)</span> implies <span class="math inline">\(a = a'\)</span>.</p>
 </div>
 </div>
 </div>
@@ -1101,11 +1101,11 @@ The paths are relative to chapters/, where knitr runs a chapter's chunks. --><di
 </div>
 <div class="callout-body-container">
 <div id="exm-injective-or-not" class="theorem example">
-<p><span class="theorem-title"><strong>Example 5 (Injective or not)</strong></span> By its contrapositive (<a href="https://morrison-lab.github.io/mcs/chapters/contrapositive-contradiction.html#def-contrapositive">Definition: Contrapositive</a>), a function is injective (<a href="#def-injective" class="quarto-xref">Definition&nbsp;1</a>) exactly when different inputs always give different outputs.</p>
+<p><span class="theorem-title"><strong>Example 5 (Injective or not)</strong></span> By its contrapositive (<a href="https://morrison-lab.github.io/mcs/chapters/contrapositive-contradiction.html#def-contrapositive" class="cross-site-xref">Definition&nbsp;1 in Contrapositive and Contradiction (Math for Computer Science)</a>), a function is injective (<a href="#def-injective" class="quarto-xref">Definition&nbsp;1</a>) exactly when different inputs always give different outputs.</p>
 <ul>
 <li>The function <span class="math inline">\(\operatorname{dup}\)</span> of <a href="#exr-dup-odd" class="quarto-xref">Exercise&nbsp;2</a> is injective. Suppose <span class="math inline">\(\operatorname{dup}(s) = \operatorname{dup}(t)\)</span>, so <span class="math inline">\(s s = t t\)</span>. The two sides have the same length, so <span class="math inline">\(s\)</span> and <span class="math inline">\(t\)</span> have the same length <span class="math inline">\(n\)</span>, and the first <span class="math inline">\(n\)</span> symbols of each side are <span class="math inline">\(s\)</span> on the left and <span class="math inline">\(t\)</span> on the right. So <span class="math inline">\(s = t\)</span>.</li>
 <li>The function <span class="math inline">\(\operatorname{len}_K\)</span> of <a href="#exm-graph-length" class="quarto-xref">Example&nbsp;1</a> is not injective, since <span class="math inline">\(\operatorname{len}_K(\text{cond}) = \operatorname{len}_K(\text{list}) = 4\)</span> but <span class="math inline">\(\text{cond} \ne \text{list}\)</span>.</li>
-<li>The function <span class="math inline">\(\operatorname{len} : {\mathopen{}\left\{0, 1\right\}\mathclose{}}^* \to \mathbb{N}\)</span> that gives the length of a <a href="https://morrison-lab.github.io/mcs/chapters/recursion.html#def-string">string</a>, its number of symbols, as for the length of a list (<a href="https://morrison-lab.github.io/mcs/chapters/recursion.html#def-list-length">Definition: Length of a list</a>), is not injective, since <span class="math inline">\(\operatorname{len}(01) = \operatorname{len}(10) = 2\)</span>.</li>
+<li>The function <span class="math inline">\(\operatorname{len} : {\mathopen{}\left\{0, 1\right\}\mathclose{}}^* \to \mathbb{N}\)</span> that gives the length of a <a href="https://morrison-lab.github.io/mcs/chapters/recursion.html#def-string" class="cross-site-xref">string</a>, its number of symbols, as for the length of a list (<a href="https://morrison-lab.github.io/mcs/chapters/recursion.html#def-list-length" class="cross-site-xref">Definition&nbsp;7 in Recursion (Math for Computer Science)</a>), is not injective, since <span class="math inline">\(\operatorname{len}(01) = \operatorname{len}(10) = 2\)</span>.</li>
 </ul>
 <!-- no-figure: short yes-or-no cases; nothing to plot -->
 </div>
@@ -1119,7 +1119,7 @@ The paths are relative to chapters/, where knitr runs a chapter's chunks. --><di
 </div>
 <div class="callout-body-container">
 <div id="def-surjective" class="theorem definition">
-<p><span class="theorem-title"><strong>Definition 2 (Surjective function (onto function))</strong></span> A function <span class="math inline">\(f : A \to B\)</span> (<a href="https://morrison-lab.github.io/mcs/chapters/functions.html#def-function">Definition: Function, map, mapping, transformation</a>) is <strong>surjective</strong> <span class="citation" data-cites="wikipedia_surjective_function">(<a href="#ref-wikipedia_surjective_function" role="doc-biblioref">Wikipedia contributors 2026c</a>)</span> (also called <strong>onto</strong>) if, for every <span class="math inline">\(b \in B\)</span>, there is some <span class="math inline">\(a \in A\)</span> with <span class="math inline">\(f(a) = b\)</span>.</p>
+<p><span class="theorem-title"><strong>Definition 2 (Surjective function (onto function))</strong></span> A function <span class="math inline">\(f : A \to B\)</span> (<a href="https://morrison-lab.github.io/mcs/chapters/functions.html#def-function" class="cross-site-xref">Definition&nbsp;1 in Functions (Math for Computer Science)</a>) is <strong>surjective</strong> <span class="citation" data-cites="wikipedia_surjective_function">(<a href="#ref-wikipedia_surjective_function" role="doc-biblioref">Wikipedia contributors 2026c</a>)</span> (also called <strong>onto</strong>) if, for every <span class="math inline">\(b \in B\)</span>, there is some <span class="math inline">\(a \in A\)</span> with <span class="math inline">\(f(a) = b\)</span>.</p>
 </div>
 </div>
 </div>
@@ -1131,7 +1131,7 @@ The paths are relative to chapters/, where knitr runs a chapter's chunks. --><di
 </div>
 <div class="callout-body-container">
 <div id="exm-surjective-or-not" class="theorem example">
-<p><span class="theorem-title"><strong>Example 6 (Surjective or not)</strong></span> A function is surjective (<a href="#def-surjective" class="quarto-xref">Definition&nbsp;2</a>) exactly when its image (<a href="https://morrison-lab.github.io/mcs/chapters/functions.html#def-image">Definition: Image</a>) is its whole codomain (<a href="https://morrison-lab.github.io/mcs/chapters/functions.html#def-codomain">Definition: Codomain</a>).</p>
+<p><span class="theorem-title"><strong>Example 6 (Surjective or not)</strong></span> A function is surjective (<a href="#def-surjective" class="quarto-xref">Definition&nbsp;2</a>) exactly when its image (<a href="https://morrison-lab.github.io/mcs/chapters/functions.html#def-image" class="cross-site-xref">Definition&nbsp;11 in Functions (Math for Computer Science)</a>) is its whole codomain (<a href="https://morrison-lab.github.io/mcs/chapters/functions.html#def-codomain" class="cross-site-xref">Definition&nbsp;9 in Functions (Math for Computer Science)</a>).</p>
 <ul>
 <li>The function <span class="math inline">\(\operatorname{len} : {\mathopen{}\left\{0, 1\right\}\mathclose{}}^* \to \mathbb{N}\)</span> of <a href="#exm-injective-or-not" class="quarto-xref">Example&nbsp;5</a> is surjective: for each <span class="math inline">\(n \ge 0\)</span>, the string of <span class="math inline">\(n\)</span> zeros has length <span class="math inline">\(n\)</span>.</li>
 <li>The function <span class="math inline">\(\operatorname{dup}\)</span> of <a href="#exr-dup-odd" class="quarto-xref">Exercise&nbsp;2</a> is not surjective, since <span class="math inline">\(010\)</span> is not in its image (<a href="#sol-dup-odd" class="quarto-xref">Solution&nbsp;2</a>).</li>
@@ -1149,7 +1149,7 @@ The paths are relative to chapters/, where knitr runs a chapter's chunks. --><di
 </div>
 <div class="callout-body-container">
 <div id="def-bijective" class="theorem definition">
-<p><span class="theorem-title"><strong>Definition 3 (Bijective function (bijection))</strong></span> A function <span class="math inline">\(f : A \to B\)</span> (<a href="https://morrison-lab.github.io/mcs/chapters/functions.html#def-function">Definition: Function, map, mapping, transformation</a>) is <strong>bijective</strong> <span class="citation" data-cites="wikipedia_bijection">(<a href="#ref-wikipedia_bijection" role="doc-biblioref">Wikipedia contributors 2026a</a>)</span> (also called a <strong>bijection</strong>) if it is injective (<a href="#def-injective" class="quarto-xref">Definition&nbsp;1</a>) and surjective (<a href="#def-surjective" class="quarto-xref">Definition&nbsp;2</a>).</p>
+<p><span class="theorem-title"><strong>Definition 3 (Bijective function (bijection))</strong></span> A function <span class="math inline">\(f : A \to B\)</span> (<a href="https://morrison-lab.github.io/mcs/chapters/functions.html#def-function" class="cross-site-xref">Definition&nbsp;1 in Functions (Math for Computer Science)</a>) is <strong>bijective</strong> <span class="citation" data-cites="wikipedia_bijection">(<a href="#ref-wikipedia_bijection" role="doc-biblioref">Wikipedia contributors 2026a</a>)</span> (also called a <strong>bijection</strong>) if it is injective (<a href="#def-injective" class="quarto-xref">Definition&nbsp;1</a>) and surjective (<a href="#def-surjective" class="quarto-xref">Definition&nbsp;2</a>).</p>
 </div>
 </div>
 </div>

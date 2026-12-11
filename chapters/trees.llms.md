@@ -6,7 +6,7 @@ Trees as connected graphs with no cycles, the unique path between two vertices, 
 
 Published
 
-Last modified: 2026-12-10 18:27:22 (PST)
+Last modified: 2026-12-10 19:04:32 (PST)
 
 > **NOTE:**
 >
@@ -82,7 +82,7 @@ Last modified: 2026-12-10 18:27:22 (PST)
 >
 > *Proof*. **A tree has exactly one path between two vertices.** Let $G$ be a tree, and let $u$ and $v$ be vertices of $G$. Since $G$ is connected ([Definition: Connected graph](../chapters/walks.llms.md#def-connected)), there is a walk from $u$ to $v$, so there is a path from $u$ to $v$, by [Theorem: A shortest walk is a path](../chapters/walks.llms.md#thm-walk-path).
 >
-> Suppose, for contradiction ([Definition: Proof by contradiction](https://morrison-lab.github.io/mcs/chapters/contrapositive-contradiction.html#def-proof-by-contradiction)), that there are two different paths from $u$ to $v$, written by their vertices ([Remark 1](#rem-tree-simple)) as
+> Suppose, for contradiction ([Definition 3 in Contrapositive and Contradiction (Math for Computer Science)](https://morrison-lab.github.io/mcs/chapters/contrapositive-contradiction.html#def-proof-by-contradiction)), that there are two different paths from $u$ to $v$, written by their vertices ([Remark 1](#rem-tree-simple)) as
 >
 > $$\begin{aligned}
 > u &= p_0, p_1, \ldots, p_m = v,

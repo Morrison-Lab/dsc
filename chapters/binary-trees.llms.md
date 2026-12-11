@@ -6,7 +6,7 @@ Ordered rooted trees, binary trees, and how many vertices a binary tree of a giv
 
 Published
 
-Last modified: 2026-12-10 18:27:22 (PST)
+Last modified: 2026-12-10 19:04:32 (PST)
 
 > **NOTE:**
 >
@@ -36,7 +36,7 @@ Last modified: 2026-12-10 18:27:22 (PST)
 
 > **NOTE:**
 >
-> **Definition 2 (Binary tree)** Let $A$ be a set ([Definition: Set](https://morrison-lab.github.io/mcs/chapters/sets.html#def-set)) of labels. The set of **binary trees** with labels in $A$ ([Wikipedia contributors 2026a](#ref-wikipedia_binary_tree)) is the recursively defined set ([Definition: Recursively defined set](https://morrison-lab.github.io/mcs/chapters/recursion.html#def-recursive-set)) with
+> **Definition 2 (Binary tree)** Let $A$ be a set ([Definition 1 in Sets (Math for Computer Science)](https://morrison-lab.github.io/mcs/chapters/sets.html#def-set)) of labels. The set of **binary trees** with labels in $A$ ([Wikipedia contributors 2026a](#ref-wikipedia_binary_tree)) is the recursively defined set ([Definition 2 in Recursion (Math for Computer Science)](https://morrison-lab.github.io/mcs/chapters/recursion.html#def-recursive-set)) with
 >
 > - base case: the *empty tree*, written $\mathtt{nil}$, is a binary tree;
 > - recursive rule: if $x \in A$ and $L$ and $R$ are binary trees, then $\operatorname{node}(x, L, R)$ is a binary tree, whose *root* has the label $x$, and whose *left subtree* is $L$ and *right subtree* is $R$.
@@ -69,7 +69,7 @@ Last modified: 2026-12-10 18:27:22 (PST)
 >
 > In a binary tree $T$ that is not empty, each vertex $v$ is the root of exactly one of the binary trees $\operatorname{node}(y, L_v, R_v)$ from which the recursive rule builds $T$, and $L_v$ and $R_v$ are the *left subtree* and *right subtree* of $v$. For the root of $T$, they are the left and right subtrees of $T$. When $L_v$ is not empty, its root is a child of $v$, and the drawing of $L_v$ is the subtree ([Definition: Subtree](../chapters/rooted-trees.llms.md#def-subtree)) of the drawing of $T$ rooted at that child, since the descendants ([Definition: Descendant](../chapters/rooted-trees.llms.md#def-descendant)) of that child are the vertices of $L_v$. The same holds for $R_v$.
 >
-> The drawing is a tree, by structural induction ([Definition: Structural induction](https://morrison-lab.github.io/mcs/chapters/recursion.html#def-structural-induction)). It is connected, since the root is joined to the roots of the subtrees that are not empty, whose drawings are connected. Every edge of the drawing of $\operatorname{node}(x, L, R)$ lies in the drawing of $L$, lies in the drawing of $R$, or joins the root to the root of $L$ or of $R$. A cycle cannot lie in the drawing of $L$ or of $R$, which have no cycles, so it uses an edge at the root, say the edge to the root of $L$. Then the cycle has a vertex in the drawing of $L$ and a vertex, the root, outside it. Going once around the cycle, it crosses between the drawing of $L$ and the rest at least twice, each time along an edge with one endpoint in the drawing of $L$ and the other outside it. But there is only one such edge, and a cycle uses each edge once. So the drawing has no cycles.
+> The drawing is a tree, by structural induction ([Definition 10 in Recursion (Math for Computer Science)](https://morrison-lab.github.io/mcs/chapters/recursion.html#def-structural-induction)). It is connected, since the root is joined to the roots of the subtrees that are not empty, whose drawings are connected. Every edge of the drawing of $\operatorname{node}(x, L, R)$ lies in the drawing of $L$, lies in the drawing of $R$, or joins the root to the root of $L$ or of $R$. A cycle cannot lie in the drawing of $L$ or of $R$, which have no cycles, so it uses an edge at the root, say the edge to the root of $L$. Then the cycle has a vertex in the drawing of $L$ and a vertex, the root, outside it. Going once around the cycle, it crosses between the drawing of $L$ and the rest at least twice, each time along an edge with one endpoint in the drawing of $L$ and the other outside it. But there is only one such edge, and a cycle uses each edge once. So the drawing has no cycles.
 
 > **NOTE:**
 >
@@ -105,7 +105,7 @@ Last modified: 2026-12-10 18:27:22 (PST)
 
 > **NOTE:**
 >
-> *Proof*. We use structural induction ([Definition: Structural induction](https://morrison-lab.github.io/mcs/chapters/recursion.html#def-structural-induction)) on $T$.
+> *Proof*. We use structural induction ([Definition 10 in Recursion (Math for Computer Science)](https://morrison-lab.github.io/mcs/chapters/recursion.html#def-structural-induction)) on $T$.
 >
 > **Base case.** $\operatorname{size}(\mathtt{nil}) = 0 = 2^{-1 + 1} - 1$.
 >

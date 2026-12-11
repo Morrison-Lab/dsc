@@ -273,7 +273,7 @@
 <div class="quarto-title-authors">
 </div>
 
-  <p class="date">Last modified: 2026-12-10 18:27:22 (PST)</p>
+  <p class="date">Last modified: 2026-12-10 19:04:32 (PST)</p>
 </section>
 <section class="slide level2">
 
@@ -334,7 +334,7 @@ Figure&nbsp;1: The computers and cables of <a href="#/exr-office-cables" class="
 <div id="def-graph-vertices-edges" class="theorem definition">
 <p><span class="theorem-title"><strong>Definition 1 (Graph)</strong></span> A <strong><a href="https://en.wiktionary.org/wiki/graph">graph</a></strong> <span class="math inline">\(G = (V, E)\)</span> <span class="citation" data-cites="wikipedia_graph_discrete_mathematics">(<a href="#/references" role="doc-biblioref" onclick="">Wikipedia contributors 2026c</a>)</span> consists of</p>
 <ul>
-<li>a nonempty finite set <span class="math inline">\(V\)</span> (<a href="https://morrison-lab.github.io/mcs/chapters/sets.html#def-finite-set">Definition: Finite set</a>), whose elements are called the <em>vertices</em> of <span class="math inline">\(G\)</span>;</li>
+<li>a nonempty finite set <span class="math inline">\(V\)</span> (<a href="https://morrison-lab.github.io/mcs/chapters/sets.html#def-finite-set" class="cross-site-xref">Definition&nbsp;10 in Sets (Math for Computer Science)</a>), whose elements are called the <em>vertices</em> of <span class="math inline">\(G\)</span>;</li>
 <li>a finite set <span class="math inline">\(E\)</span>, whose elements are called the <em>edges</em> of <span class="math inline">\(G\)</span>;</li>
 <li>for each edge, a set of one or two vertices, called the <em>endpoints</em> of the edge.</li>
 </ul>
@@ -359,7 +359,7 @@ E &amp;= {\mathopen{}\left\{{\mathopen{}\left\{a, b\right\}\mathclose{}}, {\math
 
 <div id="rem-graph-drawing" class="proof remark">
 <p><span class="proof-title"><em>Remark 1</em> (A drawing is not the graph). </span>A graph (<a href="#/def-graph-vertices-edges" class="quarto-xref">Definition&nbsp;1</a>) says only which vertices are the endpoints of which edges. A drawing of it adds things that are not part of the graph: where the points are, how long and how curved the lines are, and whether two lines cross. Two drawings that put the points in different places draw the same graph, as long as they join the same pairs of points.</p>
-<p>Graphs here are different objects from graphs of functions (<a href="https://morrison-lab.github.io/mcs/chapters/functions.html#def-graph">Definition: Graph of a function</a>), just as directed graphs of relations were (<a href="../chapters/functions-as-relations.html#rem-graph-words">Remark: Two uses of the word “graph”</a>).</p>
+<p>Graphs here are different objects from graphs of functions (<a href="https://morrison-lab.github.io/mcs/chapters/functions.html#def-graph" class="cross-site-xref">Definition&nbsp;10 in Functions (Math for Computer Science)</a>), just as directed graphs of relations were (<a href="../chapters/functions-as-relations.html#rem-graph-words">Remark: Two uses of the word “graph”</a>).</p>
 </div>
 </section>
 <section class="slide level2">
@@ -441,7 +441,7 @@ Figure&nbsp;3: The bridges of Königsberg as a graph: a vertex for each piece of
 <li>a finite set <span class="math inline">\(E\)</span> of edges;</li>
 <li>for each edge, a vertex where it <em>starts</em> and a vertex where it <em>ends</em>.</li>
 </ul>
-<p>An edge that starts at <span class="math inline">\(u\)</span> and ends at <span class="math inline">\(v\)</span> goes <em>from</em> <span class="math inline">\(u\)</span> <em>to</em> <span class="math inline">\(v\)</span>. Two different edges of a directed graph are parallel edges (<a href="#/def-parallel-edges" class="quarto-xref">Definition&nbsp;3</a>) if they start at the same vertex and end at the same vertex. When <span class="math inline">\(G\)</span> has no parallel edges, we write each edge from <span class="math inline">\(u\)</span> to <span class="math inline">\(v\)</span> as the ordered pair <span class="math inline">\((u, v)\)</span> (<a href="https://morrison-lab.github.io/mcs/chapters/sets.html#def-ordered-pair">Definition: Ordered pair</a>). An edge that starts and ends at the same vertex is a loop, as in <a href="#/def-graph-loop" class="quarto-xref">Definition&nbsp;2</a>.</p>
+<p>An edge that starts at <span class="math inline">\(u\)</span> and ends at <span class="math inline">\(v\)</span> goes <em>from</em> <span class="math inline">\(u\)</span> <em>to</em> <span class="math inline">\(v\)</span>. Two different edges of a directed graph are parallel edges (<a href="#/def-parallel-edges" class="quarto-xref">Definition&nbsp;3</a>) if they start at the same vertex and end at the same vertex. When <span class="math inline">\(G\)</span> has no parallel edges, we write each edge from <span class="math inline">\(u\)</span> to <span class="math inline">\(v\)</span> as the ordered pair <span class="math inline">\((u, v)\)</span> (<a href="https://morrison-lab.github.io/mcs/chapters/sets.html#def-ordered-pair" class="cross-site-xref">Definition&nbsp;31 in Sets (Math for Computer Science)</a>). An edge that starts and ends at the same vertex is a loop, as in <a href="#/def-graph-loop" class="quarto-xref">Definition&nbsp;2</a>.</p>
 </div>
 </section>
 <section class="slide level2">
@@ -579,7 +579,7 @@ N(p) = {\mathopen{}\left\{p, q\right\}\mathclose{}}, \qquad N(q) = {\mathopen{}\
 <p><span class="math display">\[
 \sum_{v \in V} \deg(v) = 2 {\mathopen{}\left|E\right|\mathclose{}},
 \]</span></p>
-<p>where <span class="math inline">\(\deg(v)\)</span> is the degree (<a href="#/def-degree" class="quarto-xref">Definition&nbsp;9</a>) of <span class="math inline">\(v\)</span> and <span class="math inline">\({\mathopen{}\left|E\right|\mathclose{}}\)</span> is the number of edges (<a href="https://morrison-lab.github.io/mcs/chapters/sets.html#def-cardinality">Definition: Cardinality</a>). It is called the handshake theorem <span class="citation" data-cites="wikipedia_handshaking_lemma">(<a href="#/references" role="doc-biblioref" onclick="">Wikipedia contributors 2026d</a>)</span> because, when the vertices are the people at a party and the edges are the handshakes between them, it says that the numbers of hands that the people shook add up to twice the number of handshakes.</p>
+<p>where <span class="math inline">\(\deg(v)\)</span> is the degree (<a href="#/def-degree" class="quarto-xref">Definition&nbsp;9</a>) of <span class="math inline">\(v\)</span> and <span class="math inline">\({\mathopen{}\left|E\right|\mathclose{}}\)</span> is the number of edges (<a href="https://morrison-lab.github.io/mcs/chapters/sets.html#def-cardinality" class="cross-site-xref">Definition&nbsp;11 in Sets (Math for Computer Science)</a>). It is called the handshake theorem <span class="citation" data-cites="wikipedia_handshaking_lemma">(<a href="#/references" role="doc-biblioref" onclick="">Wikipedia contributors 2026d</a>)</span> because, when the vertices are the people at a party and the edges are the handshakes between them, it says that the numbers of hands that the people shook add up to twice the number of handshakes.</p>
 </div>
 </section>
 <section class="slide level2">

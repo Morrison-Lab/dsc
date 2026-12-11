@@ -6,7 +6,7 @@ Relations between sets, and three ways to draw them
 
 Published
 
-Last modified: 2026-12-10 18:27:22 (PST)
+Last modified: 2026-12-10 19:04:32 (PST)
 
 > **NOTE:**
 >
@@ -22,7 +22,7 @@ Last modified: 2026-12-10 18:27:22 (PST)
 
 > **NOTE:**
 >
-> **Exercise 1 (Letters in words)** Let $W = {\mathopen{}\left\{\text{cat}, \text{dog}, \text{owl}\right\}\mathclose{}}$ be a set of words and $L = {\mathopen{}\left\{\text{c}, \text{d}, \text{o}, \text{t}\right\}\mathclose{}}$ a set of letters. List the ordered pairs $(w, x)$ in the Cartesian product $W \times L$ ([Definition: Cartesian product](https://morrison-lab.github.io/mcs/chapters/sets.html#def-cartesian-product)) for which the letter $x$ appears in the word $w$.
+> **Exercise 1 (Letters in words)** Let $W = {\mathopen{}\left\{\text{cat}, \text{dog}, \text{owl}\right\}\mathclose{}}$ be a set of words and $L = {\mathopen{}\left\{\text{c}, \text{d}, \text{o}, \text{t}\right\}\mathclose{}}$ a set of letters. List the ordered pairs $(w, x)$ in the Cartesian product $W \times L$ ([Definition 33 in Sets (Math for Computer Science)](https://morrison-lab.github.io/mcs/chapters/sets.html#def-cartesian-product)) for which the letter $x$ appears in the word $w$.
 
 > **NOTE:**
 >
@@ -44,7 +44,7 @@ Last modified: 2026-12-10 18:27:22 (PST)
 
 > **NOTE:**
 >
-> **Definition 1 (Relation from one set to another)** Let $A$ and $B$ be sets ([Definition: Set](https://morrison-lab.github.io/mcs/chapters/sets.html#def-set)). A **relation from** $A$ to $B$ ([Wikipedia contributors 2026a](#ref-wikipedia_binary_relation)) is a subset ([Definition: Subset](https://morrison-lab.github.io/mcs/chapters/sets.html#def-subset)) $R$ of the Cartesian product $A \times B$ ([Definition: Cartesian product](https://morrison-lab.github.io/mcs/chapters/sets.html#def-cartesian-product)). When $(a, b) \in R$, we write $a \mathrel{R} b$ and say that $a$ is related to $b$.
+> **Definition 1 (Relation from one set to another)** Let $A$ and $B$ be sets ([Definition 1 in Sets (Math for Computer Science)](https://morrison-lab.github.io/mcs/chapters/sets.html#def-set)). A **relation from** $A$ to $B$ ([Wikipedia contributors 2026a](#ref-wikipedia_binary_relation)) is a subset ([Definition 15 in Sets (Math for Computer Science)](https://morrison-lab.github.io/mcs/chapters/sets.html#def-subset)) $R$ of the Cartesian product $A \times B$ ([Definition 33 in Sets (Math for Computer Science)](https://morrison-lab.github.io/mcs/chapters/sets.html#def-cartesian-product)). When $(a, b) \in R$, we write $a \mathrel{R} b$ and say that $a$ is related to $b$.
 
 > **NOTE:**
 >
@@ -58,9 +58,9 @@ Last modified: 2026-12-10 18:27:22 (PST)
 
 > **NOTE:**
 >
-> *Remark 1* (A relation on a set is a set of pairs). A relation $\sim$ on a set $S$ ([Definition: Relation](https://morrison-lab.github.io/mcs/chapters/functions.html#def-relation)) decides, for each ordered pair $(a, b)$ of elements of $S$, whether $a \sim b$. The pairs for which it holds form the set ${\mathopen{}\left\{(a, b) \in S \times S : a \sim b\right\}\mathclose{}}$, which is a relation from $S$ to $S$ ([Definition 1](#def-binary-relation)). In the other direction, a subset $R \subseteq S \times S$ decides, for each pair, whether $a \mathrel{R} b$. So a relation on $S$ is the same as a relation from $S$ to $S$, and from here on we treat it as a subset of $S \times S$, named with a letter such as $R$ or with a symbol such as $\sim$.
+> *Remark 1* (A relation on a set is a set of pairs). A relation $\sim$ on a set $S$ ([Definition 7 in Functions (Math for Computer Science)](https://morrison-lab.github.io/mcs/chapters/functions.html#def-relation)) decides, for each ordered pair $(a, b)$ of elements of $S$, whether $a \sim b$. The pairs for which it holds form the set ${\mathopen{}\left\{(a, b) \in S \times S : a \sim b\right\}\mathclose{}}$, which is a relation from $S$ to $S$ ([Definition 1](#def-binary-relation)). In the other direction, a subset $R \subseteq S \times S$ decides, for each pair, whether $a \mathrel{R} b$. So a relation on $S$ is the same as a relation from $S$ to $S$, and from here on we treat it as a subset of $S \times S$, named with a letter such as $R$ or with a symbol such as $\sim$.
 >
-> For example, the relation $<$ on $\mathbb{R}$ of [Example: Relations on the real numbers](https://morrison-lab.github.io/mcs/chapters/functions.html#exm-relation) is the set of points $(x, y)$ of the plane with $x < y$, which are the points above the line $y = x$.
+> For example, the relation $<$ on $\mathbb{R}$ of [Example 7 in Functions (Math for Computer Science)](https://morrison-lab.github.io/mcs/chapters/functions.html#exm-relation) is the set of points $(x, y)$ of the plane with $x < y$, which are the points above the line $y = x$.
 
 > **NOTE:**
 >
@@ -118,7 +118,7 @@ Last modified: 2026-12-10 18:27:22 (PST)
 
 > **NOTE:**
 >
-> **Definition 4 (Matrix of a relation)** Let $R$ be a relation from a finite set $A$ to a finite set $B$ ([Definition: Finite set](https://morrison-lab.github.io/mcs/chapters/sets.html#def-finite-set)), and list their elements in a chosen order as $A = {\mathopen{}\left\{a_1, \ldots, a_m\right\}\mathclose{}}$ and $B = {\mathopen{}\left\{b_1, \ldots, b_n\right\}\mathclose{}}$. The **matrix** of $R$ ([Wikipedia contributors 2026c](#ref-wikipedia_logical_matrix)) is the $m \times n$ matrix ([Definition: Matrix](https://morrison-lab.github.io/mds/linear-algebra-matrices.html#def-matrix)) $M_R$ whose entry in row $i$ and column $j$ is
+> **Definition 4 (Matrix of a relation)** Let $R$ be a relation from a finite set $A$ to a finite set $B$ ([Definition 10 in Sets (Math for Computer Science)](https://morrison-lab.github.io/mcs/chapters/sets.html#def-finite-set)), and list their elements in a chosen order as $A = {\mathopen{}\left\{a_1, \ldots, a_m\right\}\mathclose{}}$ and $B = {\mathopen{}\left\{b_1, \ldots, b_n\right\}\mathclose{}}$. The **matrix** of $R$ ([Wikipedia contributors 2026c](#ref-wikipedia_logical_matrix)) is the $m \times n$ matrix ([Definition: Matrix](https://morrison-lab.github.io/mds/linear-algebra-matrices.html#def-matrix)) $M_R$ whose entry in row $i$ and column $j$ is
 >
 > $$m_{ij} \stackrel{\text{def}}{=}
 > \begin{cases}

@@ -6,7 +6,7 @@ State machines and their state diagrams, and runs
 
 Published
 
-Last modified: 2026-12-10 18:27:22 (PST)
+Last modified: 2026-12-10 19:04:32 (PST)
 
 > **NOTE:**
 >
@@ -56,7 +56,7 @@ Last modified: 2026-12-10 18:27:22 (PST)
 >
 > - *computability theory* asks which problems a computer can solve at all. For example, no program can decide, for every program $P$ and input $I$, whether $P$ stops when it runs on $I$; this is the halting problem ([Wikipedia contributors 2026c](#ref-wikipedia_halting_problem)).
 > - *complexity theory* asks how much time the problems that can be solved need. Whether every problem whose answers can be checked quickly can also be solved quickly is the P versus NP problem ([Wikipedia contributors 2026d](#ref-wikipedia_p_versus_np_problem)), which no one had solved as of 2026.
-> - *automata theory* makes “computer” and “problem” precise, so that the other two parts can prove things about them. A computer becomes an abstract machine, called an *automaton* (plural *automata*), and a problem becomes the question of which strings ([Definition: String](https://morrison-lab.github.io/mcs/chapters/recursion.html#def-string)) the machine answers yes for.
+> - *automata theory* makes “computer” and “problem” precise, so that the other two parts can prove things about them. A computer becomes an abstract machine, called an *automaton* (plural *automata*), and a problem becomes the question of which strings ([Definition 4 in Recursion (Math for Computer Science)](https://morrison-lab.github.io/mcs/chapters/recursion.html#def-string)) the machine answers yes for.
 >
 > The halting problem and the P versus NP problem are about machines that can do anything a general program can, called Turing machines ([Wikipedia contributors 2026g](#ref-wikipedia_turing_machine)). This chapter studies the simplest automata, which remember only one of finitely many situations. They are far less powerful than Turing machines, and cannot model a general program.
 
@@ -64,9 +64,9 @@ Last modified: 2026-12-10 18:27:22 (PST)
 >
 > **Definition 1 (State machine)** A **[state machine](https://en.wiktionary.org/wiki/state_machine)** $M = (S, \Sigma, \delta, s_0)$ consists of
 >
-> - a nonempty finite set $S$ ([Definition: Set](https://morrison-lab.github.io/mcs/chapters/sets.html#def-set)), whose elements are called *states*;
-> - an alphabet $\Sigma$ ([Definition: Alphabet](https://morrison-lab.github.io/mcs/chapters/recursion.html#def-alphabet)), whose symbols are called *inputs*;
-> - a function ([Definition: Function, map, mapping, transformation](https://morrison-lab.github.io/mcs/chapters/functions.html#def-function)) $\delta : S \times \Sigma \to S$ on the Cartesian product ([Definition: Cartesian product](https://morrison-lab.github.io/mcs/chapters/sets.html#def-cartesian-product)) $S \times \Sigma$, called the *transition function*;
+> - a nonempty finite set $S$ ([Definition 1 in Sets (Math for Computer Science)](https://morrison-lab.github.io/mcs/chapters/sets.html#def-set)), whose elements are called *states*;
+> - an alphabet $\Sigma$ ([Definition 3 in Recursion (Math for Computer Science)](https://morrison-lab.github.io/mcs/chapters/recursion.html#def-alphabet)), whose symbols are called *inputs*;
+> - a function ([Definition 1 in Functions (Math for Computer Science)](https://morrison-lab.github.io/mcs/chapters/functions.html#def-function)) $\delta : S \times \Sigma \to S$ on the Cartesian product ([Definition 33 in Sets (Math for Computer Science)](https://morrison-lab.github.io/mcs/chapters/sets.html#def-cartesian-product)) $S \times \Sigma$, called the *transition function*;
 > - an *initial state* $s_0 \in S$.
 >
 > When $M$ is in state $s$ and reads the input $x$, it moves to the state $\delta(s, x)$. Names and tuples for these machines vary between sources: for example, the finite-state machines of ([Wikipedia contributors 2026b](#ref-wikipedia_finite_state_machine)) also carry a set of final states in the tuple.
@@ -157,7 +157,7 @@ Last modified: 2026-12-10 18:27:22 (PST)
 
 > **NOTE:**
 >
-> **Definition 3 (Run)** Let $M = (S, \Sigma, \delta, s_0)$ be a state machine ([Definition 1](#def-state-machine)), let $s \in S$, and let $w = x_1 x_2 \cdots x_n$ be a string ([Definition: String](https://morrison-lab.github.io/mcs/chapters/recursion.html#def-string)) of $n \ge 0$ inputs $x_i \in \Sigma$. The **[run](https://en.wiktionary.org/wiki/run)** of $M$ on $w$ from $s$ ([Wikipedia contributors 2026a](#ref-wikipedia_deterministic_finite_automaton)) is the sequence of states
+> **Definition 3 (Run)** Let $M = (S, \Sigma, \delta, s_0)$ be a state machine ([Definition 1](#def-state-machine)), let $s \in S$, and let $w = x_1 x_2 \cdots x_n$ be a string ([Definition 4 in Recursion (Math for Computer Science)](https://morrison-lab.github.io/mcs/chapters/recursion.html#def-string)) of $n \ge 0$ inputs $x_i \in \Sigma$. The **[run](https://en.wiktionary.org/wiki/run)** of $M$ on $w$ from $s$ ([Wikipedia contributors 2026a](#ref-wikipedia_deterministic_finite_automaton)) is the sequence of states
 >
 > $$r_0, r_1, \ldots, r_n$$
 >
@@ -173,7 +173,7 @@ Last modified: 2026-12-10 18:27:22 (PST)
 
 > **NOTE:**
 >
-> **Definition 4 (Extended transition function)** Let $M = (S, \Sigma, \delta, s_0)$ be a state machine ([Definition 1](#def-state-machine)). Its **[extended transition function](https://en.wikipedia.org/wiki/Extended_transition_function)** $\delta^* : S \times \Sigma^* \to S$ ([Wikipedia contributors 2026a](#ref-wikipedia_deterministic_finite_automaton)) gives the state that $M$ reaches from a state $s$ by reading a string $w \in \Sigma^*$ ([Definition: String](https://morrison-lab.github.io/mcs/chapters/recursion.html#def-string)). It is defined recursively ([Definition: Recursive definition](https://morrison-lab.github.io/mcs/chapters/recursion.html#def-recursive-definition)), following the recursive definition of $\Sigma^*$:
+> **Definition 4 (Extended transition function)** Let $M = (S, \Sigma, \delta, s_0)$ be a state machine ([Definition 1](#def-state-machine)). Its **[extended transition function](https://en.wikipedia.org/wiki/Extended_transition_function)** $\delta^* : S \times \Sigma^* \to S$ ([Wikipedia contributors 2026a](#ref-wikipedia_deterministic_finite_automaton)) gives the state that $M$ reaches from a state $s$ by reading a string $w \in \Sigma^*$ ([Definition 4 in Recursion (Math for Computer Science)](https://morrison-lab.github.io/mcs/chapters/recursion.html#def-string)). It is defined recursively ([Definition 1 in Recursion (Math for Computer Science)](https://morrison-lab.github.io/mcs/chapters/recursion.html#def-recursive-definition)), following the recursive definition of $\Sigma^*$:
 >
 > - base case: $\delta^*(s, \lambda) = s$;
 > - recursive rule: if $w \in \Sigma^*$ and $x \in \Sigma$, then $\delta^*(s, w x) = \delta\mathopen{}\left(\delta^*(s, w), x\right)\mathclose{}$.
@@ -210,7 +210,7 @@ Last modified: 2026-12-10 18:27:22 (PST)
 
 > **NOTE:**
 >
-> *Proof*. We show, by induction ([Definition: Proof by induction](https://morrison-lab.github.io/mcs/chapters/induction.html#def-proof-by-induction)) on $k = 0, 1, \ldots, n$, that $r_k = \delta^*(s, x_1 \cdots x_k)$, where $x_1 \cdots x_0$ is the empty string $\lambda$.
+> *Proof*. We show, by induction ([Definition 1 in Mathematical Induction (Math for Computer Science)](https://morrison-lab.github.io/mcs/chapters/induction.html#def-proof-by-induction)) on $k = 0, 1, \ldots, n$, that $r_k = \delta^*(s, x_1 \cdots x_k)$, where $x_1 \cdots x_0$ is the empty string $\lambda$.
 >
 > **Base case.** For $k = 0$, $r_0 = s = \delta^*(s, \lambda)$, by [Definition 3](#def-run) and the base case of [Definition 4](#def-extended-transition).
 >
@@ -238,7 +238,7 @@ Last modified: 2026-12-10 18:27:22 (PST)
 >
 > **There is such a walk.** For each $i = 1, \ldots, n$, the state diagram has an edge $e_i$ from $r_{i - 1}$ to $\delta(r_{i - 1}, x_i) = r_i$, labeled $x_i$. So $r_0, e_1, r_1, \ldots, e_n, r_n$ is a walk from $r_0 = s$ whose edges are labeled $x_1, \ldots, x_n$.
 >
-> **There is only one.** Let $v_0, e_1, v_1, \ldots, e_n, v_n$ be any walk from $s$ with each $e_i$ labeled $x_i$. We show, by induction ([Definition: Proof by induction](https://morrison-lab.github.io/mcs/chapters/induction.html#def-proof-by-induction)) on $k$, that $v_k = r_k$ for $k = 0, \ldots, n$. For $k = 0$, $v_0 = s = r_0$. Suppose $v_{k - 1} = r_{k - 1}$ for some $k$ with $1 \le k \le n$. The edge $e_k$ starts at $v_{k - 1} = r_{k - 1}$ and is labeled $x_k$, and the only such edge in the state diagram goes to $\delta(r_{k - 1}, x_k) = r_k$. So $v_k = r_k$. The edge $e_k$ is that one edge, so the edges of the two walks are the same too.
+> **There is only one.** Let $v_0, e_1, v_1, \ldots, e_n, v_n$ be any walk from $s$ with each $e_i$ labeled $x_i$. We show, by induction ([Definition 1 in Mathematical Induction (Math for Computer Science)](https://morrison-lab.github.io/mcs/chapters/induction.html#def-proof-by-induction)) on $k$, that $v_k = r_k$ for $k = 0, \ldots, n$. For $k = 0$, $v_0 = s = r_0$. Suppose $v_{k - 1} = r_{k - 1}$ for some $k$ with $1 \le k \le n$. The edge $e_k$ starts at $v_{k - 1} = r_{k - 1}$ and is labeled $x_k$, and the only such edge in the state diagram goes to $\delta(r_{k - 1}, x_k) = r_k$. So $v_k = r_k$. The edge $e_k$ is that one edge, so the edges of the two walks are the same too.
 
 # Definitions on this page
 

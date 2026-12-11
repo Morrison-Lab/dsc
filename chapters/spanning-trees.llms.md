@@ -6,7 +6,7 @@ Spanning trees, and the spanning trees that breadth-first and depth-first search
 
 Published
 
-Last modified: 2026-12-10 18:27:22 (PST)
+Last modified: 2026-12-10 19:04:32 (PST)
 
 > **NOTE:**
 >
@@ -51,7 +51,7 @@ Last modified: 2026-12-10 18:27:22 (PST)
 >
 > *Proof*. **A graph with a spanning tree is connected.** Let $S$ be a spanning tree of $G$, and let $u$ and $v$ be vertices of $G$. They are vertices of $S$, which is connected, so there is a walk from $u$ to $v$ in $S$, and it is also a walk in $G$.
 >
-> **A connected graph has a spanning tree.** We use strong induction ([Definition: Proof by strong induction](https://morrison-lab.github.io/mcs/chapters/induction.html#def-strong-induction)) on the number $m \ge 0$ of edges, proving that every connected graph with $m$ edges has a spanning tree. Let $G$ be a connected graph with $m$ edges, and suppose that every connected graph with fewer than $m$ edges has a spanning tree.
+> **A connected graph has a spanning tree.** We use strong induction ([Definition 2 in Mathematical Induction (Math for Computer Science)](https://morrison-lab.github.io/mcs/chapters/induction.html#def-strong-induction)) on the number $m \ge 0$ of edges, proving that every connected graph with $m$ edges has a spanning tree. Let $G$ be a connected graph with $m$ edges, and suppose that every connected graph with fewer than $m$ edges has a spanning tree.
 >
 > If $G$ has no cycles ([Definition: Cycle](../chapters/walks.llms.md#def-graph-cycle)), it is a tree, and it is a spanning tree of itself.
 >
@@ -91,9 +91,9 @@ Last modified: 2026-12-10 18:27:22 (PST)
 >
 > *Proof*. Let $S$ be the breadth-first search tree, let $n$ be the number of vertices of $G$, and for each vertex $u \ne s$ let $v(u)$ be the vertex whose removal marks $u$, so that ${\mathopen{}\left\{v(u), u\right\}\mathclose{}}$ is the edge of $S$ for $u$. Since $v(u)$ was marked before $u$, $v(u) \ne u$.
 >
-> $S$ has $n - 1$ edges. There is one edge for each of the $n - 1$ vertices $u \ne s$. Suppose, for contradiction ([Definition: Proof by contradiction](https://morrison-lab.github.io/mcs/chapters/contrapositive-contradiction.html#def-proof-by-contradiction)), that two vertices $u \ne w$ give the same edge. Then $w = v(u)$ and $u = v(w)$, so $w$ was marked before $u$ and $u$ was marked before $w$, which is impossible. So these $n - 1$ edges are all different.
+> $S$ has $n - 1$ edges. There is one edge for each of the $n - 1$ vertices $u \ne s$. Suppose, for contradiction ([Definition 3 in Contrapositive and Contradiction (Math for Computer Science)](https://morrison-lab.github.io/mcs/chapters/contrapositive-contradiction.html#def-proof-by-contradiction)), that two vertices $u \ne w$ give the same edge. Then $w = v(u)$ and $u = v(w)$, so $w$ was marked before $u$ and $u$ was marked before $w$, which is impossible. So these $n - 1$ edges are all different.
 >
-> $S$ is connected, and each level is the distance. We show, by strong induction ([Definition: Proof by strong induction](https://morrison-lab.github.io/mcs/chapters/induction.html#def-strong-induction)) on the order in which the vertices are marked, that for each vertex $u$ there is a path ([Definition: Path](../chapters/walks.llms.md#def-graph-path)) in $S$ from $s$ to $u$ of length $\texttt{dist}[u]$, whose vertices were marked in the order of the path. For $s$, the path $s$ has length $0 = \texttt{dist}[s]$. For $u \ne s$, the vertex $v(u)$ was marked earlier, so there is such a path from $s$ to $v(u)$ of length $\texttt{dist}[v(u)]$. All its vertices were marked no later than $v(u)$, so before $u$, and following it with the edge ${\mathopen{}\left\{v(u), u\right\}\mathclose{}}$ gives a path from $s$ to $u$, of length $\texttt{dist}[v(u)] + 1 = \texttt{dist}[u]$ ([Definition: Breadth-first search](../chapters/graph-search.llms.md#def-bfs)).
+> $S$ is connected, and each level is the distance. We show, by strong induction ([Definition 2 in Mathematical Induction (Math for Computer Science)](https://morrison-lab.github.io/mcs/chapters/induction.html#def-strong-induction)) on the order in which the vertices are marked, that for each vertex $u$ there is a path ([Definition: Path](../chapters/walks.llms.md#def-graph-path)) in $S$ from $s$ to $u$ of length $\texttt{dist}[u]$, whose vertices were marked in the order of the path. For $s$, the path $s$ has length $0 = \texttt{dist}[s]$. For $u \ne s$, the vertex $v(u)$ was marked earlier, so there is such a path from $s$ to $v(u)$ of length $\texttt{dist}[v(u)]$. All its vertices were marked no later than $v(u)$, so before $u$, and following it with the edge ${\mathopen{}\left\{v(u), u\right\}\mathclose{}}$ gives a path from $s$ to $u$, of length $\texttt{dist}[v(u)] + 1 = \texttt{dist}[u]$ ([Definition: Breadth-first search](../chapters/graph-search.llms.md#def-bfs)).
 >
 > So $S$ has a walk from $s$ to every vertex, and two of these walks, one read backward, join any two vertices. $S$ is connected with $n$ vertices and $n - 1$ edges, so it is a tree by [Corollary 1](#cor-connected-edges). With root $s$, the path just built is the only path from $s$ to $u$ ([Theorem: A tree has exactly one path between two vertices](../chapters/trees.llms.md#thm-tree-paths)), so $\operatorname{level}(u) = \texttt{dist}[u] = \operatorname{dist}(s, u)$, by [Theorem: Breadth-first search finds distances](../chapters/graph-search.llms.md#thm-bfs-distance).
 
@@ -159,7 +159,7 @@ Last modified: 2026-12-10 18:27:22 (PST)
 >
 > $S$ has $n - 1$ edges. There is one edge ${\mathopen{}\left\{v(u), u\right\}\mathclose{}}$ for each of the $n - 1$ vertices $u \ne s$. If two vertices $u \ne w$ gave the same edge, then $w = v(u)$ and $u = v(w)$, so the call on $w$ started before the call on $u$, and the call on $u$ started before the call on $w$, which is impossible.
 >
-> $S$ is connected. By strong induction ([Definition: Proof by strong induction](https://morrison-lab.github.io/mcs/chapters/induction.html#def-strong-induction)) on the order in which the calls start, there is a walk in $S$ from $s$ to each vertex $u$: for $u = s$ the walk $s$, and for $u \ne s$ a walk from $s$ to $v(u)$, whose call started earlier, followed by the edge ${\mathopen{}\left\{v(u), u\right\}\mathclose{}}$. Two of these walks, one read backward, join any two vertices.
+> $S$ is connected. By strong induction ([Definition 2 in Mathematical Induction (Math for Computer Science)](https://morrison-lab.github.io/mcs/chapters/induction.html#def-strong-induction)) on the order in which the calls start, there is a walk in $S$ from $s$ to each vertex $u$: for $u = s$ the walk $s$, and for $u \ne s$ a walk from $s$ to $v(u)$, whose call started earlier, followed by the edge ${\mathopen{}\left\{v(u), u\right\}\mathclose{}}$. Two of these walks, one read backward, join any two vertices.
 >
 > $S$ is connected with $n$ vertices and $n - 1$ edges, so it is a tree by [Corollary 1](#cor-connected-edges), and it has every vertex of $G$.
 
