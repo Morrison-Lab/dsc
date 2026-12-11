@@ -273,7 +273,7 @@
 <div class="quarto-title-authors">
 </div>
 
-  <p class="date">Last modified: 2026-12-10 19:04:32 (PST)</p>
+  <p class="date">Last modified: 2026-12-10 19:20:51 (PST)</p>
 </section>
 <section class="slide level2">
 
@@ -373,13 +373,13 @@
 <section class="slide level2">
 
 <div id="rem-theory-of-computation" class="proof remark">
-<p><span class="proof-title"><em>Remark 1</em> (Where state machines come from). </span>The theory of computation <span class="citation" data-cites="wikipedia_theory_of_computation">(<a href="#/references" role="doc-biblioref" onclick="">Wikipedia contributors 2026f</a>)</span> asks what computers can do. It has three parts:</p>
+<p><span class="proof-title"><em>Remark 1</em> (Where state machines come from). </span>The <a href="https://en.wikipedia.org/wiki/Theory_of_computation">theory of computation</a> <span class="citation" data-cites="wikipedia_theory_of_computation">(<a href="#/references" role="doc-biblioref" onclick="">Wikipedia contributors 2026f</a>)</span> asks what computers can do. It has three parts:</p>
 <ul>
-<li><em>computability theory</em> asks which problems a computer can solve at all. For example, no program can decide, for every program <span class="math inline">\(P\)</span> and input <span class="math inline">\(I\)</span>, whether <span class="math inline">\(P\)</span> stops when it runs on <span class="math inline">\(I\)</span>; this is the halting problem <span class="citation" data-cites="wikipedia_halting_problem">(<a href="#/references" role="doc-biblioref" onclick="">Wikipedia contributors 2026c</a>)</span>.</li>
-<li><em>complexity theory</em> asks how much time the problems that can be solved need. Whether every problem whose answers can be checked quickly can also be solved quickly is the P versus NP problem <span class="citation" data-cites="wikipedia_p_versus_np_problem">(<a href="#/references" role="doc-biblioref" onclick="">Wikipedia contributors 2026d</a>)</span>, which no one had solved as of 2026.</li>
-<li><em>automata theory</em> makes “computer” and “problem” precise, so that the other two parts can prove things about them. A computer becomes an abstract machine, called an <em>automaton</em> (plural <em>automata</em>), and a problem becomes the question of which strings (<a href="https://morrison-lab.github.io/mcs/chapters/recursion.html#def-string" class="cross-site-xref">Definition&nbsp;4 in Recursion (Math for Computer Science)</a>) the machine answers yes for.</li>
+<li><em><a href="https://morrison-lab.github.io/ccds/computability.html">computability theory</a></em> asks which problems a computer can solve at all. For example, no program can <a href="https://morrison-lab.github.io/ccds/computability.html#def-decidable">decide</a>, for every program <span class="math inline">\(P\)</span> and input <span class="math inline">\(I\)</span>, whether <span class="math inline">\(P\)</span> stops when it runs on <span class="math inline">\(I\)</span>; this is the <a href="https://morrison-lab.github.io/ccds/computability.html#def-halting-problem">halting problem</a> <span class="citation" data-cites="wikipedia_halting_problem">(<a href="#/references" role="doc-biblioref" onclick="">Wikipedia contributors 2026c</a>)</span>.</li>
+<li><em><a href="https://morrison-lab.github.io/ccds/">complexity theory</a></em> asks how much time the problems that can be solved need. Whether every problem whose answers can be checked quickly can also be solved quickly is the <a href="https://morrison-lab.github.io/ccds/p-and-np.html#rem-p-vs-np">P versus NP problem</a> <span class="citation" data-cites="wikipedia_p_versus_np_problem">(<a href="#/references" role="doc-biblioref" onclick="">Wikipedia contributors 2026d</a>)</span>, which no one had solved as of 2026.</li>
+<li><em><a href="https://morrison-lab.github.io/afl/">automata theory</a></em> makes “computer” and “problem” precise, so that the other two parts can prove things about them. A computer becomes an <a href="https://en.wikipedia.org/wiki/Abstract_machine">abstract machine</a>, called an <em>automaton</em> (plural <em>automata</em>), and a problem becomes the question of which strings (<a href="https://morrison-lab.github.io/mcs/chapters/recursion.html#def-string" class="cross-site-xref">Definition&nbsp;4 in Recursion (Math for Computer Science)</a>) the machine answers yes for.</li>
 </ul>
-<p>The halting problem and the P versus NP problem are about machines that can do anything a general program can, called Turing machines <span class="citation" data-cites="wikipedia_turing_machine">(<a href="#/references" role="doc-biblioref" onclick="">Wikipedia contributors 2026g</a>)</span>. This chapter studies the simplest automata, which remember only one of finitely many situations. They are far less powerful than Turing machines, and cannot model a general program.</p>
+<p>The halting problem and the P versus NP problem are about machines that can do anything a general program can, called <a href="https://morrison-lab.github.io/ccds/models-of-computation.html#def-turing-machine">Turing machines</a> <span class="citation" data-cites="wikipedia_turing_machine">(<a href="#/references" role="doc-biblioref" onclick="">Wikipedia contributors 2026g</a>)</span>. This chapter studies the simplest automata, which remember only one of finitely many situations. They are far less powerful than Turing machines, and cannot model a general program.</p>
 </div>
 </section>
 <section class="slide level2">

@@ -6,7 +6,7 @@ State machines and their state diagrams, and runs
 
 Published
 
-Last modified: 2026-12-10 19:04:32 (PST)
+Last modified: 2026-12-10 19:20:51 (PST)
 
 > **NOTE:**
 >
@@ -52,13 +52,13 @@ Last modified: 2026-12-10 19:04:32 (PST)
 
 > **NOTE:**
 >
-> *Remark 1* (Where state machines come from). The theory of computation ([Wikipedia contributors 2026f](#ref-wikipedia_theory_of_computation)) asks what computers can do. It has three parts:
+> *Remark 1* (Where state machines come from). The [theory of computation](https://en.wikipedia.org/wiki/Theory_of_computation) ([Wikipedia contributors 2026f](#ref-wikipedia_theory_of_computation)) asks what computers can do. It has three parts:
 >
-> - *computability theory* asks which problems a computer can solve at all. For example, no program can decide, for every program $P$ and input $I$, whether $P$ stops when it runs on $I$; this is the halting problem ([Wikipedia contributors 2026c](#ref-wikipedia_halting_problem)).
-> - *complexity theory* asks how much time the problems that can be solved need. Whether every problem whose answers can be checked quickly can also be solved quickly is the P versus NP problem ([Wikipedia contributors 2026d](#ref-wikipedia_p_versus_np_problem)), which no one had solved as of 2026.
-> - *automata theory* makes “computer” and “problem” precise, so that the other two parts can prove things about them. A computer becomes an abstract machine, called an *automaton* (plural *automata*), and a problem becomes the question of which strings ([Definition 4 in Recursion (Math for Computer Science)](https://morrison-lab.github.io/mcs/chapters/recursion.html#def-string)) the machine answers yes for.
+> - *[computability theory](https://morrison-lab.github.io/ccds/computability.html)* asks which problems a computer can solve at all. For example, no program can [decide](https://morrison-lab.github.io/ccds/computability.html#def-decidable), for every program $P$ and input $I$, whether $P$ stops when it runs on $I$; this is the [halting problem](https://morrison-lab.github.io/ccds/computability.html#def-halting-problem) ([Wikipedia contributors 2026c](#ref-wikipedia_halting_problem)).
+> - *[complexity theory](https://morrison-lab.github.io/ccds/)* asks how much time the problems that can be solved need. Whether every problem whose answers can be checked quickly can also be solved quickly is the [P versus NP problem](https://morrison-lab.github.io/ccds/p-and-np.html#rem-p-vs-np) ([Wikipedia contributors 2026d](#ref-wikipedia_p_versus_np_problem)), which no one had solved as of 2026.
+> - *[automata theory](https://morrison-lab.github.io/afl/)* makes “computer” and “problem” precise, so that the other two parts can prove things about them. A computer becomes an [abstract machine](https://en.wikipedia.org/wiki/Abstract_machine), called an *automaton* (plural *automata*), and a problem becomes the question of which strings ([Definition 4 in Recursion (Math for Computer Science)](https://morrison-lab.github.io/mcs/chapters/recursion.html#def-string)) the machine answers yes for.
 >
-> The halting problem and the P versus NP problem are about machines that can do anything a general program can, called Turing machines ([Wikipedia contributors 2026g](#ref-wikipedia_turing_machine)). This chapter studies the simplest automata, which remember only one of finitely many situations. They are far less powerful than Turing machines, and cannot model a general program.
+> The halting problem and the P versus NP problem are about machines that can do anything a general program can, called [Turing machines](https://morrison-lab.github.io/ccds/models-of-computation.html#def-turing-machine) ([Wikipedia contributors 2026g](#ref-wikipedia_turing_machine)). This chapter studies the simplest automata, which remember only one of finitely many situations. They are far less powerful than Turing machines, and cannot model a general program.
 
 > **NOTE:**
 >
