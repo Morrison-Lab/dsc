@@ -1,0 +1,1346 @@
+<!DOCTYPE html>
+<html lang="en"><head>
+<script src="../site_libs/clipboard/clipboard.min.js"></script>
+<script src="../site_libs/quarto-html/tabby.min.js"></script>
+<script src="../site_libs/quarto-html/popper.min.js"></script>
+<script src="../site_libs/quarto-html/tippy.umd.min.js"></script>
+<link href="../site_libs/quarto-html/tippy.css" rel="stylesheet">
+<link href="../site_libs/quarto-html/light-border.css" rel="stylesheet">
+<link href="../site_libs/quarto-html/quarto-syntax-highlighting-63b5708e65d6cd79cd7618c58d0c21e7.css" rel="stylesheet" id="quarto-text-highlighting-styles">
+<link href="../site_libs/quarto-contrib/code-language-labels-1.0.2/code-language-labels.css" rel="stylesheet">
+<script src="../site_libs/quarto-contrib/rainbow-parens-0.1.0/rainbow-parens.js"></script>
+<link href="../site_libs/quarto-contrib/rainbow-parens-0.1.0/rainbow-parens.css" rel="stylesheet">
+<script src="../site_libs/quarto-contrib/glightbox/glightbox.min.js"></script>
+<link href="../site_libs/quarto-contrib/glightbox/glightbox.min.css" rel="stylesheet">
+<link href="../site_libs/quarto-contrib/glightbox/lightbox.css" rel="stylesheet"><meta charset="UTF-8">
+<meta name="generator" content="quarto-1.11.9">
+<title>Discrete Structures for Computing – Graph Search</title>
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<link rel="stylesheet" href="../site_libs/revealjs/dist/reset.css">
+<link rel="stylesheet" href="../site_libs/revealjs/dist/reveal.css">
+<style>
+    /* Default styles provided by pandoc.
+    ** See https://pandoc.org/MANUAL.html#variables-for-html for config info.
+    */
+    span.smallcaps{font-variant: small-caps;}
+    div.columns{display: flex; gap: 1.5em;}
+    div.column{flex: auto;}
+    @media screen {
+    div.columns{gap: min(4vw, 1.5em);}
+    div.column{overflow-x: auto;}
+    }
+    div.hanging-indent{margin-left: 1.5em; text-indent: -1.5em;}
+    ul.task-list{list-style: none;}
+    ul.task-list li input[type="checkbox"] {
+      width: 0.8em;
+      margin: 0 0.8em 0.2em -1em; /* quarto-specific, see https://github.com/quarto-dev/quarto-cli/issues/4556 */ 
+      vertical-align: middle;
+    }
+    /* CSS for syntax highlighting */
+    html { -webkit-text-size-adjust: 100%; }
+    pre > code.sourceCode { white-space: pre; position: relative; }
+    pre > code.sourceCode > span { display: inline-block; line-height: 1.25; }
+    pre > code.sourceCode > span:empty { height: 1.2em; }
+    .sourceCode { overflow: visible; }
+    code.sourceCode > span { color: inherit; text-decoration: inherit; }
+    div.sourceCode { margin: 1em 0; }
+    pre.sourceCode { margin: 0; }
+    @media screen {
+    div.sourceCode { overflow: auto; }
+    }
+    @media print {
+    pre > code.sourceCode { white-space: pre-wrap; }
+    pre > code.sourceCode > span { text-indent: -5em; padding-left: 5em; }
+    }
+    pre.numberSource code
+      { counter-reset: source-line 0; }
+    pre.numberSource code > span
+      { position: relative; left: -4em; counter-increment: source-line; }
+    pre.numberSource code > span > a:first-child::before
+      { content: counter(source-line);
+        position: relative; left: -1em; text-align: right; vertical-align: baseline;
+        border: none; display: inline-block;
+        -webkit-touch-callout: none; -webkit-user-select: none;
+        -khtml-user-select: none; -moz-user-select: none;
+        -ms-user-select: none; user-select: none;
+        padding: 0 4px; width: 4em;
+        color: #aaaaaa;
+      }
+    pre.numberSource { margin-left: 3em; border-left: 1px solid #aaaaaa;  padding-left: 4px; }
+    div.sourceCode
+      { color: #003b4f; background-color: #f1f3f5; }
+    @media screen {
+    pre > code.sourceCode > span > a:first-child::before { text-decoration: underline; }
+    }
+    code span { color: #003b4f; } /* Normal */
+    code span.al { color: #ad0000; } /* Alert */
+    code span.an { color: #5e5e5e; } /* Annotation */
+    code span.at { color: #657422; } /* Attribute */
+    code span.bn { color: #ad0000; } /* BaseN */
+    code span.bu { } /* BuiltIn */
+    code span.cf { color: #003b4f; font-weight: bold; } /* ControlFlow */
+    code span.ch { color: #20794d; } /* Char */
+    code span.cn { color: #8f5902; } /* Constant */
+    code span.co { color: #5e5e5e; } /* Comment */
+    code span.cv { color: #5e5e5e; font-style: italic; } /* CommentVar */
+    code span.do { color: #5e5e5e; font-style: italic; } /* Documentation */
+    code span.dt { color: #ad0000; } /* DataType */
+    code span.dv { color: #ad0000; } /* DecVal */
+    code span.er { color: #ad0000; } /* Error */
+    code span.ex { } /* Extension */
+    code span.fl { color: #ad0000; } /* Float */
+    code span.fu { color: #4758ab; } /* Function */
+    code span.im { color: #00769e; } /* Import */
+    code span.in { color: #5e5e5e; } /* Information */
+    code span.kw { color: #003b4f; font-weight: bold; } /* Keyword */
+    code span.op { color: #5e5e5e; } /* Operator */
+    code span.ot { color: #003b4f; } /* Other */
+    code span.pp { color: #ad0000; } /* Preprocessor */
+    code span.sc { color: #5e5e5e; } /* SpecialChar */
+    code span.ss { color: #20794d; } /* SpecialString */
+    code span.st { color: #20794d; } /* String */
+    code span.va { color: #111111; } /* Variable */
+    code span.vs { color: #20794d; } /* VerbatimString */
+    code span.wa { color: #5e5e5e; font-style: italic; } /* Warning */
+    /* CSS for citations */
+    div.csl-bib-body { }
+    div.csl-entry {
+      clear: both;
+    }
+    .hanging-indent div.csl-entry {
+      margin-left:2em;
+      text-indent:-2em;
+    }
+    div.csl-left-margin {
+      min-width:2em;
+      float:left;
+    }
+    div.csl-right-inline {
+      margin-left:2em;
+      padding-left:1em;
+    }
+    div.csl-indent {
+      margin-left: 2em;
+    }  </style>
+<link rel="stylesheet" href="../site_libs/revealjs/dist/theme/quarto-2f864dea3a88ad6a30a035ab8c618cbd.css">
+<link href="../site_libs/revealjs/plugin/quarto-line-highlight/line-highlight.css" rel="stylesheet">
+<link href="../site_libs/revealjs/plugin/reveal-menu/menu.css" rel="stylesheet">
+<link href="../site_libs/revealjs/plugin/reveal-menu/quarto-menu.css" rel="stylesheet">
+<link href="../site_libs/revealjs/plugin/quarto-support/footer.css" rel="stylesheet">
+<style type="text/css">
+    .reveal div.sourceCode {
+      margin: 0;
+      overflow: auto;
+    }
+    .reveal div.hanging-indent {
+      margin-left: 1em;
+      text-indent: -1em;
+    }
+    .reveal .slide:not(.center) {
+      height: 100%;
+      overflow-y: auto;
+    }
+    .reveal .slide.scrollable {
+      overflow-y: auto;
+    }
+    .reveal .footnotes {
+      height: 100%;
+      overflow-y: auto;
+    }
+    .reveal .slide .absolute {
+      position: absolute;
+      display: block;
+    }
+    .reveal .footnotes ol {
+      counter-reset: ol;
+      list-style-type: none; 
+      margin-left: 0;
+    }
+    .reveal .footnotes ol li:before {
+      counter-increment: ol;
+      content: counter(ol) ". "; 
+    }
+    .reveal .footnotes ol li > p:first-child {
+      display: inline-block;
+    }
+    .reveal .slide ul,
+    .reveal .slide ol {
+      margin-bottom: 0.5em;
+    }
+    .reveal .slide ul li,
+    .reveal .slide ol li {
+      margin-top: 0.4em;
+      margin-bottom: 0.2em;
+    }
+    .reveal .slide ul[role="tablist"] li {
+      margin-bottom: 0;
+    }
+    .reveal .slide ul li > *:first-child,
+    .reveal .slide ol li > *:first-child {
+      margin-block-start: 0;
+    }
+    .reveal .slide ul li > *:last-child,
+    .reveal .slide ol li > *:last-child {
+      margin-block-end: 0;
+    }
+    .reveal .slide .columns:nth-child(3) {
+      margin-block-start: 0.8em;
+    }
+    .reveal blockquote {
+      box-shadow: none;
+    }
+    .reveal .tippy-content>* {
+      margin-top: 0.2em;
+      margin-bottom: 0.7em;
+    }
+    .reveal .tippy-content>*:last-child {
+      margin-bottom: 0.2em;
+    }
+    .reveal .slide > img.stretch.quarto-figure-center,
+    .reveal .slide > img.r-stretch.quarto-figure-center {
+      display: block;
+      margin-left: auto;
+      margin-right: auto; 
+    }
+    .reveal .slide > img.stretch.quarto-figure-left,
+    .reveal .slide > img.r-stretch.quarto-figure-left  {
+      display: block;
+      margin-left: 0;
+      margin-right: auto; 
+    }
+    .reveal .slide > img.stretch.quarto-figure-right,
+    .reveal .slide > img.r-stretch.quarto-figure-right  {
+      display: block;
+      margin-left: auto;
+      margin-right: 0; 
+    }
+  </style>
+<!--
+    Colour-theme dropdown for the qwt revealjs format: Light, Off-white,
+    Parchment, Dark. Pulled into every slide deck via the `include-in-header`
+    entry in the `revealjs:` block of `_quarto-website.yml`. Pairs with
+    `styles-reveal.scss`, which defines the palette CSS variables; the select
+    reads those vars so it stays legible in every palette. Light is the
+    default variable set, Off-white and Parchment are a data-palette attribute
+    on <html>, and Dark is the body.qwt-dark class. The choice is saved under
+    "lds-theme" (falling back to "mln-theme"), the key the website's theme
+    dropdown (theme-picker.html) uses, so it carries across the site and the
+    decks. First-time visitors get Dark if their system prefers it, and
+    Off-white otherwise.
+  --><style>
+    #qwt-theme-select {
+      position: fixed;
+      bottom: 8px;
+      left: 8px;
+      /* Matches reveal.js's `.slide-number` and the `#revealjs-html-link` chip
+         from `revealjs-html-links.lua`; the three elements occupy different
+         corners so they don't overlap. Keep them aligned if you bump this. */
+      z-index: 31;
+      padding: 2px 4px;
+      border: 1px solid var(--qwt-border, rgba(0, 0, 0, 0.2));
+      border-radius: 4px;
+      background: var(--qwt-chip-bg, rgba(255, 255, 255, 0.8));
+      color: var(--qwt-fg, #000);
+      cursor: pointer;
+      font: 12px sans-serif;
+      opacity: 0.7;
+    }
+    #qwt-theme-select:hover,
+    #qwt-theme-select:focus-visible {
+      opacity: 1;
+      border-color: var(--qwt-fg, rgba(0, 0, 0, 0.4));
+    }
+    #qwt-theme-select:focus-visible {
+      outline: 2px solid var(--qwt-link, #2a76dd);
+      outline-offset: 2px;
+    }
+    @media print { #qwt-theme-select { display: none; } }
+  </style>
+<script>
+  (function () {
+    "use strict";
+    var KEY = "lds-theme";
+    var LEGACY_KEY = "mln-theme";
+    var DARK_CLASS = "qwt-dark";
+    var OPTIONS = [["light", "Light"], ["offwhite", "Off-white"], ["parchment", "Parchment"], ["dark", "Dark"]];
+    var root = document.documentElement;
+
+    function valid(choice) {
+      return OPTIONS.some(function (o) { return o[0] === choice; });
+    }
+
+    function stored() {
+      try { return localStorage.getItem(KEY) || localStorage.getItem(LEGACY_KEY); } catch (e) { return null; }
+    }
+
+    function initialTheme() {
+      var saved = stored();
+      if (valid(saved)) return saved;
+      if (window.matchMedia && window.matchMedia("(prefers-color-scheme: dark)").matches) {
+        return "dark";
+      }
+      return "offwhite";
+    }
+
+    function applyTheme(choice) {
+      if (choice === "offwhite" || choice === "parchment") {
+        root.setAttribute("data-palette", choice);
+      } else {
+        root.removeAttribute("data-palette");
+      }
+      // The body can be missing when this runs from <head>; init() re-applies it.
+      if (document.body) document.body.classList.toggle(DARK_CLASS, choice === "dark");
+    }
+
+    var start = initialTheme();
+    applyTheme(start); // set the palette before first paint
+
+    function init() {
+      if (document.getElementById("qwt-theme-select")) return;
+      applyTheme(start);
+      var sel = document.createElement("select");
+      sel.id = "qwt-theme-select";
+      sel.setAttribute("aria-label", "Colour theme");
+      OPTIONS.forEach(function (o) {
+        var opt = document.createElement("option");
+        opt.value = o[0];
+        opt.textContent = o[1];
+        sel.appendChild(opt);
+      });
+      sel.value = start;
+      sel.addEventListener("change", function () {
+        applyTheme(sel.value);
+        try { localStorage.setItem(KEY, sel.value); } catch (e) { /* private mode */ }
+      });
+      document.body.appendChild(sel);
+    }
+
+    if (document.readyState === "loading") {
+      document.addEventListener("DOMContentLoaded", init);
+    } else {
+      init();
+    }
+  })();
+  </script><link href="../site_libs/pagedtable-1.1/css/pagedtable.css" rel="stylesheet">
+<script src="../site_libs/pagedtable-1.1/js/pagedtable.js"></script><meta name="rainbow-parens" data-math="true" data-code="*">
+</head>
+<body class="quarto-light">
+  <div class="reveal">
+    <div class="slides">
+
+<section id="title-slide" class="quarto-title-block center"><h1 class="title">Graph Search</h1>
+  <p class="subtitle">Graphs in Racket, breadth-first search and depth-first search</p>
+
+<div class="quarto-title-authors">
+</div>
+
+  <p class="date">Last modified: 2026-12-10 19:09:46 (PST)</p>
+</section><section class="slide level2"><!-- Registers the knitr engine for `racket` chunks (tools/racket-engine.R).
+Include it once, near the top of a chapter, before its first racket chunk.
+The paths are relative to chapters/, where knitr runs a chapter's chunks. --><div class="callout callout-note callout-titled callout-style-simple">
+<div class="callout-body">
+<div class="callout-title">
+<div class="callout-icon-container">
+<i class="callout-icon"></i>
+</div>
+<p><strong>Source</strong></p>
+</div>
+<div class="callout-content">
+<p>The pseudocode for breadth-first and depth-first search, and the use of a queue and of recursion in them, follow the course’s handout on graph extensions. The examples, the exercises, the Racket functions and the proofs are new.</p>
+</div>
+</div>
+</div>
+</section><section><section id="sec-racket-graphs" class="title-slide slide level1 center" data-number="1"><h1>
+<span class="header-section-number">1</span> Graphs in Racket</h1>
+
+</section><section class="slide level2"><div id="exr-racket-assoc" class="theorem exercise">
+<p><span class="theorem-title"><strong>Exercise 1 (Looking up a vertex)</strong></span> In Racket, the adjacency list of the office graph (<a href="../chapters/special-graphs.html#exm-adjacency-list">Example: Two adjacency lists</a>) can be stored as a list with one list for each vertex, which starts with the vertex and goes on with its neighbors:</p>
+<div class="cell">
+<div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb1"><pre class="sourceCode numberSource racket number-lines code-with-copy"><code class="sourceCode racket"><span id="cb1-1"><a aria-label="1"></a><span class="op">(</span><span class="ex">define</span><span class="fu"> office</span></span>
+<span id="cb1-2"><a aria-label="2"></a>  '<span class="op">((</span>a b c<span class="op">)</span></span>
+<span id="cb1-3"><a aria-label="3"></a>    <span class="op">(</span>b a c d<span class="op">)</span></span>
+<span id="cb1-4"><a aria-label="4"></a>    <span class="op">(</span>c a b e<span class="op">)</span></span>
+<span id="cb1-5"><a aria-label="5"></a>    <span class="op">(</span>d b e f<span class="op">)</span></span>
+<span id="cb1-6"><a aria-label="6"></a>    <span class="op">(</span>e c d f<span class="op">)</span></span>
+<span id="cb1-7"><a aria-label="7"></a>    <span class="op">(</span>f d e<span class="op">)))</span></span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
+</div>
+<p>The quote <code>'</code> makes Racket read what follows as data, so <code>'(a b c)</code> is the same list as <code>(list 'a 'b 'c)</code>. <code>(assoc x L)</code> returns the first element of the list <code>L</code> whose first element is <code>x</code>, and <code>#f</code> if there is none. What does <code>(assoc 'd office)</code> return?</p>
+</div>
+</section><section class="slide level2"><div id="sol-racket-assoc" class="proof solution">
+<p><span class="proof-title"><em>Solution 1</em>. </span>It returns <code>'(d b e f)</code>, the element of <code>office</code> that starts with <code>d</code>. Its rest, <code>'(b e f)</code>, lists the neighbors of <span class="math inline">\(d\)</span> (<a href="../chapters/graphs.html#def-adjacent">Definition: Adjacent vertices (neighbors)</a>).</p>
+<p>Racket returns the same values:</p>
+<div class="cell">
+<div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb2"><pre class="sourceCode numberSource racket number-lines code-with-copy"><code class="sourceCode racket"><span id="cb2-1"><a aria-label="1"></a><span class="op">(</span><span class="kw">assoc</span> 'd office<span class="op">)</span></span>
+<span id="cb2-2"><a aria-label="2"></a><span class="co">; '(d b e f)</span></span>
+<span id="cb2-3"><a aria-label="3"></a><span class="op">(</span>rest <span class="op">(</span><span class="kw">assoc</span> 'd office<span class="op">))</span></span>
+<span id="cb2-4"><a aria-label="4"></a><span class="co">; '(b e f)</span></span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
+</div>
+</div>
+</section><section class="slide level2"><div id="exm-racket-neighbors" class="theorem example">
+<p><span class="theorem-title"><strong>Example 1 (Neighbors and degrees in Racket)</strong></span> With <code>office</code> as in <a href="#/exr-racket-assoc" class="quarto-xref">Exercise&nbsp;1</a>, these functions return the neighbors (<a href="../chapters/graphs.html#def-adjacent">Definition: Adjacent vertices (neighbors)</a>) and the degree (<a href="../chapters/graphs.html#def-degree">Definition: Degree</a>) of a vertex of a graph with no loops or parallel edges:</p>
+<div class="cell">
+<div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb3"><pre class="sourceCode numberSource racket number-lines code-with-copy"><code class="sourceCode racket"><span id="cb3-1"><a aria-label="1"></a><span class="op">(</span><span class="ex">define</span><span class="fu"> </span><span class="op">(</span>neighbors G v<span class="op">)</span></span>
+<span id="cb3-2"><a aria-label="2"></a>  <span class="op">(</span>rest <span class="op">(</span><span class="kw">assoc</span> v G<span class="op">)))</span></span>
+<span id="cb3-3"><a aria-label="3"></a></span>
+<span id="cb3-4"><a aria-label="4"></a><span class="op">(</span><span class="ex">define</span><span class="fu"> </span><span class="op">(</span>degree G v<span class="op">)</span></span>
+<span id="cb3-5"><a aria-label="5"></a>  <span class="op">(</span><span class="kw">length</span> <span class="op">(</span>neighbors G v<span class="op">)))</span></span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
+</div>
+<p>For the vertex <span class="math inline">\(b\)</span>:</p>
+<div class="cell">
+<div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb4"><pre class="sourceCode numberSource racket number-lines code-with-copy"><code class="sourceCode racket"><span id="cb4-1"><a aria-label="1"></a><span class="op">(</span>neighbors office 'b<span class="op">)</span></span>
+<span id="cb4-2"><a aria-label="2"></a><span class="co">; '(a c d)</span></span>
+<span id="cb4-3"><a aria-label="3"></a><span class="op">(</span>degree office 'b<span class="op">)</span></span>
+<span id="cb4-4"><a aria-label="4"></a><span class="co">; 3</span></span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
+</div>
+<p><code>(for/sum ([x L]) body)</code> adds up the values of <code>body</code> for each element <code>x</code> of the list <code>L</code>, so this chunk adds up the degrees of the six vertices. By <a href="../chapters/graphs.html#thm-handshake">Theorem: The handshake theorem</a>, that sum is <span class="math inline">\(2 {\mathopen{}\left|E\right|\mathclose{}}\)</span>:</p>
+<div class="cell">
+<div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb5"><pre class="sourceCode numberSource racket number-lines code-with-copy"><code class="sourceCode racket"><span id="cb5-1"><a aria-label="1"></a><span class="op">(</span>for/sum <span class="op">([</span>row office<span class="op">])</span></span>
+<span id="cb5-2"><a aria-label="2"></a>  <span class="op">(</span>degree office <span class="op">(</span>first row<span class="op">)))</span></span>
+<span id="cb5-3"><a aria-label="3"></a><span class="co">; 16</span></span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
+</div>
+</div>
+</section></section><section><section id="sec-bfs" class="title-slide slide level1 center" data-number="2"><h1>
+<span class="header-section-number">2</span> Breadth-first search</h1>
+
+</section><section class="slide level2"><div id="exr-office-distance" class="theorem exercise">
+<p><span class="theorem-title"><strong>Exercise 2 (The fewest cables)</strong></span> A message goes from computer <span class="math inline">\(a\)</span> to computer <span class="math inline">\(f\)</span> in the office (<a href="../chapters/graphs.html#fig-office">Figure</a>). What is the smallest number of cables it can cross?</p>
+</div>
+</section><section class="slide level2"><div id="sol-office-distance" class="proof solution">
+<p><span class="proof-title"><em>Solution 2</em>. </span>Three. The route <span class="math inline">\(a, b, d, f\)</span> crosses three cables. No route crosses fewer: <span class="math inline">\(f\)</span> is not a neighbor (<a href="../chapters/graphs.html#def-adjacent">Definition: Adjacent vertices (neighbors)</a>) of <span class="math inline">\(a\)</span>, so one cable is not enough, and the neighbors of <span class="math inline">\(a\)</span> are <span class="math inline">\(b\)</span> and <span class="math inline">\(c\)</span>, neither of which is a neighbor of <span class="math inline">\(f\)</span>, so two cables are not enough.</p>
+</div>
+</section><section class="slide level2"><div id="def-graph-distance" class="theorem definition">
+<p><span class="theorem-title"><strong>Definition 1 (Distance)</strong></span> Let <span class="math inline">\(u\)</span> and <span class="math inline">\(v\)</span> be vertices of a graph (<a href="../chapters/graphs.html#def-graph-vertices-edges">Definition: Graph</a>) or a directed graph (<a href="../chapters/graphs.html#def-directed-graph">Definition: Directed graph (digraph)</a>), with a walk (<a href="../chapters/walks.html#def-walk">Definition: Walk</a>) from <span class="math inline">\(u\)</span> to <span class="math inline">\(v\)</span>. The <strong><a href="https://en.wiktionary.org/wiki/distance">distance</a></strong> <span class="math inline">\(\operatorname{dist}(u, v)\)</span> from <span class="math inline">\(u\)</span> to <span class="math inline">\(v\)</span> <span class="citation" data-cites="wikipedia_distance_graph_theory">(<a href="#/references" role="doc-biblioref" onclick="">Wikipedia contributors 2026c</a>)</span> is the smallest length of a walk from <span class="math inline">\(u\)</span> to <span class="math inline">\(v\)</span>.</p>
+</div>
+</section><section class="slide level2"><div id="exm-office-distance" class="theorem example">
+<p><span class="theorem-title"><strong>Example 2 (Distances in the office graph)</strong></span> In the office graph, the distances (<a href="#/def-graph-distance" class="quarto-xref">Definition&nbsp;1</a>) from <span class="math inline">\(a\)</span> are</p>
+<p><span class="math display">\[
+\operatorname{dist}(a, a) = 0, \quad
+\operatorname{dist}(a, b) = \operatorname{dist}(a, c) = 1, \quad
+\operatorname{dist}(a, d) = \operatorname{dist}(a, e) = 2, \quad
+\operatorname{dist}(a, f) = 3,
+\]</span></p>
+<p>where the last is <a href="#/sol-office-distance" class="quarto-xref">Solution&nbsp;2</a>. <a href="#/fig-office-levels" class="quarto-xref">Figure&nbsp;1</a> draws the graph with the vertices in columns by their distance from <span class="math inline">\(a\)</span>. Every edge joins two vertices in the same column or in columns next to each other. By <a href="../chapters/walks.html#thm-walk-path">Theorem: A shortest walk is a path</a>, a shortest walk is a path, such as <span class="math inline">\(a, b, d, f\)</span>.</p>
+<div id="fig-office-levels" class="quarto-float quarto-figure quarto-figure-center" alt="The office graph drawn in four columns labeled distance 0 to distance 3: a in the first column, b and c in the second, d and e in the third, and f in the fourth. Its edges are a to b, a to c, b to c, b to d, c to e, d to e, d to f and e to f.">
+<figure class="quarto-float quarto-float-fig"><figcaption class="quarto-float-caption-top quarto-float-caption quarto-float-fig" id="fig-office-levels-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+Figure&nbsp;1: The office graph, with its vertices in columns by their distance from <span class="math inline">\(a\)</span>.
+</figcaption><div aria-describedby="fig-office-levels-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+<a href="../images/graphs-office-levels.png" class="lightbox" data-gallery="quarto-lightbox-gallery-1" title="Figure&nbsp;1: The office graph, with its vertices in columns by their distance from a."><img data-src="../images/graphs-office-levels.png" style="width:65.0%" alt="The office graph drawn in four columns labeled distance 0 to distance 3: a in the first column, b and c in the second, d and e in the third, and f in the fourth. Its edges are a to b, a to c, b to c, b to d, c to e, d to e, d to f and e to f."></a>
+</div>
+</figure>
+</div>
+</div>
+</section><section class="slide level2"><div id="def-queue" class="theorem definition">
+<p><span class="theorem-title"><strong>Definition 2 (Queue)</strong></span> A <strong><a href="https://en.wiktionary.org/wiki/queue">queue</a></strong> <span class="citation" data-cites="wikipedia_queue_abstract_data_type">(<a href="#/references" role="doc-biblioref" onclick="">Wikipedia contributors 2026d</a>)</span> is a <a href="https://morrison-lab.github.io/mcs/chapters/recursion.html#def-list" class="cross-site-xref">list</a> that a program changes in only two ways: it adds an element to the back of the list, and it removes the element at the front. So the elements leave in the order in which they arrived, as people do from a line at a counter.</p>
+</div>
+</section><section class="slide level2"><div id="def-bfs" class="theorem definition">
+<p><span class="theorem-title"><strong>Definition 3 (Breadth-first search)</strong></span> Let <span class="math inline">\(G\)</span> be a graph (<a href="../chapters/graphs.html#def-graph-vertices-edges">Definition: Graph</a>) or a directed graph (<a href="../chapters/graphs.html#def-directed-graph">Definition: Directed graph (digraph)</a>) with no parallel edges (<a href="../chapters/graphs.html#def-parallel-edges">Definition: Parallel edges</a>), given by an adjacency list (<a href="../chapters/special-graphs.html#def-adjacency-list">Definition: Adjacency list</a>), and let <span class="math inline">\(s\)</span> be a vertex of <span class="math inline">\(G\)</span>. <strong><a href="https://en.wiktionary.org/wiki/breadth-first_search">Breadth-first search</a></strong> <span class="citation" data-cites="wikipedia_breadth_first_search">(<a href="#/references" role="doc-biblioref" onclick="">Wikipedia contributors 2026a</a>)</span> from <span class="math inline">\(s\)</span> is the algorithm (<a href="https://morrison-lab.github.io/mcs/chapters/expressions-algorithms.html#def-algorithm" class="cross-site-xref">Definition&nbsp;4 in Expressions and Algorithms (Math for Computer Science)</a>) <code>bfs</code>, written in the pseudocode of <a href="https://morrison-lab.github.io/mcs/chapters/loop-invariants.html#rem-pseudocode" class="cross-site-xref">Remark&nbsp;1 in Loop Invariants (Math for Computer Science)</a>:</p>
+<div class="code-copy-outer-scaffold"><div class="sourceCode" id="cb6"><pre class="sourceCode numberSource text number-lines code-with-copy"><code class="sourceCode"><span id="cb6-1"><a aria-label="1"></a>procedure bfs(G, s)</span>
+<span id="cb6-2"><a aria-label="2"></a>    mark s, and set dist[s] := 0</span>
+<span id="cb6-3"><a aria-label="3"></a>    Q := a queue containing only s</span>
+<span id="cb6-4"><a aria-label="4"></a>    while Q is not empty</span>
+<span id="cb6-5"><a aria-label="5"></a>        v := remove the front of Q</span>
+<span id="cb6-6"><a aria-label="6"></a>        for each vertex u in the list of v, in order</span>
+<span id="cb6-7"><a aria-label="7"></a>            if u is not marked</span>
+<span id="cb6-8"><a aria-label="8"></a>                mark u, and set dist[u] := dist[v] + 1</span>
+<span id="cb6-9"><a aria-label="9"></a>                add u to the back of Q</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
+<p>Here <span class="math inline">\(Q\)</span> is a queue (<a href="#/def-queue" class="quarto-xref">Definition&nbsp;2</a>), and <code>dist[u]</code> is a label that the algorithm gives to <span class="math inline">\(u\)</span> when it marks <span class="math inline">\(u\)</span>.</p>
+</div>
+</section><section class="slide level2"><div id="exm-bfs-trace" class="theorem example">
+<p><span class="theorem-title"><strong>Example 3 (Breadth-first search in the office graph)</strong></span> Run <code>bfs</code> (<a href="#/def-bfs" class="quarto-xref">Definition&nbsp;3</a>) on the office graph from <span class="math inline">\(a\)</span>, with the adjacency list of <a href="../chapters/special-graphs.html#exm-adjacency-list">Example: Two adjacency lists</a>. Each row of the table is one pass through the <code>while</code> loop:</p>
+<table class="caption-top">
+<thead><tr class="header">
+<th style="text-align: center;">Removed <span class="math inline">\(v\)</span>
+</th>
+<th style="text-align: center;">Newly marked <span class="math inline">\(u\)</span>, with <code>dist[u]</code>
+</th>
+<th style="text-align: center;">
+<span class="math inline">\(Q\)</span> after the pass</th>
+</tr></thead>
+<tbody>
+<tr class="odd">
+<td style="text-align: center;"><span class="math inline">\(a\)</span></td>
+<td style="text-align: center;">
+<span class="math inline">\(b\)</span> (1), <span class="math inline">\(c\)</span> (1)</td>
+<td style="text-align: center;"><span class="math inline">\(b, c\)</span></td>
+</tr>
+<tr class="even">
+<td style="text-align: center;"><span class="math inline">\(b\)</span></td>
+<td style="text-align: center;">
+<span class="math inline">\(d\)</span> (2)</td>
+<td style="text-align: center;"><span class="math inline">\(c, d\)</span></td>
+</tr>
+<tr class="odd">
+<td style="text-align: center;"><span class="math inline">\(c\)</span></td>
+<td style="text-align: center;">
+<span class="math inline">\(e\)</span> (2)</td>
+<td style="text-align: center;"><span class="math inline">\(d, e\)</span></td>
+</tr>
+<tr class="even">
+<td style="text-align: center;"><span class="math inline">\(d\)</span></td>
+<td style="text-align: center;">
+<span class="math inline">\(f\)</span> (3)</td>
+<td style="text-align: center;"><span class="math inline">\(e, f\)</span></td>
+</tr>
+<tr class="odd">
+<td style="text-align: center;"><span class="math inline">\(e\)</span></td>
+<td style="text-align: center;">none</td>
+<td style="text-align: center;"><span class="math inline">\(f\)</span></td>
+</tr>
+<tr class="even">
+<td style="text-align: center;"><span class="math inline">\(f\)</span></td>
+<td style="text-align: center;">none</td>
+<td style="text-align: center;">empty</td>
+</tr>
+</tbody>
+</table>
+<p>When <span class="math inline">\(b\)</span> is removed, its list is <span class="math inline">\(a, c, d\)</span>, but <span class="math inline">\(a\)</span> and <span class="math inline">\(c\)</span> are already marked, so only <span class="math inline">\(d\)</span> is new. The vertices leave <span class="math inline">\(Q\)</span> in the order <span class="math inline">\(a, b, c, d, e, f\)</span>, which is one column of <a href="#/fig-office-levels" class="quarto-xref">Figure&nbsp;1</a> after another, and the labels <code>dist</code> are the distances from <span class="math inline">\(a\)</span> of <a href="#/exm-office-distance" class="quarto-xref">Example&nbsp;2</a>.</p>
+</div>
+</section><section class="slide level2"><div id="thm-bfs-distance" class="theorem">
+<p><span class="theorem-title"><strong>Theorem 1 (Breadth-first search finds distances)</strong></span> Let <span class="math inline">\(G\)</span> and <span class="math inline">\(s\)</span> be as in <a href="#/def-bfs" class="quarto-xref">Definition&nbsp;3</a>. Then <code>bfs(G, s)</code> stops. When it stops, a vertex <span class="math inline">\(v\)</span> is marked if and only if there is a walk (<a href="../chapters/walks.html#def-walk">Definition: Walk</a>) from <span class="math inline">\(s\)</span> to <span class="math inline">\(v\)</span>, and then <span class="math inline">\(\texttt{dist}[v] = \operatorname{dist}(s, v)\)</span> (<a href="#/def-graph-distance" class="quarto-xref">Definition&nbsp;1</a>).</p>
+</div>
+</section><section class="slide level2"><div id="exm-racket-bfs" class="theorem example">
+<p><span class="theorem-title"><strong>Example 4 (Breadth-first search in Racket)</strong></span> This Racket version of <code>bfs</code> (<a href="#/def-bfs" class="quarto-xref">Definition&nbsp;3</a>) keeps the labels in a list of pairs <code>(list u d)</code>, one for each marked vertex <span class="math inline">\(u\)</span> with label <span class="math inline">\(d\)</span>, so a vertex is marked when <code>assoc</code> (<a href="#/exr-racket-assoc" class="quarto-xref">Exercise&nbsp;1</a>) finds it in that list. It uses <code>neighbors</code> from <a href="#/exm-racket-neighbors" class="quarto-xref">Example&nbsp;1</a>.</p>
+<div class="cell">
+<div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb7"><pre class="sourceCode numberSource racket number-lines code-with-copy"><code class="sourceCode racket"><span id="cb7-1"><a aria-label="1"></a><span class="op">(</span><span class="ex">define</span><span class="fu"> </span><span class="op">(</span>unmarked vs dist<span class="op">)</span></span>
+<span id="cb7-2"><a aria-label="2"></a>  <span class="op">(</span><span class="kw">if</span> <span class="op">(</span>empty? vs<span class="op">)</span></span>
+<span id="cb7-3"><a aria-label="3"></a>      empty</span>
+<span id="cb7-4"><a aria-label="4"></a>      <span class="op">(</span><span class="kw">if</span> <span class="op">(</span><span class="kw">assoc</span> <span class="op">(</span>first vs<span class="op">)</span> dist<span class="op">)</span></span>
+<span id="cb7-5"><a aria-label="5"></a>          <span class="op">(</span>unmarked <span class="op">(</span>rest vs<span class="op">)</span> dist<span class="op">)</span></span>
+<span id="cb7-6"><a aria-label="6"></a>          <span class="op">(</span><span class="kw">cons</span> <span class="op">(</span>first vs<span class="op">)</span> <span class="op">(</span>unmarked <span class="op">(</span>rest vs<span class="op">)</span> dist<span class="op">)))))</span></span>
+<span id="cb7-7"><a aria-label="7"></a></span>
+<span id="cb7-8"><a aria-label="8"></a><span class="op">(</span><span class="ex">define</span><span class="fu"> </span><span class="op">(</span>label vs d<span class="op">)</span></span>
+<span id="cb7-9"><a aria-label="9"></a>  <span class="op">(</span><span class="kw">if</span> <span class="op">(</span>empty? vs<span class="op">)</span></span>
+<span id="cb7-10"><a aria-label="10"></a>      empty</span>
+<span id="cb7-11"><a aria-label="11"></a>      <span class="op">(</span><span class="kw">cons</span> <span class="op">(</span><span class="kw">list</span> <span class="op">(</span>first vs<span class="op">)</span> d<span class="op">)</span> <span class="op">(</span>label <span class="op">(</span>rest vs<span class="op">)</span> d<span class="op">))))</span></span>
+<span id="cb7-12"><a aria-label="12"></a></span>
+<span id="cb7-13"><a aria-label="13"></a><span class="op">(</span><span class="ex">define</span><span class="fu"> </span><span class="op">(</span>bfs-loop G queue dist<span class="op">)</span></span>
+<span id="cb7-14"><a aria-label="14"></a>  <span class="op">(</span><span class="kw">if</span> <span class="op">(</span>empty? queue<span class="op">)</span></span>
+<span id="cb7-15"><a aria-label="15"></a>      dist</span>
+<span id="cb7-16"><a aria-label="16"></a>      <span class="op">(</span><span class="kw">let*</span> <span class="op">([</span>v <span class="op">(</span>first queue<span class="op">)]</span></span>
+<span id="cb7-17"><a aria-label="17"></a>             <span class="op">[</span>new <span class="op">(</span>unmarked <span class="op">(</span>neighbors G v<span class="op">)</span> dist<span class="op">)]</span></span>
+<span id="cb7-18"><a aria-label="18"></a>             <span class="op">[</span>d <span class="op">(+</span> <span class="dv">1</span> <span class="op">(</span>second <span class="op">(</span><span class="kw">assoc</span> v dist<span class="op">)))])</span></span>
+<span id="cb7-19"><a aria-label="19"></a>        <span class="op">(</span>bfs-loop G</span>
+<span id="cb7-20"><a aria-label="20"></a>                  <span class="op">(</span><span class="kw">append</span> <span class="op">(</span>rest queue<span class="op">)</span> new<span class="op">)</span></span>
+<span id="cb7-21"><a aria-label="21"></a>                  <span class="op">(</span><span class="kw">append</span> dist <span class="op">(</span>label new d<span class="op">))))))</span></span>
+<span id="cb7-22"><a aria-label="22"></a></span>
+<span id="cb7-23"><a aria-label="23"></a><span class="op">(</span><span class="ex">define</span><span class="fu"> </span><span class="op">(</span>bfs G s<span class="op">)</span></span>
+<span id="cb7-24"><a aria-label="24"></a>  <span class="op">(</span>bfs-loop G <span class="op">(</span><span class="kw">list</span> s<span class="op">)</span> <span class="op">(</span><span class="kw">list</span> <span class="op">(</span><span class="kw">list</span> s <span class="dv">0</span><span class="op">))))</span></span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
+</div>
+<ul>
+<li>
+<code>(unmarked vs dist)</code> keeps the vertices of the list <code>vs</code> that have no label yet.</li>
+<li>
+<code>(label vs d)</code> pairs each vertex of <code>vs</code> with the label <code>d</code>.</li>
+<li>
+<code>(let* ([x e] ...) body)</code> evaluates <code>e</code>, calls its value <code>x</code> inside the rest of the <code>let*</code>, and then evaluates <code>body</code>.</li>
+<li>
+<code>(append L M)</code> is the list of the elements of <code>L</code> followed by those of <code>M</code>, so <code>(append (rest queue) new)</code> removes the front of the queue and adds the new vertices at the back.</li>
+</ul>
+<p>Each call of <code>bfs-loop</code> is one pass through the loop of <a href="#/def-bfs" class="quarto-xref">Definition&nbsp;3</a>. From <span class="math inline">\(a\)</span>, <code>bfs</code> returns the marks and labels of <a href="#/exm-bfs-trace" class="quarto-xref">Example&nbsp;3</a>:</p>
+<div class="cell">
+<div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb8"><pre class="sourceCode numberSource racket number-lines code-with-copy"><code class="sourceCode racket"><span id="cb8-1"><a aria-label="1"></a><span class="op">(</span>bfs office 'a<span class="op">)</span></span>
+<span id="cb8-2"><a aria-label="2"></a><span class="co">; '((a 0) (b 1) (c 1) (d 2) (e 2) (f 3))</span></span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
+</div>
+</div>
+</section></section><section><section id="sec-dfs" class="title-slide slide level1 center" data-number="3"><h1>
+<span class="header-section-number">3</span> Depth-first search</h1>
+
+</section><section class="slide level2"><div id="exr-follow-first" class="theorem exercise">
+<p><span class="theorem-title"><strong>Exercise 3 (Exploring as far as you can)</strong></span> Explore the office graph (<a href="../chapters/graphs.html#fig-office">Figure</a>) from <span class="math inline">\(a\)</span> by these rules:</p>
+<ul>
+<li>from the vertex you are at, go to the first vertex in its list (<a href="../chapters/special-graphs.html#exm-adjacency-list">Example: Two adjacency lists</a>) that you have not visited yet;</li>
+<li>when every vertex in its list has been visited, go back to the vertex you came from, and go on from there.</li>
+</ul>
+<p>In what order do you visit the six vertices?</p>
+</div>
+</section><section class="slide level2"><div id="sol-follow-first" class="proof solution">
+<p><span class="proof-title"><em>Solution 3</em>. </span>In the order <span class="math inline">\(a, b, c, e, d, f\)</span>. From <span class="math inline">\(a\)</span>, the first unvisited vertex in the list is <span class="math inline">\(b\)</span>. From <span class="math inline">\(b\)</span>, it is <span class="math inline">\(c\)</span>, since <span class="math inline">\(a\)</span> has been visited. From <span class="math inline">\(c\)</span>, it is <span class="math inline">\(e\)</span>, since <span class="math inline">\(a\)</span> and <span class="math inline">\(b\)</span> have been visited. From <span class="math inline">\(e\)</span>, it is <span class="math inline">\(d\)</span>, and from <span class="math inline">\(d\)</span>, it is <span class="math inline">\(f\)</span>. In this graph you never have to go back before every vertex is visited.</p>
+</div>
+</section><section class="slide level2"><div id="def-dfs" class="theorem definition">
+<p><span class="theorem-title"><strong>Definition 4 (Depth-first search)</strong></span> Let <span class="math inline">\(G\)</span> be a graph (<a href="../chapters/graphs.html#def-graph-vertices-edges">Definition: Graph</a>) or a directed graph (<a href="../chapters/graphs.html#def-directed-graph">Definition: Directed graph (digraph)</a>) with no parallel edges (<a href="../chapters/graphs.html#def-parallel-edges">Definition: Parallel edges</a>), given by an adjacency list (<a href="../chapters/special-graphs.html#def-adjacency-list">Definition: Adjacency list</a>), and let <span class="math inline">\(s\)</span> be a vertex of <span class="math inline">\(G\)</span>. <strong><a href="https://en.wiktionary.org/wiki/depth-first_search">Depth-first search</a></strong> <span class="citation" data-cites="wikipedia_depth_first_search">(<a href="#/references" role="doc-biblioref" onclick="">Wikipedia contributors 2026b</a>)</span> from <span class="math inline">\(s\)</span> is the recursive algorithm (<a href="https://morrison-lab.github.io/mcs/chapters/recursion.html#def-recursive-algorithm" class="cross-site-xref">Definition&nbsp;9 in Recursion (Math for Computer Science)</a>) <code>dfs</code>, called as <code>dfs(G, s)</code> with no vertex marked:</p>
+<div class="code-copy-outer-scaffold"><div class="sourceCode" id="cb9"><pre class="sourceCode numberSource text number-lines code-with-copy"><code class="sourceCode"><span id="cb9-1"><a aria-label="1"></a>procedure dfs(G, v)</span>
+<span id="cb9-2"><a aria-label="2"></a>    mark v</span>
+<span id="cb9-3"><a aria-label="3"></a>    for each vertex u in the list of v, in order</span>
+<span id="cb9-4"><a aria-label="4"></a>        if u is not marked</span>
+<span id="cb9-5"><a aria-label="5"></a>            dfs(G, u)</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
+<p>All the calls share the same marks.</p>
+</div>
+</section><section class="slide level2"><div id="exm-dfs-trace" class="theorem example">
+<p><span class="theorem-title"><strong>Example 5 (Depth-first search in three triangles)</strong></span> Run <code>dfs</code> (<a href="#/def-dfs" class="quarto-xref">Definition&nbsp;4</a>) on the graph <span class="math inline">\(T\)</span> of <a href="../chapters/walks.html#fig-triangles">Figure</a> from 3, with each list of neighbors in increasing order. Each call is indented under the call that made it:</p>
+<div class="code-copy-outer-scaffold"><div class="sourceCode" id="cb10"><pre class="sourceCode numberSource text number-lines code-with-copy"><code class="sourceCode"><span id="cb10-1"><a aria-label="1"></a>dfs(T, 3)         marks 3; its list is 1, 2, 4, 5</span>
+<span id="cb10-2"><a aria-label="2"></a>  dfs(T, 1)       marks 1; its list is 2, 3</span>
+<span id="cb10-3"><a aria-label="3"></a>    dfs(T, 2)     marks 2; 1 and 3 are marked, so it returns</span>
+<span id="cb10-4"><a aria-label="4"></a>                  back in dfs(T, 1): 3 is marked, so it returns</span>
+<span id="cb10-5"><a aria-label="5"></a>                  back in dfs(T, 3): 2 is marked, so it goes on to 4</span>
+<span id="cb10-6"><a aria-label="6"></a>  dfs(T, 4)       marks 4; its list is 3, 5</span>
+<span id="cb10-7"><a aria-label="7"></a>    dfs(T, 5)     marks 5; its list is 3, 4, 6, 7</span>
+<span id="cb10-8"><a aria-label="8"></a>      dfs(T, 6)   marks 6; its list is 5, 7</span>
+<span id="cb10-9"><a aria-label="9"></a>        dfs(T, 7) marks 7; 5 and 6 are marked, so it returns</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
+<p>After <code>dfs(T, 7)</code> returns, every remaining vertex in every list is marked, so each call returns in turn. The vertices are marked in the order <span class="math inline">\(3, 1, 2, 4, 5, 6, 7\)</span>. After it marks 2, the search goes back up to 3 before it goes on to 4, unlike the exploration of the office graph in <a href="#/sol-follow-first" class="quarto-xref">Solution&nbsp;3</a>.</p>
+</div>
+</section><section class="slide level2"><div id="thm-dfs-reachable" class="theorem">
+<p><span class="theorem-title"><strong>Theorem 2 (Depth-first search finds what can be reached)</strong></span> Let <span class="math inline">\(G\)</span> and <span class="math inline">\(s\)</span> be as in <a href="#/def-dfs" class="quarto-xref">Definition&nbsp;4</a>. Then <code>dfs(G, s)</code> stops, and it marks exactly the vertices <span class="math inline">\(v\)</span> for which there is a walk (<a href="../chapters/walks.html#def-walk">Definition: Walk</a>) from <span class="math inline">\(s\)</span> to <span class="math inline">\(v\)</span>.</p>
+</div>
+</section><section class="slide level2"><div id="cor-dfs-connected" class="theorem corollary">
+<p><span class="theorem-title"><strong>Corollary 1 (Testing whether a graph is connected)</strong></span> Let <span class="math inline">\(G\)</span> be a graph (<a href="../chapters/graphs.html#def-graph-vertices-edges">Definition: Graph</a>) with no parallel edges, and let <span class="math inline">\(s\)</span> be any vertex of <span class="math inline">\(G\)</span>. Then <span class="math inline">\(G\)</span> is connected (<a href="../chapters/walks.html#def-connected">Definition: Connected graph</a>) if and only if <code>dfs(G, s)</code> (<a href="#/def-dfs" class="quarto-xref">Definition&nbsp;4</a>) marks every vertex of <span class="math inline">\(G\)</span>.</p>
+</div>
+</section><section class="slide level2"><div id="exm-dfs-connected" class="theorem example">
+<p><span class="theorem-title"><strong>Example 6 (Is the office still connected?)</strong></span> <code>dfs</code> (<a href="#/def-dfs" class="quarto-xref">Definition&nbsp;4</a>) from <span class="math inline">\(a\)</span> marks all six vertices of the office graph (<a href="#/sol-follow-first" class="quarto-xref">Solution&nbsp;3</a>), so the office graph is connected, by <a href="#/cor-dfs-connected" class="quarto-xref">Corollary&nbsp;1</a>. In the graph <span class="math inline">\(H\)</span> of <a href="../chapters/walks.html#exr-cut-cables">Exercise: Two cut cables</a>, <code>dfs</code> from <span class="math inline">\(a\)</span> marks only <span class="math inline">\(a\)</span>, <span class="math inline">\(b\)</span> and <span class="math inline">\(c\)</span>, so <span class="math inline">\(H\)</span> is not connected, as <a href="../chapters/walks.html#sol-cut-cables">Solution</a> found by hand. <a href="#/thm-bfs-distance" class="quarto-xref">Theorem&nbsp;1</a> shows that <code>bfs</code> (<a href="#/def-bfs" class="quarto-xref">Definition&nbsp;3</a>) marks the same vertices as <code>dfs</code>, so <code>bfs</code> can test connectedness too.</p>
+</div>
+</section><section class="slide level2"><div id="exm-racket-dfs" class="theorem example">
+<p><span class="theorem-title"><strong>Example 7 (Depth-first search in Racket)</strong></span> In Racket, <code>dfs</code> (<a href="#/def-dfs" class="quarto-xref">Definition&nbsp;4</a>) can return the list of marked vertices, in the order in which they were marked. Two functions call each other: <code>dfs-from</code> marks <code>v</code> and goes through its neighbors, and <code>dfs-each</code> goes through a list <code>vs</code> of vertices, calling <code>dfs-from</code> on each one that is not marked yet. It uses <code>neighbors</code> from <a href="#/exm-racket-neighbors" class="quarto-xref">Example&nbsp;1</a>.</p>
+<div class="cell">
+<div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb11"><pre class="sourceCode numberSource racket number-lines code-with-copy"><code class="sourceCode racket"><span id="cb11-1"><a aria-label="1"></a><span class="op">(</span><span class="ex">define</span><span class="fu"> </span><span class="op">(</span>dfs-from G v marked<span class="op">)</span></span>
+<span id="cb11-2"><a aria-label="2"></a>  <span class="op">(</span>dfs-each G <span class="op">(</span>neighbors G v<span class="op">)</span> <span class="op">(</span><span class="kw">append</span> marked <span class="op">(</span><span class="kw">list</span> v<span class="op">))))</span></span>
+<span id="cb11-3"><a aria-label="3"></a></span>
+<span id="cb11-4"><a aria-label="4"></a><span class="op">(</span><span class="ex">define</span><span class="fu"> </span><span class="op">(</span>dfs-each G vs marked<span class="op">)</span></span>
+<span id="cb11-5"><a aria-label="5"></a>  <span class="op">(</span><span class="kw">if</span> <span class="op">(</span>empty? vs<span class="op">)</span></span>
+<span id="cb11-6"><a aria-label="6"></a>      marked</span>
+<span id="cb11-7"><a aria-label="7"></a>      <span class="op">(</span><span class="kw">if</span> <span class="op">(</span><span class="kw">member</span> <span class="op">(</span>first vs<span class="op">)</span> marked<span class="op">)</span></span>
+<span id="cb11-8"><a aria-label="8"></a>          <span class="op">(</span>dfs-each G <span class="op">(</span>rest vs<span class="op">)</span> marked<span class="op">)</span></span>
+<span id="cb11-9"><a aria-label="9"></a>          <span class="op">(</span>dfs-each G <span class="op">(</span>rest vs<span class="op">)</span> <span class="op">(</span>dfs-from G <span class="op">(</span>first vs<span class="op">)</span> marked<span class="op">)))))</span></span>
+<span id="cb11-10"><a aria-label="10"></a></span>
+<span id="cb11-11"><a aria-label="11"></a><span class="op">(</span><span class="ex">define</span><span class="fu"> </span><span class="op">(</span>dfs G s<span class="op">)</span></span>
+<span id="cb11-12"><a aria-label="12"></a>  <span class="op">(</span>dfs-from G s empty<span class="op">))</span></span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
+</div>
+<p>With the graph <span class="math inline">\(T\)</span> of <a href="../chapters/walks.html#fig-triangles">Figure</a> stored as</p>
+<div class="cell">
+<div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb12"><pre class="sourceCode numberSource racket number-lines code-with-copy"><code class="sourceCode racket"><span id="cb12-1"><a aria-label="1"></a><span class="op">(</span><span class="ex">define</span><span class="fu"> triangles</span></span>
+<span id="cb12-2"><a aria-label="2"></a>  '<span class="op">((</span><span class="dv">1</span> <span class="dv">2</span> <span class="dv">3</span><span class="op">)</span></span>
+<span id="cb12-3"><a aria-label="3"></a>    <span class="op">(</span><span class="dv">2</span> <span class="dv">1</span> <span class="dv">3</span><span class="op">)</span></span>
+<span id="cb12-4"><a aria-label="4"></a>    <span class="op">(</span><span class="dv">3</span> <span class="dv">1</span> <span class="dv">2</span> <span class="dv">4</span> <span class="dv">5</span><span class="op">)</span></span>
+<span id="cb12-5"><a aria-label="5"></a>    <span class="op">(</span><span class="dv">4</span> <span class="dv">3</span> <span class="dv">5</span><span class="op">)</span></span>
+<span id="cb12-6"><a aria-label="6"></a>    <span class="op">(</span><span class="dv">5</span> <span class="dv">3</span> <span class="dv">4</span> <span class="dv">6</span> <span class="dv">7</span><span class="op">)</span></span>
+<span id="cb12-7"><a aria-label="7"></a>    <span class="op">(</span><span class="dv">6</span> <span class="dv">5</span> <span class="dv">7</span><span class="op">)</span></span>
+<span id="cb12-8"><a aria-label="8"></a>    <span class="op">(</span><span class="dv">7</span> <span class="dv">5</span> <span class="dv">6</span><span class="op">)))</span></span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
+</div>
+<p><code>(dfs triangles 3)</code> returns the order of <a href="#/exm-dfs-trace" class="quarto-xref">Example&nbsp;5</a>, and <code>(dfs office 'a)</code> returns the order of <a href="#/sol-follow-first" class="quarto-xref">Solution&nbsp;3</a>:</p>
+<div class="cell">
+<div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb13"><pre class="sourceCode numberSource racket number-lines code-with-copy"><code class="sourceCode racket"><span id="cb13-1"><a aria-label="1"></a><span class="op">(</span>dfs triangles <span class="dv">3</span><span class="op">)</span></span>
+<span id="cb13-2"><a aria-label="2"></a><span class="co">; '(3 1 2 4 5 6 7)</span></span>
+<span id="cb13-3"><a aria-label="3"></a><span class="op">(</span>dfs office 'a<span class="op">)</span></span>
+<span id="cb13-4"><a aria-label="4"></a><span class="co">; '(a b c e d f)</span></span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
+</div>
+</div>
+</section><section class="slide level2"><div id="rem-graphs-further-reading" class="proof remark">
+<p><span class="proof-title"><em>Remark 1</em> (Further reading). </span>These free textbooks cover the same graphs with more examples and exercises:</p>
+<ul>
+<li>Oscar Levin’s <a href="https://discrete.openmathbooks.org/dmoi4.html"><em>Discrete Mathematics: An Open Introduction</em></a>, Chapter 2, covers graph theory, including Euler paths, coloring and matching.</li>
+<li>James Aspnes’s <a href="http://www.cs.yale.edu/homes/aspnes/classes/202/notes.pdf"><em>Notes on Discrete Mathematics</em></a>, for Yale’s CPSC 202, cover graphs in Chapter 10.</li>
+<li>Alan Doerr and Kenneth Levasseur’s <a href="https://discretemath.org/"><em>Applied Discrete Structures</em></a> covers graphs in Chapter 9, with computations in SageMath.</li>
+</ul>
+</div>
+</section></section><section><section id="references" class="title-slide slide level1 unnumbered center"><h1>References</h1>
+
+</section><section class="slide level2 smaller scrollable" id="references"><div id="refs" class="references csl-bib-body hanging-indent" role="list">
+<div id="ref-wikipedia_breadth_first_search" class="csl-entry" role="listitem">
+Wikipedia contributors. 2026a. <em>Breadth-First Search — <span>Wikipedia</span><span>,</span> the Free Encyclopedia</em>. <a href="https://en.wikipedia.org/wiki/Breadth-first_search">https://en.wikipedia.org/wiki/Breadth-first_search</a>.
+</div>
+<div id="ref-wikipedia_depth_first_search" class="csl-entry" role="listitem">
+Wikipedia contributors. 2026b. <em>Depth-First Search — <span>Wikipedia</span><span>,</span> the Free Encyclopedia</em>. <a href="https://en.wikipedia.org/wiki/Depth-first_search">https://en.wikipedia.org/wiki/Depth-first_search</a>.
+</div>
+<div id="ref-wikipedia_distance_graph_theory" class="csl-entry" role="listitem">
+Wikipedia contributors. 2026c. <em>Distance (Graph Theory) — <span>Wikipedia</span><span>,</span> the Free Encyclopedia</em>. <a href="https://en.wikipedia.org/wiki/Distance_(graph_theory)">https://en.wikipedia.org/wiki/Distance_(graph_theory)</a>.
+</div>
+<div id="ref-wikipedia_queue_abstract_data_type" class="csl-entry" role="listitem">
+Wikipedia contributors. 2026d. <em>Queue (Abstract Data Type) — <span>Wikipedia</span><span>,</span> the Free Encyclopedia</em>. <a href="https://en.wikipedia.org/wiki/Queue_(abstract_data_type)">https://en.wikipedia.org/wiki/Queue_(abstract_data_type)</a>.
+</div>
+</div>
+
+
+<script>
+const defaultAnchorIconFallback = "#";
+
+function getDefaultAnchorTemplate() {
+  const defaultAnchor = document.querySelector("a.anchorjs-link[data-anchorjs-icon]");
+  if (!defaultAnchor) {
+    return null;
+  }
+
+  return {
+    icon: defaultAnchor.getAttribute("data-anchorjs-icon"),
+    style: defaultAnchor.getAttribute("style")
+  };
+}
+
+function alignEquationAnchorWithDefault(anchor, template) {
+  if (!anchor) {
+    return;
+  }
+
+  anchor.classList.remove("external");
+
+  if (template && template.icon) {
+    anchor.setAttribute("data-anchorjs-icon", template.icon);
+    anchor.textContent = "";
+  } else if (!anchor.textContent) {
+    anchor.textContent = defaultAnchorIconFallback;
+  }
+
+  if (template && template.style) {
+    anchor.setAttribute("style", template.style);
+  } else {
+    anchor.removeAttribute("style");
+  }
+}
+
+function alignEquationAnchorsWithDefault() {
+  const template = getDefaultAnchorTemplate();
+  document.querySelectorAll("a.equation-anchor").forEach(function (anchor) {
+    alignEquationAnchorWithDefault(anchor, template);
+  });
+}
+
+document.addEventListener("DOMContentLoaded", function () {
+  const equations = document.querySelectorAll("span[id^='eq-']");
+  equations.forEach(function (equation) {
+    if (equation.querySelector(".equation-anchor")) {
+      return;
+    }
+
+    if (!equation.querySelector(".math.display")) {
+      return;
+    }
+
+    const id = equation.getAttribute("id");
+    if (!id) {
+      return;
+    }
+
+    equation.classList.add("equation-anchor-target");
+
+    const anchor = document.createElement("a");
+    anchor.className = "equation-anchor anchorjs-link";
+    anchor.href = "#" + id;
+    anchor.setAttribute("aria-label", "Permalink to this equation");
+    equation.appendChild(anchor);
+  });
+
+  alignEquationAnchorsWithDefault();
+});
+
+window.addEventListener("load", alignEquationAnchorsWithDefault);
+</script><script>
+(function () {
+  var css = [
+    "#revealjs-html-link {",
+    "  position: fixed;",
+    "  top: 8px;",
+    "  right: 8px;",
+    "  z-index: 31;",
+    "  font-size: 0.55em;",
+    "  line-height: 1;",
+    "}",
+    "#revealjs-html-link a {",
+    "  color: var(--qwt-muted, rgba(0, 0, 0, 0.5));",
+    "  text-decoration: none;",
+    "  border: 1px solid var(--qwt-border, rgba(0, 0, 0, 0.2));",
+    "  padding: 4px 8px;",
+    "  border-radius: 4px;",
+    "  background: var(--qwt-chip-bg, rgba(255, 255, 255, 0.8));",
+    "  transition: color 0.15s, background 0.15s, border-color 0.15s;",
+    "}",
+    "#revealjs-html-link a:hover {",
+    "  color: var(--qwt-fg, rgba(0, 0, 0, 0.9));",
+    "  background: var(--qwt-chip-bg-hover, rgba(255, 255, 255, 0.98));",
+    "  border-color: var(--qwt-fg, rgba(0, 0, 0, 0.4));",
+    "}"
+  ].join("\n");
+
+  function getHtmlBase() {
+    var url = window.location.href.split("#")[0];
+    return url.replace(/-slides\.html$/, ".html");
+  }
+
+  function getCurrentSectionId() {
+    if (typeof Reveal === "undefined" || !Reveal.getCurrentSlide) {
+      return null;
+    }
+    var slide = Reveal.getCurrentSlide();
+    if (!slide) {
+      return null;
+    }
+    // If the current slide itself has an id, use it
+    if (slide.id) {
+      return slide.id;
+    }
+    // Walk backwards through sibling sections to find the nearest one with an id
+    var sibling = slide.previousElementSibling;
+    while (sibling) {
+      if (sibling.tagName === "SECTION" && sibling.id) {
+        return sibling.id;
+      }
+      sibling = sibling.previousElementSibling;
+    }
+    // Fall back to the first section[id] inside the parent container
+    var parent = slide.parentElement;
+    if (parent && parent.tagName === "SECTION") {
+      var firstNamed = parent.querySelector("section[id]");
+      if (firstNamed) {
+        return firstNamed.id;
+      }
+    }
+    return null;
+  }
+
+  function updateHtmlLink() {
+    var anchor = document.getElementById("revealjs-html-anchor");
+    if (!anchor) {
+      return;
+    }
+    var sectionId = getCurrentSectionId();
+    anchor.href = getHtmlBase() + (sectionId ? "#" + sectionId : "");
+  }
+
+  function initRevealJsHtmlLink() {
+    var htmlBase = getHtmlBase();
+
+    // Don't add the link if the URL doesn't follow the -slides.html convention
+    if (htmlBase === window.location.href.split("#")[0]) {
+      return;
+    }
+
+    // Inject styles
+    var styleElement = document.createElement("style");
+    styleElement.textContent = css;
+    document.head.appendChild(styleElement);
+
+    // Create the link element and append it directly to body so it stays
+    // visible across all slides regardless of Reveal.js section visibility
+    var div = document.createElement("div");
+    div.id = "revealjs-html-link";
+    var anchor = document.createElement("a");
+    anchor.id = "revealjs-html-anchor";
+    anchor.href = htmlBase;
+    anchor.target = "_blank";
+    anchor.title = "View this section in the HTML notes";
+    anchor.setAttribute("aria-label", "View this section in the HTML notes");
+    anchor.innerHTML = "&#128196;&nbsp;Webpage version";
+    div.appendChild(anchor);
+    document.body.appendChild(div);
+
+    // Register Reveal.js slide-change listener to keep the link updated
+    if (typeof Reveal !== "undefined") {
+      Reveal.on("ready", updateHtmlLink);
+      Reveal.on("slidechanged", updateHtmlLink);
+    }
+
+    updateHtmlLink();
+  }
+
+  if (document.readyState === "loading") {
+    document.addEventListener("DOMContentLoaded", initRevealJsHtmlLink);
+  } else {
+    initRevealJsHtmlLink();
+  }
+})();
+</script></section></section>
+</div>
+  <div class="quarto-auto-generated-content" style="display: none;">
+<div class="footer footer-default">
+
+</div>
+</div></div>
+
+  <script>window.backupDefine = window.define; window.define = undefined;</script><script src="../site_libs/revealjs/dist/reveal.js"></script><!-- reveal.js plugins --><script src="../site_libs/revealjs/plugin/quarto-line-highlight/line-highlight.js"></script><script src="../site_libs/revealjs/plugin/pdf-export/pdfexport.js"></script><script src="../site_libs/revealjs/plugin/reveal-menu/menu.js"></script><script src="../site_libs/revealjs/plugin/reveal-menu/quarto-menu.js"></script><script src="../site_libs/revealjs/plugin/quarto-support/support.js"></script><script src="../site_libs/revealjs/plugin/notes/notes.js"></script><script src="../site_libs/revealjs/plugin/search/search.js"></script><script src="../site_libs/revealjs/plugin/zoom/zoom.js"></script><script src="../site_libs/revealjs/plugin/math/math.js"></script><script>window.define = window.backupDefine; window.backupDefine = undefined;</script><script>
+
+      // Full list of configuration options available at:
+      // https://revealjs.com/config/
+      Reveal.initialize({
+'controlsAuto': false,
+'previewLinksAuto': true,
+'pdfSeparateFragments': false,
+'autoAnimateEasing': "ease",
+'autoAnimateDuration': 1,
+'autoAnimateUnmatched': true,
+'jumpToSlide': true,
+'menu': {"side":"left","useTextContentForMissingTitles":true,"markers":false,"loadIcons":false,"custom":[{"title":"Tools","icon":"\u003ci class=\"fas fa-gear\">\u003c/i>","content":"\u003cul class=\"slide-menu-items\">\n\u003cli class=\"slide-tool-item active\" data-item=\"0\">\u003ca href=\"#\" onclick=\"RevealMenuToolHandlers.fullscreen(event)\">\u003ckbd>f\u003c/kbd> Fullscreen\u003c/a>\u003c/li>\n\u003cli class=\"slide-tool-item\" data-item=\"1\">\u003ca href=\"#\" onclick=\"RevealMenuToolHandlers.speakerMode(event)\">\u003ckbd>s\u003c/kbd> Speaker View\u003c/a>\u003c/li>\n\u003cli class=\"slide-tool-item\" data-item=\"2\">\u003ca href=\"#\" onclick=\"RevealMenuToolHandlers.overview(event)\">\u003ckbd>o\u003c/kbd> Slide Overview\u003c/a>\u003c/li>\n\u003cli class=\"slide-tool-item\" data-item=\"3\">\u003ca href=\"#\" onclick=\"RevealMenuToolHandlers.togglePdfExport(event)\">\u003ckbd>e\u003c/kbd> PDF Export Mode\u003c/a>\u003c/li>\n\u003cli class=\"slide-tool-item\" data-item=\"4\">\u003ca href=\"#\" onclick=\"RevealMenuToolHandlers.toggleScrollView(event)\">\u003ckbd>r\u003c/kbd> Scroll View Mode\u003c/a>\u003c/li>\n\u003cli class=\"slide-tool-item\" data-item=\"5\">\u003ca href=\"#\" onclick=\"RevealMenuToolHandlers.keyboardHelp(event)\">\u003ckbd>?\u003c/kbd> Keyboard Help\u003c/a>\u003c/li>\n\u003c/ul>"}],"openButton":true,"openButtonLabel":"Slide menu"},
+'smaller': false,
+ 
+        // Display controls in the bottom right corner
+        controls: true,
+
+        // Help the user learn the controls by providing hints, for example by
+        // bouncing the down arrow when they first encounter a vertical slide
+        controlsTutorial: false,
+
+        // Determines where controls appear, "edges" or "bottom-right"
+        controlsLayout: 'edges',
+
+        // Visibility rule for backwards navigation arrows; "faded", "hidden"
+        // or "visible"
+        controlsBackArrows: 'faded',
+
+        // Display a presentation progress bar
+        progress: true,
+
+        // Display the page number of the current slide
+        slideNumber: 'c/t',
+
+        // 'all', 'print', or 'speaker'
+        showSlideNumber: 'all',
+
+        // Add the current slide number to the URL hash so that reloading the
+        // page/copying the URL will return you to the same slide
+        hash: true,
+
+        // Start with 1 for the hash rather than 0
+        hashOneBasedIndex: false,
+
+        // Flags if we should monitor the hash and change slides accordingly
+        respondToHashChanges: true,
+
+        // Push each slide change to the browser history
+        history: true,
+
+        // Enable keyboard shortcuts for navigation
+        keyboard: true,
+
+        // Enable the slide overview mode
+        overview: true,
+
+        // Disables the default reveal.js slide layout (scaling and centering)
+        // so that you can use custom CSS layout
+        disableLayout: false,
+
+        // Vertical centering of slides
+        center: false,
+
+        // Enables touch navigation on devices with touch input
+        touch: true,
+
+        // Loop the presentation
+        loop: false,
+
+        // Change the presentation direction to be RTL
+        rtl: false,
+
+        // see https://revealjs.com/vertical-slides/#navigation-mode
+        navigationMode: 'linear',
+
+        // Randomizes the order of slides each time the presentation loads
+        shuffle: false,
+
+        // Turns fragments on and off globally
+        fragments: true,
+
+        // Flags whether to include the current fragment in the URL,
+        // so that reloading brings you to the same fragment position
+        fragmentInURL: false,
+
+        // Flags if the presentation is running in an embedded mode,
+        // i.e. contained within a limited portion of the screen
+        embedded: false,
+
+        // Flags if we should show a help overlay when the questionmark
+        // key is pressed
+        help: true,
+
+        // Flags if it should be possible to pause the presentation (blackout)
+        pause: true,
+
+        // Flags if speaker notes should be visible to all viewers
+        showNotes: false,
+
+        // Global override for autoplaying embedded media (null/true/false)
+        autoPlayMedia: null,
+
+        // Global override for preloading lazy-loaded iframes (null/true/false)
+        preloadIframes: null,
+
+        // Number of milliseconds between automatically proceeding to the
+        // next slide, disabled when set to 0, this value can be overwritten
+        // by using a data-autoslide attribute on your slides
+        autoSlide: 0,
+
+        // Stop auto-sliding after user input
+        autoSlideStoppable: true,
+
+        // Use this method for navigation when auto-sliding
+        autoSlideMethod: null,
+
+        // Specify the average time in seconds that you think you will spend
+        // presenting each slide. This is used to show a pacing timer in the
+        // speaker view
+        defaultTiming: null,
+
+        // Enable slide navigation via mouse wheel
+        mouseWheel: false,
+
+        // The display mode that will be used to show slides
+        display: 'block',
+
+        // Hide cursor if inactive
+        hideInactiveCursor: true,
+
+        // Time before the cursor is hidden (in ms)
+        hideCursorTime: 5000,
+
+        // Opens links in an iframe preview overlay
+        previewLinks: false,
+
+        // Transition style (none/fade/slide/convex/concave/zoom)
+        transition: 'slide',
+
+        // Transition speed (default/fast/slow)
+        transitionSpeed: 'default',
+
+        // Transition style for full page slide backgrounds
+        // (none/fade/slide/convex/concave/zoom)
+        backgroundTransition: 'fade',
+
+        // Number of slides away from the current that are visible
+        viewDistance: 3,
+
+        // Number of slides away from the current that are visible on mobile
+        // devices. It is advisable to set this to a lower number than
+        // viewDistance in order to save resources.
+        mobileViewDistance: 2,
+
+        // The "normal" size of the presentation, aspect ratio will be preserved
+        // when the presentation is scaled to fit different resolutions. Can be
+        // specified using percentage units.
+        width: 1050,
+
+        height: 700,
+
+        // Factor of the display size that should remain empty around the content
+        margin: 0,
+
+        math: {
+          mathjax: 'https://cdn.jsdelivr.net/npm/mathjax@4/tex-chtml.js',
+          config: 'TeX-AMS_HTML-full',
+          tex2jax: {
+            inlineMath: [['\\(','\\)']],
+            displayMath: [['\\[','\\]']],
+            balanceBraces: true,
+            processEscapes: false,
+            processRefs: true,
+            processEnvironments: true,
+            preview: 'TeX',
+            skipTags: ['script','noscript','style','textarea','pre','code'],
+            ignoreClass: 'tex2jax_ignore',
+            processClass: 'tex2jax_process'
+          },
+        },
+
+        // reveal.js plugins
+        plugins: [QuartoLineHighlight, PdfExport, RevealMenu, QuartoSupport,
+
+          RevealMath,
+          RevealNotes,
+          RevealSearch,
+          RevealZoom
+        ]
+      });
+    </script><script>
+    // Put each folded code cell inside the tab it belongs to.
+    // Quarto hoists the `details.code-fold` of a cross-referenced figure out of the figure,
+    // so an R and a Python tab end up with their folds stacked above the whole figure.
+    // For every language tabset, take the run of folds immediately before it (or before the figure
+    // that holds it), match each fold to a tab by language, and move it to the top of that tab.
+    // The selectors cover both the website tabsets (Bootstrap) and the slide tabsets (tabby).
+    document.querySelectorAll("div.panel-tabset").forEach(function (tabset) {
+      var anchor = tabset.closest("div.quarto-float") || tabset;
+      var panes = Array.prototype.slice.call(tabset.querySelectorAll(":scope > .tab-content > div"));
+      var tabs = Array.prototype.slice.call(tabset.querySelectorAll(":scope > ul > li > a"));
+      var folds = [];
+      var node = anchor.previousElementSibling;
+      while (node && node.matches("details.code-fold")) {
+        folds.unshift(node);
+        node = node.previousElementSibling;
+      }
+      if (folds.length === 0 || folds.length !== panes.length || tabs.length !== panes.length) {
+        return;
+      }
+      var language = function (fold) {
+        var code = fold.querySelector("pre.sourceCode");
+        var found = code && Array.prototype.find.call(code.classList, function (name) {
+          return name !== "sourceCode" && name !== "downlit" && name !== "code-with-copy";
+        });
+        return found ? found.toLowerCase() : "";
+      };
+      var used = {};
+      var unused = function () {
+        return tabs.findIndex(function (tab, j) {
+          return !used[j];
+        });
+      };
+      folds.forEach(function (fold) {
+        var index = tabs.findIndex(function (tab, j) {
+          return !used[j] && tab.textContent.trim().toLowerCase() === language(fold);
+        });
+        if (index < 0) {
+          index = unused();
+        }
+        used[index] = true;
+        panes[index].insertBefore(fold, panes[index].firstChild);
+      });
+    });
+    </script><script id="quarto-html-after-body" type="application/javascript">
+      window.document.addEventListener("DOMContentLoaded", function (event) {
+        const tabsets =  window.document.querySelectorAll(".panel-tabset-tabby")
+        tabsets.forEach(function(tabset) {
+          const tabby = new Tabby('#' + tabset.id);
+        });
+        const isCodeAnnotation = (el) => {
+          for (const clz of el.classList) {
+            if (clz.startsWith('code-annotation-')) {                     
+              return true;
+            }
+          }
+          return false;
+        }
+        const onCopySuccess = function(e) {
+          // button target
+          const button = e.trigger;
+          // don't keep focus
+          button.blur();
+          // flash "checked"
+          button.classList.add('code-copy-button-checked');
+          var currentTitle = button.getAttribute("title");
+          button.setAttribute("title", "Copied!");
+          let tooltip;
+          if (window.bootstrap) {
+            button.setAttribute("data-bs-toggle", "tooltip");
+            button.setAttribute("data-bs-placement", "left");
+            button.setAttribute("data-bs-title", "Copied!");
+            tooltip = new bootstrap.Tooltip(button, 
+              { trigger: "manual", 
+                customClass: "code-copy-button-tooltip",
+                offset: [0, -8]});
+            tooltip.show();    
+          }
+          setTimeout(function() {
+            if (tooltip) {
+              tooltip.hide();
+              button.removeAttribute("data-bs-title");
+              button.removeAttribute("data-bs-toggle");
+              button.removeAttribute("data-bs-placement");
+            }
+            button.setAttribute("title", currentTitle);
+            button.classList.remove('code-copy-button-checked');
+          }, 1000);
+          // clear code selection
+          e.clearSelection();
+        }
+        const getTextToCopy = function(trigger) {
+          const outerScaffold = trigger.parentElement.cloneNode(true);
+          const codeEl = outerScaffold.querySelector('code');
+          for (const childEl of codeEl.children) {
+            if (isCodeAnnotation(childEl)) {
+              childEl.remove();
+            }
+          }
+          return codeEl.innerText;
+        }
+        const clipboard = new window.ClipboardJS('.code-copy-button:not([data-in-quarto-modal])', {
+          text: getTextToCopy
+        });
+        clipboard.on('success', onCopySuccess);
+        if (window.document.getElementById('quarto-embedded-source-code-modal')) {
+          const clipboardModal = new window.ClipboardJS('.code-copy-button[data-in-quarto-modal]', {
+            text: getTextToCopy,
+            container: window.document.getElementById('quarto-embedded-source-code-modal')
+          });
+          clipboardModal.on('success', onCopySuccess);
+        }
+          var localhostRegex = new RegExp(/^(?:http|https):\/\/localhost\:?[0-9]*\//);
+          var mailtoRegex = new RegExp(/^mailto:/);
+            var filterRegex = new RegExp("https:\/\/morrison-lab\.github\.io\/dsc\/");
+          var isInternal = (href) => {
+              return filterRegex.test(href) || localhostRegex.test(href) || mailtoRegex.test(href);
+          }
+          // Inspect non-navigation links and adorn them if external
+          window.quartoDecorateExternalLinks = function (root) {
+         var links = (root || window.document).querySelectorAll('a[href]:not(.nav-link):not(.navbar-brand):not(.toc-action):not(.sidebar-link):not(.sidebar-item-toggle):not(.pagination-link):not(.no-external):not([aria-hidden]):not(.dropdown-item):not(.quarto-navigation-tool):not(.about-link)');
+          for (var i=0; i<links.length; i++) {
+            const link = links[i];
+            if (!isInternal(link.href)) {
+              // undo the damage that might have been done by quarto-nav.js in the case of
+              // links that we want to consider external
+              if (link.dataset.originalHref !== undefined) {
+                link.href = link.dataset.originalHref;
+              }
+              if (!link.classList.contains('no-external-icon')) {
+              }
+            }
+          }
+          };
+          window.quartoDecorateExternalLinks(window.document);
+        // Esc closes the popup (WCAG 1.4.13) and focus leaving both trigger and
+        // popup closes it (WCAG 2.4.11); tippy handles neither for interactive popups.
+        const hideOnEscAndFocusOut = {
+          name: 'hideOnEscAndFocusOut',
+          defaultValue: true,
+          fn(instance) {
+            const dismiss = () => {
+              // A show scheduled by the trigger delay would otherwise reopen it
+              instance.clearDelayTimeouts();
+              instance.hide();
+            };
+            const onKeyDown = (event) => {
+              if (event.key !== 'Escape') {
+                return;
+              }
+              // Keep Esc from also reaching page handlers (e.g. reveal.js overview),
+              // except an open reveal.js slide menu, which Esc should close too.
+              // The menu handles keys only when its keyboard option is on.
+              const menuHandlesEsc = window.Reveal?.getPlugin?.('menu')?.isOpen() &&
+                window.Reveal.getConfig().menu?.keyboard !== false;
+              if (!menuHandlesEsc) {
+                event.stopPropagation();
+              }
+              if (instance.popper.contains(window.document.activeElement)) {
+                // Disabled while refocusing so the focus trigger does not reopen it
+                instance.disable();
+                instance.reference.focus();
+                instance.enable();
+              }
+              dismiss();
+            };
+            const onFocusOut = (event) => {
+              const target = event.relatedTarget;
+              if (target && !instance.reference.contains(target) &&
+                  !instance.popper.contains(target)) {
+                dismiss();
+              }
+            };
+            // On the trigger too: a click trigger (code-annotations: select) has no
+            // blur handling. Attached for the instance's lifetime so leaving the
+            // trigger also cancels a show still pending on the trigger delay.
+            instance.reference.addEventListener('focusout', onFocusOut);
+            return {
+              onShow() {
+                window.document.addEventListener('keydown', onKeyDown, true);
+                instance.popper.addEventListener('focusout', onFocusOut);
+              },
+              onHide() {
+                window.document.removeEventListener('keydown', onKeyDown, true);
+                instance.popper.removeEventListener('focusout', onFocusOut);
+              },
+              onDestroy() {
+                instance.reference.removeEventListener('focusout', onFocusOut);
+              },
+            };
+          },
+        };
+        function tippyHover(el, contentFn, onTriggerFn, onUntriggerFn) {
+          const config = {
+            allowHTML: true,
+            maxWidth: 500,
+            delay: 100,
+            arrow: false,
+            appendTo: function(el) {
+                return el.closest('section.slide') || el.parentElement;
+            },
+            interactive: true,
+            interactiveBorder: 10,
+            theme: 'light-border',
+            placement: 'bottom-start',
+            plugins: [hideOnEscAndFocusOut],
+          };
+          if (contentFn) {
+            config.content = contentFn;
+          }
+          if (onTriggerFn) {
+            config.onTrigger = onTriggerFn;
+          }
+          if (onUntriggerFn) {
+            config.onUntrigger = onUntriggerFn;
+          }
+            config['offset'] = [0,0];
+            config['maxWidth'] = 700;
+          window.tippy(el, config); 
+        }
+        const noterefs = window.document.querySelectorAll('a[role="doc-noteref"]');
+        for (var i=0; i<noterefs.length; i++) {
+          const ref = noterefs[i];
+          tippyHover(ref, function() {
+            // use id or data attribute instead here
+            let href = ref.getAttribute('data-footnote-href') || ref.getAttribute('href');
+            try { href = new URL(href).hash; } catch {}
+            const id = href.replace(/^#\/?/, "");
+            const note = window.document.getElementById(id);
+            if (note) {
+              return note.innerHTML;
+            } else {
+              return "";
+            }
+          });
+        }
+        const findCites = (el) => {
+          const parentEl = el.parentElement;
+          if (parentEl) {
+            const cites = parentEl.dataset.cites;
+            if (cites) {
+              return {
+                el,
+                cites: cites.split(' ')
+              };
+            } else {
+              return findCites(el.parentElement)
+            }
+          } else {
+            return undefined;
+          }
+        };
+        var bibliorefs = window.document.querySelectorAll('a[role="doc-biblioref"]');
+        for (var i=0; i<bibliorefs.length; i++) {
+          const ref = bibliorefs[i];
+          const citeInfo = findCites(ref);
+          if (citeInfo) {
+            tippyHover(citeInfo.el, function() {
+              var popup = window.document.createElement('div');
+              citeInfo.cites.forEach(function(cite) {
+                var citeDiv = window.document.createElement('div');
+                citeDiv.classList.add('hanging-indent');
+                citeDiv.classList.add('csl-entry');
+                var biblioDiv = window.document.getElementById('ref-' + cite);
+                if (biblioDiv) {
+                  citeDiv.innerHTML = biblioDiv.innerHTML;
+                }
+                popup.appendChild(citeDiv);
+              });
+              return popup.innerHTML;
+            });
+          }
+        }
+      });
+      </script><script>var lightboxQuarto = GLightbox({"closeEffect":"zoom","descPosition":"bottom","loop":false,"openEffect":"zoom","selector":".lightbox"});
+    (function() {
+      let previousOnload = window.onload;
+      window.onload = () => {
+        if (previousOnload) {
+          previousOnload();
+        }
+        lightboxQuarto.on('slide_before_load', (data) => {
+          const { slideIndex, slideNode, slideConfig, player, trigger } = data;
+          const href = trigger.getAttribute('href');
+          if (href !== null) {
+            const imgEl = window.document.querySelector(`a[href="${href}"] img`);
+            if (imgEl !== null) {
+              const srcAttr = imgEl.getAttribute("src");
+              if (srcAttr && srcAttr.startsWith("data:")) {
+                slideConfig.href = srcAttr;
+              }
+            }
+          } 
+        });
+      
+        lightboxQuarto.on('slide_after_load', (data) => {
+          const { slideIndex, slideNode, slideConfig, player, trigger } = data;
+          if (window.Quarto?.typesetMath) {
+            window.Quarto.typesetMath(slideNode);
+          }
+        });
+      
+      };
+      
+    })();
+              </script>
+
+
+</body></html>
