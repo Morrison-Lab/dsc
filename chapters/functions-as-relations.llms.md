@@ -6,7 +6,7 @@ A function as a relation with one output for each input, and injective, surjecti
 
 Published
 
-Last modified: 2026-12-11 10:52:29 (PST)
+Last modified: 2026-12-11 15:02:24 (PST)
 
 > **NOTE:**
 >
@@ -30,7 +30,7 @@ Last modified: 2026-12-11 10:52:29 (PST)
 
 > **NOTE:**
 >
-> **Example 1 (The graph of a length function)** Let $\operatorname{len}_K : K \to \mathbb{N}$ ([Definition 1 in Functions (Math for Computer Science)](https://morrison-lab.github.io/mcs/chapters/functions.html#def-function), [Definition 3 in Sets (Math for Computer Science)](https://morrison-lab.github.io/mcs/chapters/sets.html#def-natural-numbers)) give the length of each word of the set $K$ of [Exercise: Words of the same length](../chapters/equivalence-relations.llms.md#exr-same-length), so $\operatorname{len}_K(a) = \operatorname{len}(a)$, as in [Example: Having the same length is an equivalence relation](../chapters/equivalence-relations.llms.md#exm-same-length). Its [domain](https://morrison-lab.github.io/mcs/chapters/functions.html#def-domain) is $K$ and its [codomain](https://morrison-lab.github.io/mcs/chapters/functions.html#def-codomain) is $\mathbb{N}$. Its graph ([Definition 10 in Functions (Math for Computer Science)](https://morrison-lab.github.io/mcs/chapters/functions.html#def-graph)) is the set of six pairs
+> **Example 1 (The graph of a length function)** Let $\operatorname{len}_K : K \to \mathbb{N}$ ([Definition 1 in Functions (Math for Computer Science)](https://morrison-lab.github.io/mcs/chapters/functions.html#def-function), [Definition 3 in Sets (Math for Computer Science)](https://morrison-lab.github.io/mcs/chapters/sets.html#def-natural-numbers)) give the length of each word of the set $K$ of [Exercise: Words of the same length](../chapters/equivalence-relations.llms.md#exr-same-length), so $\operatorname{len}_K(a) = \operatorname{len}(a)$, as in [Example: Having the same length is an equivalence relation](../chapters/equivalence-relations.llms.md#exm-same-length). Its [domain](https://morrison-lab.github.io/mcs/chapters/functions.html#def-domain) is $K$ and its [codomain](https://morrison-lab.github.io/mcs/chapters/functions.html#def-codomain) is $\mathbb{N}$. Its graph ([Definition 11 in Functions (Math for Computer Science)](https://morrison-lab.github.io/mcs/chapters/functions.html#def-graph)) is the set of six pairs
 >
 > $${\mathopen{}\left\{(\text{if}, 2), (\text{let}, 3), (\text{cond}, 4), (\text{list}, 4), (\text{cons}, 4), (\text{define}, 6)\right\}\mathclose{}},$$
 >
@@ -38,11 +38,11 @@ Last modified: 2026-12-11 10:52:29 (PST)
 
 > **NOTE:**
 >
-> *Remark 1* (Two uses of the word “graph”). The graph of a function ([Definition 10 in Functions (Math for Computer Science)](https://morrison-lab.github.io/mcs/chapters/functions.html#def-graph)) is a set of ordered pairs: the relation that the function gives. The directed graph of a relation ([Definition: Directed graph of a relation](../chapters/relations.llms.md#def-relation-digraph)) is a drawing of a relation on a set, with points and arrows. The two share a word but are different things. For a function from a set to itself, the directed graph of its graph draws one arrow from each point.
+> *Remark 1* (Two uses of the word “graph”). The graph of a function ([Definition 11 in Functions (Math for Computer Science)](https://morrison-lab.github.io/mcs/chapters/functions.html#def-graph)) is a set of ordered pairs: the relation that the function gives. The directed graph of a relation ([Definition: Directed graph of a relation](../chapters/relations.llms.md#def-relation-digraph)) is a drawing of a relation on a set, with points and arrows. The two share a word but are different things. For a function from a set to itself, the directed graph of its graph draws one arrow from each point.
 
 > **NOTE:**
 >
-> **Theorem 1 (Functions are relations with one output per input)** Let $A$ and $B$ be sets, and let $R$ be a relation from $A$ to $B$ ([Definition: Relation from one set to another](../chapters/relations.llms.md#def-binary-relation)). Then $R$ is the graph ([Definition 10 in Functions (Math for Computer Science)](https://morrison-lab.github.io/mcs/chapters/functions.html#def-graph)) of a function $f : A \to B$ ([Definition 1 in Functions (Math for Computer Science)](https://morrison-lab.github.io/mcs/chapters/functions.html#def-function)) if and only if each $a \in A$ is related by $R$ to exactly one $b \in B$. That function is then the only one whose graph is $R$.
+> **Theorem 1 (Functions are relations with one output per input)** Let $A$ and $B$ be sets, and let $R$ be a relation from $A$ to $B$ ([Definition: Relation from one set to another](../chapters/relations.llms.md#def-binary-relation)). Then $R$ is the graph ([Definition 11 in Functions (Math for Computer Science)](https://morrison-lab.github.io/mcs/chapters/functions.html#def-graph)) of a function $f : A \to B$ ([Definition 1 in Functions (Math for Computer Science)](https://morrison-lab.github.io/mcs/chapters/functions.html#def-function)) if and only if each $a \in A$ is related by $R$ to exactly one $b \in B$. That function is then the only one whose graph is $R$.
 
 > **NOTE:**
 >
@@ -100,7 +100,7 @@ Last modified: 2026-12-11 10:52:29 (PST)
 >
 > **Example 4 (The images of two functions)**  
 >
-> - The function $\operatorname{len}_K : K \to \mathbb{N}$ of [Example 1](#exm-graph-length) has the image ([Definition 11 in Functions (Math for Computer Science)](https://morrison-lab.github.io/mcs/chapters/functions.html#def-image)) $\operatorname{len}_K(K) = {\mathopen{}\left\{2, 3, 4, 6\right\}\mathclose{}}$, the lengths that occur. Most natural numbers, such as 1 and 5, are in its codomain ([Definition 9 in Functions (Math for Computer Science)](https://morrison-lab.github.io/mcs/chapters/functions.html#def-codomain)) $\mathbb{N}$ but not in its image.
+> - The function $\operatorname{len}_K : K \to \mathbb{N}$ of [Example 1](#exm-graph-length) has the image ([Definition 12 in Functions (Math for Computer Science)](https://morrison-lab.github.io/mcs/chapters/functions.html#def-image)) $\operatorname{len}_K(K) = {\mathopen{}\left\{2, 3, 4, 6\right\}\mathclose{}}$, the lengths that occur. Most natural numbers, such as 1 and 5, are in its codomain ([Definition 10 in Functions (Math for Computer Science)](https://morrison-lab.github.io/mcs/chapters/functions.html#def-codomain)) $\mathbb{N}$ but not in its image.
 > - The function $b : G \to G$ of [Example 2](#exm-function-or-not) has [domain](https://morrison-lab.github.io/mcs/chapters/functions.html#def-domain) and codomain $G$, and its image is all of $G$, since each element of $G$ is beaten by some element.
 
 > **NOTE:**
@@ -109,7 +109,7 @@ Last modified: 2026-12-11 10:52:29 (PST)
 
 > **NOTE:**
 >
-> *Solution 2*. No. If $s$ has $n$ symbols, then $\operatorname{dup}(s) = s s$ has $2n$ symbols, an even number. The string $010$ has 3 symbols, an odd number, so it is not $\operatorname{dup}(s)$ for any $s$. So $010$ is in the codomain ${\mathopen{}\left\{0, 1\right\}\mathclose{}}^*$ of $\operatorname{dup}$ but not in its image ([Definition 11 in Functions (Math for Computer Science)](https://morrison-lab.github.io/mcs/chapters/functions.html#def-image)).
+> *Solution 2*. No. If $s$ has $n$ symbols, then $\operatorname{dup}(s) = s s$ has $2n$ symbols, an even number. The string $010$ has 3 symbols, an odd number, so it is not $\operatorname{dup}(s)$ for any $s$. So $010$ is in the codomain ${\mathopen{}\left\{0, 1\right\}\mathclose{}}^*$ of $\operatorname{dup}$ but not in its image ([Definition 12 in Functions (Math for Computer Science)](https://morrison-lab.github.io/mcs/chapters/functions.html#def-image)).
 
 > **NOTE:**
 >
@@ -129,7 +129,7 @@ Last modified: 2026-12-11 10:52:29 (PST)
 
 > **NOTE:**
 >
-> **Example 6 (Surjective or not)** A function is surjective ([Definition 2](#def-surjective)) exactly when its image ([Definition 11 in Functions (Math for Computer Science)](https://morrison-lab.github.io/mcs/chapters/functions.html#def-image)) is its whole codomain ([Definition 9 in Functions (Math for Computer Science)](https://morrison-lab.github.io/mcs/chapters/functions.html#def-codomain)).
+> **Example 6 (Surjective or not)** A function is surjective ([Definition 2](#def-surjective)) exactly when its image ([Definition 12 in Functions (Math for Computer Science)](https://morrison-lab.github.io/mcs/chapters/functions.html#def-image)) is its whole codomain ([Definition 10 in Functions (Math for Computer Science)](https://morrison-lab.github.io/mcs/chapters/functions.html#def-codomain)).
 >
 > - The function $\operatorname{len} : {\mathopen{}\left\{0, 1\right\}\mathclose{}}^* \to \mathbb{N}$ of [Example 5](#exm-injective-or-not) is surjective: for each $n \ge 0$, the string of $n$ zeros has length $n$.
 > - The function $\operatorname{dup}$ of [Exercise 2](#exr-dup-odd) is not surjective, since $010$ is not in its image ([Solution 2](#sol-dup-odd)).

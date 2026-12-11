@@ -6,7 +6,7 @@ Vertices and edges, loops and parallel edges, directed graphs, and degree
 
 Published
 
-Last modified: 2026-12-11 10:52:29 (PST)
+Last modified: 2026-12-11 15:02:24 (PST)
 
 What this page builds on in CSCI 201: arrows lead from earlier topics to this page's topics, in bold. See the [full topic map](https://morrison-lab.github.io/csci201/chapters/topic-map.html).
 
@@ -82,7 +82,7 @@ flowchart TB
 >
 > *Remark 1* (A drawing is not the graph). A graph ([Definition 1](#def-graph-vertices-edges)) says only which vertices are the endpoints of which edges. A drawing of it adds things that are not part of the graph: where the points are, how long and how curved the lines are, and whether two lines cross. Two drawings that put the points in different places draw the same graph, as long as they join the same pairs of points.
 >
-> Graphs here are different objects from graphs of functions ([Definition 10 in Functions (Math for Computer Science)](https://morrison-lab.github.io/mcs/chapters/functions.html#def-graph)), just as directed graphs of relations were ([Remark: Two uses of the word “graph”](../chapters/functions-as-relations.llms.md#rem-graph-words)).
+> Graphs here are different objects from graphs of functions ([Definition 11 in Functions (Math for Computer Science)](https://morrison-lab.github.io/mcs/chapters/functions.html#def-graph)), just as directed graphs of relations were ([Remark: Two uses of the word “graph”](../chapters/functions-as-relations.llms.md#rem-graph-words)).
 
 > **NOTE:**
 >

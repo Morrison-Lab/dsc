@@ -6,7 +6,7 @@ Relations between sets, and three ways to draw them
 
 Published
 
-Last modified: 2026-12-11 10:52:29 (PST)
+Last modified: 2026-12-11 15:02:24 (PST)
 
 What this page builds on in CSCI 201: arrows lead from earlier topics to this page's topics, in bold. See the [full topic map](https://morrison-lab.github.io/csci201/chapters/topic-map.html).
 
@@ -75,9 +75,9 @@ flowchart TB
 
 > **NOTE:**
 >
-> *Remark 1* (A relation on a set is a set of pairs). A relation $\sim$ on a set $S$ ([Definition 7 in Functions (Math for Computer Science)](https://morrison-lab.github.io/mcs/chapters/functions.html#def-relation)) decides, for each ordered pair $(a, b)$ of elements of $S$, whether $a \sim b$. The pairs for which it holds form the set ${\mathopen{}\left\{(a, b) \in S \times S : a \sim b\right\}\mathclose{}}$, which is a relation from $S$ to $S$ ([Definition 1](#def-binary-relation)). In the other direction, a subset $R \subseteq S \times S$ decides, for each pair, whether $a \mathrel{R} b$. So a relation on $S$ is the same as a relation from $S$ to $S$, and from here on we treat it as a subset of $S \times S$, named with a letter such as $R$ or with a symbol such as $\sim$.
+> *Remark 1* (A relation on a set is a set of pairs). A relation $\sim$ on a set $S$ ([Definition 8 in Functions (Math for Computer Science)](https://morrison-lab.github.io/mcs/chapters/functions.html#def-relation)) decides, for each ordered pair $(a, b)$ of elements of $S$, whether $a \sim b$. The pairs for which it holds form the set ${\mathopen{}\left\{(a, b) \in S \times S : a \sim b\right\}\mathclose{}}$, which is a relation from $S$ to $S$ ([Definition 1](#def-binary-relation)). In the other direction, a subset $R \subseteq S \times S$ decides, for each pair, whether $a \mathrel{R} b$. So a relation on $S$ is the same as a relation from $S$ to $S$, and from here on we treat it as a subset of $S \times S$, named with a letter such as $R$ or with a symbol such as $\sim$.
 >
-> For example, the relation $<$ on $\mathbb{R}$ of [Example 7 in Functions (Math for Computer Science)](https://morrison-lab.github.io/mcs/chapters/functions.html#exm-relation) is the set of points $(x, y)$ of the plane with $x < y$, which are the points above the line $y = x$.
+> For example, the relation $<$ on $\mathbb{R}$ of [Example 8 in Functions (Math for Computer Science)](https://morrison-lab.github.io/mcs/chapters/functions.html#exm-relation) is the set of points $(x, y)$ of the plane with $x < y$, which are the points above the line $y = x$.
 
 > **NOTE:**
 >
