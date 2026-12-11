@@ -5,9 +5,9 @@
     {
       "path": "topic-neighborhoods.lua",
       "source_path": "topic-neighborhoods.lua",
-      "commit": "13f46f75a1a6e714b60d73229dfe3e5f05b61a0f",
-      "sha256": "a8522f45d5487880e1e3a44a474e4e4d9e4b3616c42a24f4dbf257a317eabe01",
-      "source_url": "https://github.com/Morrison-Lab/qwt/blob/13f46f75a1a6e714b60d73229dfe3e5f05b61a0f/topic-neighborhoods.lua"
+      "commit": "2188222adbf22939caf505a788918e42fcfc7ae7",
+      "sha256": "767db3da728593e54de1f304bc7a3b76e89ef9ee7f294e42f81a01bbcaec872a",
+      "source_url": "https://github.com/Morrison-Lab/qwt/blob/2188222adbf22939caf505a788918e42fcfc7ae7/topic-neighborhoods.lua"
     },
     {
       "path": ".github/ISSUE_TEMPLATE/report-an-error.yml",
