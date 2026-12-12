@@ -1,0 +1,4 @@
+::: {.videos}
+Luvreet Sangha defines the height of an extended binary tree by recursion
+in [5.3.3 Height of Extended Binary Rooted Trees](https://www.youtube.com/watch?v=o07RYr9BYLA) (14 min) [-@sangha2024discrete].
+:::

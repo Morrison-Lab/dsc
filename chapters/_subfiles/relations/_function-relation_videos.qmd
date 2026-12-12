@@ -1,0 +1,7 @@
+::: {.videos}
+Trefor Bazett defines a function as a relation
+in [Formal Definition of a Function using the Cartesian Product](https://www.youtube.com/watch?v=-a5FaFp87N4) (6 min) [-@bazettdiscrete].
+
+Trefor Bazett checks whether a relation is a function
+in [Example: Is this relation a function?](https://www.youtube.com/watch?v=b_sxTCjruJE) (5 min) [-@bazettdiscrete].
+:::

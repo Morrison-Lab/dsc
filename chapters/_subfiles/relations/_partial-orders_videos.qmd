@@ -1,0 +1,4 @@
+::: {.videos}
+MIT's 6.042J turns to relations and partial orders, with scheduling as the application
+in [Lecture 11: Relations, Partial Orders, and Scheduling](https://www.youtube.com/watch?v=1nScXLQAQ9A) (64 min) [@leighton2010mcs].
+:::

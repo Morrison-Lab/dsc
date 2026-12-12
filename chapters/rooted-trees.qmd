@@ -126,6 +126,10 @@ The proof that a tree with $n$ vertices has $n - 1$ edges, the other proofs, the
 
 {{< slidebreak >}}
 
+{{< include _subfiles/trees/_tree-height_videos.qmd >}}
+
+{{< slidebreak >}}
+
 {{< include _subfiles/trees/_tree-height_exm.qmd >}}
 
 {{< slidebreak >}}

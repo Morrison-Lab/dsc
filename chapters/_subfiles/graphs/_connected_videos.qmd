@@ -1,0 +1,4 @@
+::: {.videos}
+Luvreet Sangha defines connected graphs
+in [7.1.5 Connected Graphs](https://www.youtube.com/watch?v=DfkJNEEqrxI) (7 min) [-@sangha2024discrete].
+:::

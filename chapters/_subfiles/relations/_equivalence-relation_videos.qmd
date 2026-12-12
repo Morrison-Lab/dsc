@@ -1,0 +1,4 @@
+::: {.videos}
+Trefor Bazett defines equivalence relations
+in [Equivalence Relations](https://www.youtube.com/watch?v=T6RUxvJR8i4) (5 min) [-@bazettdiscrete].
+:::

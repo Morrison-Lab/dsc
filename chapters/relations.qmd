@@ -40,6 +40,10 @@ The exercises and the examples are new.
 
 {{< slidebreak >}}
 
+{{< include _subfiles/relations/_binary-relation_videos.qmd >}}
+
+{{< slidebreak >}}
+
 {{< include _subfiles/relations/_word-letters_exm.qmd >}}
 
 {{< slidebreak >}}

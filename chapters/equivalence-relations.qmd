@@ -35,6 +35,10 @@ The exercises, the examples and the proofs are new.
 
 {{< slidebreak >}}
 
+{{< include _subfiles/relations/_equivalence-relation_videos.qmd >}}
+
+{{< slidebreak >}}
+
 {{< include _subfiles/relations/_same-length_exm.qmd >}}
 
 {{< slidebreak >}}

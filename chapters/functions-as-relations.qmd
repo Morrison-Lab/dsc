@@ -49,6 +49,10 @@ The exercises, the other examples, the Racket functions and the proofs are new.
 
 {{< slidebreak >}}
 
+{{< include _subfiles/relations/_function-relation_videos.qmd >}}
+
+{{< slidebreak >}}
+
 {{< include _subfiles/relations/_function-or-not_exm.qmd >}}
 
 {{< slidebreak >}}
@@ -86,6 +90,10 @@ The exercises, the other examples, the Racket functions and the proofs are new.
 {{< slidebreak >}}
 
 {{< include _subfiles/relations/_bijective_def.qmd >}}
+
+{{< slidebreak >}}
+
+{{< include _subfiles/relations/_injective-surjective_videos.qmd >}}
 
 {{< slidebreak >}}
 

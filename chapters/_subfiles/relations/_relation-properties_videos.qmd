@@ -1,0 +1,7 @@
+::: {.videos}
+Trefor Bazett defines reflexive, symmetric and transitive relations
+in [Reflexive, Symmetric, and Transitive Relations on a Set](https://www.youtube.com/watch?v=q0xN_N7l_Kw) (7 min) [-@bazettdiscrete].
+
+Trefor Bazett explains why checking these properties means checking every pair
+in [You need to check EVERY spot for reflexivity, symmetry, and transitivity](https://www.youtube.com/watch?v=TctNssYMXJE) (4 min) [-@bazettdiscrete].
+:::

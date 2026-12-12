@@ -1,0 +1,4 @@
+::: {.videos}
+MIT's 6.042J finds minimum spanning trees
+in [Lecture 8: Graph Theory II: Minimum Spanning Trees](https://www.youtube.com/watch?v=GJpt_3ie4WU) (83 min) [@leighton2010mcs].
+:::

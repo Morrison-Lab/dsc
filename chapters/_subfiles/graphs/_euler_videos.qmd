@@ -1,0 +1,4 @@
+::: {.videos}
+Trefor Bazett solves the seven bridges of Konigsberg with Euler paths
+in [Euler Paths & the 7 Bridges of Konigsberg](https://www.youtube.com/watch?v=dSK5jTEe-AM) (6 min) [-@bazettdiscrete].
+:::

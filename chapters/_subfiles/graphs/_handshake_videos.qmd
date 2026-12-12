@@ -1,0 +1,4 @@
+::: {.videos}
+Trefor Bazett defines the degree of a vertex and proves a theorem about degrees
+in [Degree of Vertices](https://www.youtube.com/watch?v=WTNBNSUhSTY) (5 min) [-@bazettdiscrete].
+:::

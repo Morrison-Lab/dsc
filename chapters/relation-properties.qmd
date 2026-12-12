@@ -65,11 +65,19 @@ The exercises, the other examples, the Racket functions and the proofs are new.
 
 {{< slidebreak >}}
 
+{{< include _subfiles/relations/_partial-orders_videos.qmd >}}
+
+{{< slidebreak >}}
+
 {{< include _subfiles/relations/_antisymmetric_exm.qmd >}}
 
 {{< slidebreak >}}
 
 {{< include _subfiles/relations/_transitive_def.qmd >}}
+
+{{< slidebreak >}}
+
+{{< include _subfiles/relations/_relation-properties_videos.qmd >}}
 
 {{< slidebreak >}}
 
