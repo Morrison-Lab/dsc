@@ -3,7 +3,8 @@
 
 The relation $<$ on $\reals$ of @mcs:exm-relation is, as a subset of $\reals \times \reals$,
 the set of points $(x, y)$ of the plane with $x < y$.
-These are the points above the line $y = x$, as @fig-less-than-plane shows.
+These are the points above the line $y = x$,
+as @fig-less-than-plane shows.
 So $(1, 2)$ is in the set, since $1 < 2$,
 and $(2, 1)$ is not.
 
