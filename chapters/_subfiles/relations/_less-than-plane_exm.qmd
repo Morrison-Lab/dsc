@@ -9,7 +9,7 @@ and $(2, 1)$ is not.
 
 ::: {#fig-less-than-plane}
 
-![](../images/relations-less-than.svg){fig-alt="A square of the plane with x and y from -3 to 3. The part above the dashed line y = x is shaded. The point (1, 2), above the line, is a filled dot, and the point (2, 1), below the line, is an open dot." width="50%"}
+![](../images/relations-less-than.svg){fig-alt="A square of the plane with x and y from -3 to 3, shaded above the dashed line y = x, with a filled dot at the point (1, 2) above the line and an open dot at the point (2, 1) below it." width="50%"}
 
 The relation $<$ on $\reals$, drawn as the shaded set of points $(x, y)$ with $x < y$.
 The dashed line $y = x$ is not part of the set.
