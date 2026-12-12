@@ -6,7 +6,7 @@ Reflexive, symmetric, antisymmetric and transitive relations, and checking them 
 
 Published
 
-Last modified: 2026-12-11 16:27:15 (PST)
+Last modified: 2026-12-11 17:56:37 (PST)
 
 > **NOTE:**
 >
@@ -66,7 +66,7 @@ Last modified: 2026-12-11 16:27:15 (PST)
 >
 > **Definition 3 (Antisymmetric relation)** Let $R$ be a relation on a set $S$ ([Remark: A relation on a set is a set of pairs](../chapters/relations.llms.md#rem-relation-on-set)). The relation $R$ is **antisymmetric** ([Wikipedia contributors 2026a](#ref-wikipedia_antisymmetric_relation)) if, for all $a, b \in S$, $a \mathrel{R} b$ and $b \mathrel{R} a$ together imply $a = b$.
 
-MIT’s 6.042J turns to relations and partial orders, with scheduling as the application in [Lecture 11: Relations, Partial Orders, and Scheduling](https://www.youtube.com/watch?v=1nScXLQAQ9A) (64 min) ([Leighton and Dijk 2010](#ref-leighton2010mcs)).
+MIT’s 6.042J turns to relations and partial orders, with scheduling as the application in [Lecture 11: Relations, Partial Orders, and Scheduling](https://www.youtube.com/watch?v=1nScXLQAQ9A) (64 min) ([Leighton and van Dijk 2010](#ref-leighton2010mcs)).
 
 > **NOTE:**
 >

@@ -6,7 +6,7 @@ Spanning trees, and the spanning trees that breadth-first and depth-first search
 
 Published
 
-Last modified: 2026-12-11 16:27:15 (PST)
+Last modified: 2026-12-11 17:56:37 (PST)
 
 What this page builds on in CSCI 201: arrows lead from earlier topics to this page's topics, in bold. See the [full topic map](https://morrison-lab.github.io/csci201/chapters/topic-map.html).
 
@@ -48,7 +48,7 @@ flowchart TB
 >
 > **Definition 1 (Spanning tree)** A **[spanning tree](https://en.wiktionary.org/wiki/spanning_tree)** of a graph $G$ ([Definition: Graph](../chapters/graphs.llms.md#def-graph-vertices-edges)) ([Wikipedia contributors 2026c](#ref-wikipedia_spanning_tree)) is a subgraph ([Definition: Subgraph](../chapters/special-graphs.llms.md#def-subgraph)) of $G$ that is a tree ([Definition: Tree](../chapters/trees.llms.md#def-tree)) and has every vertex of $G$.
 
-MIT’s 6.042J finds minimum spanning trees in [Lecture 8: Graph Theory II: Minimum Spanning Trees](https://www.youtube.com/watch?v=GJpt_3ie4WU) (83 min) ([Leighton and Dijk 2010](#ref-leighton2010mcs)).
+MIT’s 6.042J finds minimum spanning trees in [Lecture 8: Graph Theory II: Minimum Spanning Trees](https://www.youtube.com/watch?v=GJpt_3ie4WU) (83 min) ([Leighton and van Dijk 2010](#ref-leighton2010mcs)).
 
 > **NOTE:**
 >

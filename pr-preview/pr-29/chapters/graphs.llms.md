@@ -6,7 +6,7 @@ Vertices and edges, loops and parallel edges, directed graphs, and degree
 
 Published
 
-Last modified: 2026-12-11 16:27:15 (PST)
+Last modified: 2026-12-11 17:56:37 (PST)
 
 What this page builds on in CSCI 201: arrows lead from earlier topics to this page's topics, in bold. See the [full topic map](https://morrison-lab.github.io/csci201/chapters/topic-map.html).
 
@@ -70,7 +70,7 @@ Trefor Bazett introduces graphs with the seven bridges of Konigsberg in [Intro t
 
 Luvreet Sangha defines a graph in [7.1.1 What is a Graph?](https://www.youtube.com/watch?v=iUMN9BdAnKE) (8 min) ([2024](#ref-sangha2024discrete)).
 
-MIT’s 6.042J introduces graphs and graph coloring in [Lecture 6: Graph Theory and Coloring](https://www.youtube.com/watch?v=h9wxtqoa1jY) (83 min) ([Leighton and Dijk 2010](#ref-leighton2010mcs)).
+MIT’s 6.042J introduces graphs and graph coloring in [Lecture 6: Graph Theory and Coloring](https://www.youtube.com/watch?v=h9wxtqoa1jY) (83 min) ([Leighton and van Dijk 2010](#ref-leighton2010mcs)).
 
 > **NOTE:**
 >
