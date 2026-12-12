@@ -3,6 +3,7 @@
 Usage: python3 images/relations-figures.py images/
 """
 import math
+import re
 import sys
 from pathlib import Path
 
@@ -104,3 +105,30 @@ for a, b in [("cat", "cow"), ("cow", "dog"), ("dog", "pig")]:
 ax.set_xlim(-0.8, 8.0)
 ax.set_ylim(-0.9, 1.6)
 finish(fig, ax, "relations-shares-letter.png")
+
+# The relation < on the reals as a set of points of the plane (exm-less-than-plane).
+# A graph with axes, so it keeps its axes and is saved as a vector image.
+fig, ax = plt.subplots(figsize=(4, 4))
+lim = 3
+ax.fill_between([-lim, lim], [-lim, lim], [lim, lim], color="#9ecae1", alpha=0.6, lw=0,
+                label="points $(x, y)$ with $x < y$")
+ax.plot([-lim, lim], [-lim, lim], ls="--", color="black", lw=1.2, label="line $y = x$ (not in the set)")
+ax.plot([1], [2], "o", color="black")
+ax.annotate("$(1, 2)$", (1, 2), textcoords="offset points", xytext=(-8, 6), ha="right")
+ax.plot([2], [1], "o", mfc="white", color="black")
+ax.annotate("$(2, 1)$", (2, 1), textcoords="offset points", xytext=(6, -12))
+ax.set_xlim(-lim, lim)
+ax.set_ylim(-lim, lim)
+ax.set_aspect("equal")
+ax.axhline(0, color="grey", lw=0.6)
+ax.axvline(0, color="grey", lw=0.6)
+ax.set_xlabel("$x$ (first entry of the pair)")
+ax.set_ylabel("$y$ (second entry of the pair)")
+ax.legend(loc="lower right", fontsize=8, framealpha=1)
+plt.rcParams["svg.hashsalt"] = "relations-less-than"  # stable ids, so a rerun changes nothing
+svg_path = out_dir / "relations-less-than.svg"
+fig.savefig(svg_path, bbox_inches="tight", facecolor="white", metadata={"Date": None})
+plt.close(fig)
+# Matplotlib labels each glyph with a comment holding its text, such as the
+# Unicode minus of a tick label; drop them so the file stays ASCII.
+svg_path.write_text(re.sub(r"[ \t]*<!--.*?-->\n?", "", svg_path.read_text(), flags=re.S))

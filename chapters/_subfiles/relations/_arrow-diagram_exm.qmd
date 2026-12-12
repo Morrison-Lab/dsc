@@ -1,7 +1,7 @@
 ::: {#exm-arrow-diagram}
 #### An arrow diagram of words and letters
 
-@fig-word-letters is the arrow diagram (@def-arrow-diagram) of the relation $H$ of @exm-word-letters.
+@fig-word-letters is the [arrow diagram](#def-arrow-diagram) of the relation $H$ of @exm-word-letters.
 Each of the five pairs of $H$ is one arrow.
 Two arrows leave cat, and two arrive at o.
 

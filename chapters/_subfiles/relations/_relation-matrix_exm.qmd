@@ -3,7 +3,7 @@
 
 List the words of $W$ in the order cat, dog, owl,
 and the letters of $L$ in the order c, d, o, t.
-The relation $H$ of @exm-word-letters has the matrix (@def-relation-matrix)
+The [relation](#def-binary-relation) $H$ of @exm-word-letters has the [matrix](#def-relation-matrix)
 
 $$
 M_H =
