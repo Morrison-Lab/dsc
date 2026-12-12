@@ -114,7 +114,7 @@ ax.fill_between([-lim, lim], [-lim, lim], [lim, lim], color="#9ecae1", alpha=0.6
                 label="points $(x, y)$ with $x < y$")
 ax.plot([-lim, lim], [-lim, lim], ls="--", color="black", lw=1.2, label="line $y = x$ (not in the set)")
 ax.plot([1], [2], "o", color="black")
-ax.annotate("$(1, 2)$", (1, 2), textcoords="offset points", xytext=(6, -12))
+ax.annotate("$(1, 2)$", (1, 2), textcoords="offset points", xytext=(-8, 6), ha="right")
 ax.plot([2], [1], "o", mfc="white", color="black")
 ax.annotate("$(2, 1)$", (2, 1), textcoords="offset points", xytext=(6, -12))
 ax.set_xlim(-lim, lim)
