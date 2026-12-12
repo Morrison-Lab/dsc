@@ -3,6 +3,7 @@
 Usage: python3 images/relations-figures.py images/
 """
 import math
+import re
 import sys
 from pathlib import Path
 
@@ -124,5 +125,10 @@ ax.axvline(0, color="grey", lw=0.6)
 ax.set_xlabel("$x$ (first entry of the pair)")
 ax.set_ylabel("$y$ (second entry of the pair)")
 ax.legend(loc="lower right", fontsize=8, framealpha=1)
-fig.savefig(out_dir / "relations-less-than.svg", bbox_inches="tight", facecolor="white")
+plt.rcParams["svg.hashsalt"] = "relations-less-than"  # stable ids, so a rerun changes nothing
+svg_path = out_dir / "relations-less-than.svg"
+fig.savefig(svg_path, bbox_inches="tight", facecolor="white", metadata={"Date": None})
 plt.close(fig)
+# Matplotlib labels each glyph with a comment holding its text, such as the
+# Unicode minus of a tick label; drop them so the file stays ASCII.
+svg_path.write_text(re.sub(r"[ \t]*<!--.*?-->\n?", "", svg_path.read_text(), flags=re.S))
