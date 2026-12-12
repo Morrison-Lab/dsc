@@ -2,5 +2,6 @@
 #### Height
 
 The **[height](https://en.wiktionary.org/wiki/height)** of a rooted tree (@def-rooted-tree) [@wikipedia_tree_graph_theory] is the largest level (@def-tree-level) of its vertices.
+We denote the height of a rooted tree $T$ by $\treeheightf{T}$.
 
 :::
