@@ -48,6 +48,10 @@ The exercises and the examples are new.
 
 {{< slidebreak >}}
 
+{{< include _subfiles/relations/_less-than-plane_exm.qmd >}}
+
+{{< slidebreak >}}
+
 {{< include _subfiles/relations/_parent_exm.qmd >}}
 
 # Drawing relations {#sec-drawing-relations}

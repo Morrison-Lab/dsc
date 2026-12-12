@@ -1,0 +1,19 @@
+::: {#exm-less-than-plane}
+#### The relation $<$ as a set of points
+
+The relation $<$ on $\reals$ of @mcs:exm-relation is, as a subset of $\reals \times \reals$,
+the set of points $(x, y)$ of the plane with $x < y$.
+These are the points above the line $y = x$, as @fig-less-than-plane shows.
+So $(1, 2)$ is in the set, since $1 < 2$,
+and $(2, 1)$ is not.
+
+::: {#fig-less-than-plane}
+
+![](../images/relations-less-than.svg){fig-alt="A square of the plane with x and y from -3 to 3. The part above the dashed line y = x is shaded. The point (1, 2), above the line, is a filled dot, and the point (2, 1), below the line, is an open dot." width="50%"}
+
+The relation $<$ on $\reals$, drawn as the shaded set of points $(x, y)$ with $x < y$.
+The dashed line $y = x$ is not part of the set.
+
+:::
+
+:::

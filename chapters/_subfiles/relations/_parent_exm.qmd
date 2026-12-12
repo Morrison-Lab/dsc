@@ -5,7 +5,7 @@ Let $F = \set{\text{Ada}, \text{Ben}, \text{Cora}, \text{Dev}, \text{Eva}}$ be f
 where Ada is the parent of Ben and of Cora,
 Ben is the parent of Dev,
 and Cora is the parent of Eva.
-The relation "is a parent of" on $F$ (@rem-relation-on-set) is the set of four pairs
+The [relation](#rem-relation-on-set) "is a parent of" on $F$ is the set of four pairs
 
 $$
 P = \set{(\text{Ada}, \text{Ben}), (\text{Ada}, \text{Cora}), (\text{Ben}, \text{Dev}), (\text{Cora}, \text{Eva})}.

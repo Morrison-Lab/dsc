@@ -1,7 +1,7 @@
 ::: {#exm-word-letters}
 #### Words and their letters
 
-The pairs found in @sol-word-letters form a relation (@def-binary-relation) from $W$ to $L$,
+The pairs found in @sol-word-letters form a [relation](#def-binary-relation) from $W$ to $L$,
 
 $$
 H = \set{(\text{cat}, \text{c}), (\text{cat}, \text{t}), (\text{dog}, \text{d}), (\text{dog}, \text{o}), (\text{owl}, \text{o})},
