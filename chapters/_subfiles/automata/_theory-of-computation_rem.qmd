@@ -4,18 +4,18 @@
 The [theory of computation](https://en.wikipedia.org/wiki/Theory_of_computation) [@wikipedia_theory_of_computation] asks what computers can do.
 It has three parts:
 
-- *[computability theory](https://morrison-lab.github.io/ccds/computability.html)* asks which problems a computer can solve at all.
-  For example, no program can [decide](https://morrison-lab.github.io/ccds/computability.html#def-decidable), for every program $P$ and input $I$, whether $P$ stops when it runs on $I$;
-  this is the [halting problem](https://morrison-lab.github.io/ccds/computability.html#def-halting-problem) [@wikipedia_halting_problem].
-- *[complexity theory](https://morrison-lab.github.io/ccds/)* asks how much time the problems that can be solved need.
+- *[computability theory](https://morrison-lab.github.io/acc/computability.html)* asks which problems a computer can solve at all.
+  For example, no program can [decide](https://morrison-lab.github.io/acc/computability.html#def-decidable), for every program $P$ and input $I$, whether $P$ stops when it runs on $I$;
+  this is the [halting problem](https://morrison-lab.github.io/acc/computability.html#def-halting-problem) [@wikipedia_halting_problem].
+- *[complexity theory](https://morrison-lab.github.io/acc/)* asks how much time the problems that can be solved need.
   Whether every problem whose answers can be checked quickly can also be solved quickly
-  is the [P versus NP problem](https://morrison-lab.github.io/ccds/p-and-np.html#rem-p-vs-np) [@wikipedia_p_versus_np_problem], which no one had solved as of 2026.
+  is the [P versus NP problem](https://morrison-lab.github.io/acc/p-and-np.html#rem-p-vs-np) [@wikipedia_p_versus_np_problem], which no one had solved as of 2026.
 - *[automata theory](https://morrison-lab.github.io/afl/)* makes "computer" and "problem" precise, so that the other two parts can prove things about them.
   A computer becomes an [abstract machine](https://en.wikipedia.org/wiki/Abstract_machine), called an *automaton* (plural *automata*),
   and a problem becomes the question of which strings (@mcs:def-string) the machine answers yes for.
 
 The halting problem and the P versus NP problem are about machines that can do anything a general program can,
-called [Turing machines](https://morrison-lab.github.io/ccds/models-of-computation.html#def-turing-machine) [@wikipedia_turing_machine].
+called [Turing machines](https://morrison-lab.github.io/acc/models-of-computation.html#def-turing-machine) [@wikipedia_turing_machine].
 This chapter studies the simplest automata, which remember only one of finitely many situations.
 They are far less powerful than Turing machines, and cannot model a general program.
 
