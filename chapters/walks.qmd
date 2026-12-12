@@ -63,6 +63,10 @@ The examples, the exercises and the other proofs are new.
 
 {{< slidebreak >}}
 
+{{< include _subfiles/graphs/_paths-cycles_videos.qmd >}}
+
+{{< slidebreak >}}
+
 {{< include _subfiles/graphs/_cycle-graph-name_rem.qmd >}}
 
 {{< slidebreak >}}
@@ -96,6 +100,10 @@ The examples, the exercises and the other proofs are new.
 {{< slidebreak >}}
 
 {{< include _subfiles/graphs/_connected_def.qmd >}}
+
+{{< slidebreak >}}
+
+{{< include _subfiles/graphs/_connected_videos.qmd >}}
 
 {{< slidebreak >}}
 

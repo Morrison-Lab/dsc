@@ -55,6 +55,10 @@ The examples, the exercises and the proofs are new.
 
 {{< slidebreak >}}
 
+{{< include _subfiles/graphs/_euler_videos.qmd >}}
+
+{{< slidebreak >}}
+
 {{< include _subfiles/graphs/_konigsberg-euler_exm.qmd >}}
 
 {{< slidebreak >}}

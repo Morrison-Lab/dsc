@@ -39,6 +39,10 @@ The exercises, the other examples and the proofs are new.
 
 {{< slidebreak >}}
 
+{{< include _subfiles/relations/_inverse-relation_videos.qmd >}}
+
+{{< slidebreak >}}
+
 {{< include _subfiles/relations/_inverse-relation_exm.qmd >}}
 
 {{< slidebreak >}}

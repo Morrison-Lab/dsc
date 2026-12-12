@@ -1,0 +1,4 @@
+::: {.videos}
+Trefor Bazett defines the inverse of a relation
+in [Relations and their Inverses](https://www.youtube.com/watch?v=cQiyDUiIcOQ) (3 min) [-@bazettdiscrete].
+:::

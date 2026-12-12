@@ -39,6 +39,10 @@ The proofs, the examples and the exercises are new.
 
 {{< slidebreak >}}
 
+{{< include _subfiles/trees/_spanning-tree_videos.qmd >}}
+
+{{< slidebreak >}}
+
 {{< include _subfiles/trees/_spanning-tree_exm.qmd >}}
 
 {{< slidebreak >}}

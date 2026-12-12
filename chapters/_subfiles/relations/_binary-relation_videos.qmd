@@ -1,0 +1,4 @@
+::: {.videos}
+Trefor Bazett defines a relation between two sets
+in [Relations between two sets](https://www.youtube.com/watch?v=0dzNlrNJYdc) (7 min) [-@bazettdiscrete].
+:::

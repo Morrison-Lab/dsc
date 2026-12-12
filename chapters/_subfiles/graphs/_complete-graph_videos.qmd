@@ -1,0 +1,7 @@
+::: {.videos}
+Trefor Bazett defines complete and connected graphs and subgraphs
+in [Properties in Graph Theory: Complete, Connected, Subgraph, Induced Subgraph](https://www.youtube.com/watch?v=gC0RNpD2P1Y) (4 min) [-@bazettdiscrete].
+
+Luvreet Sangha defines the complete graph
+in [7.1.2 Complete Graph](https://www.youtube.com/watch?v=CmboZqIzsfI) (9 min) [-@sangha2024discrete].
+:::

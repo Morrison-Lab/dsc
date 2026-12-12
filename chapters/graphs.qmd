@@ -43,6 +43,10 @@ The examples, the exercises and the other proofs are new.
 
 {{< slidebreak >}}
 
+{{< include _subfiles/graphs/_graph_videos.qmd >}}
+
+{{< slidebreak >}}
+
 {{< include _subfiles/graphs/_office-graph_exm.qmd >}}
 
 {{< slidebreak >}}
@@ -128,6 +132,10 @@ The examples, the exercises and the other proofs are new.
 {{< slidebreak >}}
 
 {{< include _subfiles/graphs/_handshake_thm.qmd >}}
+
+{{< slidebreak >}}
+
+{{< include _subfiles/graphs/_handshake_videos.qmd >}}
 
 {{< slidebreak >}}
 

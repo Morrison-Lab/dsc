@@ -46,6 +46,10 @@ The proofs, the examples and the exercises are new.
 
 {{< slidebreak >}}
 
+{{< include _subfiles/trees/_tree_videos.qmd >}}
+
+{{< slidebreak >}}
+
 {{< include _subfiles/trees/_pipes-tree_exm.qmd >}}
 
 {{< slidebreak >}}

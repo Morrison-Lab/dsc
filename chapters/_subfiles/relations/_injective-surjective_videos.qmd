@@ -1,0 +1,13 @@
+::: {.videos}
+Luvreet Sangha defines injective and surjective functions
+in [2.3.2 What are Injective and Surjective Functions?](https://www.youtube.com/watch?v=XbAbY6qmu_A) (11 min) [-@sangha2024discrete].
+
+Luvreet Sangha proves that a function is injective
+in [2.3.3 Proving a Function is Injective](https://www.youtube.com/watch?v=Y1Xzyo0KMMM) (10 min) [-@sangha2024discrete].
+
+Luvreet Sangha proves that a function is surjective
+in [2.3.4 Proving a Function is Surjective](https://www.youtube.com/watch?v=wXdybore88E) (8 min) [-@sangha2024discrete].
+
+Luvreet Sangha defines a bijection
+in [2.3.5 What is a Bijection?](https://www.youtube.com/watch?v=_qdYjdyyLDM) (6 min) [-@sangha2024discrete].
+:::

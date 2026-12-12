@@ -1,0 +1,4 @@
+::: {.videos}
+Luvreet Sangha defines bipartite graphs
+in [7.1.6 Bipartite Graphs](https://www.youtube.com/watch?v=Fn5YJhGOJVg) (11 min) [-@sangha2024discrete].
+:::

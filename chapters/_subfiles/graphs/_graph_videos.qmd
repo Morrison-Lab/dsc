@@ -1,0 +1,10 @@
+::: {.videos}
+Trefor Bazett introduces graphs with the seven bridges of Konigsberg
+in [Intro to Graph Theory](https://www.youtube.com/watch?v=C7YrMRdLkqo) (6 min) [-@bazettdiscrete].
+
+Luvreet Sangha defines a graph
+in [7.1.1 What is a Graph?](https://www.youtube.com/watch?v=iUMN9BdAnKE) (8 min) [-@sangha2024discrete].
+
+MIT's 6.042J introduces graphs and graph coloring
+in [Lecture 6: Graph Theory and Coloring](https://www.youtube.com/watch?v=h9wxtqoa1jY) (83 min) [@leighton2010mcs].
+:::

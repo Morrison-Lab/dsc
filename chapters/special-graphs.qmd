@@ -39,6 +39,10 @@ The examples and the exercises are new.
 
 {{< slidebreak >}}
 
+{{< include _subfiles/graphs/_complete-graph_videos.qmd >}}
+
+{{< slidebreak >}}
+
 {{< include _subfiles/graphs/_round-robin_exm.qmd >}}
 
 {{< slidebreak >}}
@@ -52,6 +56,10 @@ The examples and the exercises are new.
 {{< slidebreak >}}
 
 {{< include _subfiles/graphs/_bipartite_def.qmd >}}
+
+{{< slidebreak >}}
+
+{{< include _subfiles/graphs/_bipartite_videos.qmd >}}
 
 {{< slidebreak >}}
 
@@ -76,6 +84,10 @@ The examples and the exercises are new.
 {{< slidebreak >}}
 
 {{< include _subfiles/graphs/_isomorphism_def.qmd >}}
+
+{{< slidebreak >}}
+
+{{< include _subfiles/graphs/_isomorphism_videos.qmd >}}
 
 {{< slidebreak >}}
 

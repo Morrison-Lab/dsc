@@ -1,0 +1,4 @@
+::: {.videos}
+Luvreet Sangha defines graph isomorphisms
+in [7.1.9 Graph Isomorphisms](https://www.youtube.com/watch?v=IHKElSRkuc0) (15 min) [-@sangha2024discrete].
+:::
