@@ -86,6 +86,7 @@ jobs:
       # - OCR tools (tesseract-ocr) for optical character recognition tasks
       # - A computer algebra system (maxima) for symbolic math computations
       # - Racket, which the racket chunks run under (tools/racket-engine.R)
+      # - rsvg-convert (librsvg2-bin), which converts SVG figures for the PDF render
       # - Python pip for additional tooling
       - name: Install system dependencies
         if: steps.check_label.outputs.skip != 'true'
@@ -108,7 +109,8 @@ jobs:
             tesseract-ocr-eng \
             maxima \
             python3-pip \
-            racket
+            racket \
+            librsvg2-bin
 
 
       # Set up pandoc for documentation

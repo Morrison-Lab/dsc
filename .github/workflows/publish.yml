@@ -34,7 +34,8 @@ jobs:
         any::xml2
       tinytex: true
       # Racket runs the pages' racket chunks (tools/racket-engine.R, mcs#131).
-      apt-packages: racket
+      # rsvg-convert (librsvg2-bin) converts SVG figures for the PDF render.
+      apt-packages: racket librsvg2-bin
       # One bare `quarto render` of every declared format, as before.
       formats: ''
       timezone: America/Los_Angeles

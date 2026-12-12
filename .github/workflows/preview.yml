@@ -50,7 +50,8 @@ jobs:
       # call its functions, and the old workflow never installed it.
       install-package: false
       # Racket runs the pages' racket chunks (tools/racket-engine.R, mcs#131).
-      apt-packages: racket
+      # rsvg-convert (librsvg2-bin) converts SVG figures for the PDF render.
+      apt-packages: racket librsvg2-bin
       setup-chrome: false
       # PDF handouts are part of the default render below, so TinyTeX is always needed.
       tinytex: true
