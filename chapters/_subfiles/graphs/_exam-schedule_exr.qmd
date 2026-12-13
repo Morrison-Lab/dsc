@@ -1,0 +1,10 @@
+::: {#exr-exam-schedule}
+#### Scheduling five exams
+
+Five courses, A, B, C, D and E, each give a final exam.
+Two exams can share a time slot only if no student takes both courses.
+These pairs of courses share a student:
+A and B, A and C, B and C, C and D, D and E, and E and A.
+What is the smallest number of time slots that fits all five exams?
+
+:::

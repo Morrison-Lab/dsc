@@ -76,6 +76,7 @@ website:
           - chapters/walks.qmd
           - chapters/euler-hamiltonian.qmd
           - chapters/graph-search.qmd
+          - chapters/coloring-matchings.qmd
       - text: "State Machines and Finite Automata"
         menu:
           - chapters/automata.qmd
@@ -125,6 +126,7 @@ website:
           - chapters/walks.qmd
           - chapters/euler-hamiltonian.qmd
           - chapters/graph-search.qmd
+          - chapters/coloring-matchings.qmd
       - section: "State Machines and Finite Automata"
         contents:
           - chapters/automata.qmd

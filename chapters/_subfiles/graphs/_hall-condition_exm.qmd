@@ -1,0 +1,17 @@
+::: {#exm-hall-condition}
+#### Checking Hall's condition for the project assignment
+
+Take the [bipartite graph](#def-bipartite) of @exm-matching,
+with the students as $X$ and the projects as $Y$.
+Ana lists projects 1 and 2,
+and Ben lists only project 1.
+For the set $S$ of Ana and Ben,
+the [neighbors](#def-hall-condition) are $N(S) = \set{1, 2}$,
+so $\card{N(S)} = 2 = \card{S}$.
+Cal lists projects 2 and 3.
+Adding Cal to $S$ gives $N(S) = \set{1, 2, 3}$,
+so $\card{N(S)} = 3 = \card{S}$.
+Checking the other subsets of $X$ the same way gives no set $S$ with $\card{N(S)} < \card{S}$,
+so the [graph](#def-graph-vertices-edges) meets [Hall's condition](#def-hall-condition).
+
+:::

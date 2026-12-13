@@ -1,0 +1,8 @@
+::: {#def-matching-cover}
+#### Vertices a matching covers
+
+Let $M$ be a [matching](#def-matching) in a [graph](#def-graph-vertices-edges) $G$.
+$M$ **[covers](https://en.wiktionary.org/wiki/covers)** a vertex $v$ of $G$
+if $v$ is an endpoint of an edge of $M$.
+
+:::

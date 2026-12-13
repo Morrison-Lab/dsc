@@ -1,0 +1,8 @@
+::: {#def-perfect-matching}
+#### Perfect matching
+
+A [matching](#def-matching) $M$ in a [graph](#def-graph-vertices-edges) $G$
+is a **[perfect matching](https://en.wikipedia.org/wiki/Perfect_matching)** [@koltun2008cs103x, Section 15.3]
+if it [covers](#def-matching-cover) every vertex of $G$.
+
+:::

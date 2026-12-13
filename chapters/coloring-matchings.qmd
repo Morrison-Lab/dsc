@@ -1,0 +1,105 @@
+---
+title: "Coloring and Matchings"
+subtitle: "Graph coloring, the chromatic number, and Hall's theorem"
+format:
+  html: default
+  revealjs:
+    output-file: coloring-matchings-slides.html
+  pdf:
+    output-file: coloring-matchings-handout.pdf
+  docx:
+    output-file: coloring-matchings.docx
+---
+
+{{< include ../latex-macros/macros.qmd >}}
+
+::: {.callout-note appearance='simple' collapse=true}
+## Source
+
+The definitions of a [coloring](#def-coloring), the [chromatic number](#def-chromatic-number) and a [matching](#def-matching),
+the bound on the chromatic number by the largest [degree](#def-degree),
+and the statement and the structure of the proof of Hall's theorem
+follow Sections 15.2 and 15.3 of @koltun2008cs103x.
+The examples and the exercises are new.
+:::
+
+# Coloring {#sec-coloring}
+
+{{< include _subfiles/graphs/_exam-schedule_exr.qmd >}}
+
+{{< slidebreak >}}
+
+{{< include _subfiles/graphs/_exam-schedule_sol.qmd >}}
+
+{{< slidebreak >}}
+
+{{< include _subfiles/graphs/_coloring_def.qmd >}}
+
+{{< slidebreak >}}
+
+{{< include _subfiles/graphs/_chromatic-number_def.qmd >}}
+
+{{< slidebreak >}}
+
+{{< include _subfiles/graphs/_no-loop-coloring_rem.qmd >}}
+
+{{< slidebreak >}}
+
+{{< include _subfiles/graphs/_chromatic-number_exm.qmd >}}
+
+{{< slidebreak >}}
+
+{{< include _subfiles/graphs/_degree-coloring_thm.qmd >}}
+
+{{< slidebreak >}}
+
+{{< include _subfiles/graphs/_bipartite-coloring_thm.qmd >}}
+
+# Matchings {#sec-matchings}
+
+{{< include _subfiles/graphs/_project-assignment_exr.qmd >}}
+
+{{< slidebreak >}}
+
+{{< include _subfiles/graphs/_project-assignment_sol.qmd >}}
+
+{{< slidebreak >}}
+
+{{< include _subfiles/graphs/_matching_def.qmd >}}
+
+{{< slidebreak >}}
+
+{{< include _subfiles/graphs/_matching-cover_def.qmd >}}
+
+{{< slidebreak >}}
+
+{{< include _subfiles/graphs/_perfect-matching_def.qmd >}}
+
+{{< slidebreak >}}
+
+{{< include _subfiles/graphs/_matching_exm.qmd >}}
+
+{{< slidebreak >}}
+
+{{< include _subfiles/graphs/_hall-condition_def.qmd >}}
+
+{{< slidebreak >}}
+
+{{< include _subfiles/graphs/_hall-condition_exm.qmd >}}
+
+{{< slidebreak >}}
+
+{{< include _subfiles/graphs/_hall_thm.qmd >}}
+
+{{< slidebreak >}}
+
+{{< include _subfiles/graphs/_perfect-matching_cor.qmd >}}
+
+{{< slidebreak >}}
+
+{{< include _subfiles/graphs/_hall-fails_exm.qmd >}}
+
+# References {.unnumbered}
+
+::: {#refs}
+:::

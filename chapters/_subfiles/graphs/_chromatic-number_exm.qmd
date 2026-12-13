@@ -1,0 +1,12 @@
+::: {#exm-chromatic-number}
+#### Chromatic numbers of $K_4$ and $C_5$
+
+- In the [complete graph](#def-complete-graph) $K_4$, every two vertices are joined by an [edge](#def-graph-vertices-edges),
+  so all four vertices need different colors, and $\chi(K_4) = 4$.
+- In the [cycle graph](#def-cycle-graph) $C_5$, with vertices $v_1, v_2, \ldots, v_5$ in order around the [cycle](#def-graph-cycle),
+  a [2-coloring](#def-coloring) would have to alternate colors around the cycle,
+  giving $v_1$ and $v_5$ the same color,
+  but they are joined by an edge.
+  The colors 1, 2, 1, 2, 3 work, so $\chi(C_5) = 3$.
+
+:::
