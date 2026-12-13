@@ -16,7 +16,7 @@ exactly when $G$ meets [Hall's condition](#def-hall-condition).
 ::: proof
 
 Every [edge](#def-graph-vertices-edges) of a [bipartite graph](#def-bipartite) has one endpoint in $X$ and one in $Y$,
-so a [matching](#def-matching) with $j$ edges [covers](#def-matching)
+so a [matching](#def-matching) with $j$ edges [covers](#def-matching-cover)
 exactly $j$ vertices of $X$ and $j$ of $Y$.
 A matching that covers $X$ therefore has $\card{X} = \card{Y}$ edges,
 and it covers $Y$ too,

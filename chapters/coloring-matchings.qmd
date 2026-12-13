@@ -69,6 +69,10 @@ The examples and the exercises are new.
 
 {{< slidebreak >}}
 
+{{< include _subfiles/graphs/_matching-cover_def.qmd >}}
+
+{{< slidebreak >}}
+
 {{< include _subfiles/graphs/_perfect-matching_def.qmd >}}
 
 {{< slidebreak >}}

@@ -6,6 +6,5 @@ A **[matching](https://en.wiktionary.org/wiki/matching)** in $G$ [@koltun2008cs1
 is a [set](@mcs:def-set) $M \subseteq E$ of [edges](#def-graph-vertices-edges),
 none of them a [loop](#def-graph-loop),
 such that no two edges of $M$ share an endpoint.
-$M$ **covers** a vertex $v$ if $v$ is an endpoint of an edge of $M$.
 
 :::
