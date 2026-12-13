@@ -1,0 +1,155 @@
+# Inverses and Composition of Relations
+
+Code
+
+The inverse of a relation, composing relations, and the powers of a relation
+
+Published
+
+Last modified: 2026-12-12 03:01:00 (PST)
+
+> **NOTE:**
+>
+> These come from Kameron Decker Harris’s Fall 2026 lecture notes on relations:
+>
+> - the inverse of a relation, and the powers of a relation;
+> - the powers of a relation whose arrows go around a cycle, adapted here from a cycle of four elements to rock, paper, scissors.
+>
+> The definition of the composition of relations follows the standard one cited with it. The exercises, the other examples and the proofs are new.
+
+# 1 Inverses and composition
+
+> **NOTE:**
+>
+> **Exercise 1 (Grandparents)** In the family of [Example: Parents in a family](../chapters/relations.llms.md#exm-parent), a person $a$ is a grandparent of a person $c$ when $a$ is a parent of some person $b$ who is a parent of $c$. List the pairs $(a, c)$ of people in $F$ for which $a$ is a grandparent of $c$.
+
+> **NOTE:**
+>
+> *Solution 1*. Follow two pairs of $P$ in a row, where the second entry of the first pair is the first entry of the second:
+>
+> - $(\text{Ada}, \text{Ben})$ and then $(\text{Ben}, \text{Dev})$ give $(\text{Ada}, \text{Dev})$;
+> - $(\text{Ada}, \text{Cora})$ and then $(\text{Cora}, \text{Eva})$ give $(\text{Ada}, \text{Eva})$.
+>
+> No other two pairs chain together, since Dev and Eva are nobody’s parent in $F$. So the pairs are $(\text{Ada}, \text{Dev})$ and $(\text{Ada}, \text{Eva})$.
+
+> **NOTE:**
+>
+> **Definition 1 (Inverse relation (converse relation))** Let $R$ be a relation from a set $A$ to a set $B$ ([Definition: Relation from one set to another](../chapters/relations.llms.md#def-binary-relation)). The **inverse** of $R$ ([Wikipedia contributors 2026b](#ref-wikipedia_converse_relation)) (also called the **converse** of $R$) is the relation from $B$ to $A$ that reverses each pair of $R$:
+>
+> $$R^{-1} \stackrel{\text{def}}{=}{\mathopen{}\left\{(b, a) : (a, b) \in R\right\}\mathclose{}}.$$
+
+Trefor Bazett defines the inverse of a relation in [Relations and their Inverses](https://www.youtube.com/watch?v=cQiyDUiIcOQ) (3 min) ([n.d.](#ref-bazettdiscrete)).
+
+> **NOTE:**
+>
+> **Example 1 (Reversing pairs)**  
+>
+> - The inverse ([Definition 1](#def-inverse-relation)) of the relation $P$ of [Example: Parents in a family](../chapters/relations.llms.md#exm-parent) is the relation “is a child of”,
+>
+>   $$P^{-1} = {\mathopen{}\left\{(\text{Ben}, \text{Ada}), (\text{Cora}, \text{Ada}), (\text{Dev}, \text{Ben}), (\text{Eva}, \text{Cora})\right\}\mathclose{}}.$$
+>
+> - The inverse of the relation $H$ of [Example: Words and their letters](../chapters/relations.llms.md#exm-word-letters) is the relation from $L$ to $W$ in which $x \mathrel{H^{-1}} w$ when the letter $x$ appears in the word $w$; for example, $\text{o} \mathrel{H^{-1}} \text{dog}$ and $\text{o} \mathrel{H^{-1}} \text{owl}$.
+>
+> - The inverse of the relation $B$ of [Example: The relation “beats”](../chapters/relations.llms.md#exm-beats) is “is beaten by”. Its directed graph ([Definition: Directed graph of a relation](../chapters/relations.llms.md#def-relation-digraph)) is [Figure](../chapters/relations.llms.md#fig-beats) with every arrow reversed, and its matrix ([Definition: Matrix of a relation](../chapters/relations.llms.md#def-relation-matrix)) is the transpose ([Definition: Transpose](https://morrison-lab.github.io/mds/linear-algebra-vectors.html#def-transpose)) of $M_B$ from [Example: Matrices of two relations](../chapters/relations.llms.md#exm-relation-matrix):
+>
+>   $$M_{B^{-1}} =
+>   \begin{bmatrix}
+>   0 & 1 & 0
+>   \\
+>   0 & 0 & 1
+>   \\
+>   1 & 0 & 0
+>   \end{bmatrix}.$$
+
+> **NOTE:**
+>
+> **Theorem 1 (Symmetric relations are their own inverses)** Let $R$ be a relation on a set $S$ ([Remark: A relation on a set is a set of pairs](../chapters/relations.llms.md#rem-relation-on-set)). Then $R$ is symmetric ([Definition: Symmetric relation](../chapters/relation-properties.llms.md#def-symmetric-relation)) if and only if $R^{-1} = R$ ([Definition 1](#def-inverse-relation)).
+
+> **NOTE:**
+>
+> *Proof*. ($\Rightarrow$) Suppose $R$ is symmetric. We show $R^{-1} = R$ by double inclusion ([Theorem 2 in Proofs with Sets (Math for Computer Science)](https://morrison-lab.github.io/mcs/chapters/set-proofs.html#thm-double-inclusion)).
+>
+> - Let $(a, b) \in R^{-1}$. Then $(b, a) \in R$, by the definition of $R^{-1}$. Since $R$ is symmetric, $(a, b) \in R$. So $R^{-1} \subseteq R$.
+> - Let $(a, b) \in R$. Since $R$ is symmetric, $(b, a) \in R$, so $(a, b) \in R^{-1}$, by the definition of $R^{-1}$. So $R \subseteq R^{-1}$.
+>
+> ($\Leftarrow$) Suppose $R^{-1} = R$, and let $a \mathrel{R} b$. Then $(b, a) \in R^{-1}$, by the definition of $R^{-1}$, and $R^{-1} = R$, so $b \mathrel{R} a$. So $R$ is symmetric.
+
+> **NOTE:**
+>
+> **Definition 2 (Composition of relations)** Let $R$ be a relation from a set $A$ to a set $B$, and $Q$ a relation from $B$ to a set $E$ ([Definition: Relation from one set to another](../chapters/relations.llms.md#def-binary-relation)). The **composition** of $R$ and $Q$ ([Wikipedia contributors 2026a](#ref-wikipedia_composition_of_relations)) is the relation from $A$ to $E$
+>
+> $$Q \circ R \stackrel{\text{def}}{=}{\mathopen{}\left\{(a, e) \in A \times E : a \mathrel{R} b \text{ and } b \mathrel{Q} e \text{ for some } b \in B\right\}\mathclose{}}.$$
+>
+> The relation used first, $R$, is written on the right.
+
+> **NOTE:**
+>
+> **Example 2 (Grandparents and siblings)**  
+>
+> - The grandparent relation of [Exercise 1](#exr-grandparent) is the composition ([Definition 2](#def-relation-composition)) of the relation $P$ of [Example: Parents in a family](../chapters/relations.llms.md#exm-parent) with itself:
+>
+>   $$P \circ P = {\mathopen{}\left\{(\text{Ada}, \text{Dev}), (\text{Ada}, \text{Eva})\right\}\mathclose{}}.$$
+>
+> - In $P \circ P^{-1}$, a person $a$ is related to $c$ when some $b$ has $a \mathrel{P^{-1}} b$ and $b \mathrel{P} c$, that is, when $b$ is a parent of $a$ and of $c$ ([Example 1](#exm-inverse-relation)). So $P \circ P^{-1}$ is the relation “has a parent in common with”:
+>
+>   $$\begin{aligned}
+>   P \circ P^{-1}
+>   = \{&(\text{Ben}, \text{Ben}), (\text{Ben}, \text{Cora}), (\text{Cora}, \text{Ben}), (\text{Cora}, \text{Cora}), \\
+>   &(\text{Dev}, \text{Dev}), (\text{Eva}, \text{Eva})\}.
+>   \end{aligned}$$
+>
+>   Ada is in no pair, since her parents are not in $F$.
+
+> **NOTE:**
+>
+> **Definition 3 (Power of a relation)** Let $R$ be a relation on a set $S$ ([Remark: A relation on a set is a set of pairs](../chapters/relations.llms.md#rem-relation-on-set)). The **powers** of $R$ are the relations $R^n$ on $S$, for integers $n \ge 1$, given by the recursive definition ([Definition 1 in Recursion (Math for Computer Science)](https://morrison-lab.github.io/mcs/chapters/recursion.html#def-recursive-definition))
+>
+> - base case: $R^1 = R$;
+> - recursive rule: $R^{n + 1} = R^n \circ R$ for $n \ge 1$ ([Definition 2](#def-relation-composition)).
+
+> **NOTE:**
+>
+> **Example 3 (Powers of “beats”)** For the relation $B$ of [Example: The relation “beats”](../chapters/relations.llms.md#exm-beats), $B^2 = B \circ B$ ([Definition 3](#def-relation-power)) relates $a$ to $c$ when $a$ beats something that beats $c$:
+>
+> $$B^2 = {\mathopen{}\left\{(\text{rock}, \text{paper}), (\text{scissors}, \text{rock}), (\text{paper}, \text{scissors})\right\}\mathclose{}},$$
+>
+> which is the inverse $B^{-1}$ of [Example 1](#exm-inverse-relation). Then $B^3 = B^2 \circ B$ relates each element to itself:
+>
+> $$B^3 = {\mathopen{}\left\{(\text{rock}, \text{rock}), (\text{paper}, \text{paper}), (\text{scissors}, \text{scissors})\right\}\mathclose{}},$$
+>
+> as following three arrows of [Figure](../chapters/relations.llms.md#fig-beats) leads back to the start. So $B^4 = B^3 \circ B = B$, and the powers of $B$ repeat after every three steps.
+>
+> For the relation $P$ of [Example: Parents in a family](../chapters/relations.llms.md#exm-parent), $P^2$ is the grandparent relation of [Example 2](#exm-relation-composition), and $P^3 = \emptyset$, since no one in $F$ has a great-grandchild in $F$.
+
+> **NOTE:**
+>
+> **Theorem 2 (Transitive relations contain their squares)** Let $R$ be a relation on a set $S$ ([Remark: A relation on a set is a set of pairs](../chapters/relations.llms.md#rem-relation-on-set)). Then $R$ is transitive ([Definition: Transitive relation](../chapters/relation-properties.llms.md#def-transitive)) if and only if $R^2 \subseteq R$ ([Definition 3](#def-relation-power)).
+
+> **NOTE:**
+>
+> *Proof*. ($\Rightarrow$) Suppose $R$ is transitive, and let $(a, c) \in R^2 = R \circ R$. By the definition of composition ([Definition 2](#def-relation-composition)), $a \mathrel{R} b$ and $b \mathrel{R} c$ for some $b \in S$. Since $R$ is transitive, $a \mathrel{R} c$. So $R^2 \subseteq R$ ([Definition 15 in Sets (Math for Computer Science)](https://morrison-lab.github.io/mcs/chapters/sets.html#def-subset)).
+>
+> ($\Leftarrow$) Suppose $R^2 \subseteq R$, and let $a \mathrel{R} b$ and $b \mathrel{R} c$. Then $(a, c) \in R \circ R = R^2$, by the definition of composition, so $(a, c) \in R$. So $R$ is transitive.
+
+> **NOTE:**
+>
+> **Example 4 (Checking transitivity with a square)**  
+>
+> - For the relation $B$ of [Example: The relation “beats”](../chapters/relations.llms.md#exm-beats), $B^2 = B^{-1}$ by [Example 3](#exm-relation-power), and $B^2$ has no pair in common with $B$. So $B^2 \not\subseteq B$, and $B$ is not transitive, by [Theorem 2](#thm-transitive-composition), as [Solution](../chapters/relation-properties.llms.md#sol-beats-transitive) found.
+> - For the relation $T$ of [Example: Words that share a letter](../chapters/relation-properties.llms.md#exm-shares-letter), $T^2$ holds $(\text{cat}, \text{dog})$, since $\text{cat} \mathrel{T} \text{cow}$ and $\text{cow} \mathrel{T} \text{dog}$. That pair is not in $T$, so $T$ is not transitive.
+
+# Definitions on this page
+
+- [Definition 1 (Inverse relation (converse relation))](#def-inverse-relation)
+- [Definition 2 (Composition of relations)](#def-relation-composition)
+- [Definition 3 (Power of a relation)](#def-relation-power)
+
+# References
+
+Bazett, Trefor. n.d. *Discrete Math (Full Course: Sets, Logic, Proofs, Probability, Graph Theory, Etc)*. YouTube playlist. <https://www.youtube.com/playlist?list=PLHXZ9OQGMqxersk8fUxiUMSIx0DBqsKZS>.
+
+Wikipedia contributors. 2026a. *Composition of Relations — Wikipedia, the Free Encyclopedia*. <https://en.wikipedia.org/wiki/Composition_of_relations>.
+
+Wikipedia contributors. 2026b. *Converse Relation — Wikipedia, the Free Encyclopedia*. <https://en.wikipedia.org/wiki/Converse_relation>.
+
+Back to top
