@@ -33,14 +33,17 @@ Otherwise, take a [plane drawing](#def-planar-graph) of $G$ with $f$ [faces](#de
 and let $\alpha(t)$ be the number of edges on the boundary of face $t$.
 The boundary of each face contains a cycle of $G$.
 $G$ is simple and has no cycle of three edges,
-so each of its cycles has at least four edges, and $\alpha(t) \ge 4$.
-Each edge is on the boundary of at most two faces, so
+so each of its cycles has at least four edges,
+and $\alpha(t) \ge 4$.
+Each edge is on the boundary of at most two faces,
+so
 
 $$
 4f \le \sum_t \alpha(t) \le 2m.
 $$ {#eq-triangle-free-face-count}
 
-By [Euler's formula](#thm-euler-formula), $f = 2 - n + m$, so
+By [Euler's formula](#thm-euler-formula), $f = 2 - n + m$,
+so
 
 $$
 \ba

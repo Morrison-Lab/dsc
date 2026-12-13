@@ -30,6 +30,7 @@ Authoritative style guides:
   excluded from the render (`!mds/`)
 - `chapters/<page>.qmd` --- one page per topic, a spine of headings, slide breaks and includes.
   The pages form four modules (Relations, Graphs, State Machines and Finite Automata, Trees), one sidebar section and navbar menu each;
+  the Planar Graphs page comes after them as a page of its own, because its proofs use the edge count of a tree from the Trees module;
   each module's first page keeps the address of the chapter it was split from (`relations`, `graphs`, `automata`, `trees`),
   and `anchor-landing.html` sends an old link to an id that moved to a later page on to that page.
   A module's units live in `chapters/_subfiles/<module>/`, one div per file named `_<stem>_<type>.qmd`.

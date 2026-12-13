@@ -28,7 +28,8 @@ $$
 $$ {#eq-planar-degree-sum}
 
 If every vertex had degree at least 6,
-the sum would be at least $6n$, and $6n \le 6n - 12$ is false.
+the sum would be at least $6n$,
+and $6n \le 6n - 12$ is false.
 So some vertex has degree at most 5.
 
 :::

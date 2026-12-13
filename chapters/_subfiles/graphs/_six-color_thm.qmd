@@ -18,14 +18,17 @@ $$ {#eq-six-color}
 
 The proof is by [induction](@mcs:def-proof-by-induction) on the number $n$ of vertices of $G$.
 
-If $n = 1$, $G$ has no edges, since it has no loops,
+If $n = 1$, $G$ has no edges,
+since it has no loops,
 and giving its vertex color 1 is a 6-coloring.
 
-Suppose $n \ge 1$, and that every simple planar graph with $n$ vertices is 6-colorable.
+Suppose $n \ge 1$,
+and that every simple planar graph with $n$ vertices is 6-colorable.
 Let $G$ be a simple planar graph with $n + 1$ vertices.
 By @cor-planar-degree-five, $G$ has a vertex $v$ with $\deg(v) \le 5$.
 Let $G'$ be the [subgraph](#def-subgraph) left after removing $v$ and the edges that have $v$ as an endpoint.
-$G'$ is simple, and it is planar,
+$G'$ is simple,
+and it is planar,
 since erasing $v$ and its edges from a plane drawing of $G$ leaves a plane drawing of $G'$.
 So the induction hypothesis gives a 6-coloring $c'$ of $G'$.
 

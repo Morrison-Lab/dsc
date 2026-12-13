@@ -21,16 +21,20 @@ The proof is by [induction](@mcs:def-proof-by-induction) on the number $m$ of ed
 
 If $m = 0$, then $G$ has one vertex,
 since a walk between two different vertices would need an edge.
-The drawing is one point, which leaves the whole rest of the plane as one face.
+The drawing is one point,
+which leaves the whole rest of the plane as one face.
 So $n - m + f = 1 - 0 + 1 = 2$.
 
-Suppose $k \ge 0$, and that @eq-euler-formula holds for every connected graph with $k$ edges and every plane drawing of it.
+Suppose $k \ge 0$,
+and that @eq-euler-formula holds for every connected graph with $k$ edges
+and every plane drawing of it.
 Let $G$ be a connected graph with $n$ vertices and $k + 1$ edges,
 drawn in the plane with $f$ faces.
 There are two cases.
 
 *Case 1: $G$ is a [tree](#def-tree).*
-By @thm-tree-edges, $G$ has $n - 1$ edges, so $n = k + 2$.
+By @thm-tree-edges, $G$ has $n - 1$ edges,
+so $n = k + 2$.
 A tree has no cycle to enclose a region,
 so its drawing has one face [@koltun2008cs103x, proof of Theorem 17.2.1].
 Then
@@ -40,12 +44,15 @@ n - \paren{k + 1} + f = \paren{k + 2} - \paren{k + 1} + 1 = 2.
 $$ {#eq-euler-formula-tree}
 
 *Case 2: $G$ is not a tree.*
-$G$ is connected, so by the definition of a [tree](#def-tree) it has a [cycle](#def-graph-cycle) $C$.
+$G$ is connected,
+so by the definition of a [tree](#def-tree) it has a [cycle](#def-graph-cycle) $C$.
 Let $e$ be an edge of $C$, with endpoints $u$ and $v$,
-and let $G'$ be $G$ with $e$ removed, drawn as in $G$ without the curve of $e$.
+and let $G'$ be $G$ with $e$ removed,
+drawn as in $G$ without the curve of $e$.
 
 $G'$ is connected.
-A walk in $G$ that uses $e$ can go around the rest of $C$ from $u$ to $v$ instead,
+A walk in $G$ that uses $e$
+can go around the rest of $C$ from $u$ to $v$ instead,
 so every two vertices of $G'$ are still joined by a walk.
 
 By @cor-cycle-edge-faces, $e$ is on the boundary of two different faces of $G$.

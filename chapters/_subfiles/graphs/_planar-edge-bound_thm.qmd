@@ -26,16 +26,19 @@ so $m \le 3n - 6$.
 Otherwise $G$ has a [cycle](#def-graph-cycle).
 Take a [plane drawing](#def-planar-graph) of $G$ with $f$ [faces](#def-face),
 and for each face $t$ let $\alpha(t)$ be the number of edges on its boundary.
-Each edge is on the boundary of at most two faces, so
+Each edge is on the boundary of at most two faces,
+so
 
 $$
 \sum_t \alpha(t) \le 2m.
 $$ {#eq-face-edge-count-upper}
 
 The boundary of each face contains a cycle of $G$ [@koltun2008cs103x, proof of Proposition 17.2.3].
-$G$ is simple, so it has no [loops](#def-graph-loop) and no [parallel edges](#def-parallel-edges),
+$G$ is simple,
+so it has no [loops](#def-graph-loop) and no [parallel edges](#def-parallel-edges),
 and each of its cycles has at least three edges.
-So $\alpha(t) \ge 3$ for every face $t$, and
+So $\alpha(t) \ge 3$ for every face $t$,
+and
 
 $$
 3f \le \sum_t \alpha(t) \le 2m.
@@ -57,7 +60,8 @@ adding an edge between two of its [connected components](#def-connected-componen
 keeps it simple and can be drawn without crossings [@koltun2008cs103x, proof of Theorem 17.2.2].
 Adding such edges until the graph is connected gives a connected simple planar graph
 with the same $n$ vertices and at least $m$ edges.
-That graph has at most $3n - 6$ edges, by the connected case,
+That graph has at most $3n - 6$ edges,
+by the connected case,
 so $m \le 3n - 6$.
 
 :::
