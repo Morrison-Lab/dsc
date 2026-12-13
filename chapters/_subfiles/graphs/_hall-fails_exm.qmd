@@ -1,7 +1,8 @@
 ::: {#exm-hall-fails}
 #### When no assignment exists
 
-In @exr-project-assignment, Ben lists only project 1 and Ana lists projects 1 and 2.
+In @exr-project-assignment, Ben lists only project 1,
+and Ana lists projects 1 and 2.
 Change it so that Ana,
 like Ben,
 lists only project 1.

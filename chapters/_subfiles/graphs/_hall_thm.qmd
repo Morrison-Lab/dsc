@@ -3,7 +3,7 @@
 
 Let $G$ be a [bipartite graph](#def-bipartite) with sides $X$ and $Y$ and neighbor sets $N(S)$,
 as in @def-hall-condition.
-Then $G$ has a [matching](#def-matching) that covers every vertex of $X$
+Then $G$ has a [matching](#def-matching) that [covers](#def-matching) every vertex of $X$
 exactly when $G$ meets [Hall's condition](#def-hall-condition) [@koltun2008cs103x, Theorem 15.3.4]:
 
 $$
@@ -32,7 +32,7 @@ For the other direction,
 the proof is by [strong induction](@mcs:def-strong-induction) on $m = \card{X}$:
 every [bipartite graph](#def-bipartite) whose side $X$ has $m$ vertices
 and that meets [Hall's condition](#def-hall-condition)
-has a matching that covers $X$.
+has a [matching](#def-matching) that [covers](#def-matching) $X$.
 If $m = 0$, the empty matching covers $X$.
 Suppose $m \ge 1$,
 that the claim holds for every smaller $\card{X}$,

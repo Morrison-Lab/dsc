@@ -81,6 +81,10 @@ The examples and the exercises are new.
 
 {{< slidebreak >}}
 
+{{< include _subfiles/graphs/_hall-condition_exm.qmd >}}
+
+{{< slidebreak >}}
+
 {{< include _subfiles/graphs/_hall_thm.qmd >}}
 
 {{< slidebreak >}}
