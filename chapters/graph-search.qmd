@@ -105,7 +105,7 @@ The examples, the exercises, the Racket functions and the proofs are new.
 
 {{< slidebreak >}}
 
-{{< include _subfiles/graphs/_further-reading_rem.qmd >}}
+{{< include _subfiles/graphs/_graphs_reading.qmd >}}
 
 # References {.unnumbered}
 

@@ -233,6 +233,14 @@ custom-callout:
     color: "#4E342E"  # dark cocoa
   remark:
     color: "#AD1457"  # dark magenta
+  videos:
+    title: "Watch"
+    icon-symbol: "fa-circle-play"
+    color: "#283593"  # indigo
+  reading:
+    title: "Read"
+    icon-symbol: "fa-book-open"
+    color: "#00695C"  # dark teal
 
 format:
   html:

@@ -68,7 +68,11 @@ The examples, the exercises and the Racket functions are new.
 
 {{< slidebreak >}}
 
-{{< include _subfiles/automata/_further-reading_rem.qmd >}}
+{{< include _subfiles/automata/_automata_reading.qmd >}}
+
+{{< slidebreak >}}
+
+{{< include _subfiles/automata/_automata-further_reading.qmd >}}
 
 # References {.unnumbered}
 
