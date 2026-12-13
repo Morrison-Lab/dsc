@@ -19,7 +19,8 @@ $$ {#eq-euler-formula}
 
 The proof is by [induction](@mcs:def-proof-by-induction) on the number $m$ of edges.
 
-If $m = 0$, then $G$ has one vertex,
+If $m = 0$,
+then $G$ has one vertex,
 since a walk between two different vertices would need an edge.
 The drawing is one point,
 which leaves the whole rest of the plane as one face.

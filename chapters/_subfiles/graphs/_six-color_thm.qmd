@@ -18,7 +18,8 @@ $$ {#eq-six-color}
 
 The proof is by [induction](@mcs:def-proof-by-induction) on the number $n$ of vertices of $G$.
 
-If $n = 1$, $G$ has no edges,
+If $n = 1$,
+then $G$ has no edges,
 since it has no loops,
 and giving its vertex color 1 is a 6-coloring.
 

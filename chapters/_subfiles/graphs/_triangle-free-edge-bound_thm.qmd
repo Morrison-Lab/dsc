@@ -25,7 +25,8 @@ reduces the claim to a [connected](#def-connected) $G$.
 Such an edge joins two vertices with no walk between them,
 so it lies on no cycle and makes no 3-cycle.
 
-If $G$ is a [tree](#def-tree), then $m = n - 1$ by @thm-tree-edges,
+If $G$ is a [tree](#def-tree),
+then $m = n - 1$ by @thm-tree-edges,
 and $2n - 4 - \paren{n - 1} = n - 3 \ge 0$,
 so $m \le 2n - 4$.
 

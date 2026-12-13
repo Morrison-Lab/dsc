@@ -5,6 +5,7 @@ In a [plane drawing](#def-planar-graph) of a [graph](#def-graph-vertices-edges),
 an [edge](#def-graph-vertices-edges) that lies on a [cycle](#def-graph-cycle)
 is on the boundary of exactly two different [faces](#def-face) [@koltun2008cs103x, Corollary 17.1.2].
 These notes use it without proof,
-as they do @thm-jordan-curve, which it follows from.
+as they do @thm-jordan-curve,
+which it follows from.
 
 :::

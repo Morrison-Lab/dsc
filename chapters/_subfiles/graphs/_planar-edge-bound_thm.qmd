@@ -19,8 +19,10 @@ $$ {#eq-planar-edge-bound}
 
 Suppose first that $G$ is [connected](#def-connected).
 
-If $G$ is a [tree](#def-tree), then $m = n - 1$ by @thm-tree-edges,
-and $3n - 6 - \paren{n - 1} = 2n - 5 \ge 1$ since $n \ge 3$,
+If $G$ is a [tree](#def-tree),
+then $m = n - 1$ by @thm-tree-edges,
+and $3n - 6 - \paren{n - 1} = 2n - 5 \ge 1$
+since $n \ge 3$,
 so $m \le 3n - 6$.
 
 Otherwise $G$ has a [cycle](#def-graph-cycle).

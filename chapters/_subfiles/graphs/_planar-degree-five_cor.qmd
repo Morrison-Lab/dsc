@@ -13,7 +13,8 @@ whose [degree](#def-degree) is at most 5 [@koltun2008cs103x, Theorem 17.2.2(b)].
 ::: proof
 
 Let $G = (V, E)$ have $n$ vertices and $m$ edges.
-If $n \le 2$, every vertex has degree at most 1,
+If $n \le 2$,
+every vertex has degree at most 1,
 since $G$ has no loops and no parallel edges.
 
 Suppose $n \ge 3$.
