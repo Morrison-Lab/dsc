@@ -1,0 +1,18 @@
+::: {#def-hall-condition}
+#### Hall's condition
+
+<!-- wiktionary-link: allow: neither Wiktionary nor Wikipedia has an entry for this name; Wikipedia covers it under Hall's marriage theorem -->
+
+Let $G$ be a [bipartite graph](#def-bipartite),
+and denote its sides $V_1$ and $V_2$ by $X$ and $Y$.
+For a set $S \subseteq X$,
+let $N(S)$ be the set of vertices [adjacent](#def-adjacent) to at least one vertex of $S$,
+called the *neighbors* of $S$.
+$G$ meets **Hall's condition** [@koltun2008cs103x, Section 15.3]
+if every subset of $X$ has at least as many neighbors as members:
+
+$$
+\card{N(S)} \ge \card{S} \text{ for every } S \subseteq X.
+$$ {#eq-hall-condition}
+
+:::

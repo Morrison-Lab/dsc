@@ -19,23 +19,34 @@ $$ {#eq-degree-coloring}
 
 ::: proof
 
-The proof is by [induction](@mcs:def-proof-by-induction) on the number $n$ of vertices of $G$, with $k$ fixed.
+The proof is by [induction](@mcs:def-proof-by-induction) on the number $n$ of vertices of $G$,
+with $k$ fixed.
 
-If $n = 1$, $G$ has one vertex and, with no [loops](#def-graph-loop), no [edges](#def-graph-vertices-edges),
+If $n = 1$,
+$G$ has one vertex and,
+with no [loops](#def-graph-loop),
+no [edges](#def-graph-vertices-edges),
 so giving that vertex color 1 is a $(k + 1)$-coloring.
 
-Suppose $n \ge 1$ and that every [graph](#def-graph-vertices-edges) with $n$ vertices, no loops, and every [degree](#def-degree) at most $k$ is $(k + 1)$-colorable.
+Suppose $n \ge 1$,
+and that every [graph](#def-graph-vertices-edges) with $n$ vertices, no loops, and every [degree](#def-degree) at most $k$ is $(k + 1)$-colorable.
 Let $G$ have $n + 1$ vertices, no loops, and every degree at most $k$.
-Pick a vertex $v$, and let $G'$ be the [subgraph](#def-subgraph) left after removing $v$ and the edges that have $v$ as an endpoint.
-$G'$ has $n$ vertices and no loops, and removing edges does not raise any degree,
+Pick a vertex $v$,
+and let $G'$ be the [subgraph](#def-subgraph) left after removing $v$ and the edges that have $v$ as an endpoint.
+$G'$ has $n$ vertices and no loops,
+and removing edges does not raise any degree,
 so the induction hypothesis gives a $(k + 1)$-coloring $c'$ of $G'$.
 
 Give each vertex other than $v$ its color in $c'$.
-Since $\deg(v) \le k$, $v$ has at most $k$ [neighbors](#def-adjacent),
+Since $\deg(v) \le k$,
+$v$ has at most $k$ [neighbors](#def-adjacent),
 which use at most $k$ of the $k + 1$ colors,
-so some color is used by none of them, and $v$ gets that color.
-Every edge of $G$ either lies in $G'$, where $c'$ colors its ends differently,
-or joins $v$ to a neighbor, whose color differs from $v$'s.
+so some color is used by none of them,
+and $v$ gets that color.
+Every edge of $G$ either lies in $G'$,
+where $c'$ colors its ends differently,
+or joins $v$ to a neighbor,
+whose color differs from $v$'s.
 So this is a $(k + 1)$-coloring of $G$.
 
 :::

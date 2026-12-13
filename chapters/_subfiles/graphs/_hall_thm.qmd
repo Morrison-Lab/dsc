@@ -1,10 +1,10 @@
 ::: {#thm-hall}
 #### Hall's theorem: a matching covers one side exactly when every set of its vertices has enough neighbors
 
-Let $G$ be a [bipartite graph](#def-bipartite) whose vertices are split into sets $X$ and $Y$ as in @def-bipartite.
-For a set $S \subseteq X$, let $N(S)$ be the set of vertices [adjacent](#def-adjacent) to at least one vertex of $S$.
+Let $G$ be a [bipartite graph](#def-bipartite) with sides $X$ and $Y$ and neighbor sets $N(S)$,
+as in @def-hall-condition.
 Then $G$ has a [matching](#def-matching) that covers every vertex of $X$
-exactly when every subset of $X$ has at least as many [neighbors](#def-adjacent) as members [@koltun2008cs103x, Theorem 15.3.4]:
+exactly when $G$ meets [Hall's condition](#def-hall-condition) [@koltun2008cs103x, Theorem 15.3.4]:
 
 $$
 \paren{\text{some matching covers } X}
@@ -20,23 +20,31 @@ $$ {#eq-hall}
 
 ::: proof
 
-Suppose first that a [matching](#def-matching) $M$ [covers](#def-matching) $X$, and let $S \subseteq X$.
-Each vertex of $S$ is an endpoint of an [edge](#def-graph-vertices-edges) of $M$, whose other endpoint is a neighbor in $Y$.
-No two edges of $M$ share an endpoint, so these [neighbors](#def-adjacent) are all different,
+Suppose first that a [matching](#def-matching) $M$ [covers](#def-matching) $X$,
+and let $S \subseteq X$.
+Each vertex of $S$ is an endpoint of an [edge](#def-graph-vertices-edges) of $M$,
+whose other endpoint is a neighbor in $Y$.
+No two edges of $M$ share an endpoint,
+so these [neighbors](#def-adjacent) are all different,
 and $N(S)$ has at least $\card{S}$ members.
 
-For the other direction, call the condition $\card{N(S)} \ge \card{S}$ for every $S \subseteq X$ *Hall's condition*.
-The proof is by [strong induction](@mcs:def-strong-induction) on $m = \card{X}$:
-every [bipartite graph](#def-bipartite) whose side $X$ has $m$ vertices and that meets Hall's condition has a matching that covers $X$.
+For the other direction,
+the proof is by [strong induction](@mcs:def-strong-induction) on $m = \card{X}$:
+every [bipartite graph](#def-bipartite) whose side $X$ has $m$ vertices
+and that meets [Hall's condition](#def-hall-condition)
+has a matching that covers $X$.
 If $m = 0$, the empty matching covers $X$.
-Suppose $m \ge 1$, that the claim holds for every smaller $\card{X}$, and that $G$ meets Hall's condition.
+Suppose $m \ge 1$,
+that the claim holds for every smaller $\card{X}$,
+and that $G$ meets Hall's condition.
 There are two cases.
 
 *Case 1: every nonempty $S \subsetneq X$ has $\card{N(S)} \ge \card{S} + 1$.*
 Pick $x \in X$.
 Hall's condition for $\set{x}$ gives a neighbor $y$ of $x$.
 Let $G'$ be the [subgraph](#def-subgraph) left after removing $x$ and $y$ and the edges at them.
-For a nonempty $S \subseteq X \setminus \set{x}$, $S$ is a nonempty proper subset of $X$,
+For a nonempty $S \subseteq X \setminus \set{x}$,
+$S$ is a nonempty proper subset of $X$,
 and every neighbor of $S$ in $G$ other than $y$ is still a neighbor in $G'$,
 so $S$ has at least $\paren{\card{S} + 1} - 1 = \card{S}$ neighbors in $G'$.
 So $G'$ meets Hall's condition with $m - 1$ vertices on its $X$ side,
@@ -46,13 +54,18 @@ so $M'$ with the edge from $x$ to $y$ added is a matching of $G$ that covers $X$
 
 *Case 2: some nonempty $S_0 \subsetneq X$ has $\card{N(S_0)} = \card{S_0}$.*
 Let $G_1$ be the subgraph on the vertices $S_0 \cup N(S_0)$ with the edges of $G$ between them,
-and let $G_2$ be the subgraph on the other vertices, $\paren{X \setminus S_0} \cup \paren{Y \setminus N(S_0)}$, with the edges of $G$ between them.
+and let $G_2$ be the subgraph on the other vertices,
+$\paren{X \setminus S_0} \cup \paren{Y \setminus N(S_0)}$,
+with the edges of $G$ between them.
 
-Every neighbor of a set $S \subseteq S_0$ lies in $N(S_0)$, so $S$ has the same neighbors in $G_1$ as in $G$,
+Every neighbor of a set $S \subseteq S_0$ lies in $N(S_0)$,
+so $S$ has the same neighbors in $G_1$ as in $G$,
 and $G_1$ meets Hall's condition.
-Since $\card{S_0} < m$, the induction hypothesis gives a matching $M_1$ of $G_1$ that covers $S_0$.
+Since $\card{S_0} < m$,
+the induction hypothesis gives a matching $M_1$ of $G_1$ that covers $S_0$.
 
-Let $S \subseteq X \setminus S_0$, and let $T$ be its set of neighbors in $G_2$.
+Let $S \subseteq X \setminus S_0$,
+and let $T$ be its set of neighbors in $G_2$.
 Every neighbor of $S \cup S_0$ in $G$ is in $N(S_0)$ or in $T$,
 so Hall's condition for $S \cup S_0$ gives
 
@@ -70,11 +83,14 @@ $$
 \ea
 $$ {#eq-hall-case-two}
 
-so $\card{T} \ge \card{S}$, and $G_2$ meets Hall's condition.
-Since $S_0$ is nonempty, $\card{X \setminus S_0} < m$,
+so $\card{T} \ge \card{S}$,
+and $G_2$ meets Hall's condition.
+Since $S_0$ is nonempty,
+$\card{X \setminus S_0} < m$,
 and the induction hypothesis gives a matching $M_2$ of $G_2$ that covers $X \setminus S_0$.
 
-$G_1$ and $G_2$ share no vertex, so no edge of $M_1$ shares an endpoint with an edge of $M_2$,
+$G_1$ and $G_2$ share no vertex,
+so no edge of $M_1$ shares an endpoint with an edge of $M_2$,
 and $M_1 \cup M_2$ is a matching of $G$ that covers $S_0 \cup \paren{X \setminus S_0} = X$.
 
 :::

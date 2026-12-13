@@ -1,6 +1,7 @@
 ::: {#sol-project-assignment}
 
-Ben lists only project 1, so Ben gets project 1.
+Ben lists only project 1,
+so Ben gets project 1.
 Then Ana must get project 2, the other project on her list.
 Cal can then take only project 3, and Dee only project 4.
 

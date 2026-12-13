@@ -1,7 +1,9 @@
 ::: {#def-chromatic-number}
 #### Chromatic number
 
-The **chromatic number** $\chi(G)$ of a [graph](#def-graph-vertices-edges) $G$ with no [loops](#def-graph-loop) [@koltun2008cs103x, Section 15.2]
-is the smallest [positive integer](@mcs:def-positive-integer) $k$ such that $G$ is [$k$-colorable](#def-coloring).
+The **[chromatic number](https://en.wiktionary.org/wiki/chromatic_number)** $\chi(G)$
+of a [graph](#def-graph-vertices-edges) $G$ with no [loops](#def-graph-loop) [@koltun2008cs103x, Section 15.2]
+is the smallest [positive integer](@mcs:def-positive-integer) $k$
+such that $G$ is [$k$-colorable](#def-coloring).
 
 :::

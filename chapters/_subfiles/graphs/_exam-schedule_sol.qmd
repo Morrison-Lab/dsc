@@ -3,7 +3,8 @@
 Draw a vertex for each course and an [edge](#def-graph-vertices-edges) for each pair that shares a student.
 Two exams joined by an edge need different slots.
 
-A, B and C are joined to each other in pairs, so they need three different slots,
+A, B and C are joined to each other in pairs,
+so they need three different slots,
 and at least 3 slots are needed.
 
 Three slots are enough:
