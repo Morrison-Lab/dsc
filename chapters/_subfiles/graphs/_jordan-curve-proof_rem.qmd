@@ -1,0 +1,9 @@
+::: {#rem-jordan-curve-proof}
+#### Why the Jordan curve theorem is stated without proof
+
+The theorem looks obvious,
+but a curve can wind and wiggle a great deal,
+and a proof that covers every curve is hard [@koltun2008cs103x, Section 17.1].
+These notes use the theorem without proving it.
+
+:::

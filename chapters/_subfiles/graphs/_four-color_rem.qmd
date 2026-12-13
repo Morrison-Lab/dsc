@@ -1,0 +1,12 @@
+::: {#rem-four-color}
+#### Four colors are enough
+
+@thm-six-color is not the best bound.
+Heawood proved in 1890 that 5 colors are enough for every simple planar graph,
+and Appel and Haken proved that 4 colors are enough,
+with a proof that used a computer to check a long list of cases [@koltun2008cs103x, Section 17.3].
+No proof of the four color theorem is known that does without a computer [@koltun2008cs103x, Section 17.3].
+Four colors are sometimes needed:
+$K_4$ is planar (@fig-k4-plane), and its [chromatic number](#def-chromatic-number) is 4 (@exm-chromatic-number).
+
+:::

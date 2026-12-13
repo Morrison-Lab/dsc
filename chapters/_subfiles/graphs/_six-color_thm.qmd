@@ -1,0 +1,45 @@
+::: {#thm-six-color}
+#### Every simple planar graph is 6-colorable
+
+Every [simple](#def-simple-graph) [planar graph](#def-planar-graph) $G$ is [6-colorable](#def-coloring) [@koltun2008cs103x, Theorem 17.3.1],
+so its [chromatic number](#def-chromatic-number) satisfies
+
+$$
+\chi(G) \le 6.
+$$ {#eq-six-color}
+
+:::
+
+::: {.content-hidden when-format="revealjs"}
+
+{{< slidebreak >}}
+
+::: proof
+
+The proof is by [induction](@mcs:def-proof-by-induction) on the number $n$ of vertices of $G$.
+
+If $n = 1$, $G$ has no edges, since it has no loops,
+and giving its vertex color 1 is a 6-coloring.
+
+Suppose $n \ge 1$, and that every simple planar graph with $n$ vertices is 6-colorable.
+Let $G$ be a simple planar graph with $n + 1$ vertices.
+By @cor-planar-degree-five, $G$ has a vertex $v$ with $\deg(v) \le 5$.
+Let $G'$ be the [subgraph](#def-subgraph) left after removing $v$ and the edges that have $v$ as an endpoint.
+$G'$ is simple, and it is planar,
+since erasing $v$ and its edges from a plane drawing of $G$ leaves a plane drawing of $G'$.
+So the induction hypothesis gives a 6-coloring $c'$ of $G'$.
+
+Give each vertex other than $v$ its color in $c'$.
+$v$ has at most 5 [neighbors](#def-adjacent),
+which use at most 5 of the 6 colors,
+so some color is used by none of them,
+and $v$ gets that color.
+Every edge of $G$ either lies in $G'$,
+where $c'$ colors its ends differently,
+or joins $v$ to a neighbor,
+whose color differs from the color of $v$.
+So this is a 6-coloring of $G$.
+
+:::
+
+:::

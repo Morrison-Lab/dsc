@@ -1,0 +1,8 @@
+::: {#exr-k4-plane}
+#### Drawing $K_4$ without crossings
+
+Draw the [complete graph](#def-complete-graph) $K_4$ in the plane,
+with each vertex a point and each edge a curve between its endpoints,
+so that no two edges cross.
+
+:::

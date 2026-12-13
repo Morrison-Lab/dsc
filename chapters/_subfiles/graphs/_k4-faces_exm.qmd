@@ -1,0 +1,10 @@
+::: {#exm-k4-faces}
+#### The faces of a drawing of $K_4$
+
+The drawing of $K_4$ in @fig-k4-plane has four [faces](#def-face):
+the three triangles $abd$, $bcd$ and $acd$ inside the outer triangle,
+and the outer face, outside the triangle $abc$.
+A point inside one of the small triangles cannot reach any other face
+without crossing one of the segments.
+
+:::

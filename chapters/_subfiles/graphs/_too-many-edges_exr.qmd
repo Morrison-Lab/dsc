@@ -1,0 +1,9 @@
+::: {#exr-too-many-edges}
+#### A network with too many links
+
+A network design has 8 routers and 19 cables.
+Each cable joins two different routers,
+and no two cables join the same two routers.
+Can the network be laid out on a circuit board with no two cables crossing?
+
+:::

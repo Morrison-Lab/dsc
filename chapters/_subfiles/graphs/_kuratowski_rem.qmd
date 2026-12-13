@@ -1,0 +1,10 @@
+::: {#rem-kuratowski}
+#### Every nonplanar graph contains $K_5$ or $K_{3,3}$ in a stretched form
+
+Replacing an edge by a path of two edges through a new vertex is called *subdividing* it.
+Kuratowski's theorem says that a graph is [planar](#def-planar-graph)
+exactly when it has no [subgraph](#def-subgraph) that can be made from $K_5$ or $K_{3,3}$ by subdividing edges [@koltun2008cs103x, Theorem 17.2.6].
+So @cor-k5-nonplanar and @cor-k33-nonplanar find the only two obstacles to planarity.
+These notes do not prove the theorem.
+
+:::
