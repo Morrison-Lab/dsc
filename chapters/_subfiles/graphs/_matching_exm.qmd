@@ -1,0 +1,12 @@
+::: {#exm-matching}
+#### The project assignment as a matching
+
+In @exr-project-assignment, draw a vertex for each student and each project,
+and an [edge](#def-graph-vertices-edges) from each student to each project on their list.
+The [graph](#def-graph-vertices-edges) is [bipartite](#def-bipartite), with the students on one side and the projects on the other.
+The assignment in @sol-project-assignment is the set of four edges
+Ana–2, Ben–1, Cal–3 and Dee–4.
+No two of them share an endpoint, so it is a [matching](#def-matching),
+and it [covers](#def-matching) all eight vertices, so it is a [perfect matching](#def-matching).
+
+:::

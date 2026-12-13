@@ -1,0 +1,13 @@
+::: {#exr-project-assignment}
+#### Assigning projects
+
+Four students each list the projects they are willing to work on:
+
+- Ana: projects 1 and 2;
+- Ben: project 1;
+- Cal: projects 2 and 3;
+- Dee: projects 3 and 4.
+
+Give each student a different project from their own list.
+
+:::

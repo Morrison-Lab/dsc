@@ -1,0 +1,10 @@
+::: {#rem-no-loop-coloring}
+#### Why the chromatic number needs a graph with no loops
+
+A [loop](#def-graph-loop) has the same vertex at both ends,
+so no [coloring](#def-coloring) can give its two ends different colors,
+and a [graph](#def-graph-vertices-edges) with a loop has no $k$-coloring for any $k$.
+A graph with no loops and $n$ vertices has the $n$-coloring that gives every vertex its own color,
+so its [chromatic number](#def-chromatic-number) exists and is at most $n$.
+
+:::

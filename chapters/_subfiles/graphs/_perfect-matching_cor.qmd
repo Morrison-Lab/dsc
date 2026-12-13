@@ -1,0 +1,30 @@
+::: {#cor-perfect-matching}
+#### A bipartite graph with equal sides that meets Hall's condition has a perfect matching
+
+Let $G$ be a [bipartite graph](#def-bipartite) with sides $X$ and $Y$ and $\card{X} = \card{Y}$,
+and let $N(S)$ be as in @thm-hall.
+Then $G$ has a [perfect matching](#def-matching)
+exactly when
+
+$$
+\card{N(S)} \ge \card{S} \text{ for every } S \subseteq X.
+$$ {#eq-perfect-matching}
+
+:::
+
+::: {.content-hidden when-format="revealjs"}
+
+{{< slidebreak >}}
+
+::: proof
+
+Every [edge](#def-graph-vertices-edges) of a [bipartite graph](#def-bipartite) has one endpoint in $X$ and one in $Y$,
+so a [matching](#def-matching) with $j$ edges [covers](#def-matching) exactly $j$ vertices of $X$ and $j$ of $Y$.
+A matching that covers $X$ therefore has $\card{X} = \card{Y}$ edges and covers $Y$ too,
+so it is perfect.
+Conversely, a [perfect matching](#def-matching) covers $X$.
+@thm-hall then gives the claim.
+
+:::
+
+:::

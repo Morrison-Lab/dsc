@@ -1,0 +1,14 @@
+::: {#sol-exam-schedule}
+
+Draw a vertex for each course and an [edge](#def-graph-vertices-edges) for each pair that shares a student.
+Two exams joined by an edge need different slots.
+
+A, B and C are joined to each other in pairs, so they need three different slots,
+and at least 3 slots are needed.
+
+Three slots are enough:
+put A and D in slot 1, B and E in slot 2, and C in slot 3.
+Each of the six pairs then has its two courses in different slots,
+so the smallest number of slots is 3.
+
+:::

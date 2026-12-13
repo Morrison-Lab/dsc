@@ -1,0 +1,11 @@
+::: {#def-matching}
+#### Matching
+
+Let $G = (V, E)$ be a [graph](#def-graph-vertices-edges).
+A **matching** in $G$ [@koltun2008cs103x, Definition 15.3.3]
+is a [set](@mcs:def-set) $M \subseteq E$ of [edges](#def-graph-vertices-edges), none of them a [loop](#def-graph-loop),
+such that no two edges of $M$ share an endpoint.
+$M$ **covers** a vertex $v$ if $v$ is an endpoint of an edge of $M$.
+$M$ is a **perfect matching** if it covers every vertex of $G$.
+
+:::

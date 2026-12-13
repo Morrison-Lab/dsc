@@ -1,0 +1,11 @@
+::: {#exm-hall-fails}
+#### When no assignment exists
+
+Change @exr-project-assignment so that Ana, like Ben, lists only project 1.
+Then the set $S$ of Ana and Ben has $N(S) = \set{1}$,
+so $\card{N(S)} = 1 < 2 = \card{S}$.
+By [Hall's theorem](#thm-hall), no [matching covers](#def-matching) all four students,
+so no assignment gives every student a different project from their list:
+Ana and Ben cannot both get project 1.
+
+:::

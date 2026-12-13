@@ -1,0 +1,12 @@
+::: {#def-coloring}
+#### Coloring
+
+Let $G = (V, E)$ be a [graph](#def-graph-vertices-edges),
+and let $k$ be a [positive integer](@mcs:def-positive-integer).
+A **$k$-coloring** of $G$ [@koltun2008cs103x, Section 15.2]
+is a [function](@mcs:def-function) $c$ from $V$ to $\set{1, 2, \ldots, k}$
+that gives the two endpoints of every [edge](#def-graph-vertices-edges) different values,
+called *colors*.
+$G$ is **$k$-colorable** if it has a $k$-coloring.
+
+:::
