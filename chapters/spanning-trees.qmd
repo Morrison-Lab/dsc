@@ -87,7 +87,11 @@ The proofs, the examples and the exercises are new.
 
 {{< slidebreak >}}
 
-{{< include _subfiles/trees/_further-reading_rem.qmd >}}
+{{< include _subfiles/trees/_trees_reading.qmd >}}
+
+{{< slidebreak >}}
+
+{{< include _subfiles/trees/_trees-further_reading.qmd >}}
 
 # References {.unnumbered}
 

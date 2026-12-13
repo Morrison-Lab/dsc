@@ -1,0 +1,4 @@
+::: {.reading #read-automata title="Another take"}
+- Margaret Fleck's [*Building Blocks for Theoretical Computer Science*](https://mfleck.cs.illinois.edu/building-blocks/index-sp2020.html)
+  covers state diagrams in Chapter 19.
+:::

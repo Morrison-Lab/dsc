@@ -1,0 +1,6 @@
+::: {.reading #read-trees title="Another take"}
+- Margaret Fleck's [*Building Blocks for Theoretical Computer Science*](https://mfleck.cs.illinois.edu/building-blocks/index-sp2020.html)
+  covers trees in Chapter 13, after recursive definitions in Chapter 12.
+- Alan Doerr and Kenneth Levasseur's [*Applied Discrete Structures*](https://discretemath.org/)
+  covers trees in Chapter 10.
+:::
