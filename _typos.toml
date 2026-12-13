@@ -3,3 +3,5 @@
 thm = "thm"
 # A two-letter string over the alphabet {a, b} in the automata examples.
 ba = "ba"
+# A triangle named by its vertices a, b and d on the Planar Graphs page.
+abd = "abd"
