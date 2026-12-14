@@ -1,0 +1,38 @@
+::: {#cor-planar-degree-five}
+#### A simple planar graph has a vertex of degree at most 5
+
+Every [simple](#def-simple-graph) [planar graph](#def-planar-graph) has a vertex
+whose [degree](#def-degree) is at most 5 [@koltun2008cs103x, Theorem 17.2.2(b)].
+
+:::
+
+::: {.content-hidden when-format="revealjs"}
+
+{{< slidebreak >}}
+
+::: proof
+
+Let $G = (V, E)$ have $n$ vertices and $m$ edges.
+If $n \le 2$,
+every vertex has degree at most 1,
+since $G$ has no loops and no parallel edges.
+
+Suppose $n \ge 3$.
+By the [handshake theorem](#thm-handshake) and @thm-planar-edge-bound,
+
+$$
+\ba
+\sum_{v \in V} \deg(v) &= 2m
+\\&\le 2\paren{3n - 6}
+\\&= 6n - 12.
+\ea
+$$ {#eq-planar-degree-sum}
+
+If every vertex had degree at least 6,
+the sum would be at least $6n$,
+and $6n \le 6n - 12$ is false.
+So some vertex has degree at most 5.
+
+:::
+
+:::

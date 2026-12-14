@@ -1,0 +1,9 @@
+::: {#sol-too-many-edges}
+
+No.
+The routers and cables form a [simple graph](#def-simple-graph) with $n = 8$ vertices and $m = 19$ edges.
+A layout with no crossings would be a [plane drawing](#def-planar-graph),
+and then @thm-planar-edge-bound would give $19 \le 3 \cdot 8 - 6 = 18$,
+which is false.
+
+:::

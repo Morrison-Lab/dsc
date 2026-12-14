@@ -1,0 +1,12 @@
+::: {#def-complete-bipartite}
+#### Complete bipartite graph
+
+For [positive integers](@mcs:def-positive-integer) $i$ and $j$,
+the **[complete bipartite graph](https://en.wiktionary.org/wiki/complete_bipartite_graph)** $K_{i,j}$ [@koltun2008cs103x, Section 15.3]
+is the [simple graph](#def-simple-graph) whose vertices are split into a set $V_1$ of $i$ vertices and a set $V_2$ of $j$ vertices,
+with an [edge](#def-graph-vertices-edges) joining each vertex of $V_1$ to each vertex of $V_2$
+and no other edges.
+It is [bipartite](#def-bipartite),
+and it has $ij$ edges.
+
+:::

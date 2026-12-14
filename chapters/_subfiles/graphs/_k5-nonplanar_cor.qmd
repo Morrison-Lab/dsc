@@ -1,0 +1,23 @@
+::: {#cor-k5-nonplanar}
+#### $K_5$ is not planar
+
+The [complete graph](#def-complete-graph) $K_5$ is not [planar](#def-planar-graph) [@koltun2008cs103x, Section 17.2].
+
+:::
+
+::: {.content-hidden when-format="revealjs"}
+
+{{< slidebreak >}}
+
+::: proof
+
+$K_5$ is [simple](#def-simple-graph) and has $n = 5$ vertices.
+Each of its $\binomial{5}{2} = 10$ pairs of vertices is joined by one edge,
+so it has $m = 10$ edges.
+If it were planar,
+@thm-planar-edge-bound would give $10 \le 3 \cdot 5 - 6 = 9$,
+which is false.
+
+:::
+
+:::

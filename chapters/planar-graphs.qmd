@@ -1,0 +1,115 @@
+---
+title: "Planar Graphs"
+subtitle: "Drawings without crossings, Euler's formula, and coloring planar graphs"
+format:
+  html: default
+  revealjs:
+    output-file: planar-graphs-slides.html
+  pdf:
+    output-file: planar-graphs-handout.pdf
+  docx:
+    output-file: planar-graphs.docx
+---
+
+{{< include ../latex-macros/macros.qmd >}}
+
+::: {.callout-note appearance='simple' collapse=true}
+## Source
+
+The definitions of a [planar graph](#def-planar-graph) and of the [faces](#def-face) of a drawing,
+Euler's formula and its proof,
+the two bounds on the number of edges and their proofs,
+the proofs that $K_5$ and $K_{3,3}$ are not planar,
+and the proof that six colors are enough
+follow Chapter 17 of @koltun2008cs103x.
+The examples and the exercises are new.
+:::
+
+# Drawing graphs without crossings {#sec-plane-drawings}
+
+{{< include _subfiles/graphs/_k4-plane_exr.qmd >}}
+
+{{< slidebreak >}}
+
+{{< include _subfiles/graphs/_k4-plane_sol.qmd >}}
+
+{{< slidebreak >}}
+
+{{< include _subfiles/graphs/_planar-graph_def.qmd >}}
+
+{{< slidebreak >}}
+
+{{< include _subfiles/graphs/_face_def.qmd >}}
+
+{{< slidebreak >}}
+
+{{< include _subfiles/graphs/_k4-faces_exm.qmd >}}
+
+{{< slidebreak >}}
+
+{{< include _subfiles/graphs/_jordan-curve_thm.qmd >}}
+
+{{< slidebreak >}}
+
+{{< include _subfiles/graphs/_jordan-curve-proof_rem.qmd >}}
+
+{{< slidebreak >}}
+
+{{< include _subfiles/graphs/_cycle-edge-faces_cor.qmd >}}
+
+# Euler's formula {#sec-euler-formula}
+
+{{< include _subfiles/graphs/_euler-formula_thm.qmd >}}
+
+{{< slidebreak >}}
+
+{{< include _subfiles/graphs/_euler-formula_exm.qmd >}}
+
+# Graphs that are not planar {#sec-nonplanar}
+
+{{< include _subfiles/graphs/_planar-edge-bound_thm.qmd >}}
+
+{{< slidebreak >}}
+
+{{< include _subfiles/graphs/_k5-nonplanar_cor.qmd >}}
+
+{{< slidebreak >}}
+
+{{< include _subfiles/graphs/_complete-bipartite_def.qmd >}}
+
+{{< slidebreak >}}
+
+{{< include _subfiles/graphs/_triangle-free-edge-bound_thm.qmd >}}
+
+{{< slidebreak >}}
+
+{{< include _subfiles/graphs/_k33-nonplanar_cor.qmd >}}
+
+{{< slidebreak >}}
+
+{{< include _subfiles/graphs/_kuratowski_rem.qmd >}}
+
+{{< slidebreak >}}
+
+{{< include _subfiles/graphs/_too-many-edges_exr.qmd >}}
+
+{{< slidebreak >}}
+
+{{< include _subfiles/graphs/_too-many-edges_sol.qmd >}}
+
+# Coloring planar graphs {#sec-planar-coloring}
+
+{{< include _subfiles/graphs/_planar-degree-five_cor.qmd >}}
+
+{{< slidebreak >}}
+
+{{< include _subfiles/graphs/_six-color_thm.qmd >}}
+
+{{< slidebreak >}}
+
+{{< include _subfiles/graphs/_four-color_rem.qmd >}}
+
+# References {.unnumbered}
+
+::: {#refs}
+:::

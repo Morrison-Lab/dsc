@@ -1,0 +1,11 @@
+::: {#def-face}
+#### Face
+
+Fix a [plane drawing](#def-planar-graph) of a [graph](#def-graph-vertices-edges).
+Call two points of the plane that are not on the drawing *equivalent*
+if some curve joins them without meeting the drawing.
+This is an [equivalence relation](#def-equivalence-relation),
+and its [equivalence classes](#def-equivalence-class) are the **[faces](https://en.wiktionary.org/wiki/face)** of the drawing [@koltun2008cs103x, Section 17.1].
+The face that contains every point far enough from the drawing is the *outer face*.
+
+:::

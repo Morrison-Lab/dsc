@@ -1,0 +1,60 @@
+::: {#thm-triangle-free-edge-bound}
+#### A simple planar graph with no 3-cycle has at most $2n - 4$ edges
+
+Let $G$ be a [simple](#def-simple-graph) [planar graph](#def-planar-graph)
+with $n \ge 3$ vertices and $m$ [edges](#def-graph-vertices-edges),
+and no [cycle](#def-graph-cycle) of three edges.
+Then [@koltun2008cs103x, Proposition 17.2.3]
+
+$$
+m \le 2n - 4.
+$$ {#eq-triangle-free-edge-bound}
+
+:::
+
+::: {.content-hidden when-format="revealjs"}
+
+{{< slidebreak >}}
+
+::: proof
+
+The proof follows the proof of @thm-planar-edge-bound,
+with 4 in place of 3.
+As there, adding edges between [connected components](#def-connected-component)
+reduces the claim to a [connected](#def-connected) $G$.
+Such an edge joins two vertices with no walk between them,
+so it lies on no cycle and makes no 3-cycle.
+
+If $G$ is a [tree](#def-tree),
+then $m = n - 1$ by @thm-tree-edges,
+and $2n - 4 - \paren{n - 1} = n - 3 \ge 0$,
+so $m \le 2n - 4$.
+
+Otherwise, take a [plane drawing](#def-planar-graph) of $G$ with $f$ [faces](#def-face),
+and let $\alpha(t)$ be the number of edges on the boundary of face $t$.
+The boundary of each face contains a cycle of $G$.
+$G$ is simple and has no cycle of three edges,
+so each of its cycles has at least four edges,
+and $\alpha(t) \ge 4$.
+Each edge is on the boundary of at most two faces,
+so
+
+$$
+4f \le \sum_t \alpha(t) \le 2m.
+$$ {#eq-triangle-free-face-count}
+
+By [Euler's formula](#thm-euler-formula), $f = 2 - n + m$,
+so
+
+$$
+\ba
+4\paren{2 - n + m} &\le 2m
+\\8 - 4n + 4m &\le 2m
+\\2m &\le 4n - 8
+\\m &\le 2n - 4.
+\ea
+$$ {#eq-triangle-free-edge-bound-steps}
+
+:::
+
+:::

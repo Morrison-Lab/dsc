@@ -1,0 +1,8 @@
+::: {#thm-jordan-curve}
+#### The Jordan curve theorem: a drawn cycle has two faces
+
+A [plane drawing](#def-planar-graph) of a [cycle](#def-graph-cycle) has exactly two [faces](#def-face),
+one bounded and one unbounded,
+and the drawing is the boundary of both [@koltun2008cs103x, Theorem 17.1.1].
+
+:::
