@@ -6,7 +6,7 @@ Spanning trees, and the spanning trees that breadth-first and depth-first search
 
 Published
 
-Last modified: 2026-12-11 15:02:24 (PST)
+Last modified: 2026-12-15 17:01:19 (PST)
 
 What this page builds on in CSCI 201: arrows lead from earlier topics to this page's topics, in bold. See the [full topic map](https://morrison-lab.github.io/csci201/chapters/topic-map.html).
 
@@ -47,6 +47,10 @@ flowchart TB
 > **NOTE:**
 >
 > **Definition 1 (Spanning tree)** A **[spanning tree](https://en.wiktionary.org/wiki/spanning_tree)** of a graph $G$ ([Definition: Graph](../chapters/graphs.llms.md#def-graph-vertices-edges)) ([Wikipedia contributors 2026c](#ref-wikipedia_spanning_tree)) is a subgraph ([Definition: Subgraph](../chapters/special-graphs.llms.md#def-subgraph)) of $G$ that is a tree ([Definition: Tree](../chapters/trees.llms.md#def-tree)) and has every vertex of $G$.
+
+> **NOTE:**
+>
+> MIT’s 6.042J finds minimum spanning trees in [Lecture 8: Graph Theory II: Minimum Spanning Trees](https://www.youtube.com/watch?v=GJpt_3ie4WU) (83 min) ([Leighton and van Dijk 2010](#ref-leighton2010mcs)).
 
 > **NOTE:**
 >
@@ -202,10 +206,11 @@ flowchart TB
 
 > **NOTE:**
 >
-> *Remark 1* (Further reading).
->
 > - Margaret Fleck’s [*Building Blocks for Theoretical Computer Science*](https://mfleck.cs.illinois.edu/building-blocks/index-sp2020.html) covers trees in Chapter 13, after recursive definitions in Chapter 12.
 > - Alan Doerr and Kenneth Levasseur’s [*Applied Discrete Structures*](https://discretemath.org/) covers trees in Chapter 10.
+
+> **NOTE:**
+>
 > - Section 2.3.4 of Harold Abelson and Gerald Jay Sussman’s [*Structure and Interpretation of Computer Programs*](https://mitp-content-server.mit.edu/books/content/sectbyfn/books_pres_0/6515/sicp.zip/full-text/book/book.html) builds Huffman encoding trees in Scheme, a language close to Racket.
 
 > **NOTE:**
@@ -221,6 +226,8 @@ flowchart TB
 - [Definition 3 (Depth-first search tree)](#def-dfs-tree)
 
 # References
+
+Leighton, Tom, and Marten van Dijk. 2010. *6.042J Mathematics for Computer Science, Fall 2010: Video Lectures*. MIT OpenCourseWare. <https://ocw.mit.edu/courses/6-042j-mathematics-for-computer-science-fall-2010/video_galleries/video-lectures/>.
 
 Wikipedia contributors. 2026a. *Breadth-First Search — Wikipedia, the Free Encyclopedia*. <https://en.wikipedia.org/wiki/Breadth-first_search>.
 

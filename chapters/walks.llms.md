@@ -6,7 +6,7 @@ Walks, trails, paths, circuits and cycles, counting walks, and connected graphs
 
 Published
 
-Last modified: 2026-12-11 15:02:24 (PST)
+Last modified: 2026-12-15 17:01:19 (PST)
 
 > **NOTE:**
 >
@@ -68,6 +68,12 @@ Last modified: 2026-12-11 15:02:24 (PST)
 > **NOTE:**
 >
 > **Definition 5 (Cycle)** A **[cycle](https://en.wiktionary.org/wiki/cycle)** ([Wikipedia contributors 2026c](#ref-wikipedia_cycle_graph_theory)) is a circuit ([Definition 4](#def-circuit)) $v_0, e_1, v_1, \ldots, e_n, v_n$ whose vertices $v_0, v_1, \ldots, v_{n - 1}$ are all different. Its only repeated vertex is $v_n = v_0$.
+
+> **NOTE:**
+>
+> Luvreet Sangha defines cycles in a graph in [7.1.3 Cycles in Graphs](https://www.youtube.com/watch?v=glSDTpnO0Io) (4 min) ([2024](#ref-sangha2024discrete)).
+>
+> Luvreet Sangha defines paths in a graph in [7.1.4 Paths in Graphs](https://www.youtube.com/watch?v=X55RMufx-Ds) (8 min) ([2024](#ref-sangha2024discrete)).
 
 > **NOTE:**
 >
@@ -163,6 +169,10 @@ Last modified: 2026-12-11 15:02:24 (PST)
 
 > **NOTE:**
 >
+> Luvreet Sangha defines connected graphs in [7.1.5 Connected Graphs](https://www.youtube.com/watch?v=DfkJNEEqrxI) (7 min) ([2024](#ref-sangha2024discrete)).
+
+> **NOTE:**
+>
 > **Example 5 (Connected or not)** The office graph ([Example: The office graph](../chapters/graphs.llms.md#exm-office-graph)) is connected ([Definition 6](#def-connected)). The walks
 >
 > $$a, b \qquad a, c \qquad a, b, d \qquad a, c, e \qquad a, b, d, f$$
@@ -218,6 +228,8 @@ Last modified: 2026-12-11 15:02:24 (PST)
 - [Definition 9 (Weakly connected directed graph)](#def-weakly-connected)
 
 # References
+
+Sangha, Luvreet. 2024. *Discrete Math (Full Course), Math 51, Santa Clara University*. YouTube playlist. <https://www.youtube.com/playlist?list=PLShth7hrtLHOsT1pv0cvxP00rq1m6vETw>.
 
 Wikipedia contributors. 2026a. *Component (Graph Theory) — Wikipedia, the Free Encyclopedia*. <https://en.wikipedia.org/wiki/Component_(graph_theory)>.
 

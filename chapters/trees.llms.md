@@ -6,7 +6,7 @@ Trees as connected graphs with no cycles, the unique path between two vertices, 
 
 Published
 
-Last modified: 2026-12-11 15:02:24 (PST)
+Last modified: 2026-12-15 17:01:19 (PST)
 
 What this page builds on in CSCI 201: arrows lead from earlier topics to this page's topics, in bold. See the [full topic map](https://morrison-lab.github.io/csci201/chapters/topic-map.html).
 
@@ -75,6 +75,10 @@ flowchart TB
 > **NOTE:**
 >
 > **Definition 1 (Tree)** A **[tree](https://en.wiktionary.org/wiki/tree)** ([Wikipedia contributors 2026](#ref-wikipedia_tree_graph_theory)) is a connected ([Definition: Connected graph](../chapters/walks.llms.md#def-connected)) graph ([Definition: Graph](../chapters/graphs.llms.md#def-graph-vertices-edges)) with no cycles ([Definition: Cycle](../chapters/walks.llms.md#def-graph-cycle)).
+
+> **NOTE:**
+>
+> Luvreet Sangha defines trees in [7.1.8 Trees in Graphs](https://www.youtube.com/watch?v=pPEGEXnXSPk) (7 min) ([2024](#ref-sangha2024discrete)).
 
 > **NOTE:**
 >
@@ -181,6 +185,8 @@ flowchart TB
 - [Definition 2 (Forest)](#def-forest)
 
 # References
+
+Sangha, Luvreet. 2024. *Discrete Math (Full Course), Math 51, Santa Clara University*. YouTube playlist. <https://www.youtube.com/playlist?list=PLShth7hrtLHOsT1pv0cvxP00rq1m6vETw>.
 
 Wikipedia contributors. 2026. *Tree (Graph Theory) — Wikipedia, the Free Encyclopedia*. <https://en.wikipedia.org/wiki/Tree_(graph_theory)>.
 

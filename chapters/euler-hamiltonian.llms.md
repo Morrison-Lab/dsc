@@ -6,7 +6,7 @@ Circuits that use each edge once, and cycles that visit each vertex once
 
 Published
 
-Last modified: 2026-12-11 15:02:24 (PST)
+Last modified: 2026-12-15 17:01:19 (PST)
 
 > **NOTE:**
 >
@@ -89,6 +89,10 @@ Last modified: 2026-12-11 15:02:24 (PST)
 
 > **NOTE:**
 >
+> Trefor Bazett solves the seven bridges of Konigsberg with Euler paths in [Euler Paths & the 7 Bridges of Konigsberg](https://www.youtube.com/watch?v=dSK5jTEe-AM) (6 min) ([n.d.](#ref-bazettdiscrete)).
+
+> **NOTE:**
+>
 > **Example 2 (No walk over each bridge once)** The people of Königsberg asked whether they could walk through the city, cross each bridge exactly once, and come back to where they started. In 1736, Leonhard Euler showed that they could not ([Wikipedia contributors 2026d](#ref-wikipedia_seven_bridges_of_konigsberg)). In the graph of [Example: The bridges of Königsberg](../chapters/graphs.llms.md#exm-konigsberg), such a walk is an Euler circuit ([Definition 1](#def-euler-circuit)). The graph is connected ([Definition: Connected graph](../chapters/walks.llms.md#def-connected)), since $D$ is adjacent ([Definition: Adjacent vertices (neighbors)](../chapters/graphs.llms.md#def-adjacent)) to $A$, $B$ and $C$. The degrees are
 >
 > $$\deg(A) = 5, \quad \deg(B) = 3, \quad \deg(C) = 3, \quad \deg(D) = 3,$$
@@ -147,6 +151,8 @@ Last modified: 2026-12-11 15:02:24 (PST)
 - [Definition 3 (Hamiltonian cycle)](#def-hamiltonian-cycle)
 
 # References
+
+Bazett, Trefor. n.d. *Discrete Math (Full Course: Sets, Logic, Proofs, Probability, Graph Theory, Etc)*. YouTube playlist. <https://www.youtube.com/playlist?list=PLHXZ9OQGMqxersk8fUxiUMSIx0DBqsKZS>.
 
 Wikipedia contributors. 2026a. *Eulerian Path — Wikipedia, the Free Encyclopedia*. <https://en.wikipedia.org/wiki/Eulerian_path>.
 

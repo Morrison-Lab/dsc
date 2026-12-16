@@ -6,7 +6,7 @@ Ordered rooted trees, binary trees, and how many vertices a binary tree of a giv
 
 Published
 
-Last modified: 2026-12-11 15:02:24 (PST)
+Last modified: 2026-12-15 17:01:19 (PST)
 
 > **NOTE:**
 >
@@ -69,7 +69,7 @@ Last modified: 2026-12-11 15:02:24 (PST)
 >
 > In a binary tree $T$ that is not empty, each vertex $v$ is the root of exactly one of the binary trees $\operatorname{node}(y, L_v, R_v)$ from which the recursive rule builds $T$, and $L_v$ and $R_v$ are the *left subtree* and *right subtree* of $v$. For the root of $T$, they are the left and right subtrees of $T$. When $L_v$ is not empty, its root is a child of $v$, and the drawing of $L_v$ is the subtree ([Definition: Subtree](../chapters/rooted-trees.llms.md#def-subtree)) of the drawing of $T$ rooted at that child, since the descendants ([Definition: Descendant](../chapters/rooted-trees.llms.md#def-descendant)) of that child are the vertices of $L_v$. The same holds for $R_v$.
 >
-> The drawing is a tree, by structural induction ([Definition 10 in Recursion (Math for Computer Science)](https://morrison-lab.github.io/mcs/chapters/recursion.html#def-structural-induction)). It is connected, since the root is joined to the roots of the subtrees that are not empty, whose drawings are connected. Every edge of the drawing of $\operatorname{node}(x, L, R)$ lies in the drawing of $L$, lies in the drawing of $R$, or joins the root to the root of $L$ or of $R$. A cycle cannot lie in the drawing of $L$ or of $R$, which have no cycles, so it uses an edge at the root, say the edge to the root of $L$. Then the cycle has a vertex in the drawing of $L$ and a vertex, the root, outside it. Going once around the cycle, it crosses between the drawing of $L$ and the rest at least twice, each time along an edge with one endpoint in the drawing of $L$ and the other outside it. But there is only one such edge, and a cycle uses each edge once. So the drawing has no cycles.
+> The drawing is a tree, by structural induction ([Definition 15 in Recursion (Math for Computer Science)](https://morrison-lab.github.io/mcs/chapters/recursion.html#def-structural-induction)). It is connected, since the root is joined to the roots of the subtrees that are not empty, whose drawings are connected. Every edge of the drawing of $\operatorname{node}(x, L, R)$ lies in the drawing of $L$, lies in the drawing of $R$, or joins the root to the root of $L$ or of $R$. A cycle cannot lie in the drawing of $L$ or of $R$, which have no cycles, so it uses an edge at the root, say the edge to the root of $L$. Then the cycle has a vertex in the drawing of $L$ and a vertex, the root, outside it. Going once around the cycle, it crosses between the drawing of $L$ and the rest at least twice, each time along an edge with one endpoint in the drawing of $L$ and the other outside it. But there is only one such edge, and a cycle uses each edge once. So the drawing has no cycles.
 
 > **NOTE:**
 >
@@ -87,38 +87,38 @@ Last modified: 2026-12-11 15:02:24 (PST)
 
 > **NOTE:**
 >
-> *Remark 3* (Size and height, recursively). For a binary tree $T$ ([Definition 2](#def-binary-tree)), write $\operatorname{size}(T)$ for its number of vertices, and $\operatorname{height}(T)$ for the height ([Definition: Height](../chapters/rooted-trees.llms.md#def-tree-height)) of its drawing ([Remark 2](#rem-binary-drawing)), with $\operatorname{height}(\mathtt{nil}) = -1$ for the empty tree. These follow the recursive definition of binary trees:
+> *Remark 3* (Size and height, recursively). For a [binary tree](#def-binary-tree) $T$, we denote its number of vertices by $\operatorname{size}(T)$, and the [height](../chapters/rooted-trees.llms.md#def-tree-height) of its drawing ([Remark 2](#rem-binary-drawing)) by ${h\mathopen{}\left(T\right)\mathclose{}}$, with ${h\mathopen{}\left(\mathtt{nil}\right)\mathclose{}} = -1$ for the empty binary tree. These follow the recursive definition of binary trees:
 >
 > $$\begin{aligned}
 > \operatorname{size}(\mathtt{nil}) &= 0,
 > \\ \operatorname{size}\mathopen{}\left(\operatorname{node}(x, L, R)\right)\mathclose{} &= 1 + \operatorname{size}(L) + \operatorname{size}(R),
-> \\ \operatorname{height}\mathopen{}\left(\operatorname{node}(x, L, R)\right)\mathclose{} &= 1 + {\max\mathopen{}\left(\operatorname{height}(L), \operatorname{height}(R)\right)\mathclose{}}.
+> \\ {h\mathopen{}\left(\operatorname{node}(x, L, R)\right)\mathclose{}} &= 1 + {\max\mathopen{}\left({h\mathopen{}\left(L\right)\mathclose{}}, {h\mathopen{}\left(R\right)\mathclose{}}\right)\mathclose{}}.
 > \end{aligned}$$
 >
-> For the height: in the drawing of $\operatorname{node}(x, L, R)$, the path from the root to a vertex $v$ of $L$ is the root followed by the path from the root of $L$ to $v$ in the drawing of $L$ ([Theorem: A tree has exactly one path between two vertices](../chapters/trees.llms.md#thm-tree-paths)), so the level of $v$ is one more than its level in $L$, and the same holds for $R$. So the largest level is 0 when $L$ and $R$ are both empty, and otherwise 1 plus the largest height of the subtrees that are not empty. With $\operatorname{height}(\mathtt{nil}) = -1$, both cases give the formula above.
+> For the height: in the drawing of $\operatorname{node}(x, L, R)$, the path from the root to a vertex $v$ of $L$ is the root followed by the path from the root of $L$ to $v$ in the drawing of $L$ ([Theorem: A tree has exactly one path between two vertices](../chapters/trees.llms.md#thm-tree-paths)), so the level of $v$ is one more than its level in $L$, and the same holds for $R$. So the largest level is 0 when $L$ and $R$ are both empty, and otherwise 1 plus the largest height of the subtrees that are not empty. With ${h\mathopen{}\left(\mathtt{nil}\right)\mathclose{}} = -1$, both cases give the formula above.
 
 > **NOTE:**
 >
 > **Theorem 1 (A short binary tree has few vertices)** For every binary tree $T$ ([Definition 2](#def-binary-tree)), with size and height as in [Remark 3](#rem-size-height),
 >
-> $$\operatorname{size}(T) \le 2^{\operatorname{height}(T) + 1} - 1.$$
+> $$\operatorname{size}(T) \le 2^{{h\mathopen{}\left(T\right)\mathclose{}} + 1} - 1.$$
 
 > **NOTE:**
 >
-> *Proof*. We use structural induction ([Definition 10 in Recursion (Math for Computer Science)](https://morrison-lab.github.io/mcs/chapters/recursion.html#def-structural-induction)) on $T$.
+> *Proof*. We use structural induction ([Definition 15 in Recursion (Math for Computer Science)](https://morrison-lab.github.io/mcs/chapters/recursion.html#def-structural-induction)) on $T$.
 >
 > **Base case.** $\operatorname{size}(\mathtt{nil}) = 0 = 2^{-1 + 1} - 1$.
 >
-> **Inductive step.** Let $T = \operatorname{node}(x, L, R)$, where $L$ and $R$ satisfy the inequality, and let $h = \operatorname{height}(T)$. By [Remark 3](#rem-size-height), $\operatorname{height}(L) \le h - 1$ and $\operatorname{height}(R) \le h - 1$. Then, using the formula for size in [Remark 3](#rem-size-height) first,
+> **Inductive step.** Let $T = \operatorname{node}(x, L, R)$, where $L$ and $R$ satisfy the inequality. By [Remark 3](#rem-size-height), ${h\mathopen{}\left(L\right)\mathclose{}} \le {h\mathopen{}\left(T\right)\mathclose{}} - 1$ and ${h\mathopen{}\left(R\right)\mathclose{}} \le {h\mathopen{}\left(T\right)\mathclose{}} - 1$. Then, using the formula for size in [Remark 3](#rem-size-height) first,
 >
 > $$\begin{aligned}
 > \operatorname{size}(T)
 > &= 1 + \operatorname{size}(L) + \operatorname{size}(R)
 > && \text{(formula for size)}
-> \\&\le 1 + \mathopen{}\left(2^{\operatorname{height}(L) + 1} - 1\right)\mathclose{} + \mathopen{}\left(2^{\operatorname{height}(R) + 1} - 1\right)\mathclose{}
+> \\&\le 1 + \mathopen{}\left(2^{{h\mathopen{}\left(L\right)\mathclose{}} + 1} - 1\right)\mathclose{} + \mathopen{}\left(2^{{h\mathopen{}\left(R\right)\mathclose{}} + 1} - 1\right)\mathclose{}
 > && \text{(induction hypothesis)}
-> \\&\le 1 + \mathopen{}\left(2^{h} - 1\right)\mathclose{} + \mathopen{}\left(2^{h} - 1\right)\mathclose{}
-> \\&= 2^{h + 1} - 1.
+> \\&\le 1 + \mathopen{}\left(2^{{h\mathopen{}\left(T\right)\mathclose{}}} - 1\right)\mathclose{} + \mathopen{}\left(2^{{h\mathopen{}\left(T\right)\mathclose{}}} - 1\right)\mathclose{}
+> \\&= 2^{{h\mathopen{}\left(T\right)\mathclose{}} + 1} - 1.
 > \end{aligned}$$
 >
 > By structural induction, the inequality holds for every binary tree.

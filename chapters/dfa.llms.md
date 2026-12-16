@@ -6,7 +6,7 @@ Deterministic finite automata, their languages, dead states and complements, and
 
 Published
 
-Last modified: 2026-12-11 15:02:24 (PST)
+Last modified: 2026-12-15 17:01:19 (PST)
 
 What this page builds on in CSCI 201: arrows lead from earlier topics to this page's topics, in bold. See the [full topic map](https://morrison-lab.github.io/csci201/chapters/topic-map.html).
 
@@ -140,7 +140,7 @@ flowchart TB
 >
 > $$\text{if } w \text{ is in class } k, \text{ then } \delta^*(q_0, w) = q_k.$$
 >
-> We prove $P(w)$ for every $w$ by structural induction ([Definition 10 in Recursion (Math for Computer Science)](https://morrison-lab.github.io/mcs/chapters/recursion.html#def-structural-induction)) on the recursive definition of strings ([Definition 4 in Recursion (Math for Computer Science)](https://morrison-lab.github.io/mcs/chapters/recursion.html#def-string)).
+> We prove $P(w)$ for every $w$ by structural induction ([Definition 15 in Recursion (Math for Computer Science)](https://morrison-lab.github.io/mcs/chapters/recursion.html#def-structural-induction)) on the recursive definition of strings ([Definition 4 in Recursion (Math for Computer Science)](https://morrison-lab.github.io/mcs/chapters/recursion.html#def-string)).
 >
 > **Base case.** The empty string $\lambda$ is in class 0, and $\delta^*(q_0, \lambda) = q_0$ ([Definition: Extended transition function](../chapters/automata.llms.md#def-extended-transition)), so $P(\lambda)$ holds.
 >

@@ -336,7 +336,7 @@
 <div class="quarto-title-authors">
 </div>
 
-  <p class="date">Last modified: 2026-12-11 15:02:24 (PST)</p>
+  <p class="date">Last modified: 2026-12-15 17:01:19 (PST)</p>
 </section><section class="slide level2"><!-- Registers the knitr engine for `racket` chunks (tools/racket-engine.R).
 Include it once, near the top of a chapter, before its first racket chunk.
 The paths are relative to chapters/, where knitr runs a chapter's chunks. --><div class="callout callout-note callout-titled callout-style-simple">
@@ -403,6 +403,9 @@ Figure&nbsp;1: The directed graph of the relation “shares a letter with” on 
 </section><section class="slide level2"><div id="def-antisymmetric" class="theorem definition">
 <p><span class="theorem-title"><strong>Definition 3 (Antisymmetric relation)</strong></span> Let <span class="math inline">\(R\)</span> be a relation on a set <span class="math inline">\(S\)</span> (<a href="../chapters/relations.html#rem-relation-on-set">Remark: A relation on a set is a set of pairs</a>). The relation <span class="math inline">\(R\)</span> is <strong>antisymmetric</strong> <span class="citation" data-cites="wikipedia_antisymmetric_relation">(<a href="#/references" role="doc-biblioref" onclick="">Wikipedia contributors 2026a</a>)</span> if, for all <span class="math inline">\(a, b \in S\)</span>, <span class="math inline">\(a \mathrel{R} b\)</span> and <span class="math inline">\(b \mathrel{R} a\)</span> together imply <span class="math inline">\(a = b\)</span>.</p>
 </div>
+</section><section class="slide level2"><div class="videos">
+<p>MIT’s 6.042J turns to relations and partial orders, with scheduling as the application in <a href="https://www.youtube.com/watch?v=1nScXLQAQ9A">Lecture 11: Relations, Partial Orders, and Scheduling</a> (64 min) <span class="citation" data-cites="leighton2010mcs">(<a href="#/references" role="doc-biblioref" onclick=""><span class="nocase">Leighton and van Dijk</span> 2010</a>)</span>.</p>
+</div>
 </section><section class="slide level2"><div id="exm-antisymmetric-or-not" class="theorem example">
 <p><span class="theorem-title"><strong>Example 6 (Antisymmetric or not)</strong></span> By its contrapositive (<a href="https://morrison-lab.github.io/mcs/chapters/contrapositive-contradiction.html#def-contrapositive" class="cross-site-xref">Definition&nbsp;1 in Contrapositive and Contradiction (Math for Computer Science)</a>), a relation <span class="math inline">\(R\)</span> is antisymmetric (<a href="#/def-antisymmetric" class="quarto-xref">Definition&nbsp;3</a>) exactly when, for any two different elements <span class="math inline">\(a \ne b\)</span>, at most one of <span class="math inline">\(a \mathrel{R} b\)</span> and <span class="math inline">\(b \mathrel{R} a\)</span> holds.</p>
 <ul>
@@ -414,6 +417,10 @@ Figure&nbsp;1: The directed graph of the relation “shares a letter with” on 
 </div>
 </section><section class="slide level2"><div id="def-transitive" class="theorem definition">
 <p><span class="theorem-title"><strong>Definition 4 (Transitive relation)</strong></span> Let <span class="math inline">\(\sim\)</span> be a <a href="https://morrison-lab.github.io/mcs/chapters/functions.html#def-relation" class="cross-site-xref">relation</a> on a <a href="https://morrison-lab.github.io/mcs/chapters/sets.html#def-set" class="cross-site-xref">set</a> <span class="math inline">\(S\)</span>. The relation <span class="math inline">\(\sim\)</span> is <strong>transitive</strong> <span class="citation" data-cites="wikipedia_transitive_relation">(<a href="#/references" role="doc-biblioref" onclick="">Wikipedia contributors 2026d</a>)</span> if, for all <span class="math inline">\(a, b, c \in S\)</span>, <span class="math inline">\(a \sim b\)</span> and <span class="math inline">\(b \sim c\)</span> together imply <span class="math inline">\(a \sim c\)</span>.</p>
+</div>
+</section><section class="slide level2"><div class="videos">
+<p>Trefor Bazett defines reflexive, symmetric and transitive relations in <a href="https://www.youtube.com/watch?v=q0xN_N7l_Kw">Reflexive, Symmetric, and Transitive Relations on a Set</a> (7 min) <span class="citation" data-cites="bazettdiscrete">(<a href="#/references" role="doc-biblioref" onclick="">n.d.</a>)</span>.</p>
+<p>Trefor Bazett explains why checking these properties means checking every pair in <a href="https://www.youtube.com/watch?v=TctNssYMXJE">You need to check EVERY spot for reflexivity, symmetry, and transitivity</a> (4 min) <span class="citation" data-cites="bazettdiscrete">(<a href="#/references" role="doc-biblioref" onclick="">n.d.</a>)</span>.</p>
 </div>
 </section><section class="slide level2"><div id="exm-transitive" class="theorem example">
 <p><span class="theorem-title"><strong>Example 7 (A transitive relation and one that is not)</strong></span> &nbsp;</p>
@@ -521,6 +528,12 @@ Figure&nbsp;1: The directed graph of the relation “shares a letter with” on 
 </section></section><section><section id="references" class="title-slide slide level1 unnumbered center"><h1>References</h1>
 
 </section><section class="slide level2 smaller scrollable" id="references"><div id="refs" class="references csl-bib-body hanging-indent" role="list">
+<div id="ref-bazettdiscrete" class="csl-entry" role="listitem">
+Bazett, Trefor. n.d. <em>Discrete Math (Full Course: Sets, Logic, Proofs, Probability, Graph Theory, Etc)</em>. YouTube playlist. <a href="https://www.youtube.com/playlist?list=PLHXZ9OQGMqxersk8fUxiUMSIx0DBqsKZS">https://www.youtube.com/playlist?list=PLHXZ9OQGMqxersk8fUxiUMSIx0DBqsKZS</a>.
+</div>
+<div id="ref-leighton2010mcs" class="csl-entry" role="listitem">
+<span class="nocase">Leighton, Tom, and Marten van Dijk</span>. 2010. <em>6.042J Mathematics for Computer Science, Fall 2010: Video Lectures</em>. MIT OpenCourseWare. <a href="https://ocw.mit.edu/courses/6-042j-mathematics-for-computer-science-fall-2010/video_galleries/video-lectures/">https://ocw.mit.edu/courses/6-042j-mathematics-for-computer-science-fall-2010/video_galleries/video-lectures/</a>.
+</div>
 <div id="ref-wikipedia_antisymmetric_relation" class="csl-entry" role="listitem">
 Wikipedia contributors. 2026a. <em>Antisymmetric Relation — <span>Wikipedia</span><span>,</span> the Free Encyclopedia</em>. <a href="https://en.wikipedia.org/wiki/Antisymmetric_relation">https://en.wikipedia.org/wiki/Antisymmetric_relation</a>.
 </div>

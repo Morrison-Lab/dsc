@@ -6,7 +6,7 @@ Roots, parents and children, leaves, subtrees, levels and height, counting edges
 
 Published
 
-Last modified: 2026-12-11 15:02:24 (PST)
+Last modified: 2026-12-15 17:01:19 (PST)
 
 > **NOTE:**
 >
@@ -154,7 +154,11 @@ Last modified: 2026-12-11 15:02:24 (PST)
 
 > **NOTE:**
 >
-> **Definition 10 (Height)** The **[height](https://en.wiktionary.org/wiki/height)** of a rooted tree ([Definition 1](#def-rooted-tree)) ([Wikipedia contributors 2026b](#ref-wikipedia_tree_graph_theory)) is the largest level ([Definition 9](#def-tree-level)) of its vertices.
+> **Definition 10 (Height)** The **[height](https://en.wiktionary.org/wiki/height)** of a rooted tree ([Definition 1](#def-rooted-tree)) ([Wikipedia contributors 2026b](#ref-wikipedia_tree_graph_theory)) is the largest level ([Definition 9](#def-tree-level)) of its vertices. We denote the height of a rooted tree $T$ by ${h\mathopen{}\left(T\right)\mathclose{}}$.
+
+> **NOTE:**
+>
+> Luvreet Sangha defines the height of an extended binary tree by recursion in [5.3.3 Height of Extended Binary Rooted Trees](https://www.youtube.com/watch?v=o07RYr9BYLA) (14 min) ([2024](#ref-sangha2024discrete)).
 
 > **NOTE:**
 >
@@ -279,6 +283,8 @@ Last modified: 2026-12-11 15:02:24 (PST)
 - [Definition 12 (Full](#def-full-m-ary-tree) $m$-ary tree)
 
 # References
+
+Sangha, Luvreet. 2024. *Discrete Math (Full Course), Math 51, Santa Clara University*. YouTube playlist. <https://www.youtube.com/playlist?list=PLShth7hrtLHOsT1pv0cvxP00rq1m6vETw>.
 
 Wikipedia contributors. 2026a. *M-Ary Tree — Wikipedia, the Free Encyclopedia*. <https://en.wikipedia.org/wiki/M-ary_tree>.
 

@@ -6,7 +6,7 @@ Relations between sets, and three ways to draw them
 
 Published
 
-Last modified: 2026-12-11 15:02:24 (PST)
+Last modified: 2026-12-15 17:01:19 (PST)
 
 What this page builds on in CSCI 201: arrows lead from earlier topics to this page's topics, in bold. See the [full topic map](https://morrison-lab.github.io/csci201/chapters/topic-map.html).
 
@@ -39,7 +39,7 @@ flowchart TB
 
 > **NOTE:**
 >
-> **Exercise 1 (Letters in words)** Let $W = {\mathopen{}\left\{\text{cat}, \text{dog}, \text{owl}\right\}\mathclose{}}$ be a set of words and $L = {\mathopen{}\left\{\text{c}, \text{d}, \text{o}, \text{t}\right\}\mathclose{}}$ a set of letters. List the ordered pairs $(w, x)$ in the Cartesian product $W \times L$ ([Definition 33 in Sets (Math for Computer Science)](https://morrison-lab.github.io/mcs/chapters/sets.html#def-cartesian-product)) for which the letter $x$ appears in the word $w$.
+> **Exercise 1 (Letters in words)** Let $W = {\mathopen{}\left\{\text{cat}, \text{dog}, \text{owl}\right\}\mathclose{}}$ be a set of words and $L = {\mathopen{}\left\{\text{c}, \text{d}, \text{o}, \text{t}\right\}\mathclose{}}$ a set of letters. List the ordered pairs $(w, x)$ in the [Cartesian product](https://morrison-lab.github.io/mcs/chapters/sets.html#def-cartesian-product) $W \times L$ for which the letter $x$ appears in the word $w$.
 
 > **NOTE:**
 >
@@ -61,11 +61,15 @@ flowchart TB
 
 > **NOTE:**
 >
-> **Definition 1 (Relation from one set to another)** Let $A$ and $B$ be sets ([Definition 1 in Sets (Math for Computer Science)](https://morrison-lab.github.io/mcs/chapters/sets.html#def-set)). A **relation from** $A$ to $B$ ([Wikipedia contributors 2026a](#ref-wikipedia_binary_relation)) is a subset ([Definition 15 in Sets (Math for Computer Science)](https://morrison-lab.github.io/mcs/chapters/sets.html#def-subset)) $R$ of the Cartesian product $A \times B$ ([Definition 33 in Sets (Math for Computer Science)](https://morrison-lab.github.io/mcs/chapters/sets.html#def-cartesian-product)). When $(a, b) \in R$, we write $a \mathrel{R} b$ and say that $a$ is related to $b$.
+> **Definition 1 (Relation from one set to another)** Let $A$ and $B$ be [sets](https://morrison-lab.github.io/mcs/chapters/sets.html#def-set). A **[relation](https://en.wiktionary.org/wiki/relation) from** $A$ to $B$ ([Wikipedia contributors 2026a](#ref-wikipedia_binary_relation)) is a [subset](https://morrison-lab.github.io/mcs/chapters/sets.html#def-subset) $R$ of the [Cartesian product](https://morrison-lab.github.io/mcs/chapters/sets.html#def-cartesian-product) $A \times B$. When $(a, b) \in R$, we write $a \mathrel{R} b$ and say that $a$ is related to $b$.
 
 > **NOTE:**
 >
-> **Example 1 (Words and their letters)** The pairs found in [Solution 1](#sol-word-letters) form a relation ([Definition 1](#def-binary-relation)) from $W$ to $L$,
+> Trefor Bazett defines a relation between two sets in [Relations between two sets](https://www.youtube.com/watch?v=0dzNlrNJYdc) (7 min) ([n.d.](#ref-bazettdiscrete)).
+
+> **NOTE:**
+>
+> **Example 1 (Words and their letters)** The pairs found in [Solution 1](#sol-word-letters) form a [relation from](#def-binary-relation) $W$ to $L$,
 >
 > $$H = {\mathopen{}\left\{(\text{cat}, \text{c}), (\text{cat}, \text{t}), (\text{dog}, \text{d}), (\text{dog}, \text{o}), (\text{owl}, \text{o})\right\}\mathclose{}},$$
 >
@@ -75,13 +79,19 @@ flowchart TB
 
 > **NOTE:**
 >
-> *Remark 1* (A relation on a set is a set of pairs). A relation $\sim$ on a set $S$ ([Definition 8 in Functions (Math for Computer Science)](https://morrison-lab.github.io/mcs/chapters/functions.html#def-relation)) decides, for each ordered pair $(a, b)$ of elements of $S$, whether $a \sim b$. The pairs for which it holds form the set ${\mathopen{}\left\{(a, b) \in S \times S : a \sim b\right\}\mathclose{}}$, which is a relation from $S$ to $S$ ([Definition 1](#def-binary-relation)). In the other direction, a subset $R \subseteq S \times S$ decides, for each pair, whether $a \mathrel{R} b$. So a relation on $S$ is the same as a relation from $S$ to $S$, and from here on we treat it as a subset of $S \times S$, named with a letter such as $R$ or with a symbol such as $\sim$.
->
-> For example, the relation $<$ on $\mathbb{R}$ of [Example 8 in Functions (Math for Computer Science)](https://morrison-lab.github.io/mcs/chapters/functions.html#exm-relation) is the set of points $(x, y)$ of the plane with $x < y$, which are the points above the line $y = x$.
+> *Remark 1* (A relation on a set is a set of pairs). A [relation](https://morrison-lab.github.io/mcs/chapters/functions.html#def-relation) $\sim$ on a set $S$ decides, for each ordered pair $(a, b)$ of elements of $S$, whether $a \sim b$. The pairs for which it holds form the set ${\mathopen{}\left\{(a, b) \in S \times S : a \sim b\right\}\mathclose{}}$, which is a [relation from](#def-binary-relation) $S$ to $S$. In the other direction, a subset $R \subseteq S \times S$ decides, for each pair, whether $a \mathrel{R} b$. So a relation on $S$ is the same as a relation from $S$ to $S$, and from here on we treat it as a subset of $S \times S$, named with a letter such as $R$ or with a symbol such as $\sim$.
 
 > **NOTE:**
 >
-> **Example 2 (Parents in a family)** Let $F = {\mathopen{}\left\{\text{Ada}, \text{Ben}, \text{Cora}, \text{Dev}, \text{Eva}\right\}\mathclose{}}$ be five people in a family, where Ada is the parent of Ben and of Cora, Ben is the parent of Dev, and Cora is the parent of Eva. The relation “is a parent of” on $F$ ([Remark 1](#rem-relation-on-set)) is the set of four pairs
+> **Example 2 (The relation** $<$ as a set of points) The relation $<$ on $\mathbb{R}$ of [Example 8 in Functions (Math for Computer Science)](https://morrison-lab.github.io/mcs/chapters/functions.html#exm-relation) is, as a subset of $\mathbb{R}\times \mathbb{R}$, the set of points $(x, y)$ of the plane with $x < y$. These are the points above the line $y = x$, as [Figure 1](#fig-less-than-plane) shows. So $(1, 2)$ is in the set, since $1 < 2$, and $(2, 1)$ is not.
+>
+> [![A square of the plane with x and y from -3 to 3, shaded above the dashed line y = x, with a filled dot at the point (1, 2) above the line and an open dot at the point (2, 1) below it.](../images/relations-less-than.svg)](../images/relations-less-than.svg "Figure 1: The relation < on \mathbb{R}, drawn as the shaded set of points (x, y) with x < y. The dashed line y = x is not part of the set.")
+>
+> Figure 1: The relation $<$ on $\mathbb{R}$, drawn as the shaded set of points $(x, y)$ with $x < y$. The dashed line $y = x$ is not part of the set.
+
+> **NOTE:**
+>
+> **Example 3 (Parents in a family)** Let $F = {\mathopen{}\left\{\text{Ada}, \text{Ben}, \text{Cora}, \text{Dev}, \text{Eva}\right\}\mathclose{}}$ be five people in a family, where Ada is the parent of Ben and of Cora, Ben is the parent of Dev, and Cora is the parent of Eva. The [relation](#rem-relation-on-set) “is a parent of” on $F$ is the set of four pairs
 >
 > $$P = {\mathopen{}\left\{(\text{Ada}, \text{Ben}), (\text{Ada}, \text{Cora}), (\text{Ben}, \text{Dev}), (\text{Cora}, \text{Eva})\right\}\mathclose{}}.$$
 >
@@ -91,7 +101,7 @@ flowchart TB
 
 > **NOTE:**
 >
-> **Exercise 2 (Rock, paper, scissors)** In the game rock, paper, scissors, rock beats scissors, scissors beats paper, and paper beats rock. Write the relation “beats” on the set $G = {\mathopen{}\left\{\text{rock}, \text{paper}, \text{scissors}\right\}\mathclose{}}$ as a set of ordered pairs ([Remark 1](#rem-relation-on-set)).
+> **Exercise 2 (Rock, paper, scissors)** In the game rock, paper, scissors, rock beats scissors, scissors beats paper, and paper beats rock. Write the relation “beats” on the set $G = {\mathopen{}\left\{\text{rock}, \text{paper}, \text{scissors}\right\}\mathclose{}}$ as a [set of ordered pairs](#rem-relation-on-set).
 
 > **NOTE:**
 >
@@ -103,7 +113,7 @@ flowchart TB
 
 > **NOTE:**
 >
-> **Example 3 (The relation “beats”)** By [Solution 2](#sol-beats), the relation “beats” on $G = {\mathopen{}\left\{\text{rock}, \text{paper}, \text{scissors}\right\}\mathclose{}}$ ([Remark 1](#rem-relation-on-set)) is
+> **Example 4 (The relation “beats”)** By [Solution 2](#sol-beats), the [relation](#rem-relation-on-set) “beats” on $G = {\mathopen{}\left\{\text{rock}, \text{paper}, \text{scissors}\right\}\mathclose{}}$ is
 >
 > $$B = {\mathopen{}\left\{(\text{rock}, \text{scissors}), (\text{scissors}, \text{paper}), (\text{paper}, \text{rock})\right\}\mathclose{}}.$$
 >
@@ -111,31 +121,31 @@ flowchart TB
 
 > **NOTE:**
 >
-> **Definition 2 (Arrow diagram)** Let $R$ be a relation from a set $A$ to a set $B$ ([Definition 1](#def-binary-relation)). The **[arrow](https://en.wiktionary.org/wiki/arrow) [diagram](https://en.wiktionary.org/wiki/diagram)** of $R$ draws the elements of $A$ in one column and the elements of $B$ in another, with an arrow from $a$ to $b$ for each pair $(a, b) \in R$.
+> **Definition 2 (Arrow diagram)** Let $R$ be a [relation from a set](#def-binary-relation) $A$ to a set $B$. The **[arrow](https://en.wiktionary.org/wiki/arrow) [diagram](https://en.wiktionary.org/wiki/diagram)** of $R$ draws the elements of $A$ in one column and the elements of $B$ in another, with an arrow from $a$ to $b$ for each pair $(a, b) \in R$.
 
 > **NOTE:**
 >
-> **Example 4 (An arrow diagram of words and letters)** [Figure 1](#fig-word-letters) is the arrow diagram ([Definition 2](#def-arrow-diagram)) of the relation $H$ of [Example 1](#exm-word-letters). Each of the five pairs of $H$ is one arrow. Two arrows leave cat, and two arrive at o.
+> **Example 5 (An arrow diagram of words and letters)** [Figure 2](#fig-word-letters) is the [arrow diagram](#def-arrow-diagram) of the relation $H$ of [Example 1](#exm-word-letters). Each of the five pairs of $H$ is one arrow. Two arrows leave cat, and two arrive at o.
 >
-> [![An arrow diagram with the words cat, dog and owl in a column on the left and the letters c, d, o and t in a column on the right, and arrows from cat to c, cat to t, dog to d, dog to o, and owl to o.](../images/relations-word-letters.png)](../images/relations-word-letters.png "Figure 1: The arrow diagram of the relation H from the words W to the letters L they contain.")
+> [![An arrow diagram with the words cat, dog and owl in a column on the left and the letters c, d, o and t in a column on the right, and arrows from cat to c, cat to t, dog to d, dog to o, and owl to o.](../images/relations-word-letters.png)](../images/relations-word-letters.png "Figure 2: The arrow diagram of the relation H from the words W to the letters L they contain.")
 >
-> Figure 1: The arrow diagram of the relation $H$ from the words $W$ to the letters $L$ they contain.
+> Figure 2: The arrow diagram of the relation $H$ from the words $W$ to the letters $L$ they contain.
 
 > **NOTE:**
 >
-> **Definition 3 (Directed graph of a relation)** Let $R$ be a relation on a set $A$ ([Remark 1](#rem-relation-on-set)). The **directed graph** of $R$ ([Wikipedia contributors 2026b](#ref-wikipedia_directed_graph)) draws each element of $A$ once, as a labeled point, with an arrow from $a$ to $b$ for each pair $(a, b) \in R$. A pair $(a, a)$ is drawn as an arrow that leaves $a$ and comes back to $a$.
+> **Definition 3 (Directed graph of a relation)** Let $R$ be a [relation on a set](#rem-relation-on-set) $A$. The **[directed graph](https://en.wiktionary.org/wiki/directed_graph)** of $R$ ([Wikipedia contributors 2026b](#ref-wikipedia_directed_graph)) draws each element of $A$ once, as a labeled point, with an arrow from $a$ to $b$ for each pair $(a, b) \in R$. A pair $(a, a)$ is drawn as an arrow that leaves $a$ and comes back to $a$.
 
 > **NOTE:**
 >
-> **Example 5 (The directed graph of “beats”)** [Figure 2](#fig-beats) is the directed graph ([Definition 3](#def-relation-digraph)) of the relation $B$ of [Example 3](#exm-beats). Each element of $G$ appears once, where an arrow diagram ([Definition 2](#def-arrow-diagram)) of $B$ would draw $G$ twice, once in each column. Starting from any element and following the arrows leads around the triangle, and back to the start after three arrows.
+> **Example 6 (The directed graph of “beats”)** [Figure 3](#fig-beats) is the [directed graph](#def-relation-digraph) of the relation $B$ of [Example 4](#exm-beats). Each element of $G$ appears once, where an [arrow diagram](#def-arrow-diagram) of $B$ would draw $G$ twice, once in each column. Starting from any element and following the arrows leads around the triangle, and back to the start after three arrows.
 >
-> [![A directed graph with points rock, paper and scissors at the corners of a triangle, and arrows from rock to scissors, from scissors to paper, and from paper to rock.](../images/relations-beats.png)](../images/relations-beats.png "Figure 2: The directed graph of the relation “beats” on G.")
+> [![A directed graph with points rock, paper and scissors at the corners of a triangle, and arrows from rock to scissors, from scissors to paper, and from paper to rock.](../images/relations-beats.png)](../images/relations-beats.png "Figure 3: The directed graph of the relation “beats” on G.")
 >
-> Figure 2: The directed graph of the relation “beats” on $G$.
+> Figure 3: The directed graph of the relation “beats” on $G$.
 
 > **NOTE:**
 >
-> **Definition 4 (Matrix of a relation)** Let $R$ be a relation from a finite set $A$ to a finite set $B$ ([Definition 10 in Sets (Math for Computer Science)](https://morrison-lab.github.io/mcs/chapters/sets.html#def-finite-set)), and list their elements in a chosen order as $A = {\mathopen{}\left\{a_1, \ldots, a_m\right\}\mathclose{}}$ and $B = {\mathopen{}\left\{b_1, \ldots, b_n\right\}\mathclose{}}$. The **matrix** of $R$ ([Wikipedia contributors 2026c](#ref-wikipedia_logical_matrix)) is the $m \times n$ matrix ([Definition: Matrix](https://morrison-lab.github.io/mds/linear-algebra-matrices.html#def-matrix)) $M_R$ whose entry in row $i$ and column $j$ is
+> **Definition 4 (Matrix of a relation)** Let $R$ be a [relation](#def-binary-relation) from a [finite set](https://morrison-lab.github.io/mcs/chapters/sets.html#def-finite-set) $A$ to a finite set $B$, and list their elements in a chosen order as $A = {\mathopen{}\left\{a_1, \ldots, a_m\right\}\mathclose{}}$ and $B = {\mathopen{}\left\{b_1, \ldots, b_n\right\}\mathclose{}}$. The **[matrix](https://en.wiktionary.org/wiki/matrix)** of $R$ ([Wikipedia contributors 2026c](#ref-wikipedia_logical_matrix)) is the $m \times n$ [matrix](https://morrison-lab.github.io/mds/linear-algebra-matrices.html#def-matrix) $M_R$ whose entry in row $i$ and column $j$ is
 >
 > $$m_{ij} \stackrel{\text{def}}{=}
 > \begin{cases}
@@ -148,7 +158,7 @@ flowchart TB
 
 > **NOTE:**
 >
-> **Example 6 (Matrices of two relations)** List the words of $W$ in the order cat, dog, owl, and the letters of $L$ in the order c, d, o, t. The relation $H$ of [Example 1](#exm-word-letters) has the matrix ([Definition 4](#def-relation-matrix))
+> **Example 7 (Matrices of two relations)** List the words of $W$ in the order cat, dog, owl, and the letters of $L$ in the order c, d, o, t. The [relation](#def-binary-relation) $H$ of [Example 1](#exm-word-letters) has the [matrix](#def-relation-matrix)
 >
 > $$M_H =
 > \begin{bmatrix}
@@ -159,9 +169,9 @@ flowchart TB
 > 0 & 0 & 1 & 0
 > \end{bmatrix}.$$
 >
-> Row 1, for cat, has a 1 in the columns for c and t, the two arrows that leave cat in [Figure 1](#fig-word-letters).
+> Row 1, for cat, has a 1 in the columns for c and t, the two arrows that leave cat in [Figure 2](#fig-word-letters).
 >
-> List $G$ in the order rock, paper, scissors. The relation $B$ of [Example 3](#exm-beats) has the matrix
+> List $G$ in the order rock, paper, scissors. The relation $B$ of [Example 4](#exm-beats) has the matrix
 >
 > $$M_B =
 > \begin{bmatrix}
@@ -201,6 +211,8 @@ flowchart TB
 - [Definition 4 (Matrix of a relation)](#def-relation-matrix)
 
 # References
+
+Bazett, Trefor. n.d. *Discrete Math (Full Course: Sets, Logic, Proofs, Probability, Graph Theory, Etc)*. YouTube playlist. <https://www.youtube.com/playlist?list=PLHXZ9OQGMqxersk8fUxiUMSIx0DBqsKZS>.
 
 Wikipedia contributors. 2026a. *Binary Relation — Wikipedia, the Free Encyclopedia*. <https://en.wikipedia.org/wiki/Binary_relation>.
 

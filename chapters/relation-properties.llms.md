@@ -6,7 +6,7 @@ Reflexive, symmetric, antisymmetric and transitive relations, and checking them 
 
 Published
 
-Last modified: 2026-12-11 15:02:24 (PST)
+Last modified: 2026-12-15 17:01:19 (PST)
 
 > **NOTE:**
 >
@@ -68,6 +68,10 @@ Last modified: 2026-12-11 15:02:24 (PST)
 
 > **NOTE:**
 >
+> MIT’s 6.042J turns to relations and partial orders, with scheduling as the application in [Lecture 11: Relations, Partial Orders, and Scheduling](https://www.youtube.com/watch?v=1nScXLQAQ9A) (64 min) ([Leighton and van Dijk 2010](#ref-leighton2010mcs)).
+
+> **NOTE:**
+>
 > **Example 6 (Antisymmetric or not)** By its contrapositive ([Definition 1 in Contrapositive and Contradiction (Math for Computer Science)](https://morrison-lab.github.io/mcs/chapters/contrapositive-contradiction.html#def-contrapositive)), a relation $R$ is antisymmetric ([Definition 3](#def-antisymmetric)) exactly when, for any two different elements $a \ne b$, at most one of $a \mathrel{R} b$ and $b \mathrel{R} a$ holds.
 >
 > - The relation $B$ of [Example: The relation “beats”](../chapters/relations.llms.md#exm-beats) is antisymmetric: no two different elements of $G$ beat each other.
@@ -78,6 +82,12 @@ Last modified: 2026-12-11 15:02:24 (PST)
 > **NOTE:**
 >
 > **Definition 4 (Transitive relation)** Let $\sim$ be a [relation](https://morrison-lab.github.io/mcs/chapters/functions.html#def-relation) on a [set](https://morrison-lab.github.io/mcs/chapters/sets.html#def-set) $S$. The relation $\sim$ is **transitive** ([Wikipedia contributors 2026d](#ref-wikipedia_transitive_relation)) if, for all $a, b, c \in S$, $a \sim b$ and $b \sim c$ together imply $a \sim c$.
+
+> **NOTE:**
+>
+> Trefor Bazett defines reflexive, symmetric and transitive relations in [Reflexive, Symmetric, and Transitive Relations on a Set](https://www.youtube.com/watch?v=q0xN_N7l_Kw) (7 min) ([n.d.](#ref-bazettdiscrete)).
+>
+> Trefor Bazett explains why checking these properties means checking every pair in [You need to check EVERY spot for reflexivity, symmetry, and transitivity](https://www.youtube.com/watch?v=TctNssYMXJE) (4 min) ([n.d.](#ref-bazettdiscrete)).
 
 > **NOTE:**
 >
@@ -192,6 +202,10 @@ Last modified: 2026-12-11 15:02:24 (PST)
 - [Definition 4 (Transitive relation)](#def-transitive)
 
 # References
+
+Bazett, Trefor. n.d. *Discrete Math (Full Course: Sets, Logic, Proofs, Probability, Graph Theory, Etc)*. YouTube playlist. <https://www.youtube.com/playlist?list=PLHXZ9OQGMqxersk8fUxiUMSIx0DBqsKZS>.
+
+Leighton, Tom, and Marten van Dijk. 2010. *6.042J Mathematics for Computer Science, Fall 2010: Video Lectures*. MIT OpenCourseWare. <https://ocw.mit.edu/courses/6-042j-mathematics-for-computer-science-fall-2010/video_galleries/video-lectures/>.
 
 Wikipedia contributors. 2026a. *Antisymmetric Relation — Wikipedia, the Free Encyclopedia*. <https://en.wikipedia.org/wiki/Antisymmetric_relation>.
 

@@ -6,7 +6,7 @@ Equivalence relations, equivalence classes, and the partitions they make
 
 Published
 
-Last modified: 2026-12-11 15:02:24 (PST)
+Last modified: 2026-12-15 17:01:19 (PST)
 
 > **NOTE:**
 >
@@ -25,6 +25,10 @@ Last modified: 2026-12-11 15:02:24 (PST)
 > **NOTE:**
 >
 > **Definition 1 (Equivalence relation)** Let $\sim$ be a [relation](https://morrison-lab.github.io/mcs/chapters/functions.html#def-relation) on a [set](https://morrison-lab.github.io/mcs/chapters/sets.html#def-set) $S$. The relation $\sim$ is an **[equivalence relation](https://en.wiktionary.org/wiki/equivalence_relation)** ([Wikipedia contributors 2026b](#ref-wikipedia_equivalence_relation)) if it is [reflexive](../chapters/relation-properties.llms.md#def-reflexive), [symmetric](../chapters/relation-properties.llms.md#def-symmetric-relation), and [transitive](../chapters/relation-properties.llms.md#def-transitive).
+
+> **NOTE:**
+>
+> Trefor Bazett defines equivalence relations in [Equivalence Relations](https://www.youtube.com/watch?v=T6RUxvJR8i4) (5 min) ([n.d.](#ref-bazettdiscrete)).
 
 > **NOTE:**
 >
@@ -251,6 +255,8 @@ Last modified: 2026-12-11 15:02:24 (PST)
 - [Definition 3 (Partition of a set)](#def-set-partition)
 
 # References
+
+Bazett, Trefor. n.d. *Discrete Math (Full Course: Sets, Logic, Proofs, Probability, Graph Theory, Etc)*. YouTube playlist. <https://www.youtube.com/playlist?list=PLHXZ9OQGMqxersk8fUxiUMSIx0DBqsKZS>.
 
 Wikipedia contributors. 2026a. *Equivalence Class — Wikipedia, the Free Encyclopedia*. <https://en.wikipedia.org/wiki/Equivalence_class>.
 

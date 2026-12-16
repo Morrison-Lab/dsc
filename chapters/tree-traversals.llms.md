@@ -6,7 +6,7 @@ Preorder, inorder, postorder and level order, and binary trees in Racket
 
 Published
 
-Last modified: 2026-12-11 15:02:24 (PST)
+Last modified: 2026-12-15 17:01:19 (PST)
 
 > **NOTE:**
 >
@@ -101,11 +101,11 @@ Last modified: 2026-12-11 15:02:24 (PST)
 
 > **NOTE:**
 >
-> *Proof*. We use structural induction ([Definition 10 in Recursion (Math for Computer Science)](https://morrison-lab.github.io/mcs/chapters/recursion.html#def-structural-induction)) on $T$.
+> *Proof*. We use structural induction ([Definition 15 in Recursion (Math for Computer Science)](https://morrison-lab.github.io/mcs/chapters/recursion.html#def-structural-induction)) on $T$.
 >
 > **Base case.** All three traversals of $\mathtt{nil}$ are $\mathtt{empty}$, of length $0 = \operatorname{size}(\mathtt{nil})$.
 >
-> **Inductive step.** Let $T = \operatorname{node}(x, L, R)$, where the three lengths for $L$ are $\operatorname{size}(L)$ and those for $R$ are $\operatorname{size}(R)$. By [Theorem 2 in Recursion (Math for Computer Science)](https://morrison-lab.github.io/mcs/chapters/recursion.html#thm-append-length) and the definition of $\operatorname{len}$, for the preorder ([Definition 1](#def-preorder)),
+> **Inductive step.** Let $T = \operatorname{node}(x, L, R)$, where the three lengths for $L$ are $\operatorname{size}(L)$ and those for $R$ are $\operatorname{size}(R)$. By [Theorem 4 in Recursion (Math for Computer Science)](https://morrison-lab.github.io/mcs/chapters/recursion.html#thm-append-length) and the definition of $\operatorname{len}$, for the preorder ([Definition 1](#def-preorder)),
 >
 > $$\begin{aligned}
 > & \operatorname{len}\mathopen{}\left(\operatorname{preorder}(T)\right)\mathclose{}

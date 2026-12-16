@@ -6,7 +6,7 @@ Vertices and edges, loops and parallel edges, directed graphs, and degree
 
 Published
 
-Last modified: 2026-12-11 15:02:24 (PST)
+Last modified: 2026-12-15 17:01:19 (PST)
 
 What this page builds on in CSCI 201: arrows lead from earlier topics to this page's topics, in bold. See the [full topic map](https://morrison-lab.github.io/csci201/chapters/topic-map.html).
 
@@ -65,6 +65,14 @@ flowchart TB
 > - for each edge, a set of one or two vertices, called the *endpoints* of the edge.
 >
 > An edge *joins* its endpoints. To stress that its edges have no direction, $G$ is also called an *undirected* graph.
+
+> **NOTE:**
+>
+> Trefor Bazett introduces graphs with the seven bridges of Konigsberg in [Intro to Graph Theory](https://www.youtube.com/watch?v=C7YrMRdLkqo) (6 min) ([n.d.](#ref-bazettdiscrete)).
+>
+> Luvreet Sangha defines a graph in [7.1.1 What is a Graph?](https://www.youtube.com/watch?v=iUMN9BdAnKE) (8 min) ([2024](#ref-sangha2024discrete)).
+>
+> MIT’s 6.042J introduces graphs and graph coloring in [Lecture 6: Graph Theory and Coloring](https://www.youtube.com/watch?v=h9wxtqoa1jY) (83 min) ([Leighton and van Dijk 2010](#ref-leighton2010mcs)).
 
 > **NOTE:**
 >
@@ -237,6 +245,10 @@ flowchart TB
 
 > **NOTE:**
 >
+> Trefor Bazett defines the degree of a vertex and proves a theorem about degrees in [Degree of Vertices](https://www.youtube.com/watch?v=WTNBNSUhSTY) (5 min) ([n.d.](#ref-bazettdiscrete)).
+
+> **NOTE:**
+>
 > **Example 10 (Checking the handshake theorem)** In the office graph ([Example 1](#exm-office-graph)), the degrees add up to 16 ([Solution 2](#sol-degree-sum)), and $2 {\mathopen{}\left|E\right|\mathclose{}} = 2 \cdot 8 = 16$. In the graph of [Example 2](#exm-loop-parallel), the degrees of [Example 9](#exm-degree) add up to $3 + 3 + 3 + 1 = 10$, and $2 {\mathopen{}\left|E\right|\mathclose{}} = 2 \cdot 5 = 10$, as [Theorem 1](#thm-handshake) says.
 
 > **NOTE:**
@@ -336,6 +348,12 @@ flowchart TB
 - [Definition 11 (In-degree)](#def-in-degree)
 
 # References
+
+Bazett, Trefor. n.d. *Discrete Math (Full Course: Sets, Logic, Proofs, Probability, Graph Theory, Etc)*. YouTube playlist. <https://www.youtube.com/playlist?list=PLHXZ9OQGMqxersk8fUxiUMSIx0DBqsKZS>.
+
+Leighton, Tom, and Marten van Dijk. 2010. *6.042J Mathematics for Computer Science, Fall 2010: Video Lectures*. MIT OpenCourseWare. <https://ocw.mit.edu/courses/6-042j-mathematics-for-computer-science-fall-2010/video_galleries/video-lectures/>.
+
+Sangha, Luvreet. 2024. *Discrete Math (Full Course), Math 51, Santa Clara University*. YouTube playlist. <https://www.youtube.com/playlist?list=PLShth7hrtLHOsT1pv0cvxP00rq1m6vETw>.
 
 Wikipedia contributors. 2026a. *Degree (Graph Theory) — Wikipedia, the Free Encyclopedia*. <https://en.wikipedia.org/wiki/Degree_(graph_theory)>.
 

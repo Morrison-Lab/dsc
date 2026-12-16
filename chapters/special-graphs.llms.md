@@ -6,7 +6,7 @@ Complete, cycle and bipartite graphs, subgraphs, isomorphic graphs, and adjacenc
 
 Published
 
-Last modified: 2026-12-11 15:02:24 (PST)
+Last modified: 2026-12-15 17:01:19 (PST)
 
 > **NOTE:**
 >
@@ -34,6 +34,12 @@ Last modified: 2026-12-11 15:02:24 (PST)
 
 > **NOTE:**
 >
+> Trefor Bazett defines complete and connected graphs and subgraphs in [Properties in Graph Theory: Complete, Connected, Subgraph, Induced Subgraph](https://www.youtube.com/watch?v=gC0RNpD2P1Y) (4 min) ([n.d.](#ref-bazettdiscrete)).
+>
+> Luvreet Sangha defines the complete graph in [7.1.2 Complete Graph](https://www.youtube.com/watch?v=CmboZqIzsfI) (9 min) ([2024](#ref-sangha2024discrete)).
+
+> **NOTE:**
+>
 > **Example 1 (The tournament graph)** The graph of [Solution 1](#sol-round-robin), with a vertex for each member and an edge for each game, is a complete graph on 8 vertices, $K_8$ ([Definition 1](#def-complete-graph)).
 
 > **NOTE:**
@@ -51,6 +57,10 @@ Last modified: 2026-12-11 15:02:24 (PST)
 > **NOTE:**
 >
 > **Definition 3 (Bipartite graph)** A graph $G = (V, E)$ ([Definition: Graph](../chapters/graphs.llms.md#def-graph-vertices-edges)) is **bipartite** ([Wikipedia contributors 2026c](#ref-wikipedia_bipartite_graph)) if there are two sets $V_1$ and $V_2$ with $V_1 \cup V_2 = V$ and $V_1 \cap V_2 = \emptyset$ ([Definition 35 in Sets (Math for Computer Science)](https://morrison-lab.github.io/mcs/chapters/sets.html#def-union), [Definition 37 in Sets (Math for Computer Science)](https://morrison-lab.github.io/mcs/chapters/sets.html#def-intersection)), such that every edge has one endpoint in $V_1$ and the other endpoint in $V_2$.
+
+> **NOTE:**
+>
+> Luvreet Sangha defines bipartite graphs in [7.1.6 Bipartite Graphs](https://www.youtube.com/watch?v=Fn5YJhGOJVg) (11 min) ([2024](#ref-sangha2024discrete)).
 
 > **NOTE:**
 >
@@ -113,6 +123,10 @@ Last modified: 2026-12-11 15:02:24 (PST)
 > f(u) \text{ and } f(v) \text{ are adjacent in } H$$
 >
 > ([Definition: Adjacent vertices (neighbors)](../chapters/graphs.llms.md#def-adjacent)). $G$ and $H$ are *isomorphic*, written $G \cong H$, when there is an isomorphism from $G$ to $H$. The word comes from the Greek *isos*, “equal”, and *morphē*, “form”: isomorphic graphs have the same form and differ only in the names of their vertices.
+
+> **NOTE:**
+>
+> Luvreet Sangha defines graph isomorphisms in [7.1.9 Graph Isomorphisms](https://www.youtube.com/watch?v=IHKElSRkuc0) (15 min) ([2024](#ref-sangha2024discrete)).
 
 > **NOTE:**
 >
@@ -293,6 +307,10 @@ Last modified: 2026-12-11 15:02:24 (PST)
 - [Definition 7 (Adjacency matrix)](#def-adjacency-matrix)
 
 # References
+
+Bazett, Trefor. n.d. *Discrete Math (Full Course: Sets, Logic, Proofs, Probability, Graph Theory, Etc)*. YouTube playlist. <https://www.youtube.com/playlist?list=PLHXZ9OQGMqxersk8fUxiUMSIx0DBqsKZS>.
+
+Sangha, Luvreet. 2024. *Discrete Math (Full Course), Math 51, Santa Clara University*. YouTube playlist. <https://www.youtube.com/playlist?list=PLShth7hrtLHOsT1pv0cvxP00rq1m6vETw>.
 
 Wikipedia contributors. 2026a. *Adjacency List — Wikipedia, the Free Encyclopedia*. <https://en.wikipedia.org/wiki/Adjacency_list>.
 

@@ -6,7 +6,7 @@ The inverse of a relation, composing relations, and the powers of a relation
 
 Published
 
-Last modified: 2026-12-11 15:02:24 (PST)
+Last modified: 2026-12-15 17:01:19 (PST)
 
 > **NOTE:**
 >
@@ -37,6 +37,10 @@ Last modified: 2026-12-11 15:02:24 (PST)
 > **Definition 1 (Inverse relation (converse relation))** Let $R$ be a relation from a set $A$ to a set $B$ ([Definition: Relation from one set to another](../chapters/relations.llms.md#def-binary-relation)). The **inverse** of $R$ ([Wikipedia contributors 2026b](#ref-wikipedia_converse_relation)) (also called the **converse** of $R$) is the relation from $B$ to $A$ that reverses each pair of $R$:
 >
 > $$R^{-1} \stackrel{\text{def}}{=}{\mathopen{}\left\{(b, a) : (a, b) \in R\right\}\mathclose{}}.$$
+
+> **NOTE:**
+>
+> Trefor Bazett defines the inverse of a relation in [Relations and their Inverses](https://www.youtube.com/watch?v=cQiyDUiIcOQ) (3 min) ([n.d.](#ref-bazettdiscrete)).
 
 > **NOTE:**
 >
@@ -143,6 +147,8 @@ Last modified: 2026-12-11 15:02:24 (PST)
 - [Definition 3 (Power of a relation)](#def-relation-power)
 
 # References
+
+Bazett, Trefor. n.d. *Discrete Math (Full Course: Sets, Logic, Proofs, Probability, Graph Theory, Etc)*. YouTube playlist. <https://www.youtube.com/playlist?list=PLHXZ9OQGMqxersk8fUxiUMSIx0DBqsKZS>.
 
 Wikipedia contributors. 2026a. *Composition of Relations — Wikipedia, the Free Encyclopedia*. <https://en.wikipedia.org/wiki/Composition_of_relations>.
 
