@@ -54,6 +54,9 @@ filters:
 format:
   pdf:
     filters:
+      # Converts SVG figures to PDF under a media-bag name with no "../",
+      # which Quarto's own conversion gets wrong for a subfile's figure (dsc#38).
+      - svg-to-pdf.lua
       - Morrison-Lab/callouty-theorem
       # Listed by path: see tools/install-extensions.py.
       - _extensions/coatless-quarto/custom-callout/customcallout.lua
