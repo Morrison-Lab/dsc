@@ -56,6 +56,8 @@ Authoritative style guides:
   mcs is the source: change these there and copy them back
 - `tools/install-extensions.py` --- `pre-render` step that fetches `coatless-quarto/custom-callout`, which publishes no license, so it is not vendored
 - `label-first.lua` --- PDF only: moves each remark's and solution's `\label` next to its title, so a split callout box cannot drop it
+- `svg-to-pdf.lua` --- PDF only: converts each SVG figure to PDF with `rsvg-convert` before Quarto does,
+  because Quarto 1.11's own conversion names a subfile's `../images/<name>.svg` figure `<page>_files/mediabag/../images/<name>.pdf`, which LaTeX cannot open ([dsc#38](https://github.com/Morrison-Lab/dsc/issues/38))
 - `tabset-code-in-tabs.html` --- puts each folded code cell inside the language tab it belongs to
 - `R/`, `man/`, `DESCRIPTION`, `NAMESPACE` --- the project is also a small R package
 - `references.bib` --- BibTeX bibliography
