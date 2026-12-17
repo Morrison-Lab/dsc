@@ -1,7 +1,7 @@
 ::: {.reading #read-graphs-more title="More free books on graphs"}
 - [*Applied Combinatorics*](https://www.appliedcombinatorics.org/), by Mitchel Keller and William Trotter,
   is free online under a [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/) license.
-  Its Chapter 5 covers graph theory.
+  Its Chapter 5 [covers](https://en.wiktionary.org/wiki/cover) [graph](#def-graph-vertices-edges) theory.
   Its Chapter 12 covers graph algorithms.
 - [OpenDSA](https://opendsa-server.cs.vt.edu/) is a free online textbook project under the MIT License.
   It steps through graph traversals in interactive visualizations.
