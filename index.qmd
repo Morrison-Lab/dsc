@@ -44,7 +44,7 @@ The notes are available in multiple formats:
 The notes are released under the
 [Creative Commons Attribution-ShareAlike 4.0 International](https://creativecommons.org/licenses/by-sa/4.0/) license (CC BY-SA 4.0),
 and their code under the MIT License.
-The `LICENSE.md` file in the [repository](https://github.com/Morrison-Lab/dsc) says which [covers](https://en.wiktionary.org/wiki/cover) what.
+The `LICENSE.md` file in the [repository](https://github.com/Morrison-Lab/dsc) says which license applies to what.
 
 ## References {.unnumbered}
 
