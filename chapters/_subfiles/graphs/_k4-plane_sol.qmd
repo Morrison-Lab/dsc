@@ -10,6 +10,7 @@ so no two of the six edges cross (@fig-k4-plane).
 ```{r}
 #| label: fig-k4-plane
 #| fig-cap: "A drawing of $K_4$ in which no two edges cross"
+#| fig-alt: "Four vertices labeled a, b, c and d. Vertices a, b and c are the corners of a triangle whose sides are three edges, and d sits inside the triangle, joined to each corner by a straight edge. No two of the six edges cross."
 #| fig-width: 4
 #| fig-height: 3.5
 par(mar = rep(0, 4))
