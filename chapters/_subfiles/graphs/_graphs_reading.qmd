@@ -5,4 +5,7 @@
   for Yale's CPSC 202, cover graphs in Chapter 10.
 - Alan Doerr and Kenneth Levasseur's [*Applied Discrete Structures*](https://discretemath.org/)
   covers graphs in Chapter 9, with computations in SageMath.
+- Miller's [*Discrete Mathematics for Computer Science*](https://icsatkcc.github.io/DM4CS/dm4cs.html)
+  covers graphs in Chapter 15, with [traversals](https://icsatkcc.github.io/DM4CS/s-traversals.html), [graph optimization](https://icsatkcc.github.io/DM4CS/s-graph-optimization.html),
+  and [planarity and colorings](https://icsatkcc.github.io/DM4CS/s-planarity-and-colorings.html) in Sections 15.4 to 15.6.
 :::
