@@ -6,7 +6,7 @@ Graphs in Racket, breadth-first search and depth-first search
 
 Published
 
-Last modified: 2026-12-17 14:33:44 (PST)
+Last modified: 2026-12-17 14:54:17 (PST)
 
 What this page builds on in CSCI 201: arrows lead from earlier topics to this page's topics, in bold. See the [full topic map](https://morrison-lab.github.io/csci201/chapters/topic-map.html).
 
@@ -344,7 +344,7 @@ flowchart TB
 
 > **NOTE:**
 >
-> - [*Applied Combinatorics*](https://www.appliedcombinatorics.org/), by Mitchel Keller and William Trotter, is free online under a [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/) license. Its Chapter 5 [covers](https://en.wiktionary.org/wiki/cover) [graph](../chapters/graphs.llms.md#def-graph-vertices-edges) theory. Its Chapter 12 covers graph algorithms.
+> - [*Applied Combinatorics*](https://www.appliedcombinatorics.org/), by Mitchel Keller and William Trotter, is free online under a [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/) license. Its Chapter 5 is on [graph](../chapters/graphs.llms.md#def-graph-vertices-edges) theory. Its Chapter 12 is on graph algorithms.
 > - [OpenDSA](https://opendsa-server.cs.vt.edu/) is a free online textbook project under the MIT License. It steps through graph traversals in interactive visualizations.
 
 > **NOTE:**
