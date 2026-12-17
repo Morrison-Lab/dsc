@@ -16,7 +16,7 @@ Drawings without crossings, Euler’s formula, and coloring planar graphs
 
 Published
 
-Last modified: 2026-12-17 14:58:05 (PST)
+Last modified: 2026-12-17 15:38:27 (PST)
 
 > **NOTE:**
 >
@@ -49,7 +49,7 @@ Last modified: 2026-12-17 14:58:05 (PST)
 > text(x, y, names(x))
 > ```
 >
-> [![](planar-graphs_files/figure-html/fig-k4-plane-1.png)](planar-graphs_files/figure-html/fig-k4-plane-1.png "Figure 1: A drawing of K_4 in which no two edges cross")
+> [![Four vertices labeled a, b, c and d. Vertices a, b and c are the corners of a triangle whose sides are three edges, and d sits inside the triangle, joined to each corner by a straight edge. No two of the six edges cross.](planar-graphs_files/figure-html/fig-k4-plane-1.png)](planar-graphs_files/figure-html/fig-k4-plane-1.png "Figure 1: A drawing of K_4 in which no two edges cross")
 >
 > Figure 1: A drawing of $K_4$ in which no two edges cross
 
