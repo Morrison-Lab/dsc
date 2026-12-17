@@ -6,7 +6,7 @@ Vertices and edges, loops and parallel edges, directed graphs, and degree
 
 Published
 
-Last modified: 2026-12-16 02:43:25 (PST)
+Last modified: 2026-12-17 03:09:13 (PST)
 
 What this page builds on in CSCI 201: arrows lead from earlier topics to this page's topics, in bold. See the [full topic map](https://morrison-lab.github.io/csci201/chapters/topic-map.html).
 
@@ -60,7 +60,7 @@ flowchart TB
 >
 > **Definition 1 (Graph)** A **[graph](https://en.wiktionary.org/wiki/graph)** $G = (V, E)$ ([Wikipedia contributors 2026c](#ref-wikipedia_graph_discrete_mathematics)) consists of
 >
-> - a nonempty finite set $V$ ([Definition 10 in Sets (Math for Computer Science)](https://morrison-lab.github.io/mcs/chapters/sets.html#def-finite-set)), whose elements are called the *vertices* of $G$;
+> - a nonempty finite set $V$ ([Definition 11 in Sets (Math for Computer Science)](https://morrison-lab.github.io/mcs/chapters/sets.html#def-finite-set)), whose elements are called the *vertices* of $G$;
 > - a finite set $E$, whose elements are called the *edges* of $G$;
 > - for each edge, a set of one or two vertices, called the *endpoints* of the edge.
 >
@@ -147,7 +147,7 @@ flowchart TB
 > - a finite set $E$ of edges;
 > - for each edge, a vertex where it *starts* and a vertex where it *ends*.
 >
-> An edge that starts at $u$ and ends at $v$ goes *from* $u$ *to* $v$. Two different edges of a directed graph are parallel edges ([Definition 3](#def-parallel-edges)) if they start at the same vertex and end at the same vertex. When $G$ has no parallel edges, we write each edge from $u$ to $v$ as the ordered pair $(u, v)$ ([Definition 31 in Sets (Math for Computer Science)](https://morrison-lab.github.io/mcs/chapters/sets.html#def-ordered-pair)). An edge that starts and ends at the same vertex is a loop, as in [Definition 2](#def-graph-loop).
+> An edge that starts at $u$ and ends at $v$ goes *from* $u$ *to* $v$. Two different edges of a directed graph are parallel edges ([Definition 3](#def-parallel-edges)) if they start at the same vertex and end at the same vertex. When $G$ has no parallel edges, we write each edge from $u$ to $v$ as the ordered pair $(u, v)$ ([Definition 16 in Sets (Math for Computer Science)](https://morrison-lab.github.io/mcs/chapters/sets.html#def-ordered-pair)). An edge that starts and ends at the same vertex is a loop, as in [Definition 2](#def-graph-loop).
 
 > **NOTE:**
 >
@@ -231,7 +231,7 @@ flowchart TB
 >
 > $$\sum_{v \in V} \deg(v) = 2 {\mathopen{}\left|E\right|\mathclose{}},$$
 >
-> where $\deg(v)$ is the degree ([Definition 9](#def-degree)) of $v$ and ${\mathopen{}\left|E\right|\mathclose{}}$ is the number of edges ([Definition 11 in Sets (Math for Computer Science)](https://morrison-lab.github.io/mcs/chapters/sets.html#def-cardinality)). It is called the handshake theorem ([Wikipedia contributors 2026d](#ref-wikipedia_handshaking_lemma)) because, when the vertices are the people at a party and the edges are the handshakes between them, it says that the numbers of hands that the people shook add up to twice the number of handshakes.
+> where $\deg(v)$ is the degree ([Definition 9](#def-degree)) of $v$ and ${\mathopen{}\left|E\right|\mathclose{}}$ is the number of edges ([Definition 12 in Sets (Math for Computer Science)](https://morrison-lab.github.io/mcs/chapters/sets.html#def-cardinality)). It is called the handshake theorem ([Wikipedia contributors 2026d](#ref-wikipedia_handshaking_lemma)) because, when the vertices are the people at a party and the edges are the handshakes between them, it says that the numbers of hands that the people shook add up to twice the number of handshakes.
 
 > **NOTE:**
 >

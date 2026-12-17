@@ -6,7 +6,7 @@ A function as a relation with one output for each input, and injective, surjecti
 
 Published
 
-Last modified: 2026-12-16 02:43:25 (PST)
+Last modified: 2026-12-17 03:09:13 (PST)
 
 > **NOTE:**
 >
@@ -30,7 +30,7 @@ Last modified: 2026-12-16 02:43:25 (PST)
 
 > **NOTE:**
 >
-> **Example 1 (The graph of a length function)** Let $\operatorname{len}_K : K \to \mathbb{N}$ ([Definition 1 in Functions (Math for Computer Science)](https://morrison-lab.github.io/mcs/chapters/functions.html#def-function), [Definition 3 in Sets (Math for Computer Science)](https://morrison-lab.github.io/mcs/chapters/sets.html#def-natural-numbers)) give the length of each word of the set $K$ of [Exercise: Words of the same length](../chapters/equivalence-relations.llms.md#exr-same-length), so $\operatorname{len}_K(a) = \operatorname{len}(a)$, as in [Example: Having the same length is an equivalence relation](../chapters/equivalence-relations.llms.md#exm-same-length). Its [domain](https://morrison-lab.github.io/mcs/chapters/functions.html#def-domain) is $K$ and its [codomain](https://morrison-lab.github.io/mcs/chapters/functions.html#def-codomain) is $\mathbb{N}$. Its graph ([Definition 11 in Functions (Math for Computer Science)](https://morrison-lab.github.io/mcs/chapters/functions.html#def-graph)) is the set of six pairs
+> **Example 1 (The graph of a length function)** Let $\operatorname{len}_K : K \to \mathbb{N}$ ([Definition 1 in Functions (Math for Computer Science)](https://morrison-lab.github.io/mcs/chapters/functions.html#def-function), [Definition 4 in Sets (Math for Computer Science)](https://morrison-lab.github.io/mcs/chapters/sets.html#def-natural-numbers)) give the length of each word of the set $K$ of [Exercise: Words of the same length](../chapters/equivalence-relations.llms.md#exr-same-length), so $\operatorname{len}_K(a) = \operatorname{len}(a)$, as in [Example: Having the same length is an equivalence relation](../chapters/equivalence-relations.llms.md#exm-same-length). Its [domain](https://morrison-lab.github.io/mcs/chapters/functions.html#def-domain) is $K$ and its [codomain](https://morrison-lab.github.io/mcs/chapters/functions.html#def-codomain) is $\mathbb{N}$. Its graph ([Definition 11 in Functions (Math for Computer Science)](https://morrison-lab.github.io/mcs/chapters/functions.html#def-graph)) is the set of six pairs
 >
 > $${\mathopen{}\left\{(\text{if}, 2), (\text{let}, 3), (\text{cond}, 4), (\text{list}, 4), (\text{cons}, 4), (\text{define}, 6)\right\}\mathclose{}},$$
 >
@@ -46,7 +46,7 @@ Last modified: 2026-12-16 02:43:25 (PST)
 
 > **NOTE:**
 >
-> *Proof*. ($\Rightarrow$) Suppose $R = {\mathopen{}\left\{(a, f(a)) : a \in A\right\}\mathclose{}}$ for a function $f : A \to B$, and let $a \in A$. Then $a \mathrel{R} f(a)$. If also $a \mathrel{R} b$, then $(a, b) = (a', f(a'))$ for some $a' \in A$, so $a' = a$ and $b = f(a)$ ([Definition 31 in Sets (Math for Computer Science)](https://morrison-lab.github.io/mcs/chapters/sets.html#def-ordered-pair)). So $f(a)$ is the only element of $B$ related to $a$.
+> *Proof*. ($\Rightarrow$) Suppose $R = {\mathopen{}\left\{(a, f(a)) : a \in A\right\}\mathclose{}}$ for a function $f : A \to B$, and let $a \in A$. Then $a \mathrel{R} f(a)$. If also $a \mathrel{R} b$, then $(a, b) = (a', f(a'))$ for some $a' \in A$, so $a' = a$ and $b = f(a)$ ([Definition 16 in Sets (Math for Computer Science)](https://morrison-lab.github.io/mcs/chapters/sets.html#def-ordered-pair)). So $f(a)$ is the only element of $B$ related to $a$.
 >
 > ($\Leftarrow$) Suppose each $a \in A$ is related to exactly one element of $B$, and let $f(a)$ be that element. Then $f$ assigns exactly one element of $B$ to each $a \in A$, so it is a function $f : A \to B$. Its graph is $R$, since $(a, b) \in R$ exactly when $b$ is the element related to $a$, which is $f(a)$.
 >

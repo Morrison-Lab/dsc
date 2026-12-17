@@ -6,7 +6,7 @@ Relations between sets, and three ways to draw them
 
 Published
 
-Last modified: 2026-12-16 02:43:25 (PST)
+Last modified: 2026-12-17 03:09:13 (PST)
 
 What this page builds on in CSCI 201: arrows lead from earlier topics to this page's topics, in bold. See the [full topic map](https://morrison-lab.github.io/csci201/chapters/topic-map.html).
 
@@ -61,7 +61,7 @@ flowchart TB
 
 > **NOTE:**
 >
-> **Definition 1 (Relation from one set to another)** Let $A$ and $B$ be [sets](https://morrison-lab.github.io/mcs/chapters/sets.html#def-set). A **[relation](https://en.wiktionary.org/wiki/relation) from** $A$ to $B$ ([Wikipedia contributors 2026a](#ref-wikipedia_binary_relation)) is a [subset](https://morrison-lab.github.io/mcs/chapters/sets.html#def-subset) $R$ of the [Cartesian product](https://morrison-lab.github.io/mcs/chapters/sets.html#def-cartesian-product) $A \times B$. When $(a, b) \in R$, we write $a \mathrel{R} b$ and say that $a$ is related to $b$.
+> **Definition 1 (Relation from one set to another)** Let $A$ and $B$ be [sets](https://morrison-lab.github.io/mcs/chapters/sets.html#def-set). A **[relation](https://en.wiktionary.org/wiki/relation) from** $A$ to $B$ ([Wikipedia contributors 2026a](#ref-wikipedia_binary_relation)) is a [subset](https://morrison-lab.github.io/mcs/chapters/subsets.html#def-subset) $R$ of the [Cartesian product](https://morrison-lab.github.io/mcs/chapters/sets.html#def-cartesian-product) $A \times B$. When $(a, b) \in R$, we write $a \mathrel{R} b$ and say that $a$ is related to $b$.
 
 > **NOTE:**
 >

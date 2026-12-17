@@ -6,7 +6,7 @@ Reflexive, symmetric, antisymmetric and transitive relations, and checking them 
 
 Published
 
-Last modified: 2026-12-16 02:43:25 (PST)
+Last modified: 2026-12-17 03:09:13 (PST)
 
 > **NOTE:**
 >
@@ -77,7 +77,7 @@ Last modified: 2026-12-16 02:43:25 (PST)
 > - The relation $B$ of [Example: The relation “beats”](../chapters/relations.llms.md#exm-beats) is antisymmetric: no two different elements of $G$ beat each other.
 > - The relation $P$ of [Example: Parents in a family](../chapters/relations.llms.md#exm-parent) is antisymmetric: no two people of $F$ are each other’s parent.
 > - The relation $T$ of [Example 1](#exm-shares-letter) is not antisymmetric: $\text{cat} \mathrel{T} \text{cow}$ and $\text{cow} \mathrel{T} \text{cat}$, but cat and cow are different words.
-> - For a set $U$, the relation $\subseteq$ ([Definition 15 in Sets (Math for Computer Science)](https://morrison-lab.github.io/mcs/chapters/sets.html#def-subset)) on the power set $\mathcal{P}(U)$ ([Definition 26 in Sets (Math for Computer Science)](https://morrison-lab.github.io/mcs/chapters/sets.html#def-power-set)) is antisymmetric: if $X \subseteq Y$ and $Y \subseteq X$, then $X = Y$, by [Theorem 2 in Proofs with Sets (Math for Computer Science)](https://morrison-lab.github.io/mcs/chapters/set-proofs.html#thm-double-inclusion).
+> - For a set $U$, the relation $\subseteq$ ([Definition 1 in Subsets (Math for Computer Science)](https://morrison-lab.github.io/mcs/chapters/subsets.html#def-subset)) on the power set $\mathcal{P}(U)$ ([Definition 12 in Subsets (Math for Computer Science)](https://morrison-lab.github.io/mcs/chapters/subsets.html#def-power-set)) is antisymmetric: if $X \subseteq Y$ and $Y \subseteq X$, then $X = Y$, by [Theorem 2 in Proofs with Sets (Math for Computer Science)](https://morrison-lab.github.io/mcs/chapters/set-proofs.html#thm-double-inclusion).
 
 > **NOTE:**
 >

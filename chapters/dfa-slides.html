@@ -273,7 +273,7 @@
 <div class="quarto-title-authors">
 </div>
 
-  <p class="date">Last modified: 2026-12-16 02:43:25 (PST)</p>
+  <p class="date">Last modified: 2026-12-17 03:09:13 (PST)</p>
 </section>
 <section class="slide level2">
 
@@ -315,7 +315,7 @@
 <section class="slide level2">
 
 <div id="def-dfa" class="theorem definition">
-<p><span class="theorem-title"><strong>Definition 1 (Deterministic finite automaton (DFA))</strong></span> A <strong>deterministic finite automaton</strong>, or <strong>DFA</strong>, <span class="citation" data-cites="wikipedia_deterministic_finite_automaton">(<a href="#/references" role="doc-biblioref" onclick="">Wikipedia contributors 2026a</a>)</span> <span class="math inline">\(M = (S, \Sigma, \delta, s_0, F)\)</span> is a state machine <span class="math inline">\((S, \Sigma, \delta, s_0)\)</span> (<a href="../chapters/automata.html#def-state-machine">Definition: State machine</a>) together with a subset (<a href="https://morrison-lab.github.io/mcs/chapters/sets.html#def-subset" class="cross-site-xref">Definition&nbsp;15 in Sets (Math for Computer Science)</a>) <span class="math inline">\(F \subseteq S\)</span>, whose elements are called <em>accepting states</em>. Its state diagram is the state diagram (<a href="../chapters/automata.html#def-state-diagram">Definition: State diagram</a>) of the state machine, with each accepting state drawn as a double circle.</p>
+<p><span class="theorem-title"><strong>Definition 1 (Deterministic finite automaton (DFA))</strong></span> A <strong>deterministic finite automaton</strong>, or <strong>DFA</strong>, <span class="citation" data-cites="wikipedia_deterministic_finite_automaton">(<a href="#/references" role="doc-biblioref" onclick="">Wikipedia contributors 2026a</a>)</span> <span class="math inline">\(M = (S, \Sigma, \delta, s_0, F)\)</span> is a state machine <span class="math inline">\((S, \Sigma, \delta, s_0)\)</span> (<a href="../chapters/automata.html#def-state-machine">Definition: State machine</a>) together with a subset (<a href="https://morrison-lab.github.io/mcs/chapters/subsets.html#def-subset" class="cross-site-xref">Definition&nbsp;1 in Subsets (Math for Computer Science)</a>) <span class="math inline">\(F \subseteq S\)</span>, whose elements are called <em>accepting states</em>. Its state diagram is the state diagram (<a href="../chapters/automata.html#def-state-diagram">Definition: State diagram</a>) of the state machine, with each accepting state drawn as a double circle.</p>
 <p>It is <em>deterministic</em> because each state and input give exactly one next state, <span class="math inline">\(\delta(s, x)\)</span>.</p>
 </div>
 </section>
@@ -407,7 +407,7 @@ Figure&nbsp;2: The door as a DFA whose one accepting state is open.
 <section class="slide level2">
 
 <div id="def-formal-language" class="theorem definition">
-<p><span class="theorem-title"><strong>Definition 3 (Language)</strong></span> A <strong><a href="https://en.wiktionary.org/wiki/language">language</a></strong> over an alphabet <span class="math inline">\(\Sigma\)</span> (<a href="https://morrison-lab.github.io/mcs/chapters/recursion.html#def-alphabet" class="cross-site-xref">Definition&nbsp;3 in Recursion (Math for Computer Science)</a>) <span class="citation" data-cites="wikipedia_formal_language">(<a href="#/references" role="doc-biblioref" onclick="">Wikipedia contributors 2026b</a>)</span> is a subset (<a href="https://morrison-lab.github.io/mcs/chapters/sets.html#def-subset" class="cross-site-xref">Definition&nbsp;15 in Sets (Math for Computer Science)</a>) of <span class="math inline">\(\Sigma^*\)</span>, the set of all strings over <span class="math inline">\(\Sigma\)</span> (<a href="https://morrison-lab.github.io/mcs/chapters/recursion.html#def-string" class="cross-site-xref">Definition&nbsp;4 in Recursion (Math for Computer Science)</a>).</p>
+<p><span class="theorem-title"><strong>Definition 3 (Language)</strong></span> A <strong><a href="https://en.wiktionary.org/wiki/language">language</a></strong> over an alphabet <span class="math inline">\(\Sigma\)</span> (<a href="https://morrison-lab.github.io/mcs/chapters/recursion.html#def-alphabet" class="cross-site-xref">Definition&nbsp;3 in Recursion (Math for Computer Science)</a>) <span class="citation" data-cites="wikipedia_formal_language">(<a href="#/references" role="doc-biblioref" onclick="">Wikipedia contributors 2026b</a>)</span> is a subset (<a href="https://morrison-lab.github.io/mcs/chapters/subsets.html#def-subset" class="cross-site-xref">Definition&nbsp;1 in Subsets (Math for Computer Science)</a>) of <span class="math inline">\(\Sigma^*\)</span>, the set of all strings over <span class="math inline">\(\Sigma\)</span> (<a href="https://morrison-lab.github.io/mcs/chapters/recursion.html#def-string" class="cross-site-xref">Definition&nbsp;4 in Recursion (Math for Computer Science)</a>).</p>
 </div>
 </section>
 <section class="slide level2">
@@ -415,7 +415,7 @@ Figure&nbsp;2: The door as a DFA whose one accepting state is open.
 <div id="exm-formal-language" class="theorem example">
 <p><span class="theorem-title"><strong>Example 4 (Languages over a and b)</strong></span> Let <span class="math inline">\(\Sigma = {\mathopen{}\left\{\mathtt{a}, \mathtt{b}\right\}\mathclose{}}\)</span>. Each of these sets is a language (<a href="#/def-formal-language" class="quarto-xref">Definition&nbsp;3</a>) over <span class="math inline">\(\Sigma\)</span>:</p>
 <ul>
-<li>the empty set <span class="math inline">\(\emptyset\)</span> (<a href="https://morrison-lab.github.io/mcs/chapters/sets.html#def-empty-set" class="cross-site-xref">Definition&nbsp;8 in Sets (Math for Computer Science)</a>), which has no strings;</li>
+<li>the empty set <span class="math inline">\(\emptyset\)</span> (<a href="https://morrison-lab.github.io/mcs/chapters/sets.html#def-empty-set" class="cross-site-xref">Definition&nbsp;9 in Sets (Math for Computer Science)</a>), which has no strings;</li>
 <li><span class="math inline">\({\mathopen{}\left\{\lambda\right\}\mathclose{}}\)</span>, which has one string, the empty string;</li>
 <li><span class="math inline">\({\mathopen{}\left\{\mathtt{b}, \mathtt{ba}, \mathtt{baa}\right\}\mathclose{}}\)</span>, which has three strings;</li>
 <li>the set of strings with an even number of symbols, which is infinite;</li>
@@ -468,7 +468,7 @@ L(A) = {\mathopen{}\left\{w \in {\mathopen{}\left\{\mathtt{a}, \mathtt{b}\right\
 <p><span class="math display">\[
 M' = (S, \Sigma, \delta, s_0, S \setminus F)
 \]</span></p>
-<p>be the DFA with the same states, inputs, transitions and initial state, whose accepting states are the states that are not accepting in <span class="math inline">\(M\)</span>. Then <span class="math inline">\(L(M')\)</span> (<a href="#/def-automaton-language" class="quarto-xref">Definition&nbsp;4</a>) is the complement (<a href="https://morrison-lab.github.io/mcs/chapters/sets.html#def-complement" class="cross-site-xref">Definition&nbsp;40 in Sets (Math for Computer Science)</a>) <span class="math inline">\(\Sigma^* \setminus L(M)\)</span> of <span class="math inline">\(L(M)\)</span> in <span class="math inline">\(\Sigma^*\)</span>.</p>
+<p>be the DFA with the same states, inputs, transitions and initial state, whose accepting states are the states that are not accepting in <span class="math inline">\(M\)</span>. Then <span class="math inline">\(L(M')\)</span> (<a href="#/def-automaton-language" class="quarto-xref">Definition&nbsp;4</a>) is the complement (<a href="https://morrison-lab.github.io/mcs/chapters/set-operations.html#def-complement" class="cross-site-xref">Definition&nbsp;6 in Set Operations (Math for Computer Science)</a>) <span class="math inline">\(\Sigma^* \setminus L(M)\)</span> of <span class="math inline">\(L(M)\)</span> in <span class="math inline">\(\Sigma^*\)</span>.</p>
 </div>
 </section>
 <section class="slide level2">

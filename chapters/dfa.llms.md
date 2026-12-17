@@ -6,7 +6,7 @@ Deterministic finite automata, their languages, dead states and complements, and
 
 Published
 
-Last modified: 2026-12-16 02:43:25 (PST)
+Last modified: 2026-12-17 03:09:13 (PST)
 
 What this page builds on in CSCI 201: arrows lead from earlier topics to this page's topics, in bold. See the [full topic map](https://morrison-lab.github.io/csci201/chapters/topic-map.html).
 
@@ -48,7 +48,7 @@ flowchart TB
 
 > **NOTE:**
 >
-> **Definition 1 (Deterministic finite automaton (DFA))** A **deterministic finite automaton**, or **DFA**, ([Wikipedia contributors 2026a](#ref-wikipedia_deterministic_finite_automaton)) $M = (S, \Sigma, \delta, s_0, F)$ is a state machine $(S, \Sigma, \delta, s_0)$ ([Definition: State machine](../chapters/automata.llms.md#def-state-machine)) together with a subset ([Definition 15 in Sets (Math for Computer Science)](https://morrison-lab.github.io/mcs/chapters/sets.html#def-subset)) $F \subseteq S$, whose elements are called *accepting states*. Its state diagram is the state diagram ([Definition: State diagram](../chapters/automata.llms.md#def-state-diagram)) of the state machine, with each accepting state drawn as a double circle.
+> **Definition 1 (Deterministic finite automaton (DFA))** A **deterministic finite automaton**, or **DFA**, ([Wikipedia contributors 2026a](#ref-wikipedia_deterministic_finite_automaton)) $M = (S, \Sigma, \delta, s_0, F)$ is a state machine $(S, \Sigma, \delta, s_0)$ ([Definition: State machine](../chapters/automata.llms.md#def-state-machine)) together with a subset ([Definition 1 in Subsets (Math for Computer Science)](https://morrison-lab.github.io/mcs/chapters/subsets.html#def-subset)) $F \subseteq S$, whose elements are called *accepting states*. Its state diagram is the state diagram ([Definition: State diagram](../chapters/automata.llms.md#def-state-diagram)) of the state machine, with each accepting state drawn as a double circle.
 >
 > It is *deterministic* because each state and input give exactly one next state, $\delta(s, x)$.
 
@@ -96,13 +96,13 @@ flowchart TB
 
 > **NOTE:**
 >
-> **Definition 3 (Language)** A **[language](https://en.wiktionary.org/wiki/language)** over an alphabet $\Sigma$ ([Definition 3 in Recursion (Math for Computer Science)](https://morrison-lab.github.io/mcs/chapters/recursion.html#def-alphabet)) ([Wikipedia contributors 2026b](#ref-wikipedia_formal_language)) is a subset ([Definition 15 in Sets (Math for Computer Science)](https://morrison-lab.github.io/mcs/chapters/sets.html#def-subset)) of $\Sigma^*$, the set of all strings over $\Sigma$ ([Definition 4 in Recursion (Math for Computer Science)](https://morrison-lab.github.io/mcs/chapters/recursion.html#def-string)).
+> **Definition 3 (Language)** A **[language](https://en.wiktionary.org/wiki/language)** over an alphabet $\Sigma$ ([Definition 3 in Recursion (Math for Computer Science)](https://morrison-lab.github.io/mcs/chapters/recursion.html#def-alphabet)) ([Wikipedia contributors 2026b](#ref-wikipedia_formal_language)) is a subset ([Definition 1 in Subsets (Math for Computer Science)](https://morrison-lab.github.io/mcs/chapters/subsets.html#def-subset)) of $\Sigma^*$, the set of all strings over $\Sigma$ ([Definition 4 in Recursion (Math for Computer Science)](https://morrison-lab.github.io/mcs/chapters/recursion.html#def-string)).
 
 > **NOTE:**
 >
 > **Example 4 (Languages over a and b)** Let $\Sigma = {\mathopen{}\left\{\mathtt{a}, \mathtt{b}\right\}\mathclose{}}$. Each of these sets is a language ([Definition 3](#def-formal-language)) over $\Sigma$:
 >
-> - the empty set $\emptyset$ ([Definition 8 in Sets (Math for Computer Science)](https://morrison-lab.github.io/mcs/chapters/sets.html#def-empty-set)), which has no strings;
+> - the empty set $\emptyset$ ([Definition 9 in Sets (Math for Computer Science)](https://morrison-lab.github.io/mcs/chapters/sets.html#def-empty-set)), which has no strings;
 > - ${\mathopen{}\left\{\lambda\right\}\mathclose{}}$, which has one string, the empty string;
 > - ${\mathopen{}\left\{\mathtt{b}, \mathtt{ba}, \mathtt{baa}\right\}\mathclose{}}$, which has three strings;
 > - the set of strings with an even number of symbols, which is infinite;
@@ -168,7 +168,7 @@ flowchart TB
 >
 > $$M' = (S, \Sigma, \delta, s_0, S \setminus F)$$
 >
-> be the DFA with the same states, inputs, transitions and initial state, whose accepting states are the states that are not accepting in $M$. Then $L(M')$ ([Definition 4](#def-automaton-language)) is the complement ([Definition 40 in Sets (Math for Computer Science)](https://morrison-lab.github.io/mcs/chapters/sets.html#def-complement)) $\Sigma^* \setminus L(M)$ of $L(M)$ in $\Sigma^*$.
+> be the DFA with the same states, inputs, transitions and initial state, whose accepting states are the states that are not accepting in $M$. Then $L(M')$ ([Definition 4](#def-automaton-language)) is the complement ([Definition 6 in Set Operations (Math for Computer Science)](https://morrison-lab.github.io/mcs/chapters/set-operations.html#def-complement)) $\Sigma^* \setminus L(M)$ of $L(M)$ in $\Sigma^*$.
 
 > **NOTE:**
 >

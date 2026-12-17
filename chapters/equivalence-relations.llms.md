@@ -6,7 +6,7 @@ Equivalence relations, equivalence classes, and the partitions they make
 
 Published
 
-Last modified: 2026-12-16 02:43:25 (PST)
+Last modified: 2026-12-17 03:09:13 (PST)
 
 > **NOTE:**
 >
@@ -170,10 +170,10 @@ Last modified: 2026-12-16 02:43:25 (PST)
 
 > **NOTE:**
 >
-> **Definition 3 (Partition of a set)** Let $S$ be a set. A **partition** of $S$ ([Wikipedia contributors 2026c](#ref-wikipedia_partition_of_a_set)) is a collection $\mathcal{C}$ ([Definition 27 in Sets (Math for Computer Science)](https://morrison-lab.github.io/mcs/chapters/sets.html#def-collection)) of subsets of $S$ such that
+> **Definition 3 (Partition of a set)** Let $S$ be a set. A **partition** of $S$ ([Wikipedia contributors 2026c](#ref-wikipedia_partition_of_a_set)) is a collection $\mathcal{C}$ ([Definition 13 in Subsets (Math for Computer Science)](https://morrison-lab.github.io/mcs/chapters/subsets.html#def-collection)) of subsets of $S$ such that
 >
 > - every set in $\mathcal{C}$ is nonempty;
-> - any two different sets in $\mathcal{C}$ are disjoint: their intersection ([Definition 37 in Sets (Math for Computer Science)](https://morrison-lab.github.io/mcs/chapters/sets.html#def-intersection)) is empty;
+> - any two different sets in $\mathcal{C}$ are disjoint: their intersection ([Definition 3 in Set Operations (Math for Computer Science)](https://morrison-lab.github.io/mcs/chapters/set-operations.html#def-intersection)) is empty;
 > - every element of $S$ is in some set in $\mathcal{C}$.
 >
 > So each element of $S$ is in exactly one set in $\mathcal{C}$.

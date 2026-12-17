@@ -6,7 +6,7 @@ Complete, cycle and bipartite graphs, subgraphs, isomorphic graphs, and adjacenc
 
 Published
 
-Last modified: 2026-12-16 02:43:25 (PST)
+Last modified: 2026-12-17 03:09:13 (PST)
 
 > **NOTE:**
 >
@@ -56,7 +56,7 @@ Last modified: 2026-12-16 02:43:25 (PST)
 
 > **NOTE:**
 >
-> **Definition 3 (Bipartite graph)** A graph $G = (V, E)$ ([Definition: Graph](../chapters/graphs.llms.md#def-graph-vertices-edges)) is **bipartite** ([Wikipedia contributors 2026c](#ref-wikipedia_bipartite_graph)) if there are two sets $V_1$ and $V_2$ with $V_1 \cup V_2 = V$ and $V_1 \cap V_2 = \emptyset$ ([Definition 35 in Sets (Math for Computer Science)](https://morrison-lab.github.io/mcs/chapters/sets.html#def-union), [Definition 37 in Sets (Math for Computer Science)](https://morrison-lab.github.io/mcs/chapters/sets.html#def-intersection)), such that every edge has one endpoint in $V_1$ and the other endpoint in $V_2$.
+> **Definition 3 (Bipartite graph)** A graph $G = (V, E)$ ([Definition: Graph](../chapters/graphs.llms.md#def-graph-vertices-edges)) is **bipartite** ([Wikipedia contributors 2026c](#ref-wikipedia_bipartite_graph)) if there are two sets $V_1$ and $V_2$ with $V_1 \cup V_2 = V$ and $V_1 \cap V_2 = \emptyset$ ([Definition 1 in Set Operations (Math for Computer Science)](https://morrison-lab.github.io/mcs/chapters/set-operations.html#def-union), [Definition 3 in Set Operations (Math for Computer Science)](https://morrison-lab.github.io/mcs/chapters/set-operations.html#def-intersection)), such that every edge has one endpoint in $V_1$ and the other endpoint in $V_2$.
 
 > **NOTE:**
 >
@@ -78,7 +78,7 @@ Last modified: 2026-12-16 02:43:25 (PST)
 
 > **NOTE:**
 >
-> **Definition 4 (Subgraph)** A **[subgraph](https://en.wiktionary.org/wiki/subgraph)** of a graph $G = (V, E)$ ([Definition: Graph](../chapters/graphs.llms.md#def-graph-vertices-edges)) is a graph $H = (W, F)$ with $W \subseteq V$ and $F \subseteq E$ ([Definition 15 in Sets (Math for Computer Science)](https://morrison-lab.github.io/mcs/chapters/sets.html#def-subset)), where each edge of $F$ has the same endpoints in $H$ as in $G$. Since $H$ is a graph, the endpoints of each edge of $F$ are in $W$.
+> **Definition 4 (Subgraph)** A **[subgraph](https://en.wiktionary.org/wiki/subgraph)** of a graph $G = (V, E)$ ([Definition: Graph](../chapters/graphs.llms.md#def-graph-vertices-edges)) is a graph $H = (W, F)$ with $W \subseteq V$ and $F \subseteq E$ ([Definition 1 in Subsets (Math for Computer Science)](https://morrison-lab.github.io/mcs/chapters/subsets.html#def-subset)), where each edge of $F$ has the same endpoints in $H$ as in $G$. Since $H$ is a graph, the endpoints of each edge of $F$ are in $W$.
 
 > **NOTE:**
 >
@@ -151,7 +151,7 @@ Last modified: 2026-12-16 02:43:25 (PST)
 
 > **NOTE:**
 >
-> *Proof*. **Vertices.** $f$ is a bijection from $V_G$ to $V_H$, so ${\mathopen{}\left|V_G\right|\mathclose{}} = {\mathopen{}\left|V_H\right|\mathclose{}}$ ([Definition 11 in Sets (Math for Computer Science)](https://morrison-lab.github.io/mcs/chapters/sets.html#def-cardinality)).
+> *Proof*. **Vertices.** $f$ is a bijection from $V_G$ to $V_H$, so ${\mathopen{}\left|V_G\right|\mathclose{}} = {\mathopen{}\left|V_H\right|\mathclose{}}$ ([Definition 12 in Sets (Math for Computer Science)](https://morrison-lab.github.io/mcs/chapters/sets.html#def-cardinality)).
 >
 > **Edges.** In a simple graph, each edge is the only edge with its two endpoints, so we name an edge by the set ${\mathopen{}\left\{u, v\right\}\mathclose{}}$ of its endpoints. Let $g$ send the edge ${\mathopen{}\left\{u, v\right\}\mathclose{}}$ of $G$ to ${\mathopen{}\left\{f(u), f(v)\right\}\mathclose{}}$, which is an edge of $H$ by [Definition 5](#def-isomorphism).
 >
