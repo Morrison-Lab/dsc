@@ -17,8 +17,9 @@ Not covered by either license, and not ours to license:
 - **Quotations, cited figures and excerpts** belong to their authors.
   Material the notes only link to, such as Stanford's CS 107 handouts, is not part of this repository.
 - **Adapted items under another license**, such as an exercise adapted from a CC BY-NC-SA book,
-  carry that license in the collapsed Source callout at the end of each adapted item,
-  and that license, not this one, covers them.
+  are covered by that license, not this one.
+  Each such item states its license in a collapsed Source callout added at its end with the item.
+  As of 2026-12-17 no item is adapted yet.
 - **Submodules**: `mds/` and `latex-macros/` carry their own licenses.
 - **Vendored extensions** in `_extensions/` carry their own licenses where they include one.
   `_extensions/code-language-labels` and `_extensions/Morrison-Lab/callouty-theorem` have their own MIT `LICENSE` files.
