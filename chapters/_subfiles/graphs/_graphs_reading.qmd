@@ -5,4 +5,9 @@
   for Yale's CPSC 202, cover graphs in Chapter 10.
 - Alan Doerr and Kenneth Levasseur's [*Applied Discrete Structures*](https://discretemath.org/)
   covers graphs in Chapter 9, with computations in SageMath.
+- [*Applied Combinatorics*](https://www.appliedcombinatorics.org/), by Mitchel Keller and William Trotter,
+  is free online under a [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/) license.
+  Its Chapter 5 covers graph theory, and its Chapter 12 covers graph algorithms.
+- [OpenDSA](https://opendsa-server.cs.vt.edu/) is a free online textbook project under the MIT License.
+  It steps through graph traversals in interactive visualizations.
 :::
