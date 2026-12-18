@@ -6,7 +6,7 @@ State-transition tables, and running automata in Racket
 
 Published
 
-Last modified: 2026-12-17 17:24:15 (PST)
+Last modified: 2026-12-17 17:33:31 (PST)
 
 > **NOTE:**
 >
@@ -205,6 +205,7 @@ Last modified: 2026-12-17 17:24:15 (PST)
 > **NOTE:**
 >
 > - Margaret Fleck’s [*Building Blocks for Theoretical Computer Science*](https://mfleck.cs.illinois.edu/building-blocks/index-sp2020.html) covers state diagrams in Chapter 19.
+> - Miller’s [*Discrete Mathematics for Computer Science*](https://icsatkcc.github.io/DM4CS/dm4cs.html) covers [finite-state automata](https://icsatkcc.github.io/DM4CS/s-finite-state-automata.html) in Section 17.3 and [their relation to regular languages](https://icsatkcc.github.io/DM4CS/sec-FSA-and-Regular-Languages.html) in Section 17.4.
 
 > **NOTE:**
 >

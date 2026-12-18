@@ -6,7 +6,7 @@ Spanning trees, and the spanning trees that breadth-first and depth-first search
 
 Published
 
-Last modified: 2026-12-17 17:24:15 (PST)
+Last modified: 2026-12-17 17:33:31 (PST)
 
 What this page builds on in CSCI 201: arrows lead from earlier topics to this page's topics, in bold. See the [full topic map](https://morrison-lab.github.io/csci201/chapters/topic-map.html).
 
@@ -208,6 +208,7 @@ flowchart TB
 >
 > - Margaret Fleck’s [*Building Blocks for Theoretical Computer Science*](https://mfleck.cs.illinois.edu/building-blocks/index-sp2020.html) covers trees in Chapter 13, after recursive definitions in Chapter 12.
 > - Alan Doerr and Kenneth Levasseur’s [*Applied Discrete Structures*](https://discretemath.org/) covers trees in Chapter 10.
+> - Miller’s [*Discrete Mathematics for Computer Science*](https://icsatkcc.github.io/DM4CS/dm4cs.html) covers trees in Chapter 16, with [spanning trees](https://icsatkcc.github.io/DM4CS/s-spanning-trees.html), [rooted trees](https://icsatkcc.github.io/DM4CS/s-rooted-trees.html), and [binary trees](https://icsatkcc.github.io/DM4CS/s-binary-trees.html) in Sections 16.2 to 16.4.
 
 > **NOTE:**
 >

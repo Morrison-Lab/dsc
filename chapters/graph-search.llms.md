@@ -6,7 +6,7 @@ Graphs in Racket, breadth-first search and depth-first search
 
 Published
 
-Last modified: 2026-12-17 17:24:15 (PST)
+Last modified: 2026-12-17 17:33:31 (PST)
 
 What this page builds on in CSCI 201: arrows lead from earlier topics to this page's topics, in bold. See the [full topic map](https://morrison-lab.github.io/csci201/chapters/topic-map.html).
 
@@ -341,6 +341,7 @@ flowchart TB
 > - Oscar Levin’s [*Discrete Mathematics: An Open Introduction*](https://discrete.openmathbooks.org/dmoi4.html), Chapter 2, covers graph theory, including Euler paths, coloring and matching.
 > - James Aspnes’s [*Notes on Discrete Mathematics*](http://www.cs.yale.edu/homes/aspnes/classes/202/notes.pdf), for Yale’s CPSC 202, cover graphs in Chapter 10.
 > - Alan Doerr and Kenneth Levasseur’s [*Applied Discrete Structures*](https://discretemath.org/) covers graphs in Chapter 9, with computations in SageMath.
+> - Miller’s [*Discrete Mathematics for Computer Science*](https://icsatkcc.github.io/DM4CS/dm4cs.html) covers graphs in Chapter 15, with [traversals](https://icsatkcc.github.io/DM4CS/s-traversals.html), [graph optimization](https://icsatkcc.github.io/DM4CS/s-graph-optimization.html), and [planarity and colorings](https://icsatkcc.github.io/DM4CS/s-planarity-and-colorings.html) in Sections 15.4 to 15.6.
 
 > **NOTE:**
 >
