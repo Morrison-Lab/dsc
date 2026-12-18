@@ -1,4 +1,7 @@
 ::: {.reading #read-automata title="Another take"}
 - Margaret Fleck's [*Building Blocks for Theoretical Computer Science*](https://mfleck.cs.illinois.edu/building-blocks/index-sp2020.html)
   covers state diagrams in Chapter 19.
+- Miller's [*Discrete Mathematics for Computer Science*](https://icsatkcc.github.io/DM4CS/dm4cs.html)
+  covers [finite-state automata](https://icsatkcc.github.io/DM4CS/s-finite-state-automata.html) in Section 17.3
+  and [their relation to regular languages](https://icsatkcc.github.io/DM4CS/sec-FSA-and-Regular-Languages.html) in Section 17.4.
 :::
