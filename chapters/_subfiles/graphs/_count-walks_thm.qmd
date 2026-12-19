@@ -34,6 +34,7 @@ Sort these walks by the vertex $v_k$ just before the last edge.
 For each $k$, a walk is made by choosing one of the $(A_G^r)_{ik}$ walks to $v_k$ and one of the $a_{kj}$ edges,
 and different choices give different walks,
 so there are $(A_G^r)_{ik} \, a_{kj}$ walks with that $v_k$.
+
 {{< slidebreak >}}
 
 Adding over $k$, and using the definition of the matrix product (@lads:def-matrix-mult),
