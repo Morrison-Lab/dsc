@@ -311,7 +311,8 @@ def arrow_diagram(name, inputs, outputs, pairs, names, marks=(), missed=()):
 
     marks: outputs, or inputs prefixed "<", drawn in MARK with their arrows, to
     show where a function fails to be one or fails to be injective;
-    missed: outputs no arrow reaches, drawn in gray.
+    missed: outputs no arrow reaches, drawn in gray italics, so the cue does
+    not rest on color alone.
     """
     left_half, right_half = column_half_width(inputs), column_half_width(outputs)
     right_x = left_half + ARROW_SPAN + right_half
@@ -326,7 +327,8 @@ def arrow_diagram(name, inputs, outputs, pairs, names, marks=(), missed=()):
     for item, (x, y) in right.items():
         color = MARK if item in marks else MISSED if item in missed else "black"
         ax.text(x, y, item, ha="center", va="center", fontsize=12, color=color,
-                weight="bold" if color == MARK else "normal")
+                weight="bold" if color == MARK else "normal",
+                style="italic" if item in missed else "normal")
     for a, b in pairs:
         hit = b in marks or "<" + a in marks
         ax.add_patch(

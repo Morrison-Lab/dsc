@@ -4,7 +4,8 @@
 @fig-function-or-not draws two [relations](@mcs:def-relation) of @exm-function-or-not as [arrow diagrams](#def-arrow-diagram),
 with the inputs on the left and the outputs on the right.
 In @fig-function-or-not-b, one arrow leaves each element of $G$. <!-- check-term-links: allow: the verb "leave", not leaves of a tree -->
-In @fig-function-or-not-p, two arrows leave Ada, and none leave Dev or Eva.
+In @fig-function-or-not-p, two arrows leave Ada,
+and none leave Dev or Eva.
 
 ::: {#fig-function-or-not layout-ncol=2}
 
