@@ -3,7 +3,6 @@ profile:
 
 bibliography:
   - references.bib
-  - mds/references.bib
 
 editor_options:
   chunk_output_type: console
@@ -32,9 +31,8 @@ course-notes:
 filters:
   # The qwx extension (Morrison-Lab/qwx) runs cross-site-xrefs.lua first, so the
   # filters after it see @site:label references as the links they become, and then
-  # cross-page-refs.lua, which turns a cited id on another page, here or on a site
-  # this one includes subfiles from (see `cross-page-refs` below), into a link
-  # before Quarto's cross-reference filter marks it unresolved.
+  # cross-page-refs.lua, which turns a cited id on another page of this site
+  # into a link before Quarto's cross-reference filter marks it unresolved.
   - Morrison-Lab/qwx
   # Puts a "how this page connects" diagram, from the CSCI 201 topic map,
   # at the top of each page that teaches a CSCI 201 topic (HTML only).
@@ -97,7 +95,7 @@ knitr:
     collapse: true
     comment: "#>"
 
-# The submodules whose pages cross-page-refs.lua links to when a cited or
-# linked id is on none of this site's pages, in the order they are tried.
+# No fallback sites: an id on another lab site is cited as @site:id, which
+# cross-site-xrefs.lua links from that site's published anchor-index.json.
 cross-page-refs:
-  fallbacks: [mds]
+  fallbacks: []

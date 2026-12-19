@@ -1,13 +1,13 @@
 ::: {#thm-same-value}
-#### Having the same value is an equivalence relation
+#### Having the same value is an equivalence relation <!-- check-exercise-before-result: allow -->
+
+<!-- check-result-titles: allow-statement: the statement is a sentence about a relation defined by a function, and the proof shows the three properties -->
 
 Let $f : A \to B$ be a function (@mcs:def-function),
 and on $A$ let $a \sim a'$ when $f(a) = f(a')$.
 Then $\sim$ is an equivalence relation (@def-equivalence-relation).
 
 :::
-
-::: {.content-hidden when-format="revealjs"}
 
 {{< slidebreak >}}
 
@@ -23,8 +23,6 @@ If $a \sim a'$, then $f(a) = f(a')$, so $f(a') = f(a)$, and $a' \sim a$.
 
 **Transitive.**
 If $a \sim a'$ and $a' \sim a''$, then $f(a) = f(a')$ and $f(a') = f(a'')$,
-so $f(a) = f(a'')$ (@thm-equal-trans), and $a \sim a''$.
-
-:::
+so $f(a) = f(a'')$ (@mds:thm-equal-trans), and $a \sim a''$.
 
 :::

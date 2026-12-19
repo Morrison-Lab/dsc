@@ -25,9 +25,9 @@ Authoritative style guides:
 - `_quarto.yml`, `_quarto-website.yml` --- Quarto project + website config
 - `_extensions/` --- vendored Quarto extensions (including `code-language-labels`, which labels each code block with its language in HTML and revealjs output; vendored from [`d-morrison/code-language-labels`](https://github.com/d-morrison/code-language-labels))
 - `latex-macros/` --- git submodule for shortcode/macro definitions (see `.gitmodules`)
-- `mds/` --- git submodule of [`Morrison-Lab/mds`](https://github.com/Morrison-Lab/mds), for `mds/references.bib` in the bibliography and as the `cross-page-refs: fallbacks:` site;
-  the pages link to mcs content with `@mcs:` references, which `cross-site-xrefs.lua` resolves from mcs's published `anchor-index.json`, so mcs is not a submodule;
-  excluded from the render (`!mds/`)
+- The pages link to content on other lab sites with `@mcs:`, `@mds:`, and `@lads:` references, which `cross-site-xrefs.lua` resolves from that site's published `anchor-index.json`, so no other lab site is a submodule;
+  `cross-page-refs: fallbacks:` in `_quarto.yml` is empty
+  (mds was a submodule until [dsc#64](https://github.com/Morrison-Lab/dsc/issues/64))
 - `chapters/<page>.qmd` --- one page per topic, a spine of headings, slide breaks and includes.
   The pages form four modules (Relations, Graphs, State Machines and Finite Automata, Trees), one sidebar section and navbar menu each;
   the Planar Graphs page comes after them as a page of its own, because its proofs use the edge count of a tree from the Trees module;
@@ -106,7 +106,7 @@ Mirrors [`.github/copilot-instructions.md`](.github/copilot-instructions.md). Ke
 - **Don't edit generated files**: `_site/` and `_freeze/` are build outputs.
   `README.md` is written by hand (there is no `README.Rmd`).
 - **Local preview**: `quarto preview` (live reload). Full build: `quarto render`. When verifying a single edited page, render just that page (`quarto render <file>.qmd --to html`) rather than the whole site --- the `/render` command is for the full build.
-- **Submodules**: `latex-macros/` and `mds/` are the git submodules (see `.gitmodules`).
+- **Submodules**: `latex-macros/` is the only git submodule (see `.gitmodules`).
   Run `git submodule update --init --recursive` after cloning.
 - **Racket**: rendering a chapter with `{racket}` chunks needs `racket` on `PATH`
   (Debian/Ubuntu: `apt-get install racket`;
