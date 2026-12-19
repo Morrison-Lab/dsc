@@ -3,7 +3,7 @@
 
 :::: {.columns}
 
-::: {.column width="55%"}
+::: {.column width="68%"}
 
 - In the [complete graph](#def-complete-graph) $K_4$, every two vertices are joined by an [edge](#def-graph-vertices-edges),
   so all four vertices need different colors,
@@ -14,7 +14,7 @@
 
 :::
 
-::: {.column width="45%"}
+::: {.column width="32%"}
 
 ::: {#fig-chromatic}
 

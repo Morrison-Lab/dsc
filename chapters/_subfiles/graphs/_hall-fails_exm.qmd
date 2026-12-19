@@ -3,22 +3,20 @@
 
 :::: {.columns}
 
-::: {.column width="58%"}
+::: {.column width="68%"}
 
 In @exr-project-assignment, Ben lists only project 1.
-Change it so that Ana,
-like Ben,
-lists only project 1.
-Then the set $S$ of Ana and Ben has [neighbors](#def-hall-condition) $N(S) = \set{1}$,
+Change Ana's list to project 1 alone as well.
+Then the set $S$ of Ana and Ben, shaded in @fig-project-hall-fails,
+has [neighbors](#def-hall-condition) $N(S) = \set{1}$,
 so $\card{N(S)} = 1 < 2 = \card{S}$.
 By [Hall's theorem](#thm-hall),
 no [matching](#def-matching) [covers](#def-matching-cover) all four students,
 so no assignment gives every student a different project from their list.
-In @fig-project-hall-fails, the two shaded students share one shaded project.
 
 :::
 
-::: {.column width="42%"}
+::: {.column width="32%"}
 
 ::: {#fig-project-hall-fails}
 
@@ -26,7 +24,7 @@ In @fig-project-hall-fails, the two shaded students share one shaded project.
 Ana and Ben are each joined to project 1.
 Cal is joined to projects 2 and 3.
 Dee is joined to projects 3 and 4.
-Ana and Ben are shaded gray, and so is project 1, the only project either is joined to." width="85%"}
+Ana and Ben are shaded gray, and so is project 1, the only project either is joined to." width="100%"}
 
 The changed [graph](#def-graph-vertices-edges), with $S$ and $N(S)$ shaded.
 
