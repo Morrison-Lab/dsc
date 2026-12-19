@@ -1,8 +1,31 @@
 ::: {#sol-root-first}
 
+:::: {.columns}
+
+::: {.column width="60%"}
+
 $m, f, c, h, j, t, r, p, w$.
 The root $m$ comes first.
 Next comes the left subtree, rooted at $f$: first $f$, then its left subtree, $c$, then its right subtree, $h$ followed by $j$.
 Last comes the right subtree, rooted at $t$: first $t$, then $r$ followed by $p$, then $w$.
+@fig-preorder numbers each vertex by its place in this list.
+
+:::
+
+::: {.column width="40%"}
+
+::: {#fig-preorder}
+
+![](../images/trees-preorder.svg){fig-alt="The binary tree B, with a black numbered disc beside each vertex giving its place in preorder.
+m is 1, f is 2, c is 3, h is 4, j is 5, t is 6, r is 7, p is 8, and w is 9.
+The left subtree of m, holding f, c, h, and j, takes the numbers 2 to 5, all before the right subtree of m, holding t, r, p, and w, which takes 6 to 9." width="100%"}
+
+The [binary tree](#def-binary-tree) $B$, with each vertex numbered by its place in [preorder](#def-preorder).
+
+:::
+
+:::
+
+::::
 
 :::

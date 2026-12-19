@@ -1,9 +1,36 @@
 ::: {#sol-level-by-level}
 
+:::: {.columns}
+
+::: {.column width="60%"}
+
 $m, f, t, c, h, r, w, j, p$.
 Level 0 holds $m$;
 level 1 holds $f$ and $t$;
 level 2 holds $c$, $h$, $r$ and $w$;
 and level 3 holds $j$ and $p$.
+
+@fig-level-order shades the levels and numbers each vertex by its place in this list.
+
+:::
+
+::: {.column width="40%"}
+
+::: {#fig-level-order}
+
+![](../images/trees-level-bands.svg){fig-alt="The binary tree B drawn on four shaded horizontal bands, labeled level 0 to level 3, with a black numbered disc beside each vertex giving its place in level order.
+Level 0 holds m, numbered 1.
+Level 1 holds f, numbered 2, and t, numbered 3.
+Level 2 holds c, h, r, and w, numbered 4 to 7.
+Level 3 holds j, numbered 8, and p, numbered 9.
+Every number in a band is smaller than every number in the band below it." width="100%"}
+
+The [binary tree](#def-binary-tree) $B$ with its [levels](#def-tree-level) shaded, and each vertex numbered by its place in [level order](#def-level-order).
+
+:::
+
+:::
+
+::::
 
 :::

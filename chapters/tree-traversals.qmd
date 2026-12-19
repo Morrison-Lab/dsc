@@ -50,6 +50,8 @@ The proofs, the examples, the exercises and the Racket functions are new.
 
 {{< include _subfiles/trees/_inorder_exm.qmd >}}
 
+{{< include _subfiles/trees/_inorder-alphabetical_rem.qmd >}}
+
 {{< slidebreak >}}
 
 {{< include _subfiles/trees/_postorder_def.qmd >}}
@@ -57,6 +59,8 @@ The proofs, the examples, the exercises and the Racket functions are new.
 {{< slidebreak >}}
 
 {{< include _subfiles/trees/_postorder_exm.qmd >}}
+
+{{< include _subfiles/trees/_postorder-use_rem.qmd >}}
 
 {{< slidebreak >}}
 
@@ -81,6 +85,8 @@ The proofs, the examples, the exercises and the Racket functions are new.
 {{< slidebreak >}}
 
 {{< include _subfiles/trees/_level-order_exm.qmd >}}
+
+{{< include _subfiles/trees/_level-order-dist_rem.qmd >}}
 
 {{< slidebreak >}}
 

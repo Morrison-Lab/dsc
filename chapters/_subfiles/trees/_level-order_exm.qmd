@@ -16,9 +16,9 @@ Each row of the table is one pass through the `while` loop:
 | $j$ | none | $p$ |
 | $p$ | none | empty |
 
-When $f$ is removed, its list is $m, c, h$, and $m$ is already marked.
 The level order (@def-level-order) of $B$ is the order of the first column, $m, f, t, c, h, r, w, j, p$,
 the list of @sol-level-by-level,
 and each label `dist[u]` is the level of $u$.
+@fig-level-order numbers this list on the drawing of $B$.
 
 :::

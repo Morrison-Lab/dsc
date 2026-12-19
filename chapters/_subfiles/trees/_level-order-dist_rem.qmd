@@ -1,0 +1,11 @@
+::: {#rem-level-order-dist .remark .notes}
+#### A marked vertex is not added again
+
+In the table of @exm-level-order,
+the row that removes $f$ reads the list of $f$ in the [adjacency list](#def-adjacency-list) of @def-level-order:
+its [parent](#def-tree-parent) $m$,
+then $c$ and $h$, the roots of its [subtrees](#def-subtree).
+[`bfs`](#def-bfs) has already marked $m$,
+so only $c$ and $h$ join $Q$.
+
+:::

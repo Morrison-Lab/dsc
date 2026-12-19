@@ -2,6 +2,7 @@
 
 Usage: python3 images/trees-figures.py images/
 """
+# check-one-function-per-file: allow-multiple
 import math
 import sys
 from pathlib import Path
@@ -9,8 +10,9 @@ from pathlib import Path
 import matplotlib
 
 matplotlib.use("Agg")
+matplotlib.rcParams["svg.hashsalt"] = "dsc-trees"
 import matplotlib.pyplot as plt
-from matplotlib.patches import Circle, FancyArrowPatch
+from matplotlib.patches import Circle, FancyArrowPatch, Rectangle
 
 out_dir = Path(sys.argv[1])
 
@@ -52,7 +54,9 @@ def finish(fig, ax, name, xlim, ylim):
     ax.set_ylim(*ylim)
     ax.set_aspect("equal")
     ax.axis("off")
-    fig.savefig(out_dir / name, bbox_inches="tight", facecolor="white")
+    # An SVG with no date and fixed ids comes out the same on every run.
+    extra = {"metadata": {"Date": None}} if name.endswith(".svg") else {}
+    fig.savefig(out_dir / name, bbox_inches="tight", facecolor="white", **extra)
     plt.close(fig)
 
 
@@ -177,3 +181,66 @@ for name, tree in [
             style = "thick" if frozenset((u, v)) in chosen else "dashed"
         edge(ax, HUB[u], HUB[v], style=style)
     finish(fig, ax, name, (-2.3, 2.3), (-2.6, 2.6))
+
+
+# The four traversal orders of B, each drawn as B with every vertex numbered by its
+# position in the order (exm-preorder, exm-inorder, exm-postorder), and the level
+# order drawn with the levels of B shaded (exm-level-order).
+def traversal(tree, order):
+    """List the labels of a binary tree (label, left, right) in preorder, inorder or postorder."""
+    if tree is None:
+        return []
+    label, left, right = tree
+    parts = {
+        "preorder": [label] + traversal(left, order) + traversal(right, order),
+        "inorder": traversal(left, order) + [label] + traversal(right, order),
+        "postorder": traversal(left, order) + traversal(right, order) + [label],
+    }
+    return parts[order]
+
+
+def level_order(tree):
+    """List the labels of a binary tree level by level, left to right, as breadth-first search does."""
+    queue, labels = [tree], []
+    while queue:
+        label, left, right = queue.pop(0)
+        labels.append(label)
+        queue += [child for child in (left, right) if child is not None]
+    return labels
+
+
+TRAVERSAL_DY = 1.2
+TRAVERSAL_POS, TRAVERSAL_EDGES = binary_positions(B, 0, 0, 2.4, TRAVERSAL_DY)
+# Where each number sits beside its vertex: away from the edges at that vertex.
+BADGE_OFFSET = {
+    "m": (0.52, 0.36), "f": (-0.52, 0.36), "t": (0.52, 0.36), "h": (0.52, 0.36), "r": (-0.52, 0.36),
+    "c": (-0.68, 0), "w": (0.68, 0), "j": (-0.68, 0), "p": (0.68, 0),
+}
+BADGE_RADIUS = 0.21
+
+
+def numbered_tree(name, labels, shade_levels=False):
+    """Draw B with each vertex numbered by its position in labels."""
+    fig, ax = plt.subplots(figsize=(4.6, 3.3), dpi=200)
+    if shade_levels:
+        for k in range(4):
+            fc = "#d9d9d9" if k % 2 == 0 else "#f2f2f2"
+            ax.add_patch(Rectangle((-4.6, -TRAVERSAL_DY * k - 0.6), 11.6, 1.2, fc=fc, ec="none", zorder=0))
+            ax.text(4.9, -TRAVERSAL_DY * k, f"level {k}", ha="left", va="center", fontsize=10)
+    for u, v in TRAVERSAL_EDGES:
+        edge(ax, TRAVERSAL_POS[u][1], TRAVERSAL_POS[v][1])
+    for label, (x, y) in TRAVERSAL_POS.values():
+        node(ax, (x, y), label)
+        dx, dy = BADGE_OFFSET[label]
+        ax.add_patch(Circle((x + dx, y + dy), BADGE_RADIUS, fc="black", ec="black", zorder=4))
+        ax.text(x + dx, y + dy, str(labels.index(label) + 1), ha="center", va="center",
+                fontsize=9, color="white", fontweight="bold", zorder=5)
+    if shade_levels:
+        finish(fig, ax, name, (-4.6, 7.0), (-4.25, 0.65))
+    else:
+        finish(fig, ax, name, (-4.6, 4.6), (-4.1, 0.75))
+
+
+for order in ("preorder", "inorder", "postorder"):
+    numbered_tree(f"trees-{order}.svg", traversal(B, order))
+numbered_tree("trees-level-bands.svg", level_order(B), shade_levels=True)
