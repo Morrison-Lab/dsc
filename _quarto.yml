@@ -31,9 +31,8 @@ course-notes:
 filters:
   # The qwx extension (Morrison-Lab/qwx) runs cross-site-xrefs.lua first, so the
   # filters after it see @site:label references as the links they become, and then
-  # cross-page-refs.lua, which turns a cited id on another page, here or on a site
-  # this one includes subfiles from (see `cross-page-refs` below), into a link
-  # before Quarto's cross-reference filter marks it unresolved.
+  # cross-page-refs.lua, which turns a cited id on another page of this site
+  # into a link before Quarto's cross-reference filter marks it unresolved.
   - Morrison-Lab/qwx
   # Puts a "how this page connects" diagram, from the CSCI 201 topic map,
   # at the top of each page that teaches a CSCI 201 topic (HTML only).
