@@ -11,7 +11,10 @@
 <link href="../site_libs/quarto-contrib/qwx-a11y-0.2.0/a11y.css" rel="stylesheet">
 <link href="../site_libs/quarto-contrib/code-language-labels-1.0.2/code-language-labels.css" rel="stylesheet">
 <script src="../site_libs/quarto-contrib/rainbow-parens-0.1.0/rainbow-parens.js"></script>
-<link href="../site_libs/quarto-contrib/rainbow-parens-0.1.0/rainbow-parens.css" rel="stylesheet"><meta charset="UTF-8">
+<link href="../site_libs/quarto-contrib/rainbow-parens-0.1.0/rainbow-parens.css" rel="stylesheet">
+<script src="../site_libs/quarto-contrib/glightbox/glightbox.min.js"></script>
+<link href="../site_libs/quarto-contrib/glightbox/glightbox.min.css" rel="stylesheet">
+<link href="../site_libs/quarto-contrib/glightbox/lightbox.css" rel="stylesheet"><meta charset="UTF-8">
 <meta name="generator" content="quarto-1.11.9">
 <title>Discrete Structures for Computing – Functions as Relations</title>
 <meta name="apple-mobile-web-app-capable" content="yes">
@@ -335,7 +338,7 @@
 <div class="quarto-title-authors">
 </div>
 
-  <p class="date">Last modified: 2026-12-19 06:23:26 (PST)</p>
+  <p class="date">Last modified: 2026-12-19 06:30:50 (PST)</p>
 </section><section class="slide level2"><!-- Registers the knitr engine for `racket` chunks (tools/racket-engine.R).
 Include it once, near the top of a chapter, before its first racket chunk.
 The paths are relative to chapters/, where knitr runs a chapter's chunks. --><div class="callout callout-note callout-titled callout-style-simple">
@@ -373,6 +376,17 @@ The paths are relative to chapters/, where knitr runs a chapter's chunks. --><di
 \]</span></p>
 <p>a subset of <span class="math inline">\(K \times \mathbb{N}\)</span>, and so a relation from <span class="math inline">\(K\)</span> to <span class="math inline">\(\mathbb{N}\)</span> (<a href="../chapters/relations.html#def-binary-relation">Definition: Relation from one set to another</a>). Each word appears as the first entry of exactly one pair.</p>
 </div>
+</section><section class="slide level2"><div id="exm-graph-length-figure" class="theorem example">
+<p><span class="theorem-title"><strong>Example 2 (Drawing the graph of the length function)</strong></span> <a href="#/fig-graph-length" class="quarto-xref">Figure&nbsp;1</a> draws the <a href="https://morrison-lab.github.io/mcs/chapters/functions.html#def-graph" class="cross-site-xref">graph</a> of <span class="math inline">\(\operatorname{len}_K\)</span> from <a href="#/exm-graph-length" class="quarto-xref">Example&nbsp;1</a> as six points, one for each pair, with the word across and its length up. Each word has exactly one point above it, which is what makes the <a href="https://morrison-lab.github.io/mcs/chapters/functions.html#def-relation" class="cross-site-xref">relation</a> the graph of a function.</p>
+<div id="fig-graph-length" class="quarto-float quarto-figure quarto-figure-center" alt="A plot with the six words if, let, cond, list, cons, and define along the horizontal axis and length from 0 to 7 up the vertical axis. There is one dot above each word, labeled with its pair: (if, 2), (let, 3), (cond, 4), (list, 4), (cons, 4), and (define, 6). The dots for cond, list, and cons are at the same height.">
+<figure class="quarto-float quarto-float-fig"><figcaption class="quarto-float-caption-top quarto-float-caption quarto-float-fig" id="fig-graph-length-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+Figure&nbsp;1: The <a href="https://morrison-lab.github.io/mcs/chapters/functions.html#def-graph" class="cross-site-xref">graph</a> of <span class="math inline">\(\operatorname{len}_K\)</span>, one point for each of its six pairs.
+</figcaption><div aria-describedby="fig-graph-length-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+<a href="../images/functions-graph-length.svg" class="lightbox" data-gallery="quarto-lightbox-gallery-1" title="Figure&nbsp;1: The graph of \operatorname{len}_K, one point for each of its six pairs."><img data-src="../images/functions-graph-length.svg" style="width:60.0%" alt="A plot with the six words if, let, cond, list, cons, and define along the horizontal axis and length from 0 to 7 up the vertical axis. There is one dot above each word, labeled with its pair: (if, 2), (let, 3), (cond, 4), (list, 4), (cons, 4), and (define, 6). The dots for cond, list, and cons are at the same height."></a>
+</div>
+</figure>
+</div>
+</div>
 </section><section class="slide level2"><div id="rem-graph-words" class="proof remark">
 <p><span class="proof-title"><em>Remark 1</em> (Two uses of the word “graph”). </span>The graph of a function (<a href="https://morrison-lab.github.io/mcs/chapters/functions.html#def-graph" class="cross-site-xref">Definition&nbsp;11 in Functions (Math for Computer Science)</a>) is a set of ordered pairs: the relation that the function gives. The directed graph of a relation (<a href="../chapters/relations.html#def-relation-digraph">Definition: Directed graph of a relation</a>) is a drawing of a relation on a set, with points and arrows. The two share a word but are different things. For a function from a set to itself, the directed graph of its graph draws one arrow from each point.</p>
 </div>
@@ -384,15 +398,47 @@ The paths are relative to chapters/, where knitr runs a chapter's chunks. --><di
 <p>Trefor Bazett checks whether a relation is a function in <a href="https://www.youtube.com/watch?v=b_sxTCjruJE">Example: Is this relation a function?</a> (5 min) <span class="citation" data-cites="bazettdiscrete">(<a href="#/references" role="doc-biblioref" onclick="">n.d.</a>)</span>.</p>
 </div>
 </section><section class="slide level2"><div id="exm-function-or-not" class="theorem example">
-<p><span class="theorem-title"><strong>Example 2 (Relations that are functions and relations that are not)</strong></span> &nbsp;</p>
+<p><span class="theorem-title"><strong>Example 3 (Relations that are functions and relations that are not)</strong></span> &nbsp;</p>
 <ul>
 <li>The relation <span class="math inline">\(B\)</span> of <a href="../chapters/relations.html#exm-beats">Example: The relation “beats”</a> relates each element of <span class="math inline">\(G\)</span> to exactly one element, as <a href="#/sol-beats-one" class="quarto-xref">Solution&nbsp;1</a> found. By <a href="#/thm-function-relation" class="quarto-xref">Theorem&nbsp;1</a>, it is the graph of a function <span class="math inline">\(b : G \to G\)</span>, with <span class="math inline">\(b(\text{rock}) = \text{scissors}\)</span>, <span class="math inline">\(b(\text{scissors}) = \text{paper}\)</span> and <span class="math inline">\(b(\text{paper}) = \text{rock}\)</span>.</li>
 <li>The relation <span class="math inline">\(H\)</span> of <a href="../chapters/relations.html#exm-word-letters">Example: Words and their letters</a> is not the graph of a function from <span class="math inline">\(W\)</span> to <span class="math inline">\(L\)</span>, since cat is related to two letters, c and t.</li>
 <li>The relation <span class="math inline">\(P\)</span> of <a href="../chapters/relations.html#exm-parent">Example: Parents in a family</a> is not the graph of a function from <span class="math inline">\(F\)</span> to <span class="math inline">\(F\)</span>, for two reasons: Ada is related to two people, and Dev is related to none.</li>
 </ul>
 </div>
+</section><section class="slide level2"><div id="exm-function-or-not-figure" class="theorem example">
+<p><span class="theorem-title"><strong>Example 4 (Drawing a function and a relation that is not one)</strong></span> <a href="#/fig-function-or-not" class="quarto-xref">Figure&nbsp;2</a> draws two <a href="https://morrison-lab.github.io/mcs/chapters/functions.html#def-relation" class="cross-site-xref">relations</a> of <a href="#/exm-function-or-not" class="quarto-xref">Example&nbsp;3</a> as <a href="../chapters/relations.html#def-arrow-diagram">arrow diagrams</a>, with the inputs on the left and the outputs on the right. In <a href="#/fig-function-or-not-b" class="quarto-xref">Figure&nbsp;2 (a)</a>, one arrow leaves each element of <span class="math inline">\(G\)</span>. <!-- check-term-links: allow: the verb "leave", not leaves of a tree --> In <a href="#/fig-function-or-not-p" class="quarto-xref">Figure&nbsp;2 (b)</a>, two arrows leave Ada, and none leave Dev or Eva.</p>
+<div id="fig-function-or-not" class="quarto-layout-panel">
+<figure class="quarto-float quarto-float-fig"><figcaption class="quarto-float-caption-top quarto-float-caption quarto-float-fig" id="fig-function-or-not-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+Figure&nbsp;2: A <a href="https://morrison-lab.github.io/mcs/chapters/functions.html#def-relation" class="cross-site-xref">relation</a> that is the <a href="https://morrison-lab.github.io/mcs/chapters/functions.html#def-graph" class="cross-site-xref">graph</a> of a function and one that is not. The places where <span class="math inline">\(P\)</span> fails are in orange.
+</figcaption><div aria-describedby="fig-function-or-not-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+<div class="quarto-layout-row">
+<div class="quarto-layout-cell-subref quarto-layout-cell" data-ref-parent="fig-function-or-not" style="flex-basis: 50.0%;justify-content: flex-start;">
+<div id="fig-function-or-not-b" class="quarto-float quarto-figure quarto-figure-center" alt="Arrow diagram from G to G, both columns listing rock, paper, and scissors. One arrow leaves each element on the left: rock to scissors, paper to rock, and scissors to paper.">
+<figure class="quarto-float quarto-subfloat-fig"><figcaption class="quarto-float-caption-top quarto-subfloat-caption quarto-subfloat-fig" id="fig-function-or-not-b-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+(a) The function <span class="math inline">\(b\)</span>, from “beats”.
+</figcaption><div aria-describedby="fig-function-or-not-b-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+<a href="../images/functions-b.svg" class="lightbox" data-gallery="fig-function-or-not" title="Figure&nbsp;2&nbsp;(a): The function b, from “beats”."><img data-src="../images/functions-b.svg" style="width:100.0%" data-ref-parent="fig-function-or-not" alt="Arrow diagram from G to G, both columns listing rock, paper, and scissors. One arrow leaves each element on the left: rock to scissors, paper to rock, and scissors to paper."></a>
+</div>
+</figure>
+</div>
+</div>
+<div class="quarto-layout-cell-subref quarto-layout-cell" data-ref-parent="fig-function-or-not" style="flex-basis: 50.0%;justify-content: flex-start;">
+<div id="fig-function-or-not-p" class="quarto-float quarto-figure quarto-figure-center" alt="Arrow diagram from F to F, both columns listing Ada, Ben, Cora, Dev, and Eva. Two arrows, in orange, leave Ada: to Ben and to Cora. One arrow leaves Ben, to Dev, and one leaves Cora, to Eva. Dev and Eva, in orange on the left, have no arrows.">
+<figure class="quarto-float quarto-subfloat-fig"><figcaption class="quarto-float-caption-top quarto-subfloat-caption quarto-subfloat-fig" id="fig-function-or-not-p-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+(b) The relation <span class="math inline">\(P\)</span>, “is a parent of”.
+</figcaption><div aria-describedby="fig-function-or-not-p-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+<a href="../images/functions-parent.svg" class="lightbox" data-gallery="fig-function-or-not" title="Figure&nbsp;2&nbsp;(b): The relation P, “is a parent of”."><img data-src="../images/functions-parent.svg" style="width:100.0%" data-ref-parent="fig-function-or-not" alt="Arrow diagram from F to F, both columns listing Ada, Ben, Cora, Dev, and Eva. Two arrows, in orange, leave Ada: to Ben and to Cora. One arrow leaves Ben, to Dev, and one leaves Cora, to Eva. Dev and Eva, in orange on the left, have no arrows."></a>
+</div>
+</figure>
+</div>
+</div>
+</div>
+</div>
+</figure>
+</div>
+</div>
 </section><section class="slide level2"><div id="exm-racket-function" class="theorem example">
-<p><span class="theorem-title"><strong>Example 3 (Checking for one output per input in Racket)</strong></span> <code>(for/sum ([x L]) body)</code> evaluates <code>body</code> once for each element <code>x</code> of the list <code>L</code>, and returns the sum of the values. With a finite relation stored as a list of pairs, as in <a href="../chapters/relation-properties.html#exr-racket-member">Exercise: Looking up a pair</a>, <code>count-outputs</code> uses it to count the pairs whose first entry is <code>a</code>, and <code>function?</code> uses <code>for/and</code> (<a href="../chapters/relation-properties.html#exm-racket-properties">Example: Checking properties in Racket</a>) to check the condition of <a href="#/thm-function-relation" class="quarto-xref">Theorem&nbsp;1</a> for each element of the list <code>A</code>:</p>
+<p><span class="theorem-title"><strong>Example 5 (Checking for one output per input in Racket)</strong></span> <code>(for/sum ([x L]) body)</code> evaluates <code>body</code> once for each element <code>x</code> of the list <code>L</code>, and returns the sum of the values. With a finite relation stored as a list of pairs, as in <a href="../chapters/relation-properties.html#exr-racket-member">Exercise: Looking up a pair</a>, <code>count-outputs</code> uses it to count the pairs whose first entry is <code>a</code>, and <code>function?</code> uses <code>for/and</code> (<a href="../chapters/relation-properties.html#exm-racket-properties">Example: Checking properties in Racket</a>) to check the condition of <a href="#/thm-function-relation" class="quarto-xref">Theorem&nbsp;1</a> for each element of the list <code>A</code>:</p>
 <div class="cell">
 <div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb1"><pre class="sourceCode numberSource racket number-lines code-with-copy"><code class="sourceCode racket"><span id="cb1-1"><a aria-label="1"></a><span class="op">(</span><span class="ex">define</span><span class="fu"> </span><span class="op">(</span>count-outputs R a<span class="op">)</span></span>
 <span id="cb1-2"><a aria-label="2"></a>  <span class="op">(</span>for/sum <span class="op">([</span>p R<span class="op">])</span></span>
@@ -409,7 +455,7 @@ The paths are relative to chapters/, where knitr runs a chapter's chunks. --><di
 <span id="cb2-3"><a aria-label="3"></a>        <span class="op">(</span><span class="kw">list</span> 'scissors 'paper<span class="op">)</span></span>
 <span id="cb2-4"><a aria-label="4"></a>        <span class="op">(</span><span class="kw">list</span> 'paper 'rock<span class="op">)))</span></span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
 </div>
-<p><code>(count-outputs beats a)</code> is 1 for each of the three elements, so <code>function?</code> returns <code>#t</code>, as <a href="#/exm-function-or-not" class="quarto-xref">Example&nbsp;2</a> found:</p>
+<p><code>(count-outputs beats a)</code> is 1 for each of the three elements, so <code>function?</code> returns <code>#t</code>, as <a href="#/exm-function-or-not" class="quarto-xref">Example&nbsp;3</a> found:</p>
 <div class="cell">
 <div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb3"><pre class="sourceCode numberSource racket number-lines code-with-copy"><code class="sourceCode racket"><span id="cb3-1"><a aria-label="1"></a><span class="op">(</span>count-outputs beats 'rock<span class="op">)</span></span>
 <span id="cb3-2"><a aria-label="2"></a><span class="co">; 1</span></span>
@@ -422,10 +468,10 @@ The paths are relative to chapters/, where knitr runs a chapter's chunks. --><di
 </div>
 </div>
 </section><section class="slide level2"><div id="exm-domain-image" class="theorem example">
-<p><span class="theorem-title"><strong>Example 4 (The images of two functions)</strong></span> &nbsp;</p>
+<p><span class="theorem-title"><strong>Example 6 (The images of two functions)</strong></span> &nbsp;</p>
 <ul>
 <li>The function <span class="math inline">\(\operatorname{len}_K : K \to \mathbb{N}\)</span> of <a href="#/exm-graph-length" class="quarto-xref">Example&nbsp;1</a> has the image (<a href="https://morrison-lab.github.io/mcs/chapters/functions.html#def-image" class="cross-site-xref">Definition&nbsp;12 in Functions (Math for Computer Science)</a>) <span class="math inline">\(\operatorname{len}_K(K) = {\mathopen{}\left\{2, 3, 4, 6\right\}\mathclose{}}\)</span>, the lengths that occur. Most natural numbers, such as 1 and 5, are in its codomain (<a href="https://morrison-lab.github.io/mcs/chapters/functions.html#def-codomain" class="cross-site-xref">Definition&nbsp;10 in Functions (Math for Computer Science)</a>) <span class="math inline">\(\mathbb{N}\)</span> but not in its image.</li>
-<li>The function <span class="math inline">\(b : G \to G\)</span> of <a href="#/exm-function-or-not" class="quarto-xref">Example&nbsp;2</a> has <a href="https://morrison-lab.github.io/mcs/chapters/functions.html#def-domain" class="cross-site-xref">domain</a> and codomain <span class="math inline">\(G\)</span>, and its image is all of <span class="math inline">\(G\)</span>, since each element of <span class="math inline">\(G\)</span> is beaten by some element.</li>
+<li>The function <span class="math inline">\(b : G \to G\)</span> of <a href="#/exm-function-or-not" class="quarto-xref">Example&nbsp;3</a> has <a href="https://morrison-lab.github.io/mcs/chapters/functions.html#def-domain" class="cross-site-xref">domain</a> and codomain <span class="math inline">\(G\)</span>, and its image is all of <span class="math inline">\(G\)</span>, since each element of <span class="math inline">\(G\)</span> is beaten by some element.</li>
 </ul>
 </div>
 </section><section class="slide level2"><div id="exr-dup-odd" class="theorem exercise">
@@ -438,7 +484,7 @@ The paths are relative to chapters/, where knitr runs a chapter's chunks. --><di
 <p><span class="theorem-title"><strong>Definition 1 (Injective function (one-to-one function))</strong></span> A function <span class="math inline">\(f : A \to B\)</span> (<a href="https://morrison-lab.github.io/mcs/chapters/functions.html#def-function" class="cross-site-xref">Definition&nbsp;1 in Functions (Math for Computer Science)</a>) is <strong>injective</strong> <span class="citation" data-cites="wikipedia_injective_function">(<a href="#/references" role="doc-biblioref" onclick="">Wikipedia contributors 2026b</a>)</span> (also called <strong>one-to-one</strong>) if, for all <span class="math inline">\(a, a' \in A\)</span>, <span class="math inline">\(f(a) = f(a')\)</span> implies <span class="math inline">\(a = a'\)</span>.</p>
 </div>
 </section><section class="slide level2"><div id="exm-injective-or-not" class="theorem example">
-<p><span class="theorem-title"><strong>Example 5 (Injective or not)</strong></span> By its contrapositive (<a href="https://morrison-lab.github.io/mcs/chapters/contrapositive-contradiction.html#def-contrapositive" class="cross-site-xref">Definition&nbsp;1 in Contrapositive and Contradiction (Math for Computer Science)</a>), a function is injective (<a href="#/def-injective" class="quarto-xref">Definition&nbsp;1</a>) exactly when different inputs always give different outputs.</p>
+<p><span class="theorem-title"><strong>Example 7 (Injective or not)</strong></span> By its contrapositive (<a href="https://morrison-lab.github.io/mcs/chapters/contrapositive-contradiction.html#def-contrapositive" class="cross-site-xref">Definition&nbsp;1 in Contrapositive and Contradiction (Math for Computer Science)</a>), a function is injective (<a href="#/def-injective" class="quarto-xref">Definition&nbsp;1</a>) exactly when different inputs always give different outputs.</p>
 <ul>
 <li>The function <span class="math inline">\(\operatorname{dup}\)</span> of <a href="#/exr-dup-odd" class="quarto-xref">Exercise&nbsp;2</a> is injective. Suppose <span class="math inline">\(\operatorname{dup}(s) = \operatorname{dup}(t)\)</span>, so <span class="math inline">\(s s = t t\)</span>. The two sides have the same length, so <span class="math inline">\(s\)</span> and <span class="math inline">\(t\)</span> have the same length <span class="math inline">\(n\)</span>, and the first <span class="math inline">\(n\)</span> symbols of each side are <span class="math inline">\(s\)</span> on the left and <span class="math inline">\(t\)</span> on the right. So <span class="math inline">\(s = t\)</span>.</li>
 <li>The function <span class="math inline">\(\operatorname{len}_K\)</span> of <a href="#/exm-graph-length" class="quarto-xref">Example&nbsp;1</a> is not injective, since <span class="math inline">\(\operatorname{len}_K(\text{cond}) = \operatorname{len}_K(\text{list}) = 4\)</span> but <span class="math inline">\(\text{cond} \ne \text{list}\)</span>.</li>
@@ -446,17 +492,81 @@ The paths are relative to chapters/, where knitr runs a chapter's chunks. --><di
 </ul>
 <!-- no-figure: short yes-or-no cases; nothing to plot -->
 </div>
+</section><section class="slide level2"><div id="exm-injective-figure" class="theorem example">
+<p><span class="theorem-title"><strong>Example 8 (Drawing an injective function and one that is not)</strong></span> <a href="#/fig-injective" class="quarto-xref">Figure&nbsp;3</a> draws two functions of <a href="#/exm-injective-or-not" class="quarto-xref">Example&nbsp;7</a> as <a href="../chapters/relations.html#def-arrow-diagram">arrow diagrams</a>, with <span class="math inline">\(\operatorname{dup}\)</span> drawn only on four strings. In <a href="#/fig-injective-dup" class="quarto-xref">Figure&nbsp;3 (a)</a>, no two arrows end at the same output. In <a href="#/fig-injective-len" class="quarto-xref">Figure&nbsp;3 (b)</a>, three arrows end at 4, so the inputs cond, list, and cons collide.</p>
+<div id="fig-injective" class="quarto-layout-panel">
+<figure class="quarto-float quarto-float-fig"><figcaption class="quarto-float-caption-top quarto-float-caption quarto-float-fig" id="fig-injective-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+Figure&nbsp;3: An <a href="#/def-injective">injective function</a> and a function that is not injective. The collision is in orange.
+</figcaption><div aria-describedby="fig-injective-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+<div class="quarto-layout-row">
+<div class="quarto-layout-cell-subref quarto-layout-cell" data-ref-parent="fig-injective" style="flex-basis: 50.0%;justify-content: flex-start;">
+<div id="fig-injective-dup" class="quarto-float quarto-figure quarto-figure-center" alt="Arrow diagram from four inputs, 0, 1, 01, and 10, to four outputs, 00, 11, 0101, and 1010. Each input has one arrow, straight across, and each output receives one arrow.">
+<figure class="quarto-float quarto-subfloat-fig"><figcaption class="quarto-float-caption-top quarto-subfloat-caption quarto-subfloat-fig" id="fig-injective-dup-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+(a) <span class="math inline">\(\operatorname{dup}\)</span> on four strings.
+</figcaption><div aria-describedby="fig-injective-dup-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+<a href="../images/functions-dup.svg" class="lightbox" data-gallery="fig-injective" title="Figure&nbsp;3&nbsp;(a): \operatorname{dup} on four strings."><img data-src="../images/functions-dup.svg" style="width:100.0%" data-ref-parent="fig-injective" alt="Arrow diagram from four inputs, 0, 1, 01, and 10, to four outputs, 00, 11, 0101, and 1010. Each input has one arrow, straight across, and each output receives one arrow."></a>
+</div>
+</figure>
+</div>
+</div>
+<div class="quarto-layout-cell-subref quarto-layout-cell" data-ref-parent="fig-injective" style="flex-basis: 50.0%;justify-content: flex-start;">
+<div id="fig-injective-len" class="quarto-float quarto-figure quarto-figure-center" alt="Arrow diagram from the six words of K to the natural numbers 0 through 6 followed by dots. if goes to 2, let to 3, and define to 6. cond, list, and cons all go to 4, and those three arrows and the 4 are in orange.">
+<figure class="quarto-float quarto-subfloat-fig"><figcaption class="quarto-float-caption-top quarto-subfloat-caption quarto-subfloat-fig" id="fig-injective-len-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+(b) <span class="math inline">\(\operatorname{len}_K\)</span>.
+</figcaption><div aria-describedby="fig-injective-len-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+<a href="../images/functions-len-collision.svg" class="lightbox" data-gallery="fig-injective" title="Figure&nbsp;3&nbsp;(b): \operatorname{len}_K."><img data-src="../images/functions-len-collision.svg" style="width:100.0%" data-ref-parent="fig-injective" alt="Arrow diagram from the six words of K to the natural numbers 0 through 6 followed by dots. if goes to 2, let to 3, and define to 6. cond, list, and cons all go to 4, and those three arrows and the 4 are in orange."></a>
+</div>
+</figure>
+</div>
+</div>
+</div>
+</div>
+</figure>
+</div>
+</div>
 </section><section class="slide level2"><div id="def-surjective" class="theorem definition">
 <p><span class="theorem-title"><strong>Definition 2 (Surjective function (onto function))</strong></span> A function <span class="math inline">\(f : A \to B\)</span> (<a href="https://morrison-lab.github.io/mcs/chapters/functions.html#def-function" class="cross-site-xref">Definition&nbsp;1 in Functions (Math for Computer Science)</a>) is <strong>surjective</strong> <span class="citation" data-cites="wikipedia_surjective_function">(<a href="#/references" role="doc-biblioref" onclick="">Wikipedia contributors 2026c</a>)</span> (also called <strong>onto</strong>) if, for every <span class="math inline">\(b \in B\)</span>, there is some <span class="math inline">\(a \in A\)</span> with <span class="math inline">\(f(a) = b\)</span>.</p>
 </div>
 </section><section class="slide level2"><div id="exm-surjective-or-not" class="theorem example">
-<p><span class="theorem-title"><strong>Example 6 (Surjective or not)</strong></span> A function is surjective (<a href="#/def-surjective" class="quarto-xref">Definition&nbsp;2</a>) exactly when its image (<a href="https://morrison-lab.github.io/mcs/chapters/functions.html#def-image" class="cross-site-xref">Definition&nbsp;12 in Functions (Math for Computer Science)</a>) is its whole codomain (<a href="https://morrison-lab.github.io/mcs/chapters/functions.html#def-codomain" class="cross-site-xref">Definition&nbsp;10 in Functions (Math for Computer Science)</a>).</p>
+<p><span class="theorem-title"><strong>Example 9 (Surjective or not)</strong></span> A function is surjective (<a href="#/def-surjective" class="quarto-xref">Definition&nbsp;2</a>) exactly when its image (<a href="https://morrison-lab.github.io/mcs/chapters/functions.html#def-image" class="cross-site-xref">Definition&nbsp;12 in Functions (Math for Computer Science)</a>) is its whole codomain (<a href="https://morrison-lab.github.io/mcs/chapters/functions.html#def-codomain" class="cross-site-xref">Definition&nbsp;10 in Functions (Math for Computer Science)</a>).</p>
 <ul>
-<li>The function <span class="math inline">\(\operatorname{len} : {\mathopen{}\left\{0, 1\right\}\mathclose{}}^* \to \mathbb{N}\)</span> of <a href="#/exm-injective-or-not" class="quarto-xref">Example&nbsp;5</a> is surjective: for each <span class="math inline">\(n \ge 0\)</span>, the string of <span class="math inline">\(n\)</span> zeros has length <span class="math inline">\(n\)</span>.</li>
+<li>The function <span class="math inline">\(\operatorname{len} : {\mathopen{}\left\{0, 1\right\}\mathclose{}}^* \to \mathbb{N}\)</span> of <a href="#/exm-injective-or-not" class="quarto-xref">Example&nbsp;7</a> is surjective: for each <span class="math inline">\(n \ge 0\)</span>, the string of <span class="math inline">\(n\)</span> zeros has length <span class="math inline">\(n\)</span>.</li>
 <li>The function <span class="math inline">\(\operatorname{dup}\)</span> of <a href="#/exr-dup-odd" class="quarto-xref">Exercise&nbsp;2</a> is not surjective, since <span class="math inline">\(010\)</span> is not in its image (<a href="#/sol-dup-odd" class="quarto-xref">Solution&nbsp;2</a>).</li>
 <li>The function <span class="math inline">\(\operatorname{len}_K\)</span> of <a href="#/exm-graph-length" class="quarto-xref">Example&nbsp;1</a> is not surjective, since no word of <span class="math inline">\(K\)</span> has length 5.</li>
 </ul>
 <!-- no-figure: short yes-or-no cases; nothing to plot -->
+</div>
+</section><section class="slide level2"><div id="exm-surjective-figure" class="theorem example">
+<p><span class="theorem-title"><strong>Example 10 (Drawing a surjective function and one that is not)</strong></span> <a href="#/fig-surjective" class="quarto-xref">Figure&nbsp;4</a> draws two functions as <a href="../chapters/relations.html#def-arrow-diagram">arrow diagrams</a>. In <a href="#/fig-surjective-b" class="quarto-xref">Figure&nbsp;4 (a)</a>, every element of <span class="math inline">\(G\)</span> on the right receives an arrow, so <span class="math inline">\(b\)</span> from <a href="#/exm-function-or-not" class="quarto-xref">Example&nbsp;3</a> is <a href="#/def-surjective">surjective</a>. <a href="#/fig-surjective-len" class="quarto-xref">Figure&nbsp;4 (b)</a> draws <span class="math inline">\(\operatorname{len}_K\)</span> of <a href="#/exm-surjective-or-not" class="quarto-xref">Example&nbsp;9</a>, and no arrow reaches 0, 1, or 5.</p>
+<div id="fig-surjective" class="quarto-layout-panel">
+<figure class="quarto-float quarto-float-fig"><figcaption class="quarto-float-caption-top quarto-float-caption quarto-float-fig" id="fig-surjective-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+Figure&nbsp;4: A <a href="#/def-surjective">surjective function</a> and a function that is not <a href="#/def-surjective">surjective</a>. The outputs that no arrow reaches are in gray italics.
+</figcaption><div aria-describedby="fig-surjective-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+<div class="quarto-layout-row">
+<div class="quarto-layout-cell-subref quarto-layout-cell" data-ref-parent="fig-surjective" style="flex-basis: 50.0%;justify-content: flex-start;">
+<div id="fig-surjective-b" class="quarto-float quarto-figure quarto-figure-center" alt="Arrow diagram from G to G, both columns listing rock, paper, and scissors. rock goes to scissors, paper to rock, and scissors to paper, so each element on the right receives one arrow.">
+<figure class="quarto-float quarto-subfloat-fig"><figcaption class="quarto-float-caption-top quarto-subfloat-caption quarto-subfloat-fig" id="fig-surjective-b-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+(a) The function <span class="math inline">\(b\)</span>.
+</figcaption><div aria-describedby="fig-surjective-b-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+<a href="../images/functions-b.svg" class="lightbox" data-gallery="fig-surjective" title="Figure&nbsp;4&nbsp;(a): The function b."><img data-src="../images/functions-b.svg" style="width:100.0%" data-ref-parent="fig-surjective" alt="Arrow diagram from G to G, both columns listing rock, paper, and scissors. rock goes to scissors, paper to rock, and scissors to paper, so each element on the right receives one arrow."></a>
+</div>
+</figure>
+</div>
+</div>
+<div class="quarto-layout-cell-subref quarto-layout-cell" data-ref-parent="fig-surjective" style="flex-basis: 50.0%;justify-content: flex-start;">
+<div id="fig-surjective-len" class="quarto-float quarto-figure quarto-figure-center" alt="Arrow diagram from the six words of K to the natural numbers 0 through 6 followed by dots. if goes to 2, let to 3, cond, list, and cons to 4, and define to 6. The numbers 0, 1, and 5 are in gray italics and receive no arrow.">
+<figure class="quarto-float quarto-subfloat-fig"><figcaption class="quarto-float-caption-top quarto-subfloat-caption quarto-subfloat-fig" id="fig-surjective-len-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+(b) <span class="math inline">\(\operatorname{len}_K\)</span>.
+</figcaption><div aria-describedby="fig-surjective-len-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+<a href="../images/functions-len-missed.svg" class="lightbox" data-gallery="fig-surjective" title="Figure&nbsp;4&nbsp;(b): \operatorname{len}_K."><img data-src="../images/functions-len-missed.svg" style="width:100.0%" data-ref-parent="fig-surjective" alt="Arrow diagram from the six words of K to the natural numbers 0 through 6 followed by dots. if goes to 2, let to 3, cond, list, and cons to 4, and define to 6. The numbers 0, 1, and 5 are in gray italics and receive no arrow."></a>
+</div>
+</figure>
+</div>
+</div>
+</div>
+</div>
+</figure>
+</div>
 </div>
 </section><section class="slide level2"><div id="def-bijective" class="theorem definition">
 <p><span class="theorem-title"><strong>Definition 3 (Bijective function (bijection))</strong></span> A function <span class="math inline">\(f : A \to B\)</span> (<a href="https://morrison-lab.github.io/mcs/chapters/functions.html#def-function" class="cross-site-xref">Definition&nbsp;1 in Functions (Math for Computer Science)</a>) is <strong>bijective</strong> <span class="citation" data-cites="wikipedia_bijection">(<a href="#/references" role="doc-biblioref" onclick="">Wikipedia contributors 2026a</a>)</span> (also called a <strong>bijection</strong>) if it is injective (<a href="#/def-injective" class="quarto-xref">Definition&nbsp;1</a>) and surjective (<a href="#/def-surjective" class="quarto-xref">Definition&nbsp;2</a>).</p>
@@ -468,12 +578,44 @@ The paths are relative to chapters/, where knitr runs a chapter's chunks. --><di
 <p>Luvreet Sangha defines a bijection in <a href="https://www.youtube.com/watch?v=_qdYjdyyLDM">2.3.5 What is a Bijection?</a> (6 min) <span class="citation" data-cites="sangha2024discrete">(<a href="#/references" role="doc-biblioref" onclick="">2024</a>)</span>.</p>
 </div>
 </section><section class="slide level2"><div id="exm-bijective-or-not" class="theorem example">
-<p><span class="theorem-title"><strong>Example 7 (Bijective or not)</strong></span> &nbsp;</p>
+<p><span class="theorem-title"><strong>Example 11 (Bijective or not)</strong></span> &nbsp;</p>
 <ul>
 <li>Let <span class="math inline">\(\operatorname{flip} : {\mathopen{}\left\{0, 1\right\}\mathclose{}}^* \to {\mathopen{}\left\{0, 1\right\}\mathclose{}}^*\)</span> change every 0 of a string to 1 and every 1 to 0, so that <span class="math inline">\(\operatorname{flip}(0010) = 1101\)</span>. Flipping twice changes each symbol back, so <span class="math inline">\(\operatorname{flip}(\operatorname{flip}(s)) = s\)</span> for every <span class="math inline">\(s \in {\mathopen{}\left\{0, 1\right\}\mathclose{}}^*\)</span>. It follows that <span class="math inline">\(\operatorname{flip}\)</span> is bijective (<a href="#/def-bijective" class="quarto-xref">Definition&nbsp;3</a>). It is injective, since <span class="math inline">\(\operatorname{flip}(s) = \operatorname{flip}(t)\)</span> gives <span class="math inline">\(s = \operatorname{flip}(\operatorname{flip}(s)) = \operatorname{flip}(\operatorname{flip}(t)) = t\)</span>. It is surjective, since each <span class="math inline">\(s \in {\mathopen{}\left\{0, 1\right\}\mathclose{}}^*\)</span> is <span class="math inline">\(\operatorname{flip}(t)\)</span> for <span class="math inline">\(t = \operatorname{flip}(s)\)</span>.</li>
-<li>The function <span class="math inline">\(b : G \to G\)</span> of <a href="#/exm-function-or-not" class="quarto-xref">Example&nbsp;2</a> is bijective: its three values are the three different elements of <span class="math inline">\(G\)</span>.</li>
-<li>The functions <span class="math inline">\(\operatorname{dup}\)</span>, <span class="math inline">\(\operatorname{len}\)</span> and <span class="math inline">\(\operatorname{len}_K\)</span> of <a href="#/exm-injective-or-not" class="quarto-xref">Example&nbsp;5</a> are not bijective, since each fails to be injective or fails to be surjective.</li>
+<li>The function <span class="math inline">\(b : G \to G\)</span> of <a href="#/exm-function-or-not" class="quarto-xref">Example&nbsp;3</a> is bijective: its three values are the three different elements of <span class="math inline">\(G\)</span>.</li>
+<li>The functions <span class="math inline">\(\operatorname{dup}\)</span>, <span class="math inline">\(\operatorname{len}\)</span> and <span class="math inline">\(\operatorname{len}_K\)</span> of <a href="#/exm-injective-or-not" class="quarto-xref">Example&nbsp;7</a> are not bijective, since each fails to be injective or fails to be surjective.</li>
 </ul>
+</div>
+</section><section class="slide level2"><div id="exm-bijective-figure" class="theorem example">
+<p><span class="theorem-title"><strong>Example 12 (Drawing two bijective functions)</strong></span> <a href="#/fig-bijective" class="quarto-xref">Figure&nbsp;5</a> draws the two <a href="#/def-bijective">bijective functions</a> of <a href="#/exm-bijective-or-not" class="quarto-xref">Example&nbsp;11</a>, with <span class="math inline">\(\operatorname{flip}\)</span> drawn only on the four strings of length 2. In <a href="#/fig-bijective-flip" class="quarto-xref">Figure&nbsp;5 (a)</a> and in <a href="#/fig-bijective-b" class="quarto-xref">Figure&nbsp;5 (b)</a>, every output receives exactly one arrow, so each output is paired with exactly one input. <a href="#/fig-injective-len" class="quarto-xref">Figure&nbsp;3 (b)</a> and <a href="#/fig-surjective-len" class="quarto-xref">Figure&nbsp;4 (b)</a> show the two ways <span class="math inline">\(\operatorname{len}_K\)</span> fails.</p>
+<div id="fig-bijective" class="quarto-layout-panel">
+<figure class="quarto-float quarto-float-fig"><figcaption class="quarto-float-caption-top quarto-float-caption quarto-float-fig" id="fig-bijective-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+Figure&nbsp;5: Two <a href="#/def-bijective">bijective functions</a>.
+</figcaption><div aria-describedby="fig-bijective-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+<div class="quarto-layout-row">
+<div class="quarto-layout-cell-subref quarto-layout-cell" data-ref-parent="fig-bijective" style="flex-basis: 50.0%;justify-content: flex-start;">
+<div id="fig-bijective-flip" class="quarto-float quarto-figure quarto-figure-center" alt="Arrow diagram from the four strings 00, 01, 10, and 11 to the same four strings. 00 goes to 11, 01 to 10, 10 to 01, and 11 to 00, so each output receives one arrow.">
+<figure class="quarto-float quarto-subfloat-fig"><figcaption class="quarto-float-caption-top quarto-subfloat-caption quarto-subfloat-fig" id="fig-bijective-flip-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+(a) <span class="math inline">\(\operatorname{flip}\)</span> on the strings of length 2.
+</figcaption><div aria-describedby="fig-bijective-flip-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+<a href="../images/functions-flip.svg" class="lightbox" data-gallery="fig-bijective" title="Figure&nbsp;5&nbsp;(a): \operatorname{flip} on the strings of length 2."><img data-src="../images/functions-flip.svg" style="width:100.0%" data-ref-parent="fig-bijective" alt="Arrow diagram from the four strings 00, 01, 10, and 11 to the same four strings. 00 goes to 11, 01 to 10, 10 to 01, and 11 to 00, so each output receives one arrow."></a>
+</div>
+</figure>
+</div>
+</div>
+<div class="quarto-layout-cell-subref quarto-layout-cell" data-ref-parent="fig-bijective" style="flex-basis: 50.0%;justify-content: flex-start;">
+<div id="fig-bijective-b" class="quarto-float quarto-figure quarto-figure-center" alt="Arrow diagram from G to G, both columns listing rock, paper, and scissors. rock goes to scissors, paper to rock, and scissors to paper, so each output receives one arrow.">
+<figure class="quarto-float quarto-subfloat-fig"><figcaption class="quarto-float-caption-top quarto-subfloat-caption quarto-subfloat-fig" id="fig-bijective-b-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+(b) The function <span class="math inline">\(b\)</span>.
+</figcaption><div aria-describedby="fig-bijective-b-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+<a href="../images/functions-b.svg" class="lightbox" data-gallery="fig-bijective" title="Figure&nbsp;5&nbsp;(b): The function b."><img data-src="../images/functions-b.svg" style="width:100.0%" data-ref-parent="fig-bijective" alt="Arrow diagram from G to G, both columns listing rock, paper, and scissors. rock goes to scissors, paper to rock, and scissors to paper, so each output receives one arrow."></a>
+</div>
+</figure>
+</div>
+</div>
+</div>
+</div>
+</figure>
+</div>
 </div>
 </section></section><section><section id="references" class="title-slide slide level1 unnumbered center"><h1>References</h1>
 
@@ -1155,7 +1297,38 @@ window.addEventListener("load", alignEquationAnchorsWithDefault);
           }
         }
       });
-      </script>
+      </script><script>var lightboxQuarto = GLightbox({"closeEffect":"zoom","descPosition":"bottom","loop":false,"openEffect":"zoom","selector":".lightbox"});
+    (function() {
+      let previousOnload = window.onload;
+      window.onload = () => {
+        if (previousOnload) {
+          previousOnload();
+        }
+        lightboxQuarto.on('slide_before_load', (data) => {
+          const { slideIndex, slideNode, slideConfig, player, trigger } = data;
+          const href = trigger.getAttribute('href');
+          if (href !== null) {
+            const imgEl = window.document.querySelector(`a[href="${href}"] img`);
+            if (imgEl !== null) {
+              const srcAttr = imgEl.getAttribute("src");
+              if (srcAttr && srcAttr.startsWith("data:")) {
+                slideConfig.href = srcAttr;
+              }
+            }
+          } 
+        });
+      
+        lightboxQuarto.on('slide_after_load', (data) => {
+          const { slideIndex, slideNode, slideConfig, player, trigger } = data;
+          if (window.Quarto?.typesetMath) {
+            window.Quarto.typesetMath(slideNode);
+          }
+        });
+      
+      };
+      
+    })();
+              </script>
 
 
 </body></html>

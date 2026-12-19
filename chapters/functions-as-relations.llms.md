@@ -6,7 +6,7 @@ A function as a relation with one output for each input, and injective, surjecti
 
 Published
 
-Last modified: 2026-12-19 06:23:26 (PST)
+Last modified: 2026-12-19 06:30:50 (PST)
 
 > **NOTE:**
 >
@@ -38,6 +38,14 @@ Last modified: 2026-12-19 06:23:26 (PST)
 
 > **NOTE:**
 >
+> **Example 2 (Drawing the graph of the length function)** [Figure 1](#fig-graph-length) draws the [graph](https://morrison-lab.github.io/mcs/chapters/functions.html#def-graph) of $\operatorname{len}_K$ from [Example 1](#exm-graph-length) as six points, one for each pair, with the word across and its length up. Each word has exactly one point above it, which is what makes the [relation](https://morrison-lab.github.io/mcs/chapters/functions.html#def-relation) the graph of a function.
+>
+> [![A plot with the six words if, let, cond, list, cons, and define along the horizontal axis and length from 0 to 7 up the vertical axis. There is one dot above each word, labeled with its pair: (if, 2), (let, 3), (cond, 4), (list, 4), (cons, 4), and (define, 6). The dots for cond, list, and cons are at the same height.](../images/functions-graph-length.svg)](../images/functions-graph-length.svg "Figure 1: The graph of \operatorname{len}_K, one point for each of its six pairs.")
+>
+> Figure 1: The [graph](https://morrison-lab.github.io/mcs/chapters/functions.html#def-graph) of $\operatorname{len}_K$, one point for each of its six pairs.
+
+> **NOTE:**
+>
 > *Remark 1* (Two uses of the word “graph”). The graph of a function ([Definition 11 in Functions (Math for Computer Science)](https://morrison-lab.github.io/mcs/chapters/functions.html#def-graph)) is a set of ordered pairs: the relation that the function gives. The directed graph of a relation ([Definition: Directed graph of a relation](../chapters/relations.llms.md#def-relation-digraph)) is a drawing of a relation on a set, with points and arrows. The two share a word but are different things. For a function from a set to itself, the directed graph of its graph draws one arrow from each point.
 
 > **NOTE:**
@@ -60,7 +68,7 @@ Last modified: 2026-12-19 06:23:26 (PST)
 
 > **NOTE:**
 >
-> **Example 2 (Relations that are functions and relations that are not)**  
+> **Example 3 (Relations that are functions and relations that are not)**  
 >
 > - The relation $B$ of [Example: The relation “beats”](../chapters/relations.llms.md#exm-beats) relates each element of $G$ to exactly one element, as [Solution 1](#sol-beats-one) found. By [Theorem 1](#thm-function-relation), it is the graph of a function $b : G \to G$, with $b(\text{rock}) = \text{scissors}$, $b(\text{scissors}) = \text{paper}$ and $b(\text{paper}) = \text{rock}$.
 > - The relation $H$ of [Example: Words and their letters](../chapters/relations.llms.md#exm-word-letters) is not the graph of a function from $W$ to $L$, since cat is related to two letters, c and t.
@@ -68,7 +76,21 @@ Last modified: 2026-12-19 06:23:26 (PST)
 
 > **NOTE:**
 >
-> **Example 3 (Checking for one output per input in Racket)** `(for/sum ([x L]) body)` evaluates `body` once for each element `x` of the list `L`, and returns the sum of the values. With a finite relation stored as a list of pairs, as in [Exercise: Looking up a pair](../chapters/relation-properties.llms.md#exr-racket-member), `count-outputs` uses it to count the pairs whose first entry is `a`, and `function?` uses `for/and` ([Example: Checking properties in Racket](../chapters/relation-properties.llms.md#exm-racket-properties)) to check the condition of [Theorem 1](#thm-function-relation) for each element of the list `A`:
+> **Example 4 (Drawing a function and a relation that is not one)** [Figure 2](#fig-function-or-not) draws two [relations](https://morrison-lab.github.io/mcs/chapters/functions.html#def-relation) of [Example 3](#exm-function-or-not) as [arrow diagrams](../chapters/relations.llms.md#def-arrow-diagram), with the inputs on the left and the outputs on the right. In [Figure 2 (a)](#fig-function-or-not-b), one arrow leaves each element of $G$. In [Figure 2 (b)](#fig-function-or-not-p), two arrows leave Ada, and none leave Dev or Eva.
+>
+> [![Arrow diagram from G to G, both columns listing rock, paper, and scissors. One arrow leaves each element on the left: rock to scissors, paper to rock, and scissors to paper.](../images/functions-b.svg)](../images/functions-b.svg "Figure 2 (a): The function b, from “beats”.")
+>
+> \(a\) The function $b$, from “beats”.
+>
+> [![Arrow diagram from F to F, both columns listing Ada, Ben, Cora, Dev, and Eva. Two arrows, in orange, leave Ada: to Ben and to Cora. One arrow leaves Ben, to Dev, and one leaves Cora, to Eva. Dev and Eva, in orange on the left, have no arrows.](../images/functions-parent.svg)](../images/functions-parent.svg "Figure 2 (b): The relation P, “is a parent of”.")
+>
+> \(b\) The relation $P$, “is a parent of”.
+>
+> Figure 2: A [relation](https://morrison-lab.github.io/mcs/chapters/functions.html#def-relation) that is the [graph](https://morrison-lab.github.io/mcs/chapters/functions.html#def-graph) of a function and one that is not. The places where $P$ fails are in orange.
+
+> **NOTE:**
+>
+> **Example 5 (Checking for one output per input in Racket)** `(for/sum ([x L]) body)` evaluates `body` once for each element `x` of the list `L`, and returns the sum of the values. With a finite relation stored as a list of pairs, as in [Exercise: Looking up a pair](../chapters/relation-properties.llms.md#exr-racket-member), `count-outputs` uses it to count the pairs whose first entry is `a`, and `function?` uses `for/and` ([Example: Checking properties in Racket](../chapters/relation-properties.llms.md#exm-racket-properties)) to check the condition of [Theorem 1](#thm-function-relation) for each element of the list `A`:
 >
 > ``` racket
 > (define (count-outputs R a)
@@ -89,7 +111,7 @@ Last modified: 2026-12-19 06:23:26 (PST)
 >         (list 'paper 'rock)))
 > ```
 >
-> `(count-outputs beats a)` is 1 for each of the three elements, so `function?` returns `#t`, as [Example 2](#exm-function-or-not) found:
+> `(count-outputs beats a)` is 1 for each of the three elements, so `function?` returns `#t`, as [Example 3](#exm-function-or-not) found:
 >
 > ``` racket
 > (count-outputs beats 'rock)
@@ -104,10 +126,10 @@ Last modified: 2026-12-19 06:23:26 (PST)
 
 > **NOTE:**
 >
-> **Example 4 (The images of two functions)**  
+> **Example 6 (The images of two functions)**  
 >
 > - The function $\operatorname{len}_K : K \to \mathbb{N}$ of [Example 1](#exm-graph-length) has the image ([Definition 12 in Functions (Math for Computer Science)](https://morrison-lab.github.io/mcs/chapters/functions.html#def-image)) $\operatorname{len}_K(K) = {\mathopen{}\left\{2, 3, 4, 6\right\}\mathclose{}}$, the lengths that occur. Most natural numbers, such as 1 and 5, are in its codomain ([Definition 10 in Functions (Math for Computer Science)](https://morrison-lab.github.io/mcs/chapters/functions.html#def-codomain)) $\mathbb{N}$ but not in its image.
-> - The function $b : G \to G$ of [Example 2](#exm-function-or-not) has [domain](https://morrison-lab.github.io/mcs/chapters/functions.html#def-domain) and codomain $G$, and its image is all of $G$, since each element of $G$ is beaten by some element.
+> - The function $b : G \to G$ of [Example 3](#exm-function-or-not) has [domain](https://morrison-lab.github.io/mcs/chapters/functions.html#def-domain) and codomain $G$, and its image is all of $G$, since each element of $G$ is beaten by some element.
 
 > **NOTE:**
 >
@@ -123,7 +145,7 @@ Last modified: 2026-12-19 06:23:26 (PST)
 
 > **NOTE:**
 >
-> **Example 5 (Injective or not)** By its contrapositive ([Definition 1 in Contrapositive and Contradiction (Math for Computer Science)](https://morrison-lab.github.io/mcs/chapters/contrapositive-contradiction.html#def-contrapositive)), a function is injective ([Definition 1](#def-injective)) exactly when different inputs always give different outputs.
+> **Example 7 (Injective or not)** By its contrapositive ([Definition 1 in Contrapositive and Contradiction (Math for Computer Science)](https://morrison-lab.github.io/mcs/chapters/contrapositive-contradiction.html#def-contrapositive)), a function is injective ([Definition 1](#def-injective)) exactly when different inputs always give different outputs.
 >
 > - The function $\operatorname{dup}$ of [Exercise 2](#exr-dup-odd) is injective. Suppose $\operatorname{dup}(s) = \operatorname{dup}(t)$, so $s s = t t$. The two sides have the same length, so $s$ and $t$ have the same length $n$, and the first $n$ symbols of each side are $s$ on the left and $t$ on the right. So $s = t$.
 > - The function $\operatorname{len}_K$ of [Example 1](#exm-graph-length) is not injective, since $\operatorname{len}_K(\text{cond}) = \operatorname{len}_K(\text{list}) = 4$ but $\text{cond} \ne \text{list}$.
@@ -131,15 +153,43 @@ Last modified: 2026-12-19 06:23:26 (PST)
 
 > **NOTE:**
 >
+> **Example 8 (Drawing an injective function and one that is not)** [Figure 3](#fig-injective) draws two functions of [Example 7](#exm-injective-or-not) as [arrow diagrams](../chapters/relations.llms.md#def-arrow-diagram), with $\operatorname{dup}$ drawn only on four strings. In [Figure 3 (a)](#fig-injective-dup), no two arrows end at the same output. In [Figure 3 (b)](#fig-injective-len), three arrows end at 4, so the inputs cond, list, and cons collide.
+>
+> [![Arrow diagram from four inputs, 0, 1, 01, and 10, to four outputs, 00, 11, 0101, and 1010. Each input has one arrow, straight across, and each output receives one arrow.](../images/functions-dup.svg)](../images/functions-dup.svg "Figure 3 (a): \operatorname{dup} on four strings.")
+>
+> \(a\) $\operatorname{dup}$ on four strings.
+>
+> [![Arrow diagram from the six words of K to the natural numbers 0 through 6 followed by dots. if goes to 2, let to 3, and define to 6. cond, list, and cons all go to 4, and those three arrows and the 4 are in orange.](../images/functions-len-collision.svg)](../images/functions-len-collision.svg "Figure 3 (b): \operatorname{len}_K.")
+>
+> \(b\) $\operatorname{len}_K$.
+>
+> Figure 3: An [injective function](#def-injective) and a function that is not injective. The collision is in orange.
+
+> **NOTE:**
+>
 > **Definition 2 (Surjective function (onto function))** A function $f : A \to B$ ([Definition 1 in Functions (Math for Computer Science)](https://morrison-lab.github.io/mcs/chapters/functions.html#def-function)) is **surjective** ([Wikipedia contributors 2026c](#ref-wikipedia_surjective_function)) (also called **onto**) if, for every $b \in B$, there is some $a \in A$ with $f(a) = b$.
 
 > **NOTE:**
 >
-> **Example 6 (Surjective or not)** A function is surjective ([Definition 2](#def-surjective)) exactly when its image ([Definition 12 in Functions (Math for Computer Science)](https://morrison-lab.github.io/mcs/chapters/functions.html#def-image)) is its whole codomain ([Definition 10 in Functions (Math for Computer Science)](https://morrison-lab.github.io/mcs/chapters/functions.html#def-codomain)).
+> **Example 9 (Surjective or not)** A function is surjective ([Definition 2](#def-surjective)) exactly when its image ([Definition 12 in Functions (Math for Computer Science)](https://morrison-lab.github.io/mcs/chapters/functions.html#def-image)) is its whole codomain ([Definition 10 in Functions (Math for Computer Science)](https://morrison-lab.github.io/mcs/chapters/functions.html#def-codomain)).
 >
-> - The function $\operatorname{len} : {\mathopen{}\left\{0, 1\right\}\mathclose{}}^* \to \mathbb{N}$ of [Example 5](#exm-injective-or-not) is surjective: for each $n \ge 0$, the string of $n$ zeros has length $n$.
+> - The function $\operatorname{len} : {\mathopen{}\left\{0, 1\right\}\mathclose{}}^* \to \mathbb{N}$ of [Example 7](#exm-injective-or-not) is surjective: for each $n \ge 0$, the string of $n$ zeros has length $n$.
 > - The function $\operatorname{dup}$ of [Exercise 2](#exr-dup-odd) is not surjective, since $010$ is not in its image ([Solution 2](#sol-dup-odd)).
 > - The function $\operatorname{len}_K$ of [Example 1](#exm-graph-length) is not surjective, since no word of $K$ has length 5.
+
+> **NOTE:**
+>
+> **Example 10 (Drawing a surjective function and one that is not)** [Figure 4](#fig-surjective) draws two functions as [arrow diagrams](../chapters/relations.llms.md#def-arrow-diagram). In [Figure 4 (a)](#fig-surjective-b), every element of $G$ on the right receives an arrow, so $b$ from [Example 3](#exm-function-or-not) is [surjective](#def-surjective). [Figure 4 (b)](#fig-surjective-len) draws $\operatorname{len}_K$ of [Example 9](#exm-surjective-or-not), and no arrow reaches 0, 1, or 5.
+>
+> [![Arrow diagram from G to G, both columns listing rock, paper, and scissors. rock goes to scissors, paper to rock, and scissors to paper, so each element on the right receives one arrow.](../images/functions-b.svg)](../images/functions-b.svg "Figure 4 (a): The function b.")
+>
+> \(a\) The function $b$.
+>
+> [![Arrow diagram from the six words of K to the natural numbers 0 through 6 followed by dots. if goes to 2, let to 3, cond, list, and cons to 4, and define to 6. The numbers 0, 1, and 5 are in gray italics and receive no arrow.](../images/functions-len-missed.svg)](../images/functions-len-missed.svg "Figure 4 (b): \operatorname{len}_K.")
+>
+> \(b\) $\operatorname{len}_K$.
+>
+> Figure 4: A [surjective function](#def-surjective) and a function that is not [surjective](#def-surjective). The outputs that no arrow reaches are in gray italics.
 
 > **NOTE:**
 >
@@ -157,11 +207,25 @@ Last modified: 2026-12-19 06:23:26 (PST)
 
 > **NOTE:**
 >
-> **Example 7 (Bijective or not)**  
+> **Example 11 (Bijective or not)**  
 >
 > - Let $\operatorname{flip} : {\mathopen{}\left\{0, 1\right\}\mathclose{}}^* \to {\mathopen{}\left\{0, 1\right\}\mathclose{}}^*$ change every 0 of a string to 1 and every 1 to 0, so that $\operatorname{flip}(0010) = 1101$. Flipping twice changes each symbol back, so $\operatorname{flip}(\operatorname{flip}(s)) = s$ for every $s \in {\mathopen{}\left\{0, 1\right\}\mathclose{}}^*$. It follows that $\operatorname{flip}$ is bijective ([Definition 3](#def-bijective)). It is injective, since $\operatorname{flip}(s) = \operatorname{flip}(t)$ gives $s = \operatorname{flip}(\operatorname{flip}(s)) = \operatorname{flip}(\operatorname{flip}(t)) = t$. It is surjective, since each $s \in {\mathopen{}\left\{0, 1\right\}\mathclose{}}^*$ is $\operatorname{flip}(t)$ for $t = \operatorname{flip}(s)$.
-> - The function $b : G \to G$ of [Example 2](#exm-function-or-not) is bijective: its three values are the three different elements of $G$.
-> - The functions $\operatorname{dup}$, $\operatorname{len}$ and $\operatorname{len}_K$ of [Example 5](#exm-injective-or-not) are not bijective, since each fails to be injective or fails to be surjective.
+> - The function $b : G \to G$ of [Example 3](#exm-function-or-not) is bijective: its three values are the three different elements of $G$.
+> - The functions $\operatorname{dup}$, $\operatorname{len}$ and $\operatorname{len}_K$ of [Example 7](#exm-injective-or-not) are not bijective, since each fails to be injective or fails to be surjective.
+
+> **NOTE:**
+>
+> **Example 12 (Drawing two bijective functions)** [Figure 5](#fig-bijective) draws the two [bijective functions](#def-bijective) of [Example 11](#exm-bijective-or-not), with $\operatorname{flip}$ drawn only on the four strings of length 2. In [Figure 5 (a)](#fig-bijective-flip) and in [Figure 5 (b)](#fig-bijective-b), every output receives exactly one arrow, so each output is paired with exactly one input. [Figure 3 (b)](#fig-injective-len) and [Figure 4 (b)](#fig-surjective-len) show the two ways $\operatorname{len}_K$ fails.
+>
+> [![Arrow diagram from the four strings 00, 01, 10, and 11 to the same four strings. 00 goes to 11, 01 to 10, 10 to 01, and 11 to 00, so each output receives one arrow.](../images/functions-flip.svg)](../images/functions-flip.svg "Figure 5 (a): \operatorname{flip} on the strings of length 2.")
+>
+> \(a\) $\operatorname{flip}$ on the strings of length 2.
+>
+> [![Arrow diagram from G to G, both columns listing rock, paper, and scissors. rock goes to scissors, paper to rock, and scissors to paper, so each output receives one arrow.](../images/functions-b.svg)](../images/functions-b.svg "Figure 5 (b): The function b.")
+>
+> \(b\) The function $b$.
+>
+> Figure 5: Two [bijective functions](#def-bijective).
 
 # Definitions on this page
 

@@ -110,7 +110,10 @@ div.csl-indent {
 <script src="../site_libs/quarto-contrib/callouty-theorem-1.4.2/callouty-theorem.js"></script>
 <link href="../site_libs/quarto-contrib/callouty-theorem-1.4.2/callouty-theorem.css" rel="stylesheet">
 <script src="../site_libs/quarto-contrib/xref-previews-1.0.0/xref-previews.js"></script>
-<link href="../site_libs/quarto-contrib/fontawesome-7-free-7.2.0/fontawesome.css" rel="stylesheet"><script id="quarto-search-options" type="application/json">{
+<link href="../site_libs/quarto-contrib/fontawesome-7-free-7.2.0/fontawesome.css" rel="stylesheet">
+<script src="../site_libs/quarto-contrib/glightbox/glightbox.min.js"></script>
+<link href="../site_libs/quarto-contrib/glightbox/glightbox.min.css" rel="stylesheet">
+<link href="../site_libs/quarto-contrib/glightbox/lightbox.css" rel="stylesheet"><script id="quarto-search-options" type="application/json">{
   "location": "navbar",
   "copy-button": false,
   "collapse-after": 3,
@@ -199,6 +202,30 @@ div.csl-indent {
 </script><link href="../site_libs/pagedtable-1.1/css/pagedtable.css" rel="stylesheet">
 <script src="../site_libs/pagedtable-1.1/js/pagedtable.js"></script><meta name="rainbow-parens" data-math="true" data-code="*">
 <script type="application/json" id="xref-previews-config">{"kinds":["def","thm","lem","cor","prp","cnj","exm","exr","sol","rem","alg","fig","tbl","lst","eq","sec"],"sites":["https://morrison-lab.github.io/"]}</script><style>
+div.callout-def.callout {
+  border-left-color: #1B5E20;
+}
+div.callout-def.callout-style-default .callout-header {
+  background-color: rgba(27, 94, 32, 0.13);
+}
+div.callout-def .callout-toggle::before {  background-image: url('data:image/svg+xml,<svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="rgb(33, 37, 41)" class="bi bi-chevron-down" viewBox="0 0 16 16"><path fill-rule="evenodd" d="M1.646 4.646a.5.5 0 0 1 .708 0L8 10.293l5.646-5.647a.5.5 0 0 1 .708.708l-6 6a.5.5 0 0 1-.708 0l-6-6a.5.5 0 0 1 0-.708z"/></svg>');}
+div.callout-def.callout-style-default .callout-icon::before, div.callout-def.callout-titled .callout-icon::before {
+  background-image: url('data:image/svg+xml,<svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="%231B5E20" class="bi bi-exclamation-triangle" viewBox="0 0 16 16"><path d="M7.938 2.016A.13.13 0 0 1 8.002 2a.13.13 0 0 1 .063.016.146.146 0 0 1 .054.057l6.857 11.667c.036.06.035.124.002.183a.163.163 0 0 1-.054.06.116.116 0 0 1-.066.017H1.146a.115.115 0 0 1-.066-.017.163.163 0 0 1-.054-.06.176.176 0 0 1 .002-.183L7.884 2.073a.147.147 0 0 1 .054-.057zm1.044-.45a1.13 1.13 0 0 0-1.96 0L.165 13.233c-.457.778.091 1.767.98 1.767h13.713c.889 0 1.438-.99.98-1.767L8.982 1.566z"/></svg>');
+}
+div.callout-videos.callout {
+  border-left-color: #283593;
+}
+div.callout-videos.callout-style-default .callout-header {
+  background-color: rgba(40, 53, 147, 0.13);
+}
+div.callout-videos .callout-toggle::before {  background-image: url('data:image/svg+xml,<svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="rgb(33, 37, 41)" class="bi bi-chevron-down" viewBox="0 0 16 16"><path fill-rule="evenodd" d="M1.646 4.646a.5.5 0 0 1 .708 0L8 10.293l5.646-5.647a.5.5 0 0 1 .708.708l-6 6a.5.5 0 0 1-.708 0l-6-6a.5.5 0 0 1 0-.708z"/></svg>');}
+div.callout-videos.callout-style-default .callout-icon::before, div.callout-videos.callout-titled .callout-icon::before {
+  font-family: 'Font Awesome 7 Free';
+  font-weight: 900;
+  font-style: normal;
+  content: '\f144' !important;
+  background-image: none;
+}
 div.callout-proof.callout {
   border-left-color: #37474F;
 }
@@ -208,26 +235,6 @@ div.callout-proof.callout-style-default .callout-header {
 div.callout-proof .callout-toggle::before {  background-image: url('data:image/svg+xml,<svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="rgb(33, 37, 41)" class="bi bi-chevron-down" viewBox="0 0 16 16"><path fill-rule="evenodd" d="M1.646 4.646a.5.5 0 0 1 .708 0L8 10.293l5.646-5.647a.5.5 0 0 1 .708.708l-6 6a.5.5 0 0 1-.708 0l-6-6a.5.5 0 0 1 0-.708z"/></svg>');}
 div.callout-proof.callout-style-default .callout-icon::before, div.callout-proof.callout-titled .callout-icon::before {
   background-image: url('data:image/svg+xml,<svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="%2337474F" class="bi bi-exclamation-triangle" viewBox="0 0 16 16"><path d="M7.938 2.016A.13.13 0 0 1 8.002 2a.13.13 0 0 1 .063.016.146.146 0 0 1 .054.057l6.857 11.667c.036.06.035.124.002.183a.163.163 0 0 1-.054.06.116.116 0 0 1-.066.017H1.146a.115.115 0 0 1-.066-.017.163.163 0 0 1-.054-.06.176.176 0 0 1 .002-.183L7.884 2.073a.147.147 0 0 1 .054-.057zm1.044-.45a1.13 1.13 0 0 0-1.96 0L.165 13.233c-.457.778.091 1.767.98 1.767h13.713c.889 0 1.438-.99.98-1.767L8.982 1.566z"/></svg>');
-}
-div.callout-solution.callout {
-  border-left-color: #4E342E;
-}
-div.callout-solution.callout-style-default .callout-header {
-  background-color: rgba(78, 52, 46, 0.13);
-}
-div.callout-solution .callout-toggle::before {  background-image: url('data:image/svg+xml,<svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="rgb(33, 37, 41)" class="bi bi-chevron-down" viewBox="0 0 16 16"><path fill-rule="evenodd" d="M1.646 4.646a.5.5 0 0 1 .708 0L8 10.293l5.646-5.647a.5.5 0 0 1 .708.708l-6 6a.5.5 0 0 1-.708 0l-6-6a.5.5 0 0 1 0-.708z"/></svg>');}
-div.callout-solution.callout-style-default .callout-icon::before, div.callout-solution.callout-titled .callout-icon::before {
-  background-image: url('data:image/svg+xml,<svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="%234E342E" class="bi bi-exclamation-triangle" viewBox="0 0 16 16"><path d="M7.938 2.016A.13.13 0 0 1 8.002 2a.13.13 0 0 1 .063.016.146.146 0 0 1 .054.057l6.857 11.667c.036.06.035.124.002.183a.163.163 0 0 1-.054.06.116.116 0 0 1-.066.017H1.146a.115.115 0 0 1-.066-.017.163.163 0 0 1-.054-.06.176.176 0 0 1 .002-.183L7.884 2.073a.147.147 0 0 1 .054-.057zm1.044-.45a1.13 1.13 0 0 0-1.96 0L.165 13.233c-.457.778.091 1.767.98 1.767h13.713c.889 0 1.438-.99.98-1.767L8.982 1.566z"/></svg>');
-}
-div.callout-lem.callout {
-  border-left-color: #1565C0;
-}
-div.callout-lem.callout-style-default .callout-header {
-  background-color: rgba(21, 101, 192, 0.13);
-}
-div.callout-lem .callout-toggle::before {  background-image: url('data:image/svg+xml,<svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="rgb(33, 37, 41)" class="bi bi-chevron-down" viewBox="0 0 16 16"><path fill-rule="evenodd" d="M1.646 4.646a.5.5 0 0 1 .708 0L8 10.293l5.646-5.647a.5.5 0 0 1 .708.708l-6 6a.5.5 0 0 1-.708 0l-6-6a.5.5 0 0 1 0-.708z"/></svg>');}
-div.callout-lem.callout-style-default .callout-icon::before, div.callout-lem.callout-titled .callout-icon::before {
-  background-image: url('data:image/svg+xml,<svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="%231565C0" class="bi bi-exclamation-triangle" viewBox="0 0 16 16"><path d="M7.938 2.016A.13.13 0 0 1 8.002 2a.13.13 0 0 1 .063.016.146.146 0 0 1 .054.057l6.857 11.667c.036.06.035.124.002.183a.163.163 0 0 1-.054.06.116.116 0 0 1-.066.017H1.146a.115.115 0 0 1-.066-.017.163.163 0 0 1-.054-.06.176.176 0 0 1 .002-.183L7.884 2.073a.147.147 0 0 1 .054-.057zm1.044-.45a1.13 1.13 0 0 0-1.96 0L.165 13.233c-.457.778.091 1.767.98 1.767h13.713c.889 0 1.438-.99.98-1.767L8.982 1.566z"/></svg>');
 }
 div.callout-prp.callout {
   border-left-color: #827717;
@@ -239,19 +246,15 @@ div.callout-prp .callout-toggle::before {  background-image: url('data:image/svg
 div.callout-prp.callout-style-default .callout-icon::before, div.callout-prp.callout-titled .callout-icon::before {
   background-image: url('data:image/svg+xml,<svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="%23827717" class="bi bi-exclamation-triangle" viewBox="0 0 16 16"><path d="M7.938 2.016A.13.13 0 0 1 8.002 2a.13.13 0 0 1 .063.016.146.146 0 0 1 .054.057l6.857 11.667c.036.06.035.124.002.183a.163.163 0 0 1-.054.06.116.116 0 0 1-.066.017H1.146a.115.115 0 0 1-.066-.017.163.163 0 0 1-.054-.06.176.176 0 0 1 .002-.183L7.884 2.073a.147.147 0 0 1 .054-.057zm1.044-.45a1.13 1.13 0 0 0-1.96 0L.165 13.233c-.457.778.091 1.767.98 1.767h13.713c.889 0 1.438-.99.98-1.767L8.982 1.566z"/></svg>');
 }
-div.callout-reading.callout {
-  border-left-color: #00695C;
+div.callout-exm.callout {
+  border-left-color: #6A1B9A;
 }
-div.callout-reading.callout-style-default .callout-header {
-  background-color: rgba(0, 105, 92, 0.13);
+div.callout-exm.callout-style-default .callout-header {
+  background-color: rgba(106, 27, 154, 0.13);
 }
-div.callout-reading .callout-toggle::before {  background-image: url('data:image/svg+xml,<svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="rgb(33, 37, 41)" class="bi bi-chevron-down" viewBox="0 0 16 16"><path fill-rule="evenodd" d="M1.646 4.646a.5.5 0 0 1 .708 0L8 10.293l5.646-5.647a.5.5 0 0 1 .708.708l-6 6a.5.5 0 0 1-.708 0l-6-6a.5.5 0 0 1 0-.708z"/></svg>');}
-div.callout-reading.callout-style-default .callout-icon::before, div.callout-reading.callout-titled .callout-icon::before {
-  font-family: 'Font Awesome 7 Free';
-  font-weight: 900;
-  font-style: normal;
-  content: '\f518' !important;
-  background-image: none;
+div.callout-exm .callout-toggle::before {  background-image: url('data:image/svg+xml,<svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="rgb(33, 37, 41)" class="bi bi-chevron-down" viewBox="0 0 16 16"><path fill-rule="evenodd" d="M1.646 4.646a.5.5 0 0 1 .708 0L8 10.293l5.646-5.647a.5.5 0 0 1 .708.708l-6 6a.5.5 0 0 1-.708 0l-6-6a.5.5 0 0 1 0-.708z"/></svg>');}
+div.callout-exm.callout-style-default .callout-icon::before, div.callout-exm.callout-titled .callout-icon::before {
+  background-image: url('data:image/svg+xml,<svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="%236A1B9A" class="bi bi-exclamation-triangle" viewBox="0 0 16 16"><path d="M7.938 2.016A.13.13 0 0 1 8.002 2a.13.13 0 0 1 .063.016.146.146 0 0 1 .054.057l6.857 11.667c.036.06.035.124.002.183a.163.163 0 0 1-.054.06.116.116 0 0 1-.066.017H1.146a.115.115 0 0 1-.066-.017.163.163 0 0 1-.054-.06.176.176 0 0 1 .002-.183L7.884 2.073a.147.147 0 0 1 .054-.057zm1.044-.45a1.13 1.13 0 0 0-1.96 0L.165 13.233c-.457.778.091 1.767.98 1.767h13.713c.889 0 1.438-.99.98-1.767L8.982 1.566z"/></svg>');
 }
 div.callout-cor.callout {
   border-left-color: #00838F;
@@ -263,25 +266,15 @@ div.callout-cor .callout-toggle::before {  background-image: url('data:image/svg
 div.callout-cor.callout-style-default .callout-icon::before, div.callout-cor.callout-titled .callout-icon::before {
   background-image: url('data:image/svg+xml,<svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="%2300838F" class="bi bi-exclamation-triangle" viewBox="0 0 16 16"><path d="M7.938 2.016A.13.13 0 0 1 8.002 2a.13.13 0 0 1 .063.016.146.146 0 0 1 .054.057l6.857 11.667c.036.06.035.124.002.183a.163.163 0 0 1-.054.06.116.116 0 0 1-.066.017H1.146a.115.115 0 0 1-.066-.017.163.163 0 0 1-.054-.06.176.176 0 0 1 .002-.183L7.884 2.073a.147.147 0 0 1 .054-.057zm1.044-.45a1.13 1.13 0 0 0-1.96 0L.165 13.233c-.457.778.091 1.767.98 1.767h13.713c.889 0 1.438-.99.98-1.767L8.982 1.566z"/></svg>');
 }
-div.callout-def.callout {
-  border-left-color: #1B5E20;
+div.callout-lem.callout {
+  border-left-color: #1565C0;
 }
-div.callout-def.callout-style-default .callout-header {
-  background-color: rgba(27, 94, 32, 0.13);
+div.callout-lem.callout-style-default .callout-header {
+  background-color: rgba(21, 101, 192, 0.13);
 }
-div.callout-def .callout-toggle::before {  background-image: url('data:image/svg+xml,<svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="rgb(33, 37, 41)" class="bi bi-chevron-down" viewBox="0 0 16 16"><path fill-rule="evenodd" d="M1.646 4.646a.5.5 0 0 1 .708 0L8 10.293l5.646-5.647a.5.5 0 0 1 .708.708l-6 6a.5.5 0 0 1-.708 0l-6-6a.5.5 0 0 1 0-.708z"/></svg>');}
-div.callout-def.callout-style-default .callout-icon::before, div.callout-def.callout-titled .callout-icon::before {
-  background-image: url('data:image/svg+xml,<svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="%231B5E20" class="bi bi-exclamation-triangle" viewBox="0 0 16 16"><path d="M7.938 2.016A.13.13 0 0 1 8.002 2a.13.13 0 0 1 .063.016.146.146 0 0 1 .054.057l6.857 11.667c.036.06.035.124.002.183a.163.163 0 0 1-.054.06.116.116 0 0 1-.066.017H1.146a.115.115 0 0 1-.066-.017.163.163 0 0 1-.054-.06.176.176 0 0 1 .002-.183L7.884 2.073a.147.147 0 0 1 .054-.057zm1.044-.45a1.13 1.13 0 0 0-1.96 0L.165 13.233c-.457.778.091 1.767.98 1.767h13.713c.889 0 1.438-.99.98-1.767L8.982 1.566z"/></svg>');
-}
-div.callout-exm.callout {
-  border-left-color: #6A1B9A;
-}
-div.callout-exm.callout-style-default .callout-header {
-  background-color: rgba(106, 27, 154, 0.13);
-}
-div.callout-exm .callout-toggle::before {  background-image: url('data:image/svg+xml,<svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="rgb(33, 37, 41)" class="bi bi-chevron-down" viewBox="0 0 16 16"><path fill-rule="evenodd" d="M1.646 4.646a.5.5 0 0 1 .708 0L8 10.293l5.646-5.647a.5.5 0 0 1 .708.708l-6 6a.5.5 0 0 1-.708 0l-6-6a.5.5 0 0 1 0-.708z"/></svg>');}
-div.callout-exm.callout-style-default .callout-icon::before, div.callout-exm.callout-titled .callout-icon::before {
-  background-image: url('data:image/svg+xml,<svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="%236A1B9A" class="bi bi-exclamation-triangle" viewBox="0 0 16 16"><path d="M7.938 2.016A.13.13 0 0 1 8.002 2a.13.13 0 0 1 .063.016.146.146 0 0 1 .054.057l6.857 11.667c.036.06.035.124.002.183a.163.163 0 0 1-.054.06.116.116 0 0 1-.066.017H1.146a.115.115 0 0 1-.066-.017.163.163 0 0 1-.054-.06.176.176 0 0 1 .002-.183L7.884 2.073a.147.147 0 0 1 .054-.057zm1.044-.45a1.13 1.13 0 0 0-1.96 0L.165 13.233c-.457.778.091 1.767.98 1.767h13.713c.889 0 1.438-.99.98-1.767L8.982 1.566z"/></svg>');
+div.callout-lem .callout-toggle::before {  background-image: url('data:image/svg+xml,<svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="rgb(33, 37, 41)" class="bi bi-chevron-down" viewBox="0 0 16 16"><path fill-rule="evenodd" d="M1.646 4.646a.5.5 0 0 1 .708 0L8 10.293l5.646-5.647a.5.5 0 0 1 .708.708l-6 6a.5.5 0 0 1-.708 0l-6-6a.5.5 0 0 1 0-.708z"/></svg>');}
+div.callout-lem.callout-style-default .callout-icon::before, div.callout-lem.callout-titled .callout-icon::before {
+  background-image: url('data:image/svg+xml,<svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="%231565C0" class="bi bi-exclamation-triangle" viewBox="0 0 16 16"><path d="M7.938 2.016A.13.13 0 0 1 8.002 2a.13.13 0 0 1 .063.016.146.146 0 0 1 .054.057l6.857 11.667c.036.06.035.124.002.183a.163.163 0 0 1-.054.06.116.116 0 0 1-.066.017H1.146a.115.115 0 0 1-.066-.017.163.163 0 0 1-.054-.06.176.176 0 0 1 .002-.183L7.884 2.073a.147.147 0 0 1 .054-.057zm1.044-.45a1.13 1.13 0 0 0-1.96 0L.165 13.233c-.457.778.091 1.767.98 1.767h13.713c.889 0 1.438-.99.98-1.767L8.982 1.566z"/></svg>');
 }
 div.callout-cnj.callout {
   border-left-color: #558B2F;
@@ -292,6 +285,16 @@ div.callout-cnj.callout-style-default .callout-header {
 div.callout-cnj .callout-toggle::before {  background-image: url('data:image/svg+xml,<svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="rgb(33, 37, 41)" class="bi bi-chevron-down" viewBox="0 0 16 16"><path fill-rule="evenodd" d="M1.646 4.646a.5.5 0 0 1 .708 0L8 10.293l5.646-5.647a.5.5 0 0 1 .708.708l-6 6a.5.5 0 0 1-.708 0l-6-6a.5.5 0 0 1 0-.708z"/></svg>');}
 div.callout-cnj.callout-style-default .callout-icon::before, div.callout-cnj.callout-titled .callout-icon::before {
   background-image: url('data:image/svg+xml,<svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="%23558B2F" class="bi bi-exclamation-triangle" viewBox="0 0 16 16"><path d="M7.938 2.016A.13.13 0 0 1 8.002 2a.13.13 0 0 1 .063.016.146.146 0 0 1 .054.057l6.857 11.667c.036.06.035.124.002.183a.163.163 0 0 1-.054.06.116.116 0 0 1-.066.017H1.146a.115.115 0 0 1-.066-.017.163.163 0 0 1-.054-.06.176.176 0 0 1 .002-.183L7.884 2.073a.147.147 0 0 1 .054-.057zm1.044-.45a1.13 1.13 0 0 0-1.96 0L.165 13.233c-.457.778.091 1.767.98 1.767h13.713c.889 0 1.438-.99.98-1.767L8.982 1.566z"/></svg>');
+}
+div.callout-solution.callout {
+  border-left-color: #4E342E;
+}
+div.callout-solution.callout-style-default .callout-header {
+  background-color: rgba(78, 52, 46, 0.13);
+}
+div.callout-solution .callout-toggle::before {  background-image: url('data:image/svg+xml,<svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="rgb(33, 37, 41)" class="bi bi-chevron-down" viewBox="0 0 16 16"><path fill-rule="evenodd" d="M1.646 4.646a.5.5 0 0 1 .708 0L8 10.293l5.646-5.647a.5.5 0 0 1 .708.708l-6 6a.5.5 0 0 1-.708 0l-6-6a.5.5 0 0 1 0-.708z"/></svg>');}
+div.callout-solution.callout-style-default .callout-icon::before, div.callout-solution.callout-titled .callout-icon::before {
+  background-image: url('data:image/svg+xml,<svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="%234E342E" class="bi bi-exclamation-triangle" viewBox="0 0 16 16"><path d="M7.938 2.016A.13.13 0 0 1 8.002 2a.13.13 0 0 1 .063.016.146.146 0 0 1 .054.057l6.857 11.667c.036.06.035.124.002.183a.163.163 0 0 1-.054.06.116.116 0 0 1-.066.017H1.146a.115.115 0 0 1-.066-.017.163.163 0 0 1-.054-.06.176.176 0 0 1 .002-.183L7.884 2.073a.147.147 0 0 1 .054-.057zm1.044-.45a1.13 1.13 0 0 0-1.96 0L.165 13.233c-.457.778.091 1.767.98 1.767h13.713c.889 0 1.438-.99.98-1.767L8.982 1.566z"/></svg>');
 }
 div.callout-exr.callout {
   border-left-color: #FFA500;
@@ -313,18 +316,18 @@ div.callout-remark .callout-toggle::before {  background-image: url('data:image/
 div.callout-remark.callout-style-default .callout-icon::before, div.callout-remark.callout-titled .callout-icon::before {
   background-image: url('data:image/svg+xml,<svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="%23AD1457" class="bi bi-exclamation-triangle" viewBox="0 0 16 16"><path d="M7.938 2.016A.13.13 0 0 1 8.002 2a.13.13 0 0 1 .063.016.146.146 0 0 1 .054.057l6.857 11.667c.036.06.035.124.002.183a.163.163 0 0 1-.054.06.116.116 0 0 1-.066.017H1.146a.115.115 0 0 1-.066-.017.163.163 0 0 1-.054-.06.176.176 0 0 1 .002-.183L7.884 2.073a.147.147 0 0 1 .054-.057zm1.044-.45a1.13 1.13 0 0 0-1.96 0L.165 13.233c-.457.778.091 1.767.98 1.767h13.713c.889 0 1.438-.99.98-1.767L8.982 1.566z"/></svg>');
 }
-div.callout-videos.callout {
-  border-left-color: #283593;
+div.callout-reading.callout {
+  border-left-color: #00695C;
 }
-div.callout-videos.callout-style-default .callout-header {
-  background-color: rgba(40, 53, 147, 0.13);
+div.callout-reading.callout-style-default .callout-header {
+  background-color: rgba(0, 105, 92, 0.13);
 }
-div.callout-videos .callout-toggle::before {  background-image: url('data:image/svg+xml,<svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="rgb(33, 37, 41)" class="bi bi-chevron-down" viewBox="0 0 16 16"><path fill-rule="evenodd" d="M1.646 4.646a.5.5 0 0 1 .708 0L8 10.293l5.646-5.647a.5.5 0 0 1 .708.708l-6 6a.5.5 0 0 1-.708 0l-6-6a.5.5 0 0 1 0-.708z"/></svg>');}
-div.callout-videos.callout-style-default .callout-icon::before, div.callout-videos.callout-titled .callout-icon::before {
+div.callout-reading .callout-toggle::before {  background-image: url('data:image/svg+xml,<svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="rgb(33, 37, 41)" class="bi bi-chevron-down" viewBox="0 0 16 16"><path fill-rule="evenodd" d="M1.646 4.646a.5.5 0 0 1 .708 0L8 10.293l5.646-5.647a.5.5 0 0 1 .708.708l-6 6a.5.5 0 0 1-.708 0l-6-6a.5.5 0 0 1 0-.708z"/></svg>');}
+div.callout-reading.callout-style-default .callout-icon::before, div.callout-reading.callout-titled .callout-icon::before {
   font-family: 'Font Awesome 7 Free';
   font-weight: 900;
   font-style: normal;
-  content: '\f144' !important;
+  content: '\f518' !important;
   background-image: none;
 }
 </style>
@@ -906,7 +909,7 @@ window.Quarto = {
     <div>
     <div class="quarto-title-meta-heading">Published</div>
     <div class="quarto-title-meta-contents">
-      <p class="date">Last modified: 2026-12-19 06:23:26 (PST)</p>
+      <p class="date">Last modified: 2026-12-19 06:30:50 (PST)</p>
     </div>
   </div>
   
@@ -987,6 +990,26 @@ The paths are relative to chapters/, where knitr runs a chapter's chunks. --><di
 </div>
 </div>
 </div>
+<div class="callout callout-style-simple callout-exm no-icon">
+<div class="callout-body d-flex">
+<div class="callout-icon-container">
+<i class="callout-icon no-icon"></i>
+</div>
+<div class="callout-body-container">
+<div id="exm-graph-length-figure" class="theorem example">
+<p><span class="theorem-title"><strong>Example 2 (Drawing the graph of the length function)</strong></span> <a href="#fig-graph-length" class="quarto-xref">Figure&nbsp;1</a> draws the <a href="https://morrison-lab.github.io/mcs/chapters/functions.html#def-graph" class="cross-site-xref">graph</a> of <span class="math inline">\(\operatorname{len}_K\)</span> from <a href="#exm-graph-length" class="quarto-xref">Example&nbsp;1</a> as six points, one for each pair, with the word across and its length up. Each word has exactly one point above it, which is what makes the <a href="https://morrison-lab.github.io/mcs/chapters/functions.html#def-relation" class="cross-site-xref">relation</a> the graph of a function.</p>
+<div id="fig-graph-length" class="quarto-float quarto-figure quarto-figure-center anchored" alt="A plot with the six words if, let, cond, list, cons, and define along the horizontal axis and length from 0 to 7 up the vertical axis. There is one dot above each word, labeled with its pair: (if, 2), (let, 3), (cond, 4), (list, 4), (cons, 4), and (define, 6). The dots for cond, list, and cons are at the same height.">
+<figure class="quarto-float quarto-float-fig figure"><figcaption class="quarto-float-caption-top quarto-float-caption quarto-float-fig" id="fig-graph-length-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+Figure&nbsp;1: The <a href="https://morrison-lab.github.io/mcs/chapters/functions.html#def-graph" class="cross-site-xref">graph</a> of <span class="math inline">\(\operatorname{len}_K\)</span>, one point for each of its six pairs.
+</figcaption><div aria-describedby="fig-graph-length-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+<a href="../images/functions-graph-length.svg" class="lightbox" data-gallery="quarto-lightbox-gallery-1" title="Figure&nbsp;1: The graph of \operatorname{len}_K, one point for each of its six pairs."><img src="../images/functions-graph-length.svg" class="img-fluid figure-img" style="width:60.0%" alt="A plot with the six words if, let, cond, list, cons, and define along the horizontal axis and length from 0 to 7 up the vertical axis. There is one dot above each word, labeled with its pair: (if, 2), (let, 3), (cond, 4), (list, 4), (cons, 4), and (define, 6). The dots for cond, list, and cons are at the same height."></a>
+</div>
+</figure>
+</div>
+</div>
+</div>
+</div>
+</div>
 <div class="callout callout-style-simple callout-remark no-icon">
 <div class="callout-body d-flex">
 <div class="callout-icon-container">
@@ -1057,7 +1080,7 @@ The paths are relative to chapters/, where knitr runs a chapter's chunks. --><di
 </div>
 <div class="callout-body-container">
 <div id="exm-function-or-not" class="theorem example">
-<p><span class="theorem-title"><strong>Example 2 (Relations that are functions and relations that are not)</strong></span> &nbsp;</p>
+<p><span class="theorem-title"><strong>Example 3 (Relations that are functions and relations that are not)</strong></span> &nbsp;</p>
 <ul>
 <li>The relation <span class="math inline">\(B\)</span> of <a href="../chapters/relations.html#exm-beats">Example: The relation “beats”</a> relates each element of <span class="math inline">\(G\)</span> to exactly one element, as <a href="#sol-beats-one" class="quarto-xref">Solution&nbsp;1</a> found. By <a href="#thm-function-relation" class="quarto-xref">Theorem&nbsp;1</a>, it is the graph of a function <span class="math inline">\(b : G \to G\)</span>, with <span class="math inline">\(b(\text{rock}) = \text{scissors}\)</span>, <span class="math inline">\(b(\text{scissors}) = \text{paper}\)</span> and <span class="math inline">\(b(\text{paper}) = \text{rock}\)</span>.</li>
 <li>The relation <span class="math inline">\(H\)</span> of <a href="../chapters/relations.html#exm-word-letters">Example: Words and their letters</a> is not the graph of a function from <span class="math inline">\(W\)</span> to <span class="math inline">\(L\)</span>, since cat is related to two letters, c and t.</li>
@@ -1073,8 +1096,49 @@ The paths are relative to chapters/, where knitr runs a chapter's chunks. --><di
 <i class="callout-icon no-icon"></i>
 </div>
 <div class="callout-body-container">
+<div id="exm-function-or-not-figure" class="theorem example">
+<p><span class="theorem-title"><strong>Example 4 (Drawing a function and a relation that is not one)</strong></span> <a href="#fig-function-or-not" class="quarto-xref">Figure&nbsp;2</a> draws two <a href="https://morrison-lab.github.io/mcs/chapters/functions.html#def-relation" class="cross-site-xref">relations</a> of <a href="#exm-function-or-not" class="quarto-xref">Example&nbsp;3</a> as <a href="../chapters/relations.html#def-arrow-diagram">arrow diagrams</a>, with the inputs on the left and the outputs on the right. In <a href="#fig-function-or-not-b" class="quarto-xref">Figure&nbsp;2 (a)</a>, one arrow leaves each element of <span class="math inline">\(G\)</span>. <!-- check-term-links: allow: the verb "leave", not leaves of a tree --> In <a href="#fig-function-or-not-p" class="quarto-xref">Figure&nbsp;2 (b)</a>, two arrows leave Ada, and none leave Dev or Eva.</p>
+<div id="fig-function-or-not" class="quarto-layout-panel">
+<figure class="quarto-float quarto-float-fig figure"><figcaption class="quarto-float-caption-top quarto-float-caption quarto-float-fig" id="fig-function-or-not-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+Figure&nbsp;2: A <a href="https://morrison-lab.github.io/mcs/chapters/functions.html#def-relation" class="cross-site-xref">relation</a> that is the <a href="https://morrison-lab.github.io/mcs/chapters/functions.html#def-graph" class="cross-site-xref">graph</a> of a function and one that is not. The places where <span class="math inline">\(P\)</span> fails are in orange.
+</figcaption><div aria-describedby="fig-function-or-not-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+<div class="quarto-layout-row">
+<div class="quarto-layout-cell-subref quarto-layout-cell" data-ref-parent="fig-function-or-not" style="flex-basis: 50.0%;justify-content: flex-start;">
+<div id="fig-function-or-not-b" class="quarto-float quarto-figure quarto-figure-center anchored" alt="Arrow diagram from G to G, both columns listing rock, paper, and scissors. One arrow leaves each element on the left: rock to scissors, paper to rock, and scissors to paper.">
+<figure class="quarto-float quarto-subfloat-fig figure"><figcaption class="quarto-float-caption-top quarto-subfloat-caption quarto-subfloat-fig" id="fig-function-or-not-b-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+(a) The function <span class="math inline">\(b\)</span>, from “beats”.
+</figcaption><div aria-describedby="fig-function-or-not-b-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+<a href="../images/functions-b.svg" class="lightbox" data-gallery="fig-function-or-not" title="Figure&nbsp;2&nbsp;(a): The function b, from “beats”."><img src="../images/functions-b.svg" class="img-fluid figure-img" style="width:100.0%" data-ref-parent="fig-function-or-not" alt="Arrow diagram from G to G, both columns listing rock, paper, and scissors. One arrow leaves each element on the left: rock to scissors, paper to rock, and scissors to paper."></a>
+</div>
+</figure>
+</div>
+</div>
+<div class="quarto-layout-cell-subref quarto-layout-cell" data-ref-parent="fig-function-or-not" style="flex-basis: 50.0%;justify-content: flex-start;">
+<div id="fig-function-or-not-p" class="quarto-float quarto-figure quarto-figure-center anchored" alt="Arrow diagram from F to F, both columns listing Ada, Ben, Cora, Dev, and Eva. Two arrows, in orange, leave Ada: to Ben and to Cora. One arrow leaves Ben, to Dev, and one leaves Cora, to Eva. Dev and Eva, in orange on the left, have no arrows.">
+<figure class="quarto-float quarto-subfloat-fig figure"><figcaption class="quarto-float-caption-top quarto-subfloat-caption quarto-subfloat-fig" id="fig-function-or-not-p-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+(b) The relation <span class="math inline">\(P\)</span>, “is a parent of”.
+</figcaption><div aria-describedby="fig-function-or-not-p-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+<a href="../images/functions-parent.svg" class="lightbox" data-gallery="fig-function-or-not" title="Figure&nbsp;2&nbsp;(b): The relation P, “is a parent of”."><img src="../images/functions-parent.svg" class="img-fluid figure-img" style="width:100.0%" data-ref-parent="fig-function-or-not" alt="Arrow diagram from F to F, both columns listing Ada, Ben, Cora, Dev, and Eva. Two arrows, in orange, leave Ada: to Ben and to Cora. One arrow leaves Ben, to Dev, and one leaves Cora, to Eva. Dev and Eva, in orange on the left, have no arrows."></a>
+</div>
+</figure>
+</div>
+</div>
+</div>
+</div>
+</figure>
+</div>
+</div>
+</div>
+</div>
+</div>
+<div class="callout callout-style-simple callout-exm no-icon">
+<div class="callout-body d-flex">
+<div class="callout-icon-container">
+<i class="callout-icon no-icon"></i>
+</div>
+<div class="callout-body-container">
 <div id="exm-racket-function" class="theorem example">
-<p><span class="theorem-title"><strong>Example 3 (Checking for one output per input in Racket)</strong></span> <code>(for/sum ([x L]) body)</code> evaluates <code>body</code> once for each element <code>x</code> of the list <code>L</code>, and returns the sum of the values. With a finite relation stored as a list of pairs, as in <a href="../chapters/relation-properties.html#exr-racket-member">Exercise: Looking up a pair</a>, <code>count-outputs</code> uses it to count the pairs whose first entry is <code>a</code>, and <code>function?</code> uses <code>for/and</code> (<a href="../chapters/relation-properties.html#exm-racket-properties">Example: Checking properties in Racket</a>) to check the condition of <a href="#thm-function-relation" class="quarto-xref">Theorem&nbsp;1</a> for each element of the list <code>A</code>:</p>
+<p><span class="theorem-title"><strong>Example 5 (Checking for one output per input in Racket)</strong></span> <code>(for/sum ([x L]) body)</code> evaluates <code>body</code> once for each element <code>x</code> of the list <code>L</code>, and returns the sum of the values. With a finite relation stored as a list of pairs, as in <a href="../chapters/relation-properties.html#exr-racket-member">Exercise: Looking up a pair</a>, <code>count-outputs</code> uses it to count the pairs whose first entry is <code>a</code>, and <code>function?</code> uses <code>for/and</code> (<a href="../chapters/relation-properties.html#exm-racket-properties">Example: Checking properties in Racket</a>) to check the condition of <a href="#thm-function-relation" class="quarto-xref">Theorem&nbsp;1</a> for each element of the list <code>A</code>:</p>
 <div class="cell">
 <div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb1"><pre class="sourceCode racket code-with-copy"><code class="sourceCode racket"><span id="cb1-1"><a href="#cb1-1" aria-hidden="true" tabindex="-1"></a><span class="op">(</span><span class="ex">define</span><span class="fu"> </span><span class="op">(</span>count-outputs R a<span class="op">)</span></span>
 <span id="cb1-2"><a href="#cb1-2" aria-hidden="true" tabindex="-1"></a>  <span class="op">(</span>for/sum <span class="op">([</span>p R<span class="op">])</span></span>
@@ -1091,7 +1155,7 @@ The paths are relative to chapters/, where knitr runs a chapter's chunks. --><di
 <span id="cb2-3"><a href="#cb2-3" aria-hidden="true" tabindex="-1"></a>        <span class="op">(</span><span class="kw">list</span> 'scissors 'paper<span class="op">)</span></span>
 <span id="cb2-4"><a href="#cb2-4" aria-hidden="true" tabindex="-1"></a>        <span class="op">(</span><span class="kw">list</span> 'paper 'rock<span class="op">)))</span></span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
 </div>
-<p><code>(count-outputs beats a)</code> is 1 for each of the three elements, so <code>function?</code> returns <code>#t</code>, as <a href="#exm-function-or-not" class="quarto-xref">Example&nbsp;2</a> found:</p>
+<p><code>(count-outputs beats a)</code> is 1 for each of the three elements, so <code>function?</code> returns <code>#t</code>, as <a href="#exm-function-or-not" class="quarto-xref">Example&nbsp;3</a> found:</p>
 <div class="cell">
 <div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb3"><pre class="sourceCode racket code-with-copy"><code class="sourceCode racket"><span id="cb3-1"><a href="#cb3-1" aria-hidden="true" tabindex="-1"></a><span class="op">(</span>count-outputs beats 'rock<span class="op">)</span></span>
 <span id="cb3-2"><a href="#cb3-2" aria-hidden="true" tabindex="-1"></a><span class="co">; 1</span></span>
@@ -1113,10 +1177,10 @@ The paths are relative to chapters/, where knitr runs a chapter's chunks. --><di
 </div>
 <div class="callout-body-container">
 <div id="exm-domain-image" class="theorem example">
-<p><span class="theorem-title"><strong>Example 4 (The images of two functions)</strong></span> &nbsp;</p>
+<p><span class="theorem-title"><strong>Example 6 (The images of two functions)</strong></span> &nbsp;</p>
 <ul>
 <li>The function <span class="math inline">\(\operatorname{len}_K : K \to \mathbb{N}\)</span> of <a href="#exm-graph-length" class="quarto-xref">Example&nbsp;1</a> has the image (<a href="https://morrison-lab.github.io/mcs/chapters/functions.html#def-image" class="cross-site-xref">Definition&nbsp;12 in Functions (Math for Computer Science)</a>) <span class="math inline">\(\operatorname{len}_K(K) = {\mathopen{}\left\{2, 3, 4, 6\right\}\mathclose{}}\)</span>, the lengths that occur. Most natural numbers, such as 1 and 5, are in its codomain (<a href="https://morrison-lab.github.io/mcs/chapters/functions.html#def-codomain" class="cross-site-xref">Definition&nbsp;10 in Functions (Math for Computer Science)</a>) <span class="math inline">\(\mathbb{N}\)</span> but not in its image.</li>
-<li>The function <span class="math inline">\(b : G \to G\)</span> of <a href="#exm-function-or-not" class="quarto-xref">Example&nbsp;2</a> has <a href="https://morrison-lab.github.io/mcs/chapters/functions.html#def-domain" class="cross-site-xref">domain</a> and codomain <span class="math inline">\(G\)</span>, and its image is all of <span class="math inline">\(G\)</span>, since each element of <span class="math inline">\(G\)</span> is beaten by some element.</li>
+<li>The function <span class="math inline">\(b : G \to G\)</span> of <a href="#exm-function-or-not" class="quarto-xref">Example&nbsp;3</a> has <a href="https://morrison-lab.github.io/mcs/chapters/functions.html#def-domain" class="cross-site-xref">domain</a> and codomain <span class="math inline">\(G\)</span>, and its image is all of <span class="math inline">\(G\)</span>, since each element of <span class="math inline">\(G\)</span> is beaten by some element.</li>
 </ul>
 </div>
 </div>
@@ -1171,13 +1235,54 @@ The paths are relative to chapters/, where knitr runs a chapter's chunks. --><di
 </div>
 <div class="callout-body-container">
 <div id="exm-injective-or-not" class="theorem example">
-<p><span class="theorem-title"><strong>Example 5 (Injective or not)</strong></span> By its contrapositive (<a href="https://morrison-lab.github.io/mcs/chapters/contrapositive-contradiction.html#def-contrapositive" class="cross-site-xref">Definition&nbsp;1 in Contrapositive and Contradiction (Math for Computer Science)</a>), a function is injective (<a href="#def-injective" class="quarto-xref">Definition&nbsp;1</a>) exactly when different inputs always give different outputs.</p>
+<p><span class="theorem-title"><strong>Example 7 (Injective or not)</strong></span> By its contrapositive (<a href="https://morrison-lab.github.io/mcs/chapters/contrapositive-contradiction.html#def-contrapositive" class="cross-site-xref">Definition&nbsp;1 in Contrapositive and Contradiction (Math for Computer Science)</a>), a function is injective (<a href="#def-injective" class="quarto-xref">Definition&nbsp;1</a>) exactly when different inputs always give different outputs.</p>
 <ul>
 <li>The function <span class="math inline">\(\operatorname{dup}\)</span> of <a href="#exr-dup-odd" class="quarto-xref">Exercise&nbsp;2</a> is injective. Suppose <span class="math inline">\(\operatorname{dup}(s) = \operatorname{dup}(t)\)</span>, so <span class="math inline">\(s s = t t\)</span>. The two sides have the same length, so <span class="math inline">\(s\)</span> and <span class="math inline">\(t\)</span> have the same length <span class="math inline">\(n\)</span>, and the first <span class="math inline">\(n\)</span> symbols of each side are <span class="math inline">\(s\)</span> on the left and <span class="math inline">\(t\)</span> on the right. So <span class="math inline">\(s = t\)</span>.</li>
 <li>The function <span class="math inline">\(\operatorname{len}_K\)</span> of <a href="#exm-graph-length" class="quarto-xref">Example&nbsp;1</a> is not injective, since <span class="math inline">\(\operatorname{len}_K(\text{cond}) = \operatorname{len}_K(\text{list}) = 4\)</span> but <span class="math inline">\(\text{cond} \ne \text{list}\)</span>.</li>
 <li>The function <span class="math inline">\(\operatorname{len} : {\mathopen{}\left\{0, 1\right\}\mathclose{}}^* \to \mathbb{N}\)</span> that gives the length of a <a href="https://morrison-lab.github.io/mcs/chapters/recursion.html#def-string" class="cross-site-xref">string</a>, its number of symbols, as for the length of a list (<a href="https://morrison-lab.github.io/mcs/chapters/recursion.html#def-list-length" class="cross-site-xref">Definition&nbsp;7 in Recursion (Math for Computer Science)</a>), is not injective, since <span class="math inline">\(\operatorname{len}(01) = \operatorname{len}(10) = 2\)</span>.</li>
 </ul>
 <!-- no-figure: short yes-or-no cases; nothing to plot -->
+</div>
+</div>
+</div>
+</div>
+<div class="callout callout-style-simple callout-exm no-icon">
+<div class="callout-body d-flex">
+<div class="callout-icon-container">
+<i class="callout-icon no-icon"></i>
+</div>
+<div class="callout-body-container">
+<div id="exm-injective-figure" class="theorem example">
+<p><span class="theorem-title"><strong>Example 8 (Drawing an injective function and one that is not)</strong></span> <a href="#fig-injective" class="quarto-xref">Figure&nbsp;3</a> draws two functions of <a href="#exm-injective-or-not" class="quarto-xref">Example&nbsp;7</a> as <a href="../chapters/relations.html#def-arrow-diagram">arrow diagrams</a>, with <span class="math inline">\(\operatorname{dup}\)</span> drawn only on four strings. In <a href="#fig-injective-dup" class="quarto-xref">Figure&nbsp;3 (a)</a>, no two arrows end at the same output. In <a href="#fig-injective-len" class="quarto-xref">Figure&nbsp;3 (b)</a>, three arrows end at 4, so the inputs cond, list, and cons collide.</p>
+<div id="fig-injective" class="quarto-layout-panel">
+<figure class="quarto-float quarto-float-fig figure"><figcaption class="quarto-float-caption-top quarto-float-caption quarto-float-fig" id="fig-injective-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+Figure&nbsp;3: An <a href="#def-injective">injective function</a> and a function that is not injective. The collision is in orange.
+</figcaption><div aria-describedby="fig-injective-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+<div class="quarto-layout-row">
+<div class="quarto-layout-cell-subref quarto-layout-cell" data-ref-parent="fig-injective" style="flex-basis: 50.0%;justify-content: flex-start;">
+<div id="fig-injective-dup" class="quarto-float quarto-figure quarto-figure-center anchored" alt="Arrow diagram from four inputs, 0, 1, 01, and 10, to four outputs, 00, 11, 0101, and 1010. Each input has one arrow, straight across, and each output receives one arrow.">
+<figure class="quarto-float quarto-subfloat-fig figure"><figcaption class="quarto-float-caption-top quarto-subfloat-caption quarto-subfloat-fig" id="fig-injective-dup-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+(a) <span class="math inline">\(\operatorname{dup}\)</span> on four strings.
+</figcaption><div aria-describedby="fig-injective-dup-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+<a href="../images/functions-dup.svg" class="lightbox" data-gallery="fig-injective" title="Figure&nbsp;3&nbsp;(a): \operatorname{dup} on four strings."><img src="../images/functions-dup.svg" class="img-fluid figure-img" style="width:100.0%" data-ref-parent="fig-injective" alt="Arrow diagram from four inputs, 0, 1, 01, and 10, to four outputs, 00, 11, 0101, and 1010. Each input has one arrow, straight across, and each output receives one arrow."></a>
+</div>
+</figure>
+</div>
+</div>
+<div class="quarto-layout-cell-subref quarto-layout-cell" data-ref-parent="fig-injective" style="flex-basis: 50.0%;justify-content: flex-start;">
+<div id="fig-injective-len" class="quarto-float quarto-figure quarto-figure-center anchored" alt="Arrow diagram from the six words of K to the natural numbers 0 through 6 followed by dots. if goes to 2, let to 3, and define to 6. cond, list, and cons all go to 4, and those three arrows and the 4 are in orange.">
+<figure class="quarto-float quarto-subfloat-fig figure"><figcaption class="quarto-float-caption-top quarto-subfloat-caption quarto-subfloat-fig" id="fig-injective-len-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+(b) <span class="math inline">\(\operatorname{len}_K\)</span>.
+</figcaption><div aria-describedby="fig-injective-len-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+<a href="../images/functions-len-collision.svg" class="lightbox" data-gallery="fig-injective" title="Figure&nbsp;3&nbsp;(b): \operatorname{len}_K."><img src="../images/functions-len-collision.svg" class="img-fluid figure-img" style="width:100.0%" data-ref-parent="fig-injective" alt="Arrow diagram from the six words of K to the natural numbers 0 through 6 followed by dots. if goes to 2, let to 3, and define to 6. cond, list, and cons all go to 4, and those three arrows and the 4 are in orange."></a>
+</div>
+</figure>
+</div>
+</div>
+</div>
+</div>
+</figure>
+</div>
 </div>
 </div>
 </div>
@@ -1201,13 +1306,54 @@ The paths are relative to chapters/, where knitr runs a chapter's chunks. --><di
 </div>
 <div class="callout-body-container">
 <div id="exm-surjective-or-not" class="theorem example">
-<p><span class="theorem-title"><strong>Example 6 (Surjective or not)</strong></span> A function is surjective (<a href="#def-surjective" class="quarto-xref">Definition&nbsp;2</a>) exactly when its image (<a href="https://morrison-lab.github.io/mcs/chapters/functions.html#def-image" class="cross-site-xref">Definition&nbsp;12 in Functions (Math for Computer Science)</a>) is its whole codomain (<a href="https://morrison-lab.github.io/mcs/chapters/functions.html#def-codomain" class="cross-site-xref">Definition&nbsp;10 in Functions (Math for Computer Science)</a>).</p>
+<p><span class="theorem-title"><strong>Example 9 (Surjective or not)</strong></span> A function is surjective (<a href="#def-surjective" class="quarto-xref">Definition&nbsp;2</a>) exactly when its image (<a href="https://morrison-lab.github.io/mcs/chapters/functions.html#def-image" class="cross-site-xref">Definition&nbsp;12 in Functions (Math for Computer Science)</a>) is its whole codomain (<a href="https://morrison-lab.github.io/mcs/chapters/functions.html#def-codomain" class="cross-site-xref">Definition&nbsp;10 in Functions (Math for Computer Science)</a>).</p>
 <ul>
-<li>The function <span class="math inline">\(\operatorname{len} : {\mathopen{}\left\{0, 1\right\}\mathclose{}}^* \to \mathbb{N}\)</span> of <a href="#exm-injective-or-not" class="quarto-xref">Example&nbsp;5</a> is surjective: for each <span class="math inline">\(n \ge 0\)</span>, the string of <span class="math inline">\(n\)</span> zeros has length <span class="math inline">\(n\)</span>.</li>
+<li>The function <span class="math inline">\(\operatorname{len} : {\mathopen{}\left\{0, 1\right\}\mathclose{}}^* \to \mathbb{N}\)</span> of <a href="#exm-injective-or-not" class="quarto-xref">Example&nbsp;7</a> is surjective: for each <span class="math inline">\(n \ge 0\)</span>, the string of <span class="math inline">\(n\)</span> zeros has length <span class="math inline">\(n\)</span>.</li>
 <li>The function <span class="math inline">\(\operatorname{dup}\)</span> of <a href="#exr-dup-odd" class="quarto-xref">Exercise&nbsp;2</a> is not surjective, since <span class="math inline">\(010\)</span> is not in its image (<a href="#sol-dup-odd" class="quarto-xref">Solution&nbsp;2</a>).</li>
 <li>The function <span class="math inline">\(\operatorname{len}_K\)</span> of <a href="#exm-graph-length" class="quarto-xref">Example&nbsp;1</a> is not surjective, since no word of <span class="math inline">\(K\)</span> has length 5.</li>
 </ul>
 <!-- no-figure: short yes-or-no cases; nothing to plot -->
+</div>
+</div>
+</div>
+</div>
+<div class="callout callout-style-simple callout-exm no-icon">
+<div class="callout-body d-flex">
+<div class="callout-icon-container">
+<i class="callout-icon no-icon"></i>
+</div>
+<div class="callout-body-container">
+<div id="exm-surjective-figure" class="theorem example">
+<p><span class="theorem-title"><strong>Example 10 (Drawing a surjective function and one that is not)</strong></span> <a href="#fig-surjective" class="quarto-xref">Figure&nbsp;4</a> draws two functions as <a href="../chapters/relations.html#def-arrow-diagram">arrow diagrams</a>. In <a href="#fig-surjective-b" class="quarto-xref">Figure&nbsp;4 (a)</a>, every element of <span class="math inline">\(G\)</span> on the right receives an arrow, so <span class="math inline">\(b\)</span> from <a href="#exm-function-or-not" class="quarto-xref">Example&nbsp;3</a> is <a href="#def-surjective">surjective</a>. <a href="#fig-surjective-len" class="quarto-xref">Figure&nbsp;4 (b)</a> draws <span class="math inline">\(\operatorname{len}_K\)</span> of <a href="#exm-surjective-or-not" class="quarto-xref">Example&nbsp;9</a>, and no arrow reaches 0, 1, or 5.</p>
+<div id="fig-surjective" class="quarto-layout-panel">
+<figure class="quarto-float quarto-float-fig figure"><figcaption class="quarto-float-caption-top quarto-float-caption quarto-float-fig" id="fig-surjective-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+Figure&nbsp;4: A <a href="#def-surjective">surjective function</a> and a function that is not <a href="#def-surjective">surjective</a>. The outputs that no arrow reaches are in gray italics.
+</figcaption><div aria-describedby="fig-surjective-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+<div class="quarto-layout-row">
+<div class="quarto-layout-cell-subref quarto-layout-cell" data-ref-parent="fig-surjective" style="flex-basis: 50.0%;justify-content: flex-start;">
+<div id="fig-surjective-b" class="quarto-float quarto-figure quarto-figure-center anchored" alt="Arrow diagram from G to G, both columns listing rock, paper, and scissors. rock goes to scissors, paper to rock, and scissors to paper, so each element on the right receives one arrow.">
+<figure class="quarto-float quarto-subfloat-fig figure"><figcaption class="quarto-float-caption-top quarto-subfloat-caption quarto-subfloat-fig" id="fig-surjective-b-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+(a) The function <span class="math inline">\(b\)</span>.
+</figcaption><div aria-describedby="fig-surjective-b-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+<a href="../images/functions-b.svg" class="lightbox" data-gallery="fig-surjective" title="Figure&nbsp;4&nbsp;(a): The function b."><img src="../images/functions-b.svg" class="img-fluid figure-img" style="width:100.0%" data-ref-parent="fig-surjective" alt="Arrow diagram from G to G, both columns listing rock, paper, and scissors. rock goes to scissors, paper to rock, and scissors to paper, so each element on the right receives one arrow."></a>
+</div>
+</figure>
+</div>
+</div>
+<div class="quarto-layout-cell-subref quarto-layout-cell" data-ref-parent="fig-surjective" style="flex-basis: 50.0%;justify-content: flex-start;">
+<div id="fig-surjective-len" class="quarto-float quarto-figure quarto-figure-center anchored" alt="Arrow diagram from the six words of K to the natural numbers 0 through 6 followed by dots. if goes to 2, let to 3, cond, list, and cons to 4, and define to 6. The numbers 0, 1, and 5 are in gray italics and receive no arrow.">
+<figure class="quarto-float quarto-subfloat-fig figure"><figcaption class="quarto-float-caption-top quarto-subfloat-caption quarto-subfloat-fig" id="fig-surjective-len-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+(b) <span class="math inline">\(\operatorname{len}_K\)</span>.
+</figcaption><div aria-describedby="fig-surjective-len-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+<a href="../images/functions-len-missed.svg" class="lightbox" data-gallery="fig-surjective" title="Figure&nbsp;4&nbsp;(b): \operatorname{len}_K."><img src="../images/functions-len-missed.svg" class="img-fluid figure-img" style="width:100.0%" data-ref-parent="fig-surjective" alt="Arrow diagram from the six words of K to the natural numbers 0 through 6 followed by dots. if goes to 2, let to 3, cond, list, and cons to 4, and define to 6. The numbers 0, 1, and 5 are in gray italics and receive no arrow."></a>
+</div>
+</figure>
+</div>
+</div>
+</div>
+</div>
+</figure>
+</div>
 </div>
 </div>
 </div>
@@ -1252,12 +1398,53 @@ The paths are relative to chapters/, where knitr runs a chapter's chunks. --><di
 </div>
 <div class="callout-body-container">
 <div id="exm-bijective-or-not" class="theorem example">
-<p><span class="theorem-title"><strong>Example 7 (Bijective or not)</strong></span> &nbsp;</p>
+<p><span class="theorem-title"><strong>Example 11 (Bijective or not)</strong></span> &nbsp;</p>
 <ul>
 <li>Let <span class="math inline">\(\operatorname{flip} : {\mathopen{}\left\{0, 1\right\}\mathclose{}}^* \to {\mathopen{}\left\{0, 1\right\}\mathclose{}}^*\)</span> change every 0 of a string to 1 and every 1 to 0, so that <span class="math inline">\(\operatorname{flip}(0010) = 1101\)</span>. Flipping twice changes each symbol back, so <span class="math inline">\(\operatorname{flip}(\operatorname{flip}(s)) = s\)</span> for every <span class="math inline">\(s \in {\mathopen{}\left\{0, 1\right\}\mathclose{}}^*\)</span>. It follows that <span class="math inline">\(\operatorname{flip}\)</span> is bijective (<a href="#def-bijective" class="quarto-xref">Definition&nbsp;3</a>). It is injective, since <span class="math inline">\(\operatorname{flip}(s) = \operatorname{flip}(t)\)</span> gives <span class="math inline">\(s = \operatorname{flip}(\operatorname{flip}(s)) = \operatorname{flip}(\operatorname{flip}(t)) = t\)</span>. It is surjective, since each <span class="math inline">\(s \in {\mathopen{}\left\{0, 1\right\}\mathclose{}}^*\)</span> is <span class="math inline">\(\operatorname{flip}(t)\)</span> for <span class="math inline">\(t = \operatorname{flip}(s)\)</span>.</li>
-<li>The function <span class="math inline">\(b : G \to G\)</span> of <a href="#exm-function-or-not" class="quarto-xref">Example&nbsp;2</a> is bijective: its three values are the three different elements of <span class="math inline">\(G\)</span>.</li>
-<li>The functions <span class="math inline">\(\operatorname{dup}\)</span>, <span class="math inline">\(\operatorname{len}\)</span> and <span class="math inline">\(\operatorname{len}_K\)</span> of <a href="#exm-injective-or-not" class="quarto-xref">Example&nbsp;5</a> are not bijective, since each fails to be injective or fails to be surjective.</li>
+<li>The function <span class="math inline">\(b : G \to G\)</span> of <a href="#exm-function-or-not" class="quarto-xref">Example&nbsp;3</a> is bijective: its three values are the three different elements of <span class="math inline">\(G\)</span>.</li>
+<li>The functions <span class="math inline">\(\operatorname{dup}\)</span>, <span class="math inline">\(\operatorname{len}\)</span> and <span class="math inline">\(\operatorname{len}_K\)</span> of <a href="#exm-injective-or-not" class="quarto-xref">Example&nbsp;7</a> are not bijective, since each fails to be injective or fails to be surjective.</li>
 </ul>
+</div>
+</div>
+</div>
+</div>
+<div class="callout callout-style-simple callout-exm no-icon">
+<div class="callout-body d-flex">
+<div class="callout-icon-container">
+<i class="callout-icon no-icon"></i>
+</div>
+<div class="callout-body-container">
+<div id="exm-bijective-figure" class="theorem example">
+<p><span class="theorem-title"><strong>Example 12 (Drawing two bijective functions)</strong></span> <a href="#fig-bijective" class="quarto-xref">Figure&nbsp;5</a> draws the two <a href="#def-bijective">bijective functions</a> of <a href="#exm-bijective-or-not" class="quarto-xref">Example&nbsp;11</a>, with <span class="math inline">\(\operatorname{flip}\)</span> drawn only on the four strings of length 2. In <a href="#fig-bijective-flip" class="quarto-xref">Figure&nbsp;5 (a)</a> and in <a href="#fig-bijective-b" class="quarto-xref">Figure&nbsp;5 (b)</a>, every output receives exactly one arrow, so each output is paired with exactly one input. <a href="#fig-injective-len" class="quarto-xref">Figure&nbsp;3 (b)</a> and <a href="#fig-surjective-len" class="quarto-xref">Figure&nbsp;4 (b)</a> show the two ways <span class="math inline">\(\operatorname{len}_K\)</span> fails.</p>
+<div id="fig-bijective" class="quarto-layout-panel">
+<figure class="quarto-float quarto-float-fig figure"><figcaption class="quarto-float-caption-top quarto-float-caption quarto-float-fig" id="fig-bijective-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+Figure&nbsp;5: Two <a href="#def-bijective">bijective functions</a>.
+</figcaption><div aria-describedby="fig-bijective-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+<div class="quarto-layout-row">
+<div class="quarto-layout-cell-subref quarto-layout-cell" data-ref-parent="fig-bijective" style="flex-basis: 50.0%;justify-content: flex-start;">
+<div id="fig-bijective-flip" class="quarto-float quarto-figure quarto-figure-center anchored" alt="Arrow diagram from the four strings 00, 01, 10, and 11 to the same four strings. 00 goes to 11, 01 to 10, 10 to 01, and 11 to 00, so each output receives one arrow.">
+<figure class="quarto-float quarto-subfloat-fig figure"><figcaption class="quarto-float-caption-top quarto-subfloat-caption quarto-subfloat-fig" id="fig-bijective-flip-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+(a) <span class="math inline">\(\operatorname{flip}\)</span> on the strings of length 2.
+</figcaption><div aria-describedby="fig-bijective-flip-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+<a href="../images/functions-flip.svg" class="lightbox" data-gallery="fig-bijective" title="Figure&nbsp;5&nbsp;(a): \operatorname{flip} on the strings of length 2."><img src="../images/functions-flip.svg" class="img-fluid figure-img" style="width:100.0%" data-ref-parent="fig-bijective" alt="Arrow diagram from the four strings 00, 01, 10, and 11 to the same four strings. 00 goes to 11, 01 to 10, 10 to 01, and 11 to 00, so each output receives one arrow."></a>
+</div>
+</figure>
+</div>
+</div>
+<div class="quarto-layout-cell-subref quarto-layout-cell" data-ref-parent="fig-bijective" style="flex-basis: 50.0%;justify-content: flex-start;">
+<div id="fig-bijective-b" class="quarto-float quarto-figure quarto-figure-center anchored" alt="Arrow diagram from G to G, both columns listing rock, paper, and scissors. rock goes to scissors, paper to rock, and scissors to paper, so each output receives one arrow.">
+<figure class="quarto-float quarto-subfloat-fig figure"><figcaption class="quarto-float-caption-top quarto-subfloat-caption quarto-subfloat-fig" id="fig-bijective-b-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+(b) The function <span class="math inline">\(b\)</span>.
+</figcaption><div aria-describedby="fig-bijective-b-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+<a href="../images/functions-b.svg" class="lightbox" data-gallery="fig-bijective" title="Figure&nbsp;5&nbsp;(b): The function b."><img src="../images/functions-b.svg" class="img-fluid figure-img" style="width:100.0%" data-ref-parent="fig-bijective" alt="Arrow diagram from G to G, both columns listing rock, paper, and scissors. rock goes to scissors, paper to rock, and scissors to paper, so each output receives one arrow."></a>
+</div>
+</figure>
+</div>
+</div>
+</div>
+</div>
+</figure>
+</div>
 </div>
 </div>
 </div>
@@ -1289,7 +1476,7 @@ Wikipedia contributors. 2026c. <em>Surjective Function — <span>Wikipedia</span
 
 <!-- -->
 
-<script type="application/json" id="div-edit-links-page">{"files":{"def-bijective":"chapters/_subfiles/relations/_bijective_def.qmd","def-injective":"chapters/_subfiles/relations/_injective_def.qmd","def-surjective":"chapters/_subfiles/relations/_surjective_def.qmd","exm-bijective-or-not":"chapters/_subfiles/relations/_bijective_exm.qmd","exm-domain-image":"chapters/_subfiles/relations/_domain-image_exm.qmd","exm-function-or-not":"chapters/_subfiles/relations/_function-or-not_exm.qmd","exm-graph-length":"chapters/_subfiles/relations/_graph-length_exm.qmd","exm-injective-or-not":"chapters/_subfiles/relations/_injective_exm.qmd","exm-racket-function":"chapters/_subfiles/relations/_racket-function_exm.qmd","exm-surjective-or-not":"chapters/_subfiles/relations/_surjective_exm.qmd","exr-beats-one":"chapters/_subfiles/relations/_beats-one_exr.qmd","exr-dup-odd":"chapters/_subfiles/relations/_dup-odd_exr.qmd","rem-graph-words":"chapters/_subfiles/relations/_graph-words_rem.qmd","sol-beats-one":"chapters/_subfiles/relations/_beats-one_sol.qmd","sol-dup-odd":"chapters/_subfiles/relations/_dup-odd_sol.qmd","thm-function-relation":"chapters/_subfiles/relations/_function-relation_thm.qmd"},"page":"chapters/functions-as-relations.qmd"}</script><style>
+<script type="application/json" id="div-edit-links-page">{"files":{"def-bijective":"chapters/_subfiles/relations/_bijective_def.qmd","def-injective":"chapters/_subfiles/relations/_injective_def.qmd","def-surjective":"chapters/_subfiles/relations/_surjective_def.qmd","exm-bijective-figure":"chapters/_subfiles/relations/_bijective-figure_exm.qmd","exm-bijective-or-not":"chapters/_subfiles/relations/_bijective_exm.qmd","exm-domain-image":"chapters/_subfiles/relations/_domain-image_exm.qmd","exm-function-or-not":"chapters/_subfiles/relations/_function-or-not_exm.qmd","exm-function-or-not-figure":"chapters/_subfiles/relations/_function-or-not-figure_exm.qmd","exm-graph-length":"chapters/_subfiles/relations/_graph-length_exm.qmd","exm-graph-length-figure":"chapters/_subfiles/relations/_graph-length-figure_exm.qmd","exm-injective-figure":"chapters/_subfiles/relations/_injective-figure_exm.qmd","exm-injective-or-not":"chapters/_subfiles/relations/_injective_exm.qmd","exm-racket-function":"chapters/_subfiles/relations/_racket-function_exm.qmd","exm-surjective-figure":"chapters/_subfiles/relations/_surjective-figure_exm.qmd","exm-surjective-or-not":"chapters/_subfiles/relations/_surjective_exm.qmd","exr-beats-one":"chapters/_subfiles/relations/_beats-one_exr.qmd","exr-dup-odd":"chapters/_subfiles/relations/_dup-odd_exr.qmd","rem-graph-words":"chapters/_subfiles/relations/_graph-words_rem.qmd","sol-beats-one":"chapters/_subfiles/relations/_beats-one_sol.qmd","sol-dup-odd":"chapters/_subfiles/relations/_dup-odd_sol.qmd","thm-function-relation":"chapters/_subfiles/relations/_function-relation_thm.qmd"},"page":"chapters/functions-as-relations.qmd"}</script><style>
 .div-edit-link {
   margin-left: 0.35em;
   font-size: 0.8em;
@@ -2610,68 +2797,88 @@ document.querySelectorAll("div.panel-tabset").forEach(function (tabset) {
 <span id="cb4-41"><a href="#cb4-41" aria-hidden="true" tabindex="-1"></a></span>
 <span id="cb4-42"><a href="#cb4-42" aria-hidden="true" tabindex="-1"></a>{{&lt; slidebreak &gt;}}</span>
 <span id="cb4-43"><a href="#cb4-43" aria-hidden="true" tabindex="-1"></a></span>
-<span id="cb4-44"><a href="#cb4-44" aria-hidden="true" tabindex="-1"></a>{{&lt; include _subfiles/relations/_graph-words_rem.qmd &gt;}}</span>
+<span id="cb4-44"><a href="#cb4-44" aria-hidden="true" tabindex="-1"></a>{{&lt; include _subfiles/relations/_graph-length-figure_exm.qmd &gt;}}</span>
 <span id="cb4-45"><a href="#cb4-45" aria-hidden="true" tabindex="-1"></a></span>
 <span id="cb4-46"><a href="#cb4-46" aria-hidden="true" tabindex="-1"></a>{{&lt; slidebreak &gt;}}</span>
 <span id="cb4-47"><a href="#cb4-47" aria-hidden="true" tabindex="-1"></a></span>
-<span id="cb4-48"><a href="#cb4-48" aria-hidden="true" tabindex="-1"></a>{{&lt; include _subfiles/relations/_function-relation_thm.qmd &gt;}}</span>
+<span id="cb4-48"><a href="#cb4-48" aria-hidden="true" tabindex="-1"></a>{{&lt; include _subfiles/relations/_graph-words_rem.qmd &gt;}}</span>
 <span id="cb4-49"><a href="#cb4-49" aria-hidden="true" tabindex="-1"></a></span>
 <span id="cb4-50"><a href="#cb4-50" aria-hidden="true" tabindex="-1"></a>{{&lt; slidebreak &gt;}}</span>
 <span id="cb4-51"><a href="#cb4-51" aria-hidden="true" tabindex="-1"></a></span>
-<span id="cb4-52"><a href="#cb4-52" aria-hidden="true" tabindex="-1"></a>{{&lt; include _subfiles/relations/_function-relation_videos.qmd &gt;}}</span>
+<span id="cb4-52"><a href="#cb4-52" aria-hidden="true" tabindex="-1"></a>{{&lt; include _subfiles/relations/_function-relation_thm.qmd &gt;}}</span>
 <span id="cb4-53"><a href="#cb4-53" aria-hidden="true" tabindex="-1"></a></span>
 <span id="cb4-54"><a href="#cb4-54" aria-hidden="true" tabindex="-1"></a>{{&lt; slidebreak &gt;}}</span>
 <span id="cb4-55"><a href="#cb4-55" aria-hidden="true" tabindex="-1"></a></span>
-<span id="cb4-56"><a href="#cb4-56" aria-hidden="true" tabindex="-1"></a>{{&lt; include _subfiles/relations/_function-or-not_exm.qmd &gt;}}</span>
+<span id="cb4-56"><a href="#cb4-56" aria-hidden="true" tabindex="-1"></a>{{&lt; include _subfiles/relations/_function-relation_videos.qmd &gt;}}</span>
 <span id="cb4-57"><a href="#cb4-57" aria-hidden="true" tabindex="-1"></a></span>
 <span id="cb4-58"><a href="#cb4-58" aria-hidden="true" tabindex="-1"></a>{{&lt; slidebreak &gt;}}</span>
 <span id="cb4-59"><a href="#cb4-59" aria-hidden="true" tabindex="-1"></a></span>
-<span id="cb4-60"><a href="#cb4-60" aria-hidden="true" tabindex="-1"></a>{{&lt; include _subfiles/relations/_racket-function_exm.qmd &gt;}}</span>
+<span id="cb4-60"><a href="#cb4-60" aria-hidden="true" tabindex="-1"></a>{{&lt; include _subfiles/relations/_function-or-not_exm.qmd &gt;}}</span>
 <span id="cb4-61"><a href="#cb4-61" aria-hidden="true" tabindex="-1"></a></span>
 <span id="cb4-62"><a href="#cb4-62" aria-hidden="true" tabindex="-1"></a>{{&lt; slidebreak &gt;}}</span>
 <span id="cb4-63"><a href="#cb4-63" aria-hidden="true" tabindex="-1"></a></span>
-<span id="cb4-64"><a href="#cb4-64" aria-hidden="true" tabindex="-1"></a>{{&lt; include _subfiles/relations/_domain-image_exm.qmd &gt;}}</span>
+<span id="cb4-64"><a href="#cb4-64" aria-hidden="true" tabindex="-1"></a>{{&lt; include _subfiles/relations/_function-or-not-figure_exm.qmd &gt;}}</span>
 <span id="cb4-65"><a href="#cb4-65" aria-hidden="true" tabindex="-1"></a></span>
 <span id="cb4-66"><a href="#cb4-66" aria-hidden="true" tabindex="-1"></a>{{&lt; slidebreak &gt;}}</span>
 <span id="cb4-67"><a href="#cb4-67" aria-hidden="true" tabindex="-1"></a></span>
-<span id="cb4-68"><a href="#cb4-68" aria-hidden="true" tabindex="-1"></a>{{&lt; include _subfiles/relations/_dup-odd_exr.qmd &gt;}}</span>
+<span id="cb4-68"><a href="#cb4-68" aria-hidden="true" tabindex="-1"></a>{{&lt; include _subfiles/relations/_racket-function_exm.qmd &gt;}}</span>
 <span id="cb4-69"><a href="#cb4-69" aria-hidden="true" tabindex="-1"></a></span>
 <span id="cb4-70"><a href="#cb4-70" aria-hidden="true" tabindex="-1"></a>{{&lt; slidebreak &gt;}}</span>
 <span id="cb4-71"><a href="#cb4-71" aria-hidden="true" tabindex="-1"></a></span>
-<span id="cb4-72"><a href="#cb4-72" aria-hidden="true" tabindex="-1"></a>{{&lt; include _subfiles/relations/_dup-odd_sol.qmd &gt;}}</span>
+<span id="cb4-72"><a href="#cb4-72" aria-hidden="true" tabindex="-1"></a>{{&lt; include _subfiles/relations/_domain-image_exm.qmd &gt;}}</span>
 <span id="cb4-73"><a href="#cb4-73" aria-hidden="true" tabindex="-1"></a></span>
 <span id="cb4-74"><a href="#cb4-74" aria-hidden="true" tabindex="-1"></a>{{&lt; slidebreak &gt;}}</span>
 <span id="cb4-75"><a href="#cb4-75" aria-hidden="true" tabindex="-1"></a></span>
-<span id="cb4-76"><a href="#cb4-76" aria-hidden="true" tabindex="-1"></a>{{&lt; include _subfiles/relations/_injective_def.qmd &gt;}}</span>
+<span id="cb4-76"><a href="#cb4-76" aria-hidden="true" tabindex="-1"></a>{{&lt; include _subfiles/relations/_dup-odd_exr.qmd &gt;}}</span>
 <span id="cb4-77"><a href="#cb4-77" aria-hidden="true" tabindex="-1"></a></span>
 <span id="cb4-78"><a href="#cb4-78" aria-hidden="true" tabindex="-1"></a>{{&lt; slidebreak &gt;}}</span>
 <span id="cb4-79"><a href="#cb4-79" aria-hidden="true" tabindex="-1"></a></span>
-<span id="cb4-80"><a href="#cb4-80" aria-hidden="true" tabindex="-1"></a>{{&lt; include _subfiles/relations/_injective_exm.qmd &gt;}}</span>
+<span id="cb4-80"><a href="#cb4-80" aria-hidden="true" tabindex="-1"></a>{{&lt; include _subfiles/relations/_dup-odd_sol.qmd &gt;}}</span>
 <span id="cb4-81"><a href="#cb4-81" aria-hidden="true" tabindex="-1"></a></span>
 <span id="cb4-82"><a href="#cb4-82" aria-hidden="true" tabindex="-1"></a>{{&lt; slidebreak &gt;}}</span>
 <span id="cb4-83"><a href="#cb4-83" aria-hidden="true" tabindex="-1"></a></span>
-<span id="cb4-84"><a href="#cb4-84" aria-hidden="true" tabindex="-1"></a>{{&lt; include _subfiles/relations/_surjective_def.qmd &gt;}}</span>
+<span id="cb4-84"><a href="#cb4-84" aria-hidden="true" tabindex="-1"></a>{{&lt; include _subfiles/relations/_injective_def.qmd &gt;}}</span>
 <span id="cb4-85"><a href="#cb4-85" aria-hidden="true" tabindex="-1"></a></span>
 <span id="cb4-86"><a href="#cb4-86" aria-hidden="true" tabindex="-1"></a>{{&lt; slidebreak &gt;}}</span>
 <span id="cb4-87"><a href="#cb4-87" aria-hidden="true" tabindex="-1"></a></span>
-<span id="cb4-88"><a href="#cb4-88" aria-hidden="true" tabindex="-1"></a>{{&lt; include _subfiles/relations/_surjective_exm.qmd &gt;}}</span>
+<span id="cb4-88"><a href="#cb4-88" aria-hidden="true" tabindex="-1"></a>{{&lt; include _subfiles/relations/_injective_exm.qmd &gt;}}</span>
 <span id="cb4-89"><a href="#cb4-89" aria-hidden="true" tabindex="-1"></a></span>
 <span id="cb4-90"><a href="#cb4-90" aria-hidden="true" tabindex="-1"></a>{{&lt; slidebreak &gt;}}</span>
 <span id="cb4-91"><a href="#cb4-91" aria-hidden="true" tabindex="-1"></a></span>
-<span id="cb4-92"><a href="#cb4-92" aria-hidden="true" tabindex="-1"></a>{{&lt; include _subfiles/relations/_bijective_def.qmd &gt;}}</span>
+<span id="cb4-92"><a href="#cb4-92" aria-hidden="true" tabindex="-1"></a>{{&lt; include _subfiles/relations/_injective-figure_exm.qmd &gt;}}</span>
 <span id="cb4-93"><a href="#cb4-93" aria-hidden="true" tabindex="-1"></a></span>
 <span id="cb4-94"><a href="#cb4-94" aria-hidden="true" tabindex="-1"></a>{{&lt; slidebreak &gt;}}</span>
 <span id="cb4-95"><a href="#cb4-95" aria-hidden="true" tabindex="-1"></a></span>
-<span id="cb4-96"><a href="#cb4-96" aria-hidden="true" tabindex="-1"></a>{{&lt; include _subfiles/relations/_injective-surjective_videos.qmd &gt;}}</span>
+<span id="cb4-96"><a href="#cb4-96" aria-hidden="true" tabindex="-1"></a>{{&lt; include _subfiles/relations/_surjective_def.qmd &gt;}}</span>
 <span id="cb4-97"><a href="#cb4-97" aria-hidden="true" tabindex="-1"></a></span>
 <span id="cb4-98"><a href="#cb4-98" aria-hidden="true" tabindex="-1"></a>{{&lt; slidebreak &gt;}}</span>
 <span id="cb4-99"><a href="#cb4-99" aria-hidden="true" tabindex="-1"></a></span>
-<span id="cb4-100"><a href="#cb4-100" aria-hidden="true" tabindex="-1"></a>{{&lt; include _subfiles/relations/_bijective_exm.qmd &gt;}}</span>
+<span id="cb4-100"><a href="#cb4-100" aria-hidden="true" tabindex="-1"></a>{{&lt; include _subfiles/relations/_surjective_exm.qmd &gt;}}</span>
 <span id="cb4-101"><a href="#cb4-101" aria-hidden="true" tabindex="-1"></a></span>
-<span id="cb4-102"><a href="#cb4-102" aria-hidden="true" tabindex="-1"></a><span class="fu"># References {.unnumbered}</span></span>
+<span id="cb4-102"><a href="#cb4-102" aria-hidden="true" tabindex="-1"></a>{{&lt; slidebreak &gt;}}</span>
 <span id="cb4-103"><a href="#cb4-103" aria-hidden="true" tabindex="-1"></a></span>
-<span id="cb4-104"><a href="#cb4-104" aria-hidden="true" tabindex="-1"></a>::: {#refs}</span>
-<span id="cb4-105"><a href="#cb4-105" aria-hidden="true" tabindex="-1"></a>:::</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button" data-in-quarto-modal=""><i class="bi"></i></button></div>
+<span id="cb4-104"><a href="#cb4-104" aria-hidden="true" tabindex="-1"></a>{{&lt; include _subfiles/relations/_surjective-figure_exm.qmd &gt;}}</span>
+<span id="cb4-105"><a href="#cb4-105" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb4-106"><a href="#cb4-106" aria-hidden="true" tabindex="-1"></a>{{&lt; slidebreak &gt;}}</span>
+<span id="cb4-107"><a href="#cb4-107" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb4-108"><a href="#cb4-108" aria-hidden="true" tabindex="-1"></a>{{&lt; include _subfiles/relations/_bijective_def.qmd &gt;}}</span>
+<span id="cb4-109"><a href="#cb4-109" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb4-110"><a href="#cb4-110" aria-hidden="true" tabindex="-1"></a>{{&lt; slidebreak &gt;}}</span>
+<span id="cb4-111"><a href="#cb4-111" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb4-112"><a href="#cb4-112" aria-hidden="true" tabindex="-1"></a>{{&lt; include _subfiles/relations/_injective-surjective_videos.qmd &gt;}}</span>
+<span id="cb4-113"><a href="#cb4-113" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb4-114"><a href="#cb4-114" aria-hidden="true" tabindex="-1"></a>{{&lt; slidebreak &gt;}}</span>
+<span id="cb4-115"><a href="#cb4-115" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb4-116"><a href="#cb4-116" aria-hidden="true" tabindex="-1"></a>{{&lt; include _subfiles/relations/_bijective_exm.qmd &gt;}}</span>
+<span id="cb4-117"><a href="#cb4-117" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb4-118"><a href="#cb4-118" aria-hidden="true" tabindex="-1"></a>{{&lt; slidebreak &gt;}}</span>
+<span id="cb4-119"><a href="#cb4-119" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb4-120"><a href="#cb4-120" aria-hidden="true" tabindex="-1"></a>{{&lt; include _subfiles/relations/_bijective-figure_exm.qmd &gt;}}</span>
+<span id="cb4-121"><a href="#cb4-121" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb4-122"><a href="#cb4-122" aria-hidden="true" tabindex="-1"></a><span class="fu"># References {.unnumbered}</span></span>
+<span id="cb4-123"><a href="#cb4-123" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb4-124"><a href="#cb4-124" aria-hidden="true" tabindex="-1"></a>::: {#refs}</span>
+<span id="cb4-125"><a href="#cb4-125" aria-hidden="true" tabindex="-1"></a>:::</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button" data-in-quarto-modal=""><i class="bi"></i></button></div>
 </div></div></div></div></div>
 </div> <!-- /content -->
 <footer class="footer"><div class="nav-footer">
@@ -2695,7 +2902,38 @@ document.querySelectorAll("div.panel-tabset").forEach(function (tabset) {
 </ul>
 </div>
   </div>
-</footer>
+</footer><script>var lightboxQuarto = GLightbox({"closeEffect":"zoom","descPosition":"bottom","loop":false,"openEffect":"zoom","selector":".lightbox"});
+(function() {
+  let previousOnload = window.onload;
+  window.onload = () => {
+    if (previousOnload) {
+      previousOnload();
+    }
+    lightboxQuarto.on('slide_before_load', (data) => {
+      const { slideIndex, slideNode, slideConfig, player, trigger } = data;
+      const href = trigger.getAttribute('href');
+      if (href !== null) {
+        const imgEl = window.document.querySelector(`a[href="${href}"] img`);
+        if (imgEl !== null) {
+          const srcAttr = imgEl.getAttribute("src");
+          if (srcAttr && srcAttr.startsWith("data:")) {
+            slideConfig.href = srcAttr;
+          }
+        }
+      } 
+    });
+  
+    lightboxQuarto.on('slide_after_load', (data) => {
+      const { slideIndex, slideNode, slideConfig, player, trigger } = data;
+      if (window.Quarto?.typesetMath) {
+        window.Quarto.typesetMath(slideNode);
+      }
+    });
+  
+  };
+  
+})();
+          </script>
 
 
 </body></html>
