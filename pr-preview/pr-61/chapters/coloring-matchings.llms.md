@@ -6,7 +6,7 @@ Graph coloring, the chromatic number, and Hall’s theorem
 
 Published
 
-Last modified: 2026-12-18 23:43:21 (PST)
+Last modified: 2026-12-18 23:50:24 (PST)
 
 > **NOTE:**
 >
@@ -153,7 +153,7 @@ Last modified: 2026-12-18 23:43:21 (PST)
 >
 > **Example 3 (Checking Hall’s condition for the project assignment)**  
 >
-> Take the [bipartite graph](../chapters/special-graphs.llms.md#def-bipartite) of [Example 2](#exm-matching), with the students as $X$ and the projects as $Y$. For the set $S$ of Ana, Ben and Cal, shaded in [Figure 4](#fig-project-hall), the [neighbors](#def-hall-condition) are $N(S) = {\mathopen{}\left\{1, 2, 3\right\}\mathclose{}}$, so ${\mathopen{}\left|N(S)\right|\mathclose{}} = 3 = {\mathopen{}\left|S\right|\mathclose{}}$. Checking every subset of $X$ the same way gives no set $S$ with ${\mathopen{}\left|N(S)\right|\mathclose{}} < {\mathopen{}\left|S\right|\mathclose{}}$, so the [graph](../chapters/graphs.llms.md#def-graph-vertices-edges) meets [Hall’s condition](#def-hall-condition).
+> Take the [bipartite graph](../chapters/special-graphs.llms.md#def-bipartite) of [Example 2](#exm-matching), with the students as $X$ and the projects as $Y$. For the set $S$ of Ana, Ben, and Cal, shaded in [Figure 4](#fig-project-hall), the [neighbors](#def-hall-condition) are $N(S) = {\mathopen{}\left\{1, 2, 3\right\}\mathclose{}}$, so ${\mathopen{}\left|N(S)\right|\mathclose{}} = 3 = {\mathopen{}\left|S\right|\mathclose{}}$. Checking every subset of $X$ the same way gives no set $S$ with ${\mathopen{}\left|N(S)\right|\mathclose{}} < {\mathopen{}\left|S\right|\mathclose{}}$, so the [graph](../chapters/graphs.llms.md#def-graph-vertices-edges) meets [Hall’s condition](#def-hall-condition).
 >
 > [![Students Ana, Ben, Cal, and Dee in a left column, and projects 1 to 4 in a right column, with a line from each student to each project on their list. Ana is joined to projects 1 and 2. Ben is joined to project 1. Cal is joined to projects 2 and 3. Dee is joined to projects 3 and 4. Ana, Ben, and Cal are shaded gray, and so are projects 1, 2, and 3, the projects they are joined to.](../images/graphs-project-hall.svg)](../images/graphs-project-hall.svg "Figure 4: The project graph, with S and N(S) shaded.")
 >
