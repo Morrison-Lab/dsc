@@ -1,5 +1,6 @@
-"""Draw the figures of chapters/relations.qmd, chapters/equivalence-relations.qmd
-and chapters/functions-as-relations.qmd.
+"""Draw the figures of chapters/relations.qmd, chapters/equivalence-relations.qmd,
+chapters/functions-as-relations.qmd, chapters/relation-composition.qmd
+and chapters/inverse-functions.qmd.
 
 Usage: python3 images/relations-figures.py images/
 """
@@ -394,3 +395,111 @@ graph_path = out_dir / "functions-graph-length.svg"
 fig.savefig(graph_path, bbox_inches="tight", facecolor="white", metadata={"Date": None})
 plt.close(fig)
 graph_path.write_text(re.sub(r"[ \t]*<!--.*?-->\n?", "", graph_path.read_text(), flags=re.S))
+
+
+# Figures of chapters/relation-composition.qmd and chapters/inverse-functions.qmd.
+def reverse(pairs):
+    return [(b, a) for a, b in pairs]
+
+
+def chain_diagram(name, columns, steps, names, step_labels, marks=()):
+    """Draw relations from each column to the next, left to right, and save it as name.
+
+    columns: the items of each column; steps: the pairs from each column to the
+    next; step_labels: the name of each step, written above its arrows;
+    marks: (step, a, b) triples drawn in MARK and thicker, to trace paths.
+    """
+    halves = [column_half_width(items) for items in columns]
+    xs = [0.0]
+    for left_half, right_half in zip(halves, halves[1:]):
+        xs.append(xs[-1] + left_half + ARROW_SPAN + right_half)
+    rows = max(len(items) for items in columns)
+    width = xs[-1] + halves[0] + halves[-1] + 0.2
+    fig, ax = plt.subplots(figsize=(width, (rows - 1) * ROW_GAP + 0.8))
+    places = [column(ax, x, items, title) for x, items, title in zip(xs, columns, names)]
+    for spots in places:
+        for item, (x, y) in spots.items():
+            ax.text(x, y, item, ha="center", va="center", fontsize=12)
+    for i, pairs in enumerate(steps):
+        start_x, end_x = xs[i] + halves[i] + 0.04, xs[i + 1] - halves[i + 1] - 0.04
+        ax.text((start_x + end_x) / 2, 0.36, step_labels[i], ha="center", va="center", fontsize=12)
+        for a, b in pairs:
+            hit = (i, a, b) in marks
+            ax.add_patch(
+                FancyArrowPatch(
+                    (start_x, places[i][a][1]),
+                    (end_x, places[i + 1][b][1]),
+                    arrowstyle="-|>",
+                    mutation_scale=12,
+                    lw=1.8 if hit else 1.1,
+                    color=MARK if hit else "black",
+                    shrinkA=0,
+                    shrinkB=0,
+                )
+            )
+    ax.set_xlim(-halves[0] - 0.1, xs[-1] + halves[-1] + 0.1)
+    ax.set_ylim(-(rows - 1) * ROW_GAP - 0.25, 0.55)
+    save_svg(fig, ax, name)
+
+
+# P and its inverse "is a child of" (exm-inverse-relation-figure).
+arrow_diagram("relations-parent.svg", F_ITEMS, F_ITEMS, P_PAIRS, ("F", "F"))
+arrow_diagram("relations-parent-inverse.svg", F_ITEMS, F_ITEMS, reverse(P_PAIRS), ("F", "F"))
+
+# P followed by P, with the paths from Ada traced, and the composite P o P
+# (exm-relation-composition-figure).
+chain_diagram(
+    "relations-parent-chain.svg",
+    [F_ITEMS, F_ITEMS, F_ITEMS],
+    [P_PAIRS, P_PAIRS],
+    ("F", "F", "F"),
+    ("$P$", "$P$"),
+    marks={(0, "Ada", "Ben"), (0, "Ada", "Cora"), (1, "Ben", "Dev"), (1, "Cora", "Eva")},
+)
+arrow_diagram("relations-grandparent.svg", F_ITEMS, F_ITEMS, [("Ada", "Dev"), ("Ada", "Eva")], ("F", "F"))
+
+# The directed graph of B with the arrows of B^2 dashed (exm-beats-square-figure).
+fig, ax = plt.subplots(figsize=(4, 4.0))
+NODE_RADIUS = 0.75
+game = {"rock": (0, 0), "paper": (3.6, 0), "scissors": (1.8, 2.9)}
+for label, xy in game.items():
+    node(ax, xy, label)
+for a, b in B_PAIRS:
+    arrow(ax, game[a], game[b], rad=0.12)
+for a, b in reverse(B_PAIRS):
+    ax.add_patch(
+        FancyArrowPatch(
+            game[a],
+            game[b],
+            connectionstyle="arc3,rad=0.12",
+            shrinkA=NODE_RADIUS * 72 / 2.0,
+            shrinkB=NODE_RADIUS * 72 / 2.0,
+            zorder=1,
+            arrowstyle="-|>",
+            mutation_scale=16,
+            lw=1.8,
+            color=MARK,
+            linestyle=(0, (4, 2.5)),
+        )
+    )
+ax.text(1.8, -1.25, "solid: $B$      dashed: $B^2$", ha="center", va="center", fontsize=12)
+ax.set_xlim(-1.0, 4.6)
+ax.set_ylim(-1.6, 3.8)
+save_svg(fig, ax, "relations-beats-square.svg")
+
+# flip followed by flip on the strings of length 2 (exm-flip-twice-figure).
+TWO_BITS = ["00", "01", "10", "11"]
+FLIP_PAIRS = [("00", "11"), ("01", "10"), ("10", "01"), ("11", "00")]
+chain_diagram("functions-flip-twice.svg", [TWO_BITS, TWO_BITS, TWO_BITS], [FLIP_PAIRS, FLIP_PAIRS],
+              ("inputs", "", "outputs"), ("flip", "flip"))
+
+# b and its inverse function (exm-inverse-function-figure).
+arrow_diagram("functions-b-inverse.svg", G_ITEMS, G_ITEMS, reverse(B_PAIRS), ("G", "G"))
+
+# flip o pad and pad o flip on 0 and 1 (exm-function-composition-figure).
+chain_diagram("functions-flip-after-pad.svg", [["0", "1"], ["00", "10"], ["11", "01"]],
+              [[("0", "00"), ("1", "10")], [("00", "11"), ("10", "01")]],
+              ("inputs", "", "outputs"), ("pad", "flip"))
+chain_diagram("functions-pad-after-flip.svg", [["0", "1"], ["1", "0"], ["10", "00"]],
+              [[("0", "1"), ("1", "0")], [("1", "10"), ("0", "00")]],
+              ("inputs", "", "outputs"), ("flip", "pad"))

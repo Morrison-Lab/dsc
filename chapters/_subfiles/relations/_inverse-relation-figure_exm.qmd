@@ -1,0 +1,32 @@
+::: {#exm-inverse-relation-figure}
+#### Drawing a relation and its inverse
+
+:::: {.columns}
+
+::: {.column width="40%"}
+
+@fig-inverse-relation draws the [relation](@mcs:def-relation) $P$ of @exm-parent and its [inverse](#def-inverse-relation) $\invn{P}$ of @exm-inverse-relation.
+Each arrow of @fig-inverse-relation-p is reversed in @fig-inverse-relation-inv:
+the arrow from Ada to Ben becomes an arrow from Ben to Ada.
+
+:::
+
+::: {.column width="60%"}
+
+::: {#fig-inverse-relation layout-ncol=2}
+
+![The relation $P$, "is a parent of".](../images/relations-parent.svg){#fig-inverse-relation-p fig-alt="Arrow diagram from F to F, both columns listing Ada, Ben, Cora, Dev, and Eva.
+Ada has arrows to Ben and to Cora, Ben has an arrow to Dev, and Cora has an arrow to Eva." width="100%"}
+
+![Its inverse $\invn{P}$, "is a child of".](../images/relations-parent-inverse.svg){#fig-inverse-relation-inv fig-alt="Arrow diagram from F to F, both columns listing Ada, Ben, Cora, Dev, and Eva.
+Ben and Cora each have an arrow to Ada, Dev has an arrow to Ben, and Eva has an arrow to Cora." width="100%"}
+
+A [relation](@mcs:def-relation) and its [inverse](#def-inverse-relation).
+
+:::
+
+:::
+
+::::
+
+:::
