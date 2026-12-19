@@ -6,7 +6,7 @@ The inverse of a relation, composing relations, and the powers of a relation
 
 Published
 
-Last modified: 2026-12-19 07:11:28 (PST)
+Last modified: 2026-12-19 07:23:51 (PST)
 
 > **NOTE:**
 >
@@ -65,7 +65,9 @@ Last modified: 2026-12-19 07:11:28 (PST)
 
 > **NOTE:**
 >
-> **Example 2 (Drawing a relation and its inverse)** [Figure 1](#fig-inverse-relation) draws the [relation](https://morrison-lab.github.io/mcs/chapters/functions.html#def-relation) $P$ of [Example: Parents in a family](../chapters/relations.llms.md#exm-parent) and its [inverse](#def-inverse-relation) ${P^{-1}}$ of [Example 1](#exm-inverse-relation). Each arrow of [Figure 1 (a)](#fig-inverse-relation-p) is reversed in [Figure 1 (b)](#fig-inverse-relation-inv): the arrow from Ada to Ben becomes an arrow from Ben to Ada.
+> **Example 2 (Drawing a relation and its inverse)**  
+>
+> [Figure 1](#fig-inverse-relation) draws the [relation](https://morrison-lab.github.io/mcs/chapters/functions.html#def-relation) $P$ of [Example: Parents in a family](../chapters/relations.llms.md#exm-parent) and its [inverse](#def-inverse-relation) ${P^{-1}}$ of [Example 1](#exm-inverse-relation). Each arrow of [Figure 1 (a)](#fig-inverse-relation-p) is reversed in [Figure 1 (b)](#fig-inverse-relation-inv): the arrow from Ada to Ben becomes an arrow from Ben to Ada.
 >
 > [![Arrow diagram from F to F, both columns listing Ada, Ben, Cora, Dev, and Eva. Ada has arrows to Ben and to Cora, Ben has an arrow to Dev, and Cora has an arrow to Eva.](../images/relations-parent.svg)](../images/relations-parent.svg "Figure 1 (a): The relation P, “is a parent of”.")
 >
@@ -118,7 +120,9 @@ Last modified: 2026-12-19 07:11:28 (PST)
 
 > **NOTE:**
 >
-> **Example 4 (Following two arrows)** [Figure 2 (a)](#fig-relation-composition-chain) draws $P$ twice in a row, so two arrows in a row from the left column to the right column give a pair of $P \circ P$ ([Example 3](#exm-relation-composition)). The two such routes start at Ada and are drawn thicker and in orange: Ada to Ben to Dev, and Ada to Cora to Eva. Every other route stops in the middle column at Dev or Eva. Dev and Eva have no children in $F$. [Figure 2 (b)](#fig-relation-composition-result) draws the two pairs that those routes give, and [Figure 2](#fig-relation-composition) shows both steps side by side.
+> **Example 4 (Following two arrows)**  
+>
+> [Figure 2 (a)](#fig-relation-composition-chain) draws $P$ twice in a row. Two arrows in a row from the left column to the right column give a pair of $P \circ P$ ([Example 3](#exm-relation-composition)). The two such routes are thick and orange: Ada to Ben to Dev, and Ada to Cora to Eva. Every other route stops in the middle column, at Dev or Eva. [Figure 2 (b)](#fig-relation-composition-result) draws the two pairs that the routes give, so [Figure 2](#fig-relation-composition) shows both steps of $P \circ P$.
 >
 > [![Three columns, each listing Ada, Ben, Cora, Dev, and Eva, with the arrows of P from the first column to the second and from the second to the third. The arrows from Ada to Ben and Cora, and then from Ben to Dev and Cora to Eva, are thick and orange.](../images/relations-parent-chain.svg)](../images/relations-parent-chain.svg "Figure 2 (a): P followed by P.")
 >
@@ -170,7 +174,9 @@ Last modified: 2026-12-19 07:11:28 (PST)
 
 > **NOTE:**
 >
-> **Example 7 (Drawing a relation and its square)** [Figure 3](#fig-beats-square) draws the arrows of $B^2$ dashed on the [directed graph](../chapters/graphs.llms.md#def-directed-graph) of $B$ from [Figure](../chapters/relations.llms.md#fig-beats). Each dashed arrow points the opposite way from a solid one. The reason is that $B^2 = {B^{-1}}$ ([Example 5](#exm-relation-power)). No dashed arrow lies on a solid one. So $B^2 \not\subseteq B$, which is why $B$ is not [transitive](../chapters/relation-properties.llms.md#def-transitive) ([Example 6](#exm-transitive-composition)).
+> **Example 7 (Drawing a relation and its square)**  
+>
+> [Figure 3](#fig-beats-square) draws the arrows of $B^2$ dashed on the [directed graph](../chapters/graphs.llms.md#def-directed-graph) of $B$ from [Figure](../chapters/relations.llms.md#fig-beats). Each dashed arrow points the opposite way from a solid one. The reason is that $B^2 = {B^{-1}}$ ([Example 5](#exm-relation-power)). No dashed arrow lies on a solid one. So $B^2 \not\subseteq B$, which is why $B$ is not [transitive](../chapters/relation-properties.llms.md#def-transitive) ([Example 6](#exm-transitive-composition)).
 >
 > [![Directed graph on rock, paper, and scissors. Solid black arrows go from rock to scissors, scissors to paper, and paper to rock. Dashed orange arrows go the other way: rock to paper, paper to scissors, and scissors to rock.](../images/relations-beats-square.svg)](../images/relations-beats-square.svg "Figure 3: The relation B, solid, and B^2, dashed.")
 >
