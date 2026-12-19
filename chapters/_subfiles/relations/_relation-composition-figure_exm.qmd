@@ -16,7 +16,7 @@ The arrows from Ada to Ben and Cora, and then from Ben to Dev and Cora to Eva, a
 
 ![The composition $P \circ P$.](../images/relations-grandparent.svg){#fig-relation-composition-result fig-alt="Arrow diagram from F to F, both columns listing Ada, Ben, Cora, Dev, and Eva, with arrows from Ada to Dev and from Ada to Eva." width="100%"}
 
-The grandparent relation as two steps of $P$.
+The grandparent [relation](@mcs:def-relation) as two steps of $P$.
 
 :::
 
