@@ -6,7 +6,7 @@ Preorder, inorder, postorder and level order, and binary trees in Racket
 
 Published
 
-Last modified: 2026-12-19 00:24:32 (PST)
+Last modified: 2026-12-19 05:03:14 (PST)
 
 > **NOTE:**
 >
@@ -20,7 +20,13 @@ Last modified: 2026-12-19 00:24:32 (PST)
 
 > **NOTE:**
 >
-> *Solution 1*. $m, f, c, h, j, t, r, p, w$. The root $m$ comes first. Next comes the left subtree, rooted at $f$: first $f$, then its left subtree, $c$, then its right subtree, $h$ followed by $j$. Last comes the right subtree, rooted at $t$: first $t$, then $r$ followed by $p$, then $w$.
+> *Solution 1*.
+>
+> $m, f, c, h, j, t, r, p, w$. The root $m$ comes first. Next comes the left subtree, rooted at $f$: first $f$, then its left subtree, $c$, then its right subtree, $h$ followed by $j$. Last comes the right subtree, rooted at $t$: first $t$, then $r$ followed by $p$, then $w$. [Figure 1](#fig-preorder) numbers each vertex by its place in this list.
+>
+> [![The binary tree B, with a black numbered disc beside each vertex giving its place in preorder. m is 1, f is 2, c is 3, h is 4, j is 5, t is 6, r is 7, p is 8, and w is 9. The left subtree of m, holding f, c, h, and j, takes the numbers 2 to 5, all before the right subtree of m, holding t, r, p, and w, which takes 6 to 9.](../images/trees-preorder.svg)](../images/trees-preorder.svg "Figure 1: The binary tree B, with each vertex numbered by its place in preorder.")
+>
+> Figure 1: The [binary tree](../chapters/binary-trees.llms.md#def-binary-tree) $B$, with each vertex numbered by its place in [preorder](#def-preorder).
 
 > **NOTE:**
 >
@@ -51,7 +57,7 @@ Last modified: 2026-12-19 00:24:32 (PST)
 > \\&= \operatorname{cons}\mathopen{}\left(h, \operatorname{cons}(j, \mathtt{empty})\right)\mathclose{},
 > \end{aligned}$$
 >
-> the list $h, j$. In the same way, $\operatorname{preorder}(B)$ is the list $m, f, c, h, j, t, r, p, w$ of [Solution 1](#sol-root-first).
+> the list $h, j$. In the same way, $\operatorname{preorder}(B)$ is the list of [Solution 1](#sol-root-first), numbered in [Figure 1](#fig-preorder).
 
 > **NOTE:**
 >
@@ -70,7 +76,15 @@ Last modified: 2026-12-19 00:24:32 (PST)
 >
 > $$c, f, h, j, m, p, r, t, w.$$
 >
-> It is the inorder of $B_1$, which is $c, f, h, j$, then the root $m$, then the inorder of $B_2$, which is $p, r, t, w$. The labels come out in alphabetical order, because $B$ was built so that every label in a left subtree comes before the label of its root in the alphabet, and every label in a right subtree comes after it.
+> It is the inorder of $B_1$, which is $c, f, h, j$, then the root $m$, then the inorder of $B_2$, which is $p, r, t, w$. In [Figure 2](#fig-inorder), the numbers grow from left to right across the drawing.
+>
+> [![The binary tree B, with a black numbered disc beside each vertex giving its place in inorder. c is 1, f is 2, h is 3, j is 4, m is 5, p is 6, r is 7, t is 8, and w is 9. Read from left to right across the drawing, the numbers go 1 to 9 in order.](../images/trees-inorder.svg)](../images/trees-inorder.svg "Figure 2: The binary tree B, with each vertex numbered by its place in inorder.")
+>
+> Figure 2: The [binary tree](../chapters/binary-trees.llms.md#def-binary-tree) $B$, with each vertex numbered by its place in [inorder](#def-inorder).
+
+> **NOTE:**
+>
+> *Remark 1* (The inorder of $B$ is alphabetical). The labels of $B$ come out in alphabetical order in its [inorder](#def-inorder) ([Example 2](#exm-inorder)), because $B$ was built so that every label in a left [subtree](../chapters/rooted-trees.llms.md#def-subtree) comes before the label of its root in the alphabet, and every label in a right subtree comes after it.
 
 > **NOTE:**
 >
@@ -89,7 +103,15 @@ Last modified: 2026-12-19 00:24:32 (PST)
 >
 > $$c, j, h, f, p, r, w, t, m.$$
 >
-> Each vertex comes after all of its descendants ([Definition: Descendant](../chapters/rooted-trees.llms.md#def-descendant)). So postorder is the order to use when the work at a vertex needs the results from its subtrees, such as finding the size of each subtree, or deleting the files in a folder before the folder.
+> Each vertex comes after all of its descendants ([Definition: Descendant](../chapters/rooted-trees.llms.md#def-descendant)). In [Figure 3](#fig-postorder), each number is larger than every number below it.
+>
+> [![The binary tree B, with a black numbered disc beside each vertex giving its place in postorder. c is 1, j is 2, h is 3, f is 4, p is 5, r is 6, w is 7, t is 8, and m is 9. Each vertex has a larger number than every vertex below it, and the root m has the largest, 9.](../images/trees-postorder.svg)](../images/trees-postorder.svg "Figure 3: The binary tree B, with each vertex numbered by its place in postorder.")
+>
+> Figure 3: The [binary tree](../chapters/binary-trees.llms.md#def-binary-tree) $B$, with each vertex numbered by its place in [postorder](#def-postorder).
+
+> **NOTE:**
+>
+> *Remark 2* (Postorder visits each subtree before its root). In [postorder](#def-postorder), each vertex comes after all of its [descendants](../chapters/rooted-trees.llms.md#def-descendant) ([Example 3](#exm-postorder)). So postorder is the order to use when the work at a vertex needs the results from its [subtrees](../chapters/rooted-trees.llms.md#def-subtree), such as finding the size of each subtree, or deleting the files in a folder before the folder.
 
 > **NOTE:**
 >
@@ -136,7 +158,7 @@ Last modified: 2026-12-19 00:24:32 (PST)
 
 > **NOTE:**
 >
-> *Remark 1* (Preorder and postorder of ordered rooted trees). Preorder ([Definition 1](#def-preorder)) and postorder ([Definition 3](#def-postorder)) make sense for any ordered rooted tree ([Definition: Ordered rooted tree](../chapters/binary-trees.llms.md#def-ordered-rooted-tree)). If the root $x$ has the children $c_1, \ldots, c_k$, in order, the preorder is $x$ followed by the preorders of the subtrees ([Definition: Subtree](../chapters/rooted-trees.llms.md#def-subtree)) rooted at $c_1, \ldots, c_k$, in turn, and the postorder is the postorders of those subtrees, in turn, followed by $x$. For the ordered phone tree of [Example: The order of the calls](../chapters/binary-trees.llms.md#exm-ordered-phone),
+> *Remark 3* (Preorder and postorder of ordered rooted trees). Preorder ([Definition 1](#def-preorder)) and postorder ([Definition 3](#def-postorder)) make sense for any ordered rooted tree ([Definition: Ordered rooted tree](../chapters/binary-trees.llms.md#def-ordered-rooted-tree)). If the root $x$ has the children $c_1, \ldots, c_k$, in order, the preorder is $x$ followed by the preorders of the subtrees ([Definition: Subtree](../chapters/rooted-trees.llms.md#def-subtree)) rooted at $c_1, \ldots, c_k$, in turn, and the postorder is the postorders of those subtrees, in turn, followed by $x$. For the ordered phone tree of [Example: The order of the calls](../chapters/binary-trees.llms.md#exm-ordered-phone),
 >
 > - the preorder is $a, b, e, f, c, d, g, h$;
 > - the postorder is $e, f, b, c, h, g, d, a$.
@@ -151,7 +173,15 @@ Last modified: 2026-12-19 00:24:32 (PST)
 
 > **NOTE:**
 >
-> *Solution 2*. $m, f, t, c, h, r, w, j, p$. Level 0 holds $m$; level 1 holds $f$ and $t$; level 2 holds $c$, $h$, $r$ and $w$; and level 3 holds $j$ and $p$.
+> *Solution 2*.
+>
+> $m, f, t, c, h, r, w, j, p$. Level 0 holds $m$; level 1 holds $f$ and $t$; level 2 holds $c$, $h$, $r$ and $w$; and level 3 holds $j$ and $p$.
+>
+> [Figure 4](#fig-level-order) shades the levels and numbers each vertex by its place in this list.
+>
+> [![The binary tree B drawn on four shaded horizontal bands, labeled level 0 to level 3, with a black numbered disc beside each vertex giving its place in level order. Level 0 holds m, numbered 1. Level 1 holds f, numbered 2, and t, numbered 3. Level 2 holds c, h, r, and w, numbered 4 to 7. Level 3 holds j, numbered 8, and p, numbered 9. Every number in a band is smaller than every number in the band below it.](../images/trees-level-bands.svg)](../images/trees-level-bands.svg "Figure 4: The binary tree B with its levels shaded, and each vertex numbered by its place in level order.")
+>
+> Figure 4: The [binary tree](../chapters/binary-trees.llms.md#def-binary-tree) $B$ with its [levels](../chapters/rooted-trees.llms.md#def-tree-level) shaded, and each vertex numbered by its place in [level order](#def-level-order).
 
 > **NOTE:**
 >
@@ -173,7 +203,11 @@ Last modified: 2026-12-19 00:24:32 (PST)
 > |     $j$     |               none               |        $p$         |
 > |     $p$     |               none               |       empty        |
 >
-> When $f$ is removed, its list is $m, c, h$, and $m$ is already marked. The level order ([Definition 4](#def-level-order)) of $B$ is the order of the first column, $m, f, t, c, h, r, w, j, p$, the list of [Solution 2](#sol-level-by-level), and each label `dist[u]` is the level of $u$.
+> The level order ([Definition 4](#def-level-order)) of $B$ is the order of the first column, $m, f, t, c, h, r, w, j, p$, the list of [Solution 2](#sol-level-by-level), and each label `dist[u]` is the level of $u$. [Figure 4](#fig-level-order) numbers this list on the drawing of $B$.
+
+> **NOTE:**
+>
+> *Remark 4* (A marked vertex is not added again). In the table of [Example 4](#exm-level-order), the row that removes $f$ reads the list of $f$ in the [adjacency list](../chapters/special-graphs.llms.md#def-adjacency-list) of [Definition 4](#def-level-order): its [parent](../chapters/rooted-trees.llms.md#def-tree-parent) $m$, then $c$ and $h$, the roots of its [subtrees](../chapters/rooted-trees.llms.md#def-subtree). [`bfs`](../chapters/graph-search.llms.md#def-bfs) has already marked $m$, so only $c$ and $h$ join $Q$.
 
 > **NOTE:**
 >

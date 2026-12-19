@@ -11,7 +11,10 @@
 <link href="../site_libs/quarto-contrib/qwx-a11y-0.2.0/a11y.css" rel="stylesheet">
 <link href="../site_libs/quarto-contrib/code-language-labels-1.0.2/code-language-labels.css" rel="stylesheet">
 <script src="../site_libs/quarto-contrib/rainbow-parens-0.1.0/rainbow-parens.js"></script>
-<link href="../site_libs/quarto-contrib/rainbow-parens-0.1.0/rainbow-parens.css" rel="stylesheet"><meta charset="UTF-8">
+<link href="../site_libs/quarto-contrib/rainbow-parens-0.1.0/rainbow-parens.css" rel="stylesheet">
+<script src="../site_libs/quarto-contrib/glightbox/glightbox.min.js"></script>
+<link href="../site_libs/quarto-contrib/glightbox/glightbox.min.css" rel="stylesheet">
+<link href="../site_libs/quarto-contrib/glightbox/lightbox.css" rel="stylesheet"><meta charset="UTF-8">
 <meta name="generator" content="quarto-1.11.9">
 <title>Discrete Structures for Computing – Tree Traversals</title>
 <meta name="apple-mobile-web-app-capable" content="yes">
@@ -335,7 +338,7 @@
 <div class="quarto-title-authors">
 </div>
 
-  <p class="date">Last modified: 2026-12-19 00:24:32 (PST)</p>
+  <p class="date">Last modified: 2026-12-19 05:03:14 (PST)</p>
 </section><section class="slide level2"><!-- Registers the knitr engine for `racket` chunks (tools/racket-engine.R).
 Include it once, near the top of a chapter, before its first racket chunk.
 The paths are relative to chapters/, where knitr runs a chapter's chunks. --><div class="callout callout-note callout-titled callout-style-simple">
@@ -358,7 +361,20 @@ The paths are relative to chapters/, where knitr runs a chapter's chunks. --><di
 <p><span class="theorem-title"><strong>Exercise 1 (Root first)</strong></span> List the labels of the binary tree <span class="math inline">\(B\)</span> of <a href="../chapters/binary-trees.html#fig-binary">Figure</a> by this rule: list the root, then list the left subtree by the same rule, then list the right subtree by the same rule. What list do you get?</p>
 </div>
 </section><section class="slide level2"><div id="sol-root-first" class="proof solution">
-<p><span class="proof-title"><em>Solution 1</em>. </span><span class="math inline">\(m, f, c, h, j, t, r, p, w\)</span>. The root <span class="math inline">\(m\)</span> comes first. Next comes the left subtree, rooted at <span class="math inline">\(f\)</span>: first <span class="math inline">\(f\)</span>, then its left subtree, <span class="math inline">\(c\)</span>, then its right subtree, <span class="math inline">\(h\)</span> followed by <span class="math inline">\(j\)</span>. Last comes the right subtree, rooted at <span class="math inline">\(t\)</span>: first <span class="math inline">\(t\)</span>, then <span class="math inline">\(r\)</span> followed by <span class="math inline">\(p\)</span>, then <span class="math inline">\(w\)</span>.</p>
+<p><span class="proof-title"><em>Solution 1</em>. </span></p>
+<div class="columns">
+<div class="column" style="width:60%;">
+<p><span class="math inline">\(m, f, c, h, j, t, r, p, w\)</span>. The root <span class="math inline">\(m\)</span> comes first. Next comes the left subtree, rooted at <span class="math inline">\(f\)</span>: first <span class="math inline">\(f\)</span>, then its left subtree, <span class="math inline">\(c\)</span>, then its right subtree, <span class="math inline">\(h\)</span> followed by <span class="math inline">\(j\)</span>. Last comes the right subtree, rooted at <span class="math inline">\(t\)</span>: first <span class="math inline">\(t\)</span>, then <span class="math inline">\(r\)</span> followed by <span class="math inline">\(p\)</span>, then <span class="math inline">\(w\)</span>. <a href="#/fig-preorder" class="quarto-xref">Figure&nbsp;1</a> numbers each vertex by its place in this list.</p>
+</div><div class="column" style="width:40%;">
+<div id="fig-preorder" class="quarto-float quarto-figure quarto-figure-center" alt="The binary tree B, with a black numbered disc beside each vertex giving its place in preorder. m is 1, f is 2, c is 3, h is 4, j is 5, t is 6, r is 7, p is 8, and w is 9. The left subtree of m, holding f, c, h, and j, takes the numbers 2 to 5, all before the right subtree of m, holding t, r, p, and w, which takes 6 to 9.">
+<figure class="quarto-float quarto-float-fig"><figcaption class="quarto-float-caption-top quarto-float-caption quarto-float-fig" id="fig-preorder-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+Figure&nbsp;1: The <a href="../chapters/binary-trees.html#def-binary-tree">binary tree</a> <span class="math inline">\(B\)</span>, with each vertex numbered by its place in <a href="#/def-preorder">preorder</a>.
+</figcaption><div aria-describedby="fig-preorder-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+<a href="../images/trees-preorder.svg" class="lightbox" data-gallery="quarto-lightbox-gallery-1" title="Figure&nbsp;1: The binary tree B, with each vertex numbered by its place in preorder."><img data-src="../images/trees-preorder.svg" style="width:100.0%" alt="The binary tree B, with a black numbered disc beside each vertex giving its place in preorder. m is 1, f is 2, c is 3, h is 4, j is 5, t is 6, r is 7, p is 8, and w is 9. The left subtree of m, holding f, c, h, and j, takes the numbers 2 to 5, all before the right subtree of m, holding t, r, p, and w, which takes 6 to 9."></a>
+</div>
+</figure>
+</div>
+</div></div>
 </div>
 </section><section class="slide level2"><div id="def-preorder" class="theorem definition">
 <p><span class="theorem-title"><strong>Definition 1 (Preorder)</strong></span> The <strong><a href="https://en.wiktionary.org/wiki/preorder">preorder</a></strong> <span class="math inline">\(\operatorname{preorder}(T)\)</span> of a binary tree <span class="math inline">\(T\)</span> (<a href="../chapters/binary-trees.html#def-binary-tree">Definition: Binary tree</a>) <span class="citation" data-cites="wikipedia_tree_traversal">(<a href="#/references" role="doc-biblioref" onclick="">Wikipedia contributors 2026</a>)</span> is the list (<a href="https://morrison-lab.github.io/mcs/chapters/recursion.html#def-list" class="cross-site-xref">Definition&nbsp;6 in Recursion (Math for Computer Science)</a>) of the labels of its vertices defined recursively, following the recursive definition of binary trees:</p>
@@ -387,7 +403,7 @@ The paths are relative to chapters/, where knitr runs a chapter's chunks. --><di
 \\&amp;= \operatorname{cons}\mathopen{}\left(h, \operatorname{cons}(j, \mathtt{empty})\right)\mathclose{},
 \end{aligned}
 \]</span></p>
-<p>the list <span class="math inline">\(h, j\)</span>. In the same way, <span class="math inline">\(\operatorname{preorder}(B)\)</span> is the list <span class="math inline">\(m, f, c, h, j, t, r, p, w\)</span> of <a href="#/sol-root-first" class="quarto-xref">Solution&nbsp;1</a>.</p>
+<p>the list <span class="math inline">\(h, j\)</span>. In the same way, <span class="math inline">\(\operatorname{preorder}(B)\)</span> is the list of <a href="#/sol-root-first" class="quarto-xref">Solution&nbsp;1</a>, numbered in <a href="#/fig-preorder" class="quarto-xref">Figure&nbsp;1</a>.</p>
 </div>
 </section><section class="slide level2"><div id="def-inorder" class="theorem definition">
 <p><span class="theorem-title"><strong>Definition 2 (Inorder)</strong></span> The <strong><a href="https://en.wiktionary.org/wiki/inorder">inorder</a></strong> <span class="math inline">\(\operatorname{inorder}(T)\)</span> of a binary tree <span class="math inline">\(T\)</span> (<a href="../chapters/binary-trees.html#def-binary-tree">Definition: Binary tree</a>) <span class="citation" data-cites="wikipedia_tree_traversal">(<a href="#/references" role="doc-biblioref" onclick="">Wikipedia contributors 2026</a>)</span> is the list (<a href="https://morrison-lab.github.io/mcs/chapters/recursion.html#def-list" class="cross-site-xref">Definition&nbsp;6 in Recursion (Math for Computer Science)</a>) of the labels of its vertices defined recursively by</p>
@@ -401,12 +417,35 @@ The paths are relative to chapters/, where knitr runs a chapter's chunks. --><di
 </div>
 </section><section class="slide level2"><div id="exm-inorder" class="theorem example">
 <p><span class="theorem-title"><strong>Example 2 (Inorder of <span class="math inline">\(B\)</span>)</strong></span> The inorder (<a href="#/def-inorder" class="quarto-xref">Definition&nbsp;2</a>) of the binary tree <span class="math inline">\(B\)</span> of <a href="../chapters/binary-trees.html#exm-binary-tree">Example: A binary tree with nine vertices</a> is the list</p>
+<div class="columns">
+<div class="column" style="width:60%;">
 <p><span class="math display">\[
 c, f, h, j, m, p, r, t, w.
 \]</span></p>
-<p>It is the inorder of <span class="math inline">\(B_1\)</span>, which is <span class="math inline">\(c, f, h, j\)</span>, then the root <span class="math inline">\(m\)</span>, then the inorder of <span class="math inline">\(B_2\)</span>, which is <span class="math inline">\(p, r, t, w\)</span>. The labels come out in alphabetical order, because <span class="math inline">\(B\)</span> was built so that every label in a left subtree comes before the label of its root in the alphabet, and every label in a right subtree comes after it.</p>
+<p>It is the inorder of <span class="math inline">\(B_1\)</span>, which is <span class="math inline">\(c, f, h, j\)</span>, then the root <span class="math inline">\(m\)</span>, then the inorder of <span class="math inline">\(B_2\)</span>, which is <span class="math inline">\(p, r, t, w\)</span>. In <a href="#/fig-inorder" class="quarto-xref">Figure&nbsp;2</a>, the numbers grow from left to right across the drawing.</p>
+</div><div class="column" style="width:40%;">
+<div id="fig-inorder" class="quarto-float quarto-figure quarto-figure-center" alt="The binary tree B, with a black numbered disc beside each vertex giving its place in inorder. c is 1, f is 2, h is 3, j is 4, m is 5, p is 6, r is 7, t is 8, and w is 9. Read from left to right across the drawing, the numbers go 1 to 9 in order.">
+<figure class="quarto-float quarto-float-fig"><figcaption class="quarto-float-caption-top quarto-float-caption quarto-float-fig" id="fig-inorder-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+Figure&nbsp;2: The <a href="../chapters/binary-trees.html#def-binary-tree">binary tree</a> <span class="math inline">\(B\)</span>, with each vertex numbered by its place in <a href="#/def-inorder">inorder</a>.
+</figcaption><div aria-describedby="fig-inorder-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+<a href="../images/trees-inorder.svg" class="lightbox" data-gallery="quarto-lightbox-gallery-2" title="Figure&nbsp;2: The binary tree B, with each vertex numbered by its place in inorder."><img data-src="../images/trees-inorder.svg" style="width:100.0%" alt="The binary tree B, with a black numbered disc beside each vertex giving its place in inorder. c is 1, f is 2, h is 3, j is 4, m is 5, p is 6, r is 7, t is 8, and w is 9. Read from left to right across the drawing, the numbers go 1 to 9 in order."></a>
 </div>
-</section><section class="slide level2"><div id="def-postorder" class="theorem definition">
+</figure>
+</div>
+</div></div>
+</div>
+<aside id="rem-inorder-alphabetical" class="notes proof remark"><p><span class="proof-title"><em>Remark 1</em> (The inorder of <span class="math inline">\(B\)</span> is alphabetical). </span>The labels of <span class="math inline">\(B\)</span> come out in alphabetical order in its <a href="#/def-inorder">inorder</a> (<a href="#/exm-inorder" class="quarto-xref">Example&nbsp;2</a>), because <span class="math inline">\(B\)</span> was built so that every label in a left <a href="../chapters/rooted-trees.html#def-subtree">subtree</a> comes before the label of its root in the alphabet, and every label in a right subtree comes after it.</p>
+<style type="text/css">
+        span.MJX_Assistive_MathML {
+          position:absolute!important;
+          clip: rect(1px, 1px, 1px, 1px);
+          padding: 1px 0 0 0!important;
+          border: 0!important;
+          height: 1px!important;
+          width: 1px!important;
+          overflow: hidden!important;
+          display:block!important;
+      }</style></aside></section><section class="slide level2"><div id="def-postorder" class="theorem definition">
 <p><span class="theorem-title"><strong>Definition 3 (Postorder)</strong></span> The <strong><a href="https://en.wiktionary.org/wiki/postorder">postorder</a></strong> <span class="math inline">\(\operatorname{postorder}(T)\)</span> of a binary tree <span class="math inline">\(T\)</span> (<a href="../chapters/binary-trees.html#def-binary-tree">Definition: Binary tree</a>) <span class="citation" data-cites="wikipedia_tree_traversal">(<a href="#/references" role="doc-biblioref" onclick="">Wikipedia contributors 2026</a>)</span> is the list (<a href="https://morrison-lab.github.io/mcs/chapters/recursion.html#def-list" class="cross-site-xref">Definition&nbsp;6 in Recursion (Math for Computer Science)</a>) of the labels of its vertices defined recursively by</p>
 <p><span class="math display">\[
 \begin{aligned}
@@ -418,12 +457,35 @@ c, f, h, j, m, p, r, t, w.
 </div>
 </section><section class="slide level2"><div id="exm-postorder" class="theorem example">
 <p><span class="theorem-title"><strong>Example 3 (Postorder of <span class="math inline">\(B\)</span>)</strong></span> The postorder (<a href="#/def-postorder" class="quarto-xref">Definition&nbsp;3</a>) of the binary tree <span class="math inline">\(B\)</span> of <a href="../chapters/binary-trees.html#exm-binary-tree">Example: A binary tree with nine vertices</a> is the list</p>
+<div class="columns">
+<div class="column" style="width:60%;">
 <p><span class="math display">\[
 c, j, h, f, p, r, w, t, m.
 \]</span></p>
-<p>Each vertex comes after all of its descendants (<a href="../chapters/rooted-trees.html#def-descendant">Definition: Descendant</a>). So postorder is the order to use when the work at a vertex needs the results from its subtrees, such as finding the size of each subtree, or deleting the files in a folder before the folder.</p>
+<p>Each vertex comes after all of its descendants (<a href="../chapters/rooted-trees.html#def-descendant">Definition: Descendant</a>). In <a href="#/fig-postorder" class="quarto-xref">Figure&nbsp;3</a>, each number is larger than every number below it.</p>
+</div><div class="column" style="width:40%;">
+<div id="fig-postorder" class="quarto-float quarto-figure quarto-figure-center" alt="The binary tree B, with a black numbered disc beside each vertex giving its place in postorder. c is 1, j is 2, h is 3, f is 4, p is 5, r is 6, w is 7, t is 8, and m is 9. Each vertex has a larger number than every vertex below it, and the root m has the largest, 9.">
+<figure class="quarto-float quarto-float-fig"><figcaption class="quarto-float-caption-top quarto-float-caption quarto-float-fig" id="fig-postorder-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+Figure&nbsp;3: The <a href="../chapters/binary-trees.html#def-binary-tree">binary tree</a> <span class="math inline">\(B\)</span>, with each vertex numbered by its place in <a href="#/def-postorder">postorder</a>.
+</figcaption><div aria-describedby="fig-postorder-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+<a href="../images/trees-postorder.svg" class="lightbox" data-gallery="quarto-lightbox-gallery-3" title="Figure&nbsp;3: The binary tree B, with each vertex numbered by its place in postorder."><img data-src="../images/trees-postorder.svg" style="width:100.0%" alt="The binary tree B, with a black numbered disc beside each vertex giving its place in postorder. c is 1, j is 2, h is 3, f is 4, p is 5, r is 6, w is 7, t is 8, and m is 9. Each vertex has a larger number than every vertex below it, and the root m has the largest, 9."></a>
 </div>
-</section><section class="slide level2"><div id="thm-traversal-length" class="theorem">
+</figure>
+</div>
+</div></div>
+</div>
+<aside id="rem-postorder-use" class="notes proof remark"><p><span class="proof-title"><em>Remark 2</em> (Postorder visits each subtree before its root). </span>In <a href="#/def-postorder">postorder</a>, each vertex comes after all of its <a href="../chapters/rooted-trees.html#def-descendant">descendants</a> (<a href="#/exm-postorder" class="quarto-xref">Example&nbsp;3</a>). So postorder is the order to use when the work at a vertex needs the results from its <a href="../chapters/rooted-trees.html#def-subtree">subtrees</a>, such as finding the size of each subtree, or deleting the files in a folder before the folder.</p>
+<style type="text/css">
+        span.MJX_Assistive_MathML {
+          position:absolute!important;
+          clip: rect(1px, 1px, 1px, 1px);
+          padding: 1px 0 0 0!important;
+          border: 0!important;
+          height: 1px!important;
+          width: 1px!important;
+          overflow: hidden!important;
+          display:block!important;
+      }</style></aside></section><section class="slide level2"><div id="thm-traversal-length" class="theorem">
 <p><span class="theorem-title"><strong>Theorem 1 (A traversal has one entry for each vertex)</strong></span> For every binary tree <span class="math inline">\(T\)</span> (<a href="../chapters/binary-trees.html#def-binary-tree">Definition: Binary tree</a>),</p>
 <p><span class="math display">\[
 \operatorname{len}\mathopen{}\left(\operatorname{preorder}(T)\right)\mathclose{} = \operatorname{len}\mathopen{}\left(\operatorname{inorder}(T)\right)\mathclose{} = \operatorname{len}\mathopen{}\left(\operatorname{postorder}(T)\right)\mathclose{} = \operatorname{size}(T),
@@ -431,7 +493,7 @@ c, j, h, f, p, r, w, t, m.
 <p>where <span class="math inline">\(\operatorname{len}\)</span> is the length of a list (<a href="https://morrison-lab.github.io/mcs/chapters/recursion.html#def-list-length" class="cross-site-xref">Definition&nbsp;7 in Recursion (Math for Computer Science)</a>) and <span class="math inline">\(\operatorname{size}(T)\)</span> is the number of vertices (<a href="../chapters/binary-trees.html#rem-size-height">Remark: Size and height, recursively</a>).</p>
 </div>
 </section><section class="slide level2"><div id="rem-ordered-traversals" class="proof remark">
-<p><span class="proof-title"><em>Remark 1</em> (Preorder and postorder of ordered rooted trees). </span>Preorder (<a href="#/def-preorder" class="quarto-xref">Definition&nbsp;1</a>) and postorder (<a href="#/def-postorder" class="quarto-xref">Definition&nbsp;3</a>) make sense for any ordered rooted tree (<a href="../chapters/binary-trees.html#def-ordered-rooted-tree">Definition: Ordered rooted tree</a>). If the root <span class="math inline">\(x\)</span> has the children <span class="math inline">\(c_1, \ldots, c_k\)</span>, in order, the preorder is <span class="math inline">\(x\)</span> followed by the preorders of the subtrees (<a href="../chapters/rooted-trees.html#def-subtree">Definition: Subtree</a>) rooted at <span class="math inline">\(c_1, \ldots, c_k\)</span>, in turn, and the postorder is the postorders of those subtrees, in turn, followed by <span class="math inline">\(x\)</span>. For the ordered phone tree of <a href="../chapters/binary-trees.html#exm-ordered-phone">Example: The order of the calls</a>,</p>
+<p><span class="proof-title"><em>Remark 3</em> (Preorder and postorder of ordered rooted trees). </span>Preorder (<a href="#/def-preorder" class="quarto-xref">Definition&nbsp;1</a>) and postorder (<a href="#/def-postorder" class="quarto-xref">Definition&nbsp;3</a>) make sense for any ordered rooted tree (<a href="../chapters/binary-trees.html#def-ordered-rooted-tree">Definition: Ordered rooted tree</a>). If the root <span class="math inline">\(x\)</span> has the children <span class="math inline">\(c_1, \ldots, c_k\)</span>, in order, the preorder is <span class="math inline">\(x\)</span> followed by the preorders of the subtrees (<a href="../chapters/rooted-trees.html#def-subtree">Definition: Subtree</a>) rooted at <span class="math inline">\(c_1, \ldots, c_k\)</span>, in turn, and the postorder is the postorders of those subtrees, in turn, followed by <span class="math inline">\(x\)</span>. For the ordered phone tree of <a href="../chapters/binary-trees.html#exm-ordered-phone">Example: The order of the calls</a>,</p>
 <ul>
 <li>the preorder is <span class="math inline">\(a, b, e, f, c, d, g, h\)</span>;</li>
 <li>the postorder is <span class="math inline">\(e, f, b, c, h, g, d, a\)</span>.</li>
@@ -445,7 +507,21 @@ c, j, h, f, p, r, w, t, m.
 <p><span class="theorem-title"><strong>Exercise 2 (Level by level)</strong></span> List the labels of the binary tree <span class="math inline">\(B\)</span> of <a href="../chapters/binary-trees.html#fig-binary">Figure</a> level by level (<a href="../chapters/rooted-trees.html#def-tree-level">Definition: Level</a>): first the vertices at level 0, then those at level 1, and so on, each level from left to right as drawn. What list do you get?</p>
 </div>
 </section><section class="slide level2"><div id="sol-level-by-level" class="proof solution">
-<p><span class="proof-title"><em>Solution 2</em>. </span><span class="math inline">\(m, f, t, c, h, r, w, j, p\)</span>. Level 0 holds <span class="math inline">\(m\)</span>; level 1 holds <span class="math inline">\(f\)</span> and <span class="math inline">\(t\)</span>; level 2 holds <span class="math inline">\(c\)</span>, <span class="math inline">\(h\)</span>, <span class="math inline">\(r\)</span> and <span class="math inline">\(w\)</span>; and level 3 holds <span class="math inline">\(j\)</span> and <span class="math inline">\(p\)</span>.</p>
+<p><span class="proof-title"><em>Solution 2</em>. </span></p>
+<div class="columns">
+<div class="column" style="width:60%;">
+<p><span class="math inline">\(m, f, t, c, h, r, w, j, p\)</span>. Level 0 holds <span class="math inline">\(m\)</span>; level 1 holds <span class="math inline">\(f\)</span> and <span class="math inline">\(t\)</span>; level 2 holds <span class="math inline">\(c\)</span>, <span class="math inline">\(h\)</span>, <span class="math inline">\(r\)</span> and <span class="math inline">\(w\)</span>; and level 3 holds <span class="math inline">\(j\)</span> and <span class="math inline">\(p\)</span>.</p>
+<p><a href="#/fig-level-order" class="quarto-xref">Figure&nbsp;4</a> shades the levels and numbers each vertex by its place in this list.</p>
+</div><div class="column" style="width:40%;">
+<div id="fig-level-order" class="quarto-float quarto-figure quarto-figure-center" alt="The binary tree B drawn on four shaded horizontal bands, labeled level 0 to level 3, with a black numbered disc beside each vertex giving its place in level order. Level 0 holds m, numbered 1. Level 1 holds f, numbered 2, and t, numbered 3. Level 2 holds c, h, r, and w, numbered 4 to 7. Level 3 holds j, numbered 8, and p, numbered 9. Every number in a band is smaller than every number in the band below it.">
+<figure class="quarto-float quarto-float-fig"><figcaption class="quarto-float-caption-top quarto-float-caption quarto-float-fig" id="fig-level-order-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+Figure&nbsp;4: The <a href="../chapters/binary-trees.html#def-binary-tree">binary tree</a> <span class="math inline">\(B\)</span> with its <a href="../chapters/rooted-trees.html#def-tree-level">levels</a> shaded, and each vertex numbered by its place in <a href="#/def-level-order">level order</a>.
+</figcaption><div aria-describedby="fig-level-order-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+<a href="../images/trees-level-bands.svg" class="lightbox" data-gallery="quarto-lightbox-gallery-4" title="Figure&nbsp;4: The binary tree B with its levels shaded, and each vertex numbered by its place in level order."><img data-src="../images/trees-level-bands.svg" style="width:100.0%" alt="The binary tree B drawn on four shaded horizontal bands, labeled level 0 to level 3, with a black numbered disc beside each vertex giving its place in level order. Level 0 holds m, numbered 1. Level 1 holds f, numbered 2, and t, numbered 3. Level 2 holds c, h, r, and w, numbered 4 to 7. Level 3 holds j, numbered 8, and p, numbered 9. Every number in a band is smaller than every number in the band below it."></a>
+</div>
+</figure>
+</div>
+</div></div>
 </div>
 </section><section class="slide level2"><div id="def-level-order" class="theorem definition">
 <p><span class="theorem-title"><strong>Definition 4 (Level order)</strong></span> Let <span class="math inline">\(B\)</span> be a binary tree (<a href="../chapters/binary-trees.html#def-binary-tree">Definition: Binary tree</a>) that is not empty, and let <span class="math inline">\(T\)</span> be its drawing (<a href="../chapters/binary-trees.html#rem-binary-drawing">Remark: A binary tree as a rooted tree</a>), with root <span class="math inline">\(r\)</span>. Give <span class="math inline">\(T\)</span> the adjacency list (<a href="../chapters/special-graphs.html#def-adjacency-list">Definition: Adjacency list</a>) in which the list of each vertex <span class="math inline">\(v\)</span> is its parent (<a href="../chapters/rooted-trees.html#def-tree-parent">Definition: Parent</a>), if <span class="math inline">\(v\)</span> has one, then the root of its left subtree and the root of its right subtree, if these subtrees are not empty. The <strong><a href="https://en.wikipedia.org/wiki/Level_order">level order</a></strong> of <span class="math inline">\(B\)</span> <span class="citation" data-cites="wikipedia_tree_traversal">(<a href="#/references" role="doc-biblioref" onclick="">Wikipedia contributors 2026</a>)</span> is the order in which <code>bfs(T, r)</code> (<a href="../chapters/graph-search.html#def-bfs">Definition: Breadth-first search</a>) removes the vertices of <span class="math inline">\(T\)</span> from its queue (<a href="../chapters/graph-search.html#def-queue">Definition: Queue</a>).</p>
@@ -514,9 +590,20 @@ c, j, h, f, p, r, w, t, m.
 </tr>
 </tbody>
 </table>
-<p>When <span class="math inline">\(f\)</span> is removed, its list is <span class="math inline">\(m, c, h\)</span>, and <span class="math inline">\(m\)</span> is already marked. The level order (<a href="#/def-level-order" class="quarto-xref">Definition&nbsp;4</a>) of <span class="math inline">\(B\)</span> is the order of the first column, <span class="math inline">\(m, f, t, c, h, r, w, j, p\)</span>, the list of <a href="#/sol-level-by-level" class="quarto-xref">Solution&nbsp;2</a>, and each label <code>dist[u]</code> is the level of <span class="math inline">\(u\)</span>.</p>
+<p>The level order (<a href="#/def-level-order" class="quarto-xref">Definition&nbsp;4</a>) of <span class="math inline">\(B\)</span> is the order of the first column, <span class="math inline">\(m, f, t, c, h, r, w, j, p\)</span>, the list of <a href="#/sol-level-by-level" class="quarto-xref">Solution&nbsp;2</a>, and each label <code>dist[u]</code> is the level of <span class="math inline">\(u\)</span>. <a href="#/fig-level-order" class="quarto-xref">Figure&nbsp;4</a> numbers this list on the drawing of <span class="math inline">\(B\)</span>.</p>
 </div>
-</section><section class="slide level2"><div id="lem-bfs-order" class="theorem lemma">
+<aside id="rem-level-order-dist" class="notes proof remark"><p><span class="proof-title"><em>Remark 4</em> (A marked vertex is not added again). </span>In the table of <a href="#/exm-level-order" class="quarto-xref">Example&nbsp;4</a>, the row that removes <span class="math inline">\(f\)</span> reads the list of <span class="math inline">\(f\)</span> in the <a href="../chapters/special-graphs.html#def-adjacency-list">adjacency list</a> of <a href="#/def-level-order" class="quarto-xref">Definition&nbsp;4</a>: its <a href="../chapters/rooted-trees.html#def-tree-parent">parent</a> <span class="math inline">\(m\)</span>, then <span class="math inline">\(c\)</span> and <span class="math inline">\(h\)</span>, the roots of its <a href="../chapters/rooted-trees.html#def-subtree">subtrees</a>. <a href="../chapters/graph-search.html#def-bfs"><code>bfs</code></a> has already marked <span class="math inline">\(m\)</span>, so only <span class="math inline">\(c\)</span> and <span class="math inline">\(h\)</span> join <span class="math inline">\(Q\)</span>.</p>
+<style type="text/css">
+        span.MJX_Assistive_MathML {
+          position:absolute!important;
+          clip: rect(1px, 1px, 1px, 1px);
+          padding: 1px 0 0 0!important;
+          border: 0!important;
+          height: 1px!important;
+          width: 1px!important;
+          overflow: hidden!important;
+          display:block!important;
+      }</style></aside></section><section class="slide level2"><div id="lem-bfs-order" class="theorem lemma">
 <p><span class="theorem-title"><strong>Lemma 1 (Breadth-first search removes vertices in order of their labels)</strong></span> Let <span class="math inline">\(G\)</span> and <span class="math inline">\(s\)</span> be as in <a href="../chapters/graph-search.html#def-bfs">Definition: Breadth-first search</a>. Then <code>bfs(G, s)</code> removes the vertices from its queue (<a href="../chapters/graph-search.html#def-queue">Definition: Queue</a>) with their labels <span class="math inline">\(\texttt{dist}\)</span> in nondecreasing order.</p>
 </div>
 </section><section class="slide level2"><div id="thm-level-order" class="theorem">
@@ -1301,7 +1388,38 @@ window.addEventListener("load", alignEquationAnchorsWithDefault);
           }
         }
       });
-      </script>
+      </script><script>var lightboxQuarto = GLightbox({"closeEffect":"zoom","descPosition":"bottom","loop":false,"openEffect":"zoom","selector":".lightbox"});
+    (function() {
+      let previousOnload = window.onload;
+      window.onload = () => {
+        if (previousOnload) {
+          previousOnload();
+        }
+        lightboxQuarto.on('slide_before_load', (data) => {
+          const { slideIndex, slideNode, slideConfig, player, trigger } = data;
+          const href = trigger.getAttribute('href');
+          if (href !== null) {
+            const imgEl = window.document.querySelector(`a[href="${href}"] img`);
+            if (imgEl !== null) {
+              const srcAttr = imgEl.getAttribute("src");
+              if (srcAttr && srcAttr.startsWith("data:")) {
+                slideConfig.href = srcAttr;
+              }
+            }
+          } 
+        });
+      
+        lightboxQuarto.on('slide_after_load', (data) => {
+          const { slideIndex, slideNode, slideConfig, player, trigger } = data;
+          if (window.Quarto?.typesetMath) {
+            window.Quarto.typesetMath(slideNode);
+          }
+        });
+      
+      };
+      
+    })();
+              </script>
 
 
 </body></html>
