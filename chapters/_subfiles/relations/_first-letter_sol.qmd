@@ -6,6 +6,17 @@ $$
 \set{\text{if}}, \quad \set{\text{let}, \text{list}}, \quad \set{\text{cond}, \text{cons}}, \quad \set{\text{define}}.
 $$
 
-Every word of $K$ is in one of them, and no word is in two.
+Every word of $K$ is in one of them, and no word is in two,
+as the boxes of @fig-first-letter-groups show.
+
+::: {#fig-first-letter-groups}
+
+![](../images/relations-partition-first-letter.svg){fig-alt="The six words if, let, list, cond, cons, and define in a row.
+Four outlined boxes hold them: if alone, let with list, cond with cons, and define alone.
+No two boxes overlap, and every word is in a box." width="70%"}
+
+The words of $K$ in four groups, one for each first letter.
+
+:::
 
 :::

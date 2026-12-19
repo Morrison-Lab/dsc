@@ -1,0 +1,22 @@
+::: {#exm-set-partition-figure}
+#### Drawing two collections that are not partitions
+
+@fig-set-partition draws the two collections of @exm-set-partition that are not [partitions](#def-set-partition) of $K$.
+In @fig-set-partition-overlap, let is in two boxes.
+In @fig-set-partition-gap, define is in no box.
+
+::: {#fig-set-partition layout-ncol=2}
+
+![The sets overlap: let is in both boxes.](../images/relations-partition-overlap.svg){#fig-set-partition-overlap fig-alt="The six words if, let, list, cond, cons, and define in a row.
+A solid box holds if and let.
+A dashed box holds let, list, cond, cons, and define, so the two boxes overlap at let." width="100%"}
+
+![The sets leave a gap: define is in no box.](../images/relations-partition-gap.svg){#fig-set-partition-gap fig-alt="The same six words.
+Three boxes hold if alone, let with list, and cond with cons.
+The word define stands outside every box, labeled in no set." width="100%"}
+
+Two collections of subsets of the set $K$ of words that are not [partitions](#def-set-partition) of $K$.
+
+:::
+
+:::

@@ -1,0 +1,19 @@
+:::{#exm-mod-three-classes-figure}
+#### Drawing the three classes of congruence modulo 3
+
+@fig-mod-three-classes puts each integer from $-6$ to $8$ in the row of its set from @exm-congruence-mod-three-classes.
+
+::: {#fig-mod-three-classes}
+
+![](../images/relations-mod-three.svg){fig-alt="Three rows of integers, labeled R0, R1, and R2, each in its own outlined box.
+Each integer from -6 to 8 sits in exactly one row, lined up with its place on the number line.
+R0 holds -6, -3, 0, 3, and 6.
+R1 holds -5, -2, 1, 4, and 7.
+R2 holds -4, -1, 2, 5, and 8.
+Each row ends with an ellipsis on both sides, since it goes on forever." width="100%"}
+
+The integers from $-6$ to $8$, each in the one set $R_0$, $R_1$, or $R_2$ that holds it.
+
+:::
+
+:::

@@ -1,6 +1,6 @@
 :::{#exm-congruence-mod-three-classes}
 #### The three classes of congruence modulo 3
-<!-- no-figure: three infinite sets listed in roster notation; nothing to plot -->
+<!-- no-figure: the next example draws these sets, on a slide of its own so each slide fits the screen -->
 
 By @mcs:thm-quotient-remainder,
 every [integer](@mcs:def-integers) has exactly one [remainder](@mcs:def-remainder) modulo $3$,
