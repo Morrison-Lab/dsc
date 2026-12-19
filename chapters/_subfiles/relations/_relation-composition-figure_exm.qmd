@@ -1,0 +1,33 @@
+::: {#exm-relation-composition-figure}
+#### Following two arrows
+
+:::: {.columns}
+
+::: {.column width="55%"}
+
+@fig-relation-composition-chain draws $P$ twice in a row.
+Its two thick orange routes cross both steps:
+Ada to Ben to Dev, and Ada to Cora to Eva.
+@fig-relation-composition-result draws the pairs they give,
+so @fig-relation-composition shows both steps of $P \circ P$ (@exm-relation-composition).
+
+:::
+
+::: {.column width="45%"}
+
+::: {#fig-relation-composition layout-ncol=2}
+
+![$P$ followed by $P$.](../images/relations-parent-chain.svg){#fig-relation-composition-chain fig-alt="Three columns, each listing Ada, Ben, Cora, Dev, and Eva, with the arrows of P from the first column to the second and from the second to the third.
+The arrows from Ada to Ben and Cora, and then from Ben to Dev and Cora to Eva, are thick and orange." width="100%"}
+
+![The composition $P \circ P$.](../images/relations-grandparent.svg){#fig-relation-composition-result fig-alt="Arrow diagram from F to F, both columns listing Ada, Ben, Cora, Dev, and Eva, with arrows from Ada to Dev and from Ada to Eva." width="100%"}
+
+The grandparent [relation](@mcs:def-relation) as two steps of $P$.
+
+:::
+
+:::
+
+::::
+
+:::

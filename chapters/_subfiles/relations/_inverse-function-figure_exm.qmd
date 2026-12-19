@@ -1,0 +1,21 @@
+::: {#exm-inverse-function-figure}
+#### Drawing a function and its inverse
+
+@fig-inverse-b draws the function $b$ and its [inverse function](@mcs:def-inverse-function) $\invn{b}$ of @exm-inverse-strings.
+Each arrow of @fig-inverse-b-b is reversed in @fig-inverse-b-inv.
+Each element of $G$ still has exactly one arrow leaving it.
+So $\invn{b}$ is a function.
+
+::: {#fig-inverse-b layout-ncol=2}
+
+![The function $b$.](../images/functions-b.svg){#fig-inverse-b-b fig-alt="Arrow diagram from G to G, both columns listing rock, paper, and scissors.
+rock goes to scissors, paper to rock, and scissors to paper." width="100%"}
+
+![Its inverse function $\invn{b}$.](../images/functions-b-inverse.svg){#fig-inverse-b-inv fig-alt="Arrow diagram from G to G, both columns listing rock, paper, and scissors.
+scissors goes to rock, rock to paper, and paper to scissors." width="100%"}
+
+A function and its [inverse function](@mcs:def-inverse-function).
+
+:::
+
+:::
