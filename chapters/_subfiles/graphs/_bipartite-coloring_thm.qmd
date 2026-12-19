@@ -1,6 +1,10 @@
 ::: {#thm-bipartite-coloring}
 #### A graph is bipartite exactly when it is 2-colorable
 
+:::: {.columns}
+
+::: {.column width="58%"}
+
 A [graph](#def-graph-vertices-edges) $G$ is [bipartite](#def-bipartite)
 exactly when it is [2-colorable](#def-coloring) [@koltun2008cs103x, Section 15.3]:
 
@@ -8,8 +12,11 @@ $$
 \paren{G \text{ is bipartite}} \iff \paren{G \text{ is 2-colorable}}.
 $$ {#eq-bipartite-coloring}
 
-@fig-bipartite-columns draws a [bipartite graph](#def-bipartite) with $V_1$ in one column and $V_2$ in the other:
-giving each column its own color gives a [2-coloring](#def-coloring).
+@fig-bipartite-columns gives each column of a [bipartite graph](#def-bipartite) its own color.
+
+:::
+
+::: {.column width="42%"}
 
 ::: {#fig-bipartite-columns}
 
@@ -19,11 +26,15 @@ Each of them is colored 1, in white.
 The right column, labeled V2, holds w, x, and y.
 Each of them is colored 2, in light yellow.
 Lines join a to w, a to x, b to w, b to y, c to x, and c to y.
-Every line crosses from one column to the other." width="35%"}
+Every line crosses from one column to the other." width="85%"}
 
 A [bipartite graph](#def-bipartite), with each part given its own color.
 
 :::
+
+:::
+
+::::
 
 :::
 
