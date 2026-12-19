@@ -13,8 +13,7 @@ Adding Cal to $S$ gives $N(S) = \set{1, 2, 3}$,
 so $\card{N(S)} = 3 = \card{S}$.
 Checking the other subsets of $X$ the same way gives no set $S$ with $\card{N(S)} < \card{S}$,
 so the [graph](#def-graph-vertices-edges) meets [Hall's condition](#def-hall-condition).
-@fig-project-hall shades the set $S$ of Ana, Ben, and Cal, and its neighbors $N(S)$:
-three students, and three projects.
+@fig-project-hall shades the set $S$ of Ana, Ben, and Cal, and its neighbors $N(S)$, the projects 1, 2, and 3.
 
 ::: {#fig-project-hall}
 
