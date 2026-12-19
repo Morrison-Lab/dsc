@@ -6,7 +6,7 @@ Graph coloring, the chromatic number, and Hall’s theorem
 
 Published
 
-Last modified: 2026-12-17 17:33:31 (PST)
+Last modified: 2026-12-18 22:34:33 (PST)
 
 > **NOTE:**
 >
@@ -28,11 +28,11 @@ Last modified: 2026-12-17 17:33:31 (PST)
 
 > **NOTE:**
 >
-> **Definition 1 (Coloring)** Let $G = (V, E)$ be a [graph](../chapters/graphs.llms.md#def-graph-vertices-edges), and let $k$ be a [positive integer](https://morrison-lab.github.io/mcs/chapters/direct-proof.html#def-positive-integer). A $k$-coloring of $G$ ([Koltun 2008, sec. 15.2](#ref-koltun2008cs103x)) is a [function](https://morrison-lab.github.io/mcs/chapters/functions.html#def-function) $c$ from $V$ to ${\mathopen{}\left\{1, 2, \ldots, k\right\}\mathclose{}}$ that gives the two endpoints of every [edge](../chapters/graphs.llms.md#def-graph-vertices-edges) different values, called *colors*. $G$ is $k$-colorable if it has a $k$-coloring.
+> **Definition 1 (Coloring)** Let $G = (V, E)$ be a [graph](../chapters/graphs.llms.md#def-graph-vertices-edges), and let $k$ be a [positive integer](https://morrison-lab.github.io/mcs/chapters/divisibility.html#def-positive-integer). A $k$-coloring of $G$ ([Koltun 2008, sec. 15.2](#ref-koltun2008cs103x)) is a [function](https://morrison-lab.github.io/mcs/chapters/functions.html#def-function) $c$ from $V$ to ${\mathopen{}\left\{1, 2, \ldots, k\right\}\mathclose{}}$ that gives the two endpoints of every [edge](../chapters/graphs.llms.md#def-graph-vertices-edges) different values, called *colors*. $G$ is $k$-colorable if it has a $k$-coloring.
 
 > **NOTE:**
 >
-> **Definition 2 (Chromatic number)** The **[chromatic number](https://en.wiktionary.org/wiki/chromatic_number)** $\chi(G)$ of a [graph](../chapters/graphs.llms.md#def-graph-vertices-edges) $G$ with no [loops](../chapters/graphs.llms.md#def-graph-loop) ([Koltun 2008, sec. 15.2](#ref-koltun2008cs103x)) is the smallest [positive integer](https://morrison-lab.github.io/mcs/chapters/direct-proof.html#def-positive-integer) $k$ such that $G$ is $k$-colorable.
+> **Definition 2 (Chromatic number)** The **[chromatic number](https://en.wiktionary.org/wiki/chromatic_number)** $\chi(G)$ of a [graph](../chapters/graphs.llms.md#def-graph-vertices-edges) $G$ with no [loops](../chapters/graphs.llms.md#def-graph-loop) ([Koltun 2008, sec. 15.2](#ref-koltun2008cs103x)) is the smallest [positive integer](https://morrison-lab.github.io/mcs/chapters/divisibility.html#def-positive-integer) $k$ such that $G$ is $k$-colorable.
 
 > **NOTE:**
 >

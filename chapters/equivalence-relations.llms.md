@@ -6,7 +6,7 @@ Equivalence relations, equivalence classes, and the partitions they make
 
 Published
 
-Last modified: 2026-12-17 17:33:31 (PST)
+Last modified: 2026-12-18 22:34:33 (PST)
 
 > **NOTE:**
 >
@@ -58,7 +58,7 @@ Last modified: 2026-12-17 17:33:31 (PST)
 
 > **NOTE:**
 >
-> **Example 2 (Real numbers that differ by an integer)** On the real numbers $\mathbb{R}$, let $x \sim y$ when $x - y$ is an integer ([Definition 6 in Inference and Direct Proof (Math for Computer Science)](https://morrison-lab.github.io/mcs/chapters/direct-proof.html#def-integers)). For example, $3.25 \sim 0.25$, since $3.25 - 0.25 = 3$, but $0.75 \not\sim 0.25$, since $0.75 - 0.25 = 0.5$. The relation $\sim$ is an equivalence relation ([Definition 1](#def-equivalence-relation)).
+> **Example 2 (Real numbers that differ by an integer)** On the real numbers $\mathbb{R}$, let $x \sim y$ when $x - y$ is an integer ([Definition 1 in Divisibility (Math for Computer Science)](https://morrison-lab.github.io/mcs/chapters/divisibility.html#def-integers)). For example, $3.25 \sim 0.25$, since $3.25 - 0.25 = 3$, but $0.75 \not\sim 0.25$, since $0.75 - 0.25 = 0.5$. The relation $\sim$ is an equivalence relation ([Definition 1](#def-equivalence-relation)).
 >
 > **Reflexive.** For every real number $x$, $x - x = 0$, which is an integer, so $x \sim x$.
 >
@@ -79,9 +79,9 @@ Last modified: 2026-12-17 17:33:31 (PST)
 
 > **NOTE:**
 >
-> **Example 3 (Integers with an even difference)** On the [integers](https://morrison-lab.github.io/mcs/chapters/direct-proof.html#def-integers), define the [relation](https://morrison-lab.github.io/mcs/chapters/functions.html#def-relation) $\sim$ by $a \sim b$ when $a - b$ is [even](https://morrison-lab.github.io/mcs/chapters/direct-proof.html#def-even-odd). For example, $7 \sim 3$, since $7 - 3 = 4 = 2 \cdot 2$, but $7 \not\sim 4$, since $7 - 4 = 3$ is [odd](https://morrison-lab.github.io/mcs/chapters/direct-proof.html#def-odd). The relation $\sim$ is an [equivalence relation](#def-equivalence-relation).
+> **Example 3 (Integers with an even difference)** On the [integers](https://morrison-lab.github.io/mcs/chapters/divisibility.html#def-integers), define the [relation](https://morrison-lab.github.io/mcs/chapters/functions.html#def-relation) $\sim$ by $a \sim b$ when $a - b$ is [even](https://morrison-lab.github.io/mcs/chapters/divisibility.html#def-even-odd). For example, $7 \sim 3$, since $7 - 3 = 4 = 2 \cdot 2$, but $7 \not\sim 4$, since $7 - 4 = 3$ is [odd](https://morrison-lab.github.io/mcs/chapters/divisibility.html#def-odd). The relation $\sim$ is an [equivalence relation](#def-equivalence-relation).
 >
-> **[Reflexive](../chapters/relation-properties.llms.md#def-reflexive).** For every [integer](https://morrison-lab.github.io/mcs/chapters/direct-proof.html#def-integers) $a$, $a - a = 0 = 2 \cdot 0$, so $a \sim a$.
+> **[Reflexive](../chapters/relation-properties.llms.md#def-reflexive).** For every [integer](https://morrison-lab.github.io/mcs/chapters/divisibility.html#def-integers) $a$, $a - a = 0 = 2 \cdot 0$, so $a \sim a$.
 >
 > **[Symmetric](../chapters/relation-properties.llms.md#def-symmetric-relation).** Suppose $a \sim b$, so $a - b = 2k$ for some integer $k$. Then
 >
@@ -139,7 +139,7 @@ Last modified: 2026-12-17 17:33:31 (PST)
 
 > **NOTE:**
 >
-> **Example 5 (Equivalence classes of integers with an even difference)** Let $\sim$ be the [equivalence relation](#def-equivalence-relation) of [Example 3](#exm-equivalence-relation) on the [integers](https://morrison-lab.github.io/mcs/chapters/direct-proof.html#def-integers). The [equivalence class](#def-equivalence-class) $[0]$ holds the integers $b$ with $b - 0$ even, which are the [even integers](https://morrison-lab.github.io/mcs/chapters/direct-proof.html#def-even-odd): $[0] = \mathopen{}\left\{\ldots, -4, -2, 0, 2, 4, \ldots\right\}\mathclose{}$. The class $[1]$ holds the integers $b$ with $b - 1$ even, which are the [odd integers](https://morrison-lab.github.io/mcs/chapters/direct-proof.html#def-odd): $[1] = \mathopen{}\left\{\ldots, -3, -1, 1, 3, 5, \ldots\right\}\mathclose{}$. The class $[2]$ is the same [set](https://morrison-lab.github.io/mcs/chapters/sets.html#def-set) as $[0]$, since $2 \sim 0$.
+> **Example 5 (Equivalence classes of integers with an even difference)** Let $\sim$ be the [equivalence relation](#def-equivalence-relation) of [Example 3](#exm-equivalence-relation) on the [integers](https://morrison-lab.github.io/mcs/chapters/divisibility.html#def-integers). The [equivalence class](#def-equivalence-class) $[0]$ holds the integers $b$ with $b - 0$ even, which are the [even integers](https://morrison-lab.github.io/mcs/chapters/divisibility.html#def-even-odd): $[0] = \mathopen{}\left\{\ldots, -4, -2, 0, 2, 4, \ldots\right\}\mathclose{}$. The class $[1]$ holds the integers $b$ with $b - 1$ even, which are the [odd integers](https://morrison-lab.github.io/mcs/chapters/divisibility.html#def-odd): $[1] = \mathopen{}\left\{\ldots, -3, -1, 1, 3, 5, \ldots\right\}\mathclose{}$. The class $[2]$ is the same [set](https://morrison-lab.github.io/mcs/chapters/sets.html#def-set) as $[0]$, since $2 \sim 0$.
 
 > **NOTE:**
 >
@@ -185,7 +185,7 @@ Last modified: 2026-12-17 17:33:31 (PST)
 > - The four groups of [Solution 2](#sol-first-letter) are a partition ([Definition 3](#def-set-partition)) of $K$.
 > - The collection ${\mathopen{}\left\{{\mathopen{}\left\{\text{if}, \text{let}\right\}\mathclose{}}, {\mathopen{}\left\{\text{let}, \text{list}, \text{cond}, \text{cons}, \text{define}\right\}\mathclose{}}\right\}\mathclose{}}$ is not a partition of $K$, since let is in both of its sets.
 > - The collection ${\mathopen{}\left\{{\mathopen{}\left\{\text{if}\right\}\mathclose{}}, {\mathopen{}\left\{\text{let}, \text{list}\right\}\mathclose{}}, {\mathopen{}\left\{\text{cond}, \text{cons}\right\}\mathclose{}}\right\}\mathclose{}}$ is not a partition of $K$, since define is in none of its sets.
-> - The set of even integers and the set of odd integers ([Definition 10 in Inference and Direct Proof (Math for Computer Science)](https://morrison-lab.github.io/mcs/chapters/direct-proof.html#def-even-odd)) form a partition of $\mathbb{Z}$, since every integer is even or odd, and none is both.
+> - The set of even integers and the set of odd integers ([Definition 5 in Divisibility (Math for Computer Science)](https://morrison-lab.github.io/mcs/chapters/divisibility.html#def-even-odd)) form a partition of $\mathbb{Z}$, since every integer is even or odd, and none is both.
 
 > **NOTE:**
 >
@@ -233,7 +233,7 @@ Last modified: 2026-12-17 17:33:31 (PST)
 >
 > **Example 7 (The three classes of congruence modulo 3)**  
 >
-> By [Theorem 8 in Inference and Direct Proof (Math for Computer Science)](https://morrison-lab.github.io/mcs/chapters/direct-proof.html#thm-quotient-remainder), every [integer](https://morrison-lab.github.io/mcs/chapters/direct-proof.html#def-integers) has exactly one [remainder](https://morrison-lab.github.io/mcs/chapters/direct-proof.html#def-remainder) modulo $3$, and it is $0$, $1$ or $2$. So the sets
+> By [Theorem 1 in Divisibility (Math for Computer Science)](https://morrison-lab.github.io/mcs/chapters/divisibility.html#thm-quotient-remainder), every [integer](https://morrison-lab.github.io/mcs/chapters/divisibility.html#def-integers) has exactly one [remainder](https://morrison-lab.github.io/mcs/chapters/divisibility.html#def-remainder) modulo $3$, and it is $0$, $1$ or $2$. So the sets
 >
 > $$\begin{aligned}
 > R_0 &= \mathopen{}\left\{\ldots, -6, -3, 0, 3, 6, \ldots\right\}\mathclose{}, \\
@@ -242,7 +242,7 @@ Last modified: 2026-12-17 17:33:31 (PST)
 > \end{aligned}
 > \tag{1}$$
 >
-> of the integers with remainder $0$, $1$ and $2$ form a [partition](#def-set-partition) of the integers. Two integers are in the same one of these sets exactly when they have the same remainder modulo $3$, that is, when they are [congruent modulo](https://morrison-lab.github.io/mcs/chapters/direct-proof.html#def-congruence) $3$. So by [Theorem 5](#thm-fundamental-equivalence), congruence modulo $3$ is an [equivalence relation](#def-equivalence-relation), the only one whose [classes](#def-equivalence-class) are $R_0$, $R_1$ and $R_2$: $[0] = R_0$, $[1] = R_1$ and $[2] = R_2$.
+> of the integers with remainder $0$, $1$ and $2$ form a [partition](#def-set-partition) of the integers. Two integers are in the same one of these sets exactly when they have the same remainder modulo $3$, that is, when they are [congruent modulo](https://morrison-lab.github.io/mcs/chapters/divisibility.html#def-congruence) $3$. So by [Theorem 5](#thm-fundamental-equivalence), congruence modulo $3$ is an [equivalence relation](#def-equivalence-relation), the only one whose [classes](#def-equivalence-class) are $R_0$, $R_1$ and $R_2$: $[0] = R_0$, $[1] = R_1$ and $[2] = R_2$.
 
 > **NOTE:**
 >

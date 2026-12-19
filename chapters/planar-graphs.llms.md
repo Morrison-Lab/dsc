@@ -16,7 +16,7 @@ Drawings without crossings, Euler’s formula, and coloring planar graphs
 
 Published
 
-Last modified: 2026-12-17 17:33:31 (PST)
+Last modified: 2026-12-18 22:34:33 (PST)
 
 > **NOTE:**
 >
@@ -170,7 +170,7 @@ Last modified: 2026-12-17 17:33:31 (PST)
 
 > **NOTE:**
 >
-> **Definition 3 (Complete bipartite graph)** For [positive integers](https://morrison-lab.github.io/mcs/chapters/direct-proof.html#def-positive-integer) $i$ and $j$, the **[complete bipartite graph](https://en.wiktionary.org/wiki/complete_bipartite_graph)** $K_{i,j}$ ([Koltun 2008, sec. 15.3](#ref-koltun2008cs103x)) is the [simple graph](../chapters/graphs.llms.md#def-simple-graph) whose vertices are split into a set $V_1$ of $i$ vertices and a set $V_2$ of $j$ vertices, with an [edge](../chapters/graphs.llms.md#def-graph-vertices-edges) joining each vertex of $V_1$ to each vertex of $V_2$ and no other edges. It is [bipartite](../chapters/special-graphs.llms.md#def-bipartite), and it has $ij$ edges.
+> **Definition 3 (Complete bipartite graph)** For [positive integers](https://morrison-lab.github.io/mcs/chapters/divisibility.html#def-positive-integer) $i$ and $j$, the **[complete bipartite graph](https://en.wiktionary.org/wiki/complete_bipartite_graph)** $K_{i,j}$ ([Koltun 2008, sec. 15.3](#ref-koltun2008cs103x)) is the [simple graph](../chapters/graphs.llms.md#def-simple-graph) whose vertices are split into a set $V_1$ of $i$ vertices and a set $V_2$ of $j$ vertices, with an [edge](../chapters/graphs.llms.md#def-graph-vertices-edges) joining each vertex of $V_1$ to each vertex of $V_2$ and no other edges. It is [bipartite](../chapters/special-graphs.llms.md#def-bipartite), and it has $ij$ edges.
 
 > **NOTE:**
 >

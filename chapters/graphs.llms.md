@@ -6,7 +6,7 @@ Vertices and edges, loops and parallel edges, directed graphs, and degree
 
 Published
 
-Last modified: 2026-12-17 17:33:31 (PST)
+Last modified: 2026-12-18 22:34:33 (PST)
 
 What this page builds on in CSCI 201: arrows lead from earlier topics to this page's topics, in bold. See the [full topic map](https://morrison-lab.github.io/csci201/chapters/topic-map.html).
 
@@ -261,7 +261,7 @@ flowchart TB
 >
 > $$\sum_{v \in O} \deg(v) = 2 {\mathopen{}\left|E\right|\mathclose{}} - \sum_{v \in N} \deg(v).$$
 >
-> The right side is an even number minus a sum of even numbers, so it is even ([Definition 10 in Inference and Direct Proof (Math for Computer Science)](https://morrison-lab.github.io/mcs/chapters/direct-proof.html#def-even-odd)). The left side is a sum of ${\mathopen{}\left|O\right|\mathclose{}}$ odd numbers. Pair the odd numbers off two at a time. The sum of each pair is even. If ${\mathopen{}\left|O\right|\mathclose{}}$ were odd, one odd number would be left over, and the left side would be an even number plus an odd number, which is odd. So ${\mathopen{}\left|O\right|\mathclose{}}$ cannot be odd, and it is even.
+> The right side is an even number minus a sum of even numbers, so it is even ([Definition 5 in Divisibility (Math for Computer Science)](https://morrison-lab.github.io/mcs/chapters/divisibility.html#def-even-odd)). The left side is a sum of ${\mathopen{}\left|O\right|\mathclose{}}$ odd numbers. Pair the odd numbers off two at a time. The sum of each pair is even. If ${\mathopen{}\left|O\right|\mathclose{}}$ were odd, one odd number would be left over, and the left side would be an even number plus an odd number, which is odd. So ${\mathopen{}\left|O\right|\mathclose{}}$ cannot be odd, and it is even.
 
 > **NOTE:**
 >
