@@ -6,7 +6,7 @@ Ordered rooted trees, binary trees, and how many vertices a binary tree of a giv
 
 Published
 
-Last modified: 2026-12-19 05:32:22 (PST)
+Last modified: 2026-12-19 05:48:23 (PST)
 
 > **NOTE:**
 >
