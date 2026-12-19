@@ -6,7 +6,7 @@ Walks, trails, paths, circuits and cycles, counting walks, and connected graphs
 
 Published
 
-Last modified: 2026-12-19 05:59:25 (PST)
+Last modified: 2026-12-19 06:07:24 (PST)
 
 > **NOTE:**
 >
@@ -112,7 +112,9 @@ Last modified: 2026-12-19 05:59:25 (PST)
 
 > **NOTE:**
 >
-> **Theorem 2 (Counting walks with powers of the adjacency matrix)** Let $G$ be a graph ([Definition: Graph](../chapters/graphs.llms.md#def-graph-vertices-edges)) or a directed graph ([Definition: Directed graph (digraph)](../chapters/graphs.llms.md#def-directed-graph)) with vertices $v_1, \ldots, v_n$ and adjacency matrix $A_G$ ([Definition: Adjacency matrix](../chapters/special-graphs.llms.md#def-adjacency-matrix)). For every integer $r \ge 1$, the entry in row $i$ and column $j$ of the power $A_G^r$ ([Definition: Matrix power](https://morrison-lab.github.io/mds/linear-algebra-special-matrices.html#def-matrix-power)) is the number of walks ([Definition 1](#def-walk)) of length $r$ from $v_i$ to $v_j$.
+> **Theorem 2 (The number of walks of a given length is an entry of a power of the adjacency matrix )**  
+>
+> Let $G$ be a graph ([Definition: Graph](../chapters/graphs.llms.md#def-graph-vertices-edges)) or a directed graph ([Definition: Directed graph (digraph)](../chapters/graphs.llms.md#def-directed-graph)) with vertices $v_1, \ldots, v_n$ and adjacency matrix $A_G$ ([Definition: Adjacency matrix](../chapters/special-graphs.llms.md#def-adjacency-matrix)). For every integer $r \ge 1$, the entry in row $i$ and column $j$ of the power $A_G^r$ ([Definition 2 in Special Matrices, Quadratic Forms and Trace (Linear Algebra for Data Science)](https://morrison-lab.github.io/lads/linear-algebra-special-matrices.html#def-matrix-power)) is the number of walks ([Definition 1](#def-walk)) of length $r$ from $v_i$ to $v_j$.
 
 > **NOTE:**
 >
@@ -120,7 +122,9 @@ Last modified: 2026-12-19 05:59:25 (PST)
 >
 > **Base case.** A walk of length 1 from $v_i$ to $v_j$ is a sequence $v_i, g, v_j$, where $g$ is an edge with endpoints $v_i$ and $v_j$ (from $v_i$ to $v_j$, in a directed graph). There is one such walk for each such edge, so there are $a_{ij}$ of them, by [Definition: Adjacency matrix](../chapters/special-graphs.llms.md#def-adjacency-matrix). A loop $g$ at $v_i$ gives one walk $v_i, g, v_i$, and adds 1 to $a_{ii}$.
 >
-> **Inductive step.** Suppose that $(A_G^r)_{ik}$ is the number of walks of length $r$ from $v_i$ to $v_k$, for all $i$ and $k$. Every walk of length $r + 1$ from $v_i$ to $v_j$ is a walk of length $r$ from $v_i$ to some vertex $v_k$, followed by an edge from $v_k$ to $v_j$ and the vertex $v_j$. Sort these walks by the vertex $v_k$ just before the last edge. For each $k$, a walk is made by choosing one of the $(A_G^r)_{ik}$ walks to $v_k$ and one of the $a_{kj}$ edges, and different choices give different walks, so there are $(A_G^r)_{ik} \, a_{kj}$ walks with that $v_k$. Adding over $k$, and using the definition of the matrix product ([Definition: Matrix multiplication](https://morrison-lab.github.io/mds/linear-algebra-matrix-multiplication.html#def-matrix-mult)), the number of walks of length $r + 1$ from $v_i$ to $v_j$ is
+> **Inductive step.** Suppose that $(A_G^r)_{ik}$ is the number of walks of length $r$ from $v_i$ to $v_k$, for all $i$ and $k$. Every walk of length $r + 1$ from $v_i$ to $v_j$ is a walk of length $r$ from $v_i$ to some vertex $v_k$, followed by an edge from $v_k$ to $v_j$ and the vertex $v_j$. Sort these walks by the vertex $v_k$ just before the last edge. For each $k$, a walk is made by choosing one of the $(A_G^r)_{ik}$ walks to $v_k$ and one of the $a_{kj}$ edges, and different choices give different walks, so there are $(A_G^r)_{ik} \, a_{kj}$ walks with that $v_k$.
+>
+> Adding over $k$, and using the definition of the matrix product ([Definition 1 in Matrix Multiplication (Linear Algebra for Data Science)](https://morrison-lab.github.io/lads/linear-algebra-matrix-multiplication.html#def-matrix-mult)), the number of walks of length $r + 1$ from $v_i$ to $v_j$ is
 >
 > $$\sum_{k = 1}^{n} (A_G^r)_{ik} \, a_{kj} = (A_G^r A_G)_{ij} = (A_G^{r + 1})_{ij}.$$
 >

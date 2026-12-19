@@ -6,7 +6,7 @@ Complete, cycle and bipartite graphs, subgraphs, isomorphic graphs, and adjacenc
 
 Published
 
-Last modified: 2026-12-19 05:59:25 (PST)
+Last modified: 2026-12-19 06:07:24 (PST)
 
 > **NOTE:**
 >
@@ -226,7 +226,7 @@ Last modified: 2026-12-19 05:59:25 (PST)
 
 > **NOTE:**
 >
-> **Definition 7 (Adjacency matrix)** Let $G$ be a graph ([Definition: Graph](../chapters/graphs.llms.md#def-graph-vertices-edges)) or a directed graph ([Definition: Directed graph (digraph)](../chapters/graphs.llms.md#def-directed-graph)), and list its vertices in a chosen order as $v_1, \ldots, v_n$. The **[adjacency matrix](https://en.wiktionary.org/wiki/adjacency_matrix)** of $G$ ([Wikipedia contributors 2026b](#ref-wikipedia_adjacency_matrix)) is the $n \times n$ matrix ([Definition: Matrix](https://morrison-lab.github.io/mds/linear-algebra-matrices.html#def-matrix)) $A_G$ whose entry $a_{ij}$ in row $i$ and column $j$ is
+> **Definition 7 (Adjacency matrix)** Let $G$ be a graph ([Definition: Graph](../chapters/graphs.llms.md#def-graph-vertices-edges)) or a directed graph ([Definition: Directed graph (digraph)](../chapters/graphs.llms.md#def-directed-graph)), and list its vertices in a chosen order as $v_1, \ldots, v_n$. The **adjacency matrix** of $G$ is the $n \times n$ [matrix](https://morrison-lab.github.io/lads/linear-algebra-matrices.html#def-matrix) $A_G$ whose entry $a_{ij}$ in row $i$ and column $j$ is ([Wiktionary contributors 2026](#ref-wiktionary_adjacency_matrix); [Wikipedia contributors 2026b](#ref-wikipedia_adjacency_matrix)):
 >
 > - if $G$ is a graph, the number of edges with endpoints $v_i$ and $v_j$;
 > - if $G$ is a directed graph, the number of edges from $v_i$ to $v_j$.
@@ -325,5 +325,7 @@ Wikipedia contributors. 2026e. *Cycle Graph — Wikipedia, the Free Encyclopedia
 Wikipedia contributors. 2026f. *Graph Isomorphism — Wikipedia, the Free Encyclopedia*. <https://en.wikipedia.org/wiki/Graph_isomorphism>.
 
 Wikipedia contributors. 2026g. *Hypercube Graph — Wikipedia, the Free Encyclopedia*. <https://en.wikipedia.org/wiki/Hypercube_graph>.
+
+Wiktionary contributors. 2026. *Adjacency Matrix — Wiktionary, the Free Dictionary*. <https://en.wiktionary.org/wiki/adjacency_matrix>.
 
 Back to top

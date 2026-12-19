@@ -6,7 +6,7 @@ Relations between sets, and three ways to draw them
 
 Published
 
-Last modified: 2026-12-19 05:59:25 (PST)
+Last modified: 2026-12-19 06:07:24 (PST)
 
 What this page builds on in CSCI 201: arrows lead from earlier topics to this page's topics, in bold. See the [full topic map](https://morrison-lab.github.io/csci201/chapters/topic-map.html).
 
@@ -145,7 +145,7 @@ flowchart TB
 
 > **NOTE:**
 >
-> **Definition 4 (Matrix of a relation)** Let $R$ be a [relation](#def-binary-relation) from a [finite set](https://morrison-lab.github.io/mcs/chapters/sets.html#def-finite-set) $A$ to a finite set $B$, and list their elements in a chosen order as $A = {\mathopen{}\left\{a_1, \ldots, a_m\right\}\mathclose{}}$ and $B = {\mathopen{}\left\{b_1, \ldots, b_n\right\}\mathclose{}}$. The **[matrix](https://en.wiktionary.org/wiki/matrix)** of $R$ ([Wikipedia contributors 2026c](#ref-wikipedia_logical_matrix)) is the $m \times n$ [matrix](https://morrison-lab.github.io/mds/linear-algebra-matrices.html#def-matrix) $M_R$ whose entry in row $i$ and column $j$ is
+> **Definition 4 (Matrix of a relation)** Let $R$ be a [relation](#def-binary-relation) from a [finite set](https://morrison-lab.github.io/mcs/chapters/sets.html#def-finite-set) $A$ to a finite set $B$, and list their elements in a chosen order as $A = {\mathopen{}\left\{a_1, \ldots, a_m\right\}\mathclose{}}$ and $B = {\mathopen{}\left\{b_1, \ldots, b_n\right\}\mathclose{}}$. The **matrix** of $R$ is the $m \times n$ [matrix](https://morrison-lab.github.io/lads/linear-algebra-matrices.html#def-matrix) $M_R$ whose entry in row $i$ and column $j$ is ([Wiktionary contributors 2026](#ref-wiktionary_matrix); [Wikipedia contributors 2026c](#ref-wikipedia_logical_matrix)):
 >
 > $$m_{ij} \stackrel{\text{def}}{=}
 > \begin{cases}
@@ -219,5 +219,7 @@ Wikipedia contributors. 2026a. *Binary Relation — Wikipedia, the Free Encyclop
 Wikipedia contributors. 2026b. *Directed Graph — Wikipedia, the Free Encyclopedia*. <https://en.wikipedia.org/wiki/Directed_graph>.
 
 Wikipedia contributors. 2026c. *Logical Matrix — Wikipedia, the Free Encyclopedia*. <https://en.wikipedia.org/wiki/Logical_matrix>.
+
+Wiktionary contributors. 2026. *Matrix — Wiktionary, the Free Dictionary*. <https://en.wiktionary.org/wiki/matrix>.
 
 Back to top

@@ -6,7 +6,7 @@ Equivalence relations, equivalence classes, and the partitions they make
 
 Published
 
-Last modified: 2026-12-19 05:59:25 (PST)
+Last modified: 2026-12-19 06:07:24 (PST)
 
 > **NOTE:**
 >
@@ -38,13 +38,15 @@ Last modified: 2026-12-19 05:59:25 (PST)
 >
 > **Symmetric.** If $\operatorname{len}(a) = \operatorname{len}(b)$, then $\operatorname{len}(b) = \operatorname{len}(a)$, so $a \sim b$ implies $b \sim a$ ([Definition: Symmetric relation](../chapters/relation-properties.llms.md#def-symmetric-relation)).
 >
-> **Transitive.** If $\operatorname{len}(a) = \operatorname{len}(b)$ and $\operatorname{len}(b) = \operatorname{len}(c)$, then $\operatorname{len}(a) = \operatorname{len}(c)$ ([Theorem: Equalities are transitive](https://morrison-lab.github.io/mds/algebra-basics.html#thm-equal-trans)), so $a \sim b$ and $b \sim c$ imply $a \sim c$ ([Definition: Transitive relation](../chapters/relation-properties.llms.md#def-transitive)).
+> **Transitive.** If $\operatorname{len}(a) = \operatorname{len}(b)$ and $\operatorname{len}(b) = \operatorname{len}(c)$, then $\operatorname{len}(a) = \operatorname{len}(c)$ ([Theorem 1 in Equalities, Inequalities and Minimizers (Math for Data Science)](https://morrison-lab.github.io/mds/algebra-basics.html#thm-equal-trans)), so $a \sim b$ and $b \sim c$ imply $a \sim c$ ([Definition: Transitive relation](../chapters/relation-properties.llms.md#def-transitive)).
 >
 > The relation $T$ of [Example: Words that share a letter](../chapters/relation-properties.llms.md#exm-shares-letter) is not an equivalence relation, since it is not transitive ([Example: Transitive or not](../chapters/relation-properties.llms.md#exm-transitive-or-not)).
 
 > **NOTE:**
 >
-> **Theorem 1 (Having the same value is an equivalence relation)** Let $f : A \to B$ be a function ([Definition 1 in Functions (Math for Computer Science)](https://morrison-lab.github.io/mcs/chapters/functions.html#def-function)), and on $A$ let $a \sim a'$ when $f(a) = f(a')$. Then $\sim$ is an equivalence relation ([Definition 1](#def-equivalence-relation)).
+> **Theorem 1 (Having the same value is an equivalence relation )**  
+>
+> Let $f : A \to B$ be a function ([Definition 1 in Functions (Math for Computer Science)](https://morrison-lab.github.io/mcs/chapters/functions.html#def-function)), and on $A$ let $a \sim a'$ when $f(a) = f(a')$. Then $\sim$ is an equivalence relation ([Definition 1](#def-equivalence-relation)).
 
 > **NOTE:**
 >
@@ -54,7 +56,7 @@ Last modified: 2026-12-19 05:59:25 (PST)
 >
 > **Symmetric.** If $a \sim a'$, then $f(a) = f(a')$, so $f(a') = f(a)$, and $a' \sim a$.
 >
-> **Transitive.** If $a \sim a'$ and $a' \sim a''$, then $f(a) = f(a')$ and $f(a') = f(a'')$, so $f(a) = f(a'')$ ([Theorem: Equalities are transitive](https://morrison-lab.github.io/mds/algebra-basics.html#thm-equal-trans)), and $a \sim a''$.
+> **Transitive.** If $a \sim a'$ and $a' \sim a''$, then $f(a) = f(a')$ and $f(a') = f(a'')$, so $f(a) = f(a'')$ ([Theorem 1 in Equalities, Inequalities and Minimizers (Math for Data Science)](https://morrison-lab.github.io/mds/algebra-basics.html#thm-equal-trans)), and $a \sim a''$.
 
 > **NOTE:**
 >

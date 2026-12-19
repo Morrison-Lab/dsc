@@ -275,7 +275,7 @@
 <div class="quarto-title-authors">
 </div>
 
-  <p class="date">Last modified: 2026-12-19 05:59:25 (PST)</p>
+  <p class="date">Last modified: 2026-12-19 06:07:24 (PST)</p>
 </section>
 <section class="slide level2">
 
@@ -328,14 +328,25 @@
 <p><span class="theorem-title"><strong>Example 1 (Having the same length is an equivalence relation)</strong></span> The relation <span class="math inline">\(\sim\)</span> of <a href="#/exr-same-length" class="quarto-xref">Exercise&nbsp;1</a> is an equivalence relation (<a href="#/def-equivalence-relation" class="quarto-xref">Definition&nbsp;1</a>). Write <span class="math inline">\(\operatorname{len}(a)\)</span> for the length of the word <span class="math inline">\(a\)</span>, its number of letters, as for the length of a list (<a href="https://morrison-lab.github.io/mcs/chapters/recursion.html#def-list-length" class="cross-site-xref">Definition&nbsp;7 in Recursion (Math for Computer Science)</a>), so that <span class="math inline">\(a \sim b\)</span> means <span class="math inline">\(\operatorname{len}(a) = \operatorname{len}(b)\)</span>.</p>
 <p><strong>Reflexive.</strong> For each word <span class="math inline">\(a\)</span>, <span class="math inline">\(\operatorname{len}(a) = \operatorname{len}(a)\)</span>, so <span class="math inline">\(a \sim a\)</span> (<a href="../chapters/relation-properties.html#def-reflexive">Definition: Reflexive relation</a>).</p>
 <p><strong>Symmetric.</strong> If <span class="math inline">\(\operatorname{len}(a) = \operatorname{len}(b)\)</span>, then <span class="math inline">\(\operatorname{len}(b) = \operatorname{len}(a)\)</span>, so <span class="math inline">\(a \sim b\)</span> implies <span class="math inline">\(b \sim a\)</span> (<a href="../chapters/relation-properties.html#def-symmetric-relation">Definition: Symmetric relation</a>).</p>
-<p><strong>Transitive.</strong> If <span class="math inline">\(\operatorname{len}(a) = \operatorname{len}(b)\)</span> and <span class="math inline">\(\operatorname{len}(b) = \operatorname{len}(c)\)</span>, then <span class="math inline">\(\operatorname{len}(a) = \operatorname{len}(c)\)</span> (<a href="https://morrison-lab.github.io/mds/algebra-basics.html#thm-equal-trans">Theorem: Equalities are transitive</a>), so <span class="math inline">\(a \sim b\)</span> and <span class="math inline">\(b \sim c\)</span> imply <span class="math inline">\(a \sim c\)</span> (<a href="../chapters/relation-properties.html#def-transitive">Definition: Transitive relation</a>).</p>
+<p><strong>Transitive.</strong> If <span class="math inline">\(\operatorname{len}(a) = \operatorname{len}(b)\)</span> and <span class="math inline">\(\operatorname{len}(b) = \operatorname{len}(c)\)</span>, then <span class="math inline">\(\operatorname{len}(a) = \operatorname{len}(c)\)</span> (<a href="https://morrison-lab.github.io/mds/algebra-basics.html#thm-equal-trans" class="cross-site-xref">Theorem&nbsp;1 in Equalities, Inequalities and Minimizers (Math for Data Science)</a>), so <span class="math inline">\(a \sim b\)</span> and <span class="math inline">\(b \sim c\)</span> imply <span class="math inline">\(a \sim c\)</span> (<a href="../chapters/relation-properties.html#def-transitive">Definition: Transitive relation</a>).</p>
 <p>The relation <span class="math inline">\(T\)</span> of <a href="../chapters/relation-properties.html#exm-shares-letter">Example: Words that share a letter</a> is not an equivalence relation, since it is not transitive (<a href="../chapters/relation-properties.html#exm-transitive-or-not">Example: Transitive or not</a>).</p>
 </div>
 </section>
 <section class="slide level2">
 
 <div id="thm-same-value" class="theorem">
-<p><span class="theorem-title"><strong>Theorem 1 (Having the same value is an equivalence relation)</strong></span> Let <span class="math inline">\(f : A \to B\)</span> be a function (<a href="https://morrison-lab.github.io/mcs/chapters/functions.html#def-function" class="cross-site-xref">Definition&nbsp;1 in Functions (Math for Computer Science)</a>), and on <span class="math inline">\(A\)</span> let <span class="math inline">\(a \sim a'\)</span> when <span class="math inline">\(f(a) = f(a')\)</span>. Then <span class="math inline">\(\sim\)</span> is an equivalence relation (<a href="#/def-equivalence-relation" class="quarto-xref">Definition&nbsp;1</a>).</p>
+<p><span class="theorem-title"><strong>Theorem 1 (Having the same value is an equivalence relation <!-- check-exercise-before-result: allow -->)</strong></span> &nbsp;</p>
+<!-- check-result-titles: allow-statement: the statement is a sentence about a relation defined by a function, and the proof shows the three properties -->
+<p>Let <span class="math inline">\(f : A \to B\)</span> be a function (<a href="https://morrison-lab.github.io/mcs/chapters/functions.html#def-function" class="cross-site-xref">Definition&nbsp;1 in Functions (Math for Computer Science)</a>), and on <span class="math inline">\(A\)</span> let <span class="math inline">\(a \sim a'\)</span> when <span class="math inline">\(f(a) = f(a')\)</span>. Then <span class="math inline">\(\sim\)</span> is an equivalence relation (<a href="#/def-equivalence-relation" class="quarto-xref">Definition&nbsp;1</a>).</p>
+</div>
+</section>
+<section class="slide level2">
+
+<div class="proof">
+<p><span class="proof-title"><em>Proof</em>. </span>The steps of <a href="#/exm-same-length" class="quarto-xref">Example&nbsp;1</a> work for any function in place of <span class="math inline">\(\operatorname{len}\)</span>.</p>
+<p><strong>Reflexive.</strong> For each <span class="math inline">\(a \in A\)</span>, <span class="math inline">\(f(a) = f(a)\)</span>, so <span class="math inline">\(a \sim a\)</span>.</p>
+<p><strong>Symmetric.</strong> If <span class="math inline">\(a \sim a'\)</span>, then <span class="math inline">\(f(a) = f(a')\)</span>, so <span class="math inline">\(f(a') = f(a)\)</span>, and <span class="math inline">\(a' \sim a\)</span>.</p>
+<p><strong>Transitive.</strong> If <span class="math inline">\(a \sim a'\)</span> and <span class="math inline">\(a' \sim a''\)</span>, then <span class="math inline">\(f(a) = f(a')\)</span> and <span class="math inline">\(f(a') = f(a'')\)</span>, so <span class="math inline">\(f(a) = f(a'')\)</span> (<a href="https://morrison-lab.github.io/mds/algebra-basics.html#thm-equal-trans" class="cross-site-xref">Theorem&nbsp;1 in Equalities, Inequalities and Minimizers (Math for Data Science)</a>), and <span class="math inline">\(a \sim a''\)</span>.</p>
 </div>
 </section>
 <section class="slide level2">

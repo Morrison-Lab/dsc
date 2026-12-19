@@ -6,7 +6,7 @@ The inverse of a relation, composing relations, and the powers of a relation
 
 Published
 
-Last modified: 2026-12-19 05:59:25 (PST)
+Last modified: 2026-12-19 06:07:24 (PST)
 
 > **NOTE:**
 >
@@ -52,7 +52,7 @@ Last modified: 2026-12-19 05:59:25 (PST)
 >
 > - The inverse of the relation $H$ of [Example: Words and their letters](../chapters/relations.llms.md#exm-word-letters) is the relation from $L$ to $W$ in which $x \mathrel{H^{-1}} w$ when the letter $x$ appears in the word $w$; for example, $\text{o} \mathrel{H^{-1}} \text{dog}$ and $\text{o} \mathrel{H^{-1}} \text{owl}$.
 >
-> - The inverse of the relation $B$ of [Example: The relation “beats”](../chapters/relations.llms.md#exm-beats) is “is beaten by”. Its directed graph ([Definition: Directed graph of a relation](../chapters/relations.llms.md#def-relation-digraph)) is [Figure](../chapters/relations.llms.md#fig-beats) with every arrow reversed, and its matrix ([Definition: Matrix of a relation](../chapters/relations.llms.md#def-relation-matrix)) is the transpose ([Definition: Transpose](https://morrison-lab.github.io/mds/linear-algebra-vectors.html#def-transpose)) of $M_B$ from [Example: Matrices of two relations](../chapters/relations.llms.md#exm-relation-matrix):
+> - The inverse of the relation $B$ of [Example: The relation “beats”](../chapters/relations.llms.md#exm-beats) is “is beaten by”. Its directed graph ([Definition: Directed graph of a relation](../chapters/relations.llms.md#def-relation-digraph)) is [Figure](../chapters/relations.llms.md#fig-beats) with every arrow reversed, and its [matrix](../chapters/relations.llms.md#def-relation-matrix) is the [transpose](https://morrison-lab.github.io/lads/linear-algebra-vectors.html#def-transpose) of $M_B$ from [Example: Matrices of two relations](../chapters/relations.llms.md#exm-relation-matrix):
 >
 >   $$M_{B^{-1}} =
 >   \begin{bmatrix}
