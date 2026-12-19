@@ -275,7 +275,7 @@
 <div class="quarto-title-authors">
 </div>
 
-  <p class="date">Last modified: 2026-12-19 06:07:24 (PST)</p>
+  <p class="date">Last modified: 2026-12-19 06:23:26 (PST)</p>
 </section>
 <section class="slide level2">
 
@@ -430,10 +430,18 @@ Figure&nbsp;1: The graph <span class="math inline">\(T\)</span>: three triangles
 <div class="proof">
 <p><span class="proof-title"><em>Proof</em>. </span>Write <span class="math inline">\((M)_{ij}\)</span> for the entry in row <span class="math inline">\(i\)</span> and column <span class="math inline">\(j\)</span> of a matrix <span class="math inline">\(M\)</span>, and <span class="math inline">\(a_{ij} = (A_G)_{ij}\)</span>. We use induction (<a href="https://morrison-lab.github.io/mcs/chapters/induction.html#def-proof-by-induction" class="cross-site-xref">Definition&nbsp;1 in Mathematical Induction (Math for Computer Science)</a>) on <span class="math inline">\(r\)</span>.</p>
 <p><strong>Base case.</strong> A walk of length 1 from <span class="math inline">\(v_i\)</span> to <span class="math inline">\(v_j\)</span> is a sequence <span class="math inline">\(v_i, g, v_j\)</span>, where <span class="math inline">\(g\)</span> is an edge with endpoints <span class="math inline">\(v_i\)</span> and <span class="math inline">\(v_j\)</span> (from <span class="math inline">\(v_i\)</span> to <span class="math inline">\(v_j\)</span>, in a directed graph). There is one such walk for each such edge, so there are <span class="math inline">\(a_{ij}\)</span> of them, by <a href="../chapters/special-graphs.html#def-adjacency-matrix">Definition: Adjacency matrix</a>. A loop <span class="math inline">\(g\)</span> at <span class="math inline">\(v_i\)</span> gives one walk <span class="math inline">\(v_i, g, v_i\)</span>, and adds 1 to <span class="math inline">\(a_{ii}\)</span>.</p>
-<hr>
-<p><strong>Inductive step.</strong> Suppose that <span class="math inline">\((A_G^r)_{ik}\)</span> is the number of walks of length <span class="math inline">\(r\)</span> from <span class="math inline">\(v_i\)</span> to <span class="math inline">\(v_k\)</span>, for all <span class="math inline">\(i\)</span> and <span class="math inline">\(k\)</span>. Every walk of length <span class="math inline">\(r + 1\)</span> from <span class="math inline">\(v_i\)</span> to <span class="math inline">\(v_j\)</span> is a walk of length <span class="math inline">\(r\)</span> from <span class="math inline">\(v_i\)</span> to some vertex <span class="math inline">\(v_k\)</span>, followed by an edge from <span class="math inline">\(v_k\)</span> to <span class="math inline">\(v_j\)</span> and the vertex <span class="math inline">\(v_j\)</span>. Sort these walks by the vertex <span class="math inline">\(v_k\)</span> just before the last edge. For each <span class="math inline">\(k\)</span>, a walk is made by choosing one of the <span class="math inline">\((A_G^r)_{ik}\)</span> walks to <span class="math inline">\(v_k\)</span> and one of the <span class="math inline">\(a_{kj}\)</span> edges, and different choices give different walks, so there are <span class="math inline">\((A_G^r)_{ik} \, a_{kj}\)</span> walks with that <span class="math inline">\(v_k\)</span>.</p>
-<hr>
-<p>Adding over <span class="math inline">\(k\)</span>, and using the definition of the matrix product (<a href="https://morrison-lab.github.io/lads/linear-algebra-matrix-multiplication.html#def-matrix-mult" class="cross-site-xref">Definition&nbsp;1 in Matrix Multiplication (Linear Algebra for Data Science)</a>), the number of walks of length <span class="math inline">\(r + 1\)</span> from <span class="math inline">\(v_i\)</span> to <span class="math inline">\(v_j\)</span> is</p>
+</div>
+</section>
+<section class="slide level2">
+
+<div class="proof">
+<p><span class="proof-title"><em>Proof</em> (continued). </span><strong>Inductive step.</strong> Suppose that <span class="math inline">\((A_G^r)_{ik}\)</span> is the number of walks of length <span class="math inline">\(r\)</span> from <span class="math inline">\(v_i\)</span> to <span class="math inline">\(v_k\)</span>, for all <span class="math inline">\(i\)</span> and <span class="math inline">\(k\)</span>. Every walk of length <span class="math inline">\(r + 1\)</span> from <span class="math inline">\(v_i\)</span> to <span class="math inline">\(v_j\)</span> is a walk of length <span class="math inline">\(r\)</span> from <span class="math inline">\(v_i\)</span> to some vertex <span class="math inline">\(v_k\)</span>, followed by an edge from <span class="math inline">\(v_k\)</span> to <span class="math inline">\(v_j\)</span> and the vertex <span class="math inline">\(v_j\)</span>. Sort these walks by the vertex <span class="math inline">\(v_k\)</span> just before the last edge. For each <span class="math inline">\(k\)</span>, a walk is made by choosing one of the <span class="math inline">\((A_G^r)_{ik}\)</span> walks to <span class="math inline">\(v_k\)</span> and one of the <span class="math inline">\(a_{kj}\)</span> edges, and different choices give different walks, so there are <span class="math inline">\((A_G^r)_{ik} \, a_{kj}\)</span> walks with that <span class="math inline">\(v_k\)</span>.</p>
+</div>
+</section>
+<section class="slide level2">
+
+<div class="proof">
+<p><span class="proof-title"><em>Proof</em> (continued). </span>Adding over <span class="math inline">\(k\)</span>, and using the definition of the matrix product (<a href="https://morrison-lab.github.io/lads/linear-algebra-matrix-multiplication.html#def-matrix-mult" class="cross-site-xref">Definition&nbsp;1 in Matrix Multiplication (Linear Algebra for Data Science)</a>), the number of walks of length <span class="math inline">\(r + 1\)</span> from <span class="math inline">\(v_i\)</span> to <span class="math inline">\(v_j\)</span> is</p>
 <p><span class="math display">\[
 \sum_{k = 1}^{n} (A_G^r)_{ik} \, a_{kj} = (A_G^r A_G)_{ij} = (A_G^{r + 1})_{ij}.
 \]</span></p>
