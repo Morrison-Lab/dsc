@@ -1,6 +1,10 @@
 ::: {#exm-level-order}
 #### Level order of $B$
 
+:::: {.columns}
+
+::: {.column width="60%"}
+
 Run `bfs` (@def-bfs) on the drawing of the binary tree $B$ (@fig-binary) from its root $m$, with the lists of @def-level-order.
 Each row of the table is one pass through the `while` loop:
 
@@ -16,9 +20,33 @@ Each row of the table is one pass through the `while` loop:
 | $j$ | none | $p$ |
 | $p$ | none | empty |
 
+:::
+
+::: {.column width="40%"}
+
+::: {#fig-level-order}
+
+![](../images/trees-level-bands.svg){fig-alt="The binary tree B drawn on four shaded horizontal bands, labeled level 0 to level 3, with a black numbered disc beside each vertex giving its place in level order.
+Level 0 holds m, numbered 1.
+Level 1 holds f, numbered 2, and t, numbered 3.
+Level 2 holds c, h, r, and w, numbered 4 to 7.
+Level 3 holds j, numbered 8, and p, numbered 9.
+Every number in a band is smaller than every number in the band below it." width="100%"}
+
+The [binary tree](#def-binary-tree) $B$ with its [levels](#def-tree-level) shaded, and each vertex numbered by its place in [level order](#def-level-order).
+
+:::
+
+:::
+
+::::
+
 When $f$ is removed, its list is $m, c, h$, and $m$ is already marked.
 The level order (@def-level-order) of $B$ is the order of the first column, $m, f, t, c, h, r, w, j, p$,
 the list of @sol-level-by-level,
-and each label `dist[u]` is the level of $u$.
+which @fig-level-order numbers on the drawing of $B$.
+Each label `dist[u]` is the [level](#def-tree-level) of $u$,
+and @fig-level-order shades the levels:
+level order numbers all of one level before the next.
 
 :::

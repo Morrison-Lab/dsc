@@ -1,6 +1,10 @@
 ::: {#exm-preorder}
 #### Preorder, step by step
 
+:::: {.columns}
+
+::: {.column width="60%"}
+
 For the subtree $\operatorname{node}\paren{h, \mathtt{nil}, \operatorname{single}(j)}$ of $B$ (@exm-binary-tree),
 the definition of preorder (@def-preorder) gives first
 
@@ -23,6 +27,25 @@ $$
 $$
 
 the list $h, j$.
-In the same way, $\operatorname{preorder}(B)$ is the list $m, f, c, h, j, t, r, p, w$ of @sol-root-first.
+In the same way, $\operatorname{preorder}(B)$ is the list $m, f, c, h, j, t, r, p, w$ of @sol-root-first,
+which @fig-preorder numbers on the drawing of $B$.
+
+:::
+
+::: {.column width="40%"}
+
+::: {#fig-preorder}
+
+![](../images/trees-preorder.svg){fig-alt="The binary tree B, with a black numbered disc beside each vertex giving its place in preorder.
+m is 1, f is 2, c is 3, h is 4, j is 5, t is 6, r is 7, p is 8, and w is 9.
+The left subtree of m, holding f, c, h, and j, takes the numbers 2 to 5, all before the right subtree of m, holding t, r, p, and w, which takes 6 to 9." width="100%"}
+
+The [binary tree](#def-binary-tree) $B$, with each vertex numbered by its place in [preorder](#def-preorder).
+
+:::
+
+:::
+
+::::
 
 :::

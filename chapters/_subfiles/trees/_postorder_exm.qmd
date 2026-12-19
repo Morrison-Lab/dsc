@@ -1,6 +1,10 @@
 ::: {#exm-postorder}
 #### Postorder of $B$
 
+:::: {.columns}
+
+::: {.column width="60%"}
+
 The postorder (@def-postorder) of the binary tree $B$ of @exm-binary-tree is the list
 
 $$
@@ -10,5 +14,24 @@ $$
 Each vertex comes after all of its descendants (@def-descendant).
 So postorder is the order to use when the work at a vertex needs the results from its subtrees,
 such as finding the size of each subtree, or deleting the files in a folder before the folder.
+In @fig-postorder, each number is larger than every number below it.
+
+:::
+
+::: {.column width="40%"}
+
+::: {#fig-postorder}
+
+![](../images/trees-postorder.svg){fig-alt="The binary tree B, with a black numbered disc beside each vertex giving its place in postorder.
+c is 1, j is 2, h is 3, f is 4, p is 5, r is 6, w is 7, t is 8, and m is 9.
+Each vertex has a larger number than every vertex below it, and the root m has the largest, 9." width="100%"}
+
+The [binary tree](#def-binary-tree) $B$, with each vertex numbered by its place in [postorder](#def-postorder).
+
+:::
+
+:::
+
+::::
 
 :::

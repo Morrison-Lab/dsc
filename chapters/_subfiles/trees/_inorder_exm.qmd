@@ -1,6 +1,10 @@
 ::: {#exm-inorder}
 #### Inorder of $B$
 
+:::: {.columns}
+
+::: {.column width="60%"}
+
 The inorder (@def-inorder) of the binary tree $B$ of @exm-binary-tree is the list
 
 $$
@@ -11,5 +15,24 @@ It is the inorder of $B_1$, which is $c, f, h, j$, then the root $m$, then the i
 The labels come out in alphabetical order,
 because $B$ was built so that every label in a left subtree comes before the label of its root in the alphabet,
 and every label in a right subtree comes after it.
+In @fig-inorder, the numbers grow from left to right across the drawing.
+
+:::
+
+::: {.column width="40%"}
+
+::: {#fig-inorder}
+
+![](../images/trees-inorder.svg){fig-alt="The binary tree B, with a black numbered disc beside each vertex giving its place in inorder.
+c is 1, f is 2, h is 3, j is 4, m is 5, p is 6, r is 7, t is 8, and w is 9.
+Read from left to right across the drawing, the numbers go 1 to 9 in order." width="100%"}
+
+The [binary tree](#def-binary-tree) $B$, with each vertex numbered by its place in [inorder](#def-inorder).
+
+:::
+
+:::
+
+::::
 
 :::
