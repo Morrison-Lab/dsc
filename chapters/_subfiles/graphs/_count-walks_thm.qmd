@@ -1,5 +1,5 @@
 ::: {#thm-count-walks}
-#### Powers of the adjacency matrix count walks <!-- check-exercise-before-result: allow -->
+#### The number of walks of a given length is an entry of a power of the adjacency matrix <!-- check-exercise-before-result: allow -->
 
 <!-- check-result-titles: allow-statement: the sentence is already stated in words, and the walks-count identity is what the proof shows -->
 
