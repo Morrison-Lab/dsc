@@ -1,0 +1,24 @@
+::: {#exm-function-or-not-figure}
+#### Drawing a function and a relation that is not one
+
+@fig-function-or-not draws two [relations](@mcs:def-relation) of @exm-function-or-not as [arrow diagrams](#def-arrow-diagram),
+with the inputs on the left and the outputs on the right.
+In @fig-function-or-not-b, one arrow leaves each element of $G$. <!-- check-term-links: allow: the verb "leave", not leaves of a tree -->
+In @fig-function-or-not-p, two arrows leave Ada, and none leave Dev or Eva.
+
+::: {#fig-function-or-not layout-ncol=2}
+
+![The function $b$, from "beats".](../images/functions-b.svg){#fig-function-or-not-b fig-alt="Arrow diagram from G to G, both columns listing rock, paper, and scissors.
+One arrow leaves each element on the left: rock to scissors, paper to rock, and scissors to paper." width="100%"}
+
+![The relation $P$, "is a parent of".](../images/functions-parent.svg){#fig-function-or-not-p fig-alt="Arrow diagram from F to F, both columns listing Ada, Ben, Cora, Dev, and Eva.
+Two arrows, in orange, leave Ada: to Ben and to Cora.
+One arrow leaves Ben, to Dev, and one leaves Cora, to Eva.
+Dev and Eva, in orange on the left, have no arrows." width="100%"}
+
+A [relation](@mcs:def-relation) that is the [graph](@mcs:def-graph) of a function and one that is not.
+The places where $P$ fails are in orange.
+
+:::
+
+:::

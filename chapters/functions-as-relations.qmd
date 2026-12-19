@@ -41,6 +41,10 @@ The exercises, the other examples, the Racket functions and the proofs are new.
 
 {{< slidebreak >}}
 
+{{< include _subfiles/relations/_graph-length-figure_exm.qmd >}}
+
+{{< slidebreak >}}
+
 {{< include _subfiles/relations/_graph-words_rem.qmd >}}
 
 {{< slidebreak >}}
@@ -54,6 +58,10 @@ The exercises, the other examples, the Racket functions and the proofs are new.
 {{< slidebreak >}}
 
 {{< include _subfiles/relations/_function-or-not_exm.qmd >}}
+
+{{< slidebreak >}}
+
+{{< include _subfiles/relations/_function-or-not-figure_exm.qmd >}}
 
 {{< slidebreak >}}
 
@@ -81,11 +89,19 @@ The exercises, the other examples, the Racket functions and the proofs are new.
 
 {{< slidebreak >}}
 
+{{< include _subfiles/relations/_injective-figure_exm.qmd >}}
+
+{{< slidebreak >}}
+
 {{< include _subfiles/relations/_surjective_def.qmd >}}
 
 {{< slidebreak >}}
 
 {{< include _subfiles/relations/_surjective_exm.qmd >}}
+
+{{< slidebreak >}}
+
+{{< include _subfiles/relations/_surjective-figure_exm.qmd >}}
 
 {{< slidebreak >}}
 
@@ -98,6 +114,10 @@ The exercises, the other examples, the Racket functions and the proofs are new.
 {{< slidebreak >}}
 
 {{< include _subfiles/relations/_bijective_exm.qmd >}}
+
+{{< slidebreak >}}
+
+{{< include _subfiles/relations/_bijective-figure_exm.qmd >}}
 
 # References {.unnumbered}
 

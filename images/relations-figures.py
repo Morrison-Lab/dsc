@@ -1,4 +1,5 @@
-"""Draw the figures of chapters/relations.qmd and chapters/equivalence-relations.qmd.
+"""Draw the figures of chapters/relations.qmd, chapters/equivalence-relations.qmd
+and chapters/functions-as-relations.qmd.
 
 Usage: python3 images/relations-figures.py images/
 """
@@ -270,3 +271,124 @@ for n in range(-6, 9):
 ax.set_xlim(-9.2, 10.0)
 ax.set_ylim(-0.5, 2.5)
 save_svg(fig, ax, "relations-mod-three.svg")
+
+
+# Arrow diagrams of chapters/functions-as-relations.qmd: inputs in a left
+# column, outputs in a right column, an arrow from each input to each output it
+# is related to. One data unit is one inch, so the boxes fit the words.
+MARK = "#D55E00"  # Okabe-Ito vermilion, for the place where a property fails
+MISSED = "#888888"
+ROW_GAP = 0.34
+ARROW_SPAN = 1.3
+
+
+def column_half_width(items):
+    return 0.06 * max(len(item) for item in items) + 0.16
+
+
+def column(ax, x, items, title):
+    """Draw the box of items, top to bottom at x, under an italic set name; return their positions."""
+    half = column_half_width(items)
+    bottom = -(len(items) - 1) * ROW_GAP
+    ax.add_patch(
+        FancyBboxPatch(
+            (x - half, bottom - 0.2),
+            2 * half,
+            -bottom + 0.4,
+            boxstyle="round,pad=0,rounding_size=0.12",
+            fill=False,
+            lw=1.1,
+            ls="--",
+            ec="#555555",
+        )
+    )
+    ax.text(x, 0.36, title, ha="center", va="center", fontsize=13, style="italic")
+    return {item: (x, -i * ROW_GAP) for i, item in enumerate(items)}
+
+
+def arrow_diagram(name, inputs, outputs, pairs, names, marks=(), missed=()):
+    """Draw the relation pairs from inputs to outputs and save it as name.
+
+    marks: outputs, or inputs prefixed "<", drawn in MARK with their arrows, to
+    show where a function fails to be one or fails to be injective;
+    missed: outputs no arrow reaches, drawn in gray.
+    """
+    left_half, right_half = column_half_width(inputs), column_half_width(outputs)
+    right_x = left_half + ARROW_SPAN + right_half
+    rows = max(len(inputs), len(outputs))
+    fig, ax = plt.subplots(figsize=(right_x + left_half + right_half + 0.2, (rows - 1) * ROW_GAP + 0.8))
+    left = column(ax, 0, inputs, names[0])
+    right = column(ax, right_x, outputs, names[1])
+    for item, (x, y) in left.items():
+        color = MARK if "<" + item in marks else "black"
+        ax.text(x, y, item, ha="center", va="center", fontsize=12, color=color,
+                weight="bold" if color == MARK else "normal")
+    for item, (x, y) in right.items():
+        color = MARK if item in marks else MISSED if item in missed else "black"
+        ax.text(x, y, item, ha="center", va="center", fontsize=12, color=color,
+                weight="bold" if color == MARK else "normal")
+    for a, b in pairs:
+        hit = b in marks or "<" + a in marks
+        ax.add_patch(
+            FancyArrowPatch(
+                (left_half + 0.04, left[a][1]),
+                (right_x - right_half - 0.04, right[b][1]),
+                arrowstyle="-|>",
+                mutation_scale=12,
+                lw=1.8 if hit else 1.1,
+                color=MARK if hit else "black",
+                shrinkA=0,
+                shrinkB=0,
+            )
+        )
+    ax.set_xlim(-left_half - 0.1, right_x + right_half + 0.1)
+    ax.set_ylim(-(rows - 1) * ROW_GAP - 0.25, 0.55)
+    save_svg(fig, ax, name)
+
+
+G_ITEMS = ["rock", "paper", "scissors"]
+B_PAIRS = [("rock", "scissors"), ("scissors", "paper"), ("paper", "rock")]
+F_ITEMS = ["Ada", "Ben", "Cora", "Dev", "Eva"]
+P_PAIRS = [("Ada", "Ben"), ("Ada", "Cora"), ("Ben", "Dev"), ("Cora", "Eva")]
+K_LENGTHS = {"if": 2, "let": 3, "cond": 4, "list": 4, "cons": 4, "define": 6}
+LEN_PAIRS = [(w, str(n)) for w, n in K_LENGTHS.items()]
+LEN_OUTPUTS = [str(n) for n in range(7)] + ["..."]
+NATURALS = r"$\mathbb{N}$"
+
+# The function b and the relation P (exm-function-or-not-figure); b again in
+# exm-surjective-figure and exm-bijective-figure.
+arrow_diagram("functions-b.svg", G_ITEMS, G_ITEMS, B_PAIRS, ("G", "G"))
+arrow_diagram("functions-parent.svg", F_ITEMS, F_ITEMS, P_PAIRS, ("F", "F"),
+              marks=("<Ada", "<Dev", "<Eva"))
+
+# dup on four short strings, and len_K with its collision at 4 (exm-injective-figure).
+arrow_diagram("functions-dup.svg", ["0", "1", "01", "10"], ["00", "11", "0101", "1010"],
+              [("0", "00"), ("1", "11"), ("01", "0101"), ("10", "1010")], ("inputs", "outputs"))
+arrow_diagram("functions-len-collision.svg", list(K_LENGTHS), LEN_OUTPUTS, LEN_PAIRS,
+              ("K", NATURALS), marks=("4",))
+# len_K with the outputs it misses (exm-surjective-figure).
+arrow_diagram("functions-len-missed.svg", list(K_LENGTHS), LEN_OUTPUTS, LEN_PAIRS,
+              ("K", NATURALS), missed=("0", "1", "5"))
+# flip on the four strings of length 2 (exm-bijective-figure).
+arrow_diagram("functions-flip.svg", ["00", "01", "10", "11"], ["00", "01", "10", "11"],
+              [("00", "11"), ("01", "10"), ("10", "01"), ("11", "00")], ("inputs", "outputs"))
+
+# The graph of len_K as six points (exm-graph-length-figure).
+fig, ax = plt.subplots(figsize=(4.4, 2.6))
+words = list(K_LENGTHS)
+ax.plot(range(len(words)), list(K_LENGTHS.values()), "o", color="#0072B2", ms=7)
+for i, w in enumerate(words):
+    ax.annotate(f"({w}, {K_LENGTHS[w]})", (i, K_LENGTHS[w]), textcoords="offset points",
+                xytext=(0, 8), ha="center", fontsize=8)
+ax.set_xticks(range(len(words)), words)
+ax.set_yticks(range(8))
+ax.set_ylim(0, 7.5)
+ax.set_xlim(-0.6, len(words) - 0.4)
+ax.grid(axis="y", color="#dddddd", lw=0.6)
+ax.set_xlabel("word $a$ of $K$ (first entry)")
+ax.set_ylabel("length (second entry)")
+plt.rcParams["svg.hashsalt"] = "functions-graph-length.svg"
+graph_path = out_dir / "functions-graph-length.svg"
+fig.savefig(graph_path, bbox_inches="tight", facecolor="white", metadata={"Date": None})
+plt.close(fig)
+graph_path.write_text(re.sub(r"[ \t]*<!--.*?-->\n?", "", graph_path.read_text(), flags=re.S))

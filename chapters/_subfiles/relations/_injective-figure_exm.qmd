@@ -1,0 +1,23 @@
+::: {#exm-injective-figure}
+#### Drawing an injective function and one that is not
+
+@fig-injective draws two functions of @exm-injective-or-not as [arrow diagrams](#def-arrow-diagram).
+In @fig-injective-dup, no two arrows end at the same output.
+In @fig-injective-len, three arrows end at 4,
+so the inputs cond, list, and cons collide.
+
+::: {#fig-injective layout-ncol=2}
+
+![$\operatorname{dup}$ on four strings.](../images/functions-dup.svg){#fig-injective-dup fig-alt="Arrow diagram from four inputs, 0, 1, 01, and 10, to four outputs, 00, 11, 0101, and 1010.
+Each input has one arrow, straight across, and each output receives one arrow." width="100%"}
+
+![$\operatorname{len}_K$.](../images/functions-len-collision.svg){#fig-injective-len fig-alt="Arrow diagram from the six words of K to the natural numbers 0 through 6 followed by dots.
+if goes to 2, let to 3, and define to 6.
+cond, list, and cons all go to 4, and those three arrows and the 4 are in orange." width="100%"}
+
+An [injective function](#def-injective) and a function that is not injective.
+The collision is in orange.
+
+:::
+
+:::

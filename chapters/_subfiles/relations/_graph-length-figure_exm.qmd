@@ -1,0 +1,19 @@
+::: {#exm-graph-length-figure}
+#### Drawing the graph of the length function
+
+@fig-graph-length draws the [graph](@mcs:def-graph) of $\operatorname{len}_K$ from @exm-graph-length as six points,
+one for each pair, with the word across and its length up.
+Each word has exactly one point above it,
+which is what makes the [relation](@mcs:def-relation) the graph of a function.
+
+::: {#fig-graph-length}
+
+![](../images/functions-graph-length.svg){fig-alt="A plot with the six words if, let, cond, list, cons, and define along the horizontal axis and length from 0 to 7 up the vertical axis.
+There is one dot above each word, labeled with its pair: (if, 2), (let, 3), (cond, 4), (list, 4), (cons, 4), and (define, 6).
+The dots for cond, list, and cons are at the same height." width="60%"}
+
+The [graph](@mcs:def-graph) of $\operatorname{len}_K$, one point for each of its six pairs.
+
+:::
+
+:::
