@@ -28,7 +28,7 @@ A loop $g$ at $v_i$ gives one walk $v_i, g, v_i$, and adds 1 to $a_{ii}$.
 
 {{< slidebreak >}}
 
-::: proof
+::: {.proof name="continued"}
 
 **Inductive step.**
 Suppose that $(A_G^r)_{ik}$ is the number of walks of length $r$ from $v_i$ to $v_k$, for all $i$ and $k$.
@@ -43,7 +43,7 @@ so there are $(A_G^r)_{ik} \, a_{kj}$ walks with that $v_k$.
 
 {{< slidebreak >}}
 
-::: proof
+::: {.proof name="continued"}
 
 Adding over $k$, and using the definition of the matrix product (@lads:def-matrix-mult),
 the number of walks of length $r + 1$ from $v_i$ to $v_j$ is
