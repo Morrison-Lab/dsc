@@ -12,7 +12,7 @@
 
 - The inverse of the relation $B$ of @exm-beats is "is beaten by".
   Its directed graph (@def-relation-digraph) is @fig-beats with every arrow reversed,
-  and its matrix (@def-relation-matrix) is the transpose (@lads:def-transpose) of $M_B$ from @exm-relation-matrix:
+  and its [matrix](#def-relation-matrix) is the [transpose](@lads:def-transpose) of $M_B$ from @exm-relation-matrix:
 
   $$
   M_{B^{-1}} =
