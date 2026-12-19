@@ -23,7 +23,7 @@ If $a \sim a'$, then $f(a) = f(a')$, so $f(a') = f(a)$, and $a' \sim a$.
 
 **Transitive.**
 If $a \sim a'$ and $a' \sim a''$, then $f(a) = f(a')$ and $f(a') = f(a'')$,
-so $f(a) = f(a'')$ (@thm-equal-trans), and $a \sim a''$.
+so $f(a) = f(a'')$ (@mds:thm-equal-trans), and $a \sim a''$.
 
 :::
 

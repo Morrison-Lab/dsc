@@ -3,7 +3,7 @@
 
 Let $G$ be a graph (@def-graph-vertices-edges) or a directed graph (@def-directed-graph) with vertices $v_1, \ldots, v_n$
 and adjacency matrix $A_G$ (@def-adjacency-matrix).
-For every integer $r \ge 1$, the entry in row $i$ and column $j$ of the power $A_G^r$ (@def-matrix-power)
+For every integer $r \ge 1$, the entry in row $i$ and column $j$ of the power $A_G^r$ (@lads:def-matrix-power)
 is the number of walks (@def-walk) of length $r$ from $v_i$ to $v_j$.
 
 :::
@@ -32,7 +32,7 @@ Sort these walks by the vertex $v_k$ just before the last edge.
 For each $k$, a walk is made by choosing one of the $(A_G^r)_{ik}$ walks to $v_k$ and one of the $a_{kj}$ edges,
 and different choices give different walks,
 so there are $(A_G^r)_{ik} \, a_{kj}$ walks with that $v_k$.
-Adding over $k$, and using the definition of the matrix product (@def-matrix-mult),
+Adding over $k$, and using the definition of the matrix product (@lads:def-matrix-mult),
 the number of walks of length $r + 1$ from $v_i$ to $v_j$ is
 
 $$

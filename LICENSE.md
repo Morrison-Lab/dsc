@@ -20,7 +20,7 @@ Not covered by either license, and not ours to license:
   are covered by that license, not this one.
   Each such item states its license in a collapsed Source callout added at its end with the item.
   As of 2026-12-17 no item is adapted yet.
-- **Submodules**: `mds/` and `latex-macros/` carry their own licenses.
+- **Submodules**: `latex-macros/` carries its own license.
 - **Vendored extensions** in `_extensions/` carry their own licenses where they include one.
   `_extensions/code-language-labels` and `_extensions/Morrison-Lab/callouty-theorem` have their own MIT `LICENSE` files.
   `coatless-quarto/custom-callout`, by James Joseph Balamuta, publishes no license, so no license here covers it.
