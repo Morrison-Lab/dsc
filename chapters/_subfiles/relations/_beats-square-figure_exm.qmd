@@ -3,7 +3,7 @@
 
 @fig-beats-square draws the arrows of $B^2$ dashed on the [directed graph](#def-directed-graph) of $B$ from @fig-beats.
 Each dashed arrow points the opposite way from a solid one.
-That is because $B^2 = \invn{B}$ (@exm-relation-power).
+The reason is that $B^2 = \invn{B}$ (@exm-relation-power).
 No dashed arrow lies on a solid one.
 So $B^2 \not\subseteq B$,
 which is why $B$ is not [transitive](#def-transitive) (@exm-transitive-composition).
