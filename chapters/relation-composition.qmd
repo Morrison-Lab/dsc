@@ -47,6 +47,10 @@ The exercises, the other examples and the proofs are new.
 
 {{< slidebreak >}}
 
+{{< include _subfiles/relations/_inverse-relation-figure_exm.qmd >}}
+
+{{< slidebreak >}}
+
 {{< include _subfiles/relations/_symmetric-inverse_thm.qmd >}}
 
 {{< slidebreak >}}
@@ -56,6 +60,10 @@ The exercises, the other examples and the proofs are new.
 {{< slidebreak >}}
 
 {{< include _subfiles/relations/_relation-composition_exm.qmd >}}
+
+{{< slidebreak >}}
+
+{{< include _subfiles/relations/_relation-composition-figure_exm.qmd >}}
 
 {{< slidebreak >}}
 
@@ -72,6 +80,10 @@ The exercises, the other examples and the proofs are new.
 {{< slidebreak >}}
 
 {{< include _subfiles/relations/_transitive-composition_exm.qmd >}}
+
+{{< slidebreak >}}
+
+{{< include _subfiles/relations/_beats-square-figure_exm.qmd >}}
 
 # References {.unnumbered}
 

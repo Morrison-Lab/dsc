@@ -1,0 +1,13 @@
+::: {#exm-beats-square-figure}
+#### Drawing a relation and its square
+
+@fig-beats-square draws the arrows of $B^2$ dashed on the directed graph of $B$ from @fig-beats.
+Each dashed arrow runs against a solid one, since $B^2 = B^{-1}$ (@exm-relation-power).
+No dashed arrow lies on a solid one, so $B^2 \not\subseteq B$,
+which is why $B$ is not [transitive](#def-transitive) (@exm-transitive-composition).
+
+![The relation $B$, solid, and $B^2$, dashed.](../images/relations-beats-square.svg){#fig-beats-square fig-alt="Directed graph on rock, paper, and scissors.
+Solid black arrows go from rock to scissors, scissors to paper, and paper to rock.
+Dashed orange arrows go the other way: rock to paper, paper to scissors, and scissors to rock." width="50%"}
+
+:::

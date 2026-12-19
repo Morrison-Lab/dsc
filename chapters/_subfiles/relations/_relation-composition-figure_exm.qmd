@@ -1,0 +1,23 @@
+::: {#exm-relation-composition-figure}
+#### Following two arrows
+
+@fig-relation-composition-chain draws $P$ twice in a row,
+so two arrows in a row from the left column to the right column give a pair of $P \circ P$ (@exm-relation-composition).
+The two such routes start at Ada and are drawn thicker and in orange:
+Ada to Ben to Dev, and Ada to Cora to Eva.
+Every other route stops in the middle column at Dev or Eva, who have no children in $F$.
+@fig-relation-composition-result draws the two pairs that those routes give,
+and @fig-relation-composition shows both steps side by side.
+
+::: {#fig-relation-composition layout-ncol=2}
+
+![$P$ followed by $P$.](../images/relations-parent-chain.svg){#fig-relation-composition-chain fig-alt="Three columns, each listing Ada, Ben, Cora, Dev, and Eva, with the arrows of P from the first column to the second and from the second to the third.
+The arrows from Ada to Ben and Cora, and then from Ben to Dev and Cora to Eva, are thick and orange." width="100%"}
+
+![The composition $P \circ P$.](../images/relations-grandparent.svg){#fig-relation-composition-result fig-alt="Arrow diagram from F to F, both columns listing Ada, Ben, Cora, Dev, and Eva, with arrows from Ada to Dev and from Ada to Eva." width="100%"}
+
+The grandparent relation as two steps of $P$.
+
+:::
+
+:::

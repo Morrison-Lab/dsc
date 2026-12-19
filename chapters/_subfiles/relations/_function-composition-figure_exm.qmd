@@ -1,0 +1,19 @@
+::: {#exm-function-composition-figure}
+#### The order of a composition
+
+@fig-function-composition draws the two compositions of $\operatorname{flip}$ and $\operatorname{pad}$ from @exm-function-composition on the strings 0 and 1.
+In @fig-flip-after-pad, $\operatorname{pad}$ acts first.
+@fig-pad-after-flip takes them in the other order.
+The two compositions send 1 to different strings: $\operatorname{flip} \circ \operatorname{pad}$ sends it to 01, and $\operatorname{pad} \circ \operatorname{flip}$ sends it to 00.
+
+::: {#fig-function-composition layout-ncol=2}
+
+![$\operatorname{flip} \circ \operatorname{pad}$.](../images/functions-flip-after-pad.svg){#fig-flip-after-pad fig-alt="Three columns. pad sends 0 to 00 and 1 to 10, then flip sends 00 to 11 and 10 to 01." width="100%"}
+
+![$\operatorname{pad} \circ \operatorname{flip}$.](../images/functions-pad-after-flip.svg){#fig-pad-after-flip fig-alt="Three columns. flip sends 0 to 1 and 1 to 0, then pad sends 1 to 10 and 0 to 00." width="100%"}
+
+Two compositions of the same functions.
+
+:::
+
+:::
