@@ -1,0 +1,20 @@
+::: {#exm-partial-orders}
+#### Partial orders and relations that are not
+
+- The relation $\le$ on $\reals$ is a [partial order](#def-partial-order).
+  It is reflexive by @exm-reflexive and transitive by @exm-transitive.
+  It is antisymmetric, since $a \le b$ and $b \le a$ together give $a = b$.
+- For a set $U$, the relation $\subseteq$ (@mcs:def-subset) on the power set $\powerset{U}$ (@mcs:def-power-set) is a partial order.
+  It is reflexive by @mcs:thm-subset-reflexive, transitive by @mcs:thm-subset-transitive,
+  and antisymmetric by @exm-antisymmetric-or-not.
+- The relation "divides" (@mcs:def-divides) on $\posints$ is a partial order.
+  Every positive integer $a$ divides itself, since $a = 1 \cdot a$.
+  If $a \divides b$ and $b \divides a$, then $a \le b$ and $b \le a$, so $a = b$.
+  If $a \divides b$ and $b \divides c$, write $b = j a$ and $c = k b$;
+  then $c = (k j) a$, so $a \divides c$.
+- The relation $<$ on $\reals$ is not a partial order, since it is not reflexive (@exm-reflexive).
+- The relation $B$ of @exm-beats is not a partial order, since it is not reflexive (@exm-reflexive-or-not).
+
+<!-- no-figure: the example checks three properties of five relations; the Hasse diagram example draws one of them -->
+
+:::

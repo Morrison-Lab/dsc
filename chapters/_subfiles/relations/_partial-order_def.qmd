@@ -1,0 +1,8 @@
+::: {#def-partial-order}
+#### Partial order
+
+Let $R$ be a relation on a set $S$ (@rem-relation-on-set).
+The relation $R$ is a **partial order** on $S$
+if it is [reflexive](#def-reflexive), [antisymmetric](#def-antisymmetric), and [transitive](#def-transitive) [@wiktionary_partial_order].
+
+:::
