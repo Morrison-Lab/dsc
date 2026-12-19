@@ -7,7 +7,7 @@
 
 Take the [bipartite graph](#def-bipartite) of @exm-matching,
 with the students as $X$ and the projects as $Y$.
-For the set $S$ of Ana, Ben and Cal, shaded in @fig-project-hall,
+For the set $S$ of Ana, Ben, and Cal, shaded in @fig-project-hall,
 the [neighbors](#def-hall-condition) are $N(S) = \set{1, 2, 3}$,
 so $\card{N(S)} = 3 = \card{S}$.
 Checking every subset of $X$ the same way gives no set $S$ with $\card{N(S)} < \card{S}$,
