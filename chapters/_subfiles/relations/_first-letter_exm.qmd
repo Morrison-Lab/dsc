@@ -9,7 +9,8 @@ which is a different partition of the same set.
 
 @fig-two-partitions draws the two partitions one above the other.
 @fig-two-partitions-letter puts let in a box with list.
-@fig-two-partitions-length puts let in a box of its own, and list, cond, and cons in one box.
+@fig-two-partitions-length puts let in a box of its own,
+and list, cond, and cons in one box.
 
 ::: {#fig-two-partitions layout-ncol=1}
 

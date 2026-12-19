@@ -11,11 +11,12 @@
 
 @fig-set-partition draws the three collections of subsets of $K$.
 In @fig-set-partition-first-letter, each word of $K$ is in exactly one box.
-In @fig-set-partition-overlap, let is in two boxes, and in @fig-set-partition-gap, define is in none.
+In @fig-set-partition-overlap, let is in two boxes,
+and in @fig-set-partition-gap, define is in none.
 
 ::: {#fig-set-partition layout-ncol=1}
 
-![The four groups of @sol-first-letter, a partition.](../images/relations-partition-first-letter.svg){#fig-set-partition-first-letter fig-alt="The six words if, let, list, cond, cons, and define in a row.
+![The four groups of @sol-first-letter, a [partition](#def-set-partition).](../images/relations-partition-first-letter.svg){#fig-set-partition-first-letter fig-alt="The six words if, let, list, cond, cons, and define in a row.
 Four outlined boxes hold them: if alone, let with list, cond with cons, and define alone.
 No two boxes overlap, and every word is in a box." width="100%"}
 
