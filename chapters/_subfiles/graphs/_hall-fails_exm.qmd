@@ -12,5 +12,15 @@ By [Hall's theorem](#thm-hall),
 no [matching](#def-matching) [covers](#def-matching-cover) all four students,
 so no assignment gives every student a different project from their list:
 Ana and Ben cannot both get project 1.
+In @fig-project-hall-fails, the two shaded students have only one shaded project between them.
+
+::: {#fig-project-hall-fails}
+
+![](../images/graphs-project-hall-fails.svg){fig-alt="Students Ana, Ben, Cal and Dee in a left column, and projects 1 to 4 in a right column, with a line from each student to each project on the changed lists: Ana to 1, Ben to 1, Cal to 2 and 3, Dee to 3 and 4.
+Ana and Ben are shaded gray, and so is project 1, the only project either is joined to." width="35%"}
+
+The changed [graph](#def-graph-vertices-edges), with $S$ and $N(S)$ shaded.
+
+:::
 
 :::

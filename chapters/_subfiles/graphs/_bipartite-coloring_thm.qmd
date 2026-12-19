@@ -8,9 +8,22 @@ $$
 \paren{G \text{ is bipartite}} \iff \paren{G \text{ is 2-colorable}}.
 $$ {#eq-bipartite-coloring}
 
+@fig-bipartite-columns draws a [bipartite graph](#def-bipartite) with $V_1$ in one column and $V_2$ in the other:
+giving each column its own color gives a [2-coloring](#def-coloring).
+
+::: {#fig-bipartite-columns}
+
+![](../images/graphs-bipartite-columns.svg){fig-alt="Six vertices in two columns.
+The left column, labeled V1, holds a, b and c, each colored 1 and white.
+The right column, labeled V2, holds w, x and y, each colored 2 and light yellow.
+Lines join a to w and x, b to w and y, and c to x and y.
+Every line crosses from one column to the other." width="35%"}
+
+A [bipartite graph](#def-bipartite), with each part given its own color.
+
 :::
 
-::: {.content-hidden when-format="revealjs"}
+:::
 
 {{< slidebreak >}}
 
@@ -32,7 +45,5 @@ so $V_1 \cup V_2 = V$ and $V_1 \cap V_2 = \emptyset$.
 The two endpoints of every edge have different colors,
 so one is in $V_1$ and the other in $V_2$,
 and $G$ is bipartite.
-
-:::
 
 :::
