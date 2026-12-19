@@ -11,7 +11,10 @@
 <link href="../site_libs/quarto-contrib/qwx-a11y-0.2.0/a11y.css" rel="stylesheet">
 <link href="../site_libs/quarto-contrib/code-language-labels-1.0.2/code-language-labels.css" rel="stylesheet">
 <script src="../site_libs/quarto-contrib/rainbow-parens-0.1.0/rainbow-parens.js"></script>
-<link href="../site_libs/quarto-contrib/rainbow-parens-0.1.0/rainbow-parens.css" rel="stylesheet"><meta charset="utf-8">
+<link href="../site_libs/quarto-contrib/rainbow-parens-0.1.0/rainbow-parens.css" rel="stylesheet">
+<script src="../site_libs/quarto-contrib/glightbox/glightbox.min.js"></script>
+<link href="../site_libs/quarto-contrib/glightbox/glightbox.min.css" rel="stylesheet">
+<link href="../site_libs/quarto-contrib/glightbox/lightbox.css" rel="stylesheet"><meta charset="utf-8">
   <meta name="generator" content="quarto-1.11.9">
 
   <title>Discrete Structures for Computing – Equivalence Relations and Partitions</title>
@@ -272,7 +275,7 @@
 <div class="quarto-title-authors">
 </div>
 
-  <p class="date">Last modified: 2026-12-19 05:33:07 (PST)</p>
+  <p class="date">Last modified: 2026-12-19 05:59:25 (PST)</p>
 </section>
 <section class="slide level2">
 
@@ -421,8 +424,24 @@ a - c
 </section>
 <section class="slide level2">
 
+<div id="exm-same-length-classes-figure" class="theorem example">
+<p><span class="theorem-title"><strong>Example 5 (Drawing the classes of “has the same length as”)</strong></span> <a href="#/fig-same-length-classes" class="quarto-xref">Figure&nbsp;1</a> draws the <a href="https://morrison-lab.github.io/mcs/chapters/functions.html#def-relation" class="cross-site-xref">relation</a> <span class="math inline">\(\sim\)</span> of <a href="#/exm-same-length" class="quarto-xref">Example&nbsp;1</a> as a <a href="../chapters/relations.html#def-relation-digraph">directed graph</a>. A dashed line goes around each of the four <a href="#/def-equivalence-class">classes</a> from <a href="#/exm-equivalence-classes" class="quarto-xref">Example&nbsp;4</a>.</p>
+<div id="fig-same-length-classes" class="quarto-float quarto-figure quarto-figure-center" alt="A directed graph on the six words if, let, list, cond, cons, and define. Every word has a loop. The words list, cond, and cons form a triangle with arrows both ways along each side. No arrow joins any other pair of words. Dashed ovals enclose the four classes: if alone, let alone, define alone, and the triangle of list, cond, and cons.">
+<figure class="quarto-float quarto-float-fig">
+<figcaption class="quarto-float-caption-top quarto-float-caption quarto-float-fig" id="fig-same-length-classes-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+Figure&nbsp;1: The <a href="https://morrison-lab.github.io/mcs/chapters/functions.html#def-relation" class="cross-site-xref">relation</a> “has the same length as” on <span class="math inline">\(K\)</span>, with each of its four <a href="#/def-equivalence-class">equivalence classes</a> circled.
+</figcaption>
+<div aria-describedby="fig-same-length-classes-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+<a href="../images/relations-same-length.svg" class="lightbox" data-gallery="quarto-lightbox-gallery-1" title="Figure&nbsp;1: The relation “has the same length as” on K, with each of its four equivalence classes circled."><img data-src="../images/relations-same-length.svg" style="width:55.0%" alt="A directed graph on the six words if, let, list, cond, cons, and define. Every word has a loop. The words list, cond, and cons form a triangle with arrows both ways along each side. No arrow joins any other pair of words. Dashed ovals enclose the four classes: if alone, let alone, define alone, and the triangle of list, cond, and cons."></a>
+</div>
+</figure>
+</div>
+</div>
+</section>
+<section class="slide level2">
+
 <div id="exm-equivalence-class" class="theorem example">
-<p><span class="theorem-title"><strong>Example 5 (Equivalence classes of integers with an even difference)</strong></span> Let <span class="math inline">\(\sim\)</span> be the <a href="#/def-equivalence-relation">equivalence relation</a> of <a href="#/exm-equivalence-relation" class="quarto-xref">Example&nbsp;3</a> on the <a href="https://morrison-lab.github.io/mcs/chapters/divisibility.html#def-integers" class="cross-site-xref">integers</a>. The <a href="#/def-equivalence-class">equivalence class</a> <span class="math inline">\([0]\)</span> holds the integers <span class="math inline">\(b\)</span> with <span class="math inline">\(b - 0\)</span> even, which are the <a href="https://morrison-lab.github.io/mcs/chapters/divisibility.html#def-even-odd" class="cross-site-xref">even integers</a>: <span class="math inline">\([0] = \mathopen{}\left\{\ldots, -4, -2, 0, 2, 4, \ldots\right\}\mathclose{}\)</span>. The class <span class="math inline">\([1]\)</span> holds the integers <span class="math inline">\(b\)</span> with <span class="math inline">\(b - 1\)</span> even, which are the <a href="https://morrison-lab.github.io/mcs/chapters/divisibility.html#def-odd" class="cross-site-xref">odd integers</a>: <span class="math inline">\([1] = \mathopen{}\left\{\ldots, -3, -1, 1, 3, 5, \ldots\right\}\mathclose{}\)</span>. The class <span class="math inline">\([2]\)</span> is the same <a href="https://morrison-lab.github.io/mcs/chapters/sets.html#def-set" class="cross-site-xref">set</a> as <span class="math inline">\([0]\)</span>, since <span class="math inline">\(2 \sim 0\)</span>.</p>
+<p><span class="theorem-title"><strong>Example 6 (Equivalence classes of integers with an even difference)</strong></span> Let <span class="math inline">\(\sim\)</span> be the <a href="#/def-equivalence-relation">equivalence relation</a> of <a href="#/exm-equivalence-relation" class="quarto-xref">Example&nbsp;3</a> on the <a href="https://morrison-lab.github.io/mcs/chapters/divisibility.html#def-integers" class="cross-site-xref">integers</a>. The <a href="#/def-equivalence-class">equivalence class</a> <span class="math inline">\([0]\)</span> holds the integers <span class="math inline">\(b\)</span> with <span class="math inline">\(b - 0\)</span> even, which are the <a href="https://morrison-lab.github.io/mcs/chapters/divisibility.html#def-even-odd" class="cross-site-xref">even integers</a>: <span class="math inline">\([0] = \mathopen{}\left\{\ldots, -4, -2, 0, 2, 4, \ldots\right\}\mathclose{}\)</span>. The class <span class="math inline">\([1]\)</span> holds the integers <span class="math inline">\(b\)</span> with <span class="math inline">\(b - 1\)</span> even, which are the <a href="https://morrison-lab.github.io/mcs/chapters/divisibility.html#def-odd" class="cross-site-xref">odd integers</a>: <span class="math inline">\([1] = \mathopen{}\left\{\ldots, -3, -1, 1, 3, 5, \ldots\right\}\mathclose{}\)</span>. The class <span class="math inline">\([2]\)</span> is the same <a href="https://morrison-lab.github.io/mcs/chapters/sets.html#def-set" class="cross-site-xref">set</a> as <span class="math inline">\([0]\)</span>, since <span class="math inline">\(2 \sim 0\)</span>.</p>
 </div>
 </section>
 <section class="slide level2">
@@ -449,7 +468,17 @@ a - c
 <p><span class="math display">\[
 {\mathopen{}\left\{\text{if}\right\}\mathclose{}}, \quad {\mathopen{}\left\{\text{let}, \text{list}\right\}\mathclose{}}, \quad {\mathopen{}\left\{\text{cond}, \text{cons}\right\}\mathclose{}}, \quad {\mathopen{}\left\{\text{define}\right\}\mathclose{}}.
 \]</span></p>
-<p>Every word of <span class="math inline">\(K\)</span> is in one of them, and no word is in two.</p>
+<p>Every word of <span class="math inline">\(K\)</span> is in one of them, and no word is in two, as the boxes of <a href="#/fig-first-letter-groups" class="quarto-xref">Figure&nbsp;2</a> show.</p>
+<div id="fig-first-letter-groups" class="quarto-float quarto-figure quarto-figure-center" alt="The six words if, let, list, cond, cons, and define in a row. Four outlined boxes hold them: if alone, let with list, cond with cons, and define alone. No two boxes overlap, and every word is in a box.">
+<figure class="quarto-float quarto-float-fig">
+<figcaption class="quarto-float-caption-top quarto-float-caption quarto-float-fig" id="fig-first-letter-groups-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+Figure&nbsp;2: The words of <span class="math inline">\(K\)</span> in four groups, one for each first letter.
+</figcaption>
+<div aria-describedby="fig-first-letter-groups-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+<a href="../images/relations-partition-first-letter.svg" class="lightbox" data-gallery="quarto-lightbox-gallery-2" title="Figure&nbsp;2: The words of K in four groups, one for each first letter."><img data-src="../images/relations-partition-first-letter.svg" style="width:70.0%" alt="The six words if, let, list, cond, cons, and define in a row. Four outlined boxes hold them: if alone, let with list, cond with cons, and define alone. No two boxes overlap, and every word is in a box."></a>
+</div>
+</figure>
+</div>
 </div>
 </section>
 <section class="slide level2">
@@ -467,13 +496,54 @@ a - c
 <section class="slide level2">
 
 <div id="exm-set-partition" class="theorem example">
-<p><span class="theorem-title"><strong>Example 6 (Partitions and collections that are not partitions)</strong></span> &nbsp;</p>
+<p><span class="theorem-title"><strong>Example 7 (Partitions and collections that are not partitions)</strong></span> &nbsp;</p>
 <ul>
 <li>The four groups of <a href="#/sol-first-letter" class="quarto-xref">Solution&nbsp;2</a> are a partition (<a href="#/def-set-partition" class="quarto-xref">Definition&nbsp;3</a>) of <span class="math inline">\(K\)</span>.</li>
 <li>The collection <span class="math inline">\({\mathopen{}\left\{{\mathopen{}\left\{\text{if}, \text{let}\right\}\mathclose{}}, {\mathopen{}\left\{\text{let}, \text{list}, \text{cond}, \text{cons}, \text{define}\right\}\mathclose{}}\right\}\mathclose{}}\)</span> is not a partition of <span class="math inline">\(K\)</span>, since let is in both of its sets.</li>
 <li>The collection <span class="math inline">\({\mathopen{}\left\{{\mathopen{}\left\{\text{if}\right\}\mathclose{}}, {\mathopen{}\left\{\text{let}, \text{list}\right\}\mathclose{}}, {\mathopen{}\left\{\text{cond}, \text{cons}\right\}\mathclose{}}\right\}\mathclose{}}\)</span> is not a partition of <span class="math inline">\(K\)</span>, since define is in none of its sets.</li>
 <li>The set of even integers and the set of odd integers (<a href="https://morrison-lab.github.io/mcs/chapters/divisibility.html#def-even-odd" class="cross-site-xref">Definition&nbsp;5 in Divisibility (Math for Computer Science)</a>) form a partition of <span class="math inline">\(\mathbb{Z}\)</span>, since every integer is even or odd, and none is both.</li>
 </ul>
+</div>
+</section>
+<section class="slide level2">
+
+<div id="exm-set-partition-figure" class="theorem example">
+<p><span class="theorem-title"><strong>Example 8 (Drawing two collections that are not partitions)</strong></span> <a href="#/fig-set-partition" class="quarto-xref">Figure&nbsp;3</a> draws the two collections of <a href="#/exm-set-partition" class="quarto-xref">Example&nbsp;7</a> that are not <a href="#/def-set-partition">partitions</a> of <span class="math inline">\(K\)</span>. In <a href="#/fig-set-partition-overlap" class="quarto-xref">Figure&nbsp;3 (a)</a>, let is in two boxes. In <a href="#/fig-set-partition-gap" class="quarto-xref">Figure&nbsp;3 (b)</a>, define is in no box.</p>
+<div id="fig-set-partition" class="quarto-layout-panel">
+<figure class="quarto-float quarto-float-fig">
+<figcaption class="quarto-float-caption-top quarto-float-caption quarto-float-fig" id="fig-set-partition-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+Figure&nbsp;3: Two collections of subsets of the set <span class="math inline">\(K\)</span> of words that are not <a href="#/def-set-partition">partitions</a> of <span class="math inline">\(K\)</span>.
+</figcaption>
+<div aria-describedby="fig-set-partition-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+<div class="quarto-layout-row">
+<div class="quarto-layout-cell-subref quarto-layout-cell" data-ref-parent="fig-set-partition" style="flex-basis: 50.0%;justify-content: flex-start;">
+<div id="fig-set-partition-overlap" class="quarto-float quarto-figure quarto-figure-center" alt="The six words if, let, list, cond, cons, and define in a row. A solid box holds if and let. A dashed box holds let, list, cond, cons, and define, so the two boxes overlap at let.">
+<figure class="quarto-float quarto-subfloat-fig">
+<figcaption class="quarto-float-caption-top quarto-subfloat-caption quarto-subfloat-fig" id="fig-set-partition-overlap-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+(a) The sets overlap: let is in both boxes.
+</figcaption>
+<div aria-describedby="fig-set-partition-overlap-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+<a href="../images/relations-partition-overlap.svg" class="lightbox" data-gallery="fig-set-partition" title="Figure&nbsp;3&nbsp;(a): The sets overlap: let is in both boxes."><img data-src="../images/relations-partition-overlap.svg" style="width:100.0%" data-ref-parent="fig-set-partition" alt="The six words if, let, list, cond, cons, and define in a row. A solid box holds if and let. A dashed box holds let, list, cond, cons, and define, so the two boxes overlap at let."></a>
+</div>
+</figure>
+</div>
+</div>
+<div class="quarto-layout-cell-subref quarto-layout-cell" data-ref-parent="fig-set-partition" style="flex-basis: 50.0%;justify-content: flex-start;">
+<div id="fig-set-partition-gap" class="quarto-float quarto-figure quarto-figure-center" alt="The same six words. Three boxes hold if alone, let with list, and cond with cons. The word define stands outside every box, labeled in no set.">
+<figure class="quarto-float quarto-subfloat-fig">
+<figcaption class="quarto-float-caption-top quarto-subfloat-caption quarto-subfloat-fig" id="fig-set-partition-gap-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+(b) The sets leave a gap: define is in no box.
+</figcaption>
+<div aria-describedby="fig-set-partition-gap-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+<a href="../images/relations-partition-gap.svg" class="lightbox" data-gallery="fig-set-partition" title="Figure&nbsp;3&nbsp;(b): The sets leave a gap: define is in no box."><img data-src="../images/relations-partition-gap.svg" style="width:100.0%" data-ref-parent="fig-set-partition" alt="The same six words. Three boxes hold if alone, let with list, and cond with cons. The word define stands outside every box, labeled in no set."></a>
+</div>
+</figure>
+</div>
+</div>
+</div>
+</div>
+</figure>
+</div>
 </div>
 </section>
 <section class="slide level2">
@@ -497,8 +567,8 @@ a - c
 <section class="slide level2">
 
 <div id="exm-congruence-mod-three-classes" class="theorem example">
-<p><span class="theorem-title"><strong>Example 7 (The three classes of congruence modulo 3)</strong></span> &nbsp;</p>
-<!-- no-figure: three infinite sets listed in roster notation; nothing to plot -->
+<p><span class="theorem-title"><strong>Example 9 (The three classes of congruence modulo 3)</strong></span> &nbsp;</p>
+<!-- no-figure: the next example draws these sets, on a slide of its own so each slide fits the screen -->
 <p>By <a href="https://morrison-lab.github.io/mcs/chapters/divisibility.html#thm-quotient-remainder" class="cross-site-xref">Theorem&nbsp;1 in Divisibility (Math for Computer Science)</a>, every <a href="https://morrison-lab.github.io/mcs/chapters/divisibility.html#def-integers" class="cross-site-xref">integer</a> has exactly one <a href="https://morrison-lab.github.io/mcs/chapters/divisibility.html#def-remainder" class="cross-site-xref">remainder</a> modulo <span class="math inline">\(3\)</span>, and it is <span class="math inline">\(0\)</span>, <span class="math inline">\(1\)</span> or <span class="math inline">\(2\)</span>. So the sets</p>
 <p><span id="eq-mod-three-classes"><span class="math display">\[
 \begin{aligned}
@@ -512,8 +582,65 @@ R_2 &amp;= \mathopen{}\left\{\ldots, -4, -1, 2, 5, 8, \ldots\right\}\mathclose{}
 </section>
 <section class="slide level2">
 
+<div id="exm-mod-three-classes-figure" class="theorem example">
+<p><span class="theorem-title"><strong>Example 10 (Drawing the three classes of congruence modulo 3)</strong></span> <a href="#/fig-mod-three-classes" class="quarto-xref">Figure&nbsp;4</a> puts each integer from <span class="math inline">\(-6\)</span> to <span class="math inline">\(8\)</span> in the row of its set from <a href="#/exm-congruence-mod-three-classes" class="quarto-xref">Example&nbsp;9</a>.</p>
+<div id="fig-mod-three-classes" class="quarto-float quarto-figure quarto-figure-center" alt="Three rows of integers, labeled R0, R1, and R2, each in its own outlined box. Each integer from -6 to 8 sits in exactly one row, lined up with its place on the number line. R0 holds -6, -3, 0, 3, and 6. R1 holds -5, -2, 1, 4, and 7. R2 holds -4, -1, 2, 5, and 8. Each row ends with an ellipsis on both sides, since it goes on forever.">
+<figure class="quarto-float quarto-float-fig">
+<figcaption class="quarto-float-caption-top quarto-float-caption quarto-float-fig" id="fig-mod-three-classes-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+Figure&nbsp;4: The integers from <span class="math inline">\(-6\)</span> to <span class="math inline">\(8\)</span>, each in the one set <span class="math inline">\(R_0\)</span>, <span class="math inline">\(R_1\)</span>, or <span class="math inline">\(R_2\)</span> that holds it.
+</figcaption>
+<div aria-describedby="fig-mod-three-classes-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+<a href="../images/relations-mod-three.svg" class="lightbox" data-gallery="quarto-lightbox-gallery-5" title="Figure&nbsp;4: The integers from -6 to 8, each in the one set R_0, R_1, or R_2 that holds it."><img data-src="../images/relations-mod-three.svg" style="width:100.0%" alt="Three rows of integers, labeled R0, R1, and R2, each in its own outlined box. Each integer from -6 to 8 sits in exactly one row, lined up with its place on the number line. R0 holds -6, -3, 0, 3, and 6. R1 holds -5, -2, 1, 4, and 7. R2 holds -4, -1, 2, 5, and 8. Each row ends with an ellipsis on both sides, since it goes on forever."></a>
+</div>
+</figure>
+</div>
+</div>
+</section>
+<section class="slide level2">
+
 <div id="exm-first-letter" class="theorem example">
-<p><span class="theorem-title"><strong>Example 8 (Starting with the same letter)</strong></span> By <a href="#/thm-partition-equivalence" class="quarto-xref">Theorem&nbsp;4</a>, the partition of <span class="math inline">\(K\)</span> in <a href="#/sol-first-letter" class="quarto-xref">Solution&nbsp;2</a> gives the equivalence relation “starts with the same letter as”, whose equivalence classes are the four groups. For example, <span class="math inline">\([\text{let}] = {\mathopen{}\left\{\text{let}, \text{list}\right\}\mathclose{}}\)</span>. By <a href="#/thm-classes-partition" class="quarto-xref">Theorem&nbsp;3</a>, the relation “has the same length as” of <a href="#/exm-same-length" class="quarto-xref">Example&nbsp;1</a> gives the partition of <span class="math inline">\(K\)</span> into its four classes from <a href="#/exm-equivalence-classes" class="quarto-xref">Example&nbsp;4</a>, which is a different partition of the same set.</p>
+<p><span class="theorem-title"><strong>Example 11 (Starting with the same letter)</strong></span> By <a href="#/thm-partition-equivalence" class="quarto-xref">Theorem&nbsp;4</a>, the partition of <span class="math inline">\(K\)</span> in <a href="#/sol-first-letter" class="quarto-xref">Solution&nbsp;2</a> gives the equivalence relation “starts with the same letter as”, whose equivalence classes are the four groups. For example, <span class="math inline">\([\text{let}] = {\mathopen{}\left\{\text{let}, \text{list}\right\}\mathclose{}}\)</span>. By <a href="#/thm-classes-partition" class="quarto-xref">Theorem&nbsp;3</a>, the relation “has the same length as” of <a href="#/exm-same-length" class="quarto-xref">Example&nbsp;1</a> gives the partition of <span class="math inline">\(K\)</span> into its four classes from <a href="#/exm-equivalence-classes" class="quarto-xref">Example&nbsp;4</a>, which is a different partition of the same set.</p>
+</div>
+</section>
+<section class="slide level2">
+
+<div id="exm-two-partitions-figure" class="theorem example">
+<p><span class="theorem-title"><strong>Example 12 (Drawing two partitions of the same set)</strong></span> <a href="#/fig-two-partitions" class="quarto-xref">Figure&nbsp;5</a> draws the two <a href="#/def-set-partition">partitions</a> of <a href="#/exm-first-letter" class="quarto-xref">Example&nbsp;11</a> side by side. <a href="#/fig-two-partitions-letter" class="quarto-xref">Figure&nbsp;5 (a)</a> puts let in a box with list. <a href="#/fig-two-partitions-length" class="quarto-xref">Figure&nbsp;5 (b)</a> puts let in a box of its own, and list, cond, and cons in one box.</p>
+<div id="fig-two-partitions" class="quarto-layout-panel">
+<figure class="quarto-float quarto-float-fig">
+<figcaption class="quarto-float-caption-top quarto-float-caption quarto-float-fig" id="fig-two-partitions-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+Figure&nbsp;5: Two <a href="#/def-set-partition">partitions</a> of the set <span class="math inline">\(K\)</span> of words, each from its own <a href="#/def-equivalence-relation">equivalence relation</a>. Both have four sets, but only if and define are alone in both.
+</figcaption>
+<div aria-describedby="fig-two-partitions-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+<div class="quarto-layout-row">
+<div class="quarto-layout-cell-subref quarto-layout-cell" data-ref-parent="fig-two-partitions" style="flex-basis: 50.0%;justify-content: flex-start;">
+<div id="fig-two-partitions-letter" class="quarto-float quarto-figure quarto-figure-center" alt="The six words if, let, list, cond, cons, and define in a row, in four boxes: if alone, let with list, cond with cons, and define alone.">
+<figure class="quarto-float quarto-subfloat-fig">
+<figcaption class="quarto-float-caption-top quarto-subfloat-caption quarto-subfloat-fig" id="fig-two-partitions-letter-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+(a) The classes of “starts with the same letter as”.
+</figcaption>
+<div aria-describedby="fig-two-partitions-letter-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+<a href="../images/relations-partition-first-letter.svg" class="lightbox" data-gallery="fig-two-partitions" title="Figure&nbsp;5&nbsp;(a): The classes of “starts with the same letter as”."><img data-src="../images/relations-partition-first-letter.svg" style="width:100.0%" data-ref-parent="fig-two-partitions" alt="The six words if, let, list, cond, cons, and define in a row, in four boxes: if alone, let with list, cond with cons, and define alone."></a>
+</div>
+</figure>
+</div>
+</div>
+<div class="quarto-layout-cell-subref quarto-layout-cell" data-ref-parent="fig-two-partitions" style="flex-basis: 50.0%;justify-content: flex-start;">
+<div id="fig-two-partitions-length" class="quarto-float quarto-figure quarto-figure-center" alt="The same six words in four boxes: if alone, let alone, define alone, and list, cond, and cons together.">
+<figure class="quarto-float quarto-subfloat-fig">
+<figcaption class="quarto-float-caption-top quarto-subfloat-caption quarto-subfloat-fig" id="fig-two-partitions-length-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+(b) The classes of “has the same length as”.
+</figcaption>
+<div aria-describedby="fig-two-partitions-length-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+<a href="../images/relations-partition-length.svg" class="lightbox" data-gallery="fig-two-partitions" title="Figure&nbsp;5&nbsp;(b): The classes of “has the same length as”."><img data-src="../images/relations-partition-length.svg" style="width:100.0%" data-ref-parent="fig-two-partitions" alt="The same six words in four boxes: if alone, let alone, define alone, and list, cond, and cons together."></a>
+</div>
+</figure>
+</div>
+</div>
+</div>
+</div>
+</figure>
+</div>
 </div>
 </section></section>
 <section>
@@ -1221,6 +1348,38 @@ window.addEventListener("load", alignEquationAnchorsWithDefault);
         }
       });
       </script>
+    <script>var lightboxQuarto = GLightbox({"closeEffect":"zoom","descPosition":"bottom","loop":false,"openEffect":"zoom","selector":".lightbox"});
+    (function() {
+      let previousOnload = window.onload;
+      window.onload = () => {
+        if (previousOnload) {
+          previousOnload();
+        }
+        lightboxQuarto.on('slide_before_load', (data) => {
+          const { slideIndex, slideNode, slideConfig, player, trigger } = data;
+          const href = trigger.getAttribute('href');
+          if (href !== null) {
+            const imgEl = window.document.querySelector(`a[href="${href}"] img`);
+            if (imgEl !== null) {
+              const srcAttr = imgEl.getAttribute("src");
+              if (srcAttr && srcAttr.startsWith("data:")) {
+                slideConfig.href = srcAttr;
+              }
+            }
+          } 
+        });
+      
+        lightboxQuarto.on('slide_after_load', (data) => {
+          const { slideIndex, slideNode, slideConfig, player, trigger } = data;
+          if (window.Quarto?.typesetMath) {
+            window.Quarto.typesetMath(slideNode);
+          }
+        });
+      
+      };
+      
+    })();
+              </script>
     
 
 </body></html>
