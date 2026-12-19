@@ -23,11 +23,11 @@
 
 ::: {#fig-same-length-classes}
 
-![](../images/relations-same-length.svg){fig-alt="A directed graph on the six words if, let, list, cond, cons and define.
+![](../images/relations-same-length.svg){fig-alt="A directed graph on the six words if, let, list, cond, cons, and define.
 Every word has a loop.
-The words list, cond and cons form a triangle with arrows both ways along each side.
+The words list, cond, and cons form a triangle with arrows both ways along each side.
 No arrow joins any other pair of words.
-Dashed ovals enclose the four classes: if alone, let alone, the triangle list, cond and cons, and define alone." width="100%"}
+Dashed ovals enclose the four classes: if alone, let alone, define alone, and the triangle of list, cond, and cons." width="100%"}
 
 The [relation](@mcs:def-relation) "has the same length as" on $K$, with each of its four [equivalence classes](#def-equivalence-class) circled.
 

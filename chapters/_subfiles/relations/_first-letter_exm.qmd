@@ -8,12 +8,14 @@ By @thm-classes-partition, the relation "has the same length as" of @exm-same-le
 which is a different partition of the same set.
 
 @fig-two-partitions draws the two partitions one above the other.
+@fig-two-partitions-letter puts let in a box with list.
+@fig-two-partitions-length puts let in a box of its own, and list, cond, and cons in one box.
 
 ::: {#fig-two-partitions layout-ncol=1}
 
-![The classes of "starts with the same letter as".](../images/relations-partition-first-letter.svg){#fig-two-partitions-letter fig-alt="The six words if, let, list, cond, cons and define in a row, in four boxes: if alone, let with list, cond with cons, and define alone." width="100%"}
+![The classes of "starts with the same letter as".](../images/relations-partition-first-letter.svg){#fig-two-partitions-letter fig-alt="The six words if, let, list, cond, cons, and define in a row, in four boxes: if alone, let with list, cond with cons, and define alone." width="100%"}
 
-![The classes of "has the same length as".](../images/relations-partition-length.svg){#fig-two-partitions-length fig-alt="The same six words in four boxes: if alone, let alone, list with cond and cons, and define alone." width="100%"}
+![The classes of "has the same length as".](../images/relations-partition-length.svg){#fig-two-partitions-length fig-alt="The same six words in four boxes: if alone, let alone, define alone, and list, cond, and cons together." width="100%"}
 
 Two [partitions](#def-set-partition) of the set $K$ of words, each from its own [equivalence relation](#def-equivalence-relation).
 Both have four sets, but only if and define are alone in both.
