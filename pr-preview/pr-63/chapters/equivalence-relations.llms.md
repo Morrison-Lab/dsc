@@ -6,7 +6,7 @@ Equivalence relations, equivalence classes, and the partitions they make
 
 Published
 
-Last modified: 2026-12-19 05:19:20 (PST)
+Last modified: 2026-12-19 05:38:20 (PST)
 
 > **NOTE:**
 >
@@ -136,8 +136,10 @@ Last modified: 2026-12-19 05:19:20 (PST)
 >   $$[0.25] = {\mathopen{}\left\{0.25 + n : n \in \mathbb{Z}\right\}\mathclose{}} = {\mathopen{}\left\{\ldots, -1.75, -0.75, 0.25, 1.25, 2.25, \ldots\right\}\mathclose{}}.$$
 >
 >   The class $[3.25]$ is the same set, and the class $[0]$ is the set of integers.
+
+> **NOTE:**
 >
-> [Figure 1](#fig-same-length-classes) draws the first relation as a [directed graph](../chapters/relations.llms.md#def-relation-digraph), with a dashed line around each class.
+> **Example 5 (Drawing the classes of “has the same length as”)** [Figure 1](#fig-same-length-classes) draws the [relation](https://morrison-lab.github.io/mcs/chapters/functions.html#def-relation) $\sim$ of [Example 1](#exm-same-length) as a [directed graph](../chapters/relations.llms.md#def-relation-digraph). A dashed line goes around each of the four [classes](#def-equivalence-class) from [Example 4](#exm-equivalence-classes).
 >
 > [![A directed graph on the six words if, let, list, cond, cons, and define. Every word has a loop. The words list, cond, and cons form a triangle with arrows both ways along each side. No arrow joins any other pair of words. Dashed ovals enclose the four classes: if alone, let alone, define alone, and the triangle of list, cond, and cons.](../images/relations-same-length.svg)](../images/relations-same-length.svg "Figure 1: The relation “has the same length as” on K, with each of its four equivalence classes circled.")
 >
@@ -145,7 +147,7 @@ Last modified: 2026-12-19 05:19:20 (PST)
 
 > **NOTE:**
 >
-> **Example 5 (Equivalence classes of integers with an even difference)** Let $\sim$ be the [equivalence relation](#def-equivalence-relation) of [Example 3](#exm-equivalence-relation) on the [integers](https://morrison-lab.github.io/mcs/chapters/divisibility.html#def-integers). The [equivalence class](#def-equivalence-class) $[0]$ holds the integers $b$ with $b - 0$ even, which are the [even integers](https://morrison-lab.github.io/mcs/chapters/divisibility.html#def-even-odd): $[0] = \mathopen{}\left\{\ldots, -4, -2, 0, 2, 4, \ldots\right\}\mathclose{}$. The class $[1]$ holds the integers $b$ with $b - 1$ even, which are the [odd integers](https://morrison-lab.github.io/mcs/chapters/divisibility.html#def-odd): $[1] = \mathopen{}\left\{\ldots, -3, -1, 1, 3, 5, \ldots\right\}\mathclose{}$. The class $[2]$ is the same [set](https://morrison-lab.github.io/mcs/chapters/sets.html#def-set) as $[0]$, since $2 \sim 0$.
+> **Example 6 (Equivalence classes of integers with an even difference)** Let $\sim$ be the [equivalence relation](#def-equivalence-relation) of [Example 3](#exm-equivalence-relation) on the [integers](https://morrison-lab.github.io/mcs/chapters/divisibility.html#def-integers). The [equivalence class](#def-equivalence-class) $[0]$ holds the integers $b$ with $b - 0$ even, which are the [even integers](https://morrison-lab.github.io/mcs/chapters/divisibility.html#def-even-odd): $[0] = \mathopen{}\left\{\ldots, -4, -2, 0, 2, 4, \ldots\right\}\mathclose{}$. The class $[1]$ holds the integers $b$ with $b - 1$ even, which are the [odd integers](https://morrison-lab.github.io/mcs/chapters/divisibility.html#def-odd): $[1] = \mathopen{}\left\{\ldots, -3, -1, 1, 3, 5, \ldots\right\}\mathclose{}$. The class $[2]$ is the same [set](https://morrison-lab.github.io/mcs/chapters/sets.html#def-set) as $[0]$, since $2 \sim 0$.
 
 > **NOTE:**
 >
@@ -172,7 +174,11 @@ Last modified: 2026-12-19 05:19:20 (PST)
 >
 > $${\mathopen{}\left\{\text{if}\right\}\mathclose{}}, \quad {\mathopen{}\left\{\text{let}, \text{list}\right\}\mathclose{}}, \quad {\mathopen{}\left\{\text{cond}, \text{cons}\right\}\mathclose{}}, \quad {\mathopen{}\left\{\text{define}\right\}\mathclose{}}.$$
 >
-> Every word of $K$ is in one of them, and no word is in two.
+> Every word of $K$ is in one of them, and no word is in two, as the boxes of [Figure 2](#fig-first-letter-groups) show.
+>
+> [![The six words if, let, list, cond, cons, and define in a row. Four outlined boxes hold them: if alone, let with list, cond with cons, and define alone. No two boxes overlap, and every word is in a box.](../images/relations-partition-first-letter.svg)](../images/relations-partition-first-letter.svg "Figure 2: The words of K in four groups, one for each first letter.")
+>
+> Figure 2: The words of $K$ in four groups, one for each first letter.
 
 > **NOTE:**
 >
@@ -186,28 +192,26 @@ Last modified: 2026-12-19 05:19:20 (PST)
 
 > **NOTE:**
 >
-> **Example 6 (Partitions and collections that are not partitions)**  
+> **Example 7 (Partitions and collections that are not partitions)**  
 >
 > - The four groups of [Solution 2](#sol-first-letter) are a partition ([Definition 3](#def-set-partition)) of $K$.
 > - The collection ${\mathopen{}\left\{{\mathopen{}\left\{\text{if}, \text{let}\right\}\mathclose{}}, {\mathopen{}\left\{\text{let}, \text{list}, \text{cond}, \text{cons}, \text{define}\right\}\mathclose{}}\right\}\mathclose{}}$ is not a partition of $K$, since let is in both of its sets.
 > - The collection ${\mathopen{}\left\{{\mathopen{}\left\{\text{if}\right\}\mathclose{}}, {\mathopen{}\left\{\text{let}, \text{list}\right\}\mathclose{}}, {\mathopen{}\left\{\text{cond}, \text{cons}\right\}\mathclose{}}\right\}\mathclose{}}$ is not a partition of $K$, since define is in none of its sets.
 > - The set of even integers and the set of odd integers ([Definition 5 in Divisibility (Math for Computer Science)](https://morrison-lab.github.io/mcs/chapters/divisibility.html#def-even-odd)) form a partition of $\mathbb{Z}$, since every integer is even or odd, and none is both.
+
+> **NOTE:**
 >
-> [Figure 2](#fig-set-partition) draws the three collections of subsets of $K$. In [Figure 2 (a)](#fig-set-partition-first-letter), each word of $K$ is in exactly one box. In [Figure 2 (b)](#fig-set-partition-overlap), let is in two boxes, and in [Figure 2 (c)](#fig-set-partition-gap), define is in none.
+> **Example 8 (Drawing two collections that are not partitions)** [Figure 3](#fig-set-partition) draws the two collections of [Example 7](#exm-set-partition) that are not [partitions](#def-set-partition) of $K$. In [Figure 3 (a)](#fig-set-partition-overlap), let is in two boxes. In [Figure 3 (b)](#fig-set-partition-gap), define is in no box.
 >
-> [![The six words if, let, list, cond, cons, and define in a row. Four outlined boxes hold them: if alone, let with list, cond with cons, and define alone. No two boxes overlap, and every word is in a box.](../images/relations-partition-first-letter.svg)](../images/relations-partition-first-letter.svg "Figure 2 (a): The four groups of Solution 2, a partition.")
+> [![The six words if, let, list, cond, cons, and define in a row. A solid box holds if and let. A dashed box holds let, list, cond, cons, and define, so the two boxes overlap at let.](../images/relations-partition-overlap.svg)](../images/relations-partition-overlap.svg "Figure 3 (a): The sets overlap: let is in both boxes.")
 >
-> \(a\) The four groups of [Solution 2](#sol-first-letter), a [partition](#def-set-partition).
+> \(a\) The sets overlap: let is in both boxes.
 >
-> [![The same six words. A solid box holds if and let. A dashed box holds let, list, cond, cons, and define, so the two boxes overlap at let.](../images/relations-partition-overlap.svg)](../images/relations-partition-overlap.svg "Figure 2 (b): The sets overlap: let is in both boxes.")
+> [![The same six words. Three boxes hold if alone, let with list, and cond with cons. The word define stands outside every box, labeled in no set.](../images/relations-partition-gap.svg)](../images/relations-partition-gap.svg "Figure 3 (b): The sets leave a gap: define is in no box.")
 >
-> \(b\) The sets overlap: let is in both boxes.
+> \(b\) The sets leave a gap: define is in no box.
 >
-> [![The same six words. Three boxes hold if alone, let with list, and cond with cons. The word define stands outside every box, labeled in no set.](../images/relations-partition-gap.svg)](../images/relations-partition-gap.svg "Figure 2 (c): The sets leave a gap: define is in no box.")
->
-> \(c\) The sets leave a gap: define is in no box.
->
-> Figure 2: A [partition](#def-set-partition) of the set $K$ of words, and two collections of sets that are not partitions of $K$.
+> Figure 3: Two collections of subsets of the set $K$ of words that are not [partitions](#def-set-partition) of $K$.
 
 > **NOTE:**
 >
@@ -253,7 +257,9 @@ Last modified: 2026-12-19 05:19:20 (PST)
 
 > **NOTE:**
 >
-> **Example 7 (The three classes of congruence modulo 3)** By [Theorem 1 in Divisibility (Math for Computer Science)](https://morrison-lab.github.io/mcs/chapters/divisibility.html#thm-quotient-remainder), every [integer](https://morrison-lab.github.io/mcs/chapters/divisibility.html#def-integers) has exactly one [remainder](https://morrison-lab.github.io/mcs/chapters/divisibility.html#def-remainder) modulo $3$, and it is $0$, $1$ or $2$. So the sets
+> **Example 9 (The three classes of congruence modulo 3)**  
+>
+> By [Theorem 1 in Divisibility (Math for Computer Science)](https://morrison-lab.github.io/mcs/chapters/divisibility.html#thm-quotient-remainder), every [integer](https://morrison-lab.github.io/mcs/chapters/divisibility.html#def-integers) has exactly one [remainder](https://morrison-lab.github.io/mcs/chapters/divisibility.html#def-remainder) modulo $3$, and it is $0$, $1$ or $2$. So the sets
 >
 > $$\begin{aligned}
 > R_0 &= \mathopen{}\left\{\ldots, -6, -3, 0, 3, 6, \ldots\right\}\mathclose{}, \\
@@ -262,31 +268,33 @@ Last modified: 2026-12-19 05:19:20 (PST)
 > \end{aligned}
 > \tag{1}$$
 >
-> of the integers with remainder $0$, $1$ and $2$ form a [partition](#def-set-partition) of the integers.
->
-> [Figure 3](#fig-mod-three-classes) puts each integer from $-6$ to $8$ in the row of its set.
->
-> [![Three rows of integers, labeled R0, R1, and R2, each in its own outlined box. Each integer from -6 to 8 sits in exactly one row, lined up with its place on the number line. R0 holds -6, -3, 0, 3, and 6. R1 holds -5, -2, 1, 4, and 7. R2 holds -4, -1, 2, 5, and 8. Each row ends with an ellipsis on both sides, since it goes on forever.](../images/relations-mod-three.svg)](../images/relations-mod-three.svg "Figure 3: The integers from -6 to 8, each in the one set R_0, R_1, or R_2 that holds it.")
->
-> Figure 3: The integers from $-6$ to $8$, each in the one set $R_0$, $R_1$, or $R_2$ that holds it.
->
-> Two integers are in the same one of these sets exactly when they have the same remainder modulo $3$, that is, when they are [congruent modulo](https://morrison-lab.github.io/mcs/chapters/divisibility.html#def-congruence) $3$. So by [Theorem 5](#thm-fundamental-equivalence), congruence modulo $3$ is an [equivalence relation](#def-equivalence-relation), the only one whose [classes](#def-equivalence-class) are $R_0$, $R_1$ and $R_2$: $[0] = R_0$, $[1] = R_1$ and $[2] = R_2$.
+> of the integers with remainder $0$, $1$ and $2$ form a [partition](#def-set-partition) of the integers. Two integers are in the same one of these sets exactly when they have the same remainder modulo $3$, that is, when they are [congruent modulo](https://morrison-lab.github.io/mcs/chapters/divisibility.html#def-congruence) $3$. So by [Theorem 5](#thm-fundamental-equivalence), congruence modulo $3$ is an [equivalence relation](#def-equivalence-relation), the only one whose [classes](#def-equivalence-class) are $R_0$, $R_1$ and $R_2$: $[0] = R_0$, $[1] = R_1$ and $[2] = R_2$.
 
 > **NOTE:**
 >
-> **Example 8 (Starting with the same letter)** By [Theorem 4](#thm-partition-equivalence), the partition of $K$ in [Solution 2](#sol-first-letter) gives the equivalence relation “starts with the same letter as”, whose equivalence classes are the four groups. For example, $[\text{let}] = {\mathopen{}\left\{\text{let}, \text{list}\right\}\mathclose{}}$. By [Theorem 3](#thm-classes-partition), the relation “has the same length as” of [Example 1](#exm-same-length) gives the partition of $K$ into its four classes from [Example 4](#exm-equivalence-classes), which is a different partition of the same set.
+> **Example 10 (Drawing the three classes of congruence modulo 3)** [Figure 4](#fig-mod-three-classes) puts each integer from $-6$ to $8$ in the row of its set from [Example 9](#exm-congruence-mod-three-classes).
 >
-> [Figure 4](#fig-two-partitions) draws the two partitions one above the other. [Figure 4 (a)](#fig-two-partitions-letter) puts let in a box with list. [Figure 4 (b)](#fig-two-partitions-length) puts let in a box of its own, and list, cond, and cons in one box.
+> [![Three rows of integers, labeled R0, R1, and R2, each in its own outlined box. Each integer from -6 to 8 sits in exactly one row, lined up with its place on the number line. R0 holds -6, -3, 0, 3, and 6. R1 holds -5, -2, 1, 4, and 7. R2 holds -4, -1, 2, 5, and 8. Each row ends with an ellipsis on both sides, since it goes on forever.](../images/relations-mod-three.svg)](../images/relations-mod-three.svg "Figure 4: The integers from -6 to 8, each in the one set R_0, R_1, or R_2 that holds it.")
 >
-> [![The six words if, let, list, cond, cons, and define in a row, in four boxes: if alone, let with list, cond with cons, and define alone.](../images/relations-partition-first-letter.svg)](../images/relations-partition-first-letter.svg "Figure 4 (a): The classes of “starts with the same letter as”.")
+> Figure 4: The integers from $-6$ to $8$, each in the one set $R_0$, $R_1$, or $R_2$ that holds it.
+
+> **NOTE:**
+>
+> **Example 11 (Starting with the same letter)** By [Theorem 4](#thm-partition-equivalence), the partition of $K$ in [Solution 2](#sol-first-letter) gives the equivalence relation “starts with the same letter as”, whose equivalence classes are the four groups. For example, $[\text{let}] = {\mathopen{}\left\{\text{let}, \text{list}\right\}\mathclose{}}$. By [Theorem 3](#thm-classes-partition), the relation “has the same length as” of [Example 1](#exm-same-length) gives the partition of $K$ into its four classes from [Example 4](#exm-equivalence-classes), which is a different partition of the same set.
+
+> **NOTE:**
+>
+> **Example 12 (Drawing two partitions of the same set)** [Figure 5](#fig-two-partitions) draws the two [partitions](#def-set-partition) of [Example 11](#exm-first-letter) side by side. [Figure 5 (a)](#fig-two-partitions-letter) puts let in a box with list. [Figure 5 (b)](#fig-two-partitions-length) puts let in a box of its own, and list, cond, and cons in one box.
+>
+> [![The six words if, let, list, cond, cons, and define in a row, in four boxes: if alone, let with list, cond with cons, and define alone.](../images/relations-partition-first-letter.svg)](../images/relations-partition-first-letter.svg "Figure 5 (a): The classes of “starts with the same letter as”.")
 >
 > \(a\) The classes of “starts with the same letter as”.
 >
-> [![The same six words in four boxes: if alone, let alone, define alone, and list, cond, and cons together.](../images/relations-partition-length.svg)](../images/relations-partition-length.svg "Figure 4 (b): The classes of “has the same length as”.")
+> [![The same six words in four boxes: if alone, let alone, define alone, and list, cond, and cons together.](../images/relations-partition-length.svg)](../images/relations-partition-length.svg "Figure 5 (b): The classes of “has the same length as”.")
 >
 > \(b\) The classes of “has the same length as”.
 >
-> Figure 4: Two [partitions](#def-set-partition) of the set $K$ of words, each from its own [equivalence relation](#def-equivalence-relation). Both have four sets, but only if and define are alone in both.
+> Figure 5: Two [partitions](#def-set-partition) of the set $K$ of words, each from its own [equivalence relation](#def-equivalence-relation). Both have four sets, but only if and define are alone in both.
 
 # Definitions on this page
 
