@@ -15,9 +15,9 @@ and no edge joins two vertices with the same number.
 ::: {#fig-chromatic}
 
 ![](../images/graphs-chromatic.svg){fig-alt="Two graphs side by side, with a color number written in each vertex.
-On the left, K4: four vertices at the corners of a square, every pair joined by a line, colored 1, 2, 3 and 4.
-On the right, C5: five vertices v1 to v5 around a pentagon, joined in a cycle, colored 1, 2, 1, 2 and 3 in that order.
-The colors also differ in shade: 1 is white, 2 light yellow, 3 light blue and 4 dark blue." width="60%"}
+On the left, K4: four vertices at the corners of a square, every pair joined by a line, colored 1, 2, 3, and 4.
+On the right, C5: five vertices v1 to v5 around a pentagon, joined in a cycle, colored 1, 2, 1, 2, and 3 in that order.
+The colors also differ in shade: 1 is white, 2 light yellow, 3 light blue, and 4 dark blue." width="60%"}
 
 [Colorings](#def-coloring) of $K_4$ with 4 colors and of $C_5$ with 3 colors.
 

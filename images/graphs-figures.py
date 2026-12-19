@@ -2,6 +2,7 @@
 
 Usage: python3 images/graphs-figures.py images/
 """
+# check-one-function-per-file: allow-multiple
 import math
 import sys
 from pathlib import Path

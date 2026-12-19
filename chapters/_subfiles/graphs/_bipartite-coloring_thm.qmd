@@ -14,9 +14,11 @@ giving each column its own color gives a [2-coloring](#def-coloring).
 ::: {#fig-bipartite-columns}
 
 ![](../images/graphs-bipartite-columns.svg){fig-alt="Six vertices in two columns.
-The left column, labeled V1, holds a, b and c, each colored 1 and white.
-The right column, labeled V2, holds w, x and y, each colored 2 and light yellow.
-Lines join a to w and x, b to w and y, and c to x and y.
+The left column, labeled V1, holds a, b, and c.
+Each of them is colored 1, in white.
+The right column, labeled V2, holds w, x, and y.
+Each of them is colored 2, in light yellow.
+Lines join a to w, a to x, b to w, b to y, c to x, and c to y.
 Every line crosses from one column to the other." width="35%"}
 
 A [bipartite graph](#def-bipartite), with each part given its own color.

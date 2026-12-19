@@ -16,7 +16,10 @@ In @fig-project-hall-fails, the two shaded students have only one shaded project
 
 ::: {#fig-project-hall-fails}
 
-![](../images/graphs-project-hall-fails.svg){fig-alt="Students Ana, Ben, Cal and Dee in a left column, and projects 1 to 4 in a right column, with a line from each student to each project on the changed lists: Ana to 1, Ben to 1, Cal to 2 and 3, Dee to 3 and 4.
+![](../images/graphs-project-hall-fails.svg){fig-alt="Students Ana, Ben, Cal, and Dee in a left column, and projects 1 to 4 in a right column, with a line from each student to each project on the changed lists.
+Ana and Ben are each joined to project 1.
+Cal is joined to projects 2 and 3.
+Dee is joined to projects 3 and 4.
 Ana and Ben are shaded gray, and so is project 1, the only project either is joined to." width="35%"}
 
 The changed [graph](#def-graph-vertices-edges), with $S$ and $N(S)$ shaded.

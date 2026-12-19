@@ -53,6 +53,14 @@ The examples and the exercises are new.
 
 {{< slidebreak >}}
 
+{{< include _subfiles/graphs/_two-color-square_exr.qmd >}}
+
+{{< slidebreak >}}
+
+{{< include _subfiles/graphs/_two-color-square_sol.qmd >}}
+
+{{< slidebreak >}}
+
 {{< include _subfiles/graphs/_bipartite-coloring_thm.qmd >}}
 
 # Matchings {#sec-matchings}

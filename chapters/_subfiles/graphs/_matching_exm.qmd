@@ -16,9 +16,9 @@ and each vertex is the endpoint of exactly one of them.
 
 ::: {#fig-project-matching}
 
-![](../images/graphs-project-matching.svg){fig-alt="Students Ana, Ben, Cal and Dee in a left column, and projects 1 to 4 in a right column.
-Thick solid lines join Ana to 2, Ben to 1, Cal to 3 and Dee to 4.
-Thin dashed lines join Ana to 1, Cal to 2 and Dee to 3, the edges outside the matching." width="35%"}
+![](../images/graphs-project-matching.svg){fig-alt="Students Ana, Ben, Cal, and Dee in a left column, and projects 1 to 4 in a right column.
+Thick solid lines join Ana to 2, Ben to 1, Cal to 3, and Dee to 4.
+Thin dashed lines join Ana to 1, Cal to 2, and Dee to 3, the edges outside the matching." width="35%"}
 
 The project-assignment [graph](#def-graph-vertices-edges), with the [matching](#def-matching) drawn thick.
 
