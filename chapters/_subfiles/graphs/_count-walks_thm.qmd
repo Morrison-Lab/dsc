@@ -1,6 +1,5 @@
-::: {#thm-count-walks}
 <!-- check-exercise-before-result: allow -->
-
+::: {#thm-count-walks}
 #### Counting walks with powers of the adjacency matrix
 
 Let $G$ be a graph (@def-graph-vertices-edges) or a directed graph (@def-directed-graph) with vertices $v_1, \ldots, v_n$
