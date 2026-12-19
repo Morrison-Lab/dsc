@@ -1,5 +1,5 @@
 ::: {#rem-relation-composition-routes .remark .notes}
-#### Why only two routes cross both steps
+#### Only two routes cross both steps
 
 A pair of $P \circ P$ needs two arrows in a row,
 from the left column of @fig-relation-composition-chain to its right column.
