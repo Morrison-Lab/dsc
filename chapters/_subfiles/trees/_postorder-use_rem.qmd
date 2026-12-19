@@ -1,0 +1,8 @@
+::: {#rem-postorder-use .remark .notes}
+#### Postorder visits each subtree before its root
+
+In [postorder](#def-postorder), each vertex comes after all of its [descendants](#def-descendant) (@exm-postorder).
+So postorder is the order to use when the work at a vertex needs the results from its subtrees,
+such as finding the size of each subtree, or deleting the files in a folder before the folder.
+
+:::

@@ -1,0 +1,7 @@
+::: {#rem-level-order-dist .remark .notes}
+#### Reading the table of level order
+
+In the table of @exm-level-order, when $f$ is removed, its list is $m, c, h$, and $m$ is already marked.
+Each label `dist[u]` in the table is the [level](#def-tree-level) of $u$.
+
+:::
