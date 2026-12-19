@@ -10,7 +10,9 @@
 - The relation "divides" (@mcs:def-divides) on $\posints$ is a partial order.
   Every positive integer $a$ divides itself,
   since $a = 1 \cdot a$.
-  A divisor of a positive integer is at most that integer.
+  If $a \divides b$ for positive integers $a$ and $b$,
+  then $b = k a$ for some positive integer $k$,
+  so $a \le k a = b$.
   So if $a \divides b$ and $b \divides a$,
   then $a \le b$ and $b \le a$,
   which give $a = b$.
