@@ -24,7 +24,11 @@ There is one such walk for each such edge, so there are $a_{ij}$ of them,
 by @def-adjacency-matrix.
 A loop $g$ at $v_i$ gives one walk $v_i, g, v_i$, and adds 1 to $a_{ii}$.
 
+:::
+
 {{< slidebreak >}}
+
+::: proof
 
 **Inductive step.**
 Suppose that $(A_G^r)_{ik}$ is the number of walks of length $r$ from $v_i$ to $v_k$, for all $i$ and $k$.
@@ -35,7 +39,11 @@ For each $k$, a walk is made by choosing one of the $(A_G^r)_{ik}$ walks to $v_k
 and different choices give different walks,
 so there are $(A_G^r)_{ik} \, a_{kj}$ walks with that $v_k$.
 
+:::
+
 {{< slidebreak >}}
+
+::: proof
 
 Adding over $k$, and using the definition of the matrix product (@lads:def-matrix-mult),
 the number of walks of length $r + 1$ from $v_i$ to $v_j$ is
