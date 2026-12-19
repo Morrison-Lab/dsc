@@ -6,7 +6,7 @@ The inverse of a relation, composing relations, and the powers of a relation
 
 Published
 
-Last modified: 2026-12-19 07:23:51 (PST)
+Last modified: 2026-12-19 07:35:33 (PST)
 
 > **NOTE:**
 >
@@ -122,7 +122,7 @@ Last modified: 2026-12-19 07:23:51 (PST)
 >
 > **Example 4 (Following two arrows)**  
 >
-> [Figure 2 (a)](#fig-relation-composition-chain) draws $P$ twice in a row. Two arrows in a row from the left column to the right column give a pair of $P \circ P$ ([Example 3](#exm-relation-composition)). The two such routes are thick and orange: Ada to Ben to Dev, and Ada to Cora to Eva. Every other route stops in the middle column, at Dev or Eva. [Figure 2 (b)](#fig-relation-composition-result) draws the two pairs that the routes give, so [Figure 2](#fig-relation-composition) shows both steps of $P \circ P$.
+> [Figure 2 (a)](#fig-relation-composition-chain) draws $P$ twice in a row. Its two thick orange routes cross both steps: Ada to Ben to Dev, and Ada to Cora to Eva. [Figure 2 (b)](#fig-relation-composition-result) draws the pairs they give, so [Figure 2](#fig-relation-composition) shows both steps of $P \circ P$ ([Example 3](#exm-relation-composition)).
 >
 > [![Three columns, each listing Ada, Ben, Cora, Dev, and Eva, with the arrows of P from the first column to the second and from the second to the third. The arrows from Ada to Ben and Cora, and then from Ben to Dev and Cora to Eva, are thick and orange.](../images/relations-parent-chain.svg)](../images/relations-parent-chain.svg "Figure 2 (a): P followed by P.")
 >
@@ -133,6 +133,10 @@ Last modified: 2026-12-19 07:23:51 (PST)
 > \(b\) The composition $P \circ P$.
 >
 > Figure 2: The grandparent [relation](https://morrison-lab.github.io/mcs/chapters/functions.html#def-relation) as two steps of $P$.
+
+> **NOTE:**
+>
+> *Remark 1* (Only two routes cross both steps). A pair of $P \circ P$ needs two arrows in a row, from the left column of [Figure 2 (a)](#fig-relation-composition-chain) to its right column. Every other route stops in the middle column, at Dev or Eva, because Dev and Eva have no children in $F$.
 
 > **NOTE:**
 >
