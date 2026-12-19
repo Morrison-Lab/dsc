@@ -1,19 +1,17 @@
 ::: {#exm-bijective-figure}
 #### Drawing two bijective functions
 
-@fig-bijective draws the two [bijective functions](#def-bijective) of @exm-bijective-or-not,
-with $\operatorname{flip}$ drawn only on the four strings of length 2.
-In @fig-bijective-flip and in @fig-bijective-b, every output receives exactly one arrow,
-so each output is paired with exactly one input.
+@fig-bijective draws the two [bijective functions](#def-bijective) of @exm-bijective-or-not.
+In @fig-bijective-flip and in @fig-bijective-b, every output receives exactly one arrow.
 @fig-injective-len and @fig-surjective-len show the two ways $\operatorname{len}_K$ fails.
 
 ::: {#fig-bijective layout-ncol=2}
 
 ![$\operatorname{flip}$ on the strings of length 2.](../images/functions-flip.svg){#fig-bijective-flip fig-alt="Arrow diagram from the four strings 00, 01, 10, and 11 to the same four strings.
-00 goes to 11, 01 to 10, 10 to 01, and 11 to 00, so each output receives one arrow." width="100%"}
+00 goes to 11, 01 to 10, 10 to 01, and 11 to 00, so each output receives one arrow." height="200px"}
 
 ![The function $b$.](../images/functions-b.svg){#fig-bijective-b fig-alt="Arrow diagram from G to G, both columns listing rock, paper, and scissors.
-rock goes to scissors, paper to rock, and scissors to paper, so each output receives one arrow." width="100%"}
+rock goes to scissors, paper to rock, and scissors to paper, so each output receives one arrow." height="200px"}
 
 Two [bijective functions](#def-bijective).
 
