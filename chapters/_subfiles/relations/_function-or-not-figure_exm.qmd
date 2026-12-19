@@ -16,7 +16,7 @@ Two arrows, in orange, leave Ada: to Ben and to Cora.
 One arrow leaves Ben, to Dev, and one leaves Cora, to Eva.
 Dev and Eva, in orange on the left, have no arrows." height="200px"}
 
-A function, and a [relation](@mcs:def-relation) that fails to be one where shown in orange.
+A function, and a [relation](@mcs:def-relation) that is not one, with the failures in orange.
 
 :::
 
