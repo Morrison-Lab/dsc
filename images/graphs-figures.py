@@ -1,7 +1,8 @@
-"""Draw the graphs of chapters/graphs.qmd.
+"""Draw the graphs of chapters/graphs.qmd and chapters/coloring-matchings.qmd.
 
 Usage: python3 images/graphs-figures.py images/
 """
+# check-one-function-per-file: allow-multiple
 import math
 import sys
 from pathlib import Path
@@ -9,6 +10,7 @@ from pathlib import Path
 import matplotlib
 
 matplotlib.use("Agg")
+matplotlib.rcParams["svg.hashsalt"] = "dsc-graphs"
 import matplotlib.pyplot as plt
 from matplotlib.patches import Circle, FancyArrowPatch
 
@@ -70,7 +72,9 @@ def finish(fig, ax, name, xlim, ylim):
     ax.set_ylim(*ylim)
     ax.set_aspect("equal")
     ax.axis("off")
-    fig.savefig(out_dir / name, bbox_inches="tight", facecolor="white")
+    # An SVG with no date and fixed ids comes out the same on every run.
+    extra = {"metadata": {"Date": None}} if name.endswith(".svg") else {}
+    fig.savefig(out_dir / name, bbox_inches="tight", facecolor="white", **extra)
     plt.close(fig)
 
 
@@ -175,3 +179,93 @@ for u in CUBE:
         if u < v and sum(x != y for x, y in zip(u, v)) == 1:
             edge(ax, CUBE[u], CUBE[v], radius=R)
 finish(fig, ax, "graphs-cube.png", (-0.7, 4.3), (-0.7, 4.3))
+
+# Fills for colors 1 to 4 of a coloring, light to dark, so they differ in grayscale too.
+# Each vertex also shows its color's number, so the figure does not rely on color alone.
+COLOR_FILLS = {1: "#ffffff", 2: "#fde68a", 3: "#7dd3fc", 4: "#1e3a8a"}
+
+
+def colored_node(ax, xy, color, radius=None):
+    r = radius or NODE_RADIUS
+    ax.add_patch(Circle(xy, r, fill=True, fc=COLOR_FILLS[color], ec="black", lw=1.4, zorder=2))
+    text_color = "white" if color == 4 else "black"
+    ax.text(xy[0], xy[1], str(color), ha="center", va="center", fontsize=13, color=text_color, zorder=3)
+
+
+# K4 and C5 with proper colorings (exm-chromatic-number).
+fig, ax = plt.subplots(figsize=(5.2, 2.6), dpi=200)
+K4 = {1: (0, 0), 2: (2, 0), 3: (2, 2), 4: (0, 2)}
+for u in K4:
+    for v in K4:
+        if u < v:
+            edge(ax, K4[u], K4[v])
+for color, xy in K4.items():
+    colored_node(ax, xy, color)
+ax.text(1, -0.85, "$K_4$", ha="center", fontsize=12)
+C5_COLORS = [1, 2, 1, 2, 3]
+C5 = {}
+for k in range(5):
+    angle = math.radians(90 + 72 * k)
+    C5[k] = (4.6 + 1.1 * math.cos(angle), 1.0 + 1.1 * math.sin(angle))
+for k in range(5):
+    edge(ax, C5[k], C5[(k + 1) % 5])
+for k, xy in C5.items():
+    colored_node(ax, xy, C5_COLORS[k])
+    angle = math.radians(90 + 72 * k)
+    ax.text(
+        4.6 + 1.78 * math.cos(angle), 1.0 + 1.78 * math.sin(angle), f"$v_{k + 1}$",
+        ha="center", va="center", fontsize=11,
+    )
+ax.text(4.6, -0.85, "$C_5$", ha="center", fontsize=12)
+finish(fig, ax, "graphs-chromatic.svg", (-0.6, 6.6), (-1.2, 3.0))
+
+# A bipartite graph drawn in two columns, one per color (thm-bipartite-coloring).
+fig, ax = plt.subplots(figsize=(2.8, 3.0), dpi=200)
+LEFT = {"a": (0, 2.4), "b": (0, 1.2), "c": (0, 0)}
+RIGHT = {"w": (2.4, 2.4), "x": (2.4, 1.2), "y": (2.4, 0)}
+for u, v in [("a", "w"), ("a", "x"), ("b", "w"), ("b", "y"), ("c", "x"), ("c", "y")]:
+    edge(ax, LEFT[u], RIGHT[v])
+for side, color in [(LEFT, 1), (RIGHT, 2)]:
+    for label, xy in side.items():
+        colored_node(ax, xy, color)
+        dx = -0.62 if side is LEFT else 0.62
+        ax.text(xy[0] + dx, xy[1], f"${label}$", ha="center", va="center", fontsize=12)
+ax.text(0, -0.85, "$V_1$", ha="center", fontsize=12)
+ax.text(2.4, -0.85, "$V_2$", ha="center", fontsize=12)
+finish(fig, ax, "graphs-bipartite-columns.svg", (-1.0, 3.4), (-1.2, 2.9))
+
+# The project-assignment graph: students on the left, projects on the right
+# (exm-matching, exm-hall-condition, exm-hall-fails).
+SHADE = "#d0d0d0"
+R = 0.42
+STUDENTS = {"Ana": (0, 3.3), "Ben": (0, 2.2), "Cal": (0, 1.1), "Dee": (0, 0)}
+PROJECTS = {"1": (3.0, 3.3), "2": (3.0, 2.2), "3": (3.0, 1.1), "4": (3.0, 0)}
+LISTS = {"Ana": ["1", "2"], "Ben": ["1"], "Cal": ["2", "3"], "Dee": ["3", "4"]}
+
+
+def project_graph(name, lists, matching=(), shaded=()):
+    fig, ax = plt.subplots(figsize=(2.8, 3.2), dpi=200)
+    for s, projects in lists.items():
+        for p in projects:
+            if (s, p) in matching:
+                ax.plot(*zip(STUDENTS[s], PROJECTS[p]), color="black", lw=4.0, zorder=1)
+            elif matching:
+                # Edges outside the matching are thin and dashed, so the matching stands out.
+                ax.plot(*zip(STUDENTS[s], PROJECTS[p]), color="black", lw=1.2, ls=(0, (4, 3)), zorder=1)
+            else:
+                ax.plot(*zip(STUDENTS[s], PROJECTS[p]), **LINE, zorder=1)
+    for label, xy in {**STUDENTS, **PROJECTS}.items():
+        fc = SHADE if label in shaded else "white"
+        ax.add_patch(Circle(xy, R, fill=True, fc=fc, ec="black", lw=1.4, zorder=2))
+        ax.text(xy[0], xy[1], label, ha="center", va="center", fontsize=11, zorder=3)
+    finish(fig, ax, name, (-0.6, 3.6), (-0.6, 3.9))
+
+
+project_graph(
+    "graphs-project-matching.svg", LISTS,
+    matching=[("Ana", "2"), ("Ben", "1"), ("Cal", "3"), ("Dee", "4")],
+)
+project_graph("graphs-project-hall.svg", LISTS, shaded=["Ana", "Ben", "Cal", "1", "2", "3"])
+project_graph(
+    "graphs-project-hall-fails.svg", {**LISTS, "Ana": ["1"]}, shaded=["Ana", "Ben", "1"],
+)

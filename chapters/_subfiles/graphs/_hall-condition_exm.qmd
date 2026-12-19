@@ -1,17 +1,37 @@
 ::: {#exm-hall-condition}
 #### Checking Hall's condition for the project assignment
 
+:::: {.columns}
+
+::: {.column width="68%"}
+
 Take the [bipartite graph](#def-bipartite) of @exm-matching,
 with the students as $X$ and the projects as $Y$.
-Ana lists projects 1 and 2,
-and Ben lists only project 1.
-For the set $S$ of Ana and Ben,
-the [neighbors](#def-hall-condition) are $N(S) = \set{1, 2}$,
-so $\card{N(S)} = 2 = \card{S}$.
-Cal lists projects 2 and 3.
-Adding Cal to $S$ gives $N(S) = \set{1, 2, 3}$,
+For the set $S$ of Ana, Ben, and Cal, shaded in @fig-project-hall,
+the [neighbors](#def-hall-condition) are $N(S) = \set{1, 2, 3}$,
 so $\card{N(S)} = 3 = \card{S}$.
-Checking the other subsets of $X$ the same way gives no set $S$ with $\card{N(S)} < \card{S}$,
+Checking every subset of $X$ the same way gives no set $S$ with $\card{N(S)} < \card{S}$,
 so the [graph](#def-graph-vertices-edges) meets [Hall's condition](#def-hall-condition).
+
+:::
+
+::: {.column width="32%"}
+
+::: {#fig-project-hall}
+
+![](../images/graphs-project-hall.svg){fig-alt="Students Ana, Ben, Cal, and Dee in a left column, and projects 1 to 4 in a right column, with a line from each student to each project on their list.
+Ana is joined to projects 1 and 2.
+Ben is joined to project 1.
+Cal is joined to projects 2 and 3.
+Dee is joined to projects 3 and 4.
+Ana, Ben, and Cal are shaded gray, and so are projects 1, 2, and 3, the projects they are joined to." width="100%"}
+
+The project [graph](#def-graph-vertices-edges), with $S$ and $N(S)$ shaded.
+
+:::
+
+:::
+
+::::
 
 :::

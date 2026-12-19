@@ -1,15 +1,35 @@
 ::: {#exm-matching}
 #### The project assignment as a matching
 
-In @exr-project-assignment, draw a vertex for each student and each project,
-and an [edge](#def-graph-vertices-edges) from each student to each project on their list.
+:::: {.columns}
+
+::: {.column width="68%"}
+
+In @exr-project-assignment, join each student by an [edge](#def-graph-vertices-edges) to each project on their list.
 The [graph](#def-graph-vertices-edges) is [bipartite](#def-bipartite),
 with the students on one side and the projects on the other.
-The assignment in @sol-project-assignment is the set of four edges
-Ana-2, Ben-1, Cal-3 and Dee-4.
+The assignment in @sol-project-assignment is the set of thick edges in @fig-project-matching.
 No two of them share an endpoint,
 so it is a [matching](#def-matching),
 and it [covers](#def-matching-cover) all eight vertices,
 so it is a [perfect matching](#def-perfect-matching).
+
+:::
+
+::: {.column width="32%"}
+
+::: {#fig-project-matching}
+
+![](../images/graphs-project-matching.svg){fig-alt="Students Ana, Ben, Cal, and Dee in a left column, and projects 1 to 4 in a right column.
+Thick solid lines join Ana to 2, Ben to 1, Cal to 3, and Dee to 4.
+Thin dashed lines join Ana to 1, Cal to 2, and Dee to 3, the edges outside the matching." width="100%"}
+
+The project [graph](#def-graph-vertices-edges), with the [matching](#def-matching) drawn thick.
+
+:::
+
+:::
+
+::::
 
 :::

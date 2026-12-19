@@ -1,0 +1,9 @@
+::: {#exr-two-color-square}
+#### Two colors for a square
+
+Let $G$ be the [graph](#def-graph-vertices-edges) with vertices $a$, $b$, $c$, and $d$,
+and with [edges](#def-graph-vertices-edges) $\set{a, b}$, $\set{b, c}$, $\set{c, d}$, and $\set{d, a}$.
+
+Show that $G$ is [bipartite](#def-bipartite) by finding a [2-coloring](#def-coloring) of $G$.
+
+:::
