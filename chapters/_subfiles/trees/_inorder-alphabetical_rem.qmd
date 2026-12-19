@@ -2,7 +2,8 @@
 #### The inorder of $B$ is alphabetical
 
 The labels of $B$ come out in alphabetical order in its [inorder](#def-inorder) (@exm-inorder),
-because $B$ was built so that every label in a left subtree comes before the label of its root in the alphabet,
+because $B$ was built
+so that every label in a left [subtree](#def-subtree) comes before the label of its root in the alphabet,
 and every label in a right subtree comes after it.
 
 :::
