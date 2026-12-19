@@ -65,6 +65,8 @@ The exercises, the other examples and the proofs are new.
 
 {{< include _subfiles/relations/_relation-composition-figure_exm.qmd >}}
 
+{{< include _subfiles/relations/_relation-composition-routes_rem.qmd >}}
+
 {{< slidebreak >}}
 
 {{< include _subfiles/relations/_relation-power_def.qmd >}}

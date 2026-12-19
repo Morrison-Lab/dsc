@@ -1,0 +1,9 @@
+::: {#rem-relation-composition-routes .remark .notes}
+#### Why only two routes cross both steps
+
+A pair of $P \circ P$ needs two arrows in a row,
+from the left column of @fig-relation-composition-chain to its right column.
+Every other route stops in the middle column, at Dev or Eva,
+because Dev and Eva have no children in $F$.
+
+:::

@@ -3,19 +3,17 @@
 
 :::: {.columns}
 
-::: {.column width="45%"}
+::: {.column width="55%"}
 
 @fig-relation-composition-chain draws $P$ twice in a row.
-Two arrows in a row from the left column to the right column give a pair of $P \circ P$ (@exm-relation-composition).
-The two such routes are thick and orange:
+Its two thick orange routes cross both steps:
 Ada to Ben to Dev, and Ada to Cora to Eva.
-Every other route stops in the middle column, at Dev or Eva.
-@fig-relation-composition-result draws the two pairs that the routes give,
-so @fig-relation-composition shows both steps of $P \circ P$.
+@fig-relation-composition-result draws the pairs they give,
+so @fig-relation-composition shows both steps of $P \circ P$ (@exm-relation-composition).
 
 :::
 
-::: {.column width="55%"}
+::: {.column width="45%"}
 
 ::: {#fig-relation-composition layout-ncol=2}
 
