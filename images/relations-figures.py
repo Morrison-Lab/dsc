@@ -458,7 +458,7 @@ chain_diagram(
 )
 arrow_diagram("relations-grandparent.svg", F_ITEMS, F_ITEMS, [("Ada", "Dev"), ("Ada", "Eva")], ("F", "F"))
 
-# The directed graph of B with the arrows of B^2 dashed (exm-relation-power-figure).
+# The directed graph of B with the arrows of B^2 dashed (exm-beats-square-figure).
 fig, ax = plt.subplots(figsize=(4, 4.0))
 NODE_RADIUS = 0.75
 game = {"rock": (0, 0), "paper": (3.6, 0), "scissors": (1.8, 2.9)}
@@ -487,7 +487,7 @@ ax.set_xlim(-1.0, 4.6)
 ax.set_ylim(-1.6, 3.8)
 save_svg(fig, ax, "relations-beats-square.svg")
 
-# flip followed by flip on the strings of length 2 (exm-identity-function-figure).
+# flip followed by flip on the strings of length 2 (exm-flip-twice-figure).
 TWO_BITS = ["00", "01", "10", "11"]
 FLIP_PAIRS = [("00", "11"), ("01", "10"), ("10", "01"), ("11", "00")]
 chain_diagram("functions-flip-twice.svg", [TWO_BITS, TWO_BITS, TWO_BITS], [FLIP_PAIRS, FLIP_PAIRS],

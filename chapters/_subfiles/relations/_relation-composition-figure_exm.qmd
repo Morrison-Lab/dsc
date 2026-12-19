@@ -5,7 +5,8 @@
 so two arrows in a row from the left column to the right column give a pair of $P \circ P$ (@exm-relation-composition).
 The two such routes start at Ada and are drawn thicker and in orange:
 Ada to Ben to Dev, and Ada to Cora to Eva.
-Every other route stops in the middle column at Dev or Eva, who have no children in $F$.
+Every other route stops in the middle column at Dev or Eva.
+Dev and Eva have no children in $F$.
 @fig-relation-composition-result draws the two pairs that those routes give,
 and @fig-relation-composition shows both steps side by side.
 

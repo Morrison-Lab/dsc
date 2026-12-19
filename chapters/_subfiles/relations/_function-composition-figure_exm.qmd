@@ -4,7 +4,9 @@
 @fig-function-composition draws the two compositions of $\operatorname{flip}$ and $\operatorname{pad}$ from @exm-function-composition on the strings 0 and 1.
 In @fig-flip-after-pad, $\operatorname{pad}$ acts first.
 @fig-pad-after-flip takes them in the other order.
-The two compositions send 1 to different strings: $\operatorname{flip} \circ \operatorname{pad}$ sends it to 01, and $\operatorname{pad} \circ \operatorname{flip}$ sends it to 00.
+The two compositions send 1 to different strings.
+The composition $\operatorname{flip} \circ \operatorname{pad}$ sends it to 01.
+The composition $\operatorname{pad} \circ \operatorname{flip}$ sends it to 00.
 
 ::: {#fig-function-composition layout-ncol=2}
 
