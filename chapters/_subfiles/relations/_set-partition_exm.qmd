@@ -9,27 +9,4 @@
 - The set of even integers and the set of odd integers (@mcs:def-even-odd) form a partition of $\bbZ$,
   since every integer is even or odd, and none is both.
 
-@fig-set-partition draws the three collections of subsets of $K$.
-In @fig-set-partition-first-letter, each word of $K$ is in exactly one box.
-In @fig-set-partition-overlap, let is in two boxes,
-and in @fig-set-partition-gap, define is in none.
-
-::: {#fig-set-partition layout-ncol=1}
-
-![The four groups of @sol-first-letter, a [partition](#def-set-partition).](../images/relations-partition-first-letter.svg){#fig-set-partition-first-letter fig-alt="The six words if, let, list, cond, cons, and define in a row.
-Four outlined boxes hold them: if alone, let with list, cond with cons, and define alone.
-No two boxes overlap, and every word is in a box." width="100%"}
-
-![The sets overlap: let is in both boxes.](../images/relations-partition-overlap.svg){#fig-set-partition-overlap fig-alt="The same six words.
-A solid box holds if and let.
-A dashed box holds let, list, cond, cons, and define, so the two boxes overlap at let." width="100%"}
-
-![The sets leave a gap: define is in no box.](../images/relations-partition-gap.svg){#fig-set-partition-gap fig-alt="The same six words.
-Three boxes hold if alone, let with list, and cond with cons.
-The word define stands outside every box, labeled in no set." width="100%"}
-
-A [partition](#def-set-partition) of the set $K$ of words, and two collections of sets that are not partitions of $K$.
-
-:::
-
 :::

@@ -1,5 +1,6 @@
 :::{#exm-congruence-mod-three-classes}
 #### The three classes of congruence modulo 3
+<!-- no-figure: the next example draws these sets, on a slide of its own so each slide fits the screen -->
 
 By @mcs:thm-quotient-remainder,
 every [integer](@mcs:def-integers) has exactly one [remainder](@mcs:def-remainder) modulo $3$,
@@ -15,22 +16,6 @@ R_2 &= \cb{\ldots, -4, -1, 2, 5, 8, \ldots}
 $$ {#eq-mod-three-classes}
 
 of the integers with remainder $0$, $1$ and $2$ form a [partition](#def-set-partition) of the integers.
-
-@fig-mod-three-classes puts each integer from $-6$ to $8$ in the row of its set.
-
-::: {#fig-mod-three-classes}
-
-![](../images/relations-mod-three.svg){fig-alt="Three rows of integers, labeled R0, R1, and R2, each in its own outlined box.
-Each integer from -6 to 8 sits in exactly one row, lined up with its place on the number line.
-R0 holds -6, -3, 0, 3, and 6.
-R1 holds -5, -2, 1, 4, and 7.
-R2 holds -4, -1, 2, 5, and 8.
-Each row ends with an ellipsis on both sides, since it goes on forever." width="100%"}
-
-The integers from $-6$ to $8$, each in the one set $R_0$, $R_1$, or $R_2$ that holds it.
-
-:::
-
 Two integers are in the same one of these sets
 exactly when they have the same remainder modulo $3$,
 that is, when they are [congruent modulo $3$](@mcs:def-congruence).

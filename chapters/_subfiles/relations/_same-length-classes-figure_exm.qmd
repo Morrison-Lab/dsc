@@ -1,0 +1,19 @@
+::: {#exm-same-length-classes-figure}
+#### Drawing the classes of "has the same length as"
+
+@fig-same-length-classes draws the [relation](@mcs:def-relation) $\sim$ of @exm-same-length as a [directed graph](#def-relation-digraph).
+A dashed line goes around each of the four [classes](#def-equivalence-class) from @exm-equivalence-classes.
+
+::: {#fig-same-length-classes}
+
+![](../images/relations-same-length.svg){fig-alt="A directed graph on the six words if, let, list, cond, cons, and define.
+Every word has a loop.
+The words list, cond, and cons form a triangle with arrows both ways along each side.
+No arrow joins any other pair of words.
+Dashed ovals enclose the four classes: if alone, let alone, define alone, and the triangle of list, cond, and cons." width="55%"}
+
+The [relation](@mcs:def-relation) "has the same length as" on $K$, with each of its four [equivalence classes](#def-equivalence-class) circled.
+
+:::
+
+:::

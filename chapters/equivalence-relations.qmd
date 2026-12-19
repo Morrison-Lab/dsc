@@ -63,6 +63,10 @@ The exercises, the examples and the proofs are new.
 
 {{< slidebreak >}}
 
+{{< include _subfiles/relations/_same-length-classes-figure_exm.qmd >}}
+
+{{< slidebreak >}}
+
 {{< include _subfiles/relations/_equivalence-class-parity_exm.qmd >}}
 
 {{< slidebreak >}}
@@ -87,6 +91,10 @@ The exercises, the examples and the proofs are new.
 
 {{< slidebreak >}}
 
+{{< include _subfiles/relations/_set-partition-figure_exm.qmd >}}
+
+{{< slidebreak >}}
+
 {{< include _subfiles/relations/_classes-partition_thm.qmd >}}
 
 {{< slidebreak >}}
@@ -103,7 +111,15 @@ The exercises, the examples and the proofs are new.
 
 {{< slidebreak >}}
 
+{{< include _subfiles/relations/_mod-three-classes-figure_exm.qmd >}}
+
+{{< slidebreak >}}
+
 {{< include _subfiles/relations/_first-letter_exm.qmd >}}
+
+{{< slidebreak >}}
+
+{{< include _subfiles/relations/_two-partitions-figure_exm.qmd >}}
 
 # References {.unnumbered}
 
