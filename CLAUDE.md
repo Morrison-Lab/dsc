@@ -25,7 +25,7 @@ Authoritative style guides:
 - `_quarto.yml`, `_quarto-website.yml` --- Quarto project + website config
 - `_extensions/` --- vendored Quarto extensions (including `code-language-labels`, which labels each code block with its language in HTML and revealjs output; vendored from [`d-morrison/code-language-labels`](https://github.com/d-morrison/code-language-labels))
 - `latex-macros/` --- git submodule for shortcode/macro definitions (see `.gitmodules`)
-- The pages link to content on other lab sites with `@mcs:`, `@mds:` and `@lads:` references, which `cross-site-xrefs.lua` resolves from that site's published `anchor-index.json`, so no other lab site is a submodule;
+- The pages link to content on other lab sites with `@mcs:`, `@mds:`, and `@lads:` references, which `cross-site-xrefs.lua` resolves from that site's published `anchor-index.json`, so no other lab site is a submodule;
   `cross-page-refs: fallbacks:` in `_quarto.yml` is empty
   (mds was a submodule until [dsc#64](https://github.com/Morrison-Lab/dsc/issues/64))
 - `chapters/<page>.qmd` --- one page per topic, a spine of headings, slide breaks and includes.
