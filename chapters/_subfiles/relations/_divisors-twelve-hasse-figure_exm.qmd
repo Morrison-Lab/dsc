@@ -2,9 +2,12 @@
 #### The divisors of 12
 
 @fig-divisors-twelve-hasse is the [Hasse diagram](#def-hasse-diagram) of the [partial order](#def-partial-order) "divides" (@exm-partial-orders) on the set $\set{1, 2, 3, 4, 6, 12}$ of divisors of $12$.
-There is a line from $2$ up to $4$, since $2 \divides 4$ and no other divisor lies between them.
-There is no line from $2$ up to $12$, since $2 \divides 4$ and $4 \divides 12$.
-The diagram still shows $2 \divides 12$, as the line from $2$ up to $4$ followed by the line from $4$ up to $12$.
+There is a line from $2$ up to $4$,
+since $2 \divides 4$ and no other divisor lies between them.
+There is no line from $2$ up to $12$,
+since $2 \divides 4$ and $4 \divides 12$.
+The diagram still shows $2 \divides 12$,
+as the line from $2$ up to $4$ followed by the line from $4$ up to $12$.
 
 ::: {#fig-divisors-twelve-hasse}
 ![](../images/relations-divisors-twelve.svg){fig-alt="Hasse diagram of divisibility on the divisors of 12, with 1 at the bottom and lines going up from 1 to 2 and to 3, from 2 to 4 and to 6, from 3 to 6, and from 4 and 6 up to 12 at the top" width="45%"}

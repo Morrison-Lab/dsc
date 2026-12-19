@@ -4,7 +4,8 @@
 - The [partial order](#def-partial-order) $\le$ on $\reals$ is a [total order](#def-total-order),
   since every two real numbers $a$ and $b$ satisfy $a \le b$ or $b \le a$.
 - The partial order "divides" on $\posints$ is not a total order:
-  $2$ does not divide $3$, and $3$ does not divide $2$.
+  $2$ does not divide $3$,
+  and $3$ does not divide $2$.
 - For $U = \set{1, 2}$, the partial order $\subseteq$ on $\powerset{U}$ is not a total order:
   neither of $\set{1} \subseteq \set{2}$ and $\set{2} \subseteq \set{1}$ holds.
 
