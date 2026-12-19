@@ -6,7 +6,8 @@
 ::: {.column width="55%"}
 
 - In the [complete graph](#def-complete-graph) $K_4$, every two vertices are joined by an [edge](#def-graph-vertices-edges),
-  so all four vertices need different colors, and its [chromatic number](#def-chromatic-number) is 4.
+  so all four vertices need different colors,
+  and its [chromatic number](#def-chromatic-number) is 4.
 - In the [cycle graph](#def-cycle-graph) $C_5$, a [2-coloring](#def-coloring) would alternate colors around the [cycle](#def-graph-cycle)
   and give the [adjacent vertices](#def-adjacent) $v_1$ and $v_5$ the same color,
   so its chromatic number is 3, with the 3-coloring in @fig-chromatic.
