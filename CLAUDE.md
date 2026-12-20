@@ -29,8 +29,9 @@ Authoritative style guides:
   `cross-page-refs: fallbacks:` in `_quarto.yml` is empty
   (mds was a submodule until [dsc#64](https://github.com/Morrison-Lab/dsc/issues/64))
 - `chapters/<page>.qmd` --- one page per topic, a spine of headings, slide breaks and includes.
-  The pages form four modules (Relations, Graphs, Trees, State Machines and Finite Automata), one sidebar section and navbar menu each,
-  in the order the CSCI 201 calendar teaches them ([dsc#73](https://github.com/Morrison-Lab/dsc/issues/73));
+  The pages form four modules, each with its own sidebar section and navbar menu:
+  Relations; Graphs; Trees; and State Machines and Finite Automata.
+  [They follow the order the CSCI 201 calendar teaches them in (dsc#73)](https://github.com/Morrison-Lab/dsc/issues/73);
   the Planar Graphs page comes right after the Trees module as a page of its own, because its proofs use the edge count of a tree;
   each module's first page keeps the address of the chapter it was split from (`relations`, `graphs`, `trees`, `automata`),
   and `anchor-landing.html` sends an old link to an id that moved to a later page on to that page.
