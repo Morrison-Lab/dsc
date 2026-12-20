@@ -6,7 +6,7 @@ Graph coloring, the chromatic number, and Hall’s theorem
 
 Published
 
-Last modified: 2026-12-19 16:22:00 (PST)
+Last modified: 2026-12-19 21:29:35 (PST)
 
 > **NOTE:**
 >
