@@ -25,7 +25,7 @@ project:
 website:
   title: "Discrete Structures for Computing"
   site-url: https://morrison-lab.github.io/dsc/
-  description: "Lecture notes on discrete structures for CSCI 201 (relations, graphs, state machines and trees), as taught by Douglas Ezra Morrison at Western Washington University, Winter 2027"
+  description: "Lecture notes on discrete structures for CSCI 201 (relations, graphs, trees and state machines), as taught by Douglas Ezra Morrison at Western Washington University, Winter 2027"
   # https://quarto.org/docs/websites/website-llms.html --- use `llms-txt:`, not `llms:` (schema error)
   llms-txt: true
   page-footer:
@@ -74,11 +74,6 @@ website:
           - chapters/euler-hamiltonian.qmd
           - chapters/graph-search.qmd
           - chapters/coloring-matchings.qmd
-      - text: "State Machines and Finite Automata"
-        menu:
-          - chapters/automata.qmd
-          - chapters/dfa.qmd
-          - chapters/transition-tables.qmd
       - text: "Trees"
         menu:
           - chapters/trees.qmd
@@ -90,6 +85,11 @@ website:
       # Planar Graphs follows the Trees module, not the Graphs module,
       # because its proofs use the edge count of a tree (thm-tree-edges).
       - chapters/planar-graphs.qmd
+      - text: "State Machines and Finite Automata"
+        menu:
+          - chapters/automata.qmd
+          - chapters/dfa.qmd
+          - chapters/transition-tables.qmd
     right:
       - icon: github
         href: https://github.com/Morrison-Lab/dsc
@@ -127,11 +127,6 @@ website:
           - chapters/euler-hamiltonian.qmd
           - chapters/graph-search.qmd
           - chapters/coloring-matchings.qmd
-      - section: "State Machines and Finite Automata"
-        contents:
-          - chapters/automata.qmd
-          - chapters/dfa.qmd
-          - chapters/transition-tables.qmd
       - section: "Trees"
         contents:
           - chapters/trees.qmd
@@ -143,6 +138,11 @@ website:
       # Planar Graphs follows the Trees module, not the Graphs module,
       # because its proofs use the edge count of a tree (thm-tree-edges).
       - chapters/planar-graphs.qmd
+      - section: "State Machines and Finite Automata"
+        contents:
+          - chapters/automata.qmd
+          - chapters/dfa.qmd
+          - chapters/transition-tables.qmd
 
 callouty-theorem:
   thm:
