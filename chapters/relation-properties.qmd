@@ -65,10 +65,6 @@ The exercises, the other examples, the Racket functions and the proofs are new.
 
 {{< slidebreak >}}
 
-{{< include _subfiles/relations/_partial-orders_videos.qmd >}}
-
-{{< slidebreak >}}
-
 {{< include _subfiles/relations/_antisymmetric_exm.qmd >}}
 
 {{< slidebreak >}}
@@ -94,6 +90,32 @@ The exercises, the other examples, the Racket functions and the proofs are new.
 {{< slidebreak >}}
 
 {{< include _subfiles/relations/_properties-pictures_rem.qmd >}}
+
+# Partial orders {#sec-partial-orders}
+
+{{< include _subfiles/relations/_partial-order_def.qmd >}}
+
+{{< include _subfiles/relations/_partial-orders_videos.qmd >}}
+
+{{< slidebreak >}}
+
+{{< include _subfiles/relations/_partial-order_exm.qmd >}}
+
+{{< slidebreak >}}
+
+{{< include _subfiles/relations/_total-order_def.qmd >}}
+
+{{< slidebreak >}}
+
+{{< include _subfiles/relations/_total-order_exm.qmd >}}
+
+{{< slidebreak >}}
+
+{{< include _subfiles/relations/_hasse-diagram_def.qmd >}}
+
+{{< slidebreak >}}
+
+{{< include _subfiles/relations/_divisors-twelve-hasse-figure_exm.qmd >}}
 
 # Relations in Racket {#sec-racket-relations}
 

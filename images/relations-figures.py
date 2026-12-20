@@ -503,3 +503,16 @@ chain_diagram("functions-flip-after-pad.svg", [["0", "1"], ["00", "10"], ["11", 
 chain_diagram("functions-pad-after-flip.svg", [["0", "1"], ["1", "0"], ["10", "00"]],
               [[("0", "1"), ("1", "0")], [("1", "10"), ("0", "00")]],
               ("inputs", "", "outputs"), ("flip", "pad"))
+
+# Hasse diagram of "divides" on the divisors of 12 (exm-divisors-twelve-hasse).
+fig, ax = plt.subplots(figsize=(3.2, 4.0))
+NODE_RADIUS = 0.42
+DIVISORS = {"1": (1.0, 0), "2": (0, 1.5), "3": (2.0, 1.5), "4": (0, 3.0), "6": (2.0, 3.0), "12": (1.0, 4.5)}
+COVERS = [("1", "2"), ("1", "3"), ("2", "4"), ("2", "6"), ("3", "6"), ("4", "12"), ("6", "12")]
+for a, b in COVERS:
+    ax.plot(*zip(DIVISORS[a], DIVISORS[b]), color="black", lw=1.4, zorder=1)
+for label, xy in DIVISORS.items():
+    node(ax, xy, label)
+ax.set_xlim(-0.7, 2.7)
+ax.set_ylim(-0.7, 5.2)
+save_svg(fig, ax, "relations-divisors-twelve.svg")

@@ -1,0 +1,8 @@
+::: {#def-total-order}
+#### Total order
+
+Let $R$ be a [partial order](#def-partial-order) on a set $S$.
+The partial order $R$ is a **total order** on $S$
+if every two elements $a$ and $b$ of $S$ satisfy $\relates{R}{a}{b}$ or $\relates{R}{b}{a}$ [@wiktionary_total_order].
+
+:::

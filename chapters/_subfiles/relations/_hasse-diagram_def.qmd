@@ -1,0 +1,12 @@
+::: {#def-hasse-diagram}
+#### Hasse diagram
+
+Let $R$ be a [partial order](#def-partial-order) on a finite set $S$.
+For distinct elements $a$ and $b$ of $S$ with $\relates{R}{a}{b}$, say that $a$ is below $b$.
+The **Hasse diagram** of $R$ draws each element of $S$ as a point,
+with each element higher on the page than every element below it [@wiktionary_hasse_diagram].
+It draws a line from $a$ up to $b$
+exactly when $a$ is below $b$
+and no element $c$ of $S$ has $a$ below $c$ and $c$ below $b$.
+
+:::
