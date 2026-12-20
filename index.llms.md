@@ -4,13 +4,13 @@ Code
 
 Published
 
-Last modified: 2026-12-19 21:29:35 (PST)
+Last modified: 2026-12-19 22:12:18 (PST)
 
 # Welcome
 
 This website collects the discrete structures lecture notes for [CSCI 201](https://catalog.wwu.edu/search_advanced.php?cur_cat_oid=23&search_database=Search&search_db=Search&cpage=1&ecpage=1&ppage=1&spage=1&tpage=1&location=3&filter%5Bkeyword%5D=CSCI%20201), “Discrete Math and Functional Programming for Computer Scientists”, as taught in Winter Quarter 2027 at [Western Washington University](https://www.wwu.edu/) by [Douglas Ezra Morrison](https://d-morrison.github.io/).
 
-These notes cover the discrete structures part of the course, in four modules of several pages each: relations, graphs, state machines and finite automata, and trees. Many examples are also written in [Racket](https://racket-lang.org/), the language of the course labs.
+These notes cover the discrete structures part of the course, in four modules of several pages each: [relation](https://morrison-lab.github.io/mcs/chapters/functions.html#def-relation)s, [graph](chapters/graphs.llms.md#def-graph-vertices-edges)s, [tree](chapters/trees.llms.md#def-tree)s, and [state machine](chapters/automata.llms.md#def-state-machine)s and finite automata, in the order the course teaches them. Many examples are also written in [Racket](https://racket-lang.org/), the language of the course labs.
 
 The course’s other notes, on logic, proofs, sets, induction and recursion, are on the [Math for Computer Science](https://morrison-lab.github.io/mcs/) site, which also holds the general definitions, such as those of a set and a function, that these pages cite and link to. The syllabus and calendar are on the [CSCI 201](https://morrison-lab.github.io/csci201/) site.
 

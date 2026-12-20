@@ -6,7 +6,7 @@ Preorder, inorder, postorder and level order, and binary trees in Racket
 
 Published
 
-Last modified: 2026-12-19 21:29:35 (PST)
+Last modified: 2026-12-19 22:12:18 (PST)
 
 > **NOTE:**
 >
