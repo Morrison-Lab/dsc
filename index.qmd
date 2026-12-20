@@ -21,7 +21,8 @@ by [Douglas Ezra Morrison](https://d-morrison.github.io/).
 
 These notes cover the discrete structures part of the course,
 in four modules of several pages each:
-relations, graphs, state machines and finite automata, and trees.
+[relation](@mcs:def-relation)s, [graph](#def-graph-vertices-edges)s, [tree](#def-tree)s, and [state machine](#def-state-machine)s and finite automata,
+in the order the course teaches them.
 Many examples are also written in [Racket](https://racket-lang.org/), the language of the course labs.
 
 The course's other notes, on logic, proofs, sets, induction and recursion, are on the

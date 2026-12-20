@@ -4,7 +4,7 @@ Project guidance for Claude Code (CLI, IDE, and the GitHub Action). The same con
 
 ## Project context
 
-`dsc` holds the CSCI 201 lecture notes on the chapters on relations, graphs, state machines and finite automata, and trees, as a [Quarto](https://quarto.org/) website: *Discrete Structures for Computing*.
+`dsc` holds the CSCI 201 lecture notes on the chapters on relations, graphs, trees, and state machines and finite automata, as a [Quarto](https://quarto.org/) website: *Discrete Structures for Computing*.
 These chapters moved here with their git history from [`Morrison-Lab/mcs`](https://github.com/Morrison-Lab/mcs) on 2026-12-08;
 mcs keeps the core math (logic, proofs, sets, induction, recursion, recurrences) and the general definitions that these pages cite.
 The site was created from the [`Morrison-Lab/qwt`](https://github.com/Morrison-Lab/qwt) template.
@@ -29,9 +29,11 @@ Authoritative style guides:
   `cross-page-refs: fallbacks:` in `_quarto.yml` is empty
   (mds was a submodule until [dsc#64](https://github.com/Morrison-Lab/dsc/issues/64))
 - `chapters/<page>.qmd` --- one page per topic, a spine of headings, slide breaks and includes.
-  The pages form four modules (Relations, Graphs, State Machines and Finite Automata, Trees), one sidebar section and navbar menu each;
-  the Planar Graphs page comes after them as a page of its own, because its proofs use the edge count of a tree from the Trees module;
-  each module's first page keeps the address of the chapter it was split from (`relations`, `graphs`, `automata`, `trees`),
+  The pages form four modules, each with its own sidebar section and navbar menu:
+  Relations; Graphs; Trees; and State Machines and Finite Automata.
+  [They follow the order the CSCI 201 calendar teaches them in (dsc#73)](https://github.com/Morrison-Lab/dsc/issues/73);
+  the Planar Graphs page comes right after the Trees module as a page of its own, because its proofs use the edge count of a tree;
+  each module's first page keeps the address of the chapter it was split from (`relations`, `graphs`, `trees`, `automata`),
   and `anchor-landing.html` sends an old link to an id that moved to a later page on to that page.
   A module's units live in `chapters/_subfiles/<module>/`, one div per file named `_<stem>_<type>.qmd`.
   A page's racket chunks replay only that page's earlier chunks, so each page defines what its Racket code uses
