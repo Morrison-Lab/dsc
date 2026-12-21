@@ -6,7 +6,7 @@ A function as a relation with one output for each input, and injective, surjecti
 
 Published
 
-Last modified: 2026-12-20 22:32:23 (PST)
+Last modified: 2026-12-20 22:57:26 (PST)
 
 > **NOTE:**
 >
@@ -17,6 +17,8 @@ Last modified: 2026-12-20 22:32:23 (PST)
 > - injective, surjective and bijective functions.
 >
 > The exercises, the other examples, the Racket functions and the proofs are new.
+>
+> The idea of giving a proof outline for each of [injective](#def-injective), [surjective](#def-surjective), and [bijective](#def-bijective) comes from Stanford CS 103’s [Guide to Proofs on Discrete Structures](https://web.stanford.edu/class/archive/cs/cs103/cs103.1272/guide_to_proofs_on_discrete_structures). The wording of our outlines and their examples are new.
 
 # 1 Functions as relations
 
@@ -145,7 +147,30 @@ Last modified: 2026-12-20 22:32:23 (PST)
 
 > **NOTE:**
 >
-> **Example 7 (Injective or not)** By its contrapositive ([Definition 1 in Contrapositive and Contradiction (Mathematics for Computational Sciences)](https://morrison-lab.github.io/mcs/chapters/contrapositive-contradiction.html#def-contrapositive)), a function is injective ([Definition 1](#def-injective)) exactly when different inputs always give different outputs.
+> *Remark 2* (Proving that a function is injective). To prove that a [function](https://morrison-lab.github.io/mcs/chapters/functions.html#def-function) $f : A \to B$ is [injective](#def-injective), show that the implication in the definition holds for every pair of inputs:
+>
+> 1.  Let $a$ and $a'$ be arbitrary elements of $A$, and assume $f(a) = f(a')$.
+> 2.  Use the rule for $f$ to turn that equation into $a = a'$.
+>
+> The proof may choose no particular values for $a$ and $a'$, because the definition makes a claim about all pairs. Proving the [contrapositive](https://morrison-lab.github.io/mcs/chapters/contrapositive-contradiction.html#def-contrapositive) also works: assume $a \ne a'$ and show $f(a) \ne f(a')$.
+
+> **NOTE:**
+>
+> *Remark 3* (Disproving that a function is injective). To prove that a [function](https://morrison-lab.github.io/mcs/chapters/functions.html#def-function) $f : A \to B$ is not [injective](#def-injective), one [counterexample](https://morrison-lab.github.io/mcs/chapters/predicates-quantifiers.html#def-counterexample) is enough: name two specific inputs $a \ne a'$ and show that $f(a) = f(a')$.
+>
+> Showing that each input has only one output proves nothing here, since every function has that property. Injectivity is the converse claim, that each output comes from only one input.
+
+> **NOTE:**
+>
+> **Example 7 (An injective proof and a counterexample)** Let $f : \mathbb{Z}\to \mathbb{Z}$ be the [function](https://morrison-lab.github.io/mcs/chapters/functions.html#def-function) with $f(n) = 2n + 3$, and let $g : \mathbb{Z}\to \mathbb{Z}$ be the function with $g(n) = n^2$.
+>
+> $f$ is [injective](#def-injective). Let $m, n \in \mathbb{Z}$, and assume $f(m) = f(n)$. Then $2m + 3 = 2n + 3$. Subtracting 3 from both sides gives $2m = 2n$, and dividing both sides by 2 gives $m = n$.
+>
+> $g$ is not injective. The inputs $2$ and $-2$ are different, and $g(2) = 4 = g(-2)$.
+
+> **NOTE:**
+>
+> **Example 8 (Injective or not)** By its contrapositive ([Definition 1 in Contrapositive and Contradiction (Mathematics for Computational Sciences)](https://morrison-lab.github.io/mcs/chapters/contrapositive-contradiction.html#def-contrapositive)), a function is injective ([Definition 1](#def-injective)) exactly when different inputs always give different outputs.
 >
 > - The function $\operatorname{dup}$ of [Exercise 2](#exr-dup-odd) is injective. Suppose $\operatorname{dup}(s) = \operatorname{dup}(t)$, so $s s = t t$. The two sides have the same length, so $s$ and $t$ have the same length $n$, and the first $n$ symbols of each side are $s$ on the left and $t$ on the right. So $s = t$.
 > - The function $\operatorname{len}_K$ of [Example 1](#exm-graph-length) is not injective, since $\operatorname{len}_K(\text{cond}) = \operatorname{len}_K(\text{list}) = 4$ but $\text{cond} \ne \text{list}$.
@@ -153,7 +178,7 @@ Last modified: 2026-12-20 22:32:23 (PST)
 
 > **NOTE:**
 >
-> **Example 8 (Drawing an injective function and one that is not)** [Figure 3](#fig-injective) draws $\operatorname{dup}$ on four strings and $\operatorname{len}_K$ from [Example 7](#exm-injective-or-not) as [arrow diagrams](../chapters/relations.llms.md#def-arrow-diagram). In [Figure 3 (a)](#fig-injective-dup), no two arrows end at the same output. In [Figure 3 (b)](#fig-injective-len), three arrows end at 4.
+> **Example 9 (Drawing an injective function and one that is not)** [Figure 3](#fig-injective) draws $\operatorname{dup}$ on four strings and $\operatorname{len}_K$ from [Example 8](#exm-injective-or-not) as [arrow diagrams](../chapters/relations.llms.md#def-arrow-diagram). In [Figure 3 (a)](#fig-injective-dup), no two arrows end at the same output. In [Figure 3 (b)](#fig-injective-len), three arrows end at 4.
 >
 > [![Arrow diagram from four inputs, 0, 1, 01, and 10, to four outputs, 00, 11, 0101, and 1010. Each input has one arrow, straight across, and each output receives one arrow.](../images/functions-dup.svg)](../images/functions-dup.svg "Figure 3 (a): \operatorname{dup} on four strings.")
 >
@@ -171,15 +196,38 @@ Last modified: 2026-12-20 22:32:23 (PST)
 
 > **NOTE:**
 >
-> **Example 9 (Surjective or not)** A function is surjective ([Definition 2](#def-surjective)) exactly when its image ([Definition 12 in Functions (Mathematics for Computational Sciences)](https://morrison-lab.github.io/mcs/chapters/functions.html#def-image)) is its whole codomain ([Definition 10 in Functions (Mathematics for Computational Sciences)](https://morrison-lab.github.io/mcs/chapters/functions.html#def-codomain)).
+> *Remark 4* (Proving that a function is surjective). To prove that a [function](https://morrison-lab.github.io/mcs/chapters/functions.html#def-function) $f : A \to B$ is [surjective](#def-surjective), start from an element of the [codomain](https://morrison-lab.github.io/mcs/chapters/functions.html#def-codomain):
 >
-> - The function $\operatorname{len} : {\mathopen{}\left\{0, 1\right\}\mathclose{}}^* \to \mathbb{N}$ of [Example 7](#exm-injective-or-not) is surjective: for each $n \ge 0$, the string of $n$ zeros has length $n$.
+> 1.  Let $b$ be an arbitrary element of $B$.
+> 2.  Name an input $a$, usually by solving $f(a) = b$ for $a$ on scratch paper.
+> 3.  Check that this $a$ is in $A$.
+> 4.  Compute $f(a)$ and show that it equals $b$.
+>
+> Do not skip step 3, since solving can give a value outside $A$, such as a fraction when $A$ is a set of integers.
+
+> **NOTE:**
+>
+> *Remark 5* (Disproving that a function is surjective). To prove that a [function](https://morrison-lab.github.io/mcs/chapters/functions.html#def-function) $f : A \to B$ is not [surjective](#def-surjective), name one specific $b \in B$ and show that no $a \in A$ has $f(a) = b$. That second part is a claim about every input, so it needs a general argument. Trying a few values proves nothing.
+
+> **NOTE:**
+>
+> **Example 10 (A surjective proof and a missed value)** Let $f : \mathbb{Z}\to \mathbb{Z}$ be the [function](https://morrison-lab.github.io/mcs/chapters/functions.html#def-function) with $f(n) = n + 5$, and let $h : \mathbb{Z}\to \mathbb{Z}$ be the function with $h(n) = 2n$.
+>
+> $f$ is [surjective](#def-surjective). Let $b \in \mathbb{Z}$, and let $a = b - 5$. The difference of two integers is an integer, so $a \in \mathbb{Z}$. Then $f(a) = (b - 5) + 5 = b$.
+>
+> $h$ is not surjective. The integer $1$ is not a value of $h$. For every $n \in \mathbb{Z}$, $h(n) = 2n$ is even, and $1$ is odd. Solving $2n = 1$ gives $n = 1/2$, which is not in $\mathbb{Z}$.
+
+> **NOTE:**
+>
+> **Example 11 (Surjective or not)** A function is surjective ([Definition 2](#def-surjective)) exactly when its image ([Definition 12 in Functions (Mathematics for Computational Sciences)](https://morrison-lab.github.io/mcs/chapters/functions.html#def-image)) is its whole codomain ([Definition 10 in Functions (Mathematics for Computational Sciences)](https://morrison-lab.github.io/mcs/chapters/functions.html#def-codomain)).
+>
+> - The function $\operatorname{len} : {\mathopen{}\left\{0, 1\right\}\mathclose{}}^* \to \mathbb{N}$ of [Example 8](#exm-injective-or-not) is surjective: for each $n \ge 0$, the string of $n$ zeros has length $n$.
 > - The function $\operatorname{dup}$ of [Exercise 2](#exr-dup-odd) is not surjective, since $010$ is not in its image ([Solution 2](#sol-dup-odd)).
 > - The function $\operatorname{len}_K$ of [Example 1](#exm-graph-length) is not surjective, since no word of $K$ has length 5.
 
 > **NOTE:**
 >
-> **Example 10 (Drawing a surjective function and one that is not)** [Figure 4](#fig-surjective) draws $b$ from [Example 3](#exm-function-or-not) and $\operatorname{len}_K$ from [Example 9](#exm-surjective-or-not) as [arrow diagrams](../chapters/relations.llms.md#def-arrow-diagram). In [Figure 4 (a)](#fig-surjective-b), every element of $G$ on the right receives an arrow, so $b$ is [surjective](#def-surjective). In [Figure 4 (b)](#fig-surjective-len), no arrow reaches 0, 1, or 5.
+> **Example 12 (Drawing a surjective function and one that is not)** [Figure 4](#fig-surjective) draws $b$ from [Example 3](#exm-function-or-not) and $\operatorname{len}_K$ from [Example 11](#exm-surjective-or-not) as [arrow diagrams](../chapters/relations.llms.md#def-arrow-diagram). In [Figure 4 (a)](#fig-surjective-b), every element of $G$ on the right receives an arrow, so $b$ is [surjective](#def-surjective). In [Figure 4 (b)](#fig-surjective-len), no arrow reaches 0, 1, or 5.
 >
 > [![Arrow diagram from G to G, both columns listing rock, paper, and scissors. rock goes to scissors, paper to rock, and scissors to paper, so each element on the right receives one arrow.](../images/functions-b.svg)](../images/functions-b.svg "Figure 4 (a): The function b.")
 >
@@ -197,6 +245,15 @@ Last modified: 2026-12-20 22:32:23 (PST)
 
 > **NOTE:**
 >
+> *Remark 6* (Proving or disproving that a function is bijective). A proof that a [function](https://morrison-lab.github.io/mcs/chapters/functions.html#def-function) is [bijective](#def-bijective) has two parts, each with its own label:
+>
+> 1.  a proof that it is [injective](#def-injective), following [Remark 2](#rem-injective-proof);
+> 2.  a proof that it is [surjective](#def-surjective), following [Remark 4](#rem-surjective-proof).
+>
+> To prove that a function is not bijective, show that one of the two properties fails, using one of the counterexamples those remarks describe. [Example 7](#exm-injective-proof) and [Example 10](#exm-surjective-proof) work through each half.
+
+> **NOTE:**
+>
 > Luvreet Sangha defines injective and surjective functions in [2.3.2 What are Injective and Surjective Functions?](https://www.youtube.com/watch?v=XbAbY6qmu_A) (11 min) [\[5\]](#ref-sangha2024discrete).
 >
 > Luvreet Sangha proves that a function is injective in [2.3.3 Proving a Function is Injective](https://www.youtube.com/watch?v=Y1Xzyo0KMMM) (10 min) [\[5\]](#ref-sangha2024discrete).
@@ -207,15 +264,15 @@ Last modified: 2026-12-20 22:32:23 (PST)
 
 > **NOTE:**
 >
-> **Example 11 (Bijective or not)**  
+> **Example 13 (Bijective or not)**  
 >
 > - Let $\operatorname{flip} : {\mathopen{}\left\{0, 1\right\}\mathclose{}}^* \to {\mathopen{}\left\{0, 1\right\}\mathclose{}}^*$ change every 0 of a string to 1 and every 1 to 0, so that $\operatorname{flip}(0010) = 1101$. Flipping twice changes each symbol back, so $\operatorname{flip}(\operatorname{flip}(s)) = s$ for every $s \in {\mathopen{}\left\{0, 1\right\}\mathclose{}}^*$. It follows that $\operatorname{flip}$ is bijective ([Definition 3](#def-bijective)). It is injective, since $\operatorname{flip}(s) = \operatorname{flip}(t)$ gives $s = \operatorname{flip}(\operatorname{flip}(s)) = \operatorname{flip}(\operatorname{flip}(t)) = t$. It is surjective, since each $s \in {\mathopen{}\left\{0, 1\right\}\mathclose{}}^*$ is $\operatorname{flip}(t)$ for $t = \operatorname{flip}(s)$.
 > - The function $b : G \to G$ of [Example 3](#exm-function-or-not) is bijective: its three values are the three different elements of $G$.
-> - The functions $\operatorname{dup}$, $\operatorname{len}$ and $\operatorname{len}_K$ of [Example 7](#exm-injective-or-not) are not bijective, since each fails to be injective or fails to be surjective.
+> - The functions $\operatorname{dup}$, $\operatorname{len}$ and $\operatorname{len}_K$ of [Example 8](#exm-injective-or-not) are not bijective, since each fails to be injective or fails to be surjective.
 
 > **NOTE:**
 >
-> **Example 12 (Drawing two bijective functions)** [Figure 5](#fig-bijective) draws the two [bijective functions](#def-bijective) of [Example 11](#exm-bijective-or-not). In [Figure 5 (a)](#fig-bijective-flip) and in [Figure 5 (b)](#fig-bijective-b), every output receives exactly one arrow, so each output is paired with exactly one input. [Figure 3 (b)](#fig-injective-len) and [Figure 4 (b)](#fig-surjective-len) show the two ways $\operatorname{len}_K$ fails.
+> **Example 14 (Drawing two bijective functions)** [Figure 5](#fig-bijective) draws the two [bijective functions](#def-bijective) of [Example 13](#exm-bijective-or-not). In [Figure 5 (a)](#fig-bijective-flip) and in [Figure 5 (b)](#fig-bijective-b), every output receives exactly one arrow, so each output is paired with exactly one input. [Figure 3 (b)](#fig-injective-len) and [Figure 4 (b)](#fig-surjective-len) show the two ways $\operatorname{len}_K$ fails.
 >
 > [![Arrow diagram from the four strings 00, 01, 10, and 11 to the same four strings. 00 goes to 11, 01 to 10, 10 to 01, and 11 to 00, so each output receives one arrow.](../images/functions-flip.svg)](../images/functions-flip.svg "Figure 5 (a): \operatorname{flip} on the strings of length 2.")
 >
