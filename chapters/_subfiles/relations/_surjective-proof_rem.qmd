@@ -9,9 +9,6 @@ start from an element of the [codomain](@mcs:def-codomain):
 3. Check that this $a$ is in $A$.
 4. Compute $f(a)$ and show that it equals $b$.
 
-Students often skip step 3.
-Solving the equation can give a value outside $A$,
-such as a fraction
-when $A$ is a set of integers.
+Students often skip step 3, but solving can give a value outside $A$, such as a fraction when $A$ is a set of integers.
 
 :::
