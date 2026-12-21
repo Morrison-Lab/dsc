@@ -211,6 +211,16 @@ div.csl-indent {
 <meta name="rainbow-parens" data-math="true" data-code="*">
 <script type="application/json" id="xref-previews-config">{"kinds":["def","thm","lem","cor","prp","cnj","exm","exr","sol","rem","alg","fig","tbl","lst","eq","sec"],"sites":["https://morrison-lab.github.io/"]}</script>
 <style>
+div.callout-def.callout {
+  border-left-color: #1B5E20;
+}
+div.callout-def.callout-style-default .callout-header {
+  background-color: rgba(27, 94, 32, 0.13);
+}
+div.callout-def .callout-toggle::before {  background-image: url('data:image/svg+xml,<svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="rgb(33, 37, 41)" class="bi bi-chevron-down" viewBox="0 0 16 16"><path fill-rule="evenodd" d="M1.646 4.646a.5.5 0 0 1 .708 0L8 10.293l5.646-5.647a.5.5 0 0 1 .708.708l-6 6a.5.5 0 0 1-.708 0l-6-6a.5.5 0 0 1 0-.708z"/></svg>');}
+div.callout-def.callout-style-default .callout-icon::before, div.callout-def.callout-titled .callout-icon::before {
+  background-image: url('data:image/svg+xml,<svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="%231B5E20" class="bi bi-exclamation-triangle" viewBox="0 0 16 16"><path d="M7.938 2.016A.13.13 0 0 1 8.002 2a.13.13 0 0 1 .063.016.146.146 0 0 1 .054.057l6.857 11.667c.036.06.035.124.002.183a.163.163 0 0 1-.054.06.116.116 0 0 1-.066.017H1.146a.115.115 0 0 1-.066-.017.163.163 0 0 1-.054-.06.176.176 0 0 1 .002-.183L7.884 2.073a.147.147 0 0 1 .054-.057zm1.044-.45a1.13 1.13 0 0 0-1.96 0L.165 13.233c-.457.778.091 1.767.98 1.767h13.713c.889 0 1.438-.99.98-1.767L8.982 1.566z"/></svg>');
+}
 div.callout-prp.callout {
   border-left-color: #827717;
 }
@@ -221,15 +231,25 @@ div.callout-prp .callout-toggle::before {  background-image: url('data:image/svg
 div.callout-prp.callout-style-default .callout-icon::before, div.callout-prp.callout-titled .callout-icon::before {
   background-image: url('data:image/svg+xml,<svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="%23827717" class="bi bi-exclamation-triangle" viewBox="0 0 16 16"><path d="M7.938 2.016A.13.13 0 0 1 8.002 2a.13.13 0 0 1 .063.016.146.146 0 0 1 .054.057l6.857 11.667c.036.06.035.124.002.183a.163.163 0 0 1-.054.06.116.116 0 0 1-.066.017H1.146a.115.115 0 0 1-.066-.017.163.163 0 0 1-.054-.06.176.176 0 0 1 .002-.183L7.884 2.073a.147.147 0 0 1 .054-.057zm1.044-.45a1.13 1.13 0 0 0-1.96 0L.165 13.233c-.457.778.091 1.767.98 1.767h13.713c.889 0 1.438-.99.98-1.767L8.982 1.566z"/></svg>');
 }
-div.callout-cor.callout {
-  border-left-color: #00838F;
+div.callout-solution.callout {
+  border-left-color: #4E342E;
 }
-div.callout-cor.callout-style-default .callout-header {
-  background-color: rgba(0, 131, 143, 0.13);
+div.callout-solution.callout-style-default .callout-header {
+  background-color: rgba(78, 52, 46, 0.13);
 }
-div.callout-cor .callout-toggle::before {  background-image: url('data:image/svg+xml,<svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="rgb(33, 37, 41)" class="bi bi-chevron-down" viewBox="0 0 16 16"><path fill-rule="evenodd" d="M1.646 4.646a.5.5 0 0 1 .708 0L8 10.293l5.646-5.647a.5.5 0 0 1 .708.708l-6 6a.5.5 0 0 1-.708 0l-6-6a.5.5 0 0 1 0-.708z"/></svg>');}
-div.callout-cor.callout-style-default .callout-icon::before, div.callout-cor.callout-titled .callout-icon::before {
-  background-image: url('data:image/svg+xml,<svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="%2300838F" class="bi bi-exclamation-triangle" viewBox="0 0 16 16"><path d="M7.938 2.016A.13.13 0 0 1 8.002 2a.13.13 0 0 1 .063.016.146.146 0 0 1 .054.057l6.857 11.667c.036.06.035.124.002.183a.163.163 0 0 1-.054.06.116.116 0 0 1-.066.017H1.146a.115.115 0 0 1-.066-.017.163.163 0 0 1-.054-.06.176.176 0 0 1 .002-.183L7.884 2.073a.147.147 0 0 1 .054-.057zm1.044-.45a1.13 1.13 0 0 0-1.96 0L.165 13.233c-.457.778.091 1.767.98 1.767h13.713c.889 0 1.438-.99.98-1.767L8.982 1.566z"/></svg>');
+div.callout-solution .callout-toggle::before {  background-image: url('data:image/svg+xml,<svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="rgb(33, 37, 41)" class="bi bi-chevron-down" viewBox="0 0 16 16"><path fill-rule="evenodd" d="M1.646 4.646a.5.5 0 0 1 .708 0L8 10.293l5.646-5.647a.5.5 0 0 1 .708.708l-6 6a.5.5 0 0 1-.708 0l-6-6a.5.5 0 0 1 0-.708z"/></svg>');}
+div.callout-solution.callout-style-default .callout-icon::before, div.callout-solution.callout-titled .callout-icon::before {
+  background-image: url('data:image/svg+xml,<svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="%234E342E" class="bi bi-exclamation-triangle" viewBox="0 0 16 16"><path d="M7.938 2.016A.13.13 0 0 1 8.002 2a.13.13 0 0 1 .063.016.146.146 0 0 1 .054.057l6.857 11.667c.036.06.035.124.002.183a.163.163 0 0 1-.054.06.116.116 0 0 1-.066.017H1.146a.115.115 0 0 1-.066-.017.163.163 0 0 1-.054-.06.176.176 0 0 1 .002-.183L7.884 2.073a.147.147 0 0 1 .054-.057zm1.044-.45a1.13 1.13 0 0 0-1.96 0L.165 13.233c-.457.778.091 1.767.98 1.767h13.713c.889 0 1.438-.99.98-1.767L8.982 1.566z"/></svg>');
+}
+div.callout-cnj.callout {
+  border-left-color: #558B2F;
+}
+div.callout-cnj.callout-style-default .callout-header {
+  background-color: rgba(85, 139, 47, 0.13);
+}
+div.callout-cnj .callout-toggle::before {  background-image: url('data:image/svg+xml,<svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="rgb(33, 37, 41)" class="bi bi-chevron-down" viewBox="0 0 16 16"><path fill-rule="evenodd" d="M1.646 4.646a.5.5 0 0 1 .708 0L8 10.293l5.646-5.647a.5.5 0 0 1 .708.708l-6 6a.5.5 0 0 1-.708 0l-6-6a.5.5 0 0 1 0-.708z"/></svg>');}
+div.callout-cnj.callout-style-default .callout-icon::before, div.callout-cnj.callout-titled .callout-icon::before {
+  background-image: url('data:image/svg+xml,<svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="%23558B2F" class="bi bi-exclamation-triangle" viewBox="0 0 16 16"><path d="M7.938 2.016A.13.13 0 0 1 8.002 2a.13.13 0 0 1 .063.016.146.146 0 0 1 .054.057l6.857 11.667c.036.06.035.124.002.183a.163.163 0 0 1-.054.06.116.116 0 0 1-.066.017H1.146a.115.115 0 0 1-.066-.017.163.163 0 0 1-.054-.06.176.176 0 0 1 .002-.183L7.884 2.073a.147.147 0 0 1 .054-.057zm1.044-.45a1.13 1.13 0 0 0-1.96 0L.165 13.233c-.457.778.091 1.767.98 1.767h13.713c.889 0 1.438-.99.98-1.767L8.982 1.566z"/></svg>');
 }
 div.callout-exr.callout {
   border-left-color: #FFA500;
@@ -240,6 +260,26 @@ div.callout-exr.callout-style-default .callout-header {
 div.callout-exr .callout-toggle::before {  background-image: url('data:image/svg+xml,<svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="rgb(33, 37, 41)" class="bi bi-chevron-down" viewBox="0 0 16 16"><path fill-rule="evenodd" d="M1.646 4.646a.5.5 0 0 1 .708 0L8 10.293l5.646-5.647a.5.5 0 0 1 .708.708l-6 6a.5.5 0 0 1-.708 0l-6-6a.5.5 0 0 1 0-.708z"/></svg>');}
 div.callout-exr.callout-style-default .callout-icon::before, div.callout-exr.callout-titled .callout-icon::before {
   background-image: url('data:image/svg+xml,<svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="%23FFA500" class="bi bi-exclamation-triangle" viewBox="0 0 16 16"><path d="M7.938 2.016A.13.13 0 0 1 8.002 2a.13.13 0 0 1 .063.016.146.146 0 0 1 .054.057l6.857 11.667c.036.06.035.124.002.183a.163.163 0 0 1-.054.06.116.116 0 0 1-.066.017H1.146a.115.115 0 0 1-.066-.017.163.163 0 0 1-.054-.06.176.176 0 0 1 .002-.183L7.884 2.073a.147.147 0 0 1 .054-.057zm1.044-.45a1.13 1.13 0 0 0-1.96 0L.165 13.233c-.457.778.091 1.767.98 1.767h13.713c.889 0 1.438-.99.98-1.767L8.982 1.566z"/></svg>');
+}
+div.callout-lem.callout {
+  border-left-color: #1565C0;
+}
+div.callout-lem.callout-style-default .callout-header {
+  background-color: rgba(21, 101, 192, 0.13);
+}
+div.callout-lem .callout-toggle::before {  background-image: url('data:image/svg+xml,<svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="rgb(33, 37, 41)" class="bi bi-chevron-down" viewBox="0 0 16 16"><path fill-rule="evenodd" d="M1.646 4.646a.5.5 0 0 1 .708 0L8 10.293l5.646-5.647a.5.5 0 0 1 .708.708l-6 6a.5.5 0 0 1-.708 0l-6-6a.5.5 0 0 1 0-.708z"/></svg>');}
+div.callout-lem.callout-style-default .callout-icon::before, div.callout-lem.callout-titled .callout-icon::before {
+  background-image: url('data:image/svg+xml,<svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="%231565C0" class="bi bi-exclamation-triangle" viewBox="0 0 16 16"><path d="M7.938 2.016A.13.13 0 0 1 8.002 2a.13.13 0 0 1 .063.016.146.146 0 0 1 .054.057l6.857 11.667c.036.06.035.124.002.183a.163.163 0 0 1-.054.06.116.116 0 0 1-.066.017H1.146a.115.115 0 0 1-.066-.017.163.163 0 0 1-.054-.06.176.176 0 0 1 .002-.183L7.884 2.073a.147.147 0 0 1 .054-.057zm1.044-.45a1.13 1.13 0 0 0-1.96 0L.165 13.233c-.457.778.091 1.767.98 1.767h13.713c.889 0 1.438-.99.98-1.767L8.982 1.566z"/></svg>');
+}
+div.callout-exm.callout {
+  border-left-color: #6A1B9A;
+}
+div.callout-exm.callout-style-default .callout-header {
+  background-color: rgba(106, 27, 154, 0.13);
+}
+div.callout-exm .callout-toggle::before {  background-image: url('data:image/svg+xml,<svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="rgb(33, 37, 41)" class="bi bi-chevron-down" viewBox="0 0 16 16"><path fill-rule="evenodd" d="M1.646 4.646a.5.5 0 0 1 .708 0L8 10.293l5.646-5.647a.5.5 0 0 1 .708.708l-6 6a.5.5 0 0 1-.708 0l-6-6a.5.5 0 0 1 0-.708z"/></svg>');}
+div.callout-exm.callout-style-default .callout-icon::before, div.callout-exm.callout-titled .callout-icon::before {
+  background-image: url('data:image/svg+xml,<svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="%236A1B9A" class="bi bi-exclamation-triangle" viewBox="0 0 16 16"><path d="M7.938 2.016A.13.13 0 0 1 8.002 2a.13.13 0 0 1 .063.016.146.146 0 0 1 .054.057l6.857 11.667c.036.06.035.124.002.183a.163.163 0 0 1-.054.06.116.116 0 0 1-.066.017H1.146a.115.115 0 0 1-.066-.017.163.163 0 0 1-.054-.06.176.176 0 0 1 .002-.183L7.884 2.073a.147.147 0 0 1 .054-.057zm1.044-.45a1.13 1.13 0 0 0-1.96 0L.165 13.233c-.457.778.091 1.767.98 1.767h13.713c.889 0 1.438-.99.98-1.767L8.982 1.566z"/></svg>');
 }
 div.callout-videos.callout {
   border-left-color: #283593;
@@ -255,26 +295,6 @@ div.callout-videos.callout-style-default .callout-icon::before, div.callout-vide
   content: '\f144' !important;
   background-image: none;
 }
-div.callout-solution.callout {
-  border-left-color: #4E342E;
-}
-div.callout-solution.callout-style-default .callout-header {
-  background-color: rgba(78, 52, 46, 0.13);
-}
-div.callout-solution .callout-toggle::before {  background-image: url('data:image/svg+xml,<svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="rgb(33, 37, 41)" class="bi bi-chevron-down" viewBox="0 0 16 16"><path fill-rule="evenodd" d="M1.646 4.646a.5.5 0 0 1 .708 0L8 10.293l5.646-5.647a.5.5 0 0 1 .708.708l-6 6a.5.5 0 0 1-.708 0l-6-6a.5.5 0 0 1 0-.708z"/></svg>');}
-div.callout-solution.callout-style-default .callout-icon::before, div.callout-solution.callout-titled .callout-icon::before {
-  background-image: url('data:image/svg+xml,<svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="%234E342E" class="bi bi-exclamation-triangle" viewBox="0 0 16 16"><path d="M7.938 2.016A.13.13 0 0 1 8.002 2a.13.13 0 0 1 .063.016.146.146 0 0 1 .054.057l6.857 11.667c.036.06.035.124.002.183a.163.163 0 0 1-.054.06.116.116 0 0 1-.066.017H1.146a.115.115 0 0 1-.066-.017.163.163 0 0 1-.054-.06.176.176 0 0 1 .002-.183L7.884 2.073a.147.147 0 0 1 .054-.057zm1.044-.45a1.13 1.13 0 0 0-1.96 0L.165 13.233c-.457.778.091 1.767.98 1.767h13.713c.889 0 1.438-.99.98-1.767L8.982 1.566z"/></svg>');
-}
-div.callout-exm.callout {
-  border-left-color: #6A1B9A;
-}
-div.callout-exm.callout-style-default .callout-header {
-  background-color: rgba(106, 27, 154, 0.13);
-}
-div.callout-exm .callout-toggle::before {  background-image: url('data:image/svg+xml,<svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="rgb(33, 37, 41)" class="bi bi-chevron-down" viewBox="0 0 16 16"><path fill-rule="evenodd" d="M1.646 4.646a.5.5 0 0 1 .708 0L8 10.293l5.646-5.647a.5.5 0 0 1 .708.708l-6 6a.5.5 0 0 1-.708 0l-6-6a.5.5 0 0 1 0-.708z"/></svg>');}
-div.callout-exm.callout-style-default .callout-icon::before, div.callout-exm.callout-titled .callout-icon::before {
-  background-image: url('data:image/svg+xml,<svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="%236A1B9A" class="bi bi-exclamation-triangle" viewBox="0 0 16 16"><path d="M7.938 2.016A.13.13 0 0 1 8.002 2a.13.13 0 0 1 .063.016.146.146 0 0 1 .054.057l6.857 11.667c.036.06.035.124.002.183a.163.163 0 0 1-.054.06.116.116 0 0 1-.066.017H1.146a.115.115 0 0 1-.066-.017.163.163 0 0 1-.054-.06.176.176 0 0 1 .002-.183L7.884 2.073a.147.147 0 0 1 .054-.057zm1.044-.45a1.13 1.13 0 0 0-1.96 0L.165 13.233c-.457.778.091 1.767.98 1.767h13.713c.889 0 1.438-.99.98-1.767L8.982 1.566z"/></svg>');
-}
 div.callout-proof.callout {
   border-left-color: #37474F;
 }
@@ -285,15 +305,15 @@ div.callout-proof .callout-toggle::before {  background-image: url('data:image/s
 div.callout-proof.callout-style-default .callout-icon::before, div.callout-proof.callout-titled .callout-icon::before {
   background-image: url('data:image/svg+xml,<svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="%2337474F" class="bi bi-exclamation-triangle" viewBox="0 0 16 16"><path d="M7.938 2.016A.13.13 0 0 1 8.002 2a.13.13 0 0 1 .063.016.146.146 0 0 1 .054.057l6.857 11.667c.036.06.035.124.002.183a.163.163 0 0 1-.054.06.116.116 0 0 1-.066.017H1.146a.115.115 0 0 1-.066-.017.163.163 0 0 1-.054-.06.176.176 0 0 1 .002-.183L7.884 2.073a.147.147 0 0 1 .054-.057zm1.044-.45a1.13 1.13 0 0 0-1.96 0L.165 13.233c-.457.778.091 1.767.98 1.767h13.713c.889 0 1.438-.99.98-1.767L8.982 1.566z"/></svg>');
 }
-div.callout-def.callout {
-  border-left-color: #1B5E20;
+div.callout-cor.callout {
+  border-left-color: #00838F;
 }
-div.callout-def.callout-style-default .callout-header {
-  background-color: rgba(27, 94, 32, 0.13);
+div.callout-cor.callout-style-default .callout-header {
+  background-color: rgba(0, 131, 143, 0.13);
 }
-div.callout-def .callout-toggle::before {  background-image: url('data:image/svg+xml,<svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="rgb(33, 37, 41)" class="bi bi-chevron-down" viewBox="0 0 16 16"><path fill-rule="evenodd" d="M1.646 4.646a.5.5 0 0 1 .708 0L8 10.293l5.646-5.647a.5.5 0 0 1 .708.708l-6 6a.5.5 0 0 1-.708 0l-6-6a.5.5 0 0 1 0-.708z"/></svg>');}
-div.callout-def.callout-style-default .callout-icon::before, div.callout-def.callout-titled .callout-icon::before {
-  background-image: url('data:image/svg+xml,<svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="%231B5E20" class="bi bi-exclamation-triangle" viewBox="0 0 16 16"><path d="M7.938 2.016A.13.13 0 0 1 8.002 2a.13.13 0 0 1 .063.016.146.146 0 0 1 .054.057l6.857 11.667c.036.06.035.124.002.183a.163.163 0 0 1-.054.06.116.116 0 0 1-.066.017H1.146a.115.115 0 0 1-.066-.017.163.163 0 0 1-.054-.06.176.176 0 0 1 .002-.183L7.884 2.073a.147.147 0 0 1 .054-.057zm1.044-.45a1.13 1.13 0 0 0-1.96 0L.165 13.233c-.457.778.091 1.767.98 1.767h13.713c.889 0 1.438-.99.98-1.767L8.982 1.566z"/></svg>');
+div.callout-cor .callout-toggle::before {  background-image: url('data:image/svg+xml,<svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="rgb(33, 37, 41)" class="bi bi-chevron-down" viewBox="0 0 16 16"><path fill-rule="evenodd" d="M1.646 4.646a.5.5 0 0 1 .708 0L8 10.293l5.646-5.647a.5.5 0 0 1 .708.708l-6 6a.5.5 0 0 1-.708 0l-6-6a.5.5 0 0 1 0-.708z"/></svg>');}
+div.callout-cor.callout-style-default .callout-icon::before, div.callout-cor.callout-titled .callout-icon::before {
+  background-image: url('data:image/svg+xml,<svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="%2300838F" class="bi bi-exclamation-triangle" viewBox="0 0 16 16"><path d="M7.938 2.016A.13.13 0 0 1 8.002 2a.13.13 0 0 1 .063.016.146.146 0 0 1 .054.057l6.857 11.667c.036.06.035.124.002.183a.163.163 0 0 1-.054.06.116.116 0 0 1-.066.017H1.146a.115.115 0 0 1-.066-.017.163.163 0 0 1-.054-.06.176.176 0 0 1 .002-.183L7.884 2.073a.147.147 0 0 1 .054-.057zm1.044-.45a1.13 1.13 0 0 0-1.96 0L.165 13.233c-.457.778.091 1.767.98 1.767h13.713c.889 0 1.438-.99.98-1.767L8.982 1.566z"/></svg>');
 }
 div.callout-reading.callout {
   border-left-color: #00695C;
@@ -308,26 +328,6 @@ div.callout-reading.callout-style-default .callout-icon::before, div.callout-rea
   font-style: normal;
   content: '\f518' !important;
   background-image: none;
-}
-div.callout-lem.callout {
-  border-left-color: #1565C0;
-}
-div.callout-lem.callout-style-default .callout-header {
-  background-color: rgba(21, 101, 192, 0.13);
-}
-div.callout-lem .callout-toggle::before {  background-image: url('data:image/svg+xml,<svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="rgb(33, 37, 41)" class="bi bi-chevron-down" viewBox="0 0 16 16"><path fill-rule="evenodd" d="M1.646 4.646a.5.5 0 0 1 .708 0L8 10.293l5.646-5.647a.5.5 0 0 1 .708.708l-6 6a.5.5 0 0 1-.708 0l-6-6a.5.5 0 0 1 0-.708z"/></svg>');}
-div.callout-lem.callout-style-default .callout-icon::before, div.callout-lem.callout-titled .callout-icon::before {
-  background-image: url('data:image/svg+xml,<svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="%231565C0" class="bi bi-exclamation-triangle" viewBox="0 0 16 16"><path d="M7.938 2.016A.13.13 0 0 1 8.002 2a.13.13 0 0 1 .063.016.146.146 0 0 1 .054.057l6.857 11.667c.036.06.035.124.002.183a.163.163 0 0 1-.054.06.116.116 0 0 1-.066.017H1.146a.115.115 0 0 1-.066-.017.163.163 0 0 1-.054-.06.176.176 0 0 1 .002-.183L7.884 2.073a.147.147 0 0 1 .054-.057zm1.044-.45a1.13 1.13 0 0 0-1.96 0L.165 13.233c-.457.778.091 1.767.98 1.767h13.713c.889 0 1.438-.99.98-1.767L8.982 1.566z"/></svg>');
-}
-div.callout-cnj.callout {
-  border-left-color: #558B2F;
-}
-div.callout-cnj.callout-style-default .callout-header {
-  background-color: rgba(85, 139, 47, 0.13);
-}
-div.callout-cnj .callout-toggle::before {  background-image: url('data:image/svg+xml,<svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="rgb(33, 37, 41)" class="bi bi-chevron-down" viewBox="0 0 16 16"><path fill-rule="evenodd" d="M1.646 4.646a.5.5 0 0 1 .708 0L8 10.293l5.646-5.647a.5.5 0 0 1 .708.708l-6 6a.5.5 0 0 1-.708 0l-6-6a.5.5 0 0 1 0-.708z"/></svg>');}
-div.callout-cnj.callout-style-default .callout-icon::before, div.callout-cnj.callout-titled .callout-icon::before {
-  background-image: url('data:image/svg+xml,<svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="%23558B2F" class="bi bi-exclamation-triangle" viewBox="0 0 16 16"><path d="M7.938 2.016A.13.13 0 0 1 8.002 2a.13.13 0 0 1 .063.016.146.146 0 0 1 .054.057l6.857 11.667c.036.06.035.124.002.183a.163.163 0 0 1-.054.06.116.116 0 0 1-.066.017H1.146a.115.115 0 0 1-.066-.017.163.163 0 0 1-.054-.06.176.176 0 0 1 .002-.183L7.884 2.073a.147.147 0 0 1 .054-.057zm1.044-.45a1.13 1.13 0 0 0-1.96 0L.165 13.233c-.457.778.091 1.767.98 1.767h13.713c.889 0 1.438-.99.98-1.767L8.982 1.566z"/></svg>');
 }
 div.callout-remark.callout {
   border-left-color: #AD1457;
@@ -941,19 +941,6 @@ window.Quarto = {
     </p>
 </div>
 
-<!-- gha-preview-page-banner:start -->
-<div class="preview-page-changes-banner" style="background: #f8f9fa; border-left: 4px solid #0d6efd; padding: 10px 15px; margin: 15px 0; border-radius: 4px;">
-    <p style="margin: 0;">
-        <strong>📝 Preview Changes:</strong> This page has been modified in this pull request (~2% of content changed).
-        <br>
-        <strong>🎨 Highlighting Legend:</strong> 
-        <mark class="preview-text-changed" style="background-color: #fff3cd; color: inherit; padding: 1px 3px; border-radius: 2px;">Modified text (yellow)</mark> shows changed words/phrases, 
-        <mark class="preview-text-added" style="background-color: #d1e7dd; color: inherit; padding: 1px 3px; border-radius: 2px;">added text (green)</mark> shows new content, and 
-        <mark class="preview-element-added" style="background-color: #cff4fc; color: inherit; padding: 1px 3px; border-radius: 2px;">new sections (blue)</mark> highlight entirely new paragraphs.
-    </p>
-</div>
-<!-- gha-preview-page-banner:end -->
-
 
 
 <header id="title-block-header" class="quarto-title-block default"><nav class="quarto-page-breadcrumbs quarto-title-breadcrumbs d-none d-lg-block" aria-label="Breadcrumbs"><ol class="breadcrumb"><li class="breadcrumb-item"><a href="../chapters/trees.html">Trees</a></li><li class="breadcrumb-item"><a href="../chapters/rooted-trees.html">Rooted Trees</a></li></ol></nav>
@@ -970,7 +957,7 @@ window.Quarto = {
     <div>
     <div class="quarto-title-meta-heading">Published</div>
     <div class="quarto-title-meta-contents">
-      <p class="date">Last modified: 2026-12-20 22:03:14 (PST)</p>
+      <p class="date">Last modified: 2026-12-20 22:13:46 (PST)</p>
     </div>
   </div>
   
@@ -1054,7 +1041,7 @@ Figure&nbsp;1: The calls of <a href="#exr-phone-calls" class="quarto-xref">Exerc
 </div>
 <div class="callout-body-container">
 <div id="def-rooted-tree" class="theorem definition">
-<p><span class="theorem-title"><strong>Definition 1 (Rooted tree)</strong></span> A <strong><a href="https://en.wiktionary.org/wiki/rooted_tree">rooted tree</a></strong> <span class="citation" data-cites="wikipedia_tree_graph_theory"><a href="#ref-wikipedia_tree_graph_theory" role="doc-biblioref"><mark class="preview-text-changed" style="background-color: #fff3cd; color: inherit; padding: 1px 2px; border-radius: 2px;">[1]</mark></a></span> is a tree (<a href="../chapters/trees.html#def-tree">Definition: Tree</a>) <span class="math inline">\(T\)</span> together with one of its vertices <span class="math inline">\(r\)</span>, called the <em>root</em> of <span class="math inline">\(T\)</span>.</p>
+<p><span class="theorem-title"><strong>Definition 1 (Rooted tree)</strong></span> A <strong><a href="https://en.wiktionary.org/wiki/rooted_tree">rooted tree</a></strong> <span class="citation" data-cites="wikipedia_tree_graph_theory"><a href="#ref-wikipedia_tree_graph_theory" role="doc-biblioref">[1]</a></span> is a tree (<a href="../chapters/trees.html#def-tree">Definition: Tree</a>) <span class="math inline">\(T\)</span> together with one of its vertices <span class="math inline">\(r\)</span>, called the <em>root</em> of <span class="math inline">\(T\)</span>.</p>
 </div>
 </div>
 </div>
@@ -1082,7 +1069,7 @@ Figure&nbsp;1: The calls of <a href="#exr-phone-calls" class="quarto-xref">Exerc
 </div>
 <div class="callout-body-container">
 <div id="def-tree-parent" class="theorem definition">
-<p><span class="theorem-title"><strong>Definition 2 (Parent)</strong></span> Let <span class="math inline">\(T\)</span> be a rooted tree (<a href="#def-rooted-tree" class="quarto-xref">Definition&nbsp;1</a>) with root <span class="math inline">\(r\)</span>, and let <span class="math inline">\(v \ne r\)</span> be a vertex of <span class="math inline">\(T\)</span>. By <a href="../chapters/trees.html#thm-tree-paths">Theorem: A tree has exactly one path between two vertices</a>, there is exactly one path (<a href="../chapters/walks.html#def-graph-path">Definition: Path</a>) <span class="math inline">\(r = v_0, v_1, \ldots, v_k = v\)</span> from <span class="math inline">\(r\)</span> to <span class="math inline">\(v\)</span>, and <span class="math inline">\(k \ge 1\)</span> since <span class="math inline">\(v \ne r\)</span>. The <strong><a href="https://en.wiktionary.org/wiki/parent">parent</a></strong> of <span class="math inline">\(v\)</span> <span class="citation" data-cites="wikipedia_tree_graph_theory"><a href="#ref-wikipedia_tree_graph_theory" role="doc-biblioref"><mark class="preview-text-changed" style="background-color: #fff3cd; color: inherit; padding: 1px 2px; border-radius: 2px;">[1]</mark></a></span> is the vertex <span class="math inline">\(v_{k - 1}\)</span> just before <span class="math inline">\(v\)</span> on this path. The root has no parent.</p>
+<p><span class="theorem-title"><strong>Definition 2 (Parent)</strong></span> Let <span class="math inline">\(T\)</span> be a rooted tree (<a href="#def-rooted-tree" class="quarto-xref">Definition&nbsp;1</a>) with root <span class="math inline">\(r\)</span>, and let <span class="math inline">\(v \ne r\)</span> be a vertex of <span class="math inline">\(T\)</span>. By <a href="../chapters/trees.html#thm-tree-paths">Theorem: A tree has exactly one path between two vertices</a>, there is exactly one path (<a href="../chapters/walks.html#def-graph-path">Definition: Path</a>) <span class="math inline">\(r = v_0, v_1, \ldots, v_k = v\)</span> from <span class="math inline">\(r\)</span> to <span class="math inline">\(v\)</span>, and <span class="math inline">\(k \ge 1\)</span> since <span class="math inline">\(v \ne r\)</span>. The <strong><a href="https://en.wiktionary.org/wiki/parent">parent</a></strong> of <span class="math inline">\(v\)</span> <span class="citation" data-cites="wikipedia_tree_graph_theory"><a href="#ref-wikipedia_tree_graph_theory" role="doc-biblioref">[1]</a></span> is the vertex <span class="math inline">\(v_{k - 1}\)</span> just before <span class="math inline">\(v\)</span> on this path. The root has no parent.</p>
 </div>
 </div>
 </div>
@@ -1106,7 +1093,7 @@ Figure&nbsp;1: The calls of <a href="#exr-phone-calls" class="quarto-xref">Exerc
 </div>
 <div class="callout-body-container">
 <div id="def-tree-child" class="theorem definition">
-<p><span class="theorem-title"><strong>Definition 3 (Child)</strong></span> A vertex <span class="math inline">\(v\)</span> of a rooted tree (<a href="#def-rooted-tree" class="quarto-xref">Definition&nbsp;1</a>) is a <strong><a href="https://en.wiktionary.org/wiki/child">child</a></strong> of a vertex <span class="math inline">\(u\)</span> <span class="citation" data-cites="wikipedia_tree_graph_theory"><a href="#ref-wikipedia_tree_graph_theory" role="doc-biblioref"><mark class="preview-text-changed" style="background-color: #fff3cd; color: inherit; padding: 1px 2px; border-radius: 2px;">[1]</mark></a></span> if <span class="math inline">\(u\)</span> is the parent (<a href="#def-tree-parent" class="quarto-xref">Definition&nbsp;2</a>) of <span class="math inline">\(v\)</span>.</p>
+<p><span class="theorem-title"><strong>Definition 3 (Child)</strong></span> A vertex <span class="math inline">\(v\)</span> of a rooted tree (<a href="#def-rooted-tree" class="quarto-xref">Definition&nbsp;1</a>) is a <strong><a href="https://en.wiktionary.org/wiki/child">child</a></strong> of a vertex <span class="math inline">\(u\)</span> <span class="citation" data-cites="wikipedia_tree_graph_theory"><a href="#ref-wikipedia_tree_graph_theory" role="doc-biblioref">[1]</a></span> if <span class="math inline">\(u\)</span> is the parent (<a href="#def-tree-parent" class="quarto-xref">Definition&nbsp;2</a>) of <span class="math inline">\(v\)</span>.</p>
 </div>
 </div>
 </div>
@@ -1158,7 +1145,7 @@ Figure&nbsp;1: The calls of <a href="#exr-phone-calls" class="quarto-xref">Exerc
 <p><span class="proof-title"><em>Proof</em>. </span>Let <span class="math inline">\(r\)</span> be the root, and let <span class="math inline">\(r = p_0, p_1, \ldots, p_m = u\)</span> be the path from <span class="math inline">\(r\)</span> to <span class="math inline">\(u\)</span> (<a href="../chapters/trees.html#thm-tree-paths">Theorem: A tree has exactly one path between two vertices</a>). Also <span class="math inline">\(w \ne u\)</span>, since a tree has no loops (<a href="../chapters/trees.html#rem-tree-simple">Remark: A tree is a simple graph</a>).</p>
 <ul>
 <li>If <span class="math inline">\(w\)</span> is not on this path, then <span class="math inline">\(p_0, \ldots, p_m, w\)</span> is a path from <span class="math inline">\(r\)</span> to <span class="math inline">\(w\)</span>, since its vertices are all different and <span class="math inline">\({\mathopen{}\left\{u, w\right\}\mathclose{}}\)</span> is an edge. By <a href="../chapters/trees.html#thm-tree-paths">Theorem: A tree has exactly one path between two vertices</a> it is the path from <span class="math inline">\(r\)</span> to <span class="math inline">\(w\)</span>, so <span class="math inline">\(u\)</span> is the parent of <span class="math inline">\(w\)</span>.</li>
-<li>If <span class="math inline">\(w\)</span> is on this path, then <span class="math inline">\(w = p_i\)</span> for some <span class="math inline">\(i &lt; m\)</span>. If <span class="math inline">\(i = m - 1\)</span>, then <span class="math inline">\(w\)</span> is the parent of <span class="math inline">\(u\)</span>. Suppose, for contradiction (<a href="https://morrison-lab.github.io/mcs/chapters/contrapositive-contradiction.html#def-proof-by-contradiction" class="cross-site-xref">Definition&nbsp;3 in Contrapositive and Contradiction <mark class="preview-text-changed" style="background-color: #fff3cd; color: inherit; padding: 1px 2px; border-radius: 2px;">(Mathematics</mark> for <mark class="preview-text-changed" style="background-color: #fff3cd; color: inherit; padding: 1px 2px; border-radius: 2px;">Computational Sciences)</mark></a><mark class="preview-text-changed" style="background-color: #fff3cd; color: inherit; padding: 1px 2px; border-radius: 2px;">),</mark> that <span class="math inline">\(i \le m - 2\)</span>. Then <span class="math inline">\(p_i, p_{i + 1}, \ldots, p_m, p_i\)</span>, whose last step uses the edge <span class="math inline">\({\mathopen{}\left\{u, w\right\}\mathclose{}}\)</span>, is a closed walk of length <span class="math inline">\(m - i + 1 \ge 3\)</span> whose vertices before the last one are all different. As in the proof of <a href="../chapters/trees.html#thm-tree-paths">Theorem: A tree has exactly one path between two vertices</a>, its edges are all different, so it is a cycle (<a href="../chapters/walks.html#def-graph-cycle">Definition: Cycle</a>), which a tree does not have.</li>
+<li>If <span class="math inline">\(w\)</span> is on this path, then <span class="math inline">\(w = p_i\)</span> for some <span class="math inline">\(i &lt; m\)</span>. If <span class="math inline">\(i = m - 1\)</span>, then <span class="math inline">\(w\)</span> is the parent of <span class="math inline">\(u\)</span>. Suppose, for contradiction (<a href="https://morrison-lab.github.io/mcs/chapters/contrapositive-contradiction.html#def-proof-by-contradiction" class="cross-site-xref">Definition&nbsp;3 in Contrapositive and Contradiction (Mathematics for Computational Sciences)</a>), that <span class="math inline">\(i \le m - 2\)</span>. Then <span class="math inline">\(p_i, p_{i + 1}, \ldots, p_m, p_i\)</span>, whose last step uses the edge <span class="math inline">\({\mathopen{}\left\{u, w\right\}\mathclose{}}\)</span>, is a closed walk of length <span class="math inline">\(m - i + 1 \ge 3\)</span> whose vertices before the last one are all different. As in the proof of <a href="../chapters/trees.html#thm-tree-paths">Theorem: A tree has exactly one path between two vertices</a>, its edges are all different, so it is a cycle (<a href="../chapters/walks.html#def-graph-cycle">Definition: Cycle</a>), which a tree does not have.</li>
 </ul>
 </div>
 </div>
@@ -1171,7 +1158,7 @@ Figure&nbsp;1: The calls of <a href="#exr-phone-calls" class="quarto-xref">Exerc
 </div>
 <div class="callout-body-container">
 <div id="def-ancestor" class="theorem definition">
-<p><span class="theorem-title"><strong>Definition 4 (Ancestor)</strong></span> Let <span class="math inline">\(T\)</span> be a rooted tree (<a href="#def-rooted-tree" class="quarto-xref">Definition&nbsp;1</a>) with root <span class="math inline">\(r\)</span>, and let <span class="math inline">\(v\)</span> be a vertex of <span class="math inline">\(T\)</span>. A vertex <span class="math inline">\(u \ne v\)</span> is an <strong><a href="https://en.wiktionary.org/wiki/ancestor">ancestor</a></strong> of <span class="math inline">\(v\)</span> <span class="citation" data-cites="wikipedia_tree_graph_theory"><a href="#ref-wikipedia_tree_graph_theory" role="doc-biblioref"><mark class="preview-text-changed" style="background-color: #fff3cd; color: inherit; padding: 1px 2px; border-radius: 2px;">[1]</mark></a></span> if <span class="math inline">\(u\)</span> is on the path (<a href="../chapters/walks.html#def-graph-path">Definition: Path</a>) from <span class="math inline">\(r\)</span> to <span class="math inline">\(v\)</span>.</p>
+<p><span class="theorem-title"><strong>Definition 4 (Ancestor)</strong></span> Let <span class="math inline">\(T\)</span> be a rooted tree (<a href="#def-rooted-tree" class="quarto-xref">Definition&nbsp;1</a>) with root <span class="math inline">\(r\)</span>, and let <span class="math inline">\(v\)</span> be a vertex of <span class="math inline">\(T\)</span>. A vertex <span class="math inline">\(u \ne v\)</span> is an <strong><a href="https://en.wiktionary.org/wiki/ancestor">ancestor</a></strong> of <span class="math inline">\(v\)</span> <span class="citation" data-cites="wikipedia_tree_graph_theory"><a href="#ref-wikipedia_tree_graph_theory" role="doc-biblioref">[1]</a></span> if <span class="math inline">\(u\)</span> is on the path (<a href="../chapters/walks.html#def-graph-path">Definition: Path</a>) from <span class="math inline">\(r\)</span> to <span class="math inline">\(v\)</span>.</p>
 </div>
 </div>
 </div>
@@ -1195,7 +1182,7 @@ Figure&nbsp;1: The calls of <a href="#exr-phone-calls" class="quarto-xref">Exerc
 </div>
 <div class="callout-body-container">
 <div id="def-descendant" class="theorem definition">
-<p><span class="theorem-title"><strong>Definition 5 (Descendant)</strong></span> A vertex <span class="math inline">\(v\)</span> of a rooted tree (<a href="#def-rooted-tree" class="quarto-xref">Definition&nbsp;1</a>) is a <strong><a href="https://en.wiktionary.org/wiki/descendant">descendant</a></strong> of a vertex <span class="math inline">\(u\)</span> <span class="citation" data-cites="wikipedia_tree_graph_theory"><a href="#ref-wikipedia_tree_graph_theory" role="doc-biblioref"><mark class="preview-text-changed" style="background-color: #fff3cd; color: inherit; padding: 1px 2px; border-radius: 2px;">[1]</mark></a></span> if <span class="math inline">\(u\)</span> is an ancestor (<a href="#def-ancestor" class="quarto-xref">Definition&nbsp;4</a>) of <span class="math inline">\(v\)</span>.</p>
+<p><span class="theorem-title"><strong>Definition 5 (Descendant)</strong></span> A vertex <span class="math inline">\(v\)</span> of a rooted tree (<a href="#def-rooted-tree" class="quarto-xref">Definition&nbsp;1</a>) is a <strong><a href="https://en.wiktionary.org/wiki/descendant">descendant</a></strong> of a vertex <span class="math inline">\(u\)</span> <span class="citation" data-cites="wikipedia_tree_graph_theory"><a href="#ref-wikipedia_tree_graph_theory" role="doc-biblioref">[1]</a></span> if <span class="math inline">\(u\)</span> is an ancestor (<a href="#def-ancestor" class="quarto-xref">Definition&nbsp;4</a>) of <span class="math inline">\(v\)</span>.</p>
 </div>
 </div>
 </div>
@@ -1224,7 +1211,7 @@ Figure&nbsp;1: The calls of <a href="#exr-phone-calls" class="quarto-xref">Exerc
 </div>
 <div class="callout-body-container">
 <div id="def-tree-leaf" class="theorem definition">
-<p><span class="theorem-title"><strong>Definition 6 (Leaf)</strong></span> A <strong><a href="https://en.wiktionary.org/wiki/leaf">leaf</a></strong> of a rooted tree (<a href="#def-rooted-tree" class="quarto-xref">Definition&nbsp;1</a>) <span class="citation" data-cites="wikipedia_tree_graph_theory"><a href="#ref-wikipedia_tree_graph_theory" role="doc-biblioref"><mark class="preview-text-changed" style="background-color: #fff3cd; color: inherit; padding: 1px 2px; border-radius: 2px;">[1]</mark></a></span> is a vertex with no children (<a href="#def-tree-child" class="quarto-xref">Definition&nbsp;3</a>).</p>
+<p><span class="theorem-title"><strong>Definition 6 (Leaf)</strong></span> A <strong><a href="https://en.wiktionary.org/wiki/leaf">leaf</a></strong> of a rooted tree (<a href="#def-rooted-tree" class="quarto-xref">Definition&nbsp;1</a>) <span class="citation" data-cites="wikipedia_tree_graph_theory"><a href="#ref-wikipedia_tree_graph_theory" role="doc-biblioref">[1]</a></span> is a vertex with no children (<a href="#def-tree-child" class="quarto-xref">Definition&nbsp;3</a>).</p>
 </div>
 </div>
 </div>
@@ -1248,7 +1235,7 @@ Figure&nbsp;1: The calls of <a href="#exr-phone-calls" class="quarto-xref">Exerc
 </div>
 <div class="callout-body-container">
 <div id="def-internal-vertex" class="theorem definition">
-<p><span class="theorem-title"><strong>Definition 7 (Internal vertex)</strong></span> An <strong><a href="https://en.wiktionary.org/wiki/internal">internal</a> <a href="https://en.wiktionary.org/wiki/vertex">vertex</a></strong> of a rooted tree (<a href="#def-rooted-tree" class="quarto-xref">Definition&nbsp;1</a>) <span class="citation" data-cites="wikipedia_tree_graph_theory"><a href="#ref-wikipedia_tree_graph_theory" role="doc-biblioref"><mark class="preview-text-changed" style="background-color: #fff3cd; color: inherit; padding: 1px 2px; border-radius: 2px;">[1]</mark></a></span> is a vertex with at least one child (<a href="#def-tree-child" class="quarto-xref">Definition&nbsp;3</a>).</p>
+<p><span class="theorem-title"><strong>Definition 7 (Internal vertex)</strong></span> An <strong><a href="https://en.wiktionary.org/wiki/internal">internal</a> <a href="https://en.wiktionary.org/wiki/vertex">vertex</a></strong> of a rooted tree (<a href="#def-rooted-tree" class="quarto-xref">Definition&nbsp;1</a>) <span class="citation" data-cites="wikipedia_tree_graph_theory"><a href="#ref-wikipedia_tree_graph_theory" role="doc-biblioref">[1]</a></span> is a vertex with at least one child (<a href="#def-tree-child" class="quarto-xref">Definition&nbsp;3</a>).</p>
 </div>
 </div>
 </div>
@@ -1272,7 +1259,7 @@ Figure&nbsp;1: The calls of <a href="#exr-phone-calls" class="quarto-xref">Exerc
 </div>
 <div class="callout-body-container">
 <div id="def-subtree" class="theorem definition">
-<p><span class="theorem-title"><strong>Definition 8 (Subtree)</strong></span> Let <span class="math inline">\(T\)</span> be a rooted tree (<a href="#def-rooted-tree" class="quarto-xref">Definition&nbsp;1</a>), and let <span class="math inline">\(v\)</span> be a vertex of <span class="math inline">\(T\)</span>. The <strong><a href="https://en.wiktionary.org/wiki/subtree">subtree</a></strong> of <span class="math inline">\(T\)</span> rooted at <span class="math inline">\(v\)</span> <span class="citation" data-cites="wikipedia_tree_graph_theory"><a href="#ref-wikipedia_tree_graph_theory" role="doc-biblioref"><mark class="preview-text-changed" style="background-color: #fff3cd; color: inherit; padding: 1px 2px; border-radius: 2px;">[1]</mark></a></span> is the subgraph (<a href="../chapters/special-graphs.html#def-subgraph">Definition: Subgraph</a>) of <span class="math inline">\(T\)</span> whose vertices are <span class="math inline">\(v\)</span> and its descendants (<a href="#def-descendant" class="quarto-xref">Definition&nbsp;5</a>), and whose edges are the edges of <span class="math inline">\(T\)</span> with both endpoints among those vertices, with <span class="math inline">\(v\)</span> as its root.</p>
+<p><span class="theorem-title"><strong>Definition 8 (Subtree)</strong></span> Let <span class="math inline">\(T\)</span> be a rooted tree (<a href="#def-rooted-tree" class="quarto-xref">Definition&nbsp;1</a>), and let <span class="math inline">\(v\)</span> be a vertex of <span class="math inline">\(T\)</span>. The <strong><a href="https://en.wiktionary.org/wiki/subtree">subtree</a></strong> of <span class="math inline">\(T\)</span> rooted at <span class="math inline">\(v\)</span> <span class="citation" data-cites="wikipedia_tree_graph_theory"><a href="#ref-wikipedia_tree_graph_theory" role="doc-biblioref">[1]</a></span> is the subgraph (<a href="../chapters/special-graphs.html#def-subgraph">Definition: Subgraph</a>) of <span class="math inline">\(T\)</span> whose vertices are <span class="math inline">\(v\)</span> and its descendants (<a href="#def-descendant" class="quarto-xref">Definition&nbsp;5</a>), and whose edges are the edges of <span class="math inline">\(T\)</span> with both endpoints among those vertices, with <span class="math inline">\(v\)</span> as its root.</p>
 </div>
 </div>
 </div>
@@ -1308,7 +1295,7 @@ Figure&nbsp;1: The calls of <a href="#exr-phone-calls" class="quarto-xref">Exerc
 </div>
 <div class="callout-body-container">
 <div id="def-tree-level" class="theorem definition">
-<p><span class="theorem-title"><strong>Definition 9 (Level)</strong></span> The <strong><a href="https://en.wiktionary.org/wiki/level">level</a></strong> <span class="math inline">\(\operatorname{level}(v)\)</span> of a vertex <span class="math inline">\(v\)</span> of a rooted tree (<a href="#def-rooted-tree" class="quarto-xref">Definition&nbsp;1</a>) with root <span class="math inline">\(r\)</span> <span class="citation" data-cites="wikipedia_tree_graph_theory"><a href="#ref-wikipedia_tree_graph_theory" role="doc-biblioref"><mark class="preview-text-changed" style="background-color: #fff3cd; color: inherit; padding: 1px 2px; border-radius: 2px;">[1]</mark></a></span> is the length of the path (<a href="../chapters/walks.html#def-graph-path">Definition: Path</a>) from <span class="math inline">\(r\)</span> to <span class="math inline">\(v\)</span>.</p>
+<p><span class="theorem-title"><strong>Definition 9 (Level)</strong></span> The <strong><a href="https://en.wiktionary.org/wiki/level">level</a></strong> <span class="math inline">\(\operatorname{level}(v)\)</span> of a vertex <span class="math inline">\(v\)</span> of a rooted tree (<a href="#def-rooted-tree" class="quarto-xref">Definition&nbsp;1</a>) with root <span class="math inline">\(r\)</span> <span class="citation" data-cites="wikipedia_tree_graph_theory"><a href="#ref-wikipedia_tree_graph_theory" role="doc-biblioref">[1]</a></span> is the length of the path (<a href="../chapters/walks.html#def-graph-path">Definition: Path</a>) from <span class="math inline">\(r\)</span> to <span class="math inline">\(v\)</span>.</p>
 </div>
 </div>
 </div>
@@ -1372,7 +1359,7 @@ Figure&nbsp;1: The calls of <a href="#exr-phone-calls" class="quarto-xref">Exerc
 </div>
 <div class="callout-body-container">
 <div id="def-tree-height" class="theorem definition">
-<p><span class="theorem-title"><strong>Definition 10 (Height)</strong></span> The <strong><a href="https://en.wiktionary.org/wiki/height">height</a></strong> of a rooted tree (<a href="#def-rooted-tree" class="quarto-xref">Definition&nbsp;1</a>) <span class="citation" data-cites="wikipedia_tree_graph_theory"><a href="#ref-wikipedia_tree_graph_theory" role="doc-biblioref"><mark class="preview-text-changed" style="background-color: #fff3cd; color: inherit; padding: 1px 2px; border-radius: 2px;">[1]</mark></a></span> is the largest level (<a href="#def-tree-level" class="quarto-xref">Definition&nbsp;9</a>) of its vertices. We denote the height of a rooted tree <span class="math inline">\(T\)</span> by <span class="math inline">\({h\mathopen{}\left(T\right)\mathclose{}}\)</span>.</p>
+<p><span class="theorem-title"><strong>Definition 10 (Height)</strong></span> The <strong><a href="https://en.wiktionary.org/wiki/height">height</a></strong> of a rooted tree (<a href="#def-rooted-tree" class="quarto-xref">Definition&nbsp;1</a>) <span class="citation" data-cites="wikipedia_tree_graph_theory"><a href="#ref-wikipedia_tree_graph_theory" role="doc-biblioref">[1]</a></span> is the largest level (<a href="#def-tree-level" class="quarto-xref">Definition&nbsp;9</a>) of its vertices. We denote the height of a rooted tree <span class="math inline">\(T\)</span> by <span class="math inline">\({h\mathopen{}\left(T\right)\mathclose{}}\)</span>.</p>
 </div>
 </div>
 </div>
@@ -1390,7 +1377,7 @@ Figure&nbsp;1: The calls of <a href="#exr-phone-calls" class="quarto-xref">Exerc
 </div>
 <div id="callout-5" class="callout-5-contents callout-collapse collapse show">
 <div class="callout-body-container callout-body">
-<p>Luvreet Sangha defines the height of an extended binary tree by recursion in <a href="https://www.youtube.com/watch?v=o07RYr9BYLA">5.3.3 Height of Extended Binary Rooted Trees</a> (14 min) <span class="citation" data-cites="sangha2024discrete"><a href="#ref-sangha2024discrete" role="doc-biblioref"><mark class="preview-text-changed" style="background-color: #fff3cd; color: inherit; padding: 1px 2px; border-radius: 2px;">[2]</mark></a></span><mark class="preview-text-changed" style="background-color: #fff3cd; color: inherit; padding: 1px 2px; border-radius: 2px;">.</mark></p>
+<p>Luvreet Sangha defines the height of an extended binary tree by recursion in <a href="https://www.youtube.com/watch?v=o07RYr9BYLA">5.3.3 Height of Extended Binary Rooted Trees</a> (14 min) <span class="citation" data-cites="sangha2024discrete"><a href="#ref-sangha2024discrete" role="doc-biblioref">[2]</a></span>.</p>
 </div>
 </div>
 </div>
@@ -1494,12 +1481,12 @@ Figure&nbsp;2: The tree <span class="math inline">\(C\)</span> with root <span c
 <div class="proof">
 <p><span class="proof-title"><em>Proof</em>. </span>Choose any vertex <span class="math inline">\(r\)</span> of <span class="math inline">\(T\)</span> as a root (<a href="#def-rooted-tree" class="quarto-xref">Definition&nbsp;1</a>). For each vertex <span class="math inline">\(v \ne r\)</span>, let <span class="math inline">\(e(v)\)</span> be the edge joining <span class="math inline">\(v\)</span> to its parent (<a href="#def-tree-parent" class="quarto-xref">Definition&nbsp;2</a>) <span class="math inline">\(u\)</span>, which is an edge since <span class="math inline">\(u\)</span> and <span class="math inline">\(v\)</span> are consecutive vertices of a path.</p>
 <p><strong>Every edge is <span class="math inline">\(e(v)\)</span> for some <span class="math inline">\(v\)</span>.</strong> By <a href="#lem-parent-edge" class="quarto-xref">Lemma&nbsp;1</a>, one endpoint of each edge is the parent of the other endpoint <span class="math inline">\(v\)</span>, and then the edge is <span class="math inline">\(e(v)\)</span>.</p>
-<p><strong>Different vertices give different edges.</strong> Suppose, for contradiction (<a href="https://morrison-lab.github.io/mcs/chapters/contrapositive-contradiction.html#def-proof-by-contradiction" class="cross-site-xref">Definition&nbsp;3 in Contrapositive and Contradiction <mark class="preview-text-changed" style="background-color: #fff3cd; color: inherit; padding: 1px 2px; border-radius: 2px;">(Mathematics</mark> for <mark class="preview-text-changed" style="background-color: #fff3cd; color: inherit; padding: 1px 2px; border-radius: 2px;">Computational</mark> <mark class="preview-text-changed" style="background-color: #fff3cd; color: inherit; padding: 1px 2px; border-radius: 2px;">Sciences)</mark></a><mark class="preview-text-changed" style="background-color: #fff3cd; color: inherit; padding: 1px 2px; border-radius: 2px;">),</mark> that <span class="math inline">\(e(v) = e(w)\)</span> for two vertices <span class="math inline">\(v \ne w\)</span>. The endpoints of this edge are <span class="math inline">\(v\)</span> and its parent, and also <span class="math inline">\(w\)</span> and its parent, so <span class="math inline">\(w\)</span> is the parent of <span class="math inline">\(v\)</span> and <span class="math inline">\(v\)</span> is the parent of <span class="math inline">\(w\)</span>. By <a href="#lem-level-parent" class="quarto-xref">Lemma&nbsp;2</a>,</p>
+<p><strong>Different vertices give different edges.</strong> Suppose, for contradiction (<a href="https://morrison-lab.github.io/mcs/chapters/contrapositive-contradiction.html#def-proof-by-contradiction" class="cross-site-xref">Definition&nbsp;3 in Contrapositive and Contradiction (Mathematics for Computational Sciences)</a>), that <span class="math inline">\(e(v) = e(w)\)</span> for two vertices <span class="math inline">\(v \ne w\)</span>. The endpoints of this edge are <span class="math inline">\(v\)</span> and its parent, and also <span class="math inline">\(w\)</span> and its parent, so <span class="math inline">\(w\)</span> is the parent of <span class="math inline">\(v\)</span> and <span class="math inline">\(v\)</span> is the parent of <span class="math inline">\(w\)</span>. By <a href="#lem-level-parent" class="quarto-xref">Lemma&nbsp;2</a>,</p>
 <p><span class="math display">\[
 \operatorname{level}(v) = \operatorname{level}(w) + 1 = \operatorname{level}(v) + 2,
 \]</span></p>
 <p>which is false.</p>
-<p>So, listing the <span class="math inline">\(n - 1\)</span> vertices other than <span class="math inline">\(r\)</span> as <span class="math inline">\(v_1, \ldots, v_{n - 1}\)</span>, the list <span class="math inline">\(e(v_1), \ldots, e(v_{n - 1})\)</span> has each edge of <span class="math inline">\(T\)</span> exactly once, and <span class="math inline">\({\mathopen{}\left|E\right|\mathclose{}} = n - 1\)</span> (<a href="https://morrison-lab.github.io/mcs/chapters/sets.html#def-cardinality" class="cross-site-xref">Definition&nbsp;12 in Sets <mark class="preview-text-changed" style="background-color: #fff3cd; color: inherit; padding: 1px 2px; border-radius: 2px;">(Mathematics</mark> for <mark class="preview-text-changed" style="background-color: #fff3cd; color: inherit; padding: 1px 2px; border-radius: 2px;">Computational</mark> <mark class="preview-text-changed" style="background-color: #fff3cd; color: inherit; padding: 1px 2px; border-radius: 2px;">Sciences)</mark></a><mark class="preview-text-changed" style="background-color: #fff3cd; color: inherit; padding: 1px 2px; border-radius: 2px;">).</mark></p>
+<p>So, listing the <span class="math inline">\(n - 1\)</span> vertices other than <span class="math inline">\(r\)</span> as <span class="math inline">\(v_1, \ldots, v_{n - 1}\)</span>, the list <span class="math inline">\(e(v_1), \ldots, e(v_{n - 1})\)</span> has each edge of <span class="math inline">\(T\)</span> exactly once, and <span class="math inline">\({\mathopen{}\left|E\right|\mathclose{}} = n - 1\)</span> (<a href="https://morrison-lab.github.io/mcs/chapters/sets.html#def-cardinality" class="cross-site-xref">Definition&nbsp;12 in Sets (Mathematics for Computational Sciences)</a>).</p>
 </div>
 </div>
 </div>
@@ -1561,7 +1548,7 @@ Figure&nbsp;2: The tree <span class="math inline">\(C\)</span> with root <span c
 </div>
 <div class="callout-body-container">
 <div id="def-m-ary-tree" class="theorem definition">
-<p><span class="theorem-title"><strong>Definition 11 (<span class="math inline">\(m\)</span>-ary tree)</strong></span> Let <span class="math inline">\(m\)</span> be a positive integer. A rooted tree (<a href="#def-rooted-tree" class="quarto-xref">Definition&nbsp;1</a>) is an <strong><a href="https://en.wikipedia.org/wiki/M-ary_tree"><span class="math inline">\(m\)</span>-ary tree</a></strong> <span class="citation" data-cites="wikipedia_m_ary_tree"><a href="#ref-wikipedia_m_ary_tree" role="doc-biblioref"><mark class="preview-text-changed" style="background-color: #fff3cd; color: inherit; padding: 1px 2px; border-radius: 2px;">[3]</mark></a></span> if every vertex has at most <span class="math inline">\(m\)</span> children (<a href="#def-tree-child" class="quarto-xref">Definition&nbsp;3</a>). The name follows <em>binary</em> (<span class="math inline">\(m = 2\)</span>) and <em>ternary</em> (<span class="math inline">\(m = 3\)</span>), from the Latin suffix <em>-arius</em>, “of so many”.</p>
+<p><span class="theorem-title"><strong>Definition 11 (<span class="math inline">\(m\)</span>-ary tree)</strong></span> Let <span class="math inline">\(m\)</span> be a positive integer. A rooted tree (<a href="#def-rooted-tree" class="quarto-xref">Definition&nbsp;1</a>) is an <strong><a href="https://en.wikipedia.org/wiki/M-ary_tree"><span class="math inline">\(m\)</span>-ary tree</a></strong> <span class="citation" data-cites="wikipedia_m_ary_tree"><a href="#ref-wikipedia_m_ary_tree" role="doc-biblioref">[3]</a></span> if every vertex has at most <span class="math inline">\(m\)</span> children (<a href="#def-tree-child" class="quarto-xref">Definition&nbsp;3</a>). The name follows <em>binary</em> (<span class="math inline">\(m = 2\)</span>) and <em>ternary</em> (<span class="math inline">\(m = 3\)</span>), from the Latin suffix <em>-arius</em>, “of so many”.</p>
 </div>
 </div>
 </div>
@@ -1585,7 +1572,7 @@ Figure&nbsp;2: The tree <span class="math inline">\(C\)</span> with root <span c
 </div>
 <div class="callout-body-container">
 <div id="def-full-m-ary-tree" class="theorem definition">
-<p><mark class="preview-element-added" style="background-color: #cff4fc; color: inherit; padding: 1px 2px; border-radius: 2px;"><span class="theorem-title"><strong>Definition 12 (Full <span class="math inline">\(m\)</span>-ary tree)</strong></span> Let <span class="math inline">\(m\)</span> be a positive integer. A rooted tree (<a href="#def-rooted-tree" class="quarto-xref">Definition&nbsp;1</a>) is a <strong><a href="https://en.wiktionary.org/wiki/full">full</a> <a href="https://en.wikipedia.org/wiki/M-ary_tree"><span class="math inline">\(m\)</span>-ary tree</a></strong> <span class="citation" data-cites="wikipedia_m_ary_tree"><a href="#ref-wikipedia_m_ary_tree" role="doc-biblioref">[3]</a></span> if every internal vertex (<a href="#def-internal-vertex" class="quarto-xref">Definition&nbsp;7</a>) has exactly <span class="math inline">\(m\)</span> children (<a href="#def-tree-child" class="quarto-xref">Definition&nbsp;3</a>). A full <span class="math inline">\(m\)</span>-ary tree is an <span class="math inline">\(m\)</span>-ary tree (<a href="#def-m-ary-tree" class="quarto-xref">Definition&nbsp;11</a>), since a leaf has no children.</mark></p>
+<p><span class="theorem-title"><strong>Definition 12 (Full <span class="math inline">\(m\)</span>-ary tree)</strong></span> Let <span class="math inline">\(m\)</span> be a positive integer. A rooted tree (<a href="#def-rooted-tree" class="quarto-xref">Definition&nbsp;1</a>) is a <strong><a href="https://en.wiktionary.org/wiki/full">full</a> <a href="https://en.wikipedia.org/wiki/M-ary_tree"><span class="math inline">\(m\)</span>-ary tree</a></strong> <span class="citation" data-cites="wikipedia_m_ary_tree"><a href="#ref-wikipedia_m_ary_tree" role="doc-biblioref">[3]</a></span> if every internal vertex (<a href="#def-internal-vertex" class="quarto-xref">Definition&nbsp;7</a>) has exactly <span class="math inline">\(m\)</span> children (<a href="#def-tree-child" class="quarto-xref">Definition&nbsp;3</a>). A full <span class="math inline">\(m\)</span>-ary tree is an <span class="math inline">\(m\)</span>-ary tree (<a href="#def-m-ary-tree" class="quarto-xref">Definition&nbsp;11</a>), since a leaf has no children.</p>
 </div>
 </div>
 </div>

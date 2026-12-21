@@ -352,7 +352,7 @@
 <div class="quarto-title-authors">
 </div>
 
-  <p class="date">Last modified: 2026-12-20 22:03:14 (PST)</p>
+  <p class="date">Last modified: 2026-12-20 22:13:46 (PST)</p>
 </section><section class="slide level2"><!-- Registers the knitr engine for `racket` chunks (tools/racket-engine.R).
 Include it once, near the top of a chapter, before its first racket chunk.
 The paths are relative to chapters/, where knitr runs a chapter's chunks. --><div class="callout callout-note callout-titled callout-style-simple">
@@ -499,13 +499,15 @@ Figure&nbsp;2: A function, and a <a href="https://morrison-lab.github.io/mcs/cha
 <p><span class="theorem-title"><strong>Definition 1 (Injective function (one-to-one function))</strong></span> A function <span class="math inline">\(f : A \to B\)</span> (<a href="https://morrison-lab.github.io/mcs/chapters/functions.html#def-function" class="cross-site-xref">Definition&nbsp;1 in Functions (Mathematics for Computational Sciences)</a>) is <strong>injective</strong> <span class="citation" data-cites="wikipedia_injective_function"><a href="#/references" role="doc-biblioref" onclick="">[2]</a></span> (also called <strong>one-to-one</strong>) if, for all <span class="math inline">\(a, a' \in A\)</span>, <span class="math inline">\(f(a) = f(a')\)</span> implies <span class="math inline">\(a = a'\)</span>.</p>
 </div>
 </section><section class="slide level2 scrollable"><div id="rem-injective-proof" class="proof remark">
-<p><span class="proof-title"><em>Remark 2</em> (Proving or disproving that a function is injective). </span>To prove that a <a href="https://morrison-lab.github.io/mcs/chapters/functions.html#def-function" class="cross-site-xref">function</a> <span class="math inline">\(f : A \to B\)</span> is <a href="#/def-injective">injective</a>, show that the implication in the definition holds for every pair of inputs:</p>
+<p><span class="proof-title"><em>Remark 2</em> (Proving that a function is injective). </span>To prove that a <a href="https://morrison-lab.github.io/mcs/chapters/functions.html#def-function" class="cross-site-xref">function</a> <span class="math inline">\(f : A \to B\)</span> is <a href="#/def-injective">injective</a>, show that the implication in the definition holds for every pair of inputs:</p>
 <ol type="1">
 <li>Let <span class="math inline">\(a\)</span> and <span class="math inline">\(a'\)</span> be arbitrary elements of <span class="math inline">\(A\)</span>, and assume <span class="math inline">\(f(a) = f(a')\)</span>.</li>
 <li>Use the rule for <span class="math inline">\(f\)</span> to turn that equation into <span class="math inline">\(a = a'\)</span>.</li>
 </ol>
 <p>The proof may choose no particular values for <span class="math inline">\(a\)</span> and <span class="math inline">\(a'\)</span>, because the definition makes a claim about all pairs. Proving the <a href="https://morrison-lab.github.io/mcs/chapters/contrapositive-contradiction.html#def-contrapositive" class="cross-site-xref">contrapositive</a> also works: assume <span class="math inline">\(a \ne a'\)</span> and show <span class="math inline">\(f(a) \ne f(a')\)</span>.</p>
-<p>To prove that <span class="math inline">\(f\)</span> is not injective, one <a href="https://morrison-lab.github.io/mcs/chapters/predicates-quantifiers.html#def-counterexample" class="cross-site-xref">counterexample</a> is enough: name two specific inputs <span class="math inline">\(a \ne a'\)</span> and show that <span class="math inline">\(f(a) = f(a')\)</span>.</p>
+</div>
+</section><section class="slide level2"><div id="rem-injective-disproof" class="proof remark">
+<p><span class="proof-title"><em>Remark 3</em> (Disproving that a function is injective). </span>To prove that a <a href="https://morrison-lab.github.io/mcs/chapters/functions.html#def-function" class="cross-site-xref">function</a> <span class="math inline">\(f : A \to B\)</span> is not <a href="#/def-injective">injective</a>, one <a href="https://morrison-lab.github.io/mcs/chapters/predicates-quantifiers.html#def-counterexample" class="cross-site-xref">counterexample</a> is enough: name two specific inputs <span class="math inline">\(a \ne a'\)</span> and show that <span class="math inline">\(f(a) = f(a')\)</span>.</p>
 <p>Showing that each input has only one output proves nothing here, since every function has that property. Injectivity is the converse claim, that each output comes from only one input.</p>
 </div>
 </section><section class="slide level2"><div id="exm-injective-proof" class="theorem example">
@@ -559,7 +561,7 @@ Figure&nbsp;3: An <a href="#/def-injective">injective function</a> and a functio
 <p><span class="theorem-title"><strong>Definition 2 (Surjective function (onto function))</strong></span> A function <span class="math inline">\(f : A \to B\)</span> (<a href="https://morrison-lab.github.io/mcs/chapters/functions.html#def-function" class="cross-site-xref">Definition&nbsp;1 in Functions (Mathematics for Computational Sciences)</a>) is <strong>surjective</strong> <span class="citation" data-cites="wikipedia_surjective_function"><a href="#/references" role="doc-biblioref" onclick="">[3]</a></span> (also called <strong>onto</strong>) if, for every <span class="math inline">\(b \in B\)</span>, there is some <span class="math inline">\(a \in A\)</span> with <span class="math inline">\(f(a) = b\)</span>.</p>
 </div>
 </section><section class="slide level2 scrollable"><div id="rem-surjective-proof" class="proof remark">
-<p><span class="proof-title"><em>Remark 3</em> (Proving or disproving that a function is surjective). </span>To prove that a <a href="https://morrison-lab.github.io/mcs/chapters/functions.html#def-function" class="cross-site-xref">function</a> <span class="math inline">\(f : A \to B\)</span> is <a href="#/def-surjective">surjective</a>, start from an element of the <a href="https://morrison-lab.github.io/mcs/chapters/functions.html#def-codomain" class="cross-site-xref">codomain</a>:</p>
+<p><span class="proof-title"><em>Remark 4</em> (Proving that a function is surjective). </span>To prove that a <a href="https://morrison-lab.github.io/mcs/chapters/functions.html#def-function" class="cross-site-xref">function</a> <span class="math inline">\(f : A \to B\)</span> is <a href="#/def-surjective">surjective</a>, start from an element of the <a href="https://morrison-lab.github.io/mcs/chapters/functions.html#def-codomain" class="cross-site-xref">codomain</a>:</p>
 <ol type="1">
 <li>Let <span class="math inline">\(b\)</span> be an arbitrary element of <span class="math inline">\(B\)</span>.</li>
 <li>Name an input <span class="math inline">\(a\)</span>, usually by solving <span class="math inline">\(f(a) = b\)</span> for <span class="math inline">\(a\)</span> on scratch paper.</li>
@@ -567,7 +569,9 @@ Figure&nbsp;3: An <a href="#/def-injective">injective function</a> and a functio
 <li>Compute <span class="math inline">\(f(a)\)</span> and show that it equals <span class="math inline">\(b\)</span>.</li>
 </ol>
 <p>Students often skip step 3. Solving the equation can give a value outside <span class="math inline">\(A\)</span>, such as a fraction when <span class="math inline">\(A\)</span> is a set of integers.</p>
-<p>To prove that <span class="math inline">\(f\)</span> is not surjective, name one specific <span class="math inline">\(b \in B\)</span> and show that no <span class="math inline">\(a \in A\)</span> has <span class="math inline">\(f(a) = b\)</span>. That second part is a claim about every input, so it needs a general argument. Trying a few values proves nothing.</p>
+</div>
+</section><section class="slide level2"><div id="rem-surjective-disproof" class="proof remark">
+<p><span class="proof-title"><em>Remark 5</em> (Disproving that a function is surjective). </span>To prove that a <a href="https://morrison-lab.github.io/mcs/chapters/functions.html#def-function" class="cross-site-xref">function</a> <span class="math inline">\(f : A \to B\)</span> is not <a href="#/def-surjective">surjective</a>, name one specific <span class="math inline">\(b \in B\)</span> and show that no <span class="math inline">\(a \in A\)</span> has <span class="math inline">\(f(a) = b\)</span>. That second part is a claim about every input, so it needs a general argument. Trying a few values proves nothing.</p>
 </div>
 </section><section class="slide level2"><div id="exm-surjective-proof" class="theorem example">
 <p><span class="theorem-title"><strong>Example 10 (A surjective proof and a missed value)</strong></span> Let <span class="math inline">\(f : \mathbb{Z}\to \mathbb{Z}\)</span> be the <a href="https://morrison-lab.github.io/mcs/chapters/functions.html#def-function" class="cross-site-xref">function</a> with <span class="math inline">\(f(n) = n + 5\)</span>, and let <span class="math inline">\(h : \mathbb{Z}\to \mathbb{Z}\)</span> be the function with <span class="math inline">\(h(n) = 2n\)</span>.</p>
@@ -620,10 +624,10 @@ Figure&nbsp;4: A <a href="#/def-surjective">surjective function</a> and a functi
 <p><span class="theorem-title"><strong>Definition 3 (Bijective function (bijection))</strong></span> A function <span class="math inline">\(f : A \to B\)</span> (<a href="https://morrison-lab.github.io/mcs/chapters/functions.html#def-function" class="cross-site-xref">Definition&nbsp;1 in Functions (Mathematics for Computational Sciences)</a>) is <strong>bijective</strong> <span class="citation" data-cites="wikipedia_bijection"><a href="#/references" role="doc-biblioref" onclick="">[4]</a></span> (also called a <strong>bijection</strong>) if it is injective (<a href="#/def-injective" class="quarto-xref">Definition&nbsp;1</a>) and surjective (<a href="#/def-surjective" class="quarto-xref">Definition&nbsp;2</a>).</p>
 </div>
 </section><section class="slide level2 scrollable"><div id="rem-bijective-proof" class="proof remark">
-<p><span class="proof-title"><em>Remark 4</em> (Proving or disproving that a function is bijective). </span>A proof that a <a href="https://morrison-lab.github.io/mcs/chapters/functions.html#def-function" class="cross-site-xref">function</a> is <a href="#/def-bijective">bijective</a> has two parts, each with its own label:</p>
+<p><span class="proof-title"><em>Remark 6</em> (Proving or disproving that a function is bijective). </span>A proof that a <a href="https://morrison-lab.github.io/mcs/chapters/functions.html#def-function" class="cross-site-xref">function</a> is <a href="#/def-bijective">bijective</a> has two parts, each with its own label:</p>
 <ol type="1">
 <li>a proof that it is <a href="#/def-injective">injective</a>, following <a href="#/rem-injective-proof" class="quarto-xref">Remark&nbsp;2</a>;</li>
-<li>a proof that it is <a href="#/def-surjective">surjective</a>, following <a href="#/rem-surjective-proof" class="quarto-xref">Remark&nbsp;3</a>.</li>
+<li>a proof that it is <a href="#/def-surjective">surjective</a>, following <a href="#/rem-surjective-proof" class="quarto-xref">Remark&nbsp;4</a>.</li>
 </ol>
 <p>To prove that a function is not bijective, show that one of the two properties fails, using one of the counterexamples those remarks describe. <a href="#/exm-injective-proof" class="quarto-xref">Example&nbsp;7</a> and <a href="#/exm-surjective-proof" class="quarto-xref">Example&nbsp;10</a> work through each half.</p>
 </div>

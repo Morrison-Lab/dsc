@@ -6,7 +6,7 @@ A function as a relation with one output for each input, and injective, surjecti
 
 Published
 
-Last modified: 2026-12-20 22:03:14 (PST)
+Last modified: 2026-12-20 22:13:46 (PST)
 
 > **NOTE:**
 >
@@ -147,14 +147,16 @@ Last modified: 2026-12-20 22:03:14 (PST)
 
 > **NOTE:**
 >
-> *Remark 2* (Proving or disproving that a function is injective). To prove that a [function](https://morrison-lab.github.io/mcs/chapters/functions.html#def-function) $f : A \to B$ is [injective](#def-injective), show that the implication in the definition holds for every pair of inputs:
+> *Remark 2* (Proving that a function is injective). To prove that a [function](https://morrison-lab.github.io/mcs/chapters/functions.html#def-function) $f : A \to B$ is [injective](#def-injective), show that the implication in the definition holds for every pair of inputs:
 >
 > 1.  Let $a$ and $a'$ be arbitrary elements of $A$, and assume $f(a) = f(a')$.
 > 2.  Use the rule for $f$ to turn that equation into $a = a'$.
 >
 > The proof may choose no particular values for $a$ and $a'$, because the definition makes a claim about all pairs. Proving the [contrapositive](https://morrison-lab.github.io/mcs/chapters/contrapositive-contradiction.html#def-contrapositive) also works: assume $a \ne a'$ and show $f(a) \ne f(a')$.
+
+> **NOTE:**
 >
-> To prove that $f$ is not injective, one [counterexample](https://morrison-lab.github.io/mcs/chapters/predicates-quantifiers.html#def-counterexample) is enough: name two specific inputs $a \ne a'$ and show that $f(a) = f(a')$.
+> *Remark 3* (Disproving that a function is injective). To prove that a [function](https://morrison-lab.github.io/mcs/chapters/functions.html#def-function) $f : A \to B$ is not [injective](#def-injective), one [counterexample](https://morrison-lab.github.io/mcs/chapters/predicates-quantifiers.html#def-counterexample) is enough: name two specific inputs $a \ne a'$ and show that $f(a) = f(a')$.
 >
 > Showing that each input has only one output proves nothing here, since every function has that property. Injectivity is the converse claim, that each output comes from only one input.
 
@@ -194,7 +196,7 @@ Last modified: 2026-12-20 22:03:14 (PST)
 
 > **NOTE:**
 >
-> *Remark 3* (Proving or disproving that a function is surjective). To prove that a [function](https://morrison-lab.github.io/mcs/chapters/functions.html#def-function) $f : A \to B$ is [surjective](#def-surjective), start from an element of the [codomain](https://morrison-lab.github.io/mcs/chapters/functions.html#def-codomain):
+> *Remark 4* (Proving that a function is surjective). To prove that a [function](https://morrison-lab.github.io/mcs/chapters/functions.html#def-function) $f : A \to B$ is [surjective](#def-surjective), start from an element of the [codomain](https://morrison-lab.github.io/mcs/chapters/functions.html#def-codomain):
 >
 > 1.  Let $b$ be an arbitrary element of $B$.
 > 2.  Name an input $a$, usually by solving $f(a) = b$ for $a$ on scratch paper.
@@ -202,8 +204,10 @@ Last modified: 2026-12-20 22:03:14 (PST)
 > 4.  Compute $f(a)$ and show that it equals $b$.
 >
 > Students often skip step 3. Solving the equation can give a value outside $A$, such as a fraction when $A$ is a set of integers.
+
+> **NOTE:**
 >
-> To prove that $f$ is not surjective, name one specific $b \in B$ and show that no $a \in A$ has $f(a) = b$. That second part is a claim about every input, so it needs a general argument. Trying a few values proves nothing.
+> *Remark 5* (Disproving that a function is surjective). To prove that a [function](https://morrison-lab.github.io/mcs/chapters/functions.html#def-function) $f : A \to B$ is not [surjective](#def-surjective), name one specific $b \in B$ and show that no $a \in A$ has $f(a) = b$. That second part is a claim about every input, so it needs a general argument. Trying a few values proves nothing.
 
 > **NOTE:**
 >
@@ -241,10 +245,10 @@ Last modified: 2026-12-20 22:03:14 (PST)
 
 > **NOTE:**
 >
-> *Remark 4* (Proving or disproving that a function is bijective). A proof that a [function](https://morrison-lab.github.io/mcs/chapters/functions.html#def-function) is [bijective](#def-bijective) has two parts, each with its own label:
+> *Remark 6* (Proving or disproving that a function is bijective). A proof that a [function](https://morrison-lab.github.io/mcs/chapters/functions.html#def-function) is [bijective](#def-bijective) has two parts, each with its own label:
 >
 > 1.  a proof that it is [injective](#def-injective), following [Remark 2](#rem-injective-proof);
-> 2.  a proof that it is [surjective](#def-surjective), following [Remark 3](#rem-surjective-proof).
+> 2.  a proof that it is [surjective](#def-surjective), following [Remark 4](#rem-surjective-proof).
 >
 > To prove that a function is not bijective, show that one of the two properties fails, using one of the counterexamples those remarks describe. [Example 7](#exm-injective-proof) and [Example 10](#exm-surjective-proof) work through each half.
 
