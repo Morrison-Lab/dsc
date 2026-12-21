@@ -1,0 +1,19 @@
+::: {#exm-injective-proof}
+#### An injective proof and a counterexample
+
+Let $f : \bbZ \to \bbZ$ be the [function](@mcs:def-function) with $f(n) = 2n + 3$,
+and let $g : \bbZ \to \bbZ$ be the function with $g(n) = n^2$.
+
+**$f$ is [injective](#def-injective).**
+Let $m, n \in \bbZ$, and assume $f(m) = f(n)$.
+Then $2m + 3 = 2n + 3$.
+Subtracting 3 from both sides gives $2m = 2n$,
+and dividing both sides by 2 gives $m = n$.
+
+**$g$ is not injective.**
+The inputs $2$ and $-2$ are different,
+and $g(2) = 4 = g(-2)$.
+
+<!-- no-figure: a short algebraic proof and one counterexample; nothing to plot -->
+
+:::

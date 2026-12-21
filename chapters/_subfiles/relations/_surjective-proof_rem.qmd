@@ -1,0 +1,16 @@
+::: {#rem-surjective-proof}
+#### Proving that a function is surjective
+
+To prove that a [function](@mcs:def-function) $f : A \to B$ is [surjective](#def-surjective),
+start from an element of the [codomain](@mcs:def-codomain):
+
+1. Let $b$ be an arbitrary element of $B$.
+2. Name an input $a$, usually by solving $f(a) = b$ for $a$ on scratch paper.
+3. Check that this $a$ is in $A$.
+4. Compute $f(a)$ and show that it equals $b$.
+
+Do not skip step 3,
+since solving can give a value outside $A$,
+such as a fraction when $A$ is a set of integers.
+
+:::

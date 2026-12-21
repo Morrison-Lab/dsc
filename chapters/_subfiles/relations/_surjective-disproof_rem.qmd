@@ -1,0 +1,11 @@
+::: {#rem-surjective-disproof}
+#### Disproving that a function is surjective
+
+To prove that a [function](@mcs:def-function) $f : A \to B$ is not [surjective](#def-surjective),
+name one specific $b \in B$
+and show that no $a \in A$ has $f(a) = b$.
+That second part is a claim about every input,
+so it needs a general argument.
+Trying a few values proves nothing.
+
+:::
