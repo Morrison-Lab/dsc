@@ -65,6 +65,7 @@ pre > code.sourceCode > span > a:first-child::before { text-decoration: underlin
 div.csl-bib-body { }
 div.csl-entry {
   clear: both;
+  margin-bottom: 0em;
 }
 .hanging-indent div.csl-entry {
   margin-left:2em;
@@ -210,25 +211,49 @@ div.csl-indent {
 <meta name="rainbow-parens" data-math="true" data-code="*">
 <script type="application/json" id="xref-previews-config">{"kinds":["def","thm","lem","cor","prp","cnj","exm","exr","sol","rem","alg","fig","tbl","lst","eq","sec"],"sites":["https://morrison-lab.github.io/"]}</script>
 <style>
-div.callout-solution.callout {
-  border-left-color: #4E342E;
+div.callout-prp.callout {
+  border-left-color: #827717;
 }
-div.callout-solution.callout-style-default .callout-header {
-  background-color: rgba(78, 52, 46, 0.13);
+div.callout-prp.callout-style-default .callout-header {
+  background-color: rgba(130, 119, 23, 0.13);
 }
-div.callout-solution .callout-toggle::before {  background-image: url('data:image/svg+xml,<svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="rgb(33, 37, 41)" class="bi bi-chevron-down" viewBox="0 0 16 16"><path fill-rule="evenodd" d="M1.646 4.646a.5.5 0 0 1 .708 0L8 10.293l5.646-5.647a.5.5 0 0 1 .708.708l-6 6a.5.5 0 0 1-.708 0l-6-6a.5.5 0 0 1 0-.708z"/></svg>');}
-div.callout-solution.callout-style-default .callout-icon::before, div.callout-solution.callout-titled .callout-icon::before {
-  background-image: url('data:image/svg+xml,<svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="%234E342E" class="bi bi-exclamation-triangle" viewBox="0 0 16 16"><path d="M7.938 2.016A.13.13 0 0 1 8.002 2a.13.13 0 0 1 .063.016.146.146 0 0 1 .054.057l6.857 11.667c.036.06.035.124.002.183a.163.163 0 0 1-.054.06.116.116 0 0 1-.066.017H1.146a.115.115 0 0 1-.066-.017.163.163 0 0 1-.054-.06.176.176 0 0 1 .002-.183L7.884 2.073a.147.147 0 0 1 .054-.057zm1.044-.45a1.13 1.13 0 0 0-1.96 0L.165 13.233c-.457.778.091 1.767.98 1.767h13.713c.889 0 1.438-.99.98-1.767L8.982 1.566z"/></svg>');
+div.callout-prp .callout-toggle::before {  background-image: url('data:image/svg+xml,<svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="rgb(33, 37, 41)" class="bi bi-chevron-down" viewBox="0 0 16 16"><path fill-rule="evenodd" d="M1.646 4.646a.5.5 0 0 1 .708 0L8 10.293l5.646-5.647a.5.5 0 0 1 .708.708l-6 6a.5.5 0 0 1-.708 0l-6-6a.5.5 0 0 1 0-.708z"/></svg>');}
+div.callout-prp.callout-style-default .callout-icon::before, div.callout-prp.callout-titled .callout-icon::before {
+  background-image: url('data:image/svg+xml,<svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="%23827717" class="bi bi-exclamation-triangle" viewBox="0 0 16 16"><path d="M7.938 2.016A.13.13 0 0 1 8.002 2a.13.13 0 0 1 .063.016.146.146 0 0 1 .054.057l6.857 11.667c.036.06.035.124.002.183a.163.163 0 0 1-.054.06.116.116 0 0 1-.066.017H1.146a.115.115 0 0 1-.066-.017.163.163 0 0 1-.054-.06.176.176 0 0 1 .002-.183L7.884 2.073a.147.147 0 0 1 .054-.057zm1.044-.45a1.13 1.13 0 0 0-1.96 0L.165 13.233c-.457.778.091 1.767.98 1.767h13.713c.889 0 1.438-.99.98-1.767L8.982 1.566z"/></svg>');
 }
-div.callout-proof.callout {
-  border-left-color: #37474F;
+div.callout-exm.callout {
+  border-left-color: #6A1B9A;
 }
-div.callout-proof.callout-style-default .callout-header {
-  background-color: rgba(55, 71, 79, 0.13);
+div.callout-exm.callout-style-default .callout-header {
+  background-color: rgba(106, 27, 154, 0.13);
 }
-div.callout-proof .callout-toggle::before {  background-image: url('data:image/svg+xml,<svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="rgb(33, 37, 41)" class="bi bi-chevron-down" viewBox="0 0 16 16"><path fill-rule="evenodd" d="M1.646 4.646a.5.5 0 0 1 .708 0L8 10.293l5.646-5.647a.5.5 0 0 1 .708.708l-6 6a.5.5 0 0 1-.708 0l-6-6a.5.5 0 0 1 0-.708z"/></svg>');}
-div.callout-proof.callout-style-default .callout-icon::before, div.callout-proof.callout-titled .callout-icon::before {
-  background-image: url('data:image/svg+xml,<svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="%2337474F" class="bi bi-exclamation-triangle" viewBox="0 0 16 16"><path d="M7.938 2.016A.13.13 0 0 1 8.002 2a.13.13 0 0 1 .063.016.146.146 0 0 1 .054.057l6.857 11.667c.036.06.035.124.002.183a.163.163 0 0 1-.054.06.116.116 0 0 1-.066.017H1.146a.115.115 0 0 1-.066-.017.163.163 0 0 1-.054-.06.176.176 0 0 1 .002-.183L7.884 2.073a.147.147 0 0 1 .054-.057zm1.044-.45a1.13 1.13 0 0 0-1.96 0L.165 13.233c-.457.778.091 1.767.98 1.767h13.713c.889 0 1.438-.99.98-1.767L8.982 1.566z"/></svg>');
+div.callout-exm .callout-toggle::before {  background-image: url('data:image/svg+xml,<svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="rgb(33, 37, 41)" class="bi bi-chevron-down" viewBox="0 0 16 16"><path fill-rule="evenodd" d="M1.646 4.646a.5.5 0 0 1 .708 0L8 10.293l5.646-5.647a.5.5 0 0 1 .708.708l-6 6a.5.5 0 0 1-.708 0l-6-6a.5.5 0 0 1 0-.708z"/></svg>');}
+div.callout-exm.callout-style-default .callout-icon::before, div.callout-exm.callout-titled .callout-icon::before {
+  background-image: url('data:image/svg+xml,<svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="%236A1B9A" class="bi bi-exclamation-triangle" viewBox="0 0 16 16"><path d="M7.938 2.016A.13.13 0 0 1 8.002 2a.13.13 0 0 1 .063.016.146.146 0 0 1 .054.057l6.857 11.667c.036.06.035.124.002.183a.163.163 0 0 1-.054.06.116.116 0 0 1-.066.017H1.146a.115.115 0 0 1-.066-.017.163.163 0 0 1-.054-.06.176.176 0 0 1 .002-.183L7.884 2.073a.147.147 0 0 1 .054-.057zm1.044-.45a1.13 1.13 0 0 0-1.96 0L.165 13.233c-.457.778.091 1.767.98 1.767h13.713c.889 0 1.438-.99.98-1.767L8.982 1.566z"/></svg>');
+}
+div.callout-cor.callout {
+  border-left-color: #00838F;
+}
+div.callout-cor.callout-style-default .callout-header {
+  background-color: rgba(0, 131, 143, 0.13);
+}
+div.callout-cor .callout-toggle::before {  background-image: url('data:image/svg+xml,<svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="rgb(33, 37, 41)" class="bi bi-chevron-down" viewBox="0 0 16 16"><path fill-rule="evenodd" d="M1.646 4.646a.5.5 0 0 1 .708 0L8 10.293l5.646-5.647a.5.5 0 0 1 .708.708l-6 6a.5.5 0 0 1-.708 0l-6-6a.5.5 0 0 1 0-.708z"/></svg>');}
+div.callout-cor.callout-style-default .callout-icon::before, div.callout-cor.callout-titled .callout-icon::before {
+  background-image: url('data:image/svg+xml,<svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="%2300838F" class="bi bi-exclamation-triangle" viewBox="0 0 16 16"><path d="M7.938 2.016A.13.13 0 0 1 8.002 2a.13.13 0 0 1 .063.016.146.146 0 0 1 .054.057l6.857 11.667c.036.06.035.124.002.183a.163.163 0 0 1-.054.06.116.116 0 0 1-.066.017H1.146a.115.115 0 0 1-.066-.017.163.163 0 0 1-.054-.06.176.176 0 0 1 .002-.183L7.884 2.073a.147.147 0 0 1 .054-.057zm1.044-.45a1.13 1.13 0 0 0-1.96 0L.165 13.233c-.457.778.091 1.767.98 1.767h13.713c.889 0 1.438-.99.98-1.767L8.982 1.566z"/></svg>');
+}
+div.callout-videos.callout {
+  border-left-color: #283593;
+}
+div.callout-videos.callout-style-default .callout-header {
+  background-color: rgba(40, 53, 147, 0.13);
+}
+div.callout-videos .callout-toggle::before {  background-image: url('data:image/svg+xml,<svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="rgb(33, 37, 41)" class="bi bi-chevron-down" viewBox="0 0 16 16"><path fill-rule="evenodd" d="M1.646 4.646a.5.5 0 0 1 .708 0L8 10.293l5.646-5.647a.5.5 0 0 1 .708.708l-6 6a.5.5 0 0 1-.708 0l-6-6a.5.5 0 0 1 0-.708z"/></svg>');}
+div.callout-videos.callout-style-default .callout-icon::before, div.callout-videos.callout-titled .callout-icon::before {
+  font-family: 'Font Awesome 7 Free';
+  font-weight: 900;
+  font-style: normal;
+  content: '\f144' !important;
+  background-image: none;
 }
 div.callout-reading.callout {
   border-left-color: #00695C;
@@ -244,75 +269,15 @@ div.callout-reading.callout-style-default .callout-icon::before, div.callout-rea
   content: '\f518' !important;
   background-image: none;
 }
-div.callout-prp.callout {
-  border-left-color: #827717;
+div.callout-proof.callout {
+  border-left-color: #37474F;
 }
-div.callout-prp.callout-style-default .callout-header {
-  background-color: rgba(130, 119, 23, 0.13);
+div.callout-proof.callout-style-default .callout-header {
+  background-color: rgba(55, 71, 79, 0.13);
 }
-div.callout-prp .callout-toggle::before {  background-image: url('data:image/svg+xml,<svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="rgb(33, 37, 41)" class="bi bi-chevron-down" viewBox="0 0 16 16"><path fill-rule="evenodd" d="M1.646 4.646a.5.5 0 0 1 .708 0L8 10.293l5.646-5.647a.5.5 0 0 1 .708.708l-6 6a.5.5 0 0 1-.708 0l-6-6a.5.5 0 0 1 0-.708z"/></svg>');}
-div.callout-prp.callout-style-default .callout-icon::before, div.callout-prp.callout-titled .callout-icon::before {
-  background-image: url('data:image/svg+xml,<svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="%23827717" class="bi bi-exclamation-triangle" viewBox="0 0 16 16"><path d="M7.938 2.016A.13.13 0 0 1 8.002 2a.13.13 0 0 1 .063.016.146.146 0 0 1 .054.057l6.857 11.667c.036.06.035.124.002.183a.163.163 0 0 1-.054.06.116.116 0 0 1-.066.017H1.146a.115.115 0 0 1-.066-.017.163.163 0 0 1-.054-.06.176.176 0 0 1 .002-.183L7.884 2.073a.147.147 0 0 1 .054-.057zm1.044-.45a1.13 1.13 0 0 0-1.96 0L.165 13.233c-.457.778.091 1.767.98 1.767h13.713c.889 0 1.438-.99.98-1.767L8.982 1.566z"/></svg>');
-}
-div.callout-lem.callout {
-  border-left-color: #1565C0;
-}
-div.callout-lem.callout-style-default .callout-header {
-  background-color: rgba(21, 101, 192, 0.13);
-}
-div.callout-lem .callout-toggle::before {  background-image: url('data:image/svg+xml,<svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="rgb(33, 37, 41)" class="bi bi-chevron-down" viewBox="0 0 16 16"><path fill-rule="evenodd" d="M1.646 4.646a.5.5 0 0 1 .708 0L8 10.293l5.646-5.647a.5.5 0 0 1 .708.708l-6 6a.5.5 0 0 1-.708 0l-6-6a.5.5 0 0 1 0-.708z"/></svg>');}
-div.callout-lem.callout-style-default .callout-icon::before, div.callout-lem.callout-titled .callout-icon::before {
-  background-image: url('data:image/svg+xml,<svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="%231565C0" class="bi bi-exclamation-triangle" viewBox="0 0 16 16"><path d="M7.938 2.016A.13.13 0 0 1 8.002 2a.13.13 0 0 1 .063.016.146.146 0 0 1 .054.057l6.857 11.667c.036.06.035.124.002.183a.163.163 0 0 1-.054.06.116.116 0 0 1-.066.017H1.146a.115.115 0 0 1-.066-.017.163.163 0 0 1-.054-.06.176.176 0 0 1 .002-.183L7.884 2.073a.147.147 0 0 1 .054-.057zm1.044-.45a1.13 1.13 0 0 0-1.96 0L.165 13.233c-.457.778.091 1.767.98 1.767h13.713c.889 0 1.438-.99.98-1.767L8.982 1.566z"/></svg>');
-}
-div.callout-remark.callout {
-  border-left-color: #AD1457;
-}
-div.callout-remark.callout-style-default .callout-header {
-  background-color: rgba(173, 20, 87, 0.13);
-}
-div.callout-remark .callout-toggle::before {  background-image: url('data:image/svg+xml,<svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="rgb(33, 37, 41)" class="bi bi-chevron-down" viewBox="0 0 16 16"><path fill-rule="evenodd" d="M1.646 4.646a.5.5 0 0 1 .708 0L8 10.293l5.646-5.647a.5.5 0 0 1 .708.708l-6 6a.5.5 0 0 1-.708 0l-6-6a.5.5 0 0 1 0-.708z"/></svg>');}
-div.callout-remark.callout-style-default .callout-icon::before, div.callout-remark.callout-titled .callout-icon::before {
-  background-image: url('data:image/svg+xml,<svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="%23AD1457" class="bi bi-exclamation-triangle" viewBox="0 0 16 16"><path d="M7.938 2.016A.13.13 0 0 1 8.002 2a.13.13 0 0 1 .063.016.146.146 0 0 1 .054.057l6.857 11.667c.036.06.035.124.002.183a.163.163 0 0 1-.054.06.116.116 0 0 1-.066.017H1.146a.115.115 0 0 1-.066-.017.163.163 0 0 1-.054-.06.176.176 0 0 1 .002-.183L7.884 2.073a.147.147 0 0 1 .054-.057zm1.044-.45a1.13 1.13 0 0 0-1.96 0L.165 13.233c-.457.778.091 1.767.98 1.767h13.713c.889 0 1.438-.99.98-1.767L8.982 1.566z"/></svg>');
-}
-div.callout-cor.callout {
-  border-left-color: #00838F;
-}
-div.callout-cor.callout-style-default .callout-header {
-  background-color: rgba(0, 131, 143, 0.13);
-}
-div.callout-cor .callout-toggle::before {  background-image: url('data:image/svg+xml,<svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="rgb(33, 37, 41)" class="bi bi-chevron-down" viewBox="0 0 16 16"><path fill-rule="evenodd" d="M1.646 4.646a.5.5 0 0 1 .708 0L8 10.293l5.646-5.647a.5.5 0 0 1 .708.708l-6 6a.5.5 0 0 1-.708 0l-6-6a.5.5 0 0 1 0-.708z"/></svg>');}
-div.callout-cor.callout-style-default .callout-icon::before, div.callout-cor.callout-titled .callout-icon::before {
-  background-image: url('data:image/svg+xml,<svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="%2300838F" class="bi bi-exclamation-triangle" viewBox="0 0 16 16"><path d="M7.938 2.016A.13.13 0 0 1 8.002 2a.13.13 0 0 1 .063.016.146.146 0 0 1 .054.057l6.857 11.667c.036.06.035.124.002.183a.163.163 0 0 1-.054.06.116.116 0 0 1-.066.017H1.146a.115.115 0 0 1-.066-.017.163.163 0 0 1-.054-.06.176.176 0 0 1 .002-.183L7.884 2.073a.147.147 0 0 1 .054-.057zm1.044-.45a1.13 1.13 0 0 0-1.96 0L.165 13.233c-.457.778.091 1.767.98 1.767h13.713c.889 0 1.438-.99.98-1.767L8.982 1.566z"/></svg>');
-}
-div.callout-cnj.callout {
-  border-left-color: #558B2F;
-}
-div.callout-cnj.callout-style-default .callout-header {
-  background-color: rgba(85, 139, 47, 0.13);
-}
-div.callout-cnj .callout-toggle::before {  background-image: url('data:image/svg+xml,<svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="rgb(33, 37, 41)" class="bi bi-chevron-down" viewBox="0 0 16 16"><path fill-rule="evenodd" d="M1.646 4.646a.5.5 0 0 1 .708 0L8 10.293l5.646-5.647a.5.5 0 0 1 .708.708l-6 6a.5.5 0 0 1-.708 0l-6-6a.5.5 0 0 1 0-.708z"/></svg>');}
-div.callout-cnj.callout-style-default .callout-icon::before, div.callout-cnj.callout-titled .callout-icon::before {
-  background-image: url('data:image/svg+xml,<svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="%23558B2F" class="bi bi-exclamation-triangle" viewBox="0 0 16 16"><path d="M7.938 2.016A.13.13 0 0 1 8.002 2a.13.13 0 0 1 .063.016.146.146 0 0 1 .054.057l6.857 11.667c.036.06.035.124.002.183a.163.163 0 0 1-.054.06.116.116 0 0 1-.066.017H1.146a.115.115 0 0 1-.066-.017.163.163 0 0 1-.054-.06.176.176 0 0 1 .002-.183L7.884 2.073a.147.147 0 0 1 .054-.057zm1.044-.45a1.13 1.13 0 0 0-1.96 0L.165 13.233c-.457.778.091 1.767.98 1.767h13.713c.889 0 1.438-.99.98-1.767L8.982 1.566z"/></svg>');
-}
-div.callout-exm.callout {
-  border-left-color: #6A1B9A;
-}
-div.callout-exm.callout-style-default .callout-header {
-  background-color: rgba(106, 27, 154, 0.13);
-}
-div.callout-exm .callout-toggle::before {  background-image: url('data:image/svg+xml,<svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="rgb(33, 37, 41)" class="bi bi-chevron-down" viewBox="0 0 16 16"><path fill-rule="evenodd" d="M1.646 4.646a.5.5 0 0 1 .708 0L8 10.293l5.646-5.647a.5.5 0 0 1 .708.708l-6 6a.5.5 0 0 1-.708 0l-6-6a.5.5 0 0 1 0-.708z"/></svg>');}
-div.callout-exm.callout-style-default .callout-icon::before, div.callout-exm.callout-titled .callout-icon::before {
-  background-image: url('data:image/svg+xml,<svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="%236A1B9A" class="bi bi-exclamation-triangle" viewBox="0 0 16 16"><path d="M7.938 2.016A.13.13 0 0 1 8.002 2a.13.13 0 0 1 .063.016.146.146 0 0 1 .054.057l6.857 11.667c.036.06.035.124.002.183a.163.163 0 0 1-.054.06.116.116 0 0 1-.066.017H1.146a.115.115 0 0 1-.066-.017.163.163 0 0 1-.054-.06.176.176 0 0 1 .002-.183L7.884 2.073a.147.147 0 0 1 .054-.057zm1.044-.45a1.13 1.13 0 0 0-1.96 0L.165 13.233c-.457.778.091 1.767.98 1.767h13.713c.889 0 1.438-.99.98-1.767L8.982 1.566z"/></svg>');
-}
-div.callout-def.callout {
-  border-left-color: #1B5E20;
-}
-div.callout-def.callout-style-default .callout-header {
-  background-color: rgba(27, 94, 32, 0.13);
-}
-div.callout-def .callout-toggle::before {  background-image: url('data:image/svg+xml,<svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="rgb(33, 37, 41)" class="bi bi-chevron-down" viewBox="0 0 16 16"><path fill-rule="evenodd" d="M1.646 4.646a.5.5 0 0 1 .708 0L8 10.293l5.646-5.647a.5.5 0 0 1 .708.708l-6 6a.5.5 0 0 1-.708 0l-6-6a.5.5 0 0 1 0-.708z"/></svg>');}
-div.callout-def.callout-style-default .callout-icon::before, div.callout-def.callout-titled .callout-icon::before {
-  background-image: url('data:image/svg+xml,<svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="%231B5E20" class="bi bi-exclamation-triangle" viewBox="0 0 16 16"><path d="M7.938 2.016A.13.13 0 0 1 8.002 2a.13.13 0 0 1 .063.016.146.146 0 0 1 .054.057l6.857 11.667c.036.06.035.124.002.183a.163.163 0 0 1-.054.06.116.116 0 0 1-.066.017H1.146a.115.115 0 0 1-.066-.017.163.163 0 0 1-.054-.06.176.176 0 0 1 .002-.183L7.884 2.073a.147.147 0 0 1 .054-.057zm1.044-.45a1.13 1.13 0 0 0-1.96 0L.165 13.233c-.457.778.091 1.767.98 1.767h13.713c.889 0 1.438-.99.98-1.767L8.982 1.566z"/></svg>');
+div.callout-proof .callout-toggle::before {  background-image: url('data:image/svg+xml,<svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="rgb(33, 37, 41)" class="bi bi-chevron-down" viewBox="0 0 16 16"><path fill-rule="evenodd" d="M1.646 4.646a.5.5 0 0 1 .708 0L8 10.293l5.646-5.647a.5.5 0 0 1 .708.708l-6 6a.5.5 0 0 1-.708 0l-6-6a.5.5 0 0 1 0-.708z"/></svg>');}
+div.callout-proof.callout-style-default .callout-icon::before, div.callout-proof.callout-titled .callout-icon::before {
+  background-image: url('data:image/svg+xml,<svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="%2337474F" class="bi bi-exclamation-triangle" viewBox="0 0 16 16"><path d="M7.938 2.016A.13.13 0 0 1 8.002 2a.13.13 0 0 1 .063.016.146.146 0 0 1 .054.057l6.857 11.667c.036.06.035.124.002.183a.163.163 0 0 1-.054.06.116.116 0 0 1-.066.017H1.146a.115.115 0 0 1-.066-.017.163.163 0 0 1-.054-.06.176.176 0 0 1 .002-.183L7.884 2.073a.147.147 0 0 1 .054-.057zm1.044-.45a1.13 1.13 0 0 0-1.96 0L.165 13.233c-.457.778.091 1.767.98 1.767h13.713c.889 0 1.438-.99.98-1.767L8.982 1.566z"/></svg>');
 }
 div.callout-exr.callout {
   border-left-color: #FFA500;
@@ -324,19 +289,55 @@ div.callout-exr .callout-toggle::before {  background-image: url('data:image/svg
 div.callout-exr.callout-style-default .callout-icon::before, div.callout-exr.callout-titled .callout-icon::before {
   background-image: url('data:image/svg+xml,<svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="%23FFA500" class="bi bi-exclamation-triangle" viewBox="0 0 16 16"><path d="M7.938 2.016A.13.13 0 0 1 8.002 2a.13.13 0 0 1 .063.016.146.146 0 0 1 .054.057l6.857 11.667c.036.06.035.124.002.183a.163.163 0 0 1-.054.06.116.116 0 0 1-.066.017H1.146a.115.115 0 0 1-.066-.017.163.163 0 0 1-.054-.06.176.176 0 0 1 .002-.183L7.884 2.073a.147.147 0 0 1 .054-.057zm1.044-.45a1.13 1.13 0 0 0-1.96 0L.165 13.233c-.457.778.091 1.767.98 1.767h13.713c.889 0 1.438-.99.98-1.767L8.982 1.566z"/></svg>');
 }
-div.callout-videos.callout {
-  border-left-color: #283593;
+div.callout-lem.callout {
+  border-left-color: #1565C0;
 }
-div.callout-videos.callout-style-default .callout-header {
-  background-color: rgba(40, 53, 147, 0.13);
+div.callout-lem.callout-style-default .callout-header {
+  background-color: rgba(21, 101, 192, 0.13);
 }
-div.callout-videos .callout-toggle::before {  background-image: url('data:image/svg+xml,<svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="rgb(33, 37, 41)" class="bi bi-chevron-down" viewBox="0 0 16 16"><path fill-rule="evenodd" d="M1.646 4.646a.5.5 0 0 1 .708 0L8 10.293l5.646-5.647a.5.5 0 0 1 .708.708l-6 6a.5.5 0 0 1-.708 0l-6-6a.5.5 0 0 1 0-.708z"/></svg>');}
-div.callout-videos.callout-style-default .callout-icon::before, div.callout-videos.callout-titled .callout-icon::before {
-  font-family: 'Font Awesome 7 Free';
-  font-weight: 900;
-  font-style: normal;
-  content: '\f144' !important;
-  background-image: none;
+div.callout-lem .callout-toggle::before {  background-image: url('data:image/svg+xml,<svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="rgb(33, 37, 41)" class="bi bi-chevron-down" viewBox="0 0 16 16"><path fill-rule="evenodd" d="M1.646 4.646a.5.5 0 0 1 .708 0L8 10.293l5.646-5.647a.5.5 0 0 1 .708.708l-6 6a.5.5 0 0 1-.708 0l-6-6a.5.5 0 0 1 0-.708z"/></svg>');}
+div.callout-lem.callout-style-default .callout-icon::before, div.callout-lem.callout-titled .callout-icon::before {
+  background-image: url('data:image/svg+xml,<svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="%231565C0" class="bi bi-exclamation-triangle" viewBox="0 0 16 16"><path d="M7.938 2.016A.13.13 0 0 1 8.002 2a.13.13 0 0 1 .063.016.146.146 0 0 1 .054.057l6.857 11.667c.036.06.035.124.002.183a.163.163 0 0 1-.054.06.116.116 0 0 1-.066.017H1.146a.115.115 0 0 1-.066-.017.163.163 0 0 1-.054-.06.176.176 0 0 1 .002-.183L7.884 2.073a.147.147 0 0 1 .054-.057zm1.044-.45a1.13 1.13 0 0 0-1.96 0L.165 13.233c-.457.778.091 1.767.98 1.767h13.713c.889 0 1.438-.99.98-1.767L8.982 1.566z"/></svg>');
+}
+div.callout-cnj.callout {
+  border-left-color: #558B2F;
+}
+div.callout-cnj.callout-style-default .callout-header {
+  background-color: rgba(85, 139, 47, 0.13);
+}
+div.callout-cnj .callout-toggle::before {  background-image: url('data:image/svg+xml,<svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="rgb(33, 37, 41)" class="bi bi-chevron-down" viewBox="0 0 16 16"><path fill-rule="evenodd" d="M1.646 4.646a.5.5 0 0 1 .708 0L8 10.293l5.646-5.647a.5.5 0 0 1 .708.708l-6 6a.5.5 0 0 1-.708 0l-6-6a.5.5 0 0 1 0-.708z"/></svg>');}
+div.callout-cnj.callout-style-default .callout-icon::before, div.callout-cnj.callout-titled .callout-icon::before {
+  background-image: url('data:image/svg+xml,<svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="%23558B2F" class="bi bi-exclamation-triangle" viewBox="0 0 16 16"><path d="M7.938 2.016A.13.13 0 0 1 8.002 2a.13.13 0 0 1 .063.016.146.146 0 0 1 .054.057l6.857 11.667c.036.06.035.124.002.183a.163.163 0 0 1-.054.06.116.116 0 0 1-.066.017H1.146a.115.115 0 0 1-.066-.017.163.163 0 0 1-.054-.06.176.176 0 0 1 .002-.183L7.884 2.073a.147.147 0 0 1 .054-.057zm1.044-.45a1.13 1.13 0 0 0-1.96 0L.165 13.233c-.457.778.091 1.767.98 1.767h13.713c.889 0 1.438-.99.98-1.767L8.982 1.566z"/></svg>');
+}
+div.callout-remark.callout {
+  border-left-color: #AD1457;
+}
+div.callout-remark.callout-style-default .callout-header {
+  background-color: rgba(173, 20, 87, 0.13);
+}
+div.callout-remark .callout-toggle::before {  background-image: url('data:image/svg+xml,<svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="rgb(33, 37, 41)" class="bi bi-chevron-down" viewBox="0 0 16 16"><path fill-rule="evenodd" d="M1.646 4.646a.5.5 0 0 1 .708 0L8 10.293l5.646-5.647a.5.5 0 0 1 .708.708l-6 6a.5.5 0 0 1-.708 0l-6-6a.5.5 0 0 1 0-.708z"/></svg>');}
+div.callout-remark.callout-style-default .callout-icon::before, div.callout-remark.callout-titled .callout-icon::before {
+  background-image: url('data:image/svg+xml,<svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="%23AD1457" class="bi bi-exclamation-triangle" viewBox="0 0 16 16"><path d="M7.938 2.016A.13.13 0 0 1 8.002 2a.13.13 0 0 1 .063.016.146.146 0 0 1 .054.057l6.857 11.667c.036.06.035.124.002.183a.163.163 0 0 1-.054.06.116.116 0 0 1-.066.017H1.146a.115.115 0 0 1-.066-.017.163.163 0 0 1-.054-.06.176.176 0 0 1 .002-.183L7.884 2.073a.147.147 0 0 1 .054-.057zm1.044-.45a1.13 1.13 0 0 0-1.96 0L.165 13.233c-.457.778.091 1.767.98 1.767h13.713c.889 0 1.438-.99.98-1.767L8.982 1.566z"/></svg>');
+}
+div.callout-def.callout {
+  border-left-color: #1B5E20;
+}
+div.callout-def.callout-style-default .callout-header {
+  background-color: rgba(27, 94, 32, 0.13);
+}
+div.callout-def .callout-toggle::before {  background-image: url('data:image/svg+xml,<svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="rgb(33, 37, 41)" class="bi bi-chevron-down" viewBox="0 0 16 16"><path fill-rule="evenodd" d="M1.646 4.646a.5.5 0 0 1 .708 0L8 10.293l5.646-5.647a.5.5 0 0 1 .708.708l-6 6a.5.5 0 0 1-.708 0l-6-6a.5.5 0 0 1 0-.708z"/></svg>');}
+div.callout-def.callout-style-default .callout-icon::before, div.callout-def.callout-titled .callout-icon::before {
+  background-image: url('data:image/svg+xml,<svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="%231B5E20" class="bi bi-exclamation-triangle" viewBox="0 0 16 16"><path d="M7.938 2.016A.13.13 0 0 1 8.002 2a.13.13 0 0 1 .063.016.146.146 0 0 1 .054.057l6.857 11.667c.036.06.035.124.002.183a.163.163 0 0 1-.054.06.116.116 0 0 1-.066.017H1.146a.115.115 0 0 1-.066-.017.163.163 0 0 1-.054-.06.176.176 0 0 1 .002-.183L7.884 2.073a.147.147 0 0 1 .054-.057zm1.044-.45a1.13 1.13 0 0 0-1.96 0L.165 13.233c-.457.778.091 1.767.98 1.767h13.713c.889 0 1.438-.99.98-1.767L8.982 1.566z"/></svg>');
+}
+div.callout-solution.callout {
+  border-left-color: #4E342E;
+}
+div.callout-solution.callout-style-default .callout-header {
+  background-color: rgba(78, 52, 46, 0.13);
+}
+div.callout-solution .callout-toggle::before {  background-image: url('data:image/svg+xml,<svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="rgb(33, 37, 41)" class="bi bi-chevron-down" viewBox="0 0 16 16"><path fill-rule="evenodd" d="M1.646 4.646a.5.5 0 0 1 .708 0L8 10.293l5.646-5.647a.5.5 0 0 1 .708.708l-6 6a.5.5 0 0 1-.708 0l-6-6a.5.5 0 0 1 0-.708z"/></svg>');}
+div.callout-solution.callout-style-default .callout-icon::before, div.callout-solution.callout-titled .callout-icon::before {
+  background-image: url('data:image/svg+xml,<svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="%234E342E" class="bi bi-exclamation-triangle" viewBox="0 0 16 16"><path d="M7.938 2.016A.13.13 0 0 1 8.002 2a.13.13 0 0 1 .063.016.146.146 0 0 1 .054.057l6.857 11.667c.036.06.035.124.002.183a.163.163 0 0 1-.054.06.116.116 0 0 1-.066.017H1.146a.115.115 0 0 1-.066-.017.163.163 0 0 1-.054-.06.176.176 0 0 1 .002-.183L7.884 2.073a.147.147 0 0 1 .054-.057zm1.044-.45a1.13 1.13 0 0 0-1.96 0L.165 13.233c-.457.778.091 1.767.98 1.767h13.713c.889 0 1.438-.99.98-1.767L8.982 1.566z"/></svg>');
 }
 </style>
 
@@ -940,7 +941,7 @@ window.Quarto = {
     <div>
     <div class="quarto-title-meta-heading">Published</div>
     <div class="quarto-title-meta-contents">
-      <p class="date">Last modified: 2026-12-20 17:56:16 (PST)</p>
+      <p class="date">Last modified: 2026-12-20 22:02:47 (PST)</p>
     </div>
   </div>
   
@@ -964,7 +965,7 @@ window.Quarto = {
 </div>
 <div id="callout-1" class="callout-1-contents callout-collapse collapse">
 <div class="callout-body-container callout-body">
-<p>The definitions of a <a href="#def-coloring">coloring</a>, the <a href="#def-chromatic-number">chromatic number</a> and a <a href="#def-matching">matching</a>, the bound on the chromatic number by the largest <a href="../chapters/graphs.html#def-degree">degree</a>, and the statement and the structure of the proof of Hall’s theorem follow Sections 15.2 and 15.3 of <span class="citation" data-cites="koltun2008cs103x">Koltun (<a href="#ref-koltun2008cs103x" role="doc-biblioref">2008</a>)</span>. The examples and the exercises are new.</p>
+<p>The definitions of a <a href="#def-coloring">coloring</a>, the <a href="#def-chromatic-number">chromatic number</a> and a <a href="#def-matching">matching</a>, the bound on the chromatic number by the largest <a href="../chapters/graphs.html#def-degree">degree</a>, and the statement and the structure of the proof of Hall’s theorem follow Sections 15.2 and 15.3 of <span class="citation" data-cites="koltun2008cs103x">Koltun <a href="#ref-koltun2008cs103x" role="doc-biblioref">[1]</a></span>. The examples and the exercises are new.</p>
 </div>
 </div>
 </div>
@@ -1009,7 +1010,7 @@ window.Quarto = {
 </div>
 <div class="callout-body-container">
 <div id="def-coloring" class="theorem definition">
-<p><span class="theorem-title"><strong>Definition 1 (Coloring)</strong></span> Let <span class="math inline">\(G = (V, E)\)</span> be a <a href="../chapters/graphs.html#def-graph-vertices-edges">graph</a>, and let <span class="math inline">\(k\)</span> be a <a href="https://morrison-lab.github.io/mcs/chapters/divisibility.html#def-positive-integer" class="cross-site-xref">positive integer</a>. A <strong><span class="math inline">\(k\)</span>-coloring</strong> of <span class="math inline">\(G\)</span> <span class="citation" data-cites="koltun2008cs103x">(<a href="#ref-koltun2008cs103x" role="doc-biblioref">Koltun 2008, sec. 15.2</a>)</span> is a <a href="https://morrison-lab.github.io/mcs/chapters/functions.html#def-function" class="cross-site-xref">function</a> <span class="math inline">\(c\)</span> from <span class="math inline">\(V\)</span> to <span class="math inline">\({\mathopen{}\left\{1, 2, \ldots, k\right\}\mathclose{}}\)</span> that gives the two endpoints of every <a href="../chapters/graphs.html#def-graph-vertices-edges">edge</a> different values, called <em>colors</em>. <span class="math inline">\(G\)</span> is <strong><span class="math inline">\(k\)</span>-colorable</strong> if it has a <span class="math inline">\(k\)</span>-coloring.</p>
+<p><span class="theorem-title"><strong>Definition 1 (Coloring)</strong></span> Let <span class="math inline">\(G = (V, E)\)</span> be a <a href="../chapters/graphs.html#def-graph-vertices-edges">graph</a>, and let <span class="math inline">\(k\)</span> be a <a href="https://morrison-lab.github.io/mcs/chapters/divisibility.html#def-positive-integer" class="cross-site-xref">positive integer</a>. A <strong><span class="math inline">\(k\)</span>-coloring</strong> of <span class="math inline">\(G\)</span> <span class="citation" data-cites="koltun2008cs103x"><a href="#ref-koltun2008cs103x" role="doc-biblioref">[1, Sec. 15.2]</a></span> is a <a href="https://morrison-lab.github.io/mcs/chapters/functions.html#def-function" class="cross-site-xref">function</a> <span class="math inline">\(c\)</span> from <span class="math inline">\(V\)</span> to <span class="math inline">\({\mathopen{}\left\{1, 2, \ldots, k\right\}\mathclose{}}\)</span> that gives the two endpoints of every <a href="../chapters/graphs.html#def-graph-vertices-edges">edge</a> different values, called <em>colors</em>. <span class="math inline">\(G\)</span> is <strong><span class="math inline">\(k\)</span>-colorable</strong> if it has a <span class="math inline">\(k\)</span>-coloring.</p>
 </div>
 </div>
 </div>
@@ -1021,7 +1022,7 @@ window.Quarto = {
 </div>
 <div class="callout-body-container">
 <div id="def-chromatic-number" class="theorem definition">
-<p><span class="theorem-title"><strong>Definition 2 (Chromatic number)</strong></span> The <strong><a href="https://en.wiktionary.org/wiki/chromatic_number">chromatic number</a></strong> <span class="math inline">\(\chi(G)\)</span> of a <a href="../chapters/graphs.html#def-graph-vertices-edges">graph</a> <span class="math inline">\(G\)</span> with no <a href="../chapters/graphs.html#def-graph-loop">loops</a> <span class="citation" data-cites="koltun2008cs103x">(<a href="#ref-koltun2008cs103x" role="doc-biblioref">Koltun 2008, sec. 15.2</a>)</span> is the smallest <a href="https://morrison-lab.github.io/mcs/chapters/divisibility.html#def-positive-integer" class="cross-site-xref">positive integer</a> <span class="math inline">\(k\)</span> such that <span class="math inline">\(G\)</span> is <a href="#def-coloring"><span class="math inline">\(k\)</span>-colorable</a>.</p>
+<p><span class="theorem-title"><strong>Definition 2 (Chromatic number)</strong></span> The <strong><a href="https://en.wiktionary.org/wiki/chromatic_number">chromatic number</a></strong> <span class="math inline">\(\chi(G)\)</span> of a <a href="../chapters/graphs.html#def-graph-vertices-edges">graph</a> <span class="math inline">\(G\)</span> with no <a href="../chapters/graphs.html#def-graph-loop">loops</a> <span class="citation" data-cites="koltun2008cs103x"><a href="#ref-koltun2008cs103x" role="doc-biblioref">[1, Sec. 15.2]</a></span> is the smallest <a href="https://morrison-lab.github.io/mcs/chapters/divisibility.html#def-positive-integer" class="cross-site-xref">positive integer</a> <span class="math inline">\(k\)</span> such that <span class="math inline">\(G\)</span> is <a href="#def-coloring"><span class="math inline">\(k\)</span>-colorable</a>.</p>
 </div>
 </div>
 </div>
@@ -1076,7 +1077,7 @@ Figure&nbsp;1: <a href="#def-coloring">Colorings</a> of <span class="math inline
 </div>
 <div class="callout-body-container">
 <div id="thm-degree-coloring" class="theorem">
-<p><span class="theorem-title"><strong>Theorem 1 (A graph whose degrees are at most <span class="math inline">\(k\)</span> is <span class="math inline">\((k + 1)\)</span>-colorable)</strong></span> Let <span class="math inline">\(k\)</span> be a <a href="https://morrison-lab.github.io/mcs/chapters/sets.html#def-nonnegative-integers" class="cross-site-xref">nonnegative integer</a>, and let <span class="math inline">\(G\)</span> be a <a href="../chapters/graphs.html#def-graph-vertices-edges">graph</a> with no <a href="../chapters/graphs.html#def-graph-loop">loops</a> in which every vertex has <a href="../chapters/graphs.html#def-degree">degree</a> at most <span class="math inline">\(k\)</span>. Then <span class="math inline">\(G\)</span> is <a href="#def-coloring"><span class="math inline">\((k + 1)\)</span>-colorable</a> <span class="citation" data-cites="koltun2008cs103x">(<a href="#ref-koltun2008cs103x" role="doc-biblioref">Koltun 2008</a>, Proposition 15.2.1)</span>, so its <a href="#def-chromatic-number">chromatic number</a> satisfies</p>
+<p><span class="theorem-title"><strong>Theorem 1 (A graph whose degrees are at most <span class="math inline">\(k\)</span> is <span class="math inline">\((k + 1)\)</span>-colorable)</strong></span> Let <span class="math inline">\(k\)</span> be a <a href="https://morrison-lab.github.io/mcs/chapters/sets.html#def-nonnegative-integers" class="cross-site-xref">nonnegative integer</a>, and let <span class="math inline">\(G\)</span> be a <a href="../chapters/graphs.html#def-graph-vertices-edges">graph</a> with no <a href="../chapters/graphs.html#def-graph-loop">loops</a> in which every vertex has <a href="../chapters/graphs.html#def-degree">degree</a> at most <span class="math inline">\(k\)</span>. Then <span class="math inline">\(G\)</span> is <a href="#def-coloring"><span class="math inline">\((k + 1)\)</span>-colorable</a> <span class="citation" data-cites="koltun2008cs103x"><a href="#ref-koltun2008cs103x" role="doc-biblioref">[1]</a>, Proposition 15.2.1</span>, so its <a href="#def-chromatic-number">chromatic number</a> satisfies</p>
 <p><span id="eq-degree-coloring"><span class="math display">\[
 \chi(G) \le k + 1.
 \tag{1}\]</span></span></p>
@@ -1147,7 +1148,7 @@ Figure&nbsp;1: <a href="#def-coloring">Colorings</a> of <span class="math inline
 <p><span class="theorem-title"><strong>Theorem 2 (A graph is bipartite exactly when it is 2-colorable)</strong></span> &nbsp;</p>
 <div class="columns">
 <div class="column" style="width:58%;">
-<p>A <a href="../chapters/graphs.html#def-graph-vertices-edges">graph</a> <span class="math inline">\(G\)</span> is <a href="../chapters/special-graphs.html#def-bipartite">bipartite</a> exactly when it is <a href="#def-coloring">2-colorable</a> <span class="citation" data-cites="koltun2008cs103x">(<a href="#ref-koltun2008cs103x" role="doc-biblioref">Koltun 2008, sec. 15.3</a>)</span>:</p>
+<p>A <a href="../chapters/graphs.html#def-graph-vertices-edges">graph</a> <span class="math inline">\(G\)</span> is <a href="../chapters/special-graphs.html#def-bipartite">bipartite</a> exactly when it is <a href="#def-coloring">2-colorable</a> <span class="citation" data-cites="koltun2008cs103x"><a href="#ref-koltun2008cs103x" role="doc-biblioref">[1, Sec. 15.3]</a></span>:</p>
 <p><span id="eq-bipartite-coloring"><span class="math display">\[
 \mathopen{}\left(G \text{ is bipartite}\right)\mathclose{} \iff \mathopen{}\left(G \text{ is 2-colorable}\right)\mathclose{}.
 \tag{2}\]</span></span></p>
@@ -1236,7 +1237,7 @@ Figure&nbsp;2: A <a href="../chapters/special-graphs.html#def-bipartite">biparti
 </div>
 <div class="callout-body-container">
 <div id="def-matching" class="theorem definition">
-<p><span class="theorem-title"><strong>Definition 3 (Matching)</strong></span> Let <span class="math inline">\(G = (V, E)\)</span> be a <a href="../chapters/graphs.html#def-graph-vertices-edges">graph</a>. A <strong><a href="https://en.wiktionary.org/wiki/matching">matching</a></strong> in <span class="math inline">\(G\)</span> <span class="citation" data-cites="koltun2008cs103x">(<a href="#ref-koltun2008cs103x" role="doc-biblioref">Koltun 2008</a>, Definition 15.3.3)</span> is a <a href="https://morrison-lab.github.io/mcs/chapters/sets.html#def-set" class="cross-site-xref">set</a> <span class="math inline">\(M \subseteq E\)</span> of <a href="../chapters/graphs.html#def-graph-vertices-edges">edges</a>, none of them a <a href="../chapters/graphs.html#def-graph-loop">loop</a>, such that no two edges of <span class="math inline">\(M\)</span> share an endpoint.</p>
+<p><span class="theorem-title"><strong>Definition 3 (Matching)</strong></span> Let <span class="math inline">\(G = (V, E)\)</span> be a <a href="../chapters/graphs.html#def-graph-vertices-edges">graph</a>. A <strong><a href="https://en.wiktionary.org/wiki/matching">matching</a></strong> in <span class="math inline">\(G\)</span> <span class="citation" data-cites="koltun2008cs103x"><a href="#ref-koltun2008cs103x" role="doc-biblioref">[1]</a>, Definition 15.3.3</span> is a <a href="https://morrison-lab.github.io/mcs/chapters/sets.html#def-set" class="cross-site-xref">set</a> <span class="math inline">\(M \subseteq E\)</span> of <a href="../chapters/graphs.html#def-graph-vertices-edges">edges</a>, none of them a <a href="../chapters/graphs.html#def-graph-loop">loop</a>, such that no two edges of <span class="math inline">\(M\)</span> share an endpoint.</p>
 </div>
 </div>
 </div>
@@ -1260,7 +1261,7 @@ Figure&nbsp;2: A <a href="../chapters/special-graphs.html#def-bipartite">biparti
 </div>
 <div class="callout-body-container">
 <div id="def-perfect-matching" class="theorem definition">
-<p><span class="theorem-title"><strong>Definition 5 (Perfect matching)</strong></span> A <a href="#def-matching">matching</a> <span class="math inline">\(M\)</span> in a <a href="../chapters/graphs.html#def-graph-vertices-edges">graph</a> <span class="math inline">\(G\)</span> is a <strong><a href="https://en.wikipedia.org/wiki/Perfect_matching">perfect matching</a></strong> <span class="citation" data-cites="koltun2008cs103x">(<a href="#ref-koltun2008cs103x" role="doc-biblioref">Koltun 2008, sec. 15.3</a>)</span> if it <a href="#def-matching-cover">covers</a> every vertex of <span class="math inline">\(G\)</span>.</p>
+<p><span class="theorem-title"><strong>Definition 5 (Perfect matching)</strong></span> A <a href="#def-matching">matching</a> <span class="math inline">\(M\)</span> in a <a href="../chapters/graphs.html#def-graph-vertices-edges">graph</a> <span class="math inline">\(G\)</span> is a <strong><a href="https://en.wikipedia.org/wiki/Perfect_matching">perfect matching</a></strong> <span class="citation" data-cites="koltun2008cs103x"><a href="#ref-koltun2008cs103x" role="doc-biblioref">[1, Sec. 15.3]</a></span> if it <a href="#def-matching-cover">covers</a> every vertex of <span class="math inline">\(G\)</span>.</p>
 </div>
 </div>
 </div>
@@ -1302,7 +1303,7 @@ Figure&nbsp;3: The project <a href="../chapters/graphs.html#def-graph-vertices-e
 <div id="def-hall-condition" class="theorem definition">
 <p><span class="theorem-title"><strong>Definition 6 (Hall’s condition)</strong></span> &nbsp;</p>
 <!-- wiktionary-link: allow: neither Wiktionary nor Wikipedia has an entry for this name; Wikipedia covers it under Hall's marriage theorem -->
-<p>Let <span class="math inline">\(G\)</span> be a <a href="../chapters/special-graphs.html#def-bipartite">bipartite graph</a>, and denote its sides <span class="math inline">\(V_1\)</span> and <span class="math inline">\(V_2\)</span> by <span class="math inline">\(X\)</span> and <span class="math inline">\(Y\)</span>. For a set <span class="math inline">\(S \subseteq X\)</span>, let <span class="math inline">\(N(S)\)</span> be the set of vertices <a href="../chapters/graphs.html#def-adjacent">adjacent</a> to at least one vertex of <span class="math inline">\(S\)</span>, called the <em>neighbors</em> of <span class="math inline">\(S\)</span>. <span class="math inline">\(G\)</span> meets <strong>Hall’s condition</strong> <span class="citation" data-cites="koltun2008cs103x">(<a href="#ref-koltun2008cs103x" role="doc-biblioref">Koltun 2008, sec. 15.3</a>)</span> if every subset of <span class="math inline">\(X\)</span> has at least as many neighbors as members:</p>
+<p>Let <span class="math inline">\(G\)</span> be a <a href="../chapters/special-graphs.html#def-bipartite">bipartite graph</a>, and denote its sides <span class="math inline">\(V_1\)</span> and <span class="math inline">\(V_2\)</span> by <span class="math inline">\(X\)</span> and <span class="math inline">\(Y\)</span>. For a set <span class="math inline">\(S \subseteq X\)</span>, let <span class="math inline">\(N(S)\)</span> be the set of vertices <a href="../chapters/graphs.html#def-adjacent">adjacent</a> to at least one vertex of <span class="math inline">\(S\)</span>, called the <em>neighbors</em> of <span class="math inline">\(S\)</span>. <span class="math inline">\(G\)</span> meets <strong>Hall’s condition</strong> <span class="citation" data-cites="koltun2008cs103x"><a href="#ref-koltun2008cs103x" role="doc-biblioref">[1, Sec. 15.3]</a></span> if every subset of <span class="math inline">\(X\)</span> has at least as many neighbors as members:</p>
 <p><span id="eq-hall-condition"><span class="math display">\[
 {\mathopen{}\left|N(S)\right|\mathclose{}} \ge {\mathopen{}\left|S\right|\mathclose{}} \text{ for every } S \subseteq X.
 \tag{3}\]</span></span></p>
@@ -1345,7 +1346,7 @@ Figure&nbsp;4: The project <a href="../chapters/graphs.html#def-graph-vertices-e
 </div>
 <div class="callout-body-container">
 <div id="thm-hall" class="theorem">
-<p><span class="theorem-title"><strong>Theorem 3 (Hall’s theorem: a matching covers one side exactly when every set of its vertices has enough neighbors)</strong></span> Let <span class="math inline">\(G\)</span> be a <a href="../chapters/special-graphs.html#def-bipartite">bipartite graph</a> with sides <span class="math inline">\(X\)</span> and <span class="math inline">\(Y\)</span> and neighbor sets <span class="math inline">\(N(S)\)</span>, as in <a href="#def-hall-condition" class="quarto-xref">Definition&nbsp;6</a>. Then <span class="math inline">\(G\)</span> has a <a href="#def-matching">matching</a> that <a href="#def-matching-cover">covers</a> every vertex of <span class="math inline">\(X\)</span> exactly when <span class="math inline">\(G\)</span> meets <a href="#def-hall-condition">Hall’s condition</a> <span class="citation" data-cites="koltun2008cs103x">(<a href="#ref-koltun2008cs103x" role="doc-biblioref">Koltun 2008</a>, Theorem 15.3.4)</span>:</p>
+<p><span class="theorem-title"><strong>Theorem 3 (Hall’s theorem: a matching covers one side exactly when every set of its vertices has enough neighbors)</strong></span> Let <span class="math inline">\(G\)</span> be a <a href="../chapters/special-graphs.html#def-bipartite">bipartite graph</a> with sides <span class="math inline">\(X\)</span> and <span class="math inline">\(Y\)</span> and neighbor sets <span class="math inline">\(N(S)\)</span>, as in <a href="#def-hall-condition" class="quarto-xref">Definition&nbsp;6</a>. Then <span class="math inline">\(G\)</span> has a <a href="#def-matching">matching</a> that <a href="#def-matching-cover">covers</a> every vertex of <span class="math inline">\(X\)</span> exactly when <span class="math inline">\(G\)</span> meets <a href="#def-hall-condition">Hall’s condition</a> <span class="citation" data-cites="koltun2008cs103x"><a href="#ref-koltun2008cs103x" role="doc-biblioref">[1]</a>, Theorem 15.3.4</span>:</p>
 <p><span id="eq-hall"><span class="math display">\[
 \mathopen{}\left(\text{some matching covers } X\right)\mathclose{}
 \iff
@@ -1465,9 +1466,9 @@ Figure&nbsp;5: The changed <a href="../chapters/graphs.html#def-graph-vertices-e
 </section>
 <section id="references" class="level1 unnumbered">
 <h1 class="unnumbered">References</h1>
-<div id="refs" class="references csl-bib-body hanging-indent" role="list">
+<div id="refs" class="references csl-bib-body" data-entry-spacing="0" role="list">
 <div id="ref-koltun2008cs103x" class="csl-entry" role="listitem">
-Koltun, Vladlen. 2008. <em>Discrete Structures Lecture Notes</em>. Stanford University, CS 103X. <a href="https://web.stanford.edu/class/cs103x/cs103x-notes.pdf">https://web.stanford.edu/class/cs103x/cs103x-notes.pdf</a>.
+<div class="csl-left-margin">[1] </div><div class="csl-right-inline">V. Koltun, <span>“Discrete structures lecture notes.”</span> Stanford University, CS 103X, 2008. Available: <a href="https://web.stanford.edu/class/cs103x/cs103x-notes.pdf">https://web.stanford.edu/class/cs103x/cs103x-notes.pdf</a></div>
 </div>
 </div>
 

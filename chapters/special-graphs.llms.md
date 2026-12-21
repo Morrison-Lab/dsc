@@ -6,7 +6,7 @@ Complete, cycle and bipartite graphs, subgraphs, isomorphic graphs, and adjacenc
 
 Published
 
-Last modified: 2026-12-20 17:56:16 (PST)
+Last modified: 2026-12-20 22:02:47 (PST)
 
 > **NOTE:**
 >
@@ -30,13 +30,13 @@ Last modified: 2026-12-20 17:56:16 (PST)
 
 > **NOTE:**
 >
-> **Definition 1 (Complete graph)** For a positive integer $n$, a **[complete graph](https://en.wiktionary.org/wiki/complete_graph)** $K_n$ ([Wikipedia contributors 2026d](#ref-wikipedia_complete_graph)) is a simple graph ([Definition: Simple graph](../chapters/graphs.llms.md#def-simple-graph)) with $n$ vertices in which every two different vertices are adjacent ([Definition: Adjacent vertices (neighbors)](../chapters/graphs.llms.md#def-adjacent)). Two complete graphs with $n$ vertices differ only in the names of their vertices, so we write $K_n$ for any of them.
+> **Definition 1 (Complete graph)** For a positive integer $n$, a **[complete graph](https://en.wiktionary.org/wiki/complete_graph)** $K_n$ [\[1\]](#ref-wikipedia_complete_graph) is a simple graph ([Definition: Simple graph](../chapters/graphs.llms.md#def-simple-graph)) with $n$ vertices in which every two different vertices are adjacent ([Definition: Adjacent vertices (neighbors)](../chapters/graphs.llms.md#def-adjacent)). Two complete graphs with $n$ vertices differ only in the names of their vertices, so we write $K_n$ for any of them.
 
 > **NOTE:**
 >
-> Trefor Bazett defines complete and connected graphs and subgraphs in [Properties in Graph Theory: Complete, Connected, Subgraph, Induced Subgraph](https://www.youtube.com/watch?v=gC0RNpD2P1Y) (4 min) ([n.d.](#ref-bazettdiscrete)).
+> Trefor Bazett defines complete and connected graphs and subgraphs in [Properties in Graph Theory: Complete, Connected, Subgraph, Induced Subgraph](https://www.youtube.com/watch?v=gC0RNpD2P1Y) (4 min) [\[2\]](#ref-bazettdiscrete).
 >
-> Luvreet Sangha defines the complete graph in [7.1.2 Complete Graph](https://www.youtube.com/watch?v=CmboZqIzsfI) (9 min) ([2024](#ref-sangha2024discrete)).
+> Luvreet Sangha defines the complete graph in [7.1.2 Complete Graph](https://www.youtube.com/watch?v=CmboZqIzsfI) (9 min) [\[3\]](#ref-sangha2024discrete).
 
 > **NOTE:**
 >
@@ -44,7 +44,7 @@ Last modified: 2026-12-20 17:56:16 (PST)
 
 > **NOTE:**
 >
-> **Definition 2 (Cycle graph)** For an integer $n \ge 3$, a **[cycle graph](https://en.wikipedia.org/wiki/Cycle_graph)** $C_n$ ([Wikipedia contributors 2026e](#ref-wikipedia_cycle_graph)) is a simple graph ([Definition: Simple graph](../chapters/graphs.llms.md#def-simple-graph)) with vertices $v_1, \ldots, v_n$ and the $n$ edges
+> **Definition 2 (Cycle graph)** For an integer $n \ge 3$, a **[cycle graph](https://en.wikipedia.org/wiki/Cycle_graph)** $C_n$ [\[4\]](#ref-wikipedia_cycle_graph) is a simple graph ([Definition: Simple graph](../chapters/graphs.llms.md#def-simple-graph)) with vertices $v_1, \ldots, v_n$ and the $n$ edges
 >
 > $${\mathopen{}\left\{v_1, v_2\right\}\mathclose{}}, {\mathopen{}\left\{v_2, v_3\right\}\mathclose{}}, \ldots, {\mathopen{}\left\{v_{n - 1}, v_n\right\}\mathclose{}}, {\mathopen{}\left\{v_n, v_1\right\}\mathclose{}}.$$
 >
@@ -56,15 +56,15 @@ Last modified: 2026-12-20 17:56:16 (PST)
 
 > **NOTE:**
 >
-> **Definition 3 (Bipartite graph)** A graph $G = (V, E)$ ([Definition: Graph](../chapters/graphs.llms.md#def-graph-vertices-edges)) is **bipartite** ([Wikipedia contributors 2026c](#ref-wikipedia_bipartite_graph)) if there are two sets $V_1$ and $V_2$ with $V_1 \cup V_2 = V$ and $V_1 \cap V_2 = \emptyset$ ([Definition 1 in Set Operations (Math for Computer Science)](https://morrison-lab.github.io/mcs/chapters/set-operations.html#def-union), [Definition 3 in Set Operations (Math for Computer Science)](https://morrison-lab.github.io/mcs/chapters/set-operations.html#def-intersection)), such that every edge has one endpoint in $V_1$ and the other endpoint in $V_2$.
+> **Definition 3 (Bipartite graph)** A graph $G = (V, E)$ ([Definition: Graph](../chapters/graphs.llms.md#def-graph-vertices-edges)) is **bipartite** [\[5\]](#ref-wikipedia_bipartite_graph) if there are two sets $V_1$ and $V_2$ with $V_1 \cup V_2 = V$ and $V_1 \cap V_2 = \emptyset$ ([Definition 1 in Set Operations (Mathematics for Computational Sciences)](https://morrison-lab.github.io/mcs/chapters/set-operations.html#def-union), [Definition 3 in Set Operations (Mathematics for Computational Sciences)](https://morrison-lab.github.io/mcs/chapters/set-operations.html#def-intersection)), such that every edge has one endpoint in $V_1$ and the other endpoint in $V_2$.
 
 > **NOTE:**
 >
-> Luvreet Sangha defines bipartite graphs in [7.1.6 Bipartite Graphs](https://www.youtube.com/watch?v=Fn5YJhGOJVg) (11 min) ([2024](#ref-sangha2024discrete)).
+> Luvreet Sangha defines bipartite graphs in [7.1.6 Bipartite Graphs](https://www.youtube.com/watch?v=Fn5YJhGOJVg) (11 min) [\[3\]](#ref-sangha2024discrete).
 
 > **NOTE:**
 >
-> **Example 3 (The cube graph is bipartite)** Let $Q_3$ be the graph whose vertices are the eight bit strings of length 3, with an edge between two strings when they differ in exactly one position ([Wikipedia contributors 2026g](#ref-wikipedia_hypercube_graph)). For example, $000$ and $010$ are adjacent ([Definition: Adjacent vertices (neighbors)](../chapters/graphs.llms.md#def-adjacent)), but $000$ and $011$ are not. [Figure 1](#fig-cube) draws $Q_3$ as the corners and edges of a cube.
+> **Example 3 (The cube graph is bipartite)** Let $Q_3$ be the graph whose vertices are the eight bit strings of length 3, with an edge between two strings when they differ in exactly one position [\[6\]](#ref-wikipedia_hypercube_graph). For example, $000$ and $010$ are adjacent ([Definition: Adjacent vertices (neighbors)](../chapters/graphs.llms.md#def-adjacent)), but $000$ and $011$ are not. [Figure 1](#fig-cube) draws $Q_3$ as the corners and edges of a cube.
 >
 > Let $V_1$ be the strings with an even number of ones, and $V_2$ the strings with an odd number of ones:
 >
@@ -78,7 +78,7 @@ Last modified: 2026-12-20 17:56:16 (PST)
 
 > **NOTE:**
 >
-> **Definition 4 (Subgraph)** A **[subgraph](https://en.wiktionary.org/wiki/subgraph)** of a graph $G = (V, E)$ ([Definition: Graph](../chapters/graphs.llms.md#def-graph-vertices-edges)) is a graph $H = (W, F)$ with $W \subseteq V$ and $F \subseteq E$ ([Definition 1 in Subsets (Math for Computer Science)](https://morrison-lab.github.io/mcs/chapters/subsets.html#def-subset)), where each edge of $F$ has the same endpoints in $H$ as in $G$. Since $H$ is a graph, the endpoints of each edge of $F$ are in $W$.
+> **Definition 4 (Subgraph)** A **[subgraph](https://en.wiktionary.org/wiki/subgraph)** of a graph $G = (V, E)$ ([Definition: Graph](../chapters/graphs.llms.md#def-graph-vertices-edges)) is a graph $H = (W, F)$ with $W \subseteq V$ and $F \subseteq E$ ([Definition 1 in Subsets (Mathematics for Computational Sciences)](https://morrison-lab.github.io/mcs/chapters/subsets.html#def-subset)), where each edge of $F$ has the same endpoints in $H$ as in $G$. Since $H$ is a graph, the endpoints of each edge of $F$ are in $W$.
 
 > **NOTE:**
 >
@@ -116,7 +116,7 @@ Last modified: 2026-12-20 17:56:16 (PST)
 
 > **NOTE:**
 >
-> **Definition 5 (Graph isomorphism)** Let $G = (V_G, E_G)$ and $H = (V_H, E_H)$ be simple graphs ([Definition: Simple graph](../chapters/graphs.llms.md#def-simple-graph)). An **[isomorphism](https://en.wiktionary.org/wiki/isomorphism)** from $G$ to $H$ ([Wikipedia contributors 2026f](#ref-wikipedia_graph_isomorphism)) is a bijective function ([Definition: Bijective function (bijection)](../chapters/functions-as-relations.llms.md#def-bijective)) $f : V_G \to V_H$ such that, for every two vertices $u$ and $v$ of $G$,
+> **Definition 5 (Graph isomorphism)** Let $G = (V_G, E_G)$ and $H = (V_H, E_H)$ be simple graphs ([Definition: Simple graph](../chapters/graphs.llms.md#def-simple-graph)). An **[isomorphism](https://en.wiktionary.org/wiki/isomorphism)** from $G$ to $H$ [\[7\]](#ref-wikipedia_graph_isomorphism) is a bijective function ([Definition: Bijective function (bijection)](../chapters/functions-as-relations.llms.md#def-bijective)) $f : V_G \to V_H$ such that, for every two vertices $u$ and $v$ of $G$,
 >
 > $$u \text{ and } v \text{ are adjacent in } G
 > \quad\text{if and only if}\quad
@@ -126,7 +126,7 @@ Last modified: 2026-12-20 17:56:16 (PST)
 
 > **NOTE:**
 >
-> Luvreet Sangha defines graph isomorphisms in [7.1.9 Graph Isomorphisms](https://www.youtube.com/watch?v=IHKElSRkuc0) (15 min) ([2024](#ref-sangha2024discrete)).
+> Luvreet Sangha defines graph isomorphisms in [7.1.9 Graph Isomorphisms](https://www.youtube.com/watch?v=IHKElSRkuc0) (15 min) [\[3\]](#ref-sangha2024discrete).
 
 > **NOTE:**
 >
@@ -147,11 +147,11 @@ Last modified: 2026-12-20 17:56:16 (PST)
 > - $\deg(f(v)) = \deg(v)$ for every vertex $v$ of $G$ ([Definition: Degree](../chapters/graphs.llms.md#def-degree)), so $G$ and $H$ have the same list of degrees, in decreasing order;
 > - $G$ is connected ([Definition: Connected graph](../chapters/walks.llms.md#def-connected)) if and only if $H$ is connected.
 >
-> A property that every two isomorphic graphs share, such as these four, is called an *invariant* ([Wikipedia contributors 2026f](#ref-wikipedia_graph_isomorphism)).
+> A property that every two isomorphic graphs share, such as these four, is called an *invariant* [\[7\]](#ref-wikipedia_graph_isomorphism).
 
 > **NOTE:**
 >
-> *Proof*. **Vertices.** $f$ is a bijection from $V_G$ to $V_H$, so ${\mathopen{}\left|V_G\right|\mathclose{}} = {\mathopen{}\left|V_H\right|\mathclose{}}$ ([Definition 12 in Sets (Math for Computer Science)](https://morrison-lab.github.io/mcs/chapters/sets.html#def-cardinality)).
+> *Proof*. **Vertices.** $f$ is a bijection from $V_G$ to $V_H$, so ${\mathopen{}\left|V_G\right|\mathclose{}} = {\mathopen{}\left|V_H\right|\mathclose{}}$ ([Definition 12 in Sets (Mathematics for Computational Sciences)](https://morrison-lab.github.io/mcs/chapters/sets.html#def-cardinality)).
 >
 > **Edges.** In a simple graph, each edge is the only edge with its two endpoints, so we name an edge by the set ${\mathopen{}\left\{u, v\right\}\mathclose{}}$ of its endpoints. Let $g$ send the edge ${\mathopen{}\left\{u, v\right\}\mathclose{}}$ of $G$ to ${\mathopen{}\left\{f(u), f(v)\right\}\mathclose{}}$, which is an edge of $H$ by [Definition 5](#def-isomorphism).
 >
@@ -197,7 +197,7 @@ Last modified: 2026-12-20 17:56:16 (PST)
 
 > **NOTE:**
 >
-> **Definition 6 (Adjacency list)** Let $G$ be a graph ([Definition: Graph](../chapters/graphs.llms.md#def-graph-vertices-edges)) or a directed graph ([Definition: Directed graph (digraph)](../chapters/graphs.llms.md#def-directed-graph)) with no parallel edges ([Definition: Parallel edges](../chapters/graphs.llms.md#def-parallel-edges)). An **[adjacency list](https://en.wiktionary.org/wiki/adjacency_list)** of $G$ ([Wikipedia contributors 2026a](#ref-wikipedia_adjacency_list)) lists, for each vertex $v$,
+> **Definition 6 (Adjacency list)** Let $G$ be a graph ([Definition: Graph](../chapters/graphs.llms.md#def-graph-vertices-edges)) or a directed graph ([Definition: Directed graph (digraph)](../chapters/graphs.llms.md#def-directed-graph)) with no parallel edges ([Definition: Parallel edges](../chapters/graphs.llms.md#def-parallel-edges)). An **[adjacency list](https://en.wiktionary.org/wiki/adjacency_list)** of $G$ [\[8\]](#ref-wikipedia_adjacency_list) lists, for each vertex $v$,
 >
 > - if $G$ is a graph, the neighbors of $v$ ([Definition: Adjacent vertices (neighbors)](../chapters/graphs.llms.md#def-adjacent));
 > - if $G$ is a directed graph, the vertices $u$ with an edge $(v, u)$ from $v$ to $u$.
@@ -226,7 +226,7 @@ Last modified: 2026-12-20 17:56:16 (PST)
 
 > **NOTE:**
 >
-> **Definition 7 (Adjacency matrix)** Let $G$ be a graph ([Definition: Graph](../chapters/graphs.llms.md#def-graph-vertices-edges)) or a directed graph ([Definition: Directed graph (digraph)](../chapters/graphs.llms.md#def-directed-graph)), and list its vertices in a chosen order as $v_1, \ldots, v_n$. The **adjacency matrix** of $G$ is the $n \times n$ [matrix](https://morrison-lab.github.io/lads/linear-algebra-matrices.html#def-matrix) $A_G$ whose entry $a_{ij}$ in row $i$ and column $j$ is ([Wiktionary contributors 2026](#ref-wiktionary_adjacency_matrix); [Wikipedia contributors 2026b](#ref-wikipedia_adjacency_matrix)):
+> **Definition 7 (Adjacency matrix)** Let $G$ be a graph ([Definition: Graph](../chapters/graphs.llms.md#def-graph-vertices-edges)) or a directed graph ([Definition: Directed graph (digraph)](../chapters/graphs.llms.md#def-directed-graph)), and list its vertices in a chosen order as $v_1, \ldots, v_n$. The **adjacency matrix** of $G$ is the $n \times n$ [matrix](https://morrison-lab.github.io/lads/linear-algebra-matrices.html#def-matrix) $A_G$ whose entry $a_{ij}$ in row $i$ and column $j$ is [\[9\]](#ref-wiktionary_adjacency_matrix), [\[10\]](#ref-wikipedia_adjacency_matrix):
 >
 > - if $G$ is a graph, the number of edges with endpoints $v_i$ and $v_j$;
 > - if $G$ is a directed graph, the number of edges from $v_i$ to $v_j$.
@@ -291,7 +291,7 @@ Last modified: 2026-12-20 17:56:16 (PST)
 > *Remark 2* (What the adjacency matrix shows). Let $A_G = (a_{ij})$ be the adjacency matrix ([Definition 7](#def-adjacency-matrix)) of $G$.
 >
 > - If $G$ is a graph, then $a_{ij} = a_{ji}$ for all $i$ and $j$, since an edge with endpoints $v_i$ and $v_j$ has endpoints $v_j$ and $v_i$.
-> - If $G$ is a graph with no loops ([Definition: Loop](../chapters/graphs.llms.md#def-graph-loop)), then row $i$ adds up to $\deg(v_i)$ ([Definition: Degree](../chapters/graphs.llms.md#def-degree)). Some books put 2 on the diagonal for each loop ([Wikipedia contributors 2026b](#ref-wikipedia_adjacency_matrix)), which makes the rows add up to the degrees even with loops.
+> - If $G$ is a graph with no loops ([Definition: Loop](../chapters/graphs.llms.md#def-graph-loop)), then row $i$ adds up to $\deg(v_i)$ ([Definition: Degree](../chapters/graphs.llms.md#def-degree)). Some books put 2 on the diagonal for each loop [\[10\]](#ref-wikipedia_adjacency_matrix), which makes the rows add up to the degrees even with loops.
 > - If $G$ is a directed graph, then row $i$ adds up to the out-degree $\deg^+(v_i)$ ([Definition: Out-degree](../chapters/graphs.llms.md#def-out-degree)), and column $i$ adds up to the in-degree $\deg^-(v_i)$ ([Definition: In-degree](../chapters/graphs.llms.md#def-in-degree)).
 >
 > An adjacency list ([Definition 6](#def-adjacency-list)) of a graph with no loops has $2 {\mathopen{}\left|E\right|\mathclose{}}$ entries, by [Theorem: The handshake theorem](../chapters/graphs.llms.md#thm-handshake), and an adjacency matrix has $n^2$ entries. When there are few edges, as in [Exercise 3](#exr-list-or-table), the list is shorter. When most pairs of vertices are adjacent, the matrix is about as long, and it answers “are $v_i$ and $v_j$ adjacent?” with a single entry.
@@ -308,24 +308,44 @@ Last modified: 2026-12-20 17:56:16 (PST)
 
 # References
 
-Bazett, Trefor. n.d. *Discrete Math (Full Course: Sets, Logic, Proofs, Probability, Graph Theory, Etc)*. YouTube playlist. <https://www.youtube.com/playlist?list=PLHXZ9OQGMqxersk8fUxiUMSIx0DBqsKZS>.
+\[1\]
 
-Sangha, Luvreet. 2024. *Discrete Math (Full Course), Math 51, Santa Clara University*. YouTube playlist. <https://www.youtube.com/playlist?list=PLShth7hrtLHOsT1pv0cvxP00rq1m6vETw>.
+Wikipedia contributors, “Complete graph — Wikipedia, the free encyclopedia.” 2026. Available: <https://en.wikipedia.org/wiki/Complete_graph>
 
-Wikipedia contributors. 2026a. *Adjacency List — Wikipedia, the Free Encyclopedia*. <https://en.wikipedia.org/wiki/Adjacency_list>.
+\[2\]
 
-Wikipedia contributors. 2026b. *Adjacency Matrix — Wikipedia, the Free Encyclopedia*. <https://en.wikipedia.org/wiki/Adjacency_matrix>.
+T. Bazett, “Discrete math (full course: Sets, logic, proofs, probability, graph theory, etc).” YouTube playlist. Available: <https://www.youtube.com/playlist?list=PLHXZ9OQGMqxersk8fUxiUMSIx0DBqsKZS>
 
-Wikipedia contributors. 2026c. *Bipartite Graph — Wikipedia, the Free Encyclopedia*. <https://en.wikipedia.org/wiki/Bipartite_graph>.
+\[3\]
 
-Wikipedia contributors. 2026d. *Complete Graph — Wikipedia, the Free Encyclopedia*. <https://en.wikipedia.org/wiki/Complete_graph>.
+L. Sangha, “Discrete math (full course), math 51, santa clara university.” YouTube playlist, 2024. Available: <https://www.youtube.com/playlist?list=PLShth7hrtLHOsT1pv0cvxP00rq1m6vETw>
 
-Wikipedia contributors. 2026e. *Cycle Graph — Wikipedia, the Free Encyclopedia*. <https://en.wikipedia.org/wiki/Cycle_graph>.
+\[4\]
 
-Wikipedia contributors. 2026f. *Graph Isomorphism — Wikipedia, the Free Encyclopedia*. <https://en.wikipedia.org/wiki/Graph_isomorphism>.
+Wikipedia contributors, “Cycle graph — Wikipedia, the free encyclopedia.” 2026. Available: <https://en.wikipedia.org/wiki/Cycle_graph>
 
-Wikipedia contributors. 2026g. *Hypercube Graph — Wikipedia, the Free Encyclopedia*. <https://en.wikipedia.org/wiki/Hypercube_graph>.
+\[5\]
 
-Wiktionary contributors. 2026. *Adjacency Matrix — Wiktionary, the Free Dictionary*. <https://en.wiktionary.org/wiki/adjacency_matrix>.
+Wikipedia contributors, “Bipartite graph — Wikipedia, the free encyclopedia.” 2026. Available: <https://en.wikipedia.org/wiki/Bipartite_graph>
+
+\[6\]
+
+Wikipedia contributors, “Hypercube graph — Wikipedia, the free encyclopedia.” 2026. Available: <https://en.wikipedia.org/wiki/Hypercube_graph>
+
+\[7\]
+
+Wikipedia contributors, “Graph isomorphism — Wikipedia, the free encyclopedia.” 2026. Available: <https://en.wikipedia.org/wiki/Graph_isomorphism>
+
+\[8\]
+
+Wikipedia contributors, “Adjacency list — Wikipedia, the free encyclopedia.” 2026. Available: <https://en.wikipedia.org/wiki/Adjacency_list>
+
+\[9\]
+
+Wiktionary contributors, “Adjacency matrix — Wiktionary, the free dictionary.” 2026. Available: <https://en.wiktionary.org/wiki/adjacency_matrix>
+
+\[10\]
+
+Wikipedia contributors, “Adjacency matrix — Wikipedia, the free encyclopedia.” 2026. Available: <https://en.wikipedia.org/wiki/Adjacency_matrix>
 
 Back to top

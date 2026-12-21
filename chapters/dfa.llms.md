@@ -6,7 +6,7 @@ Deterministic finite automata, their languages, dead states and complements, and
 
 Published
 
-Last modified: 2026-12-20 17:56:16 (PST)
+Last modified: 2026-12-20 22:02:47 (PST)
 
 What this page builds on in CSCI 201: arrows lead from earlier topics to this page's topics, in bold. See the [full topic map](https://morrison-lab.github.io/csci201/chapters/topic-map.html).
 
@@ -36,7 +36,7 @@ flowchart TB
 
 > **NOTE:**
 >
-> **Exercise 1 (Every a needs a b)** A program reads a string ([Definition 4 in Recursion (Math for Computer Science)](https://morrison-lab.github.io/mcs/chapters/recursion.html#def-string)) of the symbols $\mathtt{a}$ and $\mathtt{b}$, and must check that every $\mathtt{a}$ in it is immediately followed by a $\mathtt{b}$. Which of these strings pass the check?
+> **Exercise 1 (Every a needs a b)** A program reads a string ([Definition 4 in Recursion (Mathematics for Computational Sciences)](https://morrison-lab.github.io/mcs/chapters/recursion.html#def-string)) of the symbols $\mathtt{a}$ and $\mathtt{b}$, and must check that every $\mathtt{a}$ in it is immediately followed by a $\mathtt{b}$. Which of these strings pass the check?
 >
 > $$\mathtt{abab}, \quad \mathtt{aab}, \quad \mathtt{ba}, \quad \mathtt{bbab}, \quad \lambda$$
 
@@ -48,7 +48,7 @@ flowchart TB
 
 > **NOTE:**
 >
-> **Definition 1 (Deterministic finite automaton (DFA))** A **deterministic finite automaton**, or **DFA**, ([Wikipedia contributors 2026a](#ref-wikipedia_deterministic_finite_automaton)) $M = (S, \Sigma, \delta, s_0, F)$ is a state machine $(S, \Sigma, \delta, s_0)$ ([Definition: State machine](../chapters/automata.llms.md#def-state-machine)) together with a subset ([Definition 1 in Subsets (Math for Computer Science)](https://morrison-lab.github.io/mcs/chapters/subsets.html#def-subset)) $F \subseteq S$, whose elements are called *accepting states*. Its state diagram is the state diagram ([Definition: State diagram](../chapters/automata.llms.md#def-state-diagram)) of the state machine, with each accepting state drawn as a double circle.
+> **Definition 1 (Deterministic finite automaton (DFA))** A **deterministic finite automaton**, or **DFA**, [\[1\]](#ref-wikipedia_deterministic_finite_automaton) $M = (S, \Sigma, \delta, s_0, F)$ is a state machine $(S, \Sigma, \delta, s_0)$ ([Definition: State machine](../chapters/automata.llms.md#def-state-machine)) together with a subset ([Definition 1 in Subsets (Mathematics for Computational Sciences)](https://morrison-lab.github.io/mcs/chapters/subsets.html#def-subset)) $F \subseteq S$, whose elements are called *accepting states*. Its state diagram is the state diagram ([Definition: State diagram](../chapters/automata.llms.md#def-state-diagram)) of the state machine, with each accepting state drawn as a double circle.
 >
 > It is *deterministic* because each state and input give exactly one next state, $\delta(s, x)$.
 
@@ -72,7 +72,7 @@ flowchart TB
 
 > **NOTE:**
 >
-> **Definition 2 (Accepting a string)** A DFA ([Definition 1](#def-dfa)) $M = (S, \Sigma, \delta, s_0, F)$ **accepts** a string $w \in \Sigma^*$ ([Definition 4 in Recursion (Math for Computer Science)](https://morrison-lab.github.io/mcs/chapters/recursion.html#def-string)) ([Wikipedia contributors 2026a](#ref-wikipedia_deterministic_finite_automaton)) if $\delta^*(s_0, w) \in F$, where $\delta^*$ is the extended transition function ([Definition: Extended transition function](../chapters/automata.llms.md#def-extended-transition)). Otherwise $M$ *rejects* $w$. By [Theorem: A run ends where the extended transition function says](../chapters/automata.llms.md#thm-run-last), $M$ accepts $w$ exactly when the run ([Definition: Run](../chapters/automata.llms.md#def-run)) of $M$ on $w$ ends at an accepting state.
+> **Definition 2 (Accepting a string)** A DFA ([Definition 1](#def-dfa)) $M = (S, \Sigma, \delta, s_0, F)$ **accepts** a string $w \in \Sigma^*$ ([Definition 4 in Recursion (Mathematics for Computational Sciences)](https://morrison-lab.github.io/mcs/chapters/recursion.html#def-string)) [\[1\]](#ref-wikipedia_deterministic_finite_automaton) if $\delta^*(s_0, w) \in F$, where $\delta^*$ is the extended transition function ([Definition: Extended transition function](../chapters/automata.llms.md#def-extended-transition)). Otherwise $M$ *rejects* $w$. By [Theorem: A run ends where the extended transition function says](../chapters/automata.llms.md#thm-run-last), $M$ accepts $w$ exactly when the run ([Definition: Run](../chapters/automata.llms.md#def-run)) of $M$ on $w$ ends at an accepting state.
 
 > **NOTE:**
 >
@@ -96,13 +96,13 @@ flowchart TB
 
 > **NOTE:**
 >
-> **Definition 3 (Language)** A **[language](https://en.wiktionary.org/wiki/language)** over an alphabet $\Sigma$ ([Definition 3 in Recursion (Math for Computer Science)](https://morrison-lab.github.io/mcs/chapters/recursion.html#def-alphabet)) ([Wikipedia contributors 2026b](#ref-wikipedia_formal_language)) is a subset ([Definition 1 in Subsets (Math for Computer Science)](https://morrison-lab.github.io/mcs/chapters/subsets.html#def-subset)) of $\Sigma^*$, the set of all strings over $\Sigma$ ([Definition 4 in Recursion (Math for Computer Science)](https://morrison-lab.github.io/mcs/chapters/recursion.html#def-string)).
+> **Definition 3 (Language)** A **[language](https://en.wiktionary.org/wiki/language)** over an alphabet $\Sigma$ ([Definition 3 in Recursion (Mathematics for Computational Sciences)](https://morrison-lab.github.io/mcs/chapters/recursion.html#def-alphabet)) [\[2\]](#ref-wikipedia_formal_language) is a subset ([Definition 1 in Subsets (Mathematics for Computational Sciences)](https://morrison-lab.github.io/mcs/chapters/subsets.html#def-subset)) of $\Sigma^*$, the set of all strings over $\Sigma$ ([Definition 4 in Recursion (Mathematics for Computational Sciences)](https://morrison-lab.github.io/mcs/chapters/recursion.html#def-string)).
 
 > **NOTE:**
 >
 > **Example 4 (Languages over a and b)** Let $\Sigma = {\mathopen{}\left\{\mathtt{a}, \mathtt{b}\right\}\mathclose{}}$. Each of these sets is a language ([Definition 3](#def-formal-language)) over $\Sigma$:
 >
-> - the empty set $\emptyset$ ([Definition 9 in Sets (Math for Computer Science)](https://morrison-lab.github.io/mcs/chapters/sets.html#def-empty-set)), which has no strings;
+> - the empty set $\emptyset$ ([Definition 9 in Sets (Mathematics for Computational Sciences)](https://morrison-lab.github.io/mcs/chapters/sets.html#def-empty-set)), which has no strings;
 > - ${\mathopen{}\left\{\lambda\right\}\mathclose{}}$, which has one string, the empty string;
 > - ${\mathopen{}\left\{\mathtt{b}, \mathtt{ba}, \mathtt{baa}\right\}\mathclose{}}$, which has three strings;
 > - the set of strings with an even number of symbols, which is infinite;
@@ -112,7 +112,7 @@ flowchart TB
 
 > **NOTE:**
 >
-> **Definition 4 (Language of an automaton)** The **language** of a DFA $M = (S, \Sigma, \delta, s_0, F)$ ([Definition 1](#def-dfa)) ([Wikipedia contributors 2026a](#ref-wikipedia_deterministic_finite_automaton)) is the language ([Definition 3](#def-formal-language))
+> **Definition 4 (Language of an automaton)** The **language** of a DFA $M = (S, \Sigma, \delta, s_0, F)$ ([Definition 1](#def-dfa)) [\[1\]](#ref-wikipedia_deterministic_finite_automaton) is the language ([Definition 3](#def-formal-language))
 >
 > $$L(M) = {\mathopen{}\left\{w \in \Sigma^* : M \text{ accepts } w\right\}\mathclose{}}$$
 >
@@ -140,7 +140,7 @@ flowchart TB
 >
 > $$\text{if } w \text{ is in class } k, \text{ then } \delta^*(q_0, w) = q_k.$$
 >
-> We prove $P(w)$ for every $w$ by structural induction ([Definition 15 in Recursion (Math for Computer Science)](https://morrison-lab.github.io/mcs/chapters/recursion.html#def-structural-induction)) on the recursive definition of strings ([Definition 4 in Recursion (Math for Computer Science)](https://morrison-lab.github.io/mcs/chapters/recursion.html#def-string)).
+> We prove $P(w)$ for every $w$ by structural induction ([Definition 15 in Recursion (Mathematics for Computational Sciences)](https://morrison-lab.github.io/mcs/chapters/recursion.html#def-structural-induction)) on the recursive definition of strings ([Definition 4 in Recursion (Mathematics for Computational Sciences)](https://morrison-lab.github.io/mcs/chapters/recursion.html#def-string)).
 >
 > **Base case.** The empty string $\lambda$ is in class 0, and $\delta^*(q_0, \lambda) = q_0$ ([Definition: Extended transition function](../chapters/automata.llms.md#def-extended-transition)), so $P(\lambda)$ holds.
 >
@@ -168,7 +168,7 @@ flowchart TB
 >
 > $$M' = (S, \Sigma, \delta, s_0, S \setminus F)$$
 >
-> be the DFA with the same states, inputs, transitions and initial state, whose accepting states are the states that are not accepting in $M$. Then $L(M')$ ([Definition 4](#def-automaton-language)) is the complement ([Definition 6 in Set Operations (Math for Computer Science)](https://morrison-lab.github.io/mcs/chapters/set-operations.html#def-complement)) $\Sigma^* \setminus L(M)$ of $L(M)$ in $\Sigma^*$.
+> be the DFA with the same states, inputs, transitions and initial state, whose accepting states are the states that are not accepting in $M$. Then $L(M')$ ([Definition 4](#def-automaton-language)) is the complement ([Definition 6 in Set Operations (Mathematics for Computational Sciences)](https://morrison-lab.github.io/mcs/chapters/set-operations.html#def-complement)) $\Sigma^* \setminus L(M)$ of $L(M)$ in $\Sigma^*$.
 
 > **NOTE:**
 >
@@ -204,7 +204,7 @@ flowchart TB
 
 > **NOTE:**
 >
-> **Exercise 2 (Recognizing decimal numerals)** A program reads numbers written with digits and at most one decimal point. To keep the alphabet small, write $\mathtt{d}$ for any one of the ten digits, so the alphabet ([Definition 3 in Recursion (Math for Computer Science)](https://morrison-lab.github.io/mcs/chapters/recursion.html#def-alphabet)) is $\Sigma = {\mathopen{}\left\{\mathtt{d}, \mathtt{.}\right\}\mathclose{}}$. A *numeral* is one or more $\mathtt{d}$s, optionally followed by a point $\mathtt{.}$ and one or more $\mathtt{d}$s. So $\mathtt{d}$, $\mathtt{ddd}$ and $\mathtt{dd.d}$ are numerals, and $\lambda$, $\mathtt{.d}$, $\mathtt{d.}$ and $\mathtt{d.d.d}$ are not.
+> **Exercise 2 (Recognizing decimal numerals)** A program reads numbers written with digits and at most one decimal point. To keep the alphabet small, write $\mathtt{d}$ for any one of the ten digits, so the alphabet ([Definition 3 in Recursion (Mathematics for Computational Sciences)](https://morrison-lab.github.io/mcs/chapters/recursion.html#def-alphabet)) is $\Sigma = {\mathopen{}\left\{\mathtt{d}, \mathtt{.}\right\}\mathclose{}}$. A *numeral* is one or more $\mathtt{d}$s, optionally followed by a point $\mathtt{.}$ and one or more $\mathtt{d}$s. So $\mathtt{d}$, $\mathtt{ddd}$ and $\mathtt{dd.d}$ are numerals, and $\lambda$, $\mathtt{.d}$, $\mathtt{d.}$ and $\mathtt{d.d.d}$ are not.
 >
 > Draw the state diagram of a DFA ([Definition 1](#def-dfa)) whose language ([Definition 4](#def-automaton-language)) is the set of numerals.
 
@@ -262,8 +262,12 @@ flowchart TB
 
 # References
 
-Wikipedia contributors. 2026a. *Deterministic Finite Automaton — Wikipedia, the Free Encyclopedia*. <https://en.wikipedia.org/wiki/Deterministic_finite_automaton>.
+\[1\]
 
-Wikipedia contributors. 2026b. *Formal Language — Wikipedia, the Free Encyclopedia*. <https://en.wikipedia.org/wiki/Formal_language>.
+Wikipedia contributors, “Deterministic finite automaton — Wikipedia, the free encyclopedia.” 2026. Available: <https://en.wikipedia.org/wiki/Deterministic_finite_automaton>
+
+\[2\]
+
+Wikipedia contributors, “Formal language — Wikipedia, the free encyclopedia.” 2026. Available: <https://en.wikipedia.org/wiki/Formal_language>
 
 Back to top

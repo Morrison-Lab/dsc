@@ -6,7 +6,7 @@ Circuits that use each edge once, and cycles that visit each vertex once
 
 Published
 
-Last modified: 2026-12-20 17:56:16 (PST)
+Last modified: 2026-12-20 22:02:47 (PST)
 
 > **NOTE:**
 >
@@ -32,11 +32,11 @@ Last modified: 2026-12-20 17:56:16 (PST)
 
 > **NOTE:**
 >
-> **Definition 1 (Euler circuit)** An **[Euler circuit](https://en.wikipedia.org/wiki/Euler_circuit)** of a graph ([Definition: Graph](../chapters/graphs.llms.md#def-graph-vertices-edges)) ([Wikipedia contributors 2026a](#ref-wikipedia_eulerian_path)) is a circuit ([Definition: Circuit](../chapters/walks.llms.md#def-circuit)) that contains every edge of the graph. Since a circuit is a trail, it contains each edge exactly once.
+> **Definition 1 (Euler circuit)** An **[Euler circuit](https://en.wikipedia.org/wiki/Euler_circuit)** of a graph ([Definition: Graph](../chapters/graphs.llms.md#def-graph-vertices-edges)) [\[1\]](#ref-wikipedia_eulerian_path) is a circuit ([Definition: Circuit](../chapters/walks.llms.md#def-circuit)) that contains every edge of the graph. Since a circuit is a trail, it contains each edge exactly once.
 
 > **NOTE:**
 >
-> **Definition 2 (Euler trail)** An **[Euler trail](https://en.wikipedia.org/wiki/Euler_trail)** of a graph ([Definition: Graph](../chapters/graphs.llms.md#def-graph-vertices-edges)) ([Wikipedia contributors 2026a](#ref-wikipedia_eulerian_path)) is a trail ([Definition: Trail](../chapters/walks.llms.md#def-trail)) from a vertex $u$ to a different vertex $v$ that contains every edge of the graph.
+> **Definition 2 (Euler trail)** An **[Euler trail](https://en.wikipedia.org/wiki/Euler_trail)** of a graph ([Definition: Graph](../chapters/graphs.llms.md#def-graph-vertices-edges)) [\[1\]](#ref-wikipedia_eulerian_path) is a trail ([Definition: Trail](../chapters/walks.llms.md#def-trail)) from a vertex $u$ to a different vertex $v$ that contains every edge of the graph.
 
 > **NOTE:**
 >
@@ -69,7 +69,7 @@ Last modified: 2026-12-20 17:56:16 (PST)
 
 > **NOTE:**
 >
-> *Proof*. Suppose, for contradiction ([Definition 3 in Contrapositive and Contradiction (Math for Computer Science)](https://morrison-lab.github.io/mcs/chapters/contrapositive-contradiction.html#def-proof-by-contradiction)), that $v_n \ne v_0$. By [Lemma 1](#lem-trail-ends), the edges of the trail have an odd number of ends at $v_n$. The degree $\deg(v_n)$ is the number of ends at $v_n$ of all the edges of $G$, and it is even. So some end at $v_n$ belongs to an edge that is not in the trail. That edge has endpoint $v_n$ and is not one of $e_1, \ldots, e_n$, which contradicts the assumption that the trail cannot be extended.
+> *Proof*. Suppose, for contradiction ([Definition 3 in Contrapositive and Contradiction (Mathematics for Computational Sciences)](https://morrison-lab.github.io/mcs/chapters/contrapositive-contradiction.html#def-proof-by-contradiction)), that $v_n \ne v_0$. By [Lemma 1](#lem-trail-ends), the edges of the trail have an odd number of ends at $v_n$. The degree $\deg(v_n)$ is the number of ends at $v_n$ of all the edges of $G$, and it is even. So some end at $v_n$ belongs to an edge that is not in the trail. That edge has endpoint $v_n$ and is not one of $e_1, \ldots, e_n$, which contradicts the assumption that the trail cannot be extended.
 
 > **NOTE:**
 >
@@ -79,7 +79,7 @@ Last modified: 2026-12-20 17:56:16 (PST)
 >
 > *Proof*. **Only if.** Let $C$ be an Euler circuit, and let $w$ be a vertex. Every edge of $G$ is an edge of $C$, so the ends at $w$ of the edges of $C$ are all the ends at $w$, and there are $\deg(w)$ of them. By [Lemma 1](#lem-trail-ends), that number is even.
 >
-> **If.** Suppose every vertex has even degree. A trail has at most ${\mathopen{}\left|E\right|\mathclose{}}$ edges, since its edges are all different. So, given an edge and one of its endpoints, there is a trail of greatest length among the trails that start at that endpoint with that edge. That trail cannot be extended, so it is a circuit, by [Lemma 2](#lem-stuck-trail). So $G$ has at least one circuit. Let $C$ be a circuit $v_0, e_1, v_1, \ldots, e_n, v_n$ of greatest length in $G$. Suppose, for contradiction ([Definition 3 in Contrapositive and Contradiction (Math for Computer Science)](https://morrison-lab.github.io/mcs/chapters/contrapositive-contradiction.html#def-proof-by-contradiction)), that some edge $h$ is not in $C$.
+> **If.** Suppose every vertex has even degree. A trail has at most ${\mathopen{}\left|E\right|\mathclose{}}$ edges, since its edges are all different. So, given an edge and one of its endpoints, there is a trail of greatest length among the trails that start at that endpoint with that edge. That trail cannot be extended, so it is a circuit, by [Lemma 2](#lem-stuck-trail). So $G$ has at least one circuit. Let $C$ be a circuit $v_0, e_1, v_1, \ldots, e_n, v_n$ of greatest length in $G$. Suppose, for contradiction ([Definition 3 in Contrapositive and Contradiction (Mathematics for Computational Sciences)](https://morrison-lab.github.io/mcs/chapters/contrapositive-contradiction.html#def-proof-by-contradiction)), that some edge $h$ is not in $C$.
 >
 > *Some edge that is not in* $C$ has an endpoint on $C$. Let $y$ be an endpoint of $h$. If $y$ is a vertex of $C$, take $g = h$. Otherwise, since $G$ is connected, there is a path ([Definition: Path](../chapters/walks.llms.md#def-graph-path)) $y = w_0, w_1, \ldots, w_m = v_0$, by [Theorem: A shortest walk is a path](../chapters/walks.llms.md#thm-walk-path). Let $j$ be the smallest index with $w_j$ a vertex of $C$, so that $j \ge 1$. Let $g$ be the edge of the path between $w_{j - 1}$ and $w_j$. It is not in $C$, since its endpoint $w_{j - 1}$ is not a vertex of $C$, and its endpoint $w_j$ is a vertex of $C$.
 >
@@ -89,11 +89,11 @@ Last modified: 2026-12-20 17:56:16 (PST)
 
 > **NOTE:**
 >
-> Trefor Bazett solves the seven bridges of Konigsberg with Euler paths in [Euler Paths & the 7 Bridges of Konigsberg](https://www.youtube.com/watch?v=dSK5jTEe-AM) (6 min) ([n.d.](#ref-bazettdiscrete)).
+> Trefor Bazett solves the seven bridges of Konigsberg with Euler paths in [Euler Paths & the 7 Bridges of Konigsberg](https://www.youtube.com/watch?v=dSK5jTEe-AM) (6 min) [\[2\]](#ref-bazettdiscrete).
 
 > **NOTE:**
 >
-> **Example 2 (No walk over each bridge once)** The people of Königsberg asked whether they could walk through the city, cross each bridge exactly once, and come back to where they started. In 1736, Leonhard Euler showed that they could not ([Wikipedia contributors 2026d](#ref-wikipedia_seven_bridges_of_konigsberg)). In the graph of [Example: The bridges of Königsberg](../chapters/graphs.llms.md#exm-konigsberg), such a walk is an Euler circuit ([Definition 1](#def-euler-circuit)). The graph is connected ([Definition: Connected graph](../chapters/walks.llms.md#def-connected)), since $D$ is adjacent ([Definition: Adjacent vertices (neighbors)](../chapters/graphs.llms.md#def-adjacent)) to $A$, $B$ and $C$. The degrees are
+> **Example 2 (No walk over each bridge once)** The people of Königsberg asked whether they could walk through the city, cross each bridge exactly once, and come back to where they started. In 1736, Leonhard Euler showed that they could not [\[3\]](#ref-wikipedia_seven_bridges_of_konigsberg). In the graph of [Example: The bridges of Königsberg](../chapters/graphs.llms.md#exm-konigsberg), such a walk is an Euler circuit ([Definition 1](#def-euler-circuit)). The graph is connected ([Definition: Connected graph](../chapters/walks.llms.md#def-connected)), since $D$ is adjacent ([Definition: Adjacent vertices (neighbors)](../chapters/graphs.llms.md#def-adjacent)) to $A$, $B$ and $C$. The degrees are
 >
 > $$\deg(A) = 5, \quad \deg(B) = 3, \quad \deg(C) = 3, \quad \deg(D) = 3,$$
 >
@@ -131,7 +131,7 @@ Last modified: 2026-12-20 17:56:16 (PST)
 
 > **NOTE:**
 >
-> **Definition 3 (Hamiltonian cycle)** A **[Hamiltonian cycle](https://en.wiktionary.org/wiki/Hamiltonian_cycle)** of a graph ([Definition: Graph](../chapters/graphs.llms.md#def-graph-vertices-edges)) ([Wikipedia contributors 2026b](#ref-wikipedia_hamiltonian_path)) is a cycle ([Definition: Cycle](../chapters/walks.llms.md#def-graph-cycle)) that contains every vertex of the graph.
+> **Definition 3 (Hamiltonian cycle)** A **[Hamiltonian cycle](https://en.wiktionary.org/wiki/Hamiltonian_cycle)** of a graph ([Definition: Graph](../chapters/graphs.llms.md#def-graph-vertices-edges)) [\[4\]](#ref-wikipedia_hamiltonian_path) is a cycle ([Definition: Cycle](../chapters/walks.llms.md#def-graph-cycle)) that contains every vertex of the graph.
 
 > **NOTE:**
 >
@@ -142,7 +142,7 @@ Last modified: 2026-12-20 17:56:16 (PST)
 
 > **NOTE:**
 >
-> *Remark 1* (No simple test for Hamiltonian cycles). [Theorem 1](#thm-euler-circuit) decides whether a connected graph has an Euler circuit by looking at its degrees, which takes one pass through an adjacency list. No test like that is known for Hamiltonian cycles ([Definition 3](#def-hamiltonian-cycle)). Deciding whether a graph has one is an NP-complete problem ([Wikipedia contributors 2026c](#ref-wikipedia_hamiltonian_path_problem)): no algorithm is known that decides it in a number of steps bounded by a polynomial in the number of vertices.
+> *Remark 1* (No simple test for Hamiltonian cycles). [Theorem 1](#thm-euler-circuit) decides whether a connected graph has an Euler circuit by looking at its degrees, which takes one pass through an adjacency list. No test like that is known for Hamiltonian cycles ([Definition 3](#def-hamiltonian-cycle)). Deciding whether a graph has one is an NP-complete problem [\[5\]](#ref-wikipedia_hamiltonian_path_problem): no algorithm is known that decides it in a number of steps bounded by a polynomial in the number of vertices.
 
 # Definitions on this page
 
@@ -152,14 +152,24 @@ Last modified: 2026-12-20 17:56:16 (PST)
 
 # References
 
-Bazett, Trefor. n.d. *Discrete Math (Full Course: Sets, Logic, Proofs, Probability, Graph Theory, Etc)*. YouTube playlist. <https://www.youtube.com/playlist?list=PLHXZ9OQGMqxersk8fUxiUMSIx0DBqsKZS>.
+\[1\]
 
-Wikipedia contributors. 2026a. *Eulerian Path — Wikipedia, the Free Encyclopedia*. <https://en.wikipedia.org/wiki/Eulerian_path>.
+Wikipedia contributors, “Eulerian path — Wikipedia, the free encyclopedia.” 2026. Available: <https://en.wikipedia.org/wiki/Eulerian_path>
 
-Wikipedia contributors. 2026b. *Hamiltonian Path — Wikipedia, the Free Encyclopedia*. <https://en.wikipedia.org/wiki/Hamiltonian_path>.
+\[2\]
 
-Wikipedia contributors. 2026c. *Hamiltonian Path Problem — Wikipedia, the Free Encyclopedia*. <https://en.wikipedia.org/wiki/Hamiltonian_path_problem>.
+T. Bazett, “Discrete math (full course: Sets, logic, proofs, probability, graph theory, etc).” YouTube playlist. Available: <https://www.youtube.com/playlist?list=PLHXZ9OQGMqxersk8fUxiUMSIx0DBqsKZS>
 
-Wikipedia contributors. 2026d. *Seven Bridges of Königsberg — Wikipedia, the Free Encyclopedia*. <https://en.wikipedia.org/wiki/Seven_Bridges_of_K%C3%B6nigsberg>.
+\[3\]
+
+Wikipedia contributors, “Seven bridges of Königsberg — Wikipedia, the free encyclopedia.” 2026. Available: <https://en.wikipedia.org/wiki/Seven_Bridges_of_K%C3%B6nigsberg>
+
+\[4\]
+
+Wikipedia contributors, “Hamiltonian path — Wikipedia, the free encyclopedia.” 2026. Available: <https://en.wikipedia.org/wiki/Hamiltonian_path>
+
+\[5\]
+
+Wikipedia contributors, “Hamiltonian path problem — Wikipedia, the free encyclopedia.” 2026. Available: <https://en.wikipedia.org/wiki/Hamiltonian_path_problem>
 
 Back to top

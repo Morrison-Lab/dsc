@@ -111,6 +111,7 @@
     div.csl-bib-body { }
     div.csl-entry {
       clear: both;
+      margin-bottom: 0em;
     }
     .hanging-indent div.csl-entry {
       margin-left:2em;
@@ -341,7 +342,7 @@
 <div class="quarto-title-authors">
 </div>
 
-  <p class="date">Last modified: 2026-12-20 17:56:16 (PST)</p>
+  <p class="date">Last modified: 2026-12-20 22:02:47 (PST)</p>
 </section>
 <section class="slide level2">
 
@@ -394,13 +395,13 @@ Figure&nbsp;1: The towns and the roads that could be built.
 <section class="slide level2">
 
 <div id="def-spanning-tree" class="theorem definition">
-<p><span class="theorem-title"><strong>Definition 1 (Spanning tree)</strong></span> A <strong><a href="https://en.wiktionary.org/wiki/spanning_tree">spanning tree</a></strong> of a graph <span class="math inline">\(G\)</span> (<a href="../chapters/graphs.html#def-graph-vertices-edges">Definition: Graph</a>) <span class="citation" data-cites="wikipedia_spanning_tree">(<a href="#/references" role="doc-biblioref" onclick="">Wikipedia contributors 2026c</a>)</span> is a subgraph (<a href="../chapters/special-graphs.html#def-subgraph">Definition: Subgraph</a>) of <span class="math inline">\(G\)</span> that is a tree (<a href="../chapters/trees.html#def-tree">Definition: Tree</a>) and has every vertex of <span class="math inline">\(G\)</span>.</p>
+<p><span class="theorem-title"><strong>Definition 1 (Spanning tree)</strong></span> A <strong><a href="https://en.wiktionary.org/wiki/spanning_tree">spanning tree</a></strong> of a graph <span class="math inline">\(G\)</span> (<a href="../chapters/graphs.html#def-graph-vertices-edges">Definition: Graph</a>) <span class="citation" data-cites="wikipedia_spanning_tree"><a href="#/references" role="doc-biblioref" onclick="">[1]</a></span> is a subgraph (<a href="../chapters/special-graphs.html#def-subgraph">Definition: Subgraph</a>) of <span class="math inline">\(G\)</span> that is a tree (<a href="../chapters/trees.html#def-tree">Definition: Tree</a>) and has every vertex of <span class="math inline">\(G\)</span>.</p>
 </div>
 </section>
 <section class="slide level2">
 
 <div class="videos">
-<p>MIT’s 6.042J finds minimum spanning trees in <a href="https://www.youtube.com/watch?v=GJpt_3ie4WU">Lecture 8: Graph Theory II: Minimum Spanning Trees</a> (83 min) <span class="citation" data-cites="leighton2010mcs">(<a href="#/references" role="doc-biblioref" onclick=""><span class="nocase">Leighton and van Dijk</span> 2010</a>)</span>.</p>
+<p>MIT’s 6.042J finds minimum spanning trees in <a href="https://www.youtube.com/watch?v=GJpt_3ie4WU">Lecture 8: Graph Theory II: Minimum Spanning Trees</a> (83 min) <span class="citation" data-cites="leighton2010mcs"><a href="#/references" role="doc-biblioref" onclick="">[2]</a></span>.</p>
 </div>
 </section>
 <section class="slide level2">
@@ -444,7 +445,7 @@ Figure&nbsp;2: A spanning tree <span class="math inline">\(S\)</span> of the tow
 <section class="slide level2">
 
 <div id="def-bfs-tree" class="theorem definition">
-<p><span class="theorem-title"><strong>Definition 2 (Breadth-first search tree)</strong></span> Let <span class="math inline">\(G\)</span> be a connected (<a href="../chapters/walks.html#def-connected">Definition: Connected graph</a>) graph with no parallel edges (<a href="../chapters/graphs.html#def-parallel-edges">Definition: Parallel edges</a>), given by an adjacency list (<a href="../chapters/special-graphs.html#def-adjacency-list">Definition: Adjacency list</a>), and let <span class="math inline">\(s\)</span> be a vertex of <span class="math inline">\(G\)</span>. By <a href="../chapters/graph-search.html#thm-bfs-distance">Theorem: Breadth-first search finds distances</a>, <code>bfs(G, s)</code> (<a href="../chapters/graph-search.html#def-bfs">Definition: Breadth-first search</a>) marks every vertex, and it marks each vertex <span class="math inline">\(u \ne s\)</span> in the pass through its loop that removes some vertex <span class="math inline">\(v\)</span> from its queue. The <strong><a href="https://en.wiktionary.org/wiki/breadth-first_search">breadth-first search</a> <a href="https://en.wiktionary.org/wiki/tree">tree</a></strong> of <span class="math inline">\(G\)</span> from <span class="math inline">\(s\)</span> <span class="citation" data-cites="wikipedia_breadth_first_search">(<a href="#/references" role="doc-biblioref" onclick="">Wikipedia contributors 2026a</a>)</span> is the subgraph (<a href="../chapters/special-graphs.html#def-subgraph">Definition: Subgraph</a>) of <span class="math inline">\(G\)</span> with every vertex of <span class="math inline">\(G\)</span> and, for each vertex <span class="math inline">\(u \ne s\)</span>, the edge <span class="math inline">\({\mathopen{}\left\{v, u\right\}\mathclose{}}\)</span>.</p>
+<p><span class="theorem-title"><strong>Definition 2 (Breadth-first search tree)</strong></span> Let <span class="math inline">\(G\)</span> be a connected (<a href="../chapters/walks.html#def-connected">Definition: Connected graph</a>) graph with no parallel edges (<a href="../chapters/graphs.html#def-parallel-edges">Definition: Parallel edges</a>), given by an adjacency list (<a href="../chapters/special-graphs.html#def-adjacency-list">Definition: Adjacency list</a>), and let <span class="math inline">\(s\)</span> be a vertex of <span class="math inline">\(G\)</span>. By <a href="../chapters/graph-search.html#thm-bfs-distance">Theorem: Breadth-first search finds distances</a>, <code>bfs(G, s)</code> (<a href="../chapters/graph-search.html#def-bfs">Definition: Breadth-first search</a>) marks every vertex, and it marks each vertex <span class="math inline">\(u \ne s\)</span> in the pass through its loop that removes some vertex <span class="math inline">\(v\)</span> from its queue. The <strong><a href="https://en.wiktionary.org/wiki/breadth-first_search">breadth-first search</a> <a href="https://en.wiktionary.org/wiki/tree">tree</a></strong> of <span class="math inline">\(G\)</span> from <span class="math inline">\(s\)</span> <span class="citation" data-cites="wikipedia_breadth_first_search"><a href="#/references" role="doc-biblioref" onclick="">[3]</a></span> is the subgraph (<a href="../chapters/special-graphs.html#def-subgraph">Definition: Subgraph</a>) of <span class="math inline">\(G\)</span> with every vertex of <span class="math inline">\(G\)</span> and, for each vertex <span class="math inline">\(u \ne s\)</span>, the edge <span class="math inline">\({\mathopen{}\left\{v, u\right\}\mathclose{}}\)</span>.</p>
 </div>
 </section>
 <section class="slide level2">
@@ -541,7 +542,7 @@ Figure&nbsp;3: The breadth-first search tree of the town graph from <span class=
 <section class="slide level2">
 
 <div id="def-dfs-tree" class="theorem definition">
-<p><span class="theorem-title"><strong>Definition 3 (Depth-first search tree)</strong></span> Let <span class="math inline">\(G\)</span> be a connected (<a href="../chapters/walks.html#def-connected">Definition: Connected graph</a>) graph with no parallel edges (<a href="../chapters/graphs.html#def-parallel-edges">Definition: Parallel edges</a>), given by an adjacency list (<a href="../chapters/special-graphs.html#def-adjacency-list">Definition: Adjacency list</a>), and let <span class="math inline">\(s\)</span> be a vertex of <span class="math inline">\(G\)</span>. By <a href="#/lem-dfs-one-call" class="quarto-xref">Lemma&nbsp;1</a>, <code>dfs(G, s)</code> (<a href="../chapters/graph-search.html#def-dfs">Definition: Depth-first search</a>) makes exactly one call <code>dfs(G, u)</code> on each vertex <span class="math inline">\(u\)</span>, and for <span class="math inline">\(u \ne s\)</span> that call is made by a call <code>dfs(G, v)</code> for some vertex <span class="math inline">\(v\)</span>. The <strong><a href="https://en.wiktionary.org/wiki/depth-first_search">depth-first search</a> <a href="https://en.wiktionary.org/wiki/tree">tree</a></strong> of <span class="math inline">\(G\)</span> from <span class="math inline">\(s\)</span> <span class="citation" data-cites="wikipedia_depth_first_search">(<a href="#/references" role="doc-biblioref" onclick="">Wikipedia contributors 2026b</a>)</span> is the subgraph (<a href="../chapters/special-graphs.html#def-subgraph">Definition: Subgraph</a>) of <span class="math inline">\(G\)</span> with every vertex of <span class="math inline">\(G\)</span> and, for each vertex <span class="math inline">\(u \ne s\)</span>, the edge <span class="math inline">\({\mathopen{}\left\{v, u\right\}\mathclose{}}\)</span>.</p>
+<p><span class="theorem-title"><strong>Definition 3 (Depth-first search tree)</strong></span> Let <span class="math inline">\(G\)</span> be a connected (<a href="../chapters/walks.html#def-connected">Definition: Connected graph</a>) graph with no parallel edges (<a href="../chapters/graphs.html#def-parallel-edges">Definition: Parallel edges</a>), given by an adjacency list (<a href="../chapters/special-graphs.html#def-adjacency-list">Definition: Adjacency list</a>), and let <span class="math inline">\(s\)</span> be a vertex of <span class="math inline">\(G\)</span>. By <a href="#/lem-dfs-one-call" class="quarto-xref">Lemma&nbsp;1</a>, <code>dfs(G, s)</code> (<a href="../chapters/graph-search.html#def-dfs">Definition: Depth-first search</a>) makes exactly one call <code>dfs(G, u)</code> on each vertex <span class="math inline">\(u\)</span>, and for <span class="math inline">\(u \ne s\)</span> that call is made by a call <code>dfs(G, v)</code> for some vertex <span class="math inline">\(v\)</span>. The <strong><a href="https://en.wiktionary.org/wiki/depth-first_search">depth-first search</a> <a href="https://en.wiktionary.org/wiki/tree">tree</a></strong> of <span class="math inline">\(G\)</span> from <span class="math inline">\(s\)</span> <span class="citation" data-cites="wikipedia_depth_first_search"><a href="#/references" role="doc-biblioref" onclick="">[4]</a></span> is the subgraph (<a href="../chapters/special-graphs.html#def-subgraph">Definition: Subgraph</a>) of <span class="math inline">\(G\)</span> with every vertex of <span class="math inline">\(G\)</span> and, for each vertex <span class="math inline">\(u \ne s\)</span>, the edge <span class="math inline">\({\mathopen{}\left\{v, u\right\}\mathclose{}}\)</span>.</p>
 </div>
 </section>
 <section class="slide level2">
@@ -603,18 +604,18 @@ Figure&nbsp;4: The depth-first search tree of the town graph from <span class="m
 </section>
 <section class="slide level2 smaller scrollable" id="references">
 
-<div id="refs" class="references csl-bib-body hanging-indent" role="list">
+<div id="refs" class="references csl-bib-body" data-entry-spacing="0" role="list">
+<div id="ref-wikipedia_spanning_tree" class="csl-entry" role="listitem">
+<div class="csl-left-margin">[1] </div><div class="csl-right-inline">Wikipedia contributors, <span>“Spanning tree — <span>Wikipedia</span><span>,</span> the free encyclopedia.”</span> 2026. Available: <a href="https://en.wikipedia.org/wiki/Spanning_tree">https://en.wikipedia.org/wiki/Spanning_tree</a></div>
+</div>
 <div id="ref-leighton2010mcs" class="csl-entry" role="listitem">
-<span class="nocase">Leighton, Tom, and Marten van Dijk</span>. 2010. <em>6.042J Mathematics for Computer Science, Fall 2010: Video Lectures</em>. MIT OpenCourseWare. <a href="https://ocw.mit.edu/courses/6-042j-mathematics-for-computer-science-fall-2010/video_galleries/video-lectures/">https://ocw.mit.edu/courses/6-042j-mathematics-for-computer-science-fall-2010/video_galleries/video-lectures/</a>.
+<div class="csl-left-margin">[2] </div><div class="csl-right-inline"><span class="nocase">T. Leighton and M. van Dijk</span>, <span>“6.042J mathematics for computer science, fall 2010: Video lectures.”</span> MIT OpenCourseWare, 2010. Available: <a href="https://ocw.mit.edu/courses/6-042j-mathematics-for-computer-science-fall-2010/video_galleries/video-lectures/">https://ocw.mit.edu/courses/6-042j-mathematics-for-computer-science-fall-2010/video_galleries/video-lectures/</a></div>
 </div>
 <div id="ref-wikipedia_breadth_first_search" class="csl-entry" role="listitem">
-Wikipedia contributors. 2026a. <em>Breadth-First Search — <span>Wikipedia</span><span>,</span> the Free Encyclopedia</em>. <a href="https://en.wikipedia.org/wiki/Breadth-first_search">https://en.wikipedia.org/wiki/Breadth-first_search</a>.
+<div class="csl-left-margin">[3] </div><div class="csl-right-inline">Wikipedia contributors, <span>“Breadth-first search — <span>Wikipedia</span><span>,</span> the free encyclopedia.”</span> 2026. Available: <a href="https://en.wikipedia.org/wiki/Breadth-first_search">https://en.wikipedia.org/wiki/Breadth-first_search</a></div>
 </div>
 <div id="ref-wikipedia_depth_first_search" class="csl-entry" role="listitem">
-Wikipedia contributors. 2026b. <em>Depth-First Search — <span>Wikipedia</span><span>,</span> the Free Encyclopedia</em>. <a href="https://en.wikipedia.org/wiki/Depth-first_search">https://en.wikipedia.org/wiki/Depth-first_search</a>.
-</div>
-<div id="ref-wikipedia_spanning_tree" class="csl-entry" role="listitem">
-Wikipedia contributors. 2026c. <em>Spanning Tree — <span>Wikipedia</span><span>,</span> the Free Encyclopedia</em>. <a href="https://en.wikipedia.org/wiki/Spanning_tree">https://en.wikipedia.org/wiki/Spanning_tree</a>.
+<div class="csl-left-margin">[4] </div><div class="csl-right-inline">Wikipedia contributors, <span>“Depth-first search — <span>Wikipedia</span><span>,</span> the free encyclopedia.”</span> 2026. Available: <a href="https://en.wikipedia.org/wiki/Depth-first_search">https://en.wikipedia.org/wiki/Depth-first_search</a></div>
 </div>
 </div>
 

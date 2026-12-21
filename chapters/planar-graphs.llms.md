@@ -16,11 +16,11 @@ Drawings without crossings, Euler’s formula, and coloring planar graphs
 
 Published
 
-Last modified: 2026-12-20 17:56:16 (PST)
+Last modified: 2026-12-20 22:02:47 (PST)
 
 > **NOTE:**
 >
-> The definitions of a [planar graph](#def-planar-graph) and of the [faces](#def-face) of a drawing, Euler’s formula and its proof, the two bounds on the number of edges and their proofs, the proofs that $K_5$ and $K_{3,3}$ are not planar, and the proof that six colors are enough follow Chapter 17 of Koltun ([2008](#ref-koltun2008cs103x)). The examples and the exercises are new.
+> The definitions of a [planar graph](#def-planar-graph) and of the [faces](#def-face) of a drawing, Euler’s formula and its proof, the two bounds on the number of edges and their proofs, the proofs that $K_5$ and $K_{3,3}$ are not planar, and the proof that six colors are enough follow Chapter 17 of Koltun [\[1\]](#ref-koltun2008cs103x). The examples and the exercises are new.
 
 # 1 Drawing graphs without crossings
 
@@ -55,11 +55,11 @@ Last modified: 2026-12-20 17:56:16 (PST)
 
 > **NOTE:**
 >
-> **Definition 1 (Planar graph)** A *drawing* of a [graph](../chapters/graphs.llms.md#def-graph-vertices-edges) puts each vertex at a different point of the plane and draws each [edge](../chapters/graphs.llms.md#def-graph-vertices-edges) as a curve between the points of its endpoints ([Koltun 2008, sec. 17.1](#ref-koltun2008cs103x)). A **[planar graph](https://en.wiktionary.org/wiki/planar_graph)** is a graph that has a drawing in which no curve passes through a vertex other than its endpoints, and any two curves meet only at an endpoint they share. Such a drawing is called a *plane drawing*.
+> **Definition 1 (Planar graph)** A *drawing* of a [graph](../chapters/graphs.llms.md#def-graph-vertices-edges) puts each vertex at a different point of the plane and draws each [edge](../chapters/graphs.llms.md#def-graph-vertices-edges) as a curve between the points of its endpoints [\[1, Sec. 17.1\]](#ref-koltun2008cs103x). A **[planar graph](https://en.wiktionary.org/wiki/planar_graph)** is a graph that has a drawing in which no curve passes through a vertex other than its endpoints, and any two curves meet only at an endpoint they share. Such a drawing is called a *plane drawing*.
 
 > **NOTE:**
 >
-> **Definition 2 (Face)** Fix a [plane drawing](#def-planar-graph) of a [graph](../chapters/graphs.llms.md#def-graph-vertices-edges). Call two points of the plane that are not on the drawing *equivalent* if some curve joins them without meeting the drawing. This is an [equivalence relation](../chapters/equivalence-relations.llms.md#def-equivalence-relation), and its [equivalence classes](../chapters/equivalence-relations.llms.md#def-equivalence-class) are the **[faces](https://en.wiktionary.org/wiki/face)** of the drawing ([Koltun 2008, sec. 17.1](#ref-koltun2008cs103x)). The face that contains every point far enough from the drawing is the *outer face*.
+> **Definition 2 (Face)** Fix a [plane drawing](#def-planar-graph) of a [graph](../chapters/graphs.llms.md#def-graph-vertices-edges). Call two points of the plane that are not on the drawing *equivalent* if some curve joins them without meeting the drawing. This is an [equivalence relation](../chapters/equivalence-relations.llms.md#def-equivalence-relation), and its [equivalence classes](../chapters/equivalence-relations.llms.md#def-equivalence-class) are the **[faces](https://en.wiktionary.org/wiki/face)** of the drawing [\[1, Sec. 17.1\]](#ref-koltun2008cs103x). The face that contains every point far enough from the drawing is the *outer face*.
 
 > **NOTE:**
 >
@@ -67,21 +67,21 @@ Last modified: 2026-12-20 17:56:16 (PST)
 
 > **NOTE:**
 >
-> **Theorem 1 (The Jordan curve theorem: a drawn cycle has two faces)** A [plane drawing](#def-planar-graph) of a [cycle](../chapters/walks.llms.md#def-graph-cycle) has exactly two [faces](#def-face), one bounded and one unbounded, and the drawing is the boundary of both ([Koltun 2008](#ref-koltun2008cs103x), Theorem 17.1.1).
+> **Theorem 1 (The Jordan curve theorem: a drawn cycle has two faces)** A [plane drawing](#def-planar-graph) of a [cycle](../chapters/walks.llms.md#def-graph-cycle) has exactly two [faces](#def-face), one bounded and one unbounded, and the drawing is the boundary of both [\[1\]](#ref-koltun2008cs103x), Theorem 17.1.1.
 
 > **NOTE:**
 >
-> *Remark 1* (Why the Jordan curve theorem is stated without proof). The theorem looks obvious, but a curve can wind and wiggle a great deal, and a proof that covers every curve is hard ([Koltun 2008, sec. 17.1](#ref-koltun2008cs103x)). These notes use the theorem without proving it.
+> *Remark 1* (Why the Jordan curve theorem is stated without proof). The theorem looks obvious, but a curve can wind and wiggle a great deal, and a proof that covers every curve is hard [\[1, Sec. 17.1\]](#ref-koltun2008cs103x). These notes use the theorem without proving it.
 
 > **NOTE:**
 >
-> **Corollary 1 (An edge on a cycle borders two faces)** In a [plane drawing](#def-planar-graph) of a [graph](../chapters/graphs.llms.md#def-graph-vertices-edges), an [edge](../chapters/graphs.llms.md#def-graph-vertices-edges) that lies on a [cycle](../chapters/walks.llms.md#def-graph-cycle) is on the boundary of exactly two different [faces](#def-face) ([Koltun 2008](#ref-koltun2008cs103x), Corollary 17.1.2). These notes use it without proof, as they do [Theorem 1](#thm-jordan-curve), which it follows from.
+> **Corollary 1 (An edge on a cycle borders two faces)** In a [plane drawing](#def-planar-graph) of a [graph](../chapters/graphs.llms.md#def-graph-vertices-edges), an [edge](../chapters/graphs.llms.md#def-graph-vertices-edges) that lies on a [cycle](../chapters/walks.llms.md#def-graph-cycle) is on the boundary of exactly two different [faces](#def-face) [\[1\]](#ref-koltun2008cs103x), Corollary 17.1.2. These notes use it without proof, as they do [Theorem 1](#thm-jordan-curve), which it follows from.
 
 # 2 Euler’s formula
 
 > **NOTE:**
 >
-> **Theorem 2 (Euler’s formula: vertices minus edges plus faces is 2)** Let $G$ be a [connected graph](../chapters/walks.llms.md#def-connected) with $n$ vertices and $m$ [edges](../chapters/graphs.llms.md#def-graph-vertices-edges), and take a [plane drawing](#def-planar-graph) of $G$ with $f$ [faces](#def-face). Then ([Koltun 2008](#ref-koltun2008cs103x), Theorem 17.2.1)
+> **Theorem 2 (Euler’s formula: vertices minus edges plus faces is 2)** Let $G$ be a [connected graph](../chapters/walks.llms.md#def-connected) with $n$ vertices and $m$ [edges](../chapters/graphs.llms.md#def-graph-vertices-edges), and take a [plane drawing](#def-planar-graph) of $G$ with $f$ [faces](#def-face). Then [\[1\]](#ref-koltun2008cs103x), Theorem 17.2.1
 >
 > $$n - m + f = 2.
 > \tag{1}$$
@@ -94,7 +94,7 @@ Last modified: 2026-12-20 17:56:16 (PST)
 >
 > Suppose $k \ge 0$, and that [Equation 1](#eq-euler-formula) holds for every connected graph with $k$ edges and every plane drawing of it. Let $G$ be a connected graph with $n$ vertices and $k + 1$ edges, drawn in the plane with $f$ faces. There are two cases.
 >
-> *Case 1:* $G$ is a [tree](../chapters/trees.llms.md#def-tree). By [Theorem: A tree with](../chapters/rooted-trees.llms.md#thm-tree-edges) $n$ vertices has $n - 1$ edges, $G$ has $n - 1$ edges, so $n = k + 2$. A tree has no cycle to enclose a region, so its drawing has one face ([Koltun 2008](#ref-koltun2008cs103x), proof of Theorem 17.2.1). Then
+> *Case 1:* $G$ is a [tree](../chapters/trees.llms.md#def-tree). By [Theorem: A tree with](../chapters/rooted-trees.llms.md#thm-tree-edges) $n$ vertices has $n - 1$ edges, $G$ has $n - 1$ edges, so $n = k + 2$. A tree has no cycle to enclose a region, so its drawing has one face [\[1\]](#ref-koltun2008cs103x), proof of Theorem 17.2.1. Then
 >
 > $$n - \mathopen{}\left(k + 1\right)\mathclose{} + f = \mathopen{}\left(k + 2\right)\mathclose{} - \mathopen{}\left(k + 1\right)\mathclose{} + 1 = 2.
 > \tag{2}$$
@@ -128,7 +128,7 @@ Last modified: 2026-12-20 17:56:16 (PST)
 
 > **NOTE:**
 >
-> **Theorem 3 (A simple planar graph with** $n \ge 3$ vertices has at most $3n - 6$ edges) Let $G$ be a [simple](../chapters/graphs.llms.md#def-simple-graph) [planar graph](#def-planar-graph) with $n \ge 3$ vertices and $m$ [edges](../chapters/graphs.llms.md#def-graph-vertices-edges). Then ([Koltun 2008](#ref-koltun2008cs103x), Theorem 17.2.2(a))
+> **Theorem 3 (A simple planar graph with** $n \ge 3$ vertices has at most $3n - 6$ edges) Let $G$ be a [simple](../chapters/graphs.llms.md#def-simple-graph) [planar graph](#def-planar-graph) with $n \ge 3$ vertices and $m$ [edges](../chapters/graphs.llms.md#def-graph-vertices-edges). Then [\[1\]](#ref-koltun2008cs103x), Theorem 17.2.2(a)
 >
 > $$m \le 3n - 6.
 > \tag{4}$$
@@ -144,7 +144,7 @@ Last modified: 2026-12-20 17:56:16 (PST)
 > $$\sum_t \alpha(t) \le 2m.
 > \tag{5}$$
 >
-> The boundary of each face contains a cycle of $G$ ([Koltun 2008](#ref-koltun2008cs103x), proof of Proposition 17.2.3). $G$ is simple, so it has no [loops](../chapters/graphs.llms.md#def-graph-loop) and no [parallel edges](../chapters/graphs.llms.md#def-parallel-edges), and each of its cycles has at least three edges. So $\alpha(t) \ge 3$ for every face $t$, and
+> The boundary of each face contains a cycle of $G$ [\[1\]](#ref-koltun2008cs103x), proof of Proposition 17.2.3. $G$ is simple, so it has no [loops](../chapters/graphs.llms.md#def-graph-loop) and no [parallel edges](../chapters/graphs.llms.md#def-parallel-edges), and each of its cycles has at least three edges. So $\alpha(t) \ge 3$ for every face $t$, and
 >
 > $$3f \le \sum_t \alpha(t) \le 2m.
 > \tag{6}$$
@@ -158,11 +158,11 @@ Last modified: 2026-12-20 17:56:16 (PST)
 > \end{aligned}
 > \tag{7}$$
 >
-> If $G$ is not connected, adding an edge between two of its [connected components](../chapters/walks.llms.md#def-connected-component) keeps it simple and can be drawn without crossings ([Koltun 2008](#ref-koltun2008cs103x), proof of Theorem 17.2.2). Adding such edges until the graph is connected gives a connected simple planar graph with the same $n$ vertices and at least $m$ edges. That graph has at most $3n - 6$ edges, by the connected case, so $m \le 3n - 6$.
+> If $G$ is not connected, adding an edge between two of its [connected components](../chapters/walks.llms.md#def-connected-component) keeps it simple and can be drawn without crossings [\[1\]](#ref-koltun2008cs103x), proof of Theorem 17.2.2. Adding such edges until the graph is connected gives a connected simple planar graph with the same $n$ vertices and at least $m$ edges. That graph has at most $3n - 6$ edges, by the connected case, so $m \le 3n - 6$.
 
 > **NOTE:**
 >
-> **Corollary 2 (**$K_5$ is not planar) The [complete graph](../chapters/special-graphs.llms.md#def-complete-graph) $K_5$ is not [planar](#def-planar-graph) ([Koltun 2008, sec. 17.2](#ref-koltun2008cs103x)).
+> **Corollary 2 (**$K_5$ is not planar) The [complete graph](../chapters/special-graphs.llms.md#def-complete-graph) $K_5$ is not [planar](#def-planar-graph) [\[1, Sec. 17.2\]](#ref-koltun2008cs103x).
 
 > **NOTE:**
 >
@@ -170,11 +170,11 @@ Last modified: 2026-12-20 17:56:16 (PST)
 
 > **NOTE:**
 >
-> **Definition 3 (Complete bipartite graph)** For [positive integers](https://morrison-lab.github.io/mcs/chapters/divisibility.html#def-positive-integer) $i$ and $j$, the **[complete bipartite graph](https://en.wiktionary.org/wiki/complete_bipartite_graph)** $K_{i,j}$ ([Koltun 2008, sec. 15.3](#ref-koltun2008cs103x)) is the [simple graph](../chapters/graphs.llms.md#def-simple-graph) whose vertices are split into a set $V_1$ of $i$ vertices and a set $V_2$ of $j$ vertices, with an [edge](../chapters/graphs.llms.md#def-graph-vertices-edges) joining each vertex of $V_1$ to each vertex of $V_2$ and no other edges. It is [bipartite](../chapters/special-graphs.llms.md#def-bipartite), and it has $ij$ edges.
+> **Definition 3 (Complete bipartite graph)** For [positive integers](https://morrison-lab.github.io/mcs/chapters/divisibility.html#def-positive-integer) $i$ and $j$, the **[complete bipartite graph](https://en.wiktionary.org/wiki/complete_bipartite_graph)** $K_{i,j}$ [\[1, Sec. 15.3\]](#ref-koltun2008cs103x) is the [simple graph](../chapters/graphs.llms.md#def-simple-graph) whose vertices are split into a set $V_1$ of $i$ vertices and a set $V_2$ of $j$ vertices, with an [edge](../chapters/graphs.llms.md#def-graph-vertices-edges) joining each vertex of $V_1$ to each vertex of $V_2$ and no other edges. It is [bipartite](../chapters/special-graphs.llms.md#def-bipartite), and it has $ij$ edges.
 
 > **NOTE:**
 >
-> **Theorem 4 (A simple planar graph with no 3-cycle has at most** $2n - 4$ edges) Let $G$ be a [simple](../chapters/graphs.llms.md#def-simple-graph) [planar graph](#def-planar-graph) with $n \ge 3$ vertices and $m$ [edges](../chapters/graphs.llms.md#def-graph-vertices-edges), and no [cycle](../chapters/walks.llms.md#def-graph-cycle) of three edges. Then ([Koltun 2008](#ref-koltun2008cs103x), Proposition 17.2.3)
+> **Theorem 4 (A simple planar graph with no 3-cycle has at most** $2n - 4$ edges) Let $G$ be a [simple](../chapters/graphs.llms.md#def-simple-graph) [planar graph](#def-planar-graph) with $n \ge 3$ vertices and $m$ [edges](../chapters/graphs.llms.md#def-graph-vertices-edges), and no [cycle](../chapters/walks.llms.md#def-graph-cycle) of three edges. Then [\[1\]](#ref-koltun2008cs103x), Proposition 17.2.3
 >
 > $$m \le 2n - 4.
 > \tag{8}$$
@@ -202,7 +202,7 @@ Last modified: 2026-12-20 17:56:16 (PST)
 
 > **NOTE:**
 >
-> **Corollary 3 (**$K_{3,3}$ is not planar) The [complete bipartite graph](#def-complete-bipartite) $K_{3,3}$ is not [planar](#def-planar-graph) ([Koltun 2008](#ref-koltun2008cs103x), Theorem 17.2.4).
+> **Corollary 3 (**$K_{3,3}$ is not planar) The [complete bipartite graph](#def-complete-bipartite) $K_{3,3}$ is not [planar](#def-planar-graph) [\[1\]](#ref-koltun2008cs103x), Theorem 17.2.4.
 
 > **NOTE:**
 >
@@ -212,7 +212,7 @@ Last modified: 2026-12-20 17:56:16 (PST)
 
 > **NOTE:**
 >
-> *Remark 2* (Every nonplanar graph contains $K_5$ or $K_{3,3}$ in a stretched form). Replacing an edge by a path of two edges through a new vertex is called *subdividing* it. Kuratowski’s theorem says that a graph is [planar](#def-planar-graph) exactly when it has no [subgraph](../chapters/special-graphs.llms.md#def-subgraph) that can be made from $K_5$ or $K_{3,3}$ by subdividing edges ([Koltun 2008](#ref-koltun2008cs103x), Theorem 17.2.6). So [Corollary 2](#cor-k5-nonplanar) and [Corollary 3](#cor-k33-nonplanar) find the only two obstacles to planarity. These notes do not prove the theorem.
+> *Remark 2* (Every nonplanar graph contains $K_5$ or $K_{3,3}$ in a stretched form). Replacing an edge by a path of two edges through a new vertex is called *subdividing* it. Kuratowski’s theorem says that a graph is [planar](#def-planar-graph) exactly when it has no [subgraph](../chapters/special-graphs.llms.md#def-subgraph) that can be made from $K_5$ or $K_{3,3}$ by subdividing edges [\[1\]](#ref-koltun2008cs103x), Theorem 17.2.6. So [Corollary 2](#cor-k5-nonplanar) and [Corollary 3](#cor-k33-nonplanar) find the only two obstacles to planarity. These notes do not prove the theorem.
 
 > **NOTE:**
 >
@@ -226,7 +226,7 @@ Last modified: 2026-12-20 17:56:16 (PST)
 
 > **NOTE:**
 >
-> **Corollary 4 (A simple planar graph has a vertex of degree at most 5)** Every [simple](../chapters/graphs.llms.md#def-simple-graph) [planar graph](#def-planar-graph) has a vertex whose [degree](../chapters/graphs.llms.md#def-degree) is at most 5 ([Koltun 2008](#ref-koltun2008cs103x), Theorem 17.2.2(b)).
+> **Corollary 4 (A simple planar graph has a vertex of degree at most 5)** Every [simple](../chapters/graphs.llms.md#def-simple-graph) [planar graph](#def-planar-graph) has a vertex whose [degree](../chapters/graphs.llms.md#def-degree) is at most 5 [\[1\]](#ref-koltun2008cs103x), Theorem 17.2.2(b).
 
 > **NOTE:**
 >
@@ -245,7 +245,7 @@ Last modified: 2026-12-20 17:56:16 (PST)
 
 > **NOTE:**
 >
-> **Theorem 5 (Every simple planar graph is 6-colorable)** Every [simple](../chapters/graphs.llms.md#def-simple-graph) [planar graph](#def-planar-graph) $G$ is [6-colorable](../chapters/coloring-matchings.llms.md#def-coloring) ([Koltun 2008](#ref-koltun2008cs103x), Theorem 17.3.1), so its [chromatic number](../chapters/coloring-matchings.llms.md#def-chromatic-number) satisfies
+> **Theorem 5 (Every simple planar graph is 6-colorable)** Every [simple](../chapters/graphs.llms.md#def-simple-graph) [planar graph](#def-planar-graph) $G$ is [6-colorable](../chapters/coloring-matchings.llms.md#def-coloring) [\[1\]](#ref-koltun2008cs103x), Theorem 17.3.1, so its [chromatic number](../chapters/coloring-matchings.llms.md#def-chromatic-number) satisfies
 >
 > $$\chi(G) \le 6.
 > \tag{12}$$
@@ -262,7 +262,7 @@ Last modified: 2026-12-20 17:56:16 (PST)
 
 > **NOTE:**
 >
-> *Remark 3* (Four colors are enough). [Theorem 5](#thm-six-color) is not the best bound. Heawood proved in 1890 that 5 colors are enough for every simple planar graph, and Appel and Haken proved that 4 colors are enough, with a proof that used a computer to check a long list of cases ([Koltun 2008, sec. 17.3](#ref-koltun2008cs103x)). No proof of the four color theorem is known that does without a computer ([Koltun 2008, sec. 17.3](#ref-koltun2008cs103x)). Four colors are sometimes needed: $K_4$ is planar ([Figure 1](#fig-k4-plane)), and its [chromatic number](../chapters/coloring-matchings.llms.md#def-chromatic-number) is 4 ([Example: Chromatic numbers of](../chapters/coloring-matchings.llms.md#exm-chromatic-number) $K_4$ and $C_5$).
+> *Remark 3* (Four colors are enough). [Theorem 5](#thm-six-color) is not the best bound. Heawood proved in 1890 that 5 colors are enough for every simple planar graph, and Appel and Haken proved that 4 colors are enough, with a proof that used a computer to check a long list of cases [\[1, Sec. 17.3\]](#ref-koltun2008cs103x). No proof of the four color theorem is known that does without a computer [\[1, Sec. 17.3\]](#ref-koltun2008cs103x). Four colors are sometimes needed: $K_4$ is planar ([Figure 1](#fig-k4-plane)), and its [chromatic number](../chapters/coloring-matchings.llms.md#def-chromatic-number) is 4 ([Example: Chromatic numbers of](../chapters/coloring-matchings.llms.md#exm-chromatic-number) $K_4$ and $C_5$).
 
 # Definitions on this page
 
@@ -272,6 +272,8 @@ Last modified: 2026-12-20 17:56:16 (PST)
 
 # References
 
-Koltun, Vladlen. 2008. *Discrete Structures Lecture Notes*. Stanford University, CS 103X. <https://web.stanford.edu/class/cs103x/cs103x-notes.pdf>.
+\[1\]
+
+V. Koltun, “Discrete structures lecture notes.” Stanford University, CS 103X, 2008. Available: <https://web.stanford.edu/class/cs103x/cs103x-notes.pdf>
 
 Back to top

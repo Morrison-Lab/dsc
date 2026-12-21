@@ -6,7 +6,7 @@ Preorder, inorder, postorder and level order, and binary trees in Racket
 
 Published
 
-Last modified: 2026-12-20 17:56:16 (PST)
+Last modified: 2026-12-20 22:02:47 (PST)
 
 > **NOTE:**
 >
@@ -30,14 +30,14 @@ Last modified: 2026-12-20 17:56:16 (PST)
 
 > **NOTE:**
 >
-> **Definition 1 (Preorder)** The **[preorder](https://en.wiktionary.org/wiki/preorder)** $\operatorname{preorder}(T)$ of a binary tree $T$ ([Definition: Binary tree](../chapters/binary-trees.llms.md#def-binary-tree)) ([Wikipedia contributors 2026](#ref-wikipedia_tree_traversal)) is the list ([Definition 6 in Recursion (Math for Computer Science)](https://morrison-lab.github.io/mcs/chapters/recursion.html#def-list)) of the labels of its vertices defined recursively, following the recursive definition of binary trees:
+> **Definition 1 (Preorder)** The **[preorder](https://en.wiktionary.org/wiki/preorder)** $\operatorname{preorder}(T)$ of a binary tree $T$ ([Definition: Binary tree](../chapters/binary-trees.llms.md#def-binary-tree)) [\[1\]](#ref-wikipedia_tree_traversal) is the list ([Definition 6 in Recursion (Mathematics for Computational Sciences)](https://morrison-lab.github.io/mcs/chapters/recursion.html#def-list)) of the labels of its vertices defined recursively, following the recursive definition of binary trees:
 >
 > $$\begin{aligned}
 > \operatorname{preorder}(\mathtt{nil}) &= \mathtt{empty},
 > \\ \operatorname{preorder}\mathopen{}\left(\operatorname{node}(x, L, R)\right)\mathclose{} &= \operatorname{cons}\mathopen{}\left(x, \operatorname{app}\mathopen{}\left(\operatorname{preorder}(L), \operatorname{preorder}(R)\right)\mathclose{}\right)\mathclose{},
 > \end{aligned}$$
 >
-> where $\operatorname{app}$ is the append ([Definition 8 in Recursion (Math for Computer Science)](https://morrison-lab.github.io/mcs/chapters/recursion.html#def-append)). The root comes before its subtrees.
+> where $\operatorname{app}$ is the append ([Definition 8 in Recursion (Mathematics for Computational Sciences)](https://morrison-lab.github.io/mcs/chapters/recursion.html#def-append)). The root comes before its subtrees.
 
 > **NOTE:**
 >
@@ -61,7 +61,7 @@ Last modified: 2026-12-20 17:56:16 (PST)
 
 > **NOTE:**
 >
-> **Definition 2 (Inorder)** The **[inorder](https://en.wiktionary.org/wiki/inorder)** $\operatorname{inorder}(T)$ of a binary tree $T$ ([Definition: Binary tree](../chapters/binary-trees.llms.md#def-binary-tree)) ([Wikipedia contributors 2026](#ref-wikipedia_tree_traversal)) is the list ([Definition 6 in Recursion (Math for Computer Science)](https://morrison-lab.github.io/mcs/chapters/recursion.html#def-list)) of the labels of its vertices defined recursively by
+> **Definition 2 (Inorder)** The **[inorder](https://en.wiktionary.org/wiki/inorder)** $\operatorname{inorder}(T)$ of a binary tree $T$ ([Definition: Binary tree](../chapters/binary-trees.llms.md#def-binary-tree)) [\[1\]](#ref-wikipedia_tree_traversal) is the list ([Definition 6 in Recursion (Mathematics for Computational Sciences)](https://morrison-lab.github.io/mcs/chapters/recursion.html#def-list)) of the labels of its vertices defined recursively by
 >
 > $$\begin{aligned}
 > \operatorname{inorder}(\mathtt{nil}) &= \mathtt{empty},
@@ -88,7 +88,7 @@ Last modified: 2026-12-20 17:56:16 (PST)
 
 > **NOTE:**
 >
-> **Definition 3 (Postorder)** The **[postorder](https://en.wiktionary.org/wiki/postorder)** $\operatorname{postorder}(T)$ of a binary tree $T$ ([Definition: Binary tree](../chapters/binary-trees.llms.md#def-binary-tree)) ([Wikipedia contributors 2026](#ref-wikipedia_tree_traversal)) is the list ([Definition 6 in Recursion (Math for Computer Science)](https://morrison-lab.github.io/mcs/chapters/recursion.html#def-list)) of the labels of its vertices defined recursively by
+> **Definition 3 (Postorder)** The **[postorder](https://en.wiktionary.org/wiki/postorder)** $\operatorname{postorder}(T)$ of a binary tree $T$ ([Definition: Binary tree](../chapters/binary-trees.llms.md#def-binary-tree)) [\[1\]](#ref-wikipedia_tree_traversal) is the list ([Definition 6 in Recursion (Mathematics for Computational Sciences)](https://morrison-lab.github.io/mcs/chapters/recursion.html#def-list)) of the labels of its vertices defined recursively by
 >
 > $$\begin{aligned}
 > \operatorname{postorder}(\mathtt{nil}) &= \mathtt{empty},
@@ -119,15 +119,15 @@ Last modified: 2026-12-20 17:56:16 (PST)
 >
 > $$\operatorname{len}\mathopen{}\left(\operatorname{preorder}(T)\right)\mathclose{} = \operatorname{len}\mathopen{}\left(\operatorname{inorder}(T)\right)\mathclose{} = \operatorname{len}\mathopen{}\left(\operatorname{postorder}(T)\right)\mathclose{} = \operatorname{size}(T),$$
 >
-> where $\operatorname{len}$ is the length of a list ([Definition 7 in Recursion (Math for Computer Science)](https://morrison-lab.github.io/mcs/chapters/recursion.html#def-list-length)) and $\operatorname{size}(T)$ is the number of vertices ([Remark: Size and height, recursively](../chapters/binary-trees.llms.md#rem-size-height)).
+> where $\operatorname{len}$ is the length of a list ([Definition 7 in Recursion (Mathematics for Computational Sciences)](https://morrison-lab.github.io/mcs/chapters/recursion.html#def-list-length)) and $\operatorname{size}(T)$ is the number of vertices ([Remark: Size and height, recursively](../chapters/binary-trees.llms.md#rem-size-height)).
 
 > **NOTE:**
 >
-> *Proof*. We use structural induction ([Definition 15 in Recursion (Math for Computer Science)](https://morrison-lab.github.io/mcs/chapters/recursion.html#def-structural-induction)) on $T$.
+> *Proof*. We use structural induction ([Definition 15 in Recursion (Mathematics for Computational Sciences)](https://morrison-lab.github.io/mcs/chapters/recursion.html#def-structural-induction)) on $T$.
 >
 > **Base case.** All three traversals of $\mathtt{nil}$ are $\mathtt{empty}$, of length $0 = \operatorname{size}(\mathtt{nil})$.
 >
-> **Inductive step.** Let $T = \operatorname{node}(x, L, R)$, where the three lengths for $L$ are $\operatorname{size}(L)$ and those for $R$ are $\operatorname{size}(R)$. By [Theorem 4 in Recursion (Math for Computer Science)](https://morrison-lab.github.io/mcs/chapters/recursion.html#thm-append-length) and the definition of $\operatorname{len}$, for the preorder ([Definition 1](#def-preorder)),
+> **Inductive step.** Let $T = \operatorname{node}(x, L, R)$, where the three lengths for $L$ are $\operatorname{size}(L)$ and those for $R$ are $\operatorname{size}(R)$. By [Theorem 4 in Recursion (Mathematics for Computational Sciences)](https://morrison-lab.github.io/mcs/chapters/recursion.html#thm-append-length) and the definition of $\operatorname{len}$, for the preorder ([Definition 1](#def-preorder)),
 >
 > $$\begin{aligned}
 > & \operatorname{len}\mathopen{}\left(\operatorname{preorder}(T)\right)\mathclose{}
@@ -185,7 +185,7 @@ Last modified: 2026-12-20 17:56:16 (PST)
 
 > **NOTE:**
 >
-> **Definition 4 (Level order)** Let $B$ be a binary tree ([Definition: Binary tree](../chapters/binary-trees.llms.md#def-binary-tree)) that is not empty, and let $T$ be its drawing ([Remark: A binary tree as a rooted tree](../chapters/binary-trees.llms.md#rem-binary-drawing)), with root $r$. Give $T$ the adjacency list ([Definition: Adjacency list](../chapters/special-graphs.llms.md#def-adjacency-list)) in which the list of each vertex $v$ is its parent ([Definition: Parent](../chapters/rooted-trees.llms.md#def-tree-parent)), if $v$ has one, then the root of its left subtree and the root of its right subtree, if these subtrees are not empty. The **[level order](https://en.wikipedia.org/wiki/Level_order)** of $B$ ([Wikipedia contributors 2026](#ref-wikipedia_tree_traversal)) is the order in which `bfs(T, r)` ([Definition: Breadth-first search](../chapters/graph-search.llms.md#def-bfs)) removes the vertices of $T$ from its queue ([Definition: Queue](../chapters/graph-search.llms.md#def-queue)).
+> **Definition 4 (Level order)** Let $B$ be a binary tree ([Definition: Binary tree](../chapters/binary-trees.llms.md#def-binary-tree)) that is not empty, and let $T$ be its drawing ([Remark: A binary tree as a rooted tree](../chapters/binary-trees.llms.md#rem-binary-drawing)), with root $r$. Give $T$ the adjacency list ([Definition: Adjacency list](../chapters/special-graphs.llms.md#def-adjacency-list)) in which the list of each vertex $v$ is its parent ([Definition: Parent](../chapters/rooted-trees.llms.md#def-tree-parent)), if $v$ has one, then the root of its left subtree and the root of its right subtree, if these subtrees are not empty. The **[level order](https://en.wikipedia.org/wiki/Level_order)** of $B$ [\[1\]](#ref-wikipedia_tree_traversal) is the order in which `bfs(T, r)` ([Definition: Breadth-first search](../chapters/graph-search.llms.md#def-bfs)) removes the vertices of $T$ from its queue ([Definition: Queue](../chapters/graph-search.llms.md#def-queue)).
 
 > **NOTE:**
 >
@@ -221,7 +221,7 @@ Last modified: 2026-12-20 17:56:16 (PST)
 >
 > $I$ holds at the first test of the loop. Then $Q$ holds only $s$, and $\texttt{dist}[s] \le \texttt{dist}[s] + 1$.
 >
-> $I$ is a loop invariant. Suppose $I$ holds at a test, and the pass removes $v = x_1$. The vertices $x_2, \ldots, x_k$ that remain have labels in nondecreasing order, each from $\texttt{dist}[v]$ to $\texttt{dist}[v] + 1$. Every vertex the pass adds goes to the back, with the label $\texttt{dist}[v] + 1$, which is at least every label before it. So the labels in $Q$ are still in nondecreasing order. Each of them is at most $\texttt{dist}[v] + 1$, and the new first label is at least $\texttt{dist}[v]$, so the last label is at most the new first label plus 1. So $I$ holds at the next test, and $I$ is a loop invariant, by [Theorem 1 in Loop Invariants (Math for Computer Science)](https://morrison-lab.github.io/mcs/chapters/loop-invariants.html#thm-loop-invariant).
+> $I$ is a loop invariant. Suppose $I$ holds at a test, and the pass removes $v = x_1$. The vertices $x_2, \ldots, x_k$ that remain have labels in nondecreasing order, each from $\texttt{dist}[v]$ to $\texttt{dist}[v] + 1$. Every vertex the pass adds goes to the back, with the label $\texttt{dist}[v] + 1$, which is at least every label before it. So the labels in $Q$ are still in nondecreasing order. Each of them is at most $\texttt{dist}[v] + 1$, and the new first label is at least $\texttt{dist}[v]$, so the last label is at most the new first label plus 1. So $I$ holds at the next test, and $I$ is a loop invariant, by [Theorem 1 in Loop Invariants (Mathematics for Computational Sciences)](https://morrison-lab.github.io/mcs/chapters/loop-invariants.html#thm-loop-invariant).
 >
 > **The labels never decrease.** Suppose a pass removes $v$, and the next pass removes $w$. At the test between them, $I$ holds, and $w$ is at the front of $Q$. Every label in $Q$ at that test is either the label of a vertex that was behind $v$, which is at least $\texttt{dist}[v]$ by $I$ before the pass, or $\texttt{dist}[v] + 1$. So $\texttt{dist}[w] \ge \texttt{dist}[v]$.
 
@@ -369,6 +369,8 @@ Last modified: 2026-12-20 17:56:16 (PST)
 
 # References
 
-Wikipedia contributors. 2026. *Tree Traversal — Wikipedia, the Free Encyclopedia*. <https://en.wikipedia.org/wiki/Tree_traversal>.
+\[1\]
+
+Wikipedia contributors, “Tree traversal — Wikipedia, the free encyclopedia.” 2026. Available: <https://en.wikipedia.org/wiki/Tree_traversal>
 
 Back to top

@@ -6,7 +6,7 @@ Relations between sets, and three ways to draw them
 
 Published
 
-Last modified: 2026-12-20 17:56:16 (PST)
+Last modified: 2026-12-20 22:02:47 (PST)
 
 What this page builds on in CSCI 201: arrows lead from earlier topics to this page's topics, in bold. See the [full topic map](https://morrison-lab.github.io/csci201/chapters/topic-map.html).
 
@@ -61,11 +61,11 @@ flowchart TB
 
 > **NOTE:**
 >
-> **Definition 1 (Relation from one set to another)** Let $A$ and $B$ be [sets](https://morrison-lab.github.io/mcs/chapters/sets.html#def-set). A **[relation](https://en.wiktionary.org/wiki/relation) from** $A$ to $B$ ([Wikipedia contributors 2026a](#ref-wikipedia_binary_relation)) is a [subset](https://morrison-lab.github.io/mcs/chapters/subsets.html#def-subset) $R$ of the [Cartesian product](https://morrison-lab.github.io/mcs/chapters/sets.html#def-cartesian-product) $A \times B$. When $(a, b) \in R$, we write $a \mathrel{R} b$ and say that $a$ is related to $b$.
+> **Definition 1 (Relation from one set to another)** Let $A$ and $B$ be [sets](https://morrison-lab.github.io/mcs/chapters/sets.html#def-set). A **[relation](https://en.wiktionary.org/wiki/relation) from** $A$ to $B$ [\[1\]](#ref-wikipedia_binary_relation) is a [subset](https://morrison-lab.github.io/mcs/chapters/subsets.html#def-subset) $R$ of the [Cartesian product](https://morrison-lab.github.io/mcs/chapters/sets.html#def-cartesian-product) $A \times B$. When $(a, b) \in R$, we write $a \mathrel{R} b$ and say that $a$ is related to $b$.
 
 > **NOTE:**
 >
-> Trefor Bazett defines a relation between two sets in [Relations between two sets](https://www.youtube.com/watch?v=0dzNlrNJYdc) (7 min) ([n.d.](#ref-bazettdiscrete)).
+> Trefor Bazett defines a relation between two sets in [Relations between two sets](https://www.youtube.com/watch?v=0dzNlrNJYdc) (7 min) [\[2\]](#ref-bazettdiscrete).
 
 > **NOTE:**
 >
@@ -83,7 +83,7 @@ flowchart TB
 
 > **NOTE:**
 >
-> **Example 2 (The relation** $<$ as a set of points) The relation $<$ on $\mathbb{R}$ of [Example 8 in Functions (Math for Computer Science)](https://morrison-lab.github.io/mcs/chapters/functions.html#exm-relation) is, as a subset of $\mathbb{R}\times \mathbb{R}$, the set of points $(x, y)$ of the plane with $x < y$. These are the points above the line $y = x$, as [Figure 1](#fig-less-than-plane) shows. So $(1, 2)$ is in the set, since $1 < 2$, and $(2, 1)$ is not.
+> **Example 2 (The relation** $<$ as a set of points) The relation $<$ on $\mathbb{R}$ of [Example 8 in Functions (Mathematics for Computational Sciences)](https://morrison-lab.github.io/mcs/chapters/functions.html#exm-relation) is, as a subset of $\mathbb{R}\times \mathbb{R}$, the set of points $(x, y)$ of the plane with $x < y$. These are the points above the line $y = x$, as [Figure 1](#fig-less-than-plane) shows. So $(1, 2)$ is in the set, since $1 < 2$, and $(2, 1)$ is not.
 >
 > [![A square of the plane with x and y from -3 to 3, shaded above the dashed line y = x, with a filled dot at the point (1, 2) above the line and an open dot at the point (2, 1) below it.](../images/relations-less-than.svg)](../images/relations-less-than.svg "Figure 1: The relation < on \mathbb{R}, drawn as the shaded set of points (x, y) with x < y. The dashed line y = x is not part of the set.")
 >
@@ -133,7 +133,7 @@ flowchart TB
 
 > **NOTE:**
 >
-> **Definition 3 (Directed graph of a relation)** Let $R$ be a [relation on a set](#rem-relation-on-set) $A$. The **[directed graph](https://en.wiktionary.org/wiki/directed_graph)** of $R$ ([Wikipedia contributors 2026b](#ref-wikipedia_directed_graph)) draws each element of $A$ once, as a labeled point, with an arrow from $a$ to $b$ for each pair $(a, b) \in R$. A pair $(a, a)$ is drawn as an arrow that leaves $a$ and comes back to $a$.
+> **Definition 3 (Directed graph of a relation)** Let $R$ be a [relation on a set](#rem-relation-on-set) $A$. The **[directed graph](https://en.wiktionary.org/wiki/directed_graph)** of $R$ [\[3\]](#ref-wikipedia_directed_graph) draws each element of $A$ once, as a labeled point, with an arrow from $a$ to $b$ for each pair $(a, b) \in R$. A pair $(a, a)$ is drawn as an arrow that leaves $a$ and comes back to $a$.
 
 > **NOTE:**
 >
@@ -145,7 +145,7 @@ flowchart TB
 
 > **NOTE:**
 >
-> **Definition 4 (Matrix of a relation)** Let $R$ be a [relation](#def-binary-relation) from a [finite set](https://morrison-lab.github.io/mcs/chapters/sets.html#def-finite-set) $A$ to a finite set $B$, and list their elements in a chosen order as $A = {\mathopen{}\left\{a_1, \ldots, a_m\right\}\mathclose{}}$ and $B = {\mathopen{}\left\{b_1, \ldots, b_n\right\}\mathclose{}}$. The **matrix** of $R$ is the $m \times n$ [matrix](https://morrison-lab.github.io/lads/linear-algebra-matrices.html#def-matrix) $M_R$ whose entry in row $i$ and column $j$ is ([Wiktionary contributors 2026](#ref-wiktionary_matrix); [Wikipedia contributors 2026c](#ref-wikipedia_logical_matrix)):
+> **Definition 4 (Matrix of a relation)** Let $R$ be a [relation](#def-binary-relation) from a [finite set](https://morrison-lab.github.io/mcs/chapters/sets.html#def-finite-set) $A$ to a finite set $B$, and list their elements in a chosen order as $A = {\mathopen{}\left\{a_1, \ldots, a_m\right\}\mathclose{}}$ and $B = {\mathopen{}\left\{b_1, \ldots, b_n\right\}\mathclose{}}$. The **matrix** of $R$ is the $m \times n$ [matrix](https://morrison-lab.github.io/lads/linear-algebra-matrices.html#def-matrix) $M_R$ whose entry in row $i$ and column $j$ is [\[4\]](#ref-wiktionary_matrix), [\[5\]](#ref-wikipedia_logical_matrix):
 >
 > $$m_{ij} \stackrel{\text{def}}{=}
 > \begin{cases}
@@ -212,14 +212,24 @@ flowchart TB
 
 # References
 
-Bazett, Trefor. n.d. *Discrete Math (Full Course: Sets, Logic, Proofs, Probability, Graph Theory, Etc)*. YouTube playlist. <https://www.youtube.com/playlist?list=PLHXZ9OQGMqxersk8fUxiUMSIx0DBqsKZS>.
+\[1\]
 
-Wikipedia contributors. 2026a. *Binary Relation — Wikipedia, the Free Encyclopedia*. <https://en.wikipedia.org/wiki/Binary_relation>.
+Wikipedia contributors, “Binary relation — Wikipedia, the free encyclopedia.” 2026. Available: <https://en.wikipedia.org/wiki/Binary_relation>
 
-Wikipedia contributors. 2026b. *Directed Graph — Wikipedia, the Free Encyclopedia*. <https://en.wikipedia.org/wiki/Directed_graph>.
+\[2\]
 
-Wikipedia contributors. 2026c. *Logical Matrix — Wikipedia, the Free Encyclopedia*. <https://en.wikipedia.org/wiki/Logical_matrix>.
+T. Bazett, “Discrete math (full course: Sets, logic, proofs, probability, graph theory, etc).” YouTube playlist. Available: <https://www.youtube.com/playlist?list=PLHXZ9OQGMqxersk8fUxiUMSIx0DBqsKZS>
 
-Wiktionary contributors. 2026. *Matrix — Wiktionary, the Free Dictionary*. <https://en.wiktionary.org/wiki/matrix>.
+\[3\]
+
+Wikipedia contributors, “Directed graph — Wikipedia, the free encyclopedia.” 2026. Available: <https://en.wikipedia.org/wiki/Directed_graph>
+
+\[4\]
+
+Wiktionary contributors, “Matrix — Wiktionary, the free dictionary.” 2026. Available: <https://en.wiktionary.org/wiki/matrix>
+
+\[5\]
+
+Wikipedia contributors, “Logical matrix — Wikipedia, the free encyclopedia.” 2026. Available: <https://en.wikipedia.org/wiki/Logical_matrix>
 
 Back to top

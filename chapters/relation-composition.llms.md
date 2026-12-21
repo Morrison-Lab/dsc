@@ -6,7 +6,7 @@ The inverse of a relation, composing relations, and the powers of a relation
 
 Published
 
-Last modified: 2026-12-20 17:56:16 (PST)
+Last modified: 2026-12-20 22:02:47 (PST)
 
 > **NOTE:**
 >
@@ -34,13 +34,13 @@ Last modified: 2026-12-20 17:56:16 (PST)
 
 > **NOTE:**
 >
-> **Definition 1 (Inverse relation (converse relation))** Let $R$ be a relation from a set $A$ to a set $B$ ([Definition: Relation from one set to another](../chapters/relations.llms.md#def-binary-relation)). The **inverse** of $R$ ([Wikipedia contributors 2026b](#ref-wikipedia_converse_relation)) (also called the **converse** of $R$) is the relation from $B$ to $A$ that reverses each pair of $R$:
+> **Definition 1 (Inverse relation (converse relation))** Let $R$ be a relation from a set $A$ to a set $B$ ([Definition: Relation from one set to another](../chapters/relations.llms.md#def-binary-relation)). The **inverse** of $R$ [\[1\]](#ref-wikipedia_converse_relation) (also called the **converse** of $R$) is the relation from $B$ to $A$ that reverses each pair of $R$:
 >
 > $$R^{-1} \stackrel{\text{def}}{=}{\mathopen{}\left\{(b, a) : (a, b) \in R\right\}\mathclose{}}.$$
 
 > **NOTE:**
 >
-> Trefor Bazett defines the inverse of a relation in [Relations and their Inverses](https://www.youtube.com/watch?v=cQiyDUiIcOQ) (3 min) ([n.d.](#ref-bazettdiscrete)).
+> Trefor Bazett defines the inverse of a relation in [Relations and their Inverses](https://www.youtube.com/watch?v=cQiyDUiIcOQ) (3 min) [\[2\]](#ref-bazettdiscrete).
 
 > **NOTE:**
 >
@@ -85,7 +85,7 @@ Last modified: 2026-12-20 17:56:16 (PST)
 
 > **NOTE:**
 >
-> *Proof*. ($\Rightarrow$) Suppose $R$ is symmetric. We show $R^{-1} = R$ by double inclusion ([Theorem 2 in Proofs with Sets (Math for Computer Science)](https://morrison-lab.github.io/mcs/chapters/set-proofs.html#thm-double-inclusion)).
+> *Proof*. ($\Rightarrow$) Suppose $R$ is symmetric. We show $R^{-1} = R$ by double inclusion ([Theorem 2 in Proofs with Sets (Mathematics for Computational Sciences)](https://morrison-lab.github.io/mcs/chapters/set-proofs.html#thm-double-inclusion)).
 >
 > - Let $(a, b) \in R^{-1}$. Then $(b, a) \in R$, by the definition of $R^{-1}$. Since $R$ is symmetric, $(a, b) \in R$. So $R^{-1} \subseteq R$.
 > - Let $(a, b) \in R$. Since $R$ is symmetric, $(b, a) \in R$, so $(a, b) \in R^{-1}$, by the definition of $R^{-1}$. So $R \subseteq R^{-1}$.
@@ -94,7 +94,7 @@ Last modified: 2026-12-20 17:56:16 (PST)
 
 > **NOTE:**
 >
-> **Definition 2 (Composition of relations)** Let $R$ be a relation from a set $A$ to a set $B$, and $Q$ a relation from $B$ to a set $E$ ([Definition: Relation from one set to another](../chapters/relations.llms.md#def-binary-relation)). The **composition** of $R$ and $Q$ ([Wikipedia contributors 2026a](#ref-wikipedia_composition_of_relations)) is the relation from $A$ to $E$
+> **Definition 2 (Composition of relations)** Let $R$ be a relation from a set $A$ to a set $B$, and $Q$ a relation from $B$ to a set $E$ ([Definition: Relation from one set to another](../chapters/relations.llms.md#def-binary-relation)). The **composition** of $R$ and $Q$ [\[3\]](#ref-wikipedia_composition_of_relations) is the relation from $A$ to $E$
 >
 > $$Q \circ R \stackrel{\text{def}}{=}{\mathopen{}\left\{(a, e) \in A \times E : a \mathrel{R} b \text{ and } b \mathrel{Q} e \text{ for some } b \in B\right\}\mathclose{}}.$$
 >
@@ -140,7 +140,7 @@ Last modified: 2026-12-20 17:56:16 (PST)
 
 > **NOTE:**
 >
-> **Definition 3 (Power of a relation)** Let $R$ be a relation on a set $S$ ([Remark: A relation on a set is a set of pairs](../chapters/relations.llms.md#rem-relation-on-set)). The **powers** of $R$ are the relations $R^n$ on $S$, for integers $n \ge 1$, given by the recursive definition ([Definition 1 in Recursion (Math for Computer Science)](https://morrison-lab.github.io/mcs/chapters/recursion.html#def-recursive-definition))
+> **Definition 3 (Power of a relation)** Let $R$ be a relation on a set $S$ ([Remark: A relation on a set is a set of pairs](../chapters/relations.llms.md#rem-relation-on-set)). The **powers** of $R$ are the relations $R^n$ on $S$, for integers $n \ge 1$, given by the recursive definition ([Definition 1 in Recursion (Mathematics for Computational Sciences)](https://morrison-lab.github.io/mcs/chapters/recursion.html#def-recursive-definition))
 >
 > - base case: $R^1 = R$;
 > - recursive rule: $R^{n + 1} = R^n \circ R$ for $n \ge 1$ ([Definition 2](#def-relation-composition)).
@@ -165,7 +165,7 @@ Last modified: 2026-12-20 17:56:16 (PST)
 
 > **NOTE:**
 >
-> *Proof*. ($\Rightarrow$) Suppose $R$ is transitive, and let $(a, c) \in R^2 = R \circ R$. By the definition of composition ([Definition 2](#def-relation-composition)), $a \mathrel{R} b$ and $b \mathrel{R} c$ for some $b \in S$. Since $R$ is transitive, $a \mathrel{R} c$. So $R^2 \subseteq R$ ([Definition 1 in Subsets (Math for Computer Science)](https://morrison-lab.github.io/mcs/chapters/subsets.html#def-subset)).
+> *Proof*. ($\Rightarrow$) Suppose $R$ is transitive, and let $(a, c) \in R^2 = R \circ R$. By the definition of composition ([Definition 2](#def-relation-composition)), $a \mathrel{R} b$ and $b \mathrel{R} c$ for some $b \in S$. Since $R$ is transitive, $a \mathrel{R} c$. So $R^2 \subseteq R$ ([Definition 1 in Subsets (Mathematics for Computational Sciences)](https://morrison-lab.github.io/mcs/chapters/subsets.html#def-subset)).
 >
 > ($\Leftarrow$) Suppose $R^2 \subseteq R$, and let $a \mathrel{R} b$ and $b \mathrel{R} c$. Then $(a, c) \in R \circ R = R^2$, by the definition of composition, so $(a, c) \in R$. So $R$ is transitive.
 
@@ -194,10 +194,16 @@ Last modified: 2026-12-20 17:56:16 (PST)
 
 # References
 
-Bazett, Trefor. n.d. *Discrete Math (Full Course: Sets, Logic, Proofs, Probability, Graph Theory, Etc)*. YouTube playlist. <https://www.youtube.com/playlist?list=PLHXZ9OQGMqxersk8fUxiUMSIx0DBqsKZS>.
+\[1\]
 
-Wikipedia contributors. 2026a. *Composition of Relations — Wikipedia, the Free Encyclopedia*. <https://en.wikipedia.org/wiki/Composition_of_relations>.
+Wikipedia contributors, “Converse relation — Wikipedia, the free encyclopedia.” 2026. Available: <https://en.wikipedia.org/wiki/Converse_relation>
 
-Wikipedia contributors. 2026b. *Converse Relation — Wikipedia, the Free Encyclopedia*. <https://en.wikipedia.org/wiki/Converse_relation>.
+\[2\]
+
+T. Bazett, “Discrete math (full course: Sets, logic, proofs, probability, graph theory, etc).” YouTube playlist. Available: <https://www.youtube.com/playlist?list=PLHXZ9OQGMqxersk8fUxiUMSIx0DBqsKZS>
+
+\[3\]
+
+Wikipedia contributors, “Composition of relations — Wikipedia, the free encyclopedia.” 2026. Available: <https://en.wikipedia.org/wiki/Composition_of_relations>
 
 Back to top

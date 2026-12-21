@@ -6,11 +6,11 @@ Graph coloring, the chromatic number, and Hall’s theorem
 
 Published
 
-Last modified: 2026-12-20 17:56:16 (PST)
+Last modified: 2026-12-20 22:02:47 (PST)
 
 > **NOTE:**
 >
-> The definitions of a [coloring](#def-coloring), the [chromatic number](#def-chromatic-number) and a [matching](#def-matching), the bound on the chromatic number by the largest [degree](../chapters/graphs.llms.md#def-degree), and the statement and the structure of the proof of Hall’s theorem follow Sections 15.2 and 15.3 of Koltun ([2008](#ref-koltun2008cs103x)). The examples and the exercises are new.
+> The definitions of a [coloring](#def-coloring), the [chromatic number](#def-chromatic-number) and a [matching](#def-matching), the bound on the chromatic number by the largest [degree](../chapters/graphs.llms.md#def-degree), and the statement and the structure of the proof of Hall’s theorem follow Sections 15.2 and 15.3 of Koltun [\[1\]](#ref-koltun2008cs103x). The examples and the exercises are new.
 
 # 1 Coloring
 
@@ -28,11 +28,11 @@ Last modified: 2026-12-20 17:56:16 (PST)
 
 > **NOTE:**
 >
-> **Definition 1 (Coloring)** Let $G = (V, E)$ be a [graph](../chapters/graphs.llms.md#def-graph-vertices-edges), and let $k$ be a [positive integer](https://morrison-lab.github.io/mcs/chapters/divisibility.html#def-positive-integer). A $k$-coloring of $G$ ([Koltun 2008, sec. 15.2](#ref-koltun2008cs103x)) is a [function](https://morrison-lab.github.io/mcs/chapters/functions.html#def-function) $c$ from $V$ to ${\mathopen{}\left\{1, 2, \ldots, k\right\}\mathclose{}}$ that gives the two endpoints of every [edge](../chapters/graphs.llms.md#def-graph-vertices-edges) different values, called *colors*. $G$ is $k$-colorable if it has a $k$-coloring.
+> **Definition 1 (Coloring)** Let $G = (V, E)$ be a [graph](../chapters/graphs.llms.md#def-graph-vertices-edges), and let $k$ be a [positive integer](https://morrison-lab.github.io/mcs/chapters/divisibility.html#def-positive-integer). A $k$-coloring of $G$ [\[1, Sec. 15.2\]](#ref-koltun2008cs103x) is a [function](https://morrison-lab.github.io/mcs/chapters/functions.html#def-function) $c$ from $V$ to ${\mathopen{}\left\{1, 2, \ldots, k\right\}\mathclose{}}$ that gives the two endpoints of every [edge](../chapters/graphs.llms.md#def-graph-vertices-edges) different values, called *colors*. $G$ is $k$-colorable if it has a $k$-coloring.
 
 > **NOTE:**
 >
-> **Definition 2 (Chromatic number)** The **[chromatic number](https://en.wiktionary.org/wiki/chromatic_number)** $\chi(G)$ of a [graph](../chapters/graphs.llms.md#def-graph-vertices-edges) $G$ with no [loops](../chapters/graphs.llms.md#def-graph-loop) ([Koltun 2008, sec. 15.2](#ref-koltun2008cs103x)) is the smallest [positive integer](https://morrison-lab.github.io/mcs/chapters/divisibility.html#def-positive-integer) $k$ such that $G$ is $k$-colorable.
+> **Definition 2 (Chromatic number)** The **[chromatic number](https://en.wiktionary.org/wiki/chromatic_number)** $\chi(G)$ of a [graph](../chapters/graphs.llms.md#def-graph-vertices-edges) $G$ with no [loops](../chapters/graphs.llms.md#def-graph-loop) [\[1, Sec. 15.2\]](#ref-koltun2008cs103x) is the smallest [positive integer](https://morrison-lab.github.io/mcs/chapters/divisibility.html#def-positive-integer) $k$ such that $G$ is $k$-colorable.
 
 > **NOTE:**
 >
@@ -51,7 +51,7 @@ Last modified: 2026-12-20 17:56:16 (PST)
 
 > **NOTE:**
 >
-> **Theorem 1 (A graph whose degrees are at most** $k$ is $(k + 1)$-colorable) Let $k$ be a [nonnegative integer](https://morrison-lab.github.io/mcs/chapters/sets.html#def-nonnegative-integers), and let $G$ be a [graph](../chapters/graphs.llms.md#def-graph-vertices-edges) with no [loops](../chapters/graphs.llms.md#def-graph-loop) in which every vertex has [degree](../chapters/graphs.llms.md#def-degree) at most $k$. Then $G$ is $(k + 1)$-colorable ([Koltun 2008](#ref-koltun2008cs103x), Proposition 15.2.1), so its [chromatic number](#def-chromatic-number) satisfies
+> **Theorem 1 (A graph whose degrees are at most** $k$ is $(k + 1)$-colorable) Let $k$ be a [nonnegative integer](https://morrison-lab.github.io/mcs/chapters/sets.html#def-nonnegative-integers), and let $G$ be a [graph](../chapters/graphs.llms.md#def-graph-vertices-edges) with no [loops](../chapters/graphs.llms.md#def-graph-loop) in which every vertex has [degree](../chapters/graphs.llms.md#def-degree) at most $k$. Then $G$ is $(k + 1)$-colorable [\[1\]](#ref-koltun2008cs103x), Proposition 15.2.1, so its [chromatic number](#def-chromatic-number) satisfies
 >
 > $$\chi(G) \le k + 1.
 > \tag{1}$$
@@ -82,7 +82,7 @@ Last modified: 2026-12-20 17:56:16 (PST)
 >
 > **Theorem 2 (A graph is bipartite exactly when it is 2-colorable)**  
 >
-> A [graph](../chapters/graphs.llms.md#def-graph-vertices-edges) $G$ is [bipartite](../chapters/special-graphs.llms.md#def-bipartite) exactly when it is [2-colorable](#def-coloring) ([Koltun 2008, sec. 15.3](#ref-koltun2008cs103x)):
+> A [graph](../chapters/graphs.llms.md#def-graph-vertices-edges) $G$ is [bipartite](../chapters/special-graphs.llms.md#def-bipartite) exactly when it is [2-colorable](#def-coloring) [\[1, Sec. 15.3\]](#ref-koltun2008cs103x):
 >
 > $$\mathopen{}\left(G \text{ is bipartite}\right)\mathclose{} \iff \mathopen{}\left(G \text{ is 2-colorable}\right)\mathclose{}.
 > \tag{2}$$
@@ -120,7 +120,7 @@ Last modified: 2026-12-20 17:56:16 (PST)
 
 > **NOTE:**
 >
-> **Definition 3 (Matching)** Let $G = (V, E)$ be a [graph](../chapters/graphs.llms.md#def-graph-vertices-edges). A **[matching](https://en.wiktionary.org/wiki/matching)** in $G$ ([Koltun 2008](#ref-koltun2008cs103x), Definition 15.3.3) is a [set](https://morrison-lab.github.io/mcs/chapters/sets.html#def-set) $M \subseteq E$ of [edges](../chapters/graphs.llms.md#def-graph-vertices-edges), none of them a [loop](../chapters/graphs.llms.md#def-graph-loop), such that no two edges of $M$ share an endpoint.
+> **Definition 3 (Matching)** Let $G = (V, E)$ be a [graph](../chapters/graphs.llms.md#def-graph-vertices-edges). A **[matching](https://en.wiktionary.org/wiki/matching)** in $G$ [\[1\]](#ref-koltun2008cs103x), Definition 15.3.3 is a [set](https://morrison-lab.github.io/mcs/chapters/sets.html#def-set) $M \subseteq E$ of [edges](../chapters/graphs.llms.md#def-graph-vertices-edges), none of them a [loop](../chapters/graphs.llms.md#def-graph-loop), such that no two edges of $M$ share an endpoint.
 
 > **NOTE:**
 >
@@ -128,7 +128,7 @@ Last modified: 2026-12-20 17:56:16 (PST)
 
 > **NOTE:**
 >
-> **Definition 5 (Perfect matching)** A [matching](#def-matching) $M$ in a [graph](../chapters/graphs.llms.md#def-graph-vertices-edges) $G$ is a **[perfect matching](https://en.wikipedia.org/wiki/Perfect_matching)** ([Koltun 2008, sec. 15.3](#ref-koltun2008cs103x)) if it [covers](#def-matching-cover) every vertex of $G$.
+> **Definition 5 (Perfect matching)** A [matching](#def-matching) $M$ in a [graph](../chapters/graphs.llms.md#def-graph-vertices-edges) $G$ is a **[perfect matching](https://en.wikipedia.org/wiki/Perfect_matching)** [\[1, Sec. 15.3\]](#ref-koltun2008cs103x) if it [covers](#def-matching-cover) every vertex of $G$.
 
 > **NOTE:**
 >
@@ -144,7 +144,7 @@ Last modified: 2026-12-20 17:56:16 (PST)
 >
 > **Definition 6 (Hall’s condition)**  
 >
-> Let $G$ be a [bipartite graph](../chapters/special-graphs.llms.md#def-bipartite), and denote its sides $V_1$ and $V_2$ by $X$ and $Y$. For a set $S \subseteq X$, let $N(S)$ be the set of vertices [adjacent](../chapters/graphs.llms.md#def-adjacent) to at least one vertex of $S$, called the *neighbors* of $S$. $G$ meets **Hall’s condition** ([Koltun 2008, sec. 15.3](#ref-koltun2008cs103x)) if every subset of $X$ has at least as many neighbors as members:
+> Let $G$ be a [bipartite graph](../chapters/special-graphs.llms.md#def-bipartite), and denote its sides $V_1$ and $V_2$ by $X$ and $Y$. For a set $S \subseteq X$, let $N(S)$ be the set of vertices [adjacent](../chapters/graphs.llms.md#def-adjacent) to at least one vertex of $S$, called the *neighbors* of $S$. $G$ meets **Hall’s condition** [\[1, Sec. 15.3\]](#ref-koltun2008cs103x) if every subset of $X$ has at least as many neighbors as members:
 >
 > $${\mathopen{}\left|N(S)\right|\mathclose{}} \ge {\mathopen{}\left|S\right|\mathclose{}} \text{ for every } S \subseteq X.
 > \tag{3}$$
@@ -161,7 +161,7 @@ Last modified: 2026-12-20 17:56:16 (PST)
 
 > **NOTE:**
 >
-> **Theorem 3 (Hall’s theorem: a matching covers one side exactly when every set of its vertices has enough neighbors)** Let $G$ be a [bipartite graph](../chapters/special-graphs.llms.md#def-bipartite) with sides $X$ and $Y$ and neighbor sets $N(S)$, as in [Definition 6](#def-hall-condition). Then $G$ has a [matching](#def-matching) that [covers](#def-matching-cover) every vertex of $X$ exactly when $G$ meets [Hall’s condition](#def-hall-condition) ([Koltun 2008](#ref-koltun2008cs103x), Theorem 15.3.4):
+> **Theorem 3 (Hall’s theorem: a matching covers one side exactly when every set of its vertices has enough neighbors)** Let $G$ be a [bipartite graph](../chapters/special-graphs.llms.md#def-bipartite) with sides $X$ and $Y$ and neighbor sets $N(S)$, as in [Definition 6](#def-hall-condition). Then $G$ has a [matching](#def-matching) that [covers](#def-matching-cover) every vertex of $X$ exactly when $G$ meets [Hall’s condition](#def-hall-condition) [\[1\]](#ref-koltun2008cs103x), Theorem 15.3.4:
 >
 > $$\mathopen{}\left(\text{some matching covers } X\right)\mathclose{}
 > \iff
@@ -228,6 +228,8 @@ Last modified: 2026-12-20 17:56:16 (PST)
 
 # References
 
-Koltun, Vladlen. 2008. *Discrete Structures Lecture Notes*. Stanford University, CS 103X. <https://web.stanford.edu/class/cs103x/cs103x-notes.pdf>.
+\[1\]
+
+V. Koltun, “Discrete structures lecture notes.” Stanford University, CS 103X, 2008. Available: <https://web.stanford.edu/class/cs103x/cs103x-notes.pdf>
 
 Back to top

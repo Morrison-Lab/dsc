@@ -6,7 +6,7 @@ Equivalence relations, equivalence classes, and the partitions they make
 
 Published
 
-Last modified: 2026-12-20 17:56:16 (PST)
+Last modified: 2026-12-20 22:02:47 (PST)
 
 > **NOTE:**
 >
@@ -24,15 +24,15 @@ Last modified: 2026-12-20 17:56:16 (PST)
 
 > **NOTE:**
 >
-> **Definition 1 (Equivalence relation)** Let $\sim$ be a [relation](https://morrison-lab.github.io/mcs/chapters/functions.html#def-relation) on a [set](https://morrison-lab.github.io/mcs/chapters/sets.html#def-set) $S$. The relation $\sim$ is an **[equivalence relation](https://en.wiktionary.org/wiki/equivalence_relation)** ([Wikipedia contributors 2026b](#ref-wikipedia_equivalence_relation)) if it is [reflexive](../chapters/relation-properties.llms.md#def-reflexive), [symmetric](../chapters/relation-properties.llms.md#def-symmetric-relation), and [transitive](../chapters/relation-properties.llms.md#def-transitive).
+> **Definition 1 (Equivalence relation)** Let $\sim$ be a [relation](https://morrison-lab.github.io/mcs/chapters/functions.html#def-relation) on a [set](https://morrison-lab.github.io/mcs/chapters/sets.html#def-set) $S$. The relation $\sim$ is an **[equivalence relation](https://en.wiktionary.org/wiki/equivalence_relation)** [\[1\]](#ref-wikipedia_equivalence_relation) if it is [reflexive](../chapters/relation-properties.llms.md#def-reflexive), [symmetric](../chapters/relation-properties.llms.md#def-symmetric-relation), and [transitive](../chapters/relation-properties.llms.md#def-transitive).
 
 > **NOTE:**
 >
-> Trefor Bazett defines equivalence relations in [Equivalence Relations](https://www.youtube.com/watch?v=T6RUxvJR8i4) (5 min) ([n.d.](#ref-bazettdiscrete)).
+> Trefor Bazett defines equivalence relations in [Equivalence Relations](https://www.youtube.com/watch?v=T6RUxvJR8i4) (5 min) [\[2\]](#ref-bazettdiscrete).
 
 > **NOTE:**
 >
-> **Example 1 (Having the same length is an equivalence relation)** The relation $\sim$ of [Exercise 1](#exr-same-length) is an equivalence relation ([Definition 1](#def-equivalence-relation)). Write $\operatorname{len}(a)$ for the length of the word $a$, its number of letters, as for the length of a list ([Definition 7 in Recursion (Math for Computer Science)](https://morrison-lab.github.io/mcs/chapters/recursion.html#def-list-length)), so that $a \sim b$ means $\operatorname{len}(a) = \operatorname{len}(b)$.
+> **Example 1 (Having the same length is an equivalence relation)** The relation $\sim$ of [Exercise 1](#exr-same-length) is an equivalence relation ([Definition 1](#def-equivalence-relation)). Write $\operatorname{len}(a)$ for the length of the word $a$, its number of letters, as for the length of a list ([Definition 7 in Recursion (Mathematics for Computational Sciences)](https://morrison-lab.github.io/mcs/chapters/recursion.html#def-list-length)), so that $a \sim b$ means $\operatorname{len}(a) = \operatorname{len}(b)$.
 >
 > **Reflexive.** For each word $a$, $\operatorname{len}(a) = \operatorname{len}(a)$, so $a \sim a$ ([Definition: Reflexive relation](../chapters/relation-properties.llms.md#def-reflexive)).
 >
@@ -46,7 +46,7 @@ Last modified: 2026-12-20 17:56:16 (PST)
 >
 > **Theorem 1 (Having the same value is an equivalence relation )**  
 >
-> Let $f : A \to B$ be a function ([Definition 1 in Functions (Math for Computer Science)](https://morrison-lab.github.io/mcs/chapters/functions.html#def-function)), and on $A$ let $a \sim a'$ when $f(a) = f(a')$. Then $\sim$ is an equivalence relation ([Definition 1](#def-equivalence-relation)).
+> Let $f : A \to B$ be a function ([Definition 1 in Functions (Mathematics for Computational Sciences)](https://morrison-lab.github.io/mcs/chapters/functions.html#def-function)), and on $A$ let $a \sim a'$ when $f(a) = f(a')$. Then $\sim$ is an equivalence relation ([Definition 1](#def-equivalence-relation)).
 
 > **NOTE:**
 >
@@ -60,7 +60,7 @@ Last modified: 2026-12-20 17:56:16 (PST)
 
 > **NOTE:**
 >
-> **Example 2 (Real numbers that differ by an integer)** On the real numbers $\mathbb{R}$, let $x \sim y$ when $x - y$ is an integer ([Definition 1 in Divisibility (Math for Computer Science)](https://morrison-lab.github.io/mcs/chapters/divisibility.html#def-integers)). For example, $3.25 \sim 0.25$, since $3.25 - 0.25 = 3$, but $0.75 \not\sim 0.25$, since $0.75 - 0.25 = 0.5$. The relation $\sim$ is an equivalence relation ([Definition 1](#def-equivalence-relation)).
+> **Example 2 (Real numbers that differ by an integer)** On the real numbers $\mathbb{R}$, let $x \sim y$ when $x - y$ is an integer ([Definition 1 in Divisibility (Mathematics for Computational Sciences)](https://morrison-lab.github.io/mcs/chapters/divisibility.html#def-integers)). For example, $3.25 \sim 0.25$, since $3.25 - 0.25 = 3$, but $0.75 \not\sim 0.25$, since $0.75 - 0.25 = 0.5$. The relation $\sim$ is an equivalence relation ([Definition 1](#def-equivalence-relation)).
 >
 > **Reflexive.** For every real number $x$, $x - x = 0$, which is an integer, so $x \sim x$.
 >
@@ -119,7 +119,7 @@ Last modified: 2026-12-20 17:56:16 (PST)
 
 > **NOTE:**
 >
-> **Definition 2 (Equivalence class)** Let $\sim$ be an [equivalence relation](#def-equivalence-relation) on a [set](https://morrison-lab.github.io/mcs/chapters/sets.html#def-set) $S$, and let $a \in S$. The **[equivalence class](https://en.wiktionary.org/wiki/equivalence_class)** ([Wikipedia contributors 2026a](#ref-wikipedia_equivalence_class)) of $a$ is the set of elements of $S$ related to $a$:
+> **Definition 2 (Equivalence class)** Let $\sim$ be an [equivalence relation](#def-equivalence-relation) on a [set](https://morrison-lab.github.io/mcs/chapters/sets.html#def-set) $S$, and let $a \in S$. The **[equivalence class](https://en.wiktionary.org/wiki/equivalence_class)** [\[3\]](#ref-wikipedia_equivalence_class) of $a$ is the set of elements of $S$ related to $a$:
 >
 > $$[a] \stackrel{\text{def}}{=}{\mathopen{}\left\{b \in S : b \sim a\right\}\mathclose{}}.$$
 
@@ -159,7 +159,7 @@ Last modified: 2026-12-20 17:56:16 (PST)
 >
 > *Proof*. ($\Leftarrow$) Suppose $[a] = [b]$. Since $\sim$ is reflexive, $a \sim a$, so $a \in [a]$. So $a \in [b]$, which means $a \sim b$.
 >
-> ($\Rightarrow$) Suppose $a \sim b$. We show $[a] = [b]$ by double inclusion ([Theorem 2 in Proofs with Sets (Math for Computer Science)](https://morrison-lab.github.io/mcs/chapters/set-proofs.html#thm-double-inclusion)).
+> ($\Rightarrow$) Suppose $a \sim b$. We show $[a] = [b]$ by double inclusion ([Theorem 2 in Proofs with Sets (Mathematics for Computational Sciences)](https://morrison-lab.github.io/mcs/chapters/set-proofs.html#thm-double-inclusion)).
 >
 > - Let $x \in [a]$, so $x \sim a$. Since $a \sim b$ and $\sim$ is transitive, $x \sim b$, so $x \in [b]$. So $[a] \subseteq [b]$.
 > - Let $x \in [b]$, so $x \sim b$. Since $\sim$ is symmetric, $a \sim b$ gives $b \sim a$, and then transitivity gives $x \sim a$, so $x \in [a]$. So $[b] \subseteq [a]$.
@@ -184,10 +184,10 @@ Last modified: 2026-12-20 17:56:16 (PST)
 
 > **NOTE:**
 >
-> **Definition 3 (Partition of a set)** Let $S$ be a set. A **partition** of $S$ ([Wikipedia contributors 2026c](#ref-wikipedia_partition_of_a_set)) is a collection $\mathcal{C}$ ([Definition 13 in Subsets (Math for Computer Science)](https://morrison-lab.github.io/mcs/chapters/subsets.html#def-collection)) of subsets of $S$ such that
+> **Definition 3 (Partition of a set)** Let $S$ be a set. A **partition** of $S$ [\[4\]](#ref-wikipedia_partition_of_a_set) is a collection $\mathcal{C}$ ([Definition 13 in Subsets (Mathematics for Computational Sciences)](https://morrison-lab.github.io/mcs/chapters/subsets.html#def-collection)) of subsets of $S$ such that
 >
 > - every set in $\mathcal{C}$ is nonempty;
-> - any two different sets in $\mathcal{C}$ are disjoint: their intersection ([Definition 3 in Set Operations (Math for Computer Science)](https://morrison-lab.github.io/mcs/chapters/set-operations.html#def-intersection)) is empty;
+> - any two different sets in $\mathcal{C}$ are disjoint: their intersection ([Definition 3 in Set Operations (Mathematics for Computational Sciences)](https://morrison-lab.github.io/mcs/chapters/set-operations.html#def-intersection)) is empty;
 > - every element of $S$ is in some set in $\mathcal{C}$.
 >
 > So each element of $S$ is in exactly one set in $\mathcal{C}$.
@@ -199,7 +199,7 @@ Last modified: 2026-12-20 17:56:16 (PST)
 > - The four groups of [Solution 2](#sol-first-letter) are a partition ([Definition 3](#def-set-partition)) of $K$.
 > - The collection ${\mathopen{}\left\{{\mathopen{}\left\{\text{if}, \text{let}\right\}\mathclose{}}, {\mathopen{}\left\{\text{let}, \text{list}, \text{cond}, \text{cons}, \text{define}\right\}\mathclose{}}\right\}\mathclose{}}$ is not a partition of $K$, since let is in both of its sets.
 > - The collection ${\mathopen{}\left\{{\mathopen{}\left\{\text{if}\right\}\mathclose{}}, {\mathopen{}\left\{\text{let}, \text{list}\right\}\mathclose{}}, {\mathopen{}\left\{\text{cond}, \text{cons}\right\}\mathclose{}}\right\}\mathclose{}}$ is not a partition of $K$, since define is in none of its sets.
-> - The set of even integers and the set of odd integers ([Definition 5 in Divisibility (Math for Computer Science)](https://morrison-lab.github.io/mcs/chapters/divisibility.html#def-even-odd)) form a partition of $\mathbb{Z}$, since every integer is even or odd, and none is both.
+> - The set of even integers and the set of odd integers ([Definition 5 in Divisibility (Mathematics for Computational Sciences)](https://morrison-lab.github.io/mcs/chapters/divisibility.html#def-even-odd)) form a partition of $\mathbb{Z}$, since every integer is even or odd, and none is both.
 
 > **NOTE:**
 >
@@ -261,7 +261,7 @@ Last modified: 2026-12-20 17:56:16 (PST)
 >
 > **Example 9 (The three classes of congruence modulo 3)**  
 >
-> By [Theorem 1 in Divisibility (Math for Computer Science)](https://morrison-lab.github.io/mcs/chapters/divisibility.html#thm-quotient-remainder), every [integer](https://morrison-lab.github.io/mcs/chapters/divisibility.html#def-integers) has exactly one [remainder](https://morrison-lab.github.io/mcs/chapters/divisibility.html#def-remainder) modulo $3$, and it is $0$, $1$ or $2$. So the sets
+> By [Theorem 1 in Divisibility (Mathematics for Computational Sciences)](https://morrison-lab.github.io/mcs/chapters/divisibility.html#thm-quotient-remainder), every [integer](https://morrison-lab.github.io/mcs/chapters/divisibility.html#def-integers) has exactly one [remainder](https://morrison-lab.github.io/mcs/chapters/divisibility.html#def-remainder) modulo $3$, and it is $0$, $1$ or $2$. So the sets
 >
 > $$\begin{aligned}
 > R_0 &= \mathopen{}\left\{\ldots, -6, -3, 0, 3, 6, \ldots\right\}\mathclose{}, \\
@@ -306,12 +306,20 @@ Last modified: 2026-12-20 17:56:16 (PST)
 
 # References
 
-Bazett, Trefor. n.d. *Discrete Math (Full Course: Sets, Logic, Proofs, Probability, Graph Theory, Etc)*. YouTube playlist. <https://www.youtube.com/playlist?list=PLHXZ9OQGMqxersk8fUxiUMSIx0DBqsKZS>.
+\[1\]
 
-Wikipedia contributors. 2026a. *Equivalence Class — Wikipedia, the Free Encyclopedia*. <https://en.wikipedia.org/wiki/Equivalence_class>.
+Wikipedia contributors, “Equivalence relation — Wikipedia, the free encyclopedia.” 2026. Available: <https://en.wikipedia.org/wiki/Equivalence_relation>
 
-Wikipedia contributors. 2026b. *Equivalence Relation — Wikipedia, the Free Encyclopedia*. <https://en.wikipedia.org/wiki/Equivalence_relation>.
+\[2\]
 
-Wikipedia contributors. 2026c. *Partition of a Set — Wikipedia, the Free Encyclopedia*. <https://en.wikipedia.org/wiki/Partition_of_a_set>.
+T. Bazett, “Discrete math (full course: Sets, logic, proofs, probability, graph theory, etc).” YouTube playlist. Available: <https://www.youtube.com/playlist?list=PLHXZ9OQGMqxersk8fUxiUMSIx0DBqsKZS>
+
+\[3\]
+
+Wikipedia contributors, “Equivalence class — Wikipedia, the free encyclopedia.” 2026. Available: <https://en.wikipedia.org/wiki/Equivalence_class>
+
+\[4\]
+
+Wikipedia contributors, “Partition of a set — Wikipedia, the free encyclopedia.” 2026. Available: <https://en.wikipedia.org/wiki/Partition_of_a_set>
 
 Back to top

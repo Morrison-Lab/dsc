@@ -45,6 +45,7 @@
     div.csl-bib-body { }
     div.csl-entry {
       clear: both;
+      margin-bottom: 0em;
     }
     .hanging-indent div.csl-entry {
       margin-left:2em;
@@ -275,7 +276,7 @@
 <div class="quarto-title-authors">
 </div>
 
-  <p class="date">Last modified: 2026-12-20 17:56:16 (PST)</p>
+  <p class="date">Last modified: 2026-12-20 22:02:47 (PST)</p>
 </section>
 <section class="slide level2">
 
@@ -327,13 +328,13 @@ v, w, x, v, y, x, z, y, w.
 <section class="slide level2">
 
 <div id="def-euler-circuit" class="theorem definition">
-<p><span class="theorem-title"><strong>Definition 1 (Euler circuit)</strong></span> An <strong><a href="https://en.wikipedia.org/wiki/Euler_circuit">Euler circuit</a></strong> of a graph (<a href="../chapters/graphs.html#def-graph-vertices-edges">Definition: Graph</a>) <span class="citation" data-cites="wikipedia_eulerian_path">(<a href="#/references" role="doc-biblioref" onclick="">Wikipedia contributors 2026a</a>)</span> is a circuit (<a href="../chapters/walks.html#def-circuit">Definition: Circuit</a>) that contains every edge of the graph. Since a circuit is a trail, it contains each edge exactly once.</p>
+<p><span class="theorem-title"><strong>Definition 1 (Euler circuit)</strong></span> An <strong><a href="https://en.wikipedia.org/wiki/Euler_circuit">Euler circuit</a></strong> of a graph (<a href="../chapters/graphs.html#def-graph-vertices-edges">Definition: Graph</a>) <span class="citation" data-cites="wikipedia_eulerian_path"><a href="#/references" role="doc-biblioref" onclick="">[1]</a></span> is a circuit (<a href="../chapters/walks.html#def-circuit">Definition: Circuit</a>) that contains every edge of the graph. Since a circuit is a trail, it contains each edge exactly once.</p>
 </div>
 </section>
 <section class="slide level2">
 
 <div id="def-euler-trail" class="theorem definition">
-<p><span class="theorem-title"><strong>Definition 2 (Euler trail)</strong></span> An <strong><a href="https://en.wikipedia.org/wiki/Euler_trail">Euler trail</a></strong> of a graph (<a href="../chapters/graphs.html#def-graph-vertices-edges">Definition: Graph</a>) <span class="citation" data-cites="wikipedia_eulerian_path">(<a href="#/references" role="doc-biblioref" onclick="">Wikipedia contributors 2026a</a>)</span> is a trail (<a href="../chapters/walks.html#def-trail">Definition: Trail</a>) from a vertex <span class="math inline">\(u\)</span> to a different vertex <span class="math inline">\(v\)</span> that contains every edge of the graph.</p>
+<p><span class="theorem-title"><strong>Definition 2 (Euler trail)</strong></span> An <strong><a href="https://en.wikipedia.org/wiki/Euler_trail">Euler trail</a></strong> of a graph (<a href="../chapters/graphs.html#def-graph-vertices-edges">Definition: Graph</a>) <span class="citation" data-cites="wikipedia_eulerian_path"><a href="#/references" role="doc-biblioref" onclick="">[1]</a></span> is a trail (<a href="../chapters/walks.html#def-trail">Definition: Trail</a>) from a vertex <span class="math inline">\(u\)</span> to a different vertex <span class="math inline">\(v\)</span> that contains every edge of the graph.</p>
 </div>
 </section>
 <section class="slide level2">
@@ -372,13 +373,13 @@ v, w, x, v, y, x, z, y, w.
 <section class="slide level2">
 
 <div class="videos">
-<p>Trefor Bazett solves the seven bridges of Konigsberg with Euler paths in <a href="https://www.youtube.com/watch?v=dSK5jTEe-AM">Euler Paths &amp; the 7 Bridges of Konigsberg</a> (6 min) <span class="citation" data-cites="bazettdiscrete">(<a href="#/references" role="doc-biblioref" onclick="">n.d.</a>)</span>.</p>
+<p>Trefor Bazett solves the seven bridges of Konigsberg with Euler paths in <a href="https://www.youtube.com/watch?v=dSK5jTEe-AM">Euler Paths &amp; the 7 Bridges of Konigsberg</a> (6 min) <span class="citation" data-cites="bazettdiscrete"><a href="#/references" role="doc-biblioref" onclick="">[2]</a></span>.</p>
 </div>
 </section>
 <section class="slide level2">
 
 <div id="exm-konigsberg-euler" class="theorem example">
-<p><span class="theorem-title"><strong>Example 2 (No walk over each bridge once)</strong></span> The people of Königsberg asked whether they could walk through the city, cross each bridge exactly once, and come back to where they started. In 1736, Leonhard Euler showed that they could not <span class="citation" data-cites="wikipedia_seven_bridges_of_konigsberg">(<a href="#/references" role="doc-biblioref" onclick="">Wikipedia contributors 2026d</a>)</span>. In the graph of <a href="../chapters/graphs.html#exm-konigsberg">Example: The bridges of Königsberg</a>, such a walk is an Euler circuit (<a href="#/def-euler-circuit" class="quarto-xref">Definition&nbsp;1</a>). The graph is connected (<a href="../chapters/walks.html#def-connected">Definition: Connected graph</a>), since <span class="math inline">\(D\)</span> is adjacent (<a href="../chapters/graphs.html#def-adjacent">Definition: Adjacent vertices (neighbors)</a>) to <span class="math inline">\(A\)</span>, <span class="math inline">\(B\)</span> and <span class="math inline">\(C\)</span>. The degrees are</p>
+<p><span class="theorem-title"><strong>Example 2 (No walk over each bridge once)</strong></span> The people of Königsberg asked whether they could walk through the city, cross each bridge exactly once, and come back to where they started. In 1736, Leonhard Euler showed that they could not <span class="citation" data-cites="wikipedia_seven_bridges_of_konigsberg"><a href="#/references" role="doc-biblioref" onclick="">[3]</a></span>. In the graph of <a href="../chapters/graphs.html#exm-konigsberg">Example: The bridges of Königsberg</a>, such a walk is an Euler circuit (<a href="#/def-euler-circuit" class="quarto-xref">Definition&nbsp;1</a>). The graph is connected (<a href="../chapters/walks.html#def-connected">Definition: Connected graph</a>), since <span class="math inline">\(D\)</span> is adjacent (<a href="../chapters/graphs.html#def-adjacent">Definition: Adjacent vertices (neighbors)</a>) to <span class="math inline">\(A\)</span>, <span class="math inline">\(B\)</span> and <span class="math inline">\(C\)</span>. The degrees are</p>
 <p><span class="math display">\[
 \deg(A) = 5, \quad \deg(B) = 3, \quad \deg(C) = 3, \quad \deg(D) = 3,
 \]</span></p>
@@ -422,7 +423,7 @@ v, w, x, v, y, x, z, y, w.
 <section class="slide level2">
 
 <div id="def-hamiltonian-cycle" class="theorem definition">
-<p><span class="theorem-title"><strong>Definition 3 (Hamiltonian cycle)</strong></span> A <strong><a href="https://en.wiktionary.org/wiki/Hamiltonian_cycle">Hamiltonian cycle</a></strong> of a graph (<a href="../chapters/graphs.html#def-graph-vertices-edges">Definition: Graph</a>) <span class="citation" data-cites="wikipedia_hamiltonian_path">(<a href="#/references" role="doc-biblioref" onclick="">Wikipedia contributors 2026b</a>)</span> is a cycle (<a href="../chapters/walks.html#def-graph-cycle">Definition: Cycle</a>) that contains every vertex of the graph.</p>
+<p><span class="theorem-title"><strong>Definition 3 (Hamiltonian cycle)</strong></span> A <strong><a href="https://en.wiktionary.org/wiki/Hamiltonian_cycle">Hamiltonian cycle</a></strong> of a graph (<a href="../chapters/graphs.html#def-graph-vertices-edges">Definition: Graph</a>) <span class="citation" data-cites="wikipedia_hamiltonian_path"><a href="#/references" role="doc-biblioref" onclick="">[4]</a></span> is a cycle (<a href="../chapters/walks.html#def-graph-cycle">Definition: Cycle</a>) that contains every vertex of the graph.</p>
 </div>
 </section>
 <section class="slide level2">
@@ -438,7 +439,7 @@ v, w, x, v, y, x, z, y, w.
 <section class="slide level2">
 
 <div id="rem-hamiltonian-hard" class="proof remark">
-<p><span class="proof-title"><em>Remark 1</em> (No simple test for Hamiltonian cycles). </span><a href="#/thm-euler-circuit" class="quarto-xref">Theorem&nbsp;1</a> decides whether a connected graph has an Euler circuit by looking at its degrees, which takes one pass through an adjacency list. No test like that is known for Hamiltonian cycles (<a href="#/def-hamiltonian-cycle" class="quarto-xref">Definition&nbsp;3</a>). Deciding whether a graph has one is an NP-complete problem <span class="citation" data-cites="wikipedia_hamiltonian_path_problem">(<a href="#/references" role="doc-biblioref" onclick="">Wikipedia contributors 2026c</a>)</span>: no algorithm is known that decides it in a number of steps bounded by a polynomial in the number of vertices.</p>
+<p><span class="proof-title"><em>Remark 1</em> (No simple test for Hamiltonian cycles). </span><a href="#/thm-euler-circuit" class="quarto-xref">Theorem&nbsp;1</a> decides whether a connected graph has an Euler circuit by looking at its degrees, which takes one pass through an adjacency list. No test like that is known for Hamiltonian cycles (<a href="#/def-hamiltonian-cycle" class="quarto-xref">Definition&nbsp;3</a>). Deciding whether a graph has one is an NP-complete problem <span class="citation" data-cites="wikipedia_hamiltonian_path_problem"><a href="#/references" role="doc-biblioref" onclick="">[5]</a></span>: no algorithm is known that decides it in a number of steps bounded by a polynomial in the number of vertices.</p>
 </div>
 </section></section>
 <section>
@@ -448,21 +449,21 @@ v, w, x, v, y, x, z, y, w.
 </section>
 <section class="slide level2 smaller scrollable" id="references">
 
-<div id="refs" class="references csl-bib-body hanging-indent" role="list">
-<div id="ref-bazettdiscrete" class="csl-entry" role="listitem">
-Bazett, Trefor. n.d. <em>Discrete Math (Full Course: Sets, Logic, Proofs, Probability, Graph Theory, Etc)</em>. YouTube playlist. <a href="https://www.youtube.com/playlist?list=PLHXZ9OQGMqxersk8fUxiUMSIx0DBqsKZS">https://www.youtube.com/playlist?list=PLHXZ9OQGMqxersk8fUxiUMSIx0DBqsKZS</a>.
-</div>
+<div id="refs" class="references csl-bib-body" data-entry-spacing="0" role="list">
 <div id="ref-wikipedia_eulerian_path" class="csl-entry" role="listitem">
-Wikipedia contributors. 2026a. <em>Eulerian Path — <span>Wikipedia</span><span>,</span> the Free Encyclopedia</em>. <a href="https://en.wikipedia.org/wiki/Eulerian_path">https://en.wikipedia.org/wiki/Eulerian_path</a>.
+<div class="csl-left-margin">[1] </div><div class="csl-right-inline">Wikipedia contributors, <span>“Eulerian path — <span>Wikipedia</span><span>,</span> the free encyclopedia.”</span> 2026. Available: <a href="https://en.wikipedia.org/wiki/Eulerian_path">https://en.wikipedia.org/wiki/Eulerian_path</a></div>
 </div>
-<div id="ref-wikipedia_hamiltonian_path" class="csl-entry" role="listitem">
-Wikipedia contributors. 2026b. <em>Hamiltonian Path — <span>Wikipedia</span><span>,</span> the Free Encyclopedia</em>. <a href="https://en.wikipedia.org/wiki/Hamiltonian_path">https://en.wikipedia.org/wiki/Hamiltonian_path</a>.
-</div>
-<div id="ref-wikipedia_hamiltonian_path_problem" class="csl-entry" role="listitem">
-Wikipedia contributors. 2026c. <em>Hamiltonian Path Problem — <span>Wikipedia</span><span>,</span> the Free Encyclopedia</em>. <a href="https://en.wikipedia.org/wiki/Hamiltonian_path_problem">https://en.wikipedia.org/wiki/Hamiltonian_path_problem</a>.
+<div id="ref-bazettdiscrete" class="csl-entry" role="listitem">
+<div class="csl-left-margin">[2] </div><div class="csl-right-inline">T. Bazett, <span>“Discrete math (full course: Sets, logic, proofs, probability, graph theory, etc).”</span> YouTube playlist. Available: <a href="https://www.youtube.com/playlist?list=PLHXZ9OQGMqxersk8fUxiUMSIx0DBqsKZS">https://www.youtube.com/playlist?list=PLHXZ9OQGMqxersk8fUxiUMSIx0DBqsKZS</a></div>
 </div>
 <div id="ref-wikipedia_seven_bridges_of_konigsberg" class="csl-entry" role="listitem">
-Wikipedia contributors. 2026d. <em>Seven Bridges of <span class="nocase">K<span class="nocase">ö</span>nigsberg</span> — <span>Wikipedia</span><span>,</span> the Free Encyclopedia</em>. <a href="https://en.wikipedia.org/wiki/Seven_Bridges_of_K%C3%B6nigsberg">https://en.wikipedia.org/wiki/Seven_Bridges_of_K%C3%B6nigsberg</a>.
+<div class="csl-left-margin">[3] </div><div class="csl-right-inline">Wikipedia contributors, <span>“Seven bridges of <span class="nocase">K<span class="nocase">ö</span>nigsberg</span> — <span>Wikipedia</span><span>,</span> the free encyclopedia.”</span> 2026. Available: <a href="https://en.wikipedia.org/wiki/Seven_Bridges_of_K%C3%B6nigsberg">https://en.wikipedia.org/wiki/Seven_Bridges_of_K%C3%B6nigsberg</a></div>
+</div>
+<div id="ref-wikipedia_hamiltonian_path" class="csl-entry" role="listitem">
+<div class="csl-left-margin">[4] </div><div class="csl-right-inline">Wikipedia contributors, <span>“Hamiltonian path — <span>Wikipedia</span><span>,</span> the free encyclopedia.”</span> 2026. Available: <a href="https://en.wikipedia.org/wiki/Hamiltonian_path">https://en.wikipedia.org/wiki/Hamiltonian_path</a></div>
+</div>
+<div id="ref-wikipedia_hamiltonian_path_problem" class="csl-entry" role="listitem">
+<div class="csl-left-margin">[5] </div><div class="csl-right-inline">Wikipedia contributors, <span>“Hamiltonian path problem — <span>Wikipedia</span><span>,</span> the free encyclopedia.”</span> 2026. Available: <a href="https://en.wikipedia.org/wiki/Hamiltonian_path_problem">https://en.wikipedia.org/wiki/Hamiltonian_path_problem</a></div>
 </div>
 </div>
 

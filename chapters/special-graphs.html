@@ -65,6 +65,7 @@ pre > code.sourceCode > span > a:first-child::before { text-decoration: underlin
 div.csl-bib-body { }
 div.csl-entry {
   clear: both;
+  margin-bottom: 0em;
 }
 .hanging-indent div.csl-entry {
   margin-left:2em;
@@ -210,60 +211,6 @@ div.csl-indent {
 <meta name="rainbow-parens" data-math="true" data-code="*">
 <script type="application/json" id="xref-previews-config">{"kinds":["def","thm","lem","cor","prp","cnj","exm","exr","sol","rem","alg","fig","tbl","lst","eq","sec"],"sites":["https://morrison-lab.github.io/"]}</script>
 <style>
-div.callout-cor.callout {
-  border-left-color: #00838F;
-}
-div.callout-cor.callout-style-default .callout-header {
-  background-color: rgba(0, 131, 143, 0.13);
-}
-div.callout-cor .callout-toggle::before {  background-image: url('data:image/svg+xml,<svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="rgb(33, 37, 41)" class="bi bi-chevron-down" viewBox="0 0 16 16"><path fill-rule="evenodd" d="M1.646 4.646a.5.5 0 0 1 .708 0L8 10.293l5.646-5.647a.5.5 0 0 1 .708.708l-6 6a.5.5 0 0 1-.708 0l-6-6a.5.5 0 0 1 0-.708z"/></svg>');}
-div.callout-cor.callout-style-default .callout-icon::before, div.callout-cor.callout-titled .callout-icon::before {
-  background-image: url('data:image/svg+xml,<svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="%2300838F" class="bi bi-exclamation-triangle" viewBox="0 0 16 16"><path d="M7.938 2.016A.13.13 0 0 1 8.002 2a.13.13 0 0 1 .063.016.146.146 0 0 1 .054.057l6.857 11.667c.036.06.035.124.002.183a.163.163 0 0 1-.054.06.116.116 0 0 1-.066.017H1.146a.115.115 0 0 1-.066-.017.163.163 0 0 1-.054-.06.176.176 0 0 1 .002-.183L7.884 2.073a.147.147 0 0 1 .054-.057zm1.044-.45a1.13 1.13 0 0 0-1.96 0L.165 13.233c-.457.778.091 1.767.98 1.767h13.713c.889 0 1.438-.99.98-1.767L8.982 1.566z"/></svg>');
-}
-div.callout-lem.callout {
-  border-left-color: #1565C0;
-}
-div.callout-lem.callout-style-default .callout-header {
-  background-color: rgba(21, 101, 192, 0.13);
-}
-div.callout-lem .callout-toggle::before {  background-image: url('data:image/svg+xml,<svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="rgb(33, 37, 41)" class="bi bi-chevron-down" viewBox="0 0 16 16"><path fill-rule="evenodd" d="M1.646 4.646a.5.5 0 0 1 .708 0L8 10.293l5.646-5.647a.5.5 0 0 1 .708.708l-6 6a.5.5 0 0 1-.708 0l-6-6a.5.5 0 0 1 0-.708z"/></svg>');}
-div.callout-lem.callout-style-default .callout-icon::before, div.callout-lem.callout-titled .callout-icon::before {
-  background-image: url('data:image/svg+xml,<svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="%231565C0" class="bi bi-exclamation-triangle" viewBox="0 0 16 16"><path d="M7.938 2.016A.13.13 0 0 1 8.002 2a.13.13 0 0 1 .063.016.146.146 0 0 1 .054.057l6.857 11.667c.036.06.035.124.002.183a.163.163 0 0 1-.054.06.116.116 0 0 1-.066.017H1.146a.115.115 0 0 1-.066-.017.163.163 0 0 1-.054-.06.176.176 0 0 1 .002-.183L7.884 2.073a.147.147 0 0 1 .054-.057zm1.044-.45a1.13 1.13 0 0 0-1.96 0L.165 13.233c-.457.778.091 1.767.98 1.767h13.713c.889 0 1.438-.99.98-1.767L8.982 1.566z"/></svg>');
-}
-div.callout-proof.callout {
-  border-left-color: #37474F;
-}
-div.callout-proof.callout-style-default .callout-header {
-  background-color: rgba(55, 71, 79, 0.13);
-}
-div.callout-proof .callout-toggle::before {  background-image: url('data:image/svg+xml,<svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="rgb(33, 37, 41)" class="bi bi-chevron-down" viewBox="0 0 16 16"><path fill-rule="evenodd" d="M1.646 4.646a.5.5 0 0 1 .708 0L8 10.293l5.646-5.647a.5.5 0 0 1 .708.708l-6 6a.5.5 0 0 1-.708 0l-6-6a.5.5 0 0 1 0-.708z"/></svg>');}
-div.callout-proof.callout-style-default .callout-icon::before, div.callout-proof.callout-titled .callout-icon::before {
-  background-image: url('data:image/svg+xml,<svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="%2337474F" class="bi bi-exclamation-triangle" viewBox="0 0 16 16"><path d="M7.938 2.016A.13.13 0 0 1 8.002 2a.13.13 0 0 1 .063.016.146.146 0 0 1 .054.057l6.857 11.667c.036.06.035.124.002.183a.163.163 0 0 1-.054.06.116.116 0 0 1-.066.017H1.146a.115.115 0 0 1-.066-.017.163.163 0 0 1-.054-.06.176.176 0 0 1 .002-.183L7.884 2.073a.147.147 0 0 1 .054-.057zm1.044-.45a1.13 1.13 0 0 0-1.96 0L.165 13.233c-.457.778.091 1.767.98 1.767h13.713c.889 0 1.438-.99.98-1.767L8.982 1.566z"/></svg>');
-}
-div.callout-videos.callout {
-  border-left-color: #283593;
-}
-div.callout-videos.callout-style-default .callout-header {
-  background-color: rgba(40, 53, 147, 0.13);
-}
-div.callout-videos .callout-toggle::before {  background-image: url('data:image/svg+xml,<svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="rgb(33, 37, 41)" class="bi bi-chevron-down" viewBox="0 0 16 16"><path fill-rule="evenodd" d="M1.646 4.646a.5.5 0 0 1 .708 0L8 10.293l5.646-5.647a.5.5 0 0 1 .708.708l-6 6a.5.5 0 0 1-.708 0l-6-6a.5.5 0 0 1 0-.708z"/></svg>');}
-div.callout-videos.callout-style-default .callout-icon::before, div.callout-videos.callout-titled .callout-icon::before {
-  font-family: 'Font Awesome 7 Free';
-  font-weight: 900;
-  font-style: normal;
-  content: '\f144' !important;
-  background-image: none;
-}
-div.callout-prp.callout {
-  border-left-color: #827717;
-}
-div.callout-prp.callout-style-default .callout-header {
-  background-color: rgba(130, 119, 23, 0.13);
-}
-div.callout-prp .callout-toggle::before {  background-image: url('data:image/svg+xml,<svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="rgb(33, 37, 41)" class="bi bi-chevron-down" viewBox="0 0 16 16"><path fill-rule="evenodd" d="M1.646 4.646a.5.5 0 0 1 .708 0L8 10.293l5.646-5.647a.5.5 0 0 1 .708.708l-6 6a.5.5 0 0 1-.708 0l-6-6a.5.5 0 0 1 0-.708z"/></svg>');}
-div.callout-prp.callout-style-default .callout-icon::before, div.callout-prp.callout-titled .callout-icon::before {
-  background-image: url('data:image/svg+xml,<svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="%23827717" class="bi bi-exclamation-triangle" viewBox="0 0 16 16"><path d="M7.938 2.016A.13.13 0 0 1 8.002 2a.13.13 0 0 1 .063.016.146.146 0 0 1 .054.057l6.857 11.667c.036.06.035.124.002.183a.163.163 0 0 1-.054.06.116.116 0 0 1-.066.017H1.146a.115.115 0 0 1-.066-.017.163.163 0 0 1-.054-.06.176.176 0 0 1 .002-.183L7.884 2.073a.147.147 0 0 1 .054-.057zm1.044-.45a1.13 1.13 0 0 0-1.96 0L.165 13.233c-.457.778.091 1.767.98 1.767h13.713c.889 0 1.438-.99.98-1.767L8.982 1.566z"/></svg>');
-}
 div.callout-def.callout {
   border-left-color: #1B5E20;
 }
@@ -283,6 +230,20 @@ div.callout-exm.callout-style-default .callout-header {
 div.callout-exm .callout-toggle::before {  background-image: url('data:image/svg+xml,<svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="rgb(33, 37, 41)" class="bi bi-chevron-down" viewBox="0 0 16 16"><path fill-rule="evenodd" d="M1.646 4.646a.5.5 0 0 1 .708 0L8 10.293l5.646-5.647a.5.5 0 0 1 .708.708l-6 6a.5.5 0 0 1-.708 0l-6-6a.5.5 0 0 1 0-.708z"/></svg>');}
 div.callout-exm.callout-style-default .callout-icon::before, div.callout-exm.callout-titled .callout-icon::before {
   background-image: url('data:image/svg+xml,<svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="%236A1B9A" class="bi bi-exclamation-triangle" viewBox="0 0 16 16"><path d="M7.938 2.016A.13.13 0 0 1 8.002 2a.13.13 0 0 1 .063.016.146.146 0 0 1 .054.057l6.857 11.667c.036.06.035.124.002.183a.163.163 0 0 1-.054.06.116.116 0 0 1-.066.017H1.146a.115.115 0 0 1-.066-.017.163.163 0 0 1-.054-.06.176.176 0 0 1 .002-.183L7.884 2.073a.147.147 0 0 1 .054-.057zm1.044-.45a1.13 1.13 0 0 0-1.96 0L.165 13.233c-.457.778.091 1.767.98 1.767h13.713c.889 0 1.438-.99.98-1.767L8.982 1.566z"/></svg>');
+}
+div.callout-videos.callout {
+  border-left-color: #283593;
+}
+div.callout-videos.callout-style-default .callout-header {
+  background-color: rgba(40, 53, 147, 0.13);
+}
+div.callout-videos .callout-toggle::before {  background-image: url('data:image/svg+xml,<svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="rgb(33, 37, 41)" class="bi bi-chevron-down" viewBox="0 0 16 16"><path fill-rule="evenodd" d="M1.646 4.646a.5.5 0 0 1 .708 0L8 10.293l5.646-5.647a.5.5 0 0 1 .708.708l-6 6a.5.5 0 0 1-.708 0l-6-6a.5.5 0 0 1 0-.708z"/></svg>');}
+div.callout-videos.callout-style-default .callout-icon::before, div.callout-videos.callout-titled .callout-icon::before {
+  font-family: 'Font Awesome 7 Free';
+  font-weight: 900;
+  font-style: normal;
+  content: '\f144' !important;
+  background-image: none;
 }
 div.callout-exr.callout {
   border-left-color: #FFA500;
@@ -308,6 +269,16 @@ div.callout-reading.callout-style-default .callout-icon::before, div.callout-rea
   content: '\f518' !important;
   background-image: none;
 }
+div.callout-proof.callout {
+  border-left-color: #37474F;
+}
+div.callout-proof.callout-style-default .callout-header {
+  background-color: rgba(55, 71, 79, 0.13);
+}
+div.callout-proof .callout-toggle::before {  background-image: url('data:image/svg+xml,<svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="rgb(33, 37, 41)" class="bi bi-chevron-down" viewBox="0 0 16 16"><path fill-rule="evenodd" d="M1.646 4.646a.5.5 0 0 1 .708 0L8 10.293l5.646-5.647a.5.5 0 0 1 .708.708l-6 6a.5.5 0 0 1-.708 0l-6-6a.5.5 0 0 1 0-.708z"/></svg>');}
+div.callout-proof.callout-style-default .callout-icon::before, div.callout-proof.callout-titled .callout-icon::before {
+  background-image: url('data:image/svg+xml,<svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="%2337474F" class="bi bi-exclamation-triangle" viewBox="0 0 16 16"><path d="M7.938 2.016A.13.13 0 0 1 8.002 2a.13.13 0 0 1 .063.016.146.146 0 0 1 .054.057l6.857 11.667c.036.06.035.124.002.183a.163.163 0 0 1-.054.06.116.116 0 0 1-.066.017H1.146a.115.115 0 0 1-.066-.017.163.163 0 0 1-.054-.06.176.176 0 0 1 .002-.183L7.884 2.073a.147.147 0 0 1 .054-.057zm1.044-.45a1.13 1.13 0 0 0-1.96 0L.165 13.233c-.457.778.091 1.767.98 1.767h13.713c.889 0 1.438-.99.98-1.767L8.982 1.566z"/></svg>');
+}
 div.callout-cnj.callout {
   border-left-color: #558B2F;
 }
@@ -318,6 +289,26 @@ div.callout-cnj .callout-toggle::before {  background-image: url('data:image/svg
 div.callout-cnj.callout-style-default .callout-icon::before, div.callout-cnj.callout-titled .callout-icon::before {
   background-image: url('data:image/svg+xml,<svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="%23558B2F" class="bi bi-exclamation-triangle" viewBox="0 0 16 16"><path d="M7.938 2.016A.13.13 0 0 1 8.002 2a.13.13 0 0 1 .063.016.146.146 0 0 1 .054.057l6.857 11.667c.036.06.035.124.002.183a.163.163 0 0 1-.054.06.116.116 0 0 1-.066.017H1.146a.115.115 0 0 1-.066-.017.163.163 0 0 1-.054-.06.176.176 0 0 1 .002-.183L7.884 2.073a.147.147 0 0 1 .054-.057zm1.044-.45a1.13 1.13 0 0 0-1.96 0L.165 13.233c-.457.778.091 1.767.98 1.767h13.713c.889 0 1.438-.99.98-1.767L8.982 1.566z"/></svg>');
 }
+div.callout-lem.callout {
+  border-left-color: #1565C0;
+}
+div.callout-lem.callout-style-default .callout-header {
+  background-color: rgba(21, 101, 192, 0.13);
+}
+div.callout-lem .callout-toggle::before {  background-image: url('data:image/svg+xml,<svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="rgb(33, 37, 41)" class="bi bi-chevron-down" viewBox="0 0 16 16"><path fill-rule="evenodd" d="M1.646 4.646a.5.5 0 0 1 .708 0L8 10.293l5.646-5.647a.5.5 0 0 1 .708.708l-6 6a.5.5 0 0 1-.708 0l-6-6a.5.5 0 0 1 0-.708z"/></svg>');}
+div.callout-lem.callout-style-default .callout-icon::before, div.callout-lem.callout-titled .callout-icon::before {
+  background-image: url('data:image/svg+xml,<svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="%231565C0" class="bi bi-exclamation-triangle" viewBox="0 0 16 16"><path d="M7.938 2.016A.13.13 0 0 1 8.002 2a.13.13 0 0 1 .063.016.146.146 0 0 1 .054.057l6.857 11.667c.036.06.035.124.002.183a.163.163 0 0 1-.054.06.116.116 0 0 1-.066.017H1.146a.115.115 0 0 1-.066-.017.163.163 0 0 1-.054-.06.176.176 0 0 1 .002-.183L7.884 2.073a.147.147 0 0 1 .054-.057zm1.044-.45a1.13 1.13 0 0 0-1.96 0L.165 13.233c-.457.778.091 1.767.98 1.767h13.713c.889 0 1.438-.99.98-1.767L8.982 1.566z"/></svg>');
+}
+div.callout-prp.callout {
+  border-left-color: #827717;
+}
+div.callout-prp.callout-style-default .callout-header {
+  background-color: rgba(130, 119, 23, 0.13);
+}
+div.callout-prp .callout-toggle::before {  background-image: url('data:image/svg+xml,<svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="rgb(33, 37, 41)" class="bi bi-chevron-down" viewBox="0 0 16 16"><path fill-rule="evenodd" d="M1.646 4.646a.5.5 0 0 1 .708 0L8 10.293l5.646-5.647a.5.5 0 0 1 .708.708l-6 6a.5.5 0 0 1-.708 0l-6-6a.5.5 0 0 1 0-.708z"/></svg>');}
+div.callout-prp.callout-style-default .callout-icon::before, div.callout-prp.callout-titled .callout-icon::before {
+  background-image: url('data:image/svg+xml,<svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="%23827717" class="bi bi-exclamation-triangle" viewBox="0 0 16 16"><path d="M7.938 2.016A.13.13 0 0 1 8.002 2a.13.13 0 0 1 .063.016.146.146 0 0 1 .054.057l6.857 11.667c.036.06.035.124.002.183a.163.163 0 0 1-.054.06.116.116 0 0 1-.066.017H1.146a.115.115 0 0 1-.066-.017.163.163 0 0 1-.054-.06.176.176 0 0 1 .002-.183L7.884 2.073a.147.147 0 0 1 .054-.057zm1.044-.45a1.13 1.13 0 0 0-1.96 0L.165 13.233c-.457.778.091 1.767.98 1.767h13.713c.889 0 1.438-.99.98-1.767L8.982 1.566z"/></svg>');
+}
 div.callout-solution.callout {
   border-left-color: #4E342E;
 }
@@ -327,6 +318,16 @@ div.callout-solution.callout-style-default .callout-header {
 div.callout-solution .callout-toggle::before {  background-image: url('data:image/svg+xml,<svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="rgb(33, 37, 41)" class="bi bi-chevron-down" viewBox="0 0 16 16"><path fill-rule="evenodd" d="M1.646 4.646a.5.5 0 0 1 .708 0L8 10.293l5.646-5.647a.5.5 0 0 1 .708.708l-6 6a.5.5 0 0 1-.708 0l-6-6a.5.5 0 0 1 0-.708z"/></svg>');}
 div.callout-solution.callout-style-default .callout-icon::before, div.callout-solution.callout-titled .callout-icon::before {
   background-image: url('data:image/svg+xml,<svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="%234E342E" class="bi bi-exclamation-triangle" viewBox="0 0 16 16"><path d="M7.938 2.016A.13.13 0 0 1 8.002 2a.13.13 0 0 1 .063.016.146.146 0 0 1 .054.057l6.857 11.667c.036.06.035.124.002.183a.163.163 0 0 1-.054.06.116.116 0 0 1-.066.017H1.146a.115.115 0 0 1-.066-.017.163.163 0 0 1-.054-.06.176.176 0 0 1 .002-.183L7.884 2.073a.147.147 0 0 1 .054-.057zm1.044-.45a1.13 1.13 0 0 0-1.96 0L.165 13.233c-.457.778.091 1.767.98 1.767h13.713c.889 0 1.438-.99.98-1.767L8.982 1.566z"/></svg>');
+}
+div.callout-cor.callout {
+  border-left-color: #00838F;
+}
+div.callout-cor.callout-style-default .callout-header {
+  background-color: rgba(0, 131, 143, 0.13);
+}
+div.callout-cor .callout-toggle::before {  background-image: url('data:image/svg+xml,<svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="rgb(33, 37, 41)" class="bi bi-chevron-down" viewBox="0 0 16 16"><path fill-rule="evenodd" d="M1.646 4.646a.5.5 0 0 1 .708 0L8 10.293l5.646-5.647a.5.5 0 0 1 .708.708l-6 6a.5.5 0 0 1-.708 0l-6-6a.5.5 0 0 1 0-.708z"/></svg>');}
+div.callout-cor.callout-style-default .callout-icon::before, div.callout-cor.callout-titled .callout-icon::before {
+  background-image: url('data:image/svg+xml,<svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="%2300838F" class="bi bi-exclamation-triangle" viewBox="0 0 16 16"><path d="M7.938 2.016A.13.13 0 0 1 8.002 2a.13.13 0 0 1 .063.016.146.146 0 0 1 .054.057l6.857 11.667c.036.06.035.124.002.183a.163.163 0 0 1-.054.06.116.116 0 0 1-.066.017H1.146a.115.115 0 0 1-.066-.017.163.163 0 0 1-.054-.06.176.176 0 0 1 .002-.183L7.884 2.073a.147.147 0 0 1 .054-.057zm1.044-.45a1.13 1.13 0 0 0-1.96 0L.165 13.233c-.457.778.091 1.767.98 1.767h13.713c.889 0 1.438-.99.98-1.767L8.982 1.566z"/></svg>');
 }
 div.callout-remark.callout {
   border-left-color: #AD1457;
@@ -941,7 +942,7 @@ window.Quarto = {
     <div>
     <div class="quarto-title-meta-heading">Published</div>
     <div class="quarto-title-meta-contents">
-      <p class="date">Last modified: 2026-12-20 17:56:16 (PST)</p>
+      <p class="date">Last modified: 2026-12-20 22:02:47 (PST)</p>
     </div>
   </div>
   
@@ -1014,7 +1015,7 @@ window.Quarto = {
 </div>
 <div class="callout-body-container">
 <div id="def-complete-graph" class="theorem definition">
-<p><span class="theorem-title"><strong>Definition 1 (Complete graph)</strong></span> For a positive integer <span class="math inline">\(n\)</span>, a <strong><a href="https://en.wiktionary.org/wiki/complete_graph">complete graph</a></strong> <span class="math inline">\(K_n\)</span> <span class="citation" data-cites="wikipedia_complete_graph">(<a href="#ref-wikipedia_complete_graph" role="doc-biblioref">Wikipedia contributors 2026d</a>)</span> is a simple graph (<a href="../chapters/graphs.html#def-simple-graph">Definition: Simple graph</a>) with <span class="math inline">\(n\)</span> vertices in which every two different vertices are adjacent (<a href="../chapters/graphs.html#def-adjacent">Definition: Adjacent vertices (neighbors)</a>). Two complete graphs with <span class="math inline">\(n\)</span> vertices differ only in the names of their vertices, so we write <span class="math inline">\(K_n\)</span> for any of them.</p>
+<p><span class="theorem-title"><strong>Definition 1 (Complete graph)</strong></span> For a positive integer <span class="math inline">\(n\)</span>, a <strong><a href="https://en.wiktionary.org/wiki/complete_graph">complete graph</a></strong> <span class="math inline">\(K_n\)</span> <span class="citation" data-cites="wikipedia_complete_graph"><a href="#ref-wikipedia_complete_graph" role="doc-biblioref">[1]</a></span> is a simple graph (<a href="../chapters/graphs.html#def-simple-graph">Definition: Simple graph</a>) with <span class="math inline">\(n\)</span> vertices in which every two different vertices are adjacent (<a href="../chapters/graphs.html#def-adjacent">Definition: Adjacent vertices (neighbors)</a>). Two complete graphs with <span class="math inline">\(n\)</span> vertices differ only in the names of their vertices, so we write <span class="math inline">\(K_n\)</span> for any of them.</p>
 </div>
 </div>
 </div>
@@ -1032,8 +1033,8 @@ window.Quarto = {
 </div>
 <div id="callout-3" class="callout-3-contents callout-collapse collapse show">
 <div class="callout-body-container callout-body">
-<p>Trefor Bazett defines complete and connected graphs and subgraphs in <a href="https://www.youtube.com/watch?v=gC0RNpD2P1Y">Properties in Graph Theory: Complete, Connected, Subgraph, Induced Subgraph</a> (4 min) <span class="citation" data-cites="bazettdiscrete">(<a href="#ref-bazettdiscrete" role="doc-biblioref">n.d.</a>)</span>.</p>
-<p>Luvreet Sangha defines the complete graph in <a href="https://www.youtube.com/watch?v=CmboZqIzsfI">7.1.2 Complete Graph</a> (9 min) <span class="citation" data-cites="sangha2024discrete">(<a href="#ref-sangha2024discrete" role="doc-biblioref">2024</a>)</span>.</p>
+<p>Trefor Bazett defines complete and connected graphs and subgraphs in <a href="https://www.youtube.com/watch?v=gC0RNpD2P1Y">Properties in Graph Theory: Complete, Connected, Subgraph, Induced Subgraph</a> (4 min) <span class="citation" data-cites="bazettdiscrete"><a href="#ref-bazettdiscrete" role="doc-biblioref">[2]</a></span>.</p>
+<p>Luvreet Sangha defines the complete graph in <a href="https://www.youtube.com/watch?v=CmboZqIzsfI">7.1.2 Complete Graph</a> (9 min) <span class="citation" data-cites="sangha2024discrete"><a href="#ref-sangha2024discrete" role="doc-biblioref">[3]</a></span>.</p>
 </div>
 </div>
 </div>
@@ -1057,7 +1058,7 @@ window.Quarto = {
 </div>
 <div class="callout-body-container">
 <div id="def-cycle-graph" class="theorem definition">
-<p><span class="theorem-title"><strong>Definition 2 (Cycle graph)</strong></span> For an integer <span class="math inline">\(n \ge 3\)</span>, a <strong><a href="https://en.wikipedia.org/wiki/Cycle_graph">cycle graph</a></strong> <span class="math inline">\(C_n\)</span> <span class="citation" data-cites="wikipedia_cycle_graph">(<a href="#ref-wikipedia_cycle_graph" role="doc-biblioref">Wikipedia contributors 2026e</a>)</span> is a simple graph (<a href="../chapters/graphs.html#def-simple-graph">Definition: Simple graph</a>) with vertices <span class="math inline">\(v_1, \ldots, v_n\)</span> and the <span class="math inline">\(n\)</span> edges</p>
+<p><span class="theorem-title"><strong>Definition 2 (Cycle graph)</strong></span> For an integer <span class="math inline">\(n \ge 3\)</span>, a <strong><a href="https://en.wikipedia.org/wiki/Cycle_graph">cycle graph</a></strong> <span class="math inline">\(C_n\)</span> <span class="citation" data-cites="wikipedia_cycle_graph"><a href="#ref-wikipedia_cycle_graph" role="doc-biblioref">[4]</a></span> is a simple graph (<a href="../chapters/graphs.html#def-simple-graph">Definition: Simple graph</a>) with vertices <span class="math inline">\(v_1, \ldots, v_n\)</span> and the <span class="math inline">\(n\)</span> edges</p>
 <p><span class="math display">\[
 {\mathopen{}\left\{v_1, v_2\right\}\mathclose{}}, {\mathopen{}\left\{v_2, v_3\right\}\mathclose{}}, \ldots, {\mathopen{}\left\{v_{n - 1}, v_n\right\}\mathclose{}}, {\mathopen{}\left\{v_n, v_1\right\}\mathclose{}}.
 \]</span></p>
@@ -1085,7 +1086,7 @@ window.Quarto = {
 </div>
 <div class="callout-body-container">
 <div id="def-bipartite" class="theorem definition">
-<p><span class="theorem-title"><strong>Definition 3 (Bipartite graph)</strong></span> A graph <span class="math inline">\(G = (V, E)\)</span> (<a href="../chapters/graphs.html#def-graph-vertices-edges">Definition: Graph</a>) is <strong>bipartite</strong> <span class="citation" data-cites="wikipedia_bipartite_graph">(<a href="#ref-wikipedia_bipartite_graph" role="doc-biblioref">Wikipedia contributors 2026c</a>)</span> if there are two sets <span class="math inline">\(V_1\)</span> and <span class="math inline">\(V_2\)</span> with <span class="math inline">\(V_1 \cup V_2 = V\)</span> and <span class="math inline">\(V_1 \cap V_2 = \emptyset\)</span> (<a href="https://morrison-lab.github.io/mcs/chapters/set-operations.html#def-union" class="cross-site-xref">Definition&nbsp;1 in Set Operations (Math for Computer Science)</a>, <a href="https://morrison-lab.github.io/mcs/chapters/set-operations.html#def-intersection" class="cross-site-xref">Definition&nbsp;3 in Set Operations (Math for Computer Science)</a>), such that every edge has one endpoint in <span class="math inline">\(V_1\)</span> and the other endpoint in <span class="math inline">\(V_2\)</span>.</p>
+<p><span class="theorem-title"><strong>Definition 3 (Bipartite graph)</strong></span> A graph <span class="math inline">\(G = (V, E)\)</span> (<a href="../chapters/graphs.html#def-graph-vertices-edges">Definition: Graph</a>) is <strong>bipartite</strong> <span class="citation" data-cites="wikipedia_bipartite_graph"><a href="#ref-wikipedia_bipartite_graph" role="doc-biblioref">[5]</a></span> if there are two sets <span class="math inline">\(V_1\)</span> and <span class="math inline">\(V_2\)</span> with <span class="math inline">\(V_1 \cup V_2 = V\)</span> and <span class="math inline">\(V_1 \cap V_2 = \emptyset\)</span> (<a href="https://morrison-lab.github.io/mcs/chapters/set-operations.html#def-union" class="cross-site-xref">Definition&nbsp;1 in Set Operations (Mathematics for Computational Sciences)</a>, <a href="https://morrison-lab.github.io/mcs/chapters/set-operations.html#def-intersection" class="cross-site-xref">Definition&nbsp;3 in Set Operations (Mathematics for Computational Sciences)</a>), such that every edge has one endpoint in <span class="math inline">\(V_1\)</span> and the other endpoint in <span class="math inline">\(V_2\)</span>.</p>
 </div>
 </div>
 </div>
@@ -1103,7 +1104,7 @@ window.Quarto = {
 </div>
 <div id="callout-4" class="callout-4-contents callout-collapse collapse show">
 <div class="callout-body-container callout-body">
-<p>Luvreet Sangha defines bipartite graphs in <a href="https://www.youtube.com/watch?v=Fn5YJhGOJVg">7.1.6 Bipartite Graphs</a> (11 min) <span class="citation" data-cites="sangha2024discrete">(<a href="#ref-sangha2024discrete" role="doc-biblioref">2024</a>)</span>.</p>
+<p>Luvreet Sangha defines bipartite graphs in <a href="https://www.youtube.com/watch?v=Fn5YJhGOJVg">7.1.6 Bipartite Graphs</a> (11 min) <span class="citation" data-cites="sangha2024discrete"><a href="#ref-sangha2024discrete" role="doc-biblioref">[3]</a></span>.</p>
 </div>
 </div>
 </div>
@@ -1115,7 +1116,7 @@ window.Quarto = {
 </div>
 <div class="callout-body-container">
 <div id="exm-cube-bipartite" class="theorem example">
-<p><span class="theorem-title"><strong>Example 3 (The cube graph is bipartite)</strong></span> Let <span class="math inline">\(Q_3\)</span> be the graph whose vertices are the eight bit strings of length 3, with an edge between two strings when they differ in exactly one position <span class="citation" data-cites="wikipedia_hypercube_graph">(<a href="#ref-wikipedia_hypercube_graph" role="doc-biblioref">Wikipedia contributors 2026g</a>)</span>. For example, <span class="math inline">\(000\)</span> and <span class="math inline">\(010\)</span> are adjacent (<a href="../chapters/graphs.html#def-adjacent">Definition: Adjacent vertices (neighbors)</a>), but <span class="math inline">\(000\)</span> and <span class="math inline">\(011\)</span> are not. <a href="#fig-cube" class="quarto-xref">Figure&nbsp;1</a> draws <span class="math inline">\(Q_3\)</span> as the corners and edges of a cube.</p>
+<p><span class="theorem-title"><strong>Example 3 (The cube graph is bipartite)</strong></span> Let <span class="math inline">\(Q_3\)</span> be the graph whose vertices are the eight bit strings of length 3, with an edge between two strings when they differ in exactly one position <span class="citation" data-cites="wikipedia_hypercube_graph"><a href="#ref-wikipedia_hypercube_graph" role="doc-biblioref">[6]</a></span>. For example, <span class="math inline">\(000\)</span> and <span class="math inline">\(010\)</span> are adjacent (<a href="../chapters/graphs.html#def-adjacent">Definition: Adjacent vertices (neighbors)</a>), but <span class="math inline">\(000\)</span> and <span class="math inline">\(011\)</span> are not. <a href="#fig-cube" class="quarto-xref">Figure&nbsp;1</a> draws <span class="math inline">\(Q_3\)</span> as the corners and edges of a cube.</p>
 <p>Let <span class="math inline">\(V_1\)</span> be the strings with an even number of ones, and <span class="math inline">\(V_2\)</span> the strings with an odd number of ones:</p>
 <p><span class="math display">\[
 V_1 = {\mathopen{}\left\{000, 011, 101, 110\right\}\mathclose{}}, \qquad V_2 = {\mathopen{}\left\{001, 010, 100, 111\right\}\mathclose{}}.
@@ -1142,7 +1143,7 @@ Figure&nbsp;1: The cube graph <span class="math inline">\(Q_3\)</span>, with the
 </div>
 <div class="callout-body-container">
 <div id="def-subgraph" class="theorem definition">
-<p><span class="theorem-title"><strong>Definition 4 (Subgraph)</strong></span> A <strong><a href="https://en.wiktionary.org/wiki/subgraph">subgraph</a></strong> of a graph <span class="math inline">\(G = (V, E)\)</span> (<a href="../chapters/graphs.html#def-graph-vertices-edges">Definition: Graph</a>) is a graph <span class="math inline">\(H = (W, F)\)</span> with <span class="math inline">\(W \subseteq V\)</span> and <span class="math inline">\(F \subseteq E\)</span> (<a href="https://morrison-lab.github.io/mcs/chapters/subsets.html#def-subset" class="cross-site-xref">Definition&nbsp;1 in Subsets (Math for Computer Science)</a>), where each edge of <span class="math inline">\(F\)</span> has the same endpoints in <span class="math inline">\(H\)</span> as in <span class="math inline">\(G\)</span>. Since <span class="math inline">\(H\)</span> is a graph, the endpoints of each edge of <span class="math inline">\(F\)</span> are in <span class="math inline">\(W\)</span>.</p>
+<p><span class="theorem-title"><strong>Definition 4 (Subgraph)</strong></span> A <strong><a href="https://en.wiktionary.org/wiki/subgraph">subgraph</a></strong> of a graph <span class="math inline">\(G = (V, E)\)</span> (<a href="../chapters/graphs.html#def-graph-vertices-edges">Definition: Graph</a>) is a graph <span class="math inline">\(H = (W, F)\)</span> with <span class="math inline">\(W \subseteq V\)</span> and <span class="math inline">\(F \subseteq E\)</span> (<a href="https://morrison-lab.github.io/mcs/chapters/subsets.html#def-subset" class="cross-site-xref">Definition&nbsp;1 in Subsets (Mathematics for Computational Sciences)</a>), where each edge of <span class="math inline">\(F\)</span> has the same endpoints in <span class="math inline">\(H\)</span> as in <span class="math inline">\(G\)</span>. Since <span class="math inline">\(H\)</span> is a graph, the endpoints of each edge of <span class="math inline">\(F\)</span> are in <span class="math inline">\(W\)</span>.</p>
 </div>
 </div>
 </div>
@@ -1219,7 +1220,7 @@ Figure&nbsp;1: The cube graph <span class="math inline">\(Q_3\)</span>, with the
 </div>
 <div class="callout-body-container">
 <div id="def-isomorphism" class="theorem definition">
-<p><span class="theorem-title"><strong>Definition 5 (Graph isomorphism)</strong></span> Let <span class="math inline">\(G = (V_G, E_G)\)</span> and <span class="math inline">\(H = (V_H, E_H)\)</span> be simple graphs (<a href="../chapters/graphs.html#def-simple-graph">Definition: Simple graph</a>). An <strong><a href="https://en.wiktionary.org/wiki/isomorphism">isomorphism</a></strong> from <span class="math inline">\(G\)</span> to <span class="math inline">\(H\)</span> <span class="citation" data-cites="wikipedia_graph_isomorphism">(<a href="#ref-wikipedia_graph_isomorphism" role="doc-biblioref">Wikipedia contributors 2026f</a>)</span> is a bijective function (<a href="../chapters/functions-as-relations.html#def-bijective">Definition: Bijective function (bijection)</a>) <span class="math inline">\(f : V_G \to V_H\)</span> such that, for every two vertices <span class="math inline">\(u\)</span> and <span class="math inline">\(v\)</span> of <span class="math inline">\(G\)</span>,</p>
+<p><span class="theorem-title"><strong>Definition 5 (Graph isomorphism)</strong></span> Let <span class="math inline">\(G = (V_G, E_G)\)</span> and <span class="math inline">\(H = (V_H, E_H)\)</span> be simple graphs (<a href="../chapters/graphs.html#def-simple-graph">Definition: Simple graph</a>). An <strong><a href="https://en.wiktionary.org/wiki/isomorphism">isomorphism</a></strong> from <span class="math inline">\(G\)</span> to <span class="math inline">\(H\)</span> <span class="citation" data-cites="wikipedia_graph_isomorphism"><a href="#ref-wikipedia_graph_isomorphism" role="doc-biblioref">[7]</a></span> is a bijective function (<a href="../chapters/functions-as-relations.html#def-bijective">Definition: Bijective function (bijection)</a>) <span class="math inline">\(f : V_G \to V_H\)</span> such that, for every two vertices <span class="math inline">\(u\)</span> and <span class="math inline">\(v\)</span> of <span class="math inline">\(G\)</span>,</p>
 <p><span class="math display">\[
 u \text{ and } v \text{ are adjacent in } G
 \quad\text{if and only if}\quad
@@ -1243,7 +1244,7 @@ f(u) \text{ and } f(v) \text{ are adjacent in } H
 </div>
 <div id="callout-6" class="callout-6-contents callout-collapse collapse show">
 <div class="callout-body-container callout-body">
-<p>Luvreet Sangha defines graph isomorphisms in <a href="https://www.youtube.com/watch?v=IHKElSRkuc0">7.1.9 Graph Isomorphisms</a> (15 min) <span class="citation" data-cites="sangha2024discrete">(<a href="#ref-sangha2024discrete" role="doc-biblioref">2024</a>)</span>.</p>
+<p>Luvreet Sangha defines graph isomorphisms in <a href="https://www.youtube.com/watch?v=IHKElSRkuc0">7.1.9 Graph Isomorphisms</a> (15 min) <span class="citation" data-cites="sangha2024discrete"><a href="#ref-sangha2024discrete" role="doc-biblioref">[3]</a></span>.</p>
 </div>
 </div>
 </div>
@@ -1279,7 +1280,7 @@ f(1) = p, \quad f(2) = r, \quad f(3) = t, \quad f(4) = q, \quad f(5) = s.
 <li><span class="math inline">\(\deg(f(v)) = \deg(v)\)</span> for every vertex <span class="math inline">\(v\)</span> of <span class="math inline">\(G\)</span> (<a href="../chapters/graphs.html#def-degree">Definition: Degree</a>), so <span class="math inline">\(G\)</span> and <span class="math inline">\(H\)</span> have the same list of degrees, in decreasing order;</li>
 <li><span class="math inline">\(G\)</span> is connected (<a href="../chapters/walks.html#def-connected">Definition: Connected graph</a>) if and only if <span class="math inline">\(H\)</span> is connected.</li>
 </ul>
-<p>A property that every two isomorphic graphs share, such as these four, is called an <em>invariant</em> <span class="citation" data-cites="wikipedia_graph_isomorphism">(<a href="#ref-wikipedia_graph_isomorphism" role="doc-biblioref">Wikipedia contributors 2026f</a>)</span>.</p>
+<p>A property that every two isomorphic graphs share, such as these four, is called an <em>invariant</em> <span class="citation" data-cites="wikipedia_graph_isomorphism"><a href="#ref-wikipedia_graph_isomorphism" role="doc-biblioref">[7]</a></span>.</p>
 </div>
 </div>
 </div>
@@ -1297,7 +1298,7 @@ f(1) = p, \quad f(2) = r, \quad f(3) = t, \quad f(4) = q, \quad f(5) = s.
 <div id="callout-7" class="callout-7-contents callout-collapse collapse">
 <div class="callout-body-container callout-body">
 <div class="proof">
-<p><span class="proof-title"><em>Proof</em>. </span><strong>Vertices.</strong> <span class="math inline">\(f\)</span> is a bijection from <span class="math inline">\(V_G\)</span> to <span class="math inline">\(V_H\)</span>, so <span class="math inline">\({\mathopen{}\left|V_G\right|\mathclose{}} = {\mathopen{}\left|V_H\right|\mathclose{}}\)</span> (<a href="https://morrison-lab.github.io/mcs/chapters/sets.html#def-cardinality" class="cross-site-xref">Definition&nbsp;12 in Sets (Math for Computer Science)</a>).</p>
+<p><span class="proof-title"><em>Proof</em>. </span><strong>Vertices.</strong> <span class="math inline">\(f\)</span> is a bijection from <span class="math inline">\(V_G\)</span> to <span class="math inline">\(V_H\)</span>, so <span class="math inline">\({\mathopen{}\left|V_G\right|\mathclose{}} = {\mathopen{}\left|V_H\right|\mathclose{}}\)</span> (<a href="https://morrison-lab.github.io/mcs/chapters/sets.html#def-cardinality" class="cross-site-xref">Definition&nbsp;12 in Sets (Mathematics for Computational Sciences)</a>).</p>
 <p><strong>Edges.</strong> In a simple graph, each edge is the only edge with its two endpoints, so we name an edge by the set <span class="math inline">\({\mathopen{}\left\{u, v\right\}\mathclose{}}\)</span> of its endpoints. Let <span class="math inline">\(g\)</span> send the edge <span class="math inline">\({\mathopen{}\left\{u, v\right\}\mathclose{}}\)</span> of <span class="math inline">\(G\)</span> to <span class="math inline">\({\mathopen{}\left\{f(u), f(v)\right\}\mathclose{}}\)</span>, which is an edge of <span class="math inline">\(H\)</span> by <a href="#def-isomorphism" class="quarto-xref">Definition&nbsp;5</a>.</p>
 <ul>
 <li><span class="math inline">\(g\)</span> is injective (<a href="../chapters/functions-as-relations.html#def-injective">Definition: Injective function (one-to-one function)</a>). Suppose <span class="math inline">\({\mathopen{}\left\{f(u), f(v)\right\}\mathclose{}} = {\mathopen{}\left\{f(x), f(y)\right\}\mathclose{}}\)</span>. Since <span class="math inline">\(f\)</span> is injective, <span class="math inline">\({\mathopen{}\left\{u, v\right\}\mathclose{}} = {\mathopen{}\left\{x, y\right\}\mathclose{}}\)</span>.</li>
@@ -1385,7 +1386,7 @@ f(1) = p, \quad f(2) = r, \quad f(3) = t, \quad f(4) = q, \quad f(5) = s.
 </div>
 <div class="callout-body-container">
 <div id="def-adjacency-list" class="theorem definition">
-<p><span class="theorem-title"><strong>Definition 6 (Adjacency list)</strong></span> Let <span class="math inline">\(G\)</span> be a graph (<a href="../chapters/graphs.html#def-graph-vertices-edges">Definition: Graph</a>) or a directed graph (<a href="../chapters/graphs.html#def-directed-graph">Definition: Directed graph (digraph)</a>) with no parallel edges (<a href="../chapters/graphs.html#def-parallel-edges">Definition: Parallel edges</a>). An <strong><a href="https://en.wiktionary.org/wiki/adjacency_list">adjacency list</a></strong> of <span class="math inline">\(G\)</span> <span class="citation" data-cites="wikipedia_adjacency_list">(<a href="#ref-wikipedia_adjacency_list" role="doc-biblioref">Wikipedia contributors 2026a</a>)</span> lists, for each vertex <span class="math inline">\(v\)</span>,</p>
+<p><span class="theorem-title"><strong>Definition 6 (Adjacency list)</strong></span> Let <span class="math inline">\(G\)</span> be a graph (<a href="../chapters/graphs.html#def-graph-vertices-edges">Definition: Graph</a>) or a directed graph (<a href="../chapters/graphs.html#def-directed-graph">Definition: Directed graph (digraph)</a>) with no parallel edges (<a href="../chapters/graphs.html#def-parallel-edges">Definition: Parallel edges</a>). An <strong><a href="https://en.wiktionary.org/wiki/adjacency_list">adjacency list</a></strong> of <span class="math inline">\(G\)</span> <span class="citation" data-cites="wikipedia_adjacency_list"><a href="#ref-wikipedia_adjacency_list" role="doc-biblioref">[8]</a></span> lists, for each vertex <span class="math inline">\(v\)</span>,</p>
 <ul>
 <li>if <span class="math inline">\(G\)</span> is a graph, the neighbors of <span class="math inline">\(v\)</span> (<a href="../chapters/graphs.html#def-adjacent">Definition: Adjacent vertices (neighbors)</a>);</li>
 <li>if <span class="math inline">\(G\)</span> is a directed graph, the vertices <span class="math inline">\(u\)</span> with an edge <span class="math inline">\((v, u)\)</span> from <span class="math inline">\(v\)</span> to <span class="math inline">\(u\)</span>.</li>
@@ -1479,7 +1480,7 @@ f(1) = p, \quad f(2) = r, \quad f(3) = t, \quad f(4) = q, \quad f(5) = s.
 </div>
 <div class="callout-body-container">
 <div id="def-adjacency-matrix" class="theorem definition">
-<p><span class="theorem-title"><strong>Definition 7 (Adjacency matrix)</strong></span> Let <span class="math inline">\(G\)</span> be a graph (<a href="../chapters/graphs.html#def-graph-vertices-edges">Definition: Graph</a>) or a directed graph (<a href="../chapters/graphs.html#def-directed-graph">Definition: Directed graph (digraph)</a>), and list its vertices in a chosen order as <span class="math inline">\(v_1, \ldots, v_n\)</span>. The <strong>adjacency matrix</strong> of <span class="math inline">\(G\)</span> is the <span class="math inline">\(n \times n\)</span> <a href="https://morrison-lab.github.io/lads/linear-algebra-matrices.html#def-matrix" class="cross-site-xref">matrix</a> <span class="math inline">\(A_G\)</span> whose entry <span class="math inline">\(a_{ij}\)</span> in row <span class="math inline">\(i\)</span> and column <span class="math inline">\(j\)</span> is <span class="citation" data-cites="wiktionary_adjacency_matrix wikipedia_adjacency_matrix">(<a href="#ref-wiktionary_adjacency_matrix" role="doc-biblioref">Wiktionary contributors 2026</a>; <a href="#ref-wikipedia_adjacency_matrix" role="doc-biblioref">Wikipedia contributors 2026b</a>)</span>:</p>
+<p><span class="theorem-title"><strong>Definition 7 (Adjacency matrix)</strong></span> Let <span class="math inline">\(G\)</span> be a graph (<a href="../chapters/graphs.html#def-graph-vertices-edges">Definition: Graph</a>) or a directed graph (<a href="../chapters/graphs.html#def-directed-graph">Definition: Directed graph (digraph)</a>), and list its vertices in a chosen order as <span class="math inline">\(v_1, \ldots, v_n\)</span>. The <strong>adjacency matrix</strong> of <span class="math inline">\(G\)</span> is the <span class="math inline">\(n \times n\)</span> <a href="https://morrison-lab.github.io/lads/linear-algebra-matrices.html#def-matrix" class="cross-site-xref">matrix</a> <span class="math inline">\(A_G\)</span> whose entry <span class="math inline">\(a_{ij}\)</span> in row <span class="math inline">\(i\)</span> and column <span class="math inline">\(j\)</span> is <span class="citation" data-cites="wiktionary_adjacency_matrix wikipedia_adjacency_matrix"><a href="#ref-wiktionary_adjacency_matrix" role="doc-biblioref">[9]</a>, <a href="#ref-wikipedia_adjacency_matrix" role="doc-biblioref">[10]</a></span>:</p>
 <ul>
 <li>if <span class="math inline">\(G\)</span> is a graph, the number of edges with endpoints <span class="math inline">\(v_i\)</span> and <span class="math inline">\(v_j\)</span>;</li>
 <li>if <span class="math inline">\(G\)</span> is a directed graph, the number of edges from <span class="math inline">\(v_i\)</span> to <span class="math inline">\(v_j\)</span>.</li>
@@ -1576,7 +1577,7 @@ A_G =
 <p><span class="proof-title"><em>Remark 2</em> (What the adjacency matrix shows). </span>Let <span class="math inline">\(A_G = (a_{ij})\)</span> be the adjacency matrix (<a href="#def-adjacency-matrix" class="quarto-xref">Definition&nbsp;7</a>) of <span class="math inline">\(G\)</span>.</p>
 <ul>
 <li>If <span class="math inline">\(G\)</span> is a graph, then <span class="math inline">\(a_{ij} = a_{ji}\)</span> for all <span class="math inline">\(i\)</span> and <span class="math inline">\(j\)</span>, since an edge with endpoints <span class="math inline">\(v_i\)</span> and <span class="math inline">\(v_j\)</span> has endpoints <span class="math inline">\(v_j\)</span> and <span class="math inline">\(v_i\)</span>.</li>
-<li>If <span class="math inline">\(G\)</span> is a graph with no loops (<a href="../chapters/graphs.html#def-graph-loop">Definition: Loop</a>), then row <span class="math inline">\(i\)</span> adds up to <span class="math inline">\(\deg(v_i)\)</span> (<a href="../chapters/graphs.html#def-degree">Definition: Degree</a>). Some books put 2 on the diagonal for each loop <span class="citation" data-cites="wikipedia_adjacency_matrix">(<a href="#ref-wikipedia_adjacency_matrix" role="doc-biblioref">Wikipedia contributors 2026b</a>)</span>, which makes the rows add up to the degrees even with loops.</li>
+<li>If <span class="math inline">\(G\)</span> is a graph with no loops (<a href="../chapters/graphs.html#def-graph-loop">Definition: Loop</a>), then row <span class="math inline">\(i\)</span> adds up to <span class="math inline">\(\deg(v_i)\)</span> (<a href="../chapters/graphs.html#def-degree">Definition: Degree</a>). Some books put 2 on the diagonal for each loop <span class="citation" data-cites="wikipedia_adjacency_matrix"><a href="#ref-wikipedia_adjacency_matrix" role="doc-biblioref">[10]</a></span>, which makes the rows add up to the degrees even with loops.</li>
 <li>If <span class="math inline">\(G\)</span> is a directed graph, then row <span class="math inline">\(i\)</span> adds up to the out-degree <span class="math inline">\(\deg^+(v_i)\)</span> (<a href="../chapters/graphs.html#def-out-degree">Definition: Out-degree</a>), and column <span class="math inline">\(i\)</span> adds up to the in-degree <span class="math inline">\(\deg^-(v_i)\)</span> (<a href="../chapters/graphs.html#def-in-degree">Definition: In-degree</a>).</li>
 </ul>
 <p>An adjacency list (<a href="#def-adjacency-list" class="quarto-xref">Definition&nbsp;6</a>) of a graph with no loops has <span class="math inline">\(2 {\mathopen{}\left|E\right|\mathclose{}}\)</span> entries, by <a href="../chapters/graphs.html#thm-handshake">Theorem: The handshake theorem</a>, and an adjacency matrix has <span class="math inline">\(n^2\)</span> entries. When there are few edges, as in <a href="#exr-list-or-table" class="quarto-xref">Exercise&nbsp;3</a>, the list is shorter. When most pairs of vertices are adjacent, the matrix is about as long, and it answers “are <span class="math inline">\(v_i\)</span> and <span class="math inline">\(v_j\)</span> adjacent?” with a single entry.</p>
@@ -1599,36 +1600,36 @@ A_G =
 </section>
 <section id="references" class="level1 unnumbered">
 <h1 class="unnumbered">References</h1>
-<div id="refs" class="references csl-bib-body hanging-indent" role="list">
+<div id="refs" class="references csl-bib-body" data-entry-spacing="0" role="list">
+<div id="ref-wikipedia_complete_graph" class="csl-entry" role="listitem">
+<div class="csl-left-margin">[1] </div><div class="csl-right-inline">Wikipedia contributors, <span>“Complete graph — <span>Wikipedia</span><span>,</span> the free encyclopedia.”</span> 2026. Available: <a href="https://en.wikipedia.org/wiki/Complete_graph">https://en.wikipedia.org/wiki/Complete_graph</a></div>
+</div>
 <div id="ref-bazettdiscrete" class="csl-entry" role="listitem">
-Bazett, Trefor. n.d. <em>Discrete Math (Full Course: Sets, Logic, Proofs, Probability, Graph Theory, Etc)</em>. YouTube playlist. <a href="https://www.youtube.com/playlist?list=PLHXZ9OQGMqxersk8fUxiUMSIx0DBqsKZS">https://www.youtube.com/playlist?list=PLHXZ9OQGMqxersk8fUxiUMSIx0DBqsKZS</a>.
+<div class="csl-left-margin">[2] </div><div class="csl-right-inline">T. Bazett, <span>“Discrete math (full course: Sets, logic, proofs, probability, graph theory, etc).”</span> YouTube playlist. Available: <a href="https://www.youtube.com/playlist?list=PLHXZ9OQGMqxersk8fUxiUMSIx0DBqsKZS">https://www.youtube.com/playlist?list=PLHXZ9OQGMqxersk8fUxiUMSIx0DBqsKZS</a></div>
 </div>
 <div id="ref-sangha2024discrete" class="csl-entry" role="listitem">
-Sangha, Luvreet. 2024. <em>Discrete Math (Full Course), Math 51, Santa Clara University</em>. YouTube playlist. <a href="https://www.youtube.com/playlist?list=PLShth7hrtLHOsT1pv0cvxP00rq1m6vETw">https://www.youtube.com/playlist?list=PLShth7hrtLHOsT1pv0cvxP00rq1m6vETw</a>.
-</div>
-<div id="ref-wikipedia_adjacency_list" class="csl-entry" role="listitem">
-Wikipedia contributors. 2026a. <em>Adjacency List — <span>Wikipedia</span><span>,</span> the Free Encyclopedia</em>. <a href="https://en.wikipedia.org/wiki/Adjacency_list">https://en.wikipedia.org/wiki/Adjacency_list</a>.
-</div>
-<div id="ref-wikipedia_adjacency_matrix" class="csl-entry" role="listitem">
-Wikipedia contributors. 2026b. <em>Adjacency Matrix — <span>Wikipedia</span><span>,</span> the Free Encyclopedia</em>. <a href="https://en.wikipedia.org/wiki/Adjacency_matrix">https://en.wikipedia.org/wiki/Adjacency_matrix</a>.
-</div>
-<div id="ref-wikipedia_bipartite_graph" class="csl-entry" role="listitem">
-Wikipedia contributors. 2026c. <em>Bipartite Graph — <span>Wikipedia</span><span>,</span> the Free Encyclopedia</em>. <a href="https://en.wikipedia.org/wiki/Bipartite_graph">https://en.wikipedia.org/wiki/Bipartite_graph</a>.
-</div>
-<div id="ref-wikipedia_complete_graph" class="csl-entry" role="listitem">
-Wikipedia contributors. 2026d. <em>Complete Graph — <span>Wikipedia</span><span>,</span> the Free Encyclopedia</em>. <a href="https://en.wikipedia.org/wiki/Complete_graph">https://en.wikipedia.org/wiki/Complete_graph</a>.
+<div class="csl-left-margin">[3] </div><div class="csl-right-inline">L. Sangha, <span>“Discrete math (full course), math 51, santa clara university.”</span> YouTube playlist, 2024. Available: <a href="https://www.youtube.com/playlist?list=PLShth7hrtLHOsT1pv0cvxP00rq1m6vETw">https://www.youtube.com/playlist?list=PLShth7hrtLHOsT1pv0cvxP00rq1m6vETw</a></div>
 </div>
 <div id="ref-wikipedia_cycle_graph" class="csl-entry" role="listitem">
-Wikipedia contributors. 2026e. <em>Cycle Graph — <span>Wikipedia</span><span>,</span> the Free Encyclopedia</em>. <a href="https://en.wikipedia.org/wiki/Cycle_graph">https://en.wikipedia.org/wiki/Cycle_graph</a>.
+<div class="csl-left-margin">[4] </div><div class="csl-right-inline">Wikipedia contributors, <span>“Cycle graph — <span>Wikipedia</span><span>,</span> the free encyclopedia.”</span> 2026. Available: <a href="https://en.wikipedia.org/wiki/Cycle_graph">https://en.wikipedia.org/wiki/Cycle_graph</a></div>
 </div>
-<div id="ref-wikipedia_graph_isomorphism" class="csl-entry" role="listitem">
-Wikipedia contributors. 2026f. <em>Graph Isomorphism — <span>Wikipedia</span><span>,</span> the Free Encyclopedia</em>. <a href="https://en.wikipedia.org/wiki/Graph_isomorphism">https://en.wikipedia.org/wiki/Graph_isomorphism</a>.
+<div id="ref-wikipedia_bipartite_graph" class="csl-entry" role="listitem">
+<div class="csl-left-margin">[5] </div><div class="csl-right-inline">Wikipedia contributors, <span>“Bipartite graph — <span>Wikipedia</span><span>,</span> the free encyclopedia.”</span> 2026. Available: <a href="https://en.wikipedia.org/wiki/Bipartite_graph">https://en.wikipedia.org/wiki/Bipartite_graph</a></div>
 </div>
 <div id="ref-wikipedia_hypercube_graph" class="csl-entry" role="listitem">
-Wikipedia contributors. 2026g. <em>Hypercube Graph — <span>Wikipedia</span><span>,</span> the Free Encyclopedia</em>. <a href="https://en.wikipedia.org/wiki/Hypercube_graph">https://en.wikipedia.org/wiki/Hypercube_graph</a>.
+<div class="csl-left-margin">[6] </div><div class="csl-right-inline">Wikipedia contributors, <span>“Hypercube graph — <span>Wikipedia</span><span>,</span> the free encyclopedia.”</span> 2026. Available: <a href="https://en.wikipedia.org/wiki/Hypercube_graph">https://en.wikipedia.org/wiki/Hypercube_graph</a></div>
+</div>
+<div id="ref-wikipedia_graph_isomorphism" class="csl-entry" role="listitem">
+<div class="csl-left-margin">[7] </div><div class="csl-right-inline">Wikipedia contributors, <span>“Graph isomorphism — <span>Wikipedia</span><span>,</span> the free encyclopedia.”</span> 2026. Available: <a href="https://en.wikipedia.org/wiki/Graph_isomorphism">https://en.wikipedia.org/wiki/Graph_isomorphism</a></div>
+</div>
+<div id="ref-wikipedia_adjacency_list" class="csl-entry" role="listitem">
+<div class="csl-left-margin">[8] </div><div class="csl-right-inline">Wikipedia contributors, <span>“Adjacency list — <span>Wikipedia</span><span>,</span> the free encyclopedia.”</span> 2026. Available: <a href="https://en.wikipedia.org/wiki/Adjacency_list">https://en.wikipedia.org/wiki/Adjacency_list</a></div>
 </div>
 <div id="ref-wiktionary_adjacency_matrix" class="csl-entry" role="listitem">
-Wiktionary contributors. 2026. <em>Adjacency Matrix — <span>Wiktionary</span><span>,</span> the Free Dictionary</em>. <a href="https://en.wiktionary.org/wiki/adjacency_matrix">https://en.wiktionary.org/wiki/adjacency_matrix</a>.
+<div class="csl-left-margin">[9] </div><div class="csl-right-inline">Wiktionary contributors, <span>“Adjacency matrix — <span>Wiktionary</span><span>,</span> the free dictionary.”</span> 2026. Available: <a href="https://en.wiktionary.org/wiki/adjacency_matrix">https://en.wiktionary.org/wiki/adjacency_matrix</a></div>
+</div>
+<div id="ref-wikipedia_adjacency_matrix" class="csl-entry" role="listitem">
+<div class="csl-left-margin">[10] </div><div class="csl-right-inline">Wikipedia contributors, <span>“Adjacency matrix — <span>Wikipedia</span><span>,</span> the free encyclopedia.”</span> 2026. Available: <a href="https://en.wikipedia.org/wiki/Adjacency_matrix">https://en.wikipedia.org/wiki/Adjacency_matrix</a></div>
 </div>
 </div>
 

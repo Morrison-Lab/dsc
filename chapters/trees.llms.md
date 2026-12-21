@@ -6,7 +6,7 @@ Trees as connected graphs with no cycles, the unique path between two vertices, 
 
 Published
 
-Last modified: 2026-12-20 17:56:16 (PST)
+Last modified: 2026-12-20 22:02:47 (PST)
 
 What this page builds on in CSCI 201: arrows lead from earlier topics to this page's topics, in bold. See the [full topic map](https://morrison-lab.github.io/csci201/chapters/topic-map.html).
 
@@ -74,11 +74,11 @@ flowchart TB
 
 > **NOTE:**
 >
-> **Definition 1 (Tree)** A **[tree](https://en.wiktionary.org/wiki/tree)** ([Wikipedia contributors 2026](#ref-wikipedia_tree_graph_theory)) is a connected ([Definition: Connected graph](../chapters/walks.llms.md#def-connected)) graph ([Definition: Graph](../chapters/graphs.llms.md#def-graph-vertices-edges)) with no cycles ([Definition: Cycle](../chapters/walks.llms.md#def-graph-cycle)).
+> **Definition 1 (Tree)** A **[tree](https://en.wiktionary.org/wiki/tree)** [\[1\]](#ref-wikipedia_tree_graph_theory) is a connected ([Definition: Connected graph](../chapters/walks.llms.md#def-connected)) graph ([Definition: Graph](../chapters/graphs.llms.md#def-graph-vertices-edges)) with no cycles ([Definition: Cycle](../chapters/walks.llms.md#def-graph-cycle)).
 
 > **NOTE:**
 >
-> Luvreet Sangha defines trees in [7.1.8 Trees in Graphs](https://www.youtube.com/watch?v=pPEGEXnXSPk) (7 min) ([2024](#ref-sangha2024discrete)).
+> Luvreet Sangha defines trees in [7.1.8 Trees in Graphs](https://www.youtube.com/watch?v=pPEGEXnXSPk) (7 min) [\[2\]](#ref-sangha2024discrete).
 
 > **NOTE:**
 >
@@ -111,7 +111,7 @@ flowchart TB
 >
 > *Proof*. **A tree has exactly one path between two vertices.** Let $G$ be a tree, and let $u$ and $v$ be vertices of $G$. Since $G$ is connected ([Definition: Connected graph](../chapters/walks.llms.md#def-connected)), there is a walk from $u$ to $v$, so there is a path from $u$ to $v$, by [Theorem: A shortest walk is a path](../chapters/walks.llms.md#thm-walk-path).
 >
-> Suppose, for contradiction ([Definition 3 in Contrapositive and Contradiction (Math for Computer Science)](https://morrison-lab.github.io/mcs/chapters/contrapositive-contradiction.html#def-proof-by-contradiction)), that there are two different paths from $u$ to $v$, written by their vertices ([Remark 1](#rem-tree-simple)) as
+> Suppose, for contradiction ([Definition 3 in Contrapositive and Contradiction (Mathematics for Computational Sciences)](https://morrison-lab.github.io/mcs/chapters/contrapositive-contradiction.html#def-proof-by-contradiction)), that there are two different paths from $u$ to $v$, written by their vertices ([Remark 1](#rem-tree-simple)) as
 >
 > $$\begin{aligned}
 > u &= p_0, p_1, \ldots, p_m = v,
@@ -141,7 +141,7 @@ flowchart TB
 
 > **NOTE:**
 >
-> **Definition 2 (Forest)** A **[forest](https://en.wiktionary.org/wiki/forest)** ([Wikipedia contributors 2026](#ref-wikipedia_tree_graph_theory)) is a graph ([Definition: Graph](../chapters/graphs.llms.md#def-graph-vertices-edges)) with no cycles ([Definition: Cycle](../chapters/walks.llms.md#def-graph-cycle)).
+> **Definition 2 (Forest)** A **[forest](https://en.wiktionary.org/wiki/forest)** [\[1\]](#ref-wikipedia_tree_graph_theory) is a graph ([Definition: Graph](../chapters/graphs.llms.md#def-graph-vertices-edges)) with no cycles ([Definition: Cycle](../chapters/walks.llms.md#def-graph-cycle)).
 
 > **NOTE:**
 >
@@ -186,8 +186,12 @@ flowchart TB
 
 # References
 
-Sangha, Luvreet. 2024. *Discrete Math (Full Course), Math 51, Santa Clara University*. YouTube playlist. <https://www.youtube.com/playlist?list=PLShth7hrtLHOsT1pv0cvxP00rq1m6vETw>.
+\[1\]
 
-Wikipedia contributors. 2026. *Tree (Graph Theory) — Wikipedia, the Free Encyclopedia*. <https://en.wikipedia.org/wiki/Tree_(graph_theory)>.
+Wikipedia contributors, “Tree (graph theory) — Wikipedia, the free encyclopedia.” 2026. Available: <https://en.wikipedia.org/wiki/Tree_(graph_theory)>
+
+\[2\]
+
+L. Sangha, “Discrete math (full course), math 51, santa clara university.” YouTube playlist, 2024. Available: <https://www.youtube.com/playlist?list=PLShth7hrtLHOsT1pv0cvxP00rq1m6vETw>
 
 Back to top

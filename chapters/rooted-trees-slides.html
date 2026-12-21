@@ -45,6 +45,7 @@
     div.csl-bib-body { }
     div.csl-entry {
       clear: both;
+      margin-bottom: 0em;
     }
     .hanging-indent div.csl-entry {
       margin-left:2em;
@@ -275,7 +276,7 @@
 <div class="quarto-title-authors">
 </div>
 
-  <p class="date">Last modified: 2026-12-20 17:56:16 (PST)</p>
+  <p class="date">Last modified: 2026-12-20 22:02:47 (PST)</p>
 </section>
 <section class="slide level2">
 
@@ -330,7 +331,7 @@ Figure&nbsp;1: The calls of <a href="#/exr-phone-calls" class="quarto-xref">Exer
 <section class="slide level2">
 
 <div id="def-rooted-tree" class="theorem definition">
-<p><span class="theorem-title"><strong>Definition 1 (Rooted tree)</strong></span> A <strong><a href="https://en.wiktionary.org/wiki/rooted_tree">rooted tree</a></strong> <span class="citation" data-cites="wikipedia_tree_graph_theory">(<a href="#/references" role="doc-biblioref" onclick="">Wikipedia contributors 2026b</a>)</span> is a tree (<a href="../chapters/trees.html#def-tree">Definition: Tree</a>) <span class="math inline">\(T\)</span> together with one of its vertices <span class="math inline">\(r\)</span>, called the <em>root</em> of <span class="math inline">\(T\)</span>.</p>
+<p><span class="theorem-title"><strong>Definition 1 (Rooted tree)</strong></span> A <strong><a href="https://en.wiktionary.org/wiki/rooted_tree">rooted tree</a></strong> <span class="citation" data-cites="wikipedia_tree_graph_theory"><a href="#/references" role="doc-biblioref" onclick="">[1]</a></span> is a tree (<a href="../chapters/trees.html#def-tree">Definition: Tree</a>) <span class="math inline">\(T\)</span> together with one of its vertices <span class="math inline">\(r\)</span>, called the <em>root</em> of <span class="math inline">\(T\)</span>.</p>
 </div>
 </section>
 <section class="slide level2">
@@ -346,7 +347,7 @@ Figure&nbsp;1: The calls of <a href="#/exr-phone-calls" class="quarto-xref">Exer
 <section class="slide level2">
 
 <div id="def-tree-parent" class="theorem definition">
-<p><span class="theorem-title"><strong>Definition 2 (Parent)</strong></span> Let <span class="math inline">\(T\)</span> be a rooted tree (<a href="#/def-rooted-tree" class="quarto-xref">Definition&nbsp;1</a>) with root <span class="math inline">\(r\)</span>, and let <span class="math inline">\(v \ne r\)</span> be a vertex of <span class="math inline">\(T\)</span>. By <a href="../chapters/trees.html#thm-tree-paths">Theorem: A tree has exactly one path between two vertices</a>, there is exactly one path (<a href="../chapters/walks.html#def-graph-path">Definition: Path</a>) <span class="math inline">\(r = v_0, v_1, \ldots, v_k = v\)</span> from <span class="math inline">\(r\)</span> to <span class="math inline">\(v\)</span>, and <span class="math inline">\(k \ge 1\)</span> since <span class="math inline">\(v \ne r\)</span>. The <strong><a href="https://en.wiktionary.org/wiki/parent">parent</a></strong> of <span class="math inline">\(v\)</span> <span class="citation" data-cites="wikipedia_tree_graph_theory">(<a href="#/references" role="doc-biblioref" onclick="">Wikipedia contributors 2026b</a>)</span> is the vertex <span class="math inline">\(v_{k - 1}\)</span> just before <span class="math inline">\(v\)</span> on this path. The root has no parent.</p>
+<p><span class="theorem-title"><strong>Definition 2 (Parent)</strong></span> Let <span class="math inline">\(T\)</span> be a rooted tree (<a href="#/def-rooted-tree" class="quarto-xref">Definition&nbsp;1</a>) with root <span class="math inline">\(r\)</span>, and let <span class="math inline">\(v \ne r\)</span> be a vertex of <span class="math inline">\(T\)</span>. By <a href="../chapters/trees.html#thm-tree-paths">Theorem: A tree has exactly one path between two vertices</a>, there is exactly one path (<a href="../chapters/walks.html#def-graph-path">Definition: Path</a>) <span class="math inline">\(r = v_0, v_1, \ldots, v_k = v\)</span> from <span class="math inline">\(r\)</span> to <span class="math inline">\(v\)</span>, and <span class="math inline">\(k \ge 1\)</span> since <span class="math inline">\(v \ne r\)</span>. The <strong><a href="https://en.wiktionary.org/wiki/parent">parent</a></strong> of <span class="math inline">\(v\)</span> <span class="citation" data-cites="wikipedia_tree_graph_theory"><a href="#/references" role="doc-biblioref" onclick="">[1]</a></span> is the vertex <span class="math inline">\(v_{k - 1}\)</span> just before <span class="math inline">\(v\)</span> on this path. The root has no parent.</p>
 </div>
 </section>
 <section class="slide level2">
@@ -358,7 +359,7 @@ Figure&nbsp;1: The calls of <a href="#/exr-phone-calls" class="quarto-xref">Exer
 <section class="slide level2">
 
 <div id="def-tree-child" class="theorem definition">
-<p><span class="theorem-title"><strong>Definition 3 (Child)</strong></span> A vertex <span class="math inline">\(v\)</span> of a rooted tree (<a href="#/def-rooted-tree" class="quarto-xref">Definition&nbsp;1</a>) is a <strong><a href="https://en.wiktionary.org/wiki/child">child</a></strong> of a vertex <span class="math inline">\(u\)</span> <span class="citation" data-cites="wikipedia_tree_graph_theory">(<a href="#/references" role="doc-biblioref" onclick="">Wikipedia contributors 2026b</a>)</span> if <span class="math inline">\(u\)</span> is the parent (<a href="#/def-tree-parent" class="quarto-xref">Definition&nbsp;2</a>) of <span class="math inline">\(v\)</span>.</p>
+<p><span class="theorem-title"><strong>Definition 3 (Child)</strong></span> A vertex <span class="math inline">\(v\)</span> of a rooted tree (<a href="#/def-rooted-tree" class="quarto-xref">Definition&nbsp;1</a>) is a <strong><a href="https://en.wiktionary.org/wiki/child">child</a></strong> of a vertex <span class="math inline">\(u\)</span> <span class="citation" data-cites="wikipedia_tree_graph_theory"><a href="#/references" role="doc-biblioref" onclick="">[1]</a></span> if <span class="math inline">\(u\)</span> is the parent (<a href="#/def-tree-parent" class="quarto-xref">Definition&nbsp;2</a>) of <span class="math inline">\(v\)</span>.</p>
 </div>
 </section>
 <section class="slide level2">
@@ -383,7 +384,7 @@ Figure&nbsp;1: The calls of <a href="#/exr-phone-calls" class="quarto-xref">Exer
 <section class="slide level2">
 
 <div id="def-ancestor" class="theorem definition">
-<p><span class="theorem-title"><strong>Definition 4 (Ancestor)</strong></span> Let <span class="math inline">\(T\)</span> be a rooted tree (<a href="#/def-rooted-tree" class="quarto-xref">Definition&nbsp;1</a>) with root <span class="math inline">\(r\)</span>, and let <span class="math inline">\(v\)</span> be a vertex of <span class="math inline">\(T\)</span>. A vertex <span class="math inline">\(u \ne v\)</span> is an <strong><a href="https://en.wiktionary.org/wiki/ancestor">ancestor</a></strong> of <span class="math inline">\(v\)</span> <span class="citation" data-cites="wikipedia_tree_graph_theory">(<a href="#/references" role="doc-biblioref" onclick="">Wikipedia contributors 2026b</a>)</span> if <span class="math inline">\(u\)</span> is on the path (<a href="../chapters/walks.html#def-graph-path">Definition: Path</a>) from <span class="math inline">\(r\)</span> to <span class="math inline">\(v\)</span>.</p>
+<p><span class="theorem-title"><strong>Definition 4 (Ancestor)</strong></span> Let <span class="math inline">\(T\)</span> be a rooted tree (<a href="#/def-rooted-tree" class="quarto-xref">Definition&nbsp;1</a>) with root <span class="math inline">\(r\)</span>, and let <span class="math inline">\(v\)</span> be a vertex of <span class="math inline">\(T\)</span>. A vertex <span class="math inline">\(u \ne v\)</span> is an <strong><a href="https://en.wiktionary.org/wiki/ancestor">ancestor</a></strong> of <span class="math inline">\(v\)</span> <span class="citation" data-cites="wikipedia_tree_graph_theory"><a href="#/references" role="doc-biblioref" onclick="">[1]</a></span> if <span class="math inline">\(u\)</span> is on the path (<a href="../chapters/walks.html#def-graph-path">Definition: Path</a>) from <span class="math inline">\(r\)</span> to <span class="math inline">\(v\)</span>.</p>
 </div>
 </section>
 <section class="slide level2">
@@ -395,7 +396,7 @@ Figure&nbsp;1: The calls of <a href="#/exr-phone-calls" class="quarto-xref">Exer
 <section class="slide level2">
 
 <div id="def-descendant" class="theorem definition">
-<p><span class="theorem-title"><strong>Definition 5 (Descendant)</strong></span> A vertex <span class="math inline">\(v\)</span> of a rooted tree (<a href="#/def-rooted-tree" class="quarto-xref">Definition&nbsp;1</a>) is a <strong><a href="https://en.wiktionary.org/wiki/descendant">descendant</a></strong> of a vertex <span class="math inline">\(u\)</span> <span class="citation" data-cites="wikipedia_tree_graph_theory">(<a href="#/references" role="doc-biblioref" onclick="">Wikipedia contributors 2026b</a>)</span> if <span class="math inline">\(u\)</span> is an ancestor (<a href="#/def-ancestor" class="quarto-xref">Definition&nbsp;4</a>) of <span class="math inline">\(v\)</span>.</p>
+<p><span class="theorem-title"><strong>Definition 5 (Descendant)</strong></span> A vertex <span class="math inline">\(v\)</span> of a rooted tree (<a href="#/def-rooted-tree" class="quarto-xref">Definition&nbsp;1</a>) is a <strong><a href="https://en.wiktionary.org/wiki/descendant">descendant</a></strong> of a vertex <span class="math inline">\(u\)</span> <span class="citation" data-cites="wikipedia_tree_graph_theory"><a href="#/references" role="doc-biblioref" onclick="">[1]</a></span> if <span class="math inline">\(u\)</span> is an ancestor (<a href="#/def-ancestor" class="quarto-xref">Definition&nbsp;4</a>) of <span class="math inline">\(v\)</span>.</p>
 </div>
 </section>
 <section class="slide level2">
@@ -412,7 +413,7 @@ Figure&nbsp;1: The calls of <a href="#/exr-phone-calls" class="quarto-xref">Exer
 <section class="slide level2">
 
 <div id="def-tree-leaf" class="theorem definition">
-<p><span class="theorem-title"><strong>Definition 6 (Leaf)</strong></span> A <strong><a href="https://en.wiktionary.org/wiki/leaf">leaf</a></strong> of a rooted tree (<a href="#/def-rooted-tree" class="quarto-xref">Definition&nbsp;1</a>) <span class="citation" data-cites="wikipedia_tree_graph_theory">(<a href="#/references" role="doc-biblioref" onclick="">Wikipedia contributors 2026b</a>)</span> is a vertex with no children (<a href="#/def-tree-child" class="quarto-xref">Definition&nbsp;3</a>).</p>
+<p><span class="theorem-title"><strong>Definition 6 (Leaf)</strong></span> A <strong><a href="https://en.wiktionary.org/wiki/leaf">leaf</a></strong> of a rooted tree (<a href="#/def-rooted-tree" class="quarto-xref">Definition&nbsp;1</a>) <span class="citation" data-cites="wikipedia_tree_graph_theory"><a href="#/references" role="doc-biblioref" onclick="">[1]</a></span> is a vertex with no children (<a href="#/def-tree-child" class="quarto-xref">Definition&nbsp;3</a>).</p>
 </div>
 </section>
 <section class="slide level2">
@@ -424,7 +425,7 @@ Figure&nbsp;1: The calls of <a href="#/exr-phone-calls" class="quarto-xref">Exer
 <section class="slide level2">
 
 <div id="def-internal-vertex" class="theorem definition">
-<p><span class="theorem-title"><strong>Definition 7 (Internal vertex)</strong></span> An <strong><a href="https://en.wiktionary.org/wiki/internal">internal</a> <a href="https://en.wiktionary.org/wiki/vertex">vertex</a></strong> of a rooted tree (<a href="#/def-rooted-tree" class="quarto-xref">Definition&nbsp;1</a>) <span class="citation" data-cites="wikipedia_tree_graph_theory">(<a href="#/references" role="doc-biblioref" onclick="">Wikipedia contributors 2026b</a>)</span> is a vertex with at least one child (<a href="#/def-tree-child" class="quarto-xref">Definition&nbsp;3</a>).</p>
+<p><span class="theorem-title"><strong>Definition 7 (Internal vertex)</strong></span> An <strong><a href="https://en.wiktionary.org/wiki/internal">internal</a> <a href="https://en.wiktionary.org/wiki/vertex">vertex</a></strong> of a rooted tree (<a href="#/def-rooted-tree" class="quarto-xref">Definition&nbsp;1</a>) <span class="citation" data-cites="wikipedia_tree_graph_theory"><a href="#/references" role="doc-biblioref" onclick="">[1]</a></span> is a vertex with at least one child (<a href="#/def-tree-child" class="quarto-xref">Definition&nbsp;3</a>).</p>
 </div>
 </section>
 <section class="slide level2">
@@ -436,7 +437,7 @@ Figure&nbsp;1: The calls of <a href="#/exr-phone-calls" class="quarto-xref">Exer
 <section class="slide level2">
 
 <div id="def-subtree" class="theorem definition">
-<p><span class="theorem-title"><strong>Definition 8 (Subtree)</strong></span> Let <span class="math inline">\(T\)</span> be a rooted tree (<a href="#/def-rooted-tree" class="quarto-xref">Definition&nbsp;1</a>), and let <span class="math inline">\(v\)</span> be a vertex of <span class="math inline">\(T\)</span>. The <strong><a href="https://en.wiktionary.org/wiki/subtree">subtree</a></strong> of <span class="math inline">\(T\)</span> rooted at <span class="math inline">\(v\)</span> <span class="citation" data-cites="wikipedia_tree_graph_theory">(<a href="#/references" role="doc-biblioref" onclick="">Wikipedia contributors 2026b</a>)</span> is the subgraph (<a href="../chapters/special-graphs.html#def-subgraph">Definition: Subgraph</a>) of <span class="math inline">\(T\)</span> whose vertices are <span class="math inline">\(v\)</span> and its descendants (<a href="#/def-descendant" class="quarto-xref">Definition&nbsp;5</a>), and whose edges are the edges of <span class="math inline">\(T\)</span> with both endpoints among those vertices, with <span class="math inline">\(v\)</span> as its root.</p>
+<p><span class="theorem-title"><strong>Definition 8 (Subtree)</strong></span> Let <span class="math inline">\(T\)</span> be a rooted tree (<a href="#/def-rooted-tree" class="quarto-xref">Definition&nbsp;1</a>), and let <span class="math inline">\(v\)</span> be a vertex of <span class="math inline">\(T\)</span>. The <strong><a href="https://en.wiktionary.org/wiki/subtree">subtree</a></strong> of <span class="math inline">\(T\)</span> rooted at <span class="math inline">\(v\)</span> <span class="citation" data-cites="wikipedia_tree_graph_theory"><a href="#/references" role="doc-biblioref" onclick="">[1]</a></span> is the subgraph (<a href="../chapters/special-graphs.html#def-subgraph">Definition: Subgraph</a>) of <span class="math inline">\(T\)</span> whose vertices are <span class="math inline">\(v\)</span> and its descendants (<a href="#/def-descendant" class="quarto-xref">Definition&nbsp;5</a>), and whose edges are the edges of <span class="math inline">\(T\)</span> with both endpoints among those vertices, with <span class="math inline">\(v\)</span> as its root.</p>
 </div>
 </section>
 <section class="slide level2">
@@ -454,7 +455,7 @@ Figure&nbsp;1: The calls of <a href="#/exr-phone-calls" class="quarto-xref">Exer
 <section class="slide level2">
 
 <div id="def-tree-level" class="theorem definition">
-<p><span class="theorem-title"><strong>Definition 9 (Level)</strong></span> The <strong><a href="https://en.wiktionary.org/wiki/level">level</a></strong> <span class="math inline">\(\operatorname{level}(v)\)</span> of a vertex <span class="math inline">\(v\)</span> of a rooted tree (<a href="#/def-rooted-tree" class="quarto-xref">Definition&nbsp;1</a>) with root <span class="math inline">\(r\)</span> <span class="citation" data-cites="wikipedia_tree_graph_theory">(<a href="#/references" role="doc-biblioref" onclick="">Wikipedia contributors 2026b</a>)</span> is the length of the path (<a href="../chapters/walks.html#def-graph-path">Definition: Path</a>) from <span class="math inline">\(r\)</span> to <span class="math inline">\(v\)</span>.</p>
+<p><span class="theorem-title"><strong>Definition 9 (Level)</strong></span> The <strong><a href="https://en.wiktionary.org/wiki/level">level</a></strong> <span class="math inline">\(\operatorname{level}(v)\)</span> of a vertex <span class="math inline">\(v\)</span> of a rooted tree (<a href="#/def-rooted-tree" class="quarto-xref">Definition&nbsp;1</a>) with root <span class="math inline">\(r\)</span> <span class="citation" data-cites="wikipedia_tree_graph_theory"><a href="#/references" role="doc-biblioref" onclick="">[1]</a></span> is the length of the path (<a href="../chapters/walks.html#def-graph-path">Definition: Path</a>) from <span class="math inline">\(r\)</span> to <span class="math inline">\(v\)</span>.</p>
 </div>
 </section>
 <section class="slide level2">
@@ -482,13 +483,13 @@ Figure&nbsp;1: The calls of <a href="#/exr-phone-calls" class="quarto-xref">Exer
 <section class="slide level2">
 
 <div id="def-tree-height" class="theorem definition">
-<p><span class="theorem-title"><strong>Definition 10 (Height)</strong></span> The <strong><a href="https://en.wiktionary.org/wiki/height">height</a></strong> of a rooted tree (<a href="#/def-rooted-tree" class="quarto-xref">Definition&nbsp;1</a>) <span class="citation" data-cites="wikipedia_tree_graph_theory">(<a href="#/references" role="doc-biblioref" onclick="">Wikipedia contributors 2026b</a>)</span> is the largest level (<a href="#/def-tree-level" class="quarto-xref">Definition&nbsp;9</a>) of its vertices. We denote the height of a rooted tree <span class="math inline">\(T\)</span> by <span class="math inline">\({h\mathopen{}\left(T\right)\mathclose{}}\)</span>.</p>
+<p><span class="theorem-title"><strong>Definition 10 (Height)</strong></span> The <strong><a href="https://en.wiktionary.org/wiki/height">height</a></strong> of a rooted tree (<a href="#/def-rooted-tree" class="quarto-xref">Definition&nbsp;1</a>) <span class="citation" data-cites="wikipedia_tree_graph_theory"><a href="#/references" role="doc-biblioref" onclick="">[1]</a></span> is the largest level (<a href="#/def-tree-level" class="quarto-xref">Definition&nbsp;9</a>) of its vertices. We denote the height of a rooted tree <span class="math inline">\(T\)</span> by <span class="math inline">\({h\mathopen{}\left(T\right)\mathclose{}}\)</span>.</p>
 </div>
 </section>
 <section class="slide level2">
 
 <div class="videos">
-<p>Luvreet Sangha defines the height of an extended binary tree by recursion in <a href="https://www.youtube.com/watch?v=o07RYr9BYLA">5.3.3 Height of Extended Binary Rooted Trees</a> (14 min) <span class="citation" data-cites="sangha2024discrete">(<a href="#/references" role="doc-biblioref" onclick="">2024</a>)</span>.</p>
+<p>Luvreet Sangha defines the height of an extended binary tree by recursion in <a href="https://www.youtube.com/watch?v=o07RYr9BYLA">5.3.3 Height of Extended Binary Rooted Trees</a> (14 min) <span class="citation" data-cites="sangha2024discrete"><a href="#/references" role="doc-biblioref" onclick="">[2]</a></span>.</p>
 </div>
 </section>
 <section class="slide level2">
@@ -572,7 +573,7 @@ Figure&nbsp;2: The tree <span class="math inline">\(C\)</span> with root <span c
 <section class="slide level2">
 
 <div id="def-m-ary-tree" class="theorem definition">
-<p><span class="theorem-title"><strong>Definition 11 (<span class="math inline">\(m\)</span>-ary tree)</strong></span> Let <span class="math inline">\(m\)</span> be a positive integer. A rooted tree (<a href="#/def-rooted-tree" class="quarto-xref">Definition&nbsp;1</a>) is an <strong><a href="https://en.wikipedia.org/wiki/M-ary_tree"><span class="math inline">\(m\)</span>-ary tree</a></strong> <span class="citation" data-cites="wikipedia_m_ary_tree">(<a href="#/references" role="doc-biblioref" onclick="">Wikipedia contributors 2026a</a>)</span> if every vertex has at most <span class="math inline">\(m\)</span> children (<a href="#/def-tree-child" class="quarto-xref">Definition&nbsp;3</a>). The name follows <em>binary</em> (<span class="math inline">\(m = 2\)</span>) and <em>ternary</em> (<span class="math inline">\(m = 3\)</span>), from the Latin suffix <em>-arius</em>, “of so many”.</p>
+<p><span class="theorem-title"><strong>Definition 11 (<span class="math inline">\(m\)</span>-ary tree)</strong></span> Let <span class="math inline">\(m\)</span> be a positive integer. A rooted tree (<a href="#/def-rooted-tree" class="quarto-xref">Definition&nbsp;1</a>) is an <strong><a href="https://en.wikipedia.org/wiki/M-ary_tree"><span class="math inline">\(m\)</span>-ary tree</a></strong> <span class="citation" data-cites="wikipedia_m_ary_tree"><a href="#/references" role="doc-biblioref" onclick="">[3]</a></span> if every vertex has at most <span class="math inline">\(m\)</span> children (<a href="#/def-tree-child" class="quarto-xref">Definition&nbsp;3</a>). The name follows <em>binary</em> (<span class="math inline">\(m = 2\)</span>) and <em>ternary</em> (<span class="math inline">\(m = 3\)</span>), from the Latin suffix <em>-arius</em>, “of so many”.</p>
 </div>
 </section>
 <section class="slide level2">
@@ -584,7 +585,7 @@ Figure&nbsp;2: The tree <span class="math inline">\(C\)</span> with root <span c
 <section class="slide level2">
 
 <div id="def-full-m-ary-tree" class="theorem definition">
-<p><span class="theorem-title"><strong>Definition 12 (Full <span class="math inline">\(m\)</span>-ary tree)</strong></span> Let <span class="math inline">\(m\)</span> be a positive integer. A rooted tree (<a href="#/def-rooted-tree" class="quarto-xref">Definition&nbsp;1</a>) is a <strong><a href="https://en.wiktionary.org/wiki/full">full</a> <a href="https://en.wikipedia.org/wiki/M-ary_tree"><span class="math inline">\(m\)</span>-ary tree</a></strong> <span class="citation" data-cites="wikipedia_m_ary_tree">(<a href="#/references" role="doc-biblioref" onclick="">Wikipedia contributors 2026a</a>)</span> if every internal vertex (<a href="#/def-internal-vertex" class="quarto-xref">Definition&nbsp;7</a>) has exactly <span class="math inline">\(m\)</span> children (<a href="#/def-tree-child" class="quarto-xref">Definition&nbsp;3</a>). A full <span class="math inline">\(m\)</span>-ary tree is an <span class="math inline">\(m\)</span>-ary tree (<a href="#/def-m-ary-tree" class="quarto-xref">Definition&nbsp;11</a>), since a leaf has no children.</p>
+<p><span class="theorem-title"><strong>Definition 12 (Full <span class="math inline">\(m\)</span>-ary tree)</strong></span> Let <span class="math inline">\(m\)</span> be a positive integer. A rooted tree (<a href="#/def-rooted-tree" class="quarto-xref">Definition&nbsp;1</a>) is a <strong><a href="https://en.wiktionary.org/wiki/full">full</a> <a href="https://en.wikipedia.org/wiki/M-ary_tree"><span class="math inline">\(m\)</span>-ary tree</a></strong> <span class="citation" data-cites="wikipedia_m_ary_tree"><a href="#/references" role="doc-biblioref" onclick="">[3]</a></span> if every internal vertex (<a href="#/def-internal-vertex" class="quarto-xref">Definition&nbsp;7</a>) has exactly <span class="math inline">\(m\)</span> children (<a href="#/def-tree-child" class="quarto-xref">Definition&nbsp;3</a>). A full <span class="math inline">\(m\)</span>-ary tree is an <span class="math inline">\(m\)</span>-ary tree (<a href="#/def-m-ary-tree" class="quarto-xref">Definition&nbsp;11</a>), since a leaf has no children.</p>
 </div>
 </section>
 <section class="slide level2">
@@ -619,15 +620,15 @@ l = (m - 1) i + 1 \text{ leaves}
 </section>
 <section class="slide level2 smaller scrollable" id="references">
 
-<div id="refs" class="references csl-bib-body hanging-indent" role="list">
+<div id="refs" class="references csl-bib-body" data-entry-spacing="0" role="list">
+<div id="ref-wikipedia_tree_graph_theory" class="csl-entry" role="listitem">
+<div class="csl-left-margin">[1] </div><div class="csl-right-inline">Wikipedia contributors, <span>“Tree (graph theory) — <span>Wikipedia</span><span>,</span> the free encyclopedia.”</span> 2026. Available: <a href="https://en.wikipedia.org/wiki/Tree_(graph_theory)">https://en.wikipedia.org/wiki/Tree_(graph_theory)</a></div>
+</div>
 <div id="ref-sangha2024discrete" class="csl-entry" role="listitem">
-Sangha, Luvreet. 2024. <em>Discrete Math (Full Course), Math 51, Santa Clara University</em>. YouTube playlist. <a href="https://www.youtube.com/playlist?list=PLShth7hrtLHOsT1pv0cvxP00rq1m6vETw">https://www.youtube.com/playlist?list=PLShth7hrtLHOsT1pv0cvxP00rq1m6vETw</a>.
+<div class="csl-left-margin">[2] </div><div class="csl-right-inline">L. Sangha, <span>“Discrete math (full course), math 51, santa clara university.”</span> YouTube playlist, 2024. Available: <a href="https://www.youtube.com/playlist?list=PLShth7hrtLHOsT1pv0cvxP00rq1m6vETw">https://www.youtube.com/playlist?list=PLShth7hrtLHOsT1pv0cvxP00rq1m6vETw</a></div>
 </div>
 <div id="ref-wikipedia_m_ary_tree" class="csl-entry" role="listitem">
-Wikipedia contributors. 2026a. <em>M-Ary Tree — <span>Wikipedia</span><span>,</span> the Free Encyclopedia</em>. <a href="https://en.wikipedia.org/wiki/M-ary_tree">https://en.wikipedia.org/wiki/M-ary_tree</a>.
-</div>
-<div id="ref-wikipedia_tree_graph_theory" class="csl-entry" role="listitem">
-Wikipedia contributors. 2026b. <em>Tree (Graph Theory) — <span>Wikipedia</span><span>,</span> the Free Encyclopedia</em>. <a href="https://en.wikipedia.org/wiki/Tree_(graph_theory)">https://en.wikipedia.org/wiki/Tree_(graph_theory)</a>.
+<div class="csl-left-margin">[3] </div><div class="csl-right-inline">Wikipedia contributors, <span>“M-ary tree — <span>Wikipedia</span><span>,</span> the free encyclopedia.”</span> 2026. Available: <a href="https://en.wikipedia.org/wiki/M-ary_tree">https://en.wikipedia.org/wiki/M-ary_tree</a></div>
 </div>
 </div>
 

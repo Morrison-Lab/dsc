@@ -110,6 +110,7 @@
     div.csl-bib-body { }
     div.csl-entry {
       clear: both;
+      margin-bottom: 0em;
     }
     .hanging-indent div.csl-entry {
       margin-left:2em;
@@ -338,7 +339,7 @@
 <div class="quarto-title-authors">
 </div>
 
-  <p class="date">Last modified: 2026-12-20 17:56:16 (PST)</p>
+  <p class="date">Last modified: 2026-12-20 22:02:47 (PST)</p>
 </section><section class="slide level2"><!-- Registers the knitr engine for `racket` chunks (tools/racket-engine.R).
 Include it once, near the top of a chapter, before its first racket chunk.
 The paths are relative to chapters/, where knitr runs a chapter's chunks. --><div class="callout callout-note callout-titled callout-style-simple">
@@ -413,7 +414,7 @@ The paths are relative to chapters/, where knitr runs a chapter's chunks. --><di
 <p><span class="proof-title"><em>Solution 2</em>. </span>Three. The route <span class="math inline">\(a, b, d, f\)</span> crosses three cables. No route crosses fewer: <span class="math inline">\(f\)</span> is not a neighbor (<a href="../chapters/graphs.html#def-adjacent">Definition: Adjacent vertices (neighbors)</a>) of <span class="math inline">\(a\)</span>, so one cable is not enough, and the neighbors of <span class="math inline">\(a\)</span> are <span class="math inline">\(b\)</span> and <span class="math inline">\(c\)</span>, neither of which is a neighbor of <span class="math inline">\(f\)</span>, so two cables are not enough.</p>
 </div>
 </section><section class="slide level2"><div id="def-graph-distance" class="theorem definition">
-<p><span class="theorem-title"><strong>Definition 1 (Distance)</strong></span> Let <span class="math inline">\(u\)</span> and <span class="math inline">\(v\)</span> be vertices of a graph (<a href="../chapters/graphs.html#def-graph-vertices-edges">Definition: Graph</a>) or a directed graph (<a href="../chapters/graphs.html#def-directed-graph">Definition: Directed graph (digraph)</a>), with a walk (<a href="../chapters/walks.html#def-walk">Definition: Walk</a>) from <span class="math inline">\(u\)</span> to <span class="math inline">\(v\)</span>. The <strong><a href="https://en.wiktionary.org/wiki/distance">distance</a></strong> <span class="math inline">\(\operatorname{dist}(u, v)\)</span> from <span class="math inline">\(u\)</span> to <span class="math inline">\(v\)</span> <span class="citation" data-cites="wikipedia_distance_graph_theory">(<a href="#/references" role="doc-biblioref" onclick="">Wikipedia contributors 2026c</a>)</span> is the smallest length of a walk from <span class="math inline">\(u\)</span> to <span class="math inline">\(v\)</span>.</p>
+<p><span class="theorem-title"><strong>Definition 1 (Distance)</strong></span> Let <span class="math inline">\(u\)</span> and <span class="math inline">\(v\)</span> be vertices of a graph (<a href="../chapters/graphs.html#def-graph-vertices-edges">Definition: Graph</a>) or a directed graph (<a href="../chapters/graphs.html#def-directed-graph">Definition: Directed graph (digraph)</a>), with a walk (<a href="../chapters/walks.html#def-walk">Definition: Walk</a>) from <span class="math inline">\(u\)</span> to <span class="math inline">\(v\)</span>. The <strong><a href="https://en.wiktionary.org/wiki/distance">distance</a></strong> <span class="math inline">\(\operatorname{dist}(u, v)\)</span> from <span class="math inline">\(u\)</span> to <span class="math inline">\(v\)</span> <span class="citation" data-cites="wikipedia_distance_graph_theory"><a href="#/references" role="doc-biblioref" onclick="">[1]</a></span> is the smallest length of a walk from <span class="math inline">\(u\)</span> to <span class="math inline">\(v\)</span>.</p>
 </div>
 </section><section class="slide level2"><div id="exm-office-distance" class="theorem example">
 <p><span class="theorem-title"><strong>Example 2 (Distances in the office graph)</strong></span> In the office graph, the distances (<a href="#/def-graph-distance" class="quarto-xref">Definition&nbsp;1</a>) from <span class="math inline">\(a\)</span> are</p>
@@ -434,10 +435,10 @@ Figure&nbsp;1: The office graph, with its vertices in columns by their distance 
 </div>
 </div>
 </section><section class="slide level2"><div id="def-queue" class="theorem definition">
-<p><span class="theorem-title"><strong>Definition 2 (Queue)</strong></span> A <strong><a href="https://en.wiktionary.org/wiki/queue">queue</a></strong> <span class="citation" data-cites="wikipedia_queue_abstract_data_type">(<a href="#/references" role="doc-biblioref" onclick="">Wikipedia contributors 2026d</a>)</span> is a <a href="https://morrison-lab.github.io/mcs/chapters/recursion.html#def-list" class="cross-site-xref">list</a> that a program changes in only two ways: it adds an element to the back of the list, and it removes the element at the front. So the elements leave in the order in which they arrived, as people do from a line at a counter.</p>
+<p><span class="theorem-title"><strong>Definition 2 (Queue)</strong></span> A <strong><a href="https://en.wiktionary.org/wiki/queue">queue</a></strong> <span class="citation" data-cites="wikipedia_queue_abstract_data_type"><a href="#/references" role="doc-biblioref" onclick="">[2]</a></span> is a <a href="https://morrison-lab.github.io/mcs/chapters/recursion.html#def-list" class="cross-site-xref">list</a> that a program changes in only two ways: it adds an element to the back of the list, and it removes the element at the front. So the elements leave in the order in which they arrived, as people do from a line at a counter.</p>
 </div>
 </section><section class="slide level2"><div id="def-bfs" class="theorem definition">
-<p><span class="theorem-title"><strong>Definition 3 (Breadth-first search)</strong></span> Let <span class="math inline">\(G\)</span> be a graph (<a href="../chapters/graphs.html#def-graph-vertices-edges">Definition: Graph</a>) or a directed graph (<a href="../chapters/graphs.html#def-directed-graph">Definition: Directed graph (digraph)</a>) with no parallel edges (<a href="../chapters/graphs.html#def-parallel-edges">Definition: Parallel edges</a>), given by an adjacency list (<a href="../chapters/special-graphs.html#def-adjacency-list">Definition: Adjacency list</a>), and let <span class="math inline">\(s\)</span> be a vertex of <span class="math inline">\(G\)</span>. <strong><a href="https://en.wiktionary.org/wiki/breadth-first_search">Breadth-first search</a></strong> <span class="citation" data-cites="wikipedia_breadth_first_search">(<a href="#/references" role="doc-biblioref" onclick="">Wikipedia contributors 2026a</a>)</span> from <span class="math inline">\(s\)</span> is the algorithm (<a href="https://morrison-lab.github.io/mcs/chapters/expressions-algorithms.html#def-algorithm" class="cross-site-xref">Definition&nbsp;4 in Expressions and Algorithms (Math for Computer Science)</a>) <code>bfs</code>, written in the pseudocode of <a href="https://morrison-lab.github.io/mcs/chapters/loop-invariants.html#rem-pseudocode" class="cross-site-xref">Remark&nbsp;1 in Loop Invariants (Math for Computer Science)</a>:</p>
+<p><span class="theorem-title"><strong>Definition 3 (Breadth-first search)</strong></span> Let <span class="math inline">\(G\)</span> be a graph (<a href="../chapters/graphs.html#def-graph-vertices-edges">Definition: Graph</a>) or a directed graph (<a href="../chapters/graphs.html#def-directed-graph">Definition: Directed graph (digraph)</a>) with no parallel edges (<a href="../chapters/graphs.html#def-parallel-edges">Definition: Parallel edges</a>), given by an adjacency list (<a href="../chapters/special-graphs.html#def-adjacency-list">Definition: Adjacency list</a>), and let <span class="math inline">\(s\)</span> be a vertex of <span class="math inline">\(G\)</span>. <strong><a href="https://en.wiktionary.org/wiki/breadth-first_search">Breadth-first search</a></strong> <span class="citation" data-cites="wikipedia_breadth_first_search"><a href="#/references" role="doc-biblioref" onclick="">[3]</a></span> from <span class="math inline">\(s\)</span> is the algorithm (<a href="https://morrison-lab.github.io/mcs/chapters/expressions-algorithms.html#def-algorithm" class="cross-site-xref">Definition&nbsp;4 in Expressions and Algorithms (Mathematics for Computational Sciences)</a>) <code>bfs</code>, written in the pseudocode of <a href="https://morrison-lab.github.io/mcs/chapters/loop-invariants.html#rem-pseudocode" class="cross-site-xref">Remark&nbsp;1 in Loop Invariants (Mathematics for Computational Sciences)</a>:</p>
 <div class="code-copy-outer-scaffold"><div class="sourceCode" id="cb6"><pre class="sourceCode numberSource text number-lines code-with-copy"><code class="sourceCode"><span id="cb6-1"><a aria-label="1"></a>procedure bfs(G, s)</span>
 <span id="cb6-2"><a aria-label="2"></a>    mark s, and set dist[s] := 0</span>
 <span id="cb6-3"><a aria-label="3"></a>    Q := a queue containing only s</span>
@@ -561,7 +562,7 @@ Figure&nbsp;1: The office graph, with its vertices in columns by their distance 
 <p><span class="proof-title"><em>Solution 3</em>. </span>In the order <span class="math inline">\(a, b, c, e, d, f\)</span>. From <span class="math inline">\(a\)</span>, the first unvisited vertex in the list is <span class="math inline">\(b\)</span>. From <span class="math inline">\(b\)</span>, it is <span class="math inline">\(c\)</span>, since <span class="math inline">\(a\)</span> has been visited. From <span class="math inline">\(c\)</span>, it is <span class="math inline">\(e\)</span>, since <span class="math inline">\(a\)</span> and <span class="math inline">\(b\)</span> have been visited. From <span class="math inline">\(e\)</span>, it is <span class="math inline">\(d\)</span>, and from <span class="math inline">\(d\)</span>, it is <span class="math inline">\(f\)</span>. In this graph you never have to go back before every vertex is visited.</p>
 </div>
 </section><section class="slide level2"><div id="def-dfs" class="theorem definition">
-<p><span class="theorem-title"><strong>Definition 4 (Depth-first search)</strong></span> Let <span class="math inline">\(G\)</span> be a graph (<a href="../chapters/graphs.html#def-graph-vertices-edges">Definition: Graph</a>) or a directed graph (<a href="../chapters/graphs.html#def-directed-graph">Definition: Directed graph (digraph)</a>) with no parallel edges (<a href="../chapters/graphs.html#def-parallel-edges">Definition: Parallel edges</a>), given by an adjacency list (<a href="../chapters/special-graphs.html#def-adjacency-list">Definition: Adjacency list</a>), and let <span class="math inline">\(s\)</span> be a vertex of <span class="math inline">\(G\)</span>. <strong><a href="https://en.wiktionary.org/wiki/depth-first_search">Depth-first search</a></strong> <span class="citation" data-cites="wikipedia_depth_first_search">(<a href="#/references" role="doc-biblioref" onclick="">Wikipedia contributors 2026b</a>)</span> from <span class="math inline">\(s\)</span> is the recursive algorithm (<a href="https://morrison-lab.github.io/mcs/chapters/recursion.html#def-recursive-algorithm" class="cross-site-xref">Definition&nbsp;9 in Recursion (Math for Computer Science)</a>) <code>dfs</code>, called as <code>dfs(G, s)</code> with no vertex marked:</p>
+<p><span class="theorem-title"><strong>Definition 4 (Depth-first search)</strong></span> Let <span class="math inline">\(G\)</span> be a graph (<a href="../chapters/graphs.html#def-graph-vertices-edges">Definition: Graph</a>) or a directed graph (<a href="../chapters/graphs.html#def-directed-graph">Definition: Directed graph (digraph)</a>) with no parallel edges (<a href="../chapters/graphs.html#def-parallel-edges">Definition: Parallel edges</a>), given by an adjacency list (<a href="../chapters/special-graphs.html#def-adjacency-list">Definition: Adjacency list</a>), and let <span class="math inline">\(s\)</span> be a vertex of <span class="math inline">\(G\)</span>. <strong><a href="https://en.wiktionary.org/wiki/depth-first_search">Depth-first search</a></strong> <span class="citation" data-cites="wikipedia_depth_first_search"><a href="#/references" role="doc-biblioref" onclick="">[4]</a></span> from <span class="math inline">\(s\)</span> is the recursive algorithm (<a href="https://morrison-lab.github.io/mcs/chapters/recursion.html#def-recursive-algorithm" class="cross-site-xref">Definition&nbsp;9 in Recursion (Mathematics for Computational Sciences)</a>) <code>dfs</code>, called as <code>dfs(G, s)</code> with no vertex marked:</p>
 <div class="code-copy-outer-scaffold"><div class="sourceCode" id="cb9"><pre class="sourceCode numberSource text number-lines code-with-copy"><code class="sourceCode"><span id="cb9-1"><a aria-label="1"></a>procedure dfs(G, v)</span>
 <span id="cb9-2"><a aria-label="2"></a>    mark v</span>
 <span id="cb9-3"><a aria-label="3"></a>    for each vertex u in the list of v, in order</span>
@@ -644,18 +645,26 @@ Figure&nbsp;1: The office graph, with its vertices in columns by their distance 
 </div>
 </section></section><section><section id="references" class="title-slide slide level1 unnumbered center"><h1>References</h1>
 
-</section><section class="slide level2 smaller scrollable" id="references"><div id="refs" class="references csl-bib-body hanging-indent" role="list">
-<div id="ref-wikipedia_breadth_first_search" class="csl-entry" role="listitem">
-Wikipedia contributors. 2026a. <em>Breadth-First Search — <span>Wikipedia</span><span>,</span> the Free Encyclopedia</em>. <a href="https://en.wikipedia.org/wiki/Breadth-first_search">https://en.wikipedia.org/wiki/Breadth-first_search</a>.
-</div>
-<div id="ref-wikipedia_depth_first_search" class="csl-entry" role="listitem">
-Wikipedia contributors. 2026b. <em>Depth-First Search — <span>Wikipedia</span><span>,</span> the Free Encyclopedia</em>. <a href="https://en.wikipedia.org/wiki/Depth-first_search">https://en.wikipedia.org/wiki/Depth-first_search</a>.
-</div>
+</section><section class="slide level2 smaller scrollable" id="references"><div id="refs" class="references csl-bib-body" data-entry-spacing="0" role="list">
 <div id="ref-wikipedia_distance_graph_theory" class="csl-entry" role="listitem">
-Wikipedia contributors. 2026c. <em>Distance (Graph Theory) — <span>Wikipedia</span><span>,</span> the Free Encyclopedia</em>. <a href="https://en.wikipedia.org/wiki/Distance_(graph_theory)">https://en.wikipedia.org/wiki/Distance_(graph_theory)</a>.
+<div class="csl-left-margin">[1] </div>
+<div class="csl-right-inline">Wikipedia contributors, <span>“Distance (graph theory) — <span>Wikipedia</span><span>,</span> the free encyclopedia.”</span> 2026. Available: <a href="https://en.wikipedia.org/wiki/Distance_(graph_theory)">https://en.wikipedia.org/wiki/Distance_(graph_theory)</a>
+</div>
 </div>
 <div id="ref-wikipedia_queue_abstract_data_type" class="csl-entry" role="listitem">
-Wikipedia contributors. 2026d. <em>Queue (Abstract Data Type) — <span>Wikipedia</span><span>,</span> the Free Encyclopedia</em>. <a href="https://en.wikipedia.org/wiki/Queue_(abstract_data_type)">https://en.wikipedia.org/wiki/Queue_(abstract_data_type)</a>.
+<div class="csl-left-margin">[2] </div>
+<div class="csl-right-inline">Wikipedia contributors, <span>“Queue (abstract data type) — <span>Wikipedia</span><span>,</span> the free encyclopedia.”</span> 2026. Available: <a href="https://en.wikipedia.org/wiki/Queue_(abstract_data_type)">https://en.wikipedia.org/wiki/Queue_(abstract_data_type)</a>
+</div>
+</div>
+<div id="ref-wikipedia_breadth_first_search" class="csl-entry" role="listitem">
+<div class="csl-left-margin">[3] </div>
+<div class="csl-right-inline">Wikipedia contributors, <span>“Breadth-first search — <span>Wikipedia</span><span>,</span> the free encyclopedia.”</span> 2026. Available: <a href="https://en.wikipedia.org/wiki/Breadth-first_search">https://en.wikipedia.org/wiki/Breadth-first_search</a>
+</div>
+</div>
+<div id="ref-wikipedia_depth_first_search" class="csl-entry" role="listitem">
+<div class="csl-left-margin">[4] </div>
+<div class="csl-right-inline">Wikipedia contributors, <span>“Depth-first search — <span>Wikipedia</span><span>,</span> the free encyclopedia.”</span> 2026. Available: <a href="https://en.wikipedia.org/wiki/Depth-first_search">https://en.wikipedia.org/wiki/Depth-first_search</a>
+</div>
 </div>
 </div>
 

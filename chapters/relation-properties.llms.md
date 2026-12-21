@@ -6,7 +6,7 @@ Reflexive, symmetric, antisymmetric and transitive relations, and checking them 
 
 Published
 
-Last modified: 2026-12-20 17:56:16 (PST)
+Last modified: 2026-12-20 22:02:47 (PST)
 
 > **NOTE:**
 >
@@ -32,7 +32,7 @@ Last modified: 2026-12-20 17:56:16 (PST)
 
 > **NOTE:**
 >
-> **Definition 1 (Reflexive relation)** Let $\sim$ be a [relation](https://morrison-lab.github.io/mcs/chapters/functions.html#def-relation) on a [set](https://morrison-lab.github.io/mcs/chapters/sets.html#def-set) $S$. The relation $\sim$ is **reflexive** ([Wikipedia contributors 2026b](#ref-wikipedia_reflexive_relation)) if $a \sim a$ for every $a \in S$.
+> **Definition 1 (Reflexive relation)** Let $\sim$ be a [relation](https://morrison-lab.github.io/mcs/chapters/functions.html#def-relation) on a [set](https://morrison-lab.github.io/mcs/chapters/sets.html#def-set) $S$. The relation $\sim$ is **reflexive** [\[1\]](#ref-wikipedia_reflexive_relation) if $a \sim a$ for every $a \in S$.
 
 > **NOTE:**
 >
@@ -48,7 +48,7 @@ Last modified: 2026-12-20 17:56:16 (PST)
 
 > **NOTE:**
 >
-> **Definition 2 (Symmetric relation)** Let $\sim$ be a [relation](https://morrison-lab.github.io/mcs/chapters/functions.html#def-relation) on a [set](https://morrison-lab.github.io/mcs/chapters/sets.html#def-set) $S$. The relation $\sim$ is **symmetric** ([Wikipedia contributors 2026c](#ref-wikipedia_symmetric_relation)) if, [for all](https://morrison-lab.github.io/mcs/chapters/predicates-quantifiers.html#def-universal-quantifier) $a, b \in S$, $a \sim b$ [implies](https://morrison-lab.github.io/mcs/chapters/propositional-logic.html#def-implies) $b \sim a$.
+> **Definition 2 (Symmetric relation)** Let $\sim$ be a [relation](https://morrison-lab.github.io/mcs/chapters/functions.html#def-relation) on a [set](https://morrison-lab.github.io/mcs/chapters/sets.html#def-set) $S$. The relation $\sim$ is **symmetric** [\[2\]](#ref-wikipedia_symmetric_relation) if, [for all](https://morrison-lab.github.io/mcs/chapters/predicates-quantifiers.html#def-universal-quantifier) $a, b \in S$, $a \sim b$ [implies](https://morrison-lab.github.io/mcs/chapters/propositional-logic.html#def-implies) $b \sim a$.
 
 > **NOTE:**
 >
@@ -64,26 +64,26 @@ Last modified: 2026-12-20 17:56:16 (PST)
 
 > **NOTE:**
 >
-> **Definition 3 (Antisymmetric relation)** Let $R$ be a relation on a set $S$ ([Remark: A relation on a set is a set of pairs](../chapters/relations.llms.md#rem-relation-on-set)). The relation $R$ is **antisymmetric** ([Wikipedia contributors 2026a](#ref-wikipedia_antisymmetric_relation)) if, for all $a, b \in S$, $a \mathrel{R} b$ and $b \mathrel{R} a$ together imply $a = b$.
+> **Definition 3 (Antisymmetric relation)** Let $R$ be a relation on a set $S$ ([Remark: A relation on a set is a set of pairs](../chapters/relations.llms.md#rem-relation-on-set)). The relation $R$ is **antisymmetric** [\[3\]](#ref-wikipedia_antisymmetric_relation) if, for all $a, b \in S$, $a \mathrel{R} b$ and $b \mathrel{R} a$ together imply $a = b$.
 
 > **NOTE:**
 >
-> **Example 6 (Antisymmetric or not)** By its contrapositive ([Definition 1 in Contrapositive and Contradiction (Math for Computer Science)](https://morrison-lab.github.io/mcs/chapters/contrapositive-contradiction.html#def-contrapositive)), a relation $R$ is antisymmetric ([Definition 3](#def-antisymmetric)) exactly when, for any two different elements $a \ne b$, at most one of $a \mathrel{R} b$ and $b \mathrel{R} a$ holds.
+> **Example 6 (Antisymmetric or not)** By its contrapositive ([Definition 1 in Contrapositive and Contradiction (Mathematics for Computational Sciences)](https://morrison-lab.github.io/mcs/chapters/contrapositive-contradiction.html#def-contrapositive)), a relation $R$ is antisymmetric ([Definition 3](#def-antisymmetric)) exactly when, for any two different elements $a \ne b$, at most one of $a \mathrel{R} b$ and $b \mathrel{R} a$ holds.
 >
 > - The relation $B$ of [Example: The relation “beats”](../chapters/relations.llms.md#exm-beats) is antisymmetric: no two different elements of $G$ beat each other.
 > - The relation $P$ of [Example: Parents in a family](../chapters/relations.llms.md#exm-parent) is antisymmetric: no two people of $F$ are each other’s parent.
 > - The relation $T$ of [Example 1](#exm-shares-letter) is not antisymmetric: $\text{cat} \mathrel{T} \text{cow}$ and $\text{cow} \mathrel{T} \text{cat}$, but cat and cow are different words.
-> - For a set $U$, the relation $\subseteq$ ([Definition 1 in Subsets (Math for Computer Science)](https://morrison-lab.github.io/mcs/chapters/subsets.html#def-subset)) on the power set $\mathcal{P}(U)$ ([Definition 12 in Subsets (Math for Computer Science)](https://morrison-lab.github.io/mcs/chapters/subsets.html#def-power-set)) is antisymmetric: if $X \subseteq Y$ and $Y \subseteq X$, then $X = Y$, by [Theorem 2 in Proofs with Sets (Math for Computer Science)](https://morrison-lab.github.io/mcs/chapters/set-proofs.html#thm-double-inclusion).
+> - For a set $U$, the relation $\subseteq$ ([Definition 1 in Subsets (Mathematics for Computational Sciences)](https://morrison-lab.github.io/mcs/chapters/subsets.html#def-subset)) on the power set $\mathcal{P}(U)$ ([Definition 12 in Subsets (Mathematics for Computational Sciences)](https://morrison-lab.github.io/mcs/chapters/subsets.html#def-power-set)) is antisymmetric: if $X \subseteq Y$ and $Y \subseteq X$, then $X = Y$, by [Theorem 2 in Proofs with Sets (Mathematics for Computational Sciences)](https://morrison-lab.github.io/mcs/chapters/set-proofs.html#thm-double-inclusion).
 
 > **NOTE:**
 >
-> **Definition 4 (Transitive relation)** Let $\sim$ be a [relation](https://morrison-lab.github.io/mcs/chapters/functions.html#def-relation) on a [set](https://morrison-lab.github.io/mcs/chapters/sets.html#def-set) $S$. The relation $\sim$ is **transitive** ([Wikipedia contributors 2026d](#ref-wikipedia_transitive_relation)) if, for all $a, b, c \in S$, $a \sim b$ and $b \sim c$ together imply $a \sim c$.
+> **Definition 4 (Transitive relation)** Let $\sim$ be a [relation](https://morrison-lab.github.io/mcs/chapters/functions.html#def-relation) on a [set](https://morrison-lab.github.io/mcs/chapters/sets.html#def-set) $S$. The relation $\sim$ is **transitive** [\[4\]](#ref-wikipedia_transitive_relation) if, for all $a, b, c \in S$, $a \sim b$ and $b \sim c$ together imply $a \sim c$.
 
 > **NOTE:**
 >
-> Trefor Bazett defines reflexive, symmetric and transitive relations in [Reflexive, Symmetric, and Transitive Relations on a Set](https://www.youtube.com/watch?v=q0xN_N7l_Kw) (7 min) ([n.d.](#ref-bazettdiscrete)).
+> Trefor Bazett defines reflexive, symmetric and transitive relations in [Reflexive, Symmetric, and Transitive Relations on a Set](https://www.youtube.com/watch?v=q0xN_N7l_Kw) (7 min) [\[5\]](#ref-bazettdiscrete).
 >
-> Trefor Bazett explains why checking these properties means checking every pair in [You need to check EVERY spot for reflexivity, symmetry, and transitivity](https://www.youtube.com/watch?v=TctNssYMXJE) (4 min) ([n.d.](#ref-bazettdiscrete)).
+> Trefor Bazett explains why checking these properties means checking every pair in [You need to check EVERY spot for reflexivity, symmetry, and transitivity](https://www.youtube.com/watch?v=TctNssYMXJE) (4 min) [\[5\]](#ref-bazettdiscrete).
 
 > **NOTE:**
 >
@@ -99,7 +99,7 @@ Last modified: 2026-12-20 17:56:16 (PST)
 > - The relation $B$ of [Example: The relation “beats”](../chapters/relations.llms.md#exm-beats) is not transitive ([Definition 4](#def-transitive)), as [Solution 1](#sol-beats-transitive) found.
 > - The relation $T$ of [Example 1](#exm-shares-letter) is not transitive: $\text{cat} \mathrel{T} \text{cow}$ and $\text{cow} \mathrel{T} \text{dog}$, but $(\text{cat}, \text{dog}) \notin T$.
 > - The relation $P$ of [Example: Parents in a family](../chapters/relations.llms.md#exm-parent) is not transitive: Ada is a parent of Ben and Ben is a parent of Dev, but Ada is not a parent of Dev.
-> - For a set $U$, the relation $\subseteq$ on $\mathcal{P}(U)$ is transitive, by [Theorem 1 in Proofs with Sets (Math for Computer Science)](https://morrison-lab.github.io/mcs/chapters/set-proofs.html#thm-subset-transitive).
+> - For a set $U$, the relation $\subseteq$ on $\mathcal{P}(U)$ is transitive, by [Theorem 1 in Proofs with Sets (Mathematics for Computational Sciences)](https://morrison-lab.github.io/mcs/chapters/set-proofs.html#thm-subset-transitive).
 
 > **NOTE:**
 >
@@ -126,25 +126,25 @@ Last modified: 2026-12-20 17:56:16 (PST)
 
 > **NOTE:**
 >
-> **Definition 5 (Partial order)** Let $R$ be a relation on a set $S$ ([Remark: A relation on a set is a set of pairs](../chapters/relations.llms.md#rem-relation-on-set)). The relation $R$ is a **partial order** on $S$ if it is [reflexive](#def-reflexive), [antisymmetric](#def-antisymmetric), and [transitive](#def-transitive) ([Wiktionary contributors 2026b](#ref-wiktionary_partial_order)).
+> **Definition 5 (Partial order)** Let $R$ be a relation on a set $S$ ([Remark: A relation on a set is a set of pairs](../chapters/relations.llms.md#rem-relation-on-set)). The relation $R$ is a **partial order** on $S$ if it is [reflexive](#def-reflexive), [antisymmetric](#def-antisymmetric), and [transitive](#def-transitive) [\[6\]](#ref-wiktionary_partial_order).
 
 > **NOTE:**
 >
-> MIT’s 6.042J turns to relations and partial orders, with scheduling as the application in [Lecture 11: Relations, Partial Orders, and Scheduling](https://www.youtube.com/watch?v=1nScXLQAQ9A) (64 min) ([Leighton and van Dijk 2010](#ref-leighton2010mcs)).
+> MIT’s 6.042J turns to relations and partial orders, with scheduling as the application in [Lecture 11: Relations, Partial Orders, and Scheduling](https://www.youtube.com/watch?v=1nScXLQAQ9A) (64 min) [\[7\]](#ref-leighton2010mcs).
 
 > **NOTE:**
 >
 > **Example 9 (Partial orders and relations that are not)**  
 >
 > - The [relation](https://morrison-lab.github.io/mcs/chapters/functions.html#def-relation) $\le$ on $\mathbb{R}$ is a [partial order](#def-partial-order). It is [reflexive](#def-reflexive) by [Example 3](#exm-reflexive) and [transitive](#def-transitive) by [Example 7](#exm-transitive). It is [antisymmetric](#def-antisymmetric), since $a \le b$ and $b \le a$ together give $a = b$.
-> - For a set $U$, the relation $\subseteq$ ([Definition 1 in Subsets (Math for Computer Science)](https://morrison-lab.github.io/mcs/chapters/subsets.html#def-subset)) on the power set ${\mathcal{P}\mathopen{}\left(U\right)\mathclose{}}$ ([Definition 12 in Subsets (Math for Computer Science)](https://morrison-lab.github.io/mcs/chapters/subsets.html#def-power-set)) is a partial order. It is reflexive by [Theorem 3 in Subsets (Math for Computer Science)](https://morrison-lab.github.io/mcs/chapters/subsets.html#thm-subset-reflexive), transitive by [Theorem 1 in Proofs with Sets (Math for Computer Science)](https://morrison-lab.github.io/mcs/chapters/set-proofs.html#thm-subset-transitive), and antisymmetric by [Example 6](#exm-antisymmetric-or-not).
-> - The relation “divides” ([Definition 7 in Divisibility (Math for Computer Science)](https://morrison-lab.github.io/mcs/chapters/divisibility.html#def-divides)) on ${\mathbb{Z}_{> 0}}$ is a partial order. Every positive integer $a$ divides itself, since $a = 1 \cdot a$. If $a \mid b$ for positive integers $a$ and $b$, then $b = k a$ for some positive integer $k$, so $a \le k a = b$. So if $a \mid b$ and $b \mid a$, then $a \le b$ and $b \le a$, which give $a = b$. If $a \mid b$ and $b \mid c$, let $j$ and $k$ be integers with $b = j a$ and $c = k b$. Then $c = (k j) a$, so $a \mid c$.
+> - For a set $U$, the relation $\subseteq$ ([Definition 1 in Subsets (Mathematics for Computational Sciences)](https://morrison-lab.github.io/mcs/chapters/subsets.html#def-subset)) on the power set ${\mathcal{P}\mathopen{}\left(U\right)\mathclose{}}$ ([Definition 12 in Subsets (Mathematics for Computational Sciences)](https://morrison-lab.github.io/mcs/chapters/subsets.html#def-power-set)) is a partial order. It is reflexive by [Theorem 3 in Subsets (Mathematics for Computational Sciences)](https://morrison-lab.github.io/mcs/chapters/subsets.html#thm-subset-reflexive), transitive by [Theorem 1 in Proofs with Sets (Mathematics for Computational Sciences)](https://morrison-lab.github.io/mcs/chapters/set-proofs.html#thm-subset-transitive), and antisymmetric by [Example 6](#exm-antisymmetric-or-not).
+> - The relation “divides” ([Definition 7 in Divisibility (Mathematics for Computational Sciences)](https://morrison-lab.github.io/mcs/chapters/divisibility.html#def-divides)) on ${\mathbb{Z}_{> 0}}$ is a partial order. Every positive integer $a$ divides itself, since $a = 1 \cdot a$. If $a \mid b$ for positive integers $a$ and $b$, then $b = k a$ for some positive integer $k$, so $a \le k a = b$. So if $a \mid b$ and $b \mid a$, then $a \le b$ and $b \le a$, which give $a = b$. If $a \mid b$ and $b \mid c$, let $j$ and $k$ be integers with $b = j a$ and $c = k b$. Then $c = (k j) a$, so $a \mid c$.
 > - The relation $<$ on $\mathbb{R}$ is not a partial order, since it is not reflexive ([Example 3](#exm-reflexive)).
 > - The relation $B$ of [Example: The relation “beats”](../chapters/relations.llms.md#exm-beats) is not a partial order, since it is not reflexive ([Example 2](#exm-reflexive-or-not)).
 
 > **NOTE:**
 >
-> **Definition 6 (Total order)** Let $R$ be a [partial order](#def-partial-order) on a set $S$. The partial order $R$ is a **total order** on $S$ if every two elements $a$ and $b$ of $S$ satisfy ${a} \mathrel{R} {b}$ or ${b} \mathrel{R} {a}$ ([Wiktionary contributors 2026c](#ref-wiktionary_total_order)).
+> **Definition 6 (Total order)** Let $R$ be a [partial order](#def-partial-order) on a set $S$. The partial order $R$ is a **total order** on $S$ if every two elements $a$ and $b$ of $S$ satisfy ${a} \mathrel{R} {b}$ or ${b} \mathrel{R} {a}$ [\[8\]](#ref-wiktionary_total_order).
 
 > **NOTE:**
 >
@@ -156,7 +156,7 @@ Last modified: 2026-12-20 17:56:16 (PST)
 
 > **NOTE:**
 >
-> **Definition 7 (Hasse diagram)** Let $R$ be a [partial order](#def-partial-order) on a finite set $S$. For distinct elements $a$ and $b$ of $S$ with ${a} \mathrel{R} {b}$, say that $a$ is below $b$. The **Hasse diagram** of $R$ draws each element of $S$ as a point, with each element higher on the page than every element below it ([Wiktionary contributors 2026a](#ref-wiktionary_hasse_diagram)). It draws a line from $a$ up to $b$ exactly when $a$ is below $b$ and no element $c$ of $S$ has $a$ below $c$ and $c$ below $b$.
+> **Definition 7 (Hasse diagram)** Let $R$ be a [partial order](#def-partial-order) on a finite set $S$. For distinct elements $a$ and $b$ of $S$ with ${a} \mathrel{R} {b}$, say that $a$ is below $b$. The **Hasse diagram** of $R$ draws each element of $S$ as a point, with each element higher on the page than every element below it [\[9\]](#ref-wiktionary_hasse_diagram). It draws a line from $a$ up to $b$ exactly when $a$ is below $b$ and no element $c$ of $S$ has $a$ below $c$ and $c$ below $b$.
 
 > **NOTE:**
 >
@@ -201,7 +201,7 @@ Last modified: 2026-12-20 17:56:16 (PST)
 >   (if (member (list a b) R) #t #f))
 > ```
 >
-> `(for/and ([x L]) body)` evaluates `body` once for each element `x` of the list `L`, and returns `#f` as soon as `body` returns `#f`, and `#t` if it never does. `for*/and`, which [Remark 3 in Logical Equivalence and Negation (Math for Computer Science)](https://morrison-lab.github.io/mcs/chapters/equivalence-negation.html#rem-racket-equivalence) uses to go through the rows of a truth table, does the same for every combination of values of its variables, here every two pairs of a relation:
+> `(for/and ([x L]) body)` evaluates `body` once for each element `x` of the list `L`, and returns `#f` as soon as `body` returns `#f`, and `#t` if it never does. `for*/and`, which [Remark 3 in Logical Equivalence and Negation (Mathematics for Computational Sciences)](https://morrison-lab.github.io/mcs/chapters/equivalence-negation.html#rem-racket-equivalence) uses to go through the rows of a truth table, does the same for every combination of values of its variables, here every two pairs of a relation:
 >
 > ``` racket
 > (define (reflexive? S R)
@@ -221,7 +221,7 @@ Last modified: 2026-12-20 17:56:16 (PST)
 >
 > - `reflexive?` checks $a \mathrel{R} a$ for each element $a$ of the set `S` ([Definition 1](#def-reflexive)). It needs `S`, because the list `R` says nothing about an element that is in no pair.
 > - `symmetric?` checks, for each pair $(a, b)$ in `R`, that $(b, a)$ is in `R` too ([Definition 2](#def-symmetric-relation)).
-> - `transitive?` checks, for every two pairs $(a, b)$ and $(b', c)$ of `R`, the conditional “if $b = b'$, then $a \mathrel{R} c$” ([Definition 4](#def-transitive)), written as an `or` by [Corollary 1 in Logical Equivalence and Negation (Math for Computer Science)](https://morrison-lab.github.io/mcs/chapters/equivalence-negation.html#cor-conditional-as-or).
+> - `transitive?` checks, for every two pairs $(a, b)$ and $(b', c)$ of `R`, the conditional “if $b = b'$, then $a \mathrel{R} c$” ([Definition 4](#def-transitive)), written as an `or` by [Corollary 1 in Logical Equivalence and Negation (Mathematics for Computational Sciences)](https://morrison-lab.github.io/mcs/chapters/equivalence-negation.html#cor-conditional-as-or).
 >
 > All three return `#f` for `beats`, as [Example 2](#exm-reflexive-or-not), [Example 4](#exm-symmetric-or-not) and [Example 8](#exm-transitive-or-not) found:
 >
@@ -246,22 +246,40 @@ Last modified: 2026-12-20 17:56:16 (PST)
 
 # References
 
-Bazett, Trefor. n.d. *Discrete Math (Full Course: Sets, Logic, Proofs, Probability, Graph Theory, Etc)*. YouTube playlist. <https://www.youtube.com/playlist?list=PLHXZ9OQGMqxersk8fUxiUMSIx0DBqsKZS>.
+\[1\]
 
-Leighton, Tom, and Marten van Dijk. 2010. *6.042J Mathematics for Computer Science, Fall 2010: Video Lectures*. MIT OpenCourseWare. <https://ocw.mit.edu/courses/6-042j-mathematics-for-computer-science-fall-2010/video_galleries/video-lectures/>.
+Wikipedia contributors, “Reflexive relation — Wikipedia, the free encyclopedia.” 2026. Available: <https://en.wikipedia.org/wiki/Reflexive_relation>
 
-Wikipedia contributors. 2026a. *Antisymmetric Relation — Wikipedia, the Free Encyclopedia*. <https://en.wikipedia.org/wiki/Antisymmetric_relation>.
+\[2\]
 
-Wikipedia contributors. 2026b. *Reflexive Relation — Wikipedia, the Free Encyclopedia*. <https://en.wikipedia.org/wiki/Reflexive_relation>.
+Wikipedia contributors, “Symmetric relation — Wikipedia, the free encyclopedia.” 2026. Available: <https://en.wikipedia.org/wiki/Symmetric_relation>
 
-Wikipedia contributors. 2026c. *Symmetric Relation — Wikipedia, the Free Encyclopedia*. <https://en.wikipedia.org/wiki/Symmetric_relation>.
+\[3\]
 
-Wikipedia contributors. 2026d. *Transitive Relation — Wikipedia, the Free Encyclopedia*. <https://en.wikipedia.org/wiki/Transitive_relation>.
+Wikipedia contributors, “Antisymmetric relation — Wikipedia, the free encyclopedia.” 2026. Available: <https://en.wikipedia.org/wiki/Antisymmetric_relation>
 
-Wiktionary contributors. 2026a. *Hasse Diagram — Wiktionary, the Free Dictionary*. <https://en.wiktionary.org/wiki/Hasse_diagram>.
+\[4\]
 
-Wiktionary contributors. 2026b. *Partial Order — Wiktionary, the Free Dictionary*. <https://en.wiktionary.org/wiki/partial_order>.
+Wikipedia contributors, “Transitive relation — Wikipedia, the free encyclopedia.” 2026. Available: <https://en.wikipedia.org/wiki/Transitive_relation>
 
-Wiktionary contributors. 2026c. *Total Order — Wiktionary, the Free Dictionary*. <https://en.wiktionary.org/wiki/total_order>.
+\[5\]
+
+T. Bazett, “Discrete math (full course: Sets, logic, proofs, probability, graph theory, etc).” YouTube playlist. Available: <https://www.youtube.com/playlist?list=PLHXZ9OQGMqxersk8fUxiUMSIx0DBqsKZS>
+
+\[6\]
+
+Wiktionary contributors, “Partial order — Wiktionary, the free dictionary.” 2026. Available: <https://en.wiktionary.org/wiki/partial_order>
+
+\[7\]
+
+T. Leighton and M. van Dijk, “6.042J mathematics for computer science, fall 2010: Video lectures.” MIT OpenCourseWare, 2010. Available: <https://ocw.mit.edu/courses/6-042j-mathematics-for-computer-science-fall-2010/video_galleries/video-lectures/>
+
+\[8\]
+
+Wiktionary contributors, “Total order — Wiktionary, the free dictionary.” 2026. Available: <https://en.wiktionary.org/wiki/total_order>
+
+\[9\]
+
+Wiktionary contributors, “Hasse diagram — Wiktionary, the free dictionary.” 2026. Available: <https://en.wiktionary.org/wiki/Hasse_diagram>
 
 Back to top

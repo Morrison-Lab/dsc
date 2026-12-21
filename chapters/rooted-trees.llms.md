@@ -6,7 +6,7 @@ Roots, parents and children, leaves, subtrees, levels and height, counting edges
 
 Published
 
-Last modified: 2026-12-20 17:56:16 (PST)
+Last modified: 2026-12-20 22:02:47 (PST)
 
 > **NOTE:**
 >
@@ -35,7 +35,7 @@ Last modified: 2026-12-20 17:56:16 (PST)
 
 > **NOTE:**
 >
-> **Definition 1 (Rooted tree)** A **[rooted tree](https://en.wiktionary.org/wiki/rooted_tree)** ([Wikipedia contributors 2026b](#ref-wikipedia_tree_graph_theory)) is a tree ([Definition: Tree](../chapters/trees.llms.md#def-tree)) $T$ together with one of its vertices $r$, called the *root* of $T$.
+> **Definition 1 (Rooted tree)** A **[rooted tree](https://en.wiktionary.org/wiki/rooted_tree)** [\[1\]](#ref-wikipedia_tree_graph_theory) is a tree ([Definition: Tree](../chapters/trees.llms.md#def-tree)) $T$ together with one of its vertices $r$, called the *root* of $T$.
 
 > **NOTE:**
 >
@@ -47,7 +47,7 @@ Last modified: 2026-12-20 17:56:16 (PST)
 
 > **NOTE:**
 >
-> **Definition 2 (Parent)** Let $T$ be a rooted tree ([Definition 1](#def-rooted-tree)) with root $r$, and let $v \ne r$ be a vertex of $T$. By [Theorem: A tree has exactly one path between two vertices](../chapters/trees.llms.md#thm-tree-paths), there is exactly one path ([Definition: Path](../chapters/walks.llms.md#def-graph-path)) $r = v_0, v_1, \ldots, v_k = v$ from $r$ to $v$, and $k \ge 1$ since $v \ne r$. The **[parent](https://en.wiktionary.org/wiki/parent)** of $v$ ([Wikipedia contributors 2026b](#ref-wikipedia_tree_graph_theory)) is the vertex $v_{k - 1}$ just before $v$ on this path. The root has no parent.
+> **Definition 2 (Parent)** Let $T$ be a rooted tree ([Definition 1](#def-rooted-tree)) with root $r$, and let $v \ne r$ be a vertex of $T$. By [Theorem: A tree has exactly one path between two vertices](../chapters/trees.llms.md#thm-tree-paths), there is exactly one path ([Definition: Path](../chapters/walks.llms.md#def-graph-path)) $r = v_0, v_1, \ldots, v_k = v$ from $r$ to $v$, and $k \ge 1$ since $v \ne r$. The **[parent](https://en.wiktionary.org/wiki/parent)** of $v$ [\[1\]](#ref-wikipedia_tree_graph_theory) is the vertex $v_{k - 1}$ just before $v$ on this path. The root has no parent.
 
 > **NOTE:**
 >
@@ -55,7 +55,7 @@ Last modified: 2026-12-20 17:56:16 (PST)
 
 > **NOTE:**
 >
-> **Definition 3 (Child)** A vertex $v$ of a rooted tree ([Definition 1](#def-rooted-tree)) is a **[child](https://en.wiktionary.org/wiki/child)** of a vertex $u$ ([Wikipedia contributors 2026b](#ref-wikipedia_tree_graph_theory)) if $u$ is the parent ([Definition 2](#def-tree-parent)) of $v$.
+> **Definition 3 (Child)** A vertex $v$ of a rooted tree ([Definition 1](#def-rooted-tree)) is a **[child](https://en.wiktionary.org/wiki/child)** of a vertex $u$ [\[1\]](#ref-wikipedia_tree_graph_theory) if $u$ is the parent ([Definition 2](#def-tree-parent)) of $v$.
 
 > **NOTE:**
 >
@@ -77,11 +77,11 @@ Last modified: 2026-12-20 17:56:16 (PST)
 > *Proof*. Let $r$ be the root, and let $r = p_0, p_1, \ldots, p_m = u$ be the path from $r$ to $u$ ([Theorem: A tree has exactly one path between two vertices](../chapters/trees.llms.md#thm-tree-paths)). Also $w \ne u$, since a tree has no loops ([Remark: A tree is a simple graph](../chapters/trees.llms.md#rem-tree-simple)).
 >
 > - If $w$ is not on this path, then $p_0, \ldots, p_m, w$ is a path from $r$ to $w$, since its vertices are all different and ${\mathopen{}\left\{u, w\right\}\mathclose{}}$ is an edge. By [Theorem: A tree has exactly one path between two vertices](../chapters/trees.llms.md#thm-tree-paths) it is the path from $r$ to $w$, so $u$ is the parent of $w$.
-> - If $w$ is on this path, then $w = p_i$ for some $i < m$. If $i = m - 1$, then $w$ is the parent of $u$. Suppose, for contradiction ([Definition 3 in Contrapositive and Contradiction (Math for Computer Science)](https://morrison-lab.github.io/mcs/chapters/contrapositive-contradiction.html#def-proof-by-contradiction)), that $i \le m - 2$. Then $p_i, p_{i + 1}, \ldots, p_m, p_i$, whose last step uses the edge ${\mathopen{}\left\{u, w\right\}\mathclose{}}$, is a closed walk of length $m - i + 1 \ge 3$ whose vertices before the last one are all different. As in the proof of [Theorem: A tree has exactly one path between two vertices](../chapters/trees.llms.md#thm-tree-paths), its edges are all different, so it is a cycle ([Definition: Cycle](../chapters/walks.llms.md#def-graph-cycle)), which a tree does not have.
+> - If $w$ is on this path, then $w = p_i$ for some $i < m$. If $i = m - 1$, then $w$ is the parent of $u$. Suppose, for contradiction ([Definition 3 in Contrapositive and Contradiction (Mathematics for Computational Sciences)](https://morrison-lab.github.io/mcs/chapters/contrapositive-contradiction.html#def-proof-by-contradiction)), that $i \le m - 2$. Then $p_i, p_{i + 1}, \ldots, p_m, p_i$, whose last step uses the edge ${\mathopen{}\left\{u, w\right\}\mathclose{}}$, is a closed walk of length $m - i + 1 \ge 3$ whose vertices before the last one are all different. As in the proof of [Theorem: A tree has exactly one path between two vertices](../chapters/trees.llms.md#thm-tree-paths), its edges are all different, so it is a cycle ([Definition: Cycle](../chapters/walks.llms.md#def-graph-cycle)), which a tree does not have.
 
 > **NOTE:**
 >
-> **Definition 4 (Ancestor)** Let $T$ be a rooted tree ([Definition 1](#def-rooted-tree)) with root $r$, and let $v$ be a vertex of $T$. A vertex $u \ne v$ is an **[ancestor](https://en.wiktionary.org/wiki/ancestor)** of $v$ ([Wikipedia contributors 2026b](#ref-wikipedia_tree_graph_theory)) if $u$ is on the path ([Definition: Path](../chapters/walks.llms.md#def-graph-path)) from $r$ to $v$.
+> **Definition 4 (Ancestor)** Let $T$ be a rooted tree ([Definition 1](#def-rooted-tree)) with root $r$, and let $v$ be a vertex of $T$. A vertex $u \ne v$ is an **[ancestor](https://en.wiktionary.org/wiki/ancestor)** of $v$ [\[1\]](#ref-wikipedia_tree_graph_theory) if $u$ is on the path ([Definition: Path](../chapters/walks.llms.md#def-graph-path)) from $r$ to $v$.
 
 > **NOTE:**
 >
@@ -89,7 +89,7 @@ Last modified: 2026-12-20 17:56:16 (PST)
 
 > **NOTE:**
 >
-> **Definition 5 (Descendant)** A vertex $v$ of a rooted tree ([Definition 1](#def-rooted-tree)) is a **[descendant](https://en.wiktionary.org/wiki/descendant)** of a vertex $u$ ([Wikipedia contributors 2026b](#ref-wikipedia_tree_graph_theory)) if $u$ is an ancestor ([Definition 4](#def-ancestor)) of $v$.
+> **Definition 5 (Descendant)** A vertex $v$ of a rooted tree ([Definition 1](#def-rooted-tree)) is a **[descendant](https://en.wiktionary.org/wiki/descendant)** of a vertex $u$ [\[1\]](#ref-wikipedia_tree_graph_theory) if $u$ is an ancestor ([Definition 4](#def-ancestor)) of $v$.
 
 > **NOTE:**
 >
@@ -101,7 +101,7 @@ Last modified: 2026-12-20 17:56:16 (PST)
 
 > **NOTE:**
 >
-> **Definition 6 (Leaf)** A **[leaf](https://en.wiktionary.org/wiki/leaf)** of a rooted tree ([Definition 1](#def-rooted-tree)) ([Wikipedia contributors 2026b](#ref-wikipedia_tree_graph_theory)) is a vertex with no children ([Definition 3](#def-tree-child)).
+> **Definition 6 (Leaf)** A **[leaf](https://en.wiktionary.org/wiki/leaf)** of a rooted tree ([Definition 1](#def-rooted-tree)) [\[1\]](#ref-wikipedia_tree_graph_theory) is a vertex with no children ([Definition 3](#def-tree-child)).
 
 > **NOTE:**
 >
@@ -109,7 +109,7 @@ Last modified: 2026-12-20 17:56:16 (PST)
 
 > **NOTE:**
 >
-> **Definition 7 (Internal vertex)** An **[internal](https://en.wiktionary.org/wiki/internal) [vertex](https://en.wiktionary.org/wiki/vertex)** of a rooted tree ([Definition 1](#def-rooted-tree)) ([Wikipedia contributors 2026b](#ref-wikipedia_tree_graph_theory)) is a vertex with at least one child ([Definition 3](#def-tree-child)).
+> **Definition 7 (Internal vertex)** An **[internal](https://en.wiktionary.org/wiki/internal) [vertex](https://en.wiktionary.org/wiki/vertex)** of a rooted tree ([Definition 1](#def-rooted-tree)) [\[1\]](#ref-wikipedia_tree_graph_theory) is a vertex with at least one child ([Definition 3](#def-tree-child)).
 
 > **NOTE:**
 >
@@ -117,7 +117,7 @@ Last modified: 2026-12-20 17:56:16 (PST)
 
 > **NOTE:**
 >
-> **Definition 8 (Subtree)** Let $T$ be a rooted tree ([Definition 1](#def-rooted-tree)), and let $v$ be a vertex of $T$. The **[subtree](https://en.wiktionary.org/wiki/subtree)** of $T$ rooted at $v$ ([Wikipedia contributors 2026b](#ref-wikipedia_tree_graph_theory)) is the subgraph ([Definition: Subgraph](../chapters/special-graphs.llms.md#def-subgraph)) of $T$ whose vertices are $v$ and its descendants ([Definition 5](#def-descendant)), and whose edges are the edges of $T$ with both endpoints among those vertices, with $v$ as its root.
+> **Definition 8 (Subtree)** Let $T$ be a rooted tree ([Definition 1](#def-rooted-tree)), and let $v$ be a vertex of $T$. The **[subtree](https://en.wiktionary.org/wiki/subtree)** of $T$ rooted at $v$ [\[1\]](#ref-wikipedia_tree_graph_theory) is the subgraph ([Definition: Subgraph](../chapters/special-graphs.llms.md#def-subgraph)) of $T$ whose vertices are $v$ and its descendants ([Definition 5](#def-descendant)), and whose edges are the edges of $T$ with both endpoints among those vertices, with $v$ as its root.
 
 > **NOTE:**
 >
@@ -129,7 +129,7 @@ Last modified: 2026-12-20 17:56:16 (PST)
 
 > **NOTE:**
 >
-> **Definition 9 (Level)** The **[level](https://en.wiktionary.org/wiki/level)** $\operatorname{level}(v)$ of a vertex $v$ of a rooted tree ([Definition 1](#def-rooted-tree)) with root $r$ ([Wikipedia contributors 2026b](#ref-wikipedia_tree_graph_theory)) is the length of the path ([Definition: Path](../chapters/walks.llms.md#def-graph-path)) from $r$ to $v$.
+> **Definition 9 (Level)** The **[level](https://en.wiktionary.org/wiki/level)** $\operatorname{level}(v)$ of a vertex $v$ of a rooted tree ([Definition 1](#def-rooted-tree)) with root $r$ [\[1\]](#ref-wikipedia_tree_graph_theory) is the length of the path ([Definition: Path](../chapters/walks.llms.md#def-graph-path)) from $r$ to $v$.
 
 > **NOTE:**
 >
@@ -154,11 +154,11 @@ Last modified: 2026-12-20 17:56:16 (PST)
 
 > **NOTE:**
 >
-> **Definition 10 (Height)** The **[height](https://en.wiktionary.org/wiki/height)** of a rooted tree ([Definition 1](#def-rooted-tree)) ([Wikipedia contributors 2026b](#ref-wikipedia_tree_graph_theory)) is the largest level ([Definition 9](#def-tree-level)) of its vertices. We denote the height of a rooted tree $T$ by ${h\mathopen{}\left(T\right)\mathclose{}}$.
+> **Definition 10 (Height)** The **[height](https://en.wiktionary.org/wiki/height)** of a rooted tree ([Definition 1](#def-rooted-tree)) [\[1\]](#ref-wikipedia_tree_graph_theory) is the largest level ([Definition 9](#def-tree-level)) of its vertices. We denote the height of a rooted tree $T$ by ${h\mathopen{}\left(T\right)\mathclose{}}$.
 
 > **NOTE:**
 >
-> Luvreet Sangha defines the height of an extended binary tree by recursion in [5.3.3 Height of Extended Binary Rooted Trees](https://www.youtube.com/watch?v=o07RYr9BYLA) (14 min) ([2024](#ref-sangha2024discrete)).
+> Luvreet Sangha defines the height of an extended binary tree by recursion in [5.3.3 Height of Extended Binary Rooted Trees](https://www.youtube.com/watch?v=o07RYr9BYLA) (14 min) [\[2\]](#ref-sangha2024discrete).
 
 > **NOTE:**
 >
@@ -196,13 +196,13 @@ Last modified: 2026-12-20 17:56:16 (PST)
 >
 > **Every edge is** $e(v)$ for some $v$. By [Lemma 1](#lem-parent-edge), one endpoint of each edge is the parent of the other endpoint $v$, and then the edge is $e(v)$.
 >
-> **Different vertices give different edges.** Suppose, for contradiction ([Definition 3 in Contrapositive and Contradiction (Math for Computer Science)](https://morrison-lab.github.io/mcs/chapters/contrapositive-contradiction.html#def-proof-by-contradiction)), that $e(v) = e(w)$ for two vertices $v \ne w$. The endpoints of this edge are $v$ and its parent, and also $w$ and its parent, so $w$ is the parent of $v$ and $v$ is the parent of $w$. By [Lemma 2](#lem-level-parent),
+> **Different vertices give different edges.** Suppose, for contradiction ([Definition 3 in Contrapositive and Contradiction (Mathematics for Computational Sciences)](https://morrison-lab.github.io/mcs/chapters/contrapositive-contradiction.html#def-proof-by-contradiction)), that $e(v) = e(w)$ for two vertices $v \ne w$. The endpoints of this edge are $v$ and its parent, and also $w$ and its parent, so $w$ is the parent of $v$ and $v$ is the parent of $w$. By [Lemma 2](#lem-level-parent),
 >
 > $$\operatorname{level}(v) = \operatorname{level}(w) + 1 = \operatorname{level}(v) + 2,$$
 >
 > which is false.
 >
-> So, listing the $n - 1$ vertices other than $r$ as $v_1, \ldots, v_{n - 1}$, the list $e(v_1), \ldots, e(v_{n - 1})$ has each edge of $T$ exactly once, and ${\mathopen{}\left|E\right|\mathclose{}} = n - 1$ ([Definition 12 in Sets (Math for Computer Science)](https://morrison-lab.github.io/mcs/chapters/sets.html#def-cardinality)).
+> So, listing the $n - 1$ vertices other than $r$ as $v_1, \ldots, v_{n - 1}$, the list $e(v_1), \ldots, e(v_{n - 1})$ has each edge of $T$ exactly once, and ${\mathopen{}\left|E\right|\mathclose{}} = n - 1$ ([Definition 12 in Sets (Mathematics for Computational Sciences)](https://morrison-lab.github.io/mcs/chapters/sets.html#def-cardinality)).
 
 > **NOTE:**
 >
@@ -224,7 +224,7 @@ Last modified: 2026-12-20 17:56:16 (PST)
 
 > **NOTE:**
 >
-> **Definition 11 (**$m$-ary tree) Let $m$ be a positive integer. A rooted tree ([Definition 1](#def-rooted-tree)) is an $m$-ary tree ([Wikipedia contributors 2026a](#ref-wikipedia_m_ary_tree)) if every vertex has at most $m$ children ([Definition 3](#def-tree-child)). The name follows *binary* ($m = 2$) and *ternary* ($m = 3$), from the Latin suffix *-arius*, “of so many”.
+> **Definition 11 (**$m$-ary tree) Let $m$ be a positive integer. A rooted tree ([Definition 1](#def-rooted-tree)) is an $m$-ary tree [\[3\]](#ref-wikipedia_m_ary_tree) if every vertex has at most $m$ children ([Definition 3](#def-tree-child)). The name follows *binary* ($m = 2$) and *ternary* ($m = 3$), from the Latin suffix *-arius*, “of so many”.
 
 > **NOTE:**
 >
@@ -232,7 +232,7 @@ Last modified: 2026-12-20 17:56:16 (PST)
 
 > **NOTE:**
 >
-> **Definition 12 (Full** $m$-ary tree) Let $m$ be a positive integer. A rooted tree ([Definition 1](#def-rooted-tree)) is a **[full](https://en.wiktionary.org/wiki/full)** $m$-ary tree ([Wikipedia contributors 2026a](#ref-wikipedia_m_ary_tree)) if every internal vertex ([Definition 7](#def-internal-vertex)) has exactly $m$ children ([Definition 3](#def-tree-child)). A full $m$-ary tree is an $m$-ary tree ([Definition 11](#def-m-ary-tree)), since a leaf has no children.
+> **Definition 12 (Full** $m$-ary tree) Let $m$ be a positive integer. A rooted tree ([Definition 1](#def-rooted-tree)) is a **[full](https://en.wiktionary.org/wiki/full)** $m$-ary tree [\[3\]](#ref-wikipedia_m_ary_tree) if every internal vertex ([Definition 7](#def-internal-vertex)) has exactly $m$ children ([Definition 3](#def-tree-child)). A full $m$-ary tree is an $m$-ary tree ([Definition 11](#def-m-ary-tree)), since a leaf has no children.
 
 > **NOTE:**
 >
@@ -284,10 +284,16 @@ Last modified: 2026-12-20 17:56:16 (PST)
 
 # References
 
-Sangha, Luvreet. 2024. *Discrete Math (Full Course), Math 51, Santa Clara University*. YouTube playlist. <https://www.youtube.com/playlist?list=PLShth7hrtLHOsT1pv0cvxP00rq1m6vETw>.
+\[1\]
 
-Wikipedia contributors. 2026a. *M-Ary Tree — Wikipedia, the Free Encyclopedia*. <https://en.wikipedia.org/wiki/M-ary_tree>.
+Wikipedia contributors, “Tree (graph theory) — Wikipedia, the free encyclopedia.” 2026. Available: <https://en.wikipedia.org/wiki/Tree_(graph_theory)>
 
-Wikipedia contributors. 2026b. *Tree (Graph Theory) — Wikipedia, the Free Encyclopedia*. <https://en.wikipedia.org/wiki/Tree_(graph_theory)>.
+\[2\]
+
+L. Sangha, “Discrete math (full course), math 51, santa clara university.” YouTube playlist, 2024. Available: <https://www.youtube.com/playlist?list=PLShth7hrtLHOsT1pv0cvxP00rq1m6vETw>
+
+\[3\]
+
+Wikipedia contributors, “M-ary tree — Wikipedia, the free encyclopedia.” 2026. Available: <https://en.wikipedia.org/wiki/M-ary_tree>
 
 Back to top

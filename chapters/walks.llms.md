@@ -6,7 +6,7 @@ Walks, trails, paths, circuits and cycles, counting walks, and connected graphs
 
 Published
 
-Last modified: 2026-12-20 17:56:16 (PST)
+Last modified: 2026-12-20 22:02:47 (PST)
 
 > **NOTE:**
 >
@@ -29,7 +29,7 @@ Last modified: 2026-12-20 17:56:16 (PST)
 
 > **NOTE:**
 >
-> **Definition 1 (Walk)** Let $G$ be a graph ([Definition: Graph](../chapters/graphs.llms.md#def-graph-vertices-edges)) and let $n \ge 0$ be an integer. A **[walk](https://en.wiktionary.org/wiki/walk)** of length $n$ from a vertex $u$ to a vertex $v$ ([Wikipedia contributors 2026d](#ref-wikipedia_path_graph_theory)) is a sequence
+> **Definition 1 (Walk)** Let $G$ be a graph ([Definition: Graph](../chapters/graphs.llms.md#def-graph-vertices-edges)) and let $n \ge 0$ be an integer. A **[walk](https://en.wiktionary.org/wiki/walk)** of length $n$ from a vertex $u$ to a vertex $v$ [\[1\]](#ref-wikipedia_path_graph_theory) is a sequence
 >
 > $$v_0, e_1, v_1, e_2, v_2, \ldots, e_n, v_n$$
 >
@@ -45,11 +45,11 @@ Last modified: 2026-12-20 17:56:16 (PST)
 
 > **NOTE:**
 >
-> **Definition 2 (Trail)** A **[trail](https://en.wiktionary.org/wiki/trail)** ([Wikipedia contributors 2026d](#ref-wikipedia_path_graph_theory)) is a walk ([Definition 1](#def-walk)) whose edges $e_1, \ldots, e_n$ are all different.
+> **Definition 2 (Trail)** A **[trail](https://en.wiktionary.org/wiki/trail)** [\[1\]](#ref-wikipedia_path_graph_theory) is a walk ([Definition 1](#def-walk)) whose edges $e_1, \ldots, e_n$ are all different.
 
 > **NOTE:**
 >
-> **Definition 3 (Path)** A **[path](https://en.wiktionary.org/wiki/path)** ([Wikipedia contributors 2026d](#ref-wikipedia_path_graph_theory)) is a walk ([Definition 1](#def-walk)) whose vertices $v_0, \ldots, v_n$ are all different.
+> **Definition 3 (Path)** A **[path](https://en.wiktionary.org/wiki/path)** [\[1\]](#ref-wikipedia_path_graph_theory) is a walk ([Definition 1](#def-walk)) whose vertices $v_0, \ldots, v_n$ are all different.
 
 > **NOTE:**
 >
@@ -63,17 +63,17 @@ Last modified: 2026-12-20 17:56:16 (PST)
 
 > **NOTE:**
 >
-> **Definition 4 (Circuit)** A **[circuit](https://en.wiktionary.org/wiki/circuit)** ([Wikipedia contributors 2026c](#ref-wikipedia_cycle_graph_theory)) is a trail ([Definition 2](#def-trail)) of length at least 1 that starts and ends at the same vertex.
+> **Definition 4 (Circuit)** A **[circuit](https://en.wiktionary.org/wiki/circuit)** [\[2\]](#ref-wikipedia_cycle_graph_theory) is a trail ([Definition 2](#def-trail)) of length at least 1 that starts and ends at the same vertex.
 
 > **NOTE:**
 >
-> **Definition 5 (Cycle)** A **[cycle](https://en.wiktionary.org/wiki/cycle)** ([Wikipedia contributors 2026c](#ref-wikipedia_cycle_graph_theory)) is a circuit ([Definition 4](#def-circuit)) $v_0, e_1, v_1, \ldots, e_n, v_n$ whose vertices $v_0, v_1, \ldots, v_{n - 1}$ are all different. Its only repeated vertex is $v_n = v_0$.
+> **Definition 5 (Cycle)** A **[cycle](https://en.wiktionary.org/wiki/cycle)** [\[2\]](#ref-wikipedia_cycle_graph_theory) is a circuit ([Definition 4](#def-circuit)) $v_0, e_1, v_1, \ldots, e_n, v_n$ whose vertices $v_0, v_1, \ldots, v_{n - 1}$ are all different. Its only repeated vertex is $v_n = v_0$.
 
 > **NOTE:**
 >
-> Luvreet Sangha defines cycles in a graph in [7.1.3 Cycles in Graphs](https://www.youtube.com/watch?v=glSDTpnO0Io) (4 min) ([2024](#ref-sangha2024discrete)).
+> Luvreet Sangha defines cycles in a graph in [7.1.3 Cycles in Graphs](https://www.youtube.com/watch?v=glSDTpnO0Io) (4 min) [\[3\]](#ref-sangha2024discrete).
 >
-> Luvreet Sangha defines paths in a graph in [7.1.4 Paths in Graphs](https://www.youtube.com/watch?v=X55RMufx-Ds) (8 min) ([2024](#ref-sangha2024discrete)).
+> Luvreet Sangha defines paths in a graph in [7.1.4 Paths in Graphs](https://www.youtube.com/watch?v=X55RMufx-Ds) (8 min) [\[3\]](#ref-sangha2024discrete).
 
 > **NOTE:**
 >
@@ -102,9 +102,9 @@ Last modified: 2026-12-20 17:56:16 (PST)
 
 > **NOTE:**
 >
-> *Proof*. The lengths of the walks from $u$ to $v$, each plus 1, form a nonempty set of positive integers, so that set has a smallest element ([Remark 4 in Contrapositive and Contradiction (Math for Computer Science)](https://morrison-lab.github.io/mcs/chapters/contrapositive-contradiction.html#rem-well-ordering)), and subtracting 1 from it gives the smallest length of a walk from $u$ to $v$. Let $v_0, e_1, v_1, \ldots, e_n, v_n$ be a walk from $u$ to $v$ of that smallest length $n$.
+> *Proof*. The lengths of the walks from $u$ to $v$, each plus 1, form a nonempty set of positive integers, so that set has a smallest element ([Remark 4 in Contrapositive and Contradiction (Mathematics for Computational Sciences)](https://morrison-lab.github.io/mcs/chapters/contrapositive-contradiction.html#rem-well-ordering)), and subtracting 1 from it gives the smallest length of a walk from $u$ to $v$. Let $v_0, e_1, v_1, \ldots, e_n, v_n$ be a walk from $u$ to $v$ of that smallest length $n$.
 >
-> Suppose, for contradiction ([Definition 3 in Contrapositive and Contradiction (Math for Computer Science)](https://morrison-lab.github.io/mcs/chapters/contrapositive-contradiction.html#def-proof-by-contradiction)), that it is not a path. Then $v_i = v_j$ for some $i < j$. Leaving out the part between them gives the sequence
+> Suppose, for contradiction ([Definition 3 in Contrapositive and Contradiction (Mathematics for Computational Sciences)](https://morrison-lab.github.io/mcs/chapters/contrapositive-contradiction.html#def-proof-by-contradiction)), that it is not a path. Then $v_i = v_j$ for some $i < j$. Leaving out the part between them gives the sequence
 >
 > $$v_0, e_1, \ldots, e_i, v_i, e_{j + 1}, v_{j + 1}, \ldots, e_n, v_n,$$
 >
@@ -118,7 +118,7 @@ Last modified: 2026-12-20 17:56:16 (PST)
 
 > **NOTE:**
 >
-> *Proof*. Write $(M)_{ij}$ for the entry in row $i$ and column $j$ of a matrix $M$, and $a_{ij} = (A_G)_{ij}$. We use induction ([Definition 1 in Mathematical Induction (Math for Computer Science)](https://morrison-lab.github.io/mcs/chapters/induction.html#def-proof-by-induction)) on $r$.
+> *Proof*. Write $(M)_{ij}$ for the entry in row $i$ and column $j$ of a matrix $M$, and $a_{ij} = (A_G)_{ij}$. We use induction ([Definition 1 in Mathematical Induction (Mathematics for Computational Sciences)](https://morrison-lab.github.io/mcs/chapters/induction.html#def-proof-by-induction)) on $r$.
 >
 > **Base case.** A walk of length 1 from $v_i$ to $v_j$ is a sequence $v_i, g, v_j$, where $g$ is an edge with endpoints $v_i$ and $v_j$ (from $v_i$ to $v_j$, in a directed graph). There is one such walk for each such edge, so there are $a_{ij}$ of them, by [Definition: Adjacency matrix](../chapters/special-graphs.llms.md#def-adjacency-matrix). A loop $g$ at $v_i$ gives one walk $v_i, g, v_i$, and adds 1 to $a_{ii}$.
 
@@ -169,15 +169,15 @@ Last modified: 2026-12-20 17:56:16 (PST)
 
 > **NOTE:**
 >
-> *Solution 2*. No. Every edge of $H$ that has an endpoint in ${\mathopen{}\left\{a, b, c\right\}\mathclose{}}$ has both endpoints in ${\mathopen{}\left\{a, b, c\right\}\mathclose{}}$. So a walk that starts at $a$ stays in ${\mathopen{}\left\{a, b, c\right\}\mathclose{}}$: by induction on $i$ ([Definition 1 in Mathematical Induction (Math for Computer Science)](https://morrison-lab.github.io/mcs/chapters/induction.html#def-proof-by-induction)), each vertex $v_i$ of the walk is in ${\mathopen{}\left\{a, b, c\right\}\mathclose{}}$. Since $f$ is not in that set, no walk from $a$ ends at $f$.
+> *Solution 2*. No. Every edge of $H$ that has an endpoint in ${\mathopen{}\left\{a, b, c\right\}\mathclose{}}$ has both endpoints in ${\mathopen{}\left\{a, b, c\right\}\mathclose{}}$. So a walk that starts at $a$ stays in ${\mathopen{}\left\{a, b, c\right\}\mathclose{}}$: by induction on $i$ ([Definition 1 in Mathematical Induction (Mathematics for Computational Sciences)](https://morrison-lab.github.io/mcs/chapters/induction.html#def-proof-by-induction)), each vertex $v_i$ of the walk is in ${\mathopen{}\left\{a, b, c\right\}\mathclose{}}$. Since $f$ is not in that set, no walk from $a$ ends at $f$.
 
 > **NOTE:**
 >
-> **Definition 6 (Connected graph)** A graph ([Definition: Graph](../chapters/graphs.llms.md#def-graph-vertices-edges)) is **connected** ([Wikipedia contributors 2026b](#ref-wikipedia_connectivity_graph_theory)) if there is a walk ([Definition 1](#def-walk)) from $u$ to $v$ for every two vertices $u$ and $v$.
+> **Definition 6 (Connected graph)** A graph ([Definition: Graph](../chapters/graphs.llms.md#def-graph-vertices-edges)) is **connected** [\[4\]](#ref-wikipedia_connectivity_graph_theory) if there is a walk ([Definition 1](#def-walk)) from $u$ to $v$ for every two vertices $u$ and $v$.
 
 > **NOTE:**
 >
-> Luvreet Sangha defines connected graphs in [7.1.5 Connected Graphs](https://www.youtube.com/watch?v=DfkJNEEqrxI) (7 min) ([2024](#ref-sangha2024discrete)).
+> Luvreet Sangha defines connected graphs in [7.1.5 Connected Graphs](https://www.youtube.com/watch?v=DfkJNEEqrxI) (7 min) [\[3\]](#ref-sangha2024discrete).
 
 > **NOTE:**
 >
@@ -193,7 +193,7 @@ Last modified: 2026-12-20 17:56:16 (PST)
 
 > **NOTE:**
 >
-> **Definition 7 (Connected component)** A **[connected component](https://en.wiktionary.org/wiki/connected_component)** of a graph $G$ ([Definition: Graph](../chapters/graphs.llms.md#def-graph-vertices-edges)) ([Wikipedia contributors 2026a](#ref-wikipedia_component_graph_theory)) is a connected ([Definition 6](#def-connected)) subgraph ([Definition: Subgraph](../chapters/special-graphs.llms.md#def-subgraph)) of $G$ that is not a subgraph of any other connected subgraph of $G$.
+> **Definition 7 (Connected component)** A **[connected component](https://en.wiktionary.org/wiki/connected_component)** of a graph $G$ ([Definition: Graph](../chapters/graphs.llms.md#def-graph-vertices-edges)) [\[5\]](#ref-wikipedia_component_graph_theory) is a connected ([Definition 6](#def-connected)) subgraph ([Definition: Subgraph](../chapters/special-graphs.llms.md#def-subgraph)) of $G$ that is not a subgraph of any other connected subgraph of $G$.
 
 > **NOTE:**
 >
@@ -203,7 +203,7 @@ Last modified: 2026-12-20 17:56:16 (PST)
 
 > **NOTE:**
 >
-> **Definition 8 (Strongly connected directed graph)** A directed graph ([Definition: Directed graph (digraph)](../chapters/graphs.llms.md#def-directed-graph)) is **strongly connected** ([Wikipedia contributors 2026e](#ref-wikipedia_strongly_connected_component)) if there is a walk ([Definition 1](#def-walk)) from $u$ to $v$ for every two vertices $u$ and $v$, where each edge of a walk is followed from its start to its end.
+> **Definition 8 (Strongly connected directed graph)** A directed graph ([Definition: Directed graph (digraph)](../chapters/graphs.llms.md#def-directed-graph)) is **strongly connected** [\[6\]](#ref-wikipedia_strongly_connected_component) if there is a walk ([Definition 1](#def-walk)) from $u$ to $v$ for every two vertices $u$ and $v$, where each edge of a walk is followed from its start to its end.
 
 > **NOTE:**
 >
@@ -237,16 +237,28 @@ Last modified: 2026-12-20 17:56:16 (PST)
 
 # References
 
-Sangha, Luvreet. 2024. *Discrete Math (Full Course), Math 51, Santa Clara University*. YouTube playlist. <https://www.youtube.com/playlist?list=PLShth7hrtLHOsT1pv0cvxP00rq1m6vETw>.
+\[1\]
 
-Wikipedia contributors. 2026a. *Component (Graph Theory) — Wikipedia, the Free Encyclopedia*. <https://en.wikipedia.org/wiki/Component_(graph_theory)>.
+Wikipedia contributors, “Path (graph theory) — Wikipedia, the free encyclopedia.” 2026. Available: <https://en.wikipedia.org/wiki/Path_(graph_theory)>
 
-Wikipedia contributors. 2026b. *Connectivity (Graph Theory) — Wikipedia, the Free Encyclopedia*. <https://en.wikipedia.org/wiki/Connectivity_(graph_theory)>.
+\[2\]
 
-Wikipedia contributors. 2026c. *Cycle (Graph Theory) — Wikipedia, the Free Encyclopedia*. <https://en.wikipedia.org/wiki/Cycle_(graph_theory)>.
+Wikipedia contributors, “Cycle (graph theory) — Wikipedia, the free encyclopedia.” 2026. Available: <https://en.wikipedia.org/wiki/Cycle_(graph_theory)>
 
-Wikipedia contributors. 2026d. *Path (Graph Theory) — Wikipedia, the Free Encyclopedia*. <https://en.wikipedia.org/wiki/Path_(graph_theory)>.
+\[3\]
 
-Wikipedia contributors. 2026e. *Strongly Connected Component — Wikipedia, the Free Encyclopedia*. <https://en.wikipedia.org/wiki/Strongly_connected_component>.
+L. Sangha, “Discrete math (full course), math 51, santa clara university.” YouTube playlist, 2024. Available: <https://www.youtube.com/playlist?list=PLShth7hrtLHOsT1pv0cvxP00rq1m6vETw>
+
+\[4\]
+
+Wikipedia contributors, “Connectivity (graph theory) — Wikipedia, the free encyclopedia.” 2026. Available: <https://en.wikipedia.org/wiki/Connectivity_(graph_theory)>
+
+\[5\]
+
+Wikipedia contributors, “Component (graph theory) — Wikipedia, the free encyclopedia.” 2026. Available: <https://en.wikipedia.org/wiki/Component_(graph_theory)>
+
+\[6\]
+
+Wikipedia contributors, “Strongly connected component — Wikipedia, the free encyclopedia.” 2026. Available: <https://en.wikipedia.org/wiki/Strongly_connected_component>
 
 Back to top

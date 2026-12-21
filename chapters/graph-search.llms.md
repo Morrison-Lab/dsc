@@ -6,7 +6,7 @@ Graphs in Racket, breadth-first search and depth-first search
 
 Published
 
-Last modified: 2026-12-20 17:56:16 (PST)
+Last modified: 2026-12-20 22:02:47 (PST)
 
 What this page builds on in CSCI 201: arrows lead from earlier topics to this page's topics, in bold. See the [full topic map](https://morrison-lab.github.io/csci201/chapters/topic-map.html).
 
@@ -100,7 +100,7 @@ flowchart TB
 
 > **NOTE:**
 >
-> **Definition 1 (Distance)** Let $u$ and $v$ be vertices of a graph ([Definition: Graph](../chapters/graphs.llms.md#def-graph-vertices-edges)) or a directed graph ([Definition: Directed graph (digraph)](../chapters/graphs.llms.md#def-directed-graph)), with a walk ([Definition: Walk](../chapters/walks.llms.md#def-walk)) from $u$ to $v$. The **[distance](https://en.wiktionary.org/wiki/distance)** $\operatorname{dist}(u, v)$ from $u$ to $v$ ([Wikipedia contributors 2026c](#ref-wikipedia_distance_graph_theory)) is the smallest length of a walk from $u$ to $v$.
+> **Definition 1 (Distance)** Let $u$ and $v$ be vertices of a graph ([Definition: Graph](../chapters/graphs.llms.md#def-graph-vertices-edges)) or a directed graph ([Definition: Directed graph (digraph)](../chapters/graphs.llms.md#def-directed-graph)), with a walk ([Definition: Walk](../chapters/walks.llms.md#def-walk)) from $u$ to $v$. The **[distance](https://en.wiktionary.org/wiki/distance)** $\operatorname{dist}(u, v)$ from $u$ to $v$ [\[1\]](#ref-wikipedia_distance_graph_theory) is the smallest length of a walk from $u$ to $v$.
 
 > **NOTE:**
 >
@@ -119,11 +119,11 @@ flowchart TB
 
 > **NOTE:**
 >
-> **Definition 2 (Queue)** A **[queue](https://en.wiktionary.org/wiki/queue)** ([Wikipedia contributors 2026d](#ref-wikipedia_queue_abstract_data_type)) is a [list](https://morrison-lab.github.io/mcs/chapters/recursion.html#def-list) that a program changes in only two ways: it adds an element to the back of the list, and it removes the element at the front. So the elements leave in the order in which they arrived, as people do from a line at a counter.
+> **Definition 2 (Queue)** A **[queue](https://en.wiktionary.org/wiki/queue)** [\[2\]](#ref-wikipedia_queue_abstract_data_type) is a [list](https://morrison-lab.github.io/mcs/chapters/recursion.html#def-list) that a program changes in only two ways: it adds an element to the back of the list, and it removes the element at the front. So the elements leave in the order in which they arrived, as people do from a line at a counter.
 
 > **NOTE:**
 >
-> **Definition 3 (Breadth-first search)** Let $G$ be a graph ([Definition: Graph](../chapters/graphs.llms.md#def-graph-vertices-edges)) or a directed graph ([Definition: Directed graph (digraph)](../chapters/graphs.llms.md#def-directed-graph)) with no parallel edges ([Definition: Parallel edges](../chapters/graphs.llms.md#def-parallel-edges)), given by an adjacency list ([Definition: Adjacency list](../chapters/special-graphs.llms.md#def-adjacency-list)), and let $s$ be a vertex of $G$. **[Breadth-first search](https://en.wiktionary.org/wiki/breadth-first_search)** ([Wikipedia contributors 2026a](#ref-wikipedia_breadth_first_search)) from $s$ is the algorithm ([Definition 4 in Expressions and Algorithms (Math for Computer Science)](https://morrison-lab.github.io/mcs/chapters/expressions-algorithms.html#def-algorithm)) `bfs`, written in the pseudocode of [Remark 1 in Loop Invariants (Math for Computer Science)](https://morrison-lab.github.io/mcs/chapters/loop-invariants.html#rem-pseudocode):
+> **Definition 3 (Breadth-first search)** Let $G$ be a graph ([Definition: Graph](../chapters/graphs.llms.md#def-graph-vertices-edges)) or a directed graph ([Definition: Directed graph (digraph)](../chapters/graphs.llms.md#def-directed-graph)) with no parallel edges ([Definition: Parallel edges](../chapters/graphs.llms.md#def-parallel-edges)), given by an adjacency list ([Definition: Adjacency list](../chapters/special-graphs.llms.md#def-adjacency-list)), and let $s$ be a vertex of $G$. **[Breadth-first search](https://en.wiktionary.org/wiki/breadth-first_search)** [\[3\]](#ref-wikipedia_breadth_first_search) from $s$ is the algorithm ([Definition 4 in Expressions and Algorithms (Mathematics for Computational Sciences)](https://morrison-lab.github.io/mcs/chapters/expressions-algorithms.html#def-algorithm)) `bfs`, written in the pseudocode of [Remark 1 in Loop Invariants (Mathematics for Computational Sciences)](https://morrison-lab.github.io/mcs/chapters/loop-invariants.html#rem-pseudocode):
 >
 > ``` text
 > procedure bfs(G, s)
@@ -164,15 +164,15 @@ flowchart TB
 >
 > **It stops.** A vertex is added to $Q$ only when it is marked, and a marked vertex is never marked again, so at most ${\mathopen{}\left|V\right|\mathclose{}}$ vertices are ever added to $Q$. Each pass through the loop removes one of them, so there are at most ${\mathopen{}\left|V\right|\mathclose{}}$ passes.
 >
-> **Each label is the length of a walk.** We show, by induction ([Definition 1 in Mathematical Induction (Math for Computer Science)](https://morrison-lab.github.io/mcs/chapters/induction.html#def-proof-by-induction)) on the order in which the vertices are marked, that for each marked $u$ there is a walk from $s$ to $u$ of length $\texttt{dist}[u]$. For $s$, the walk $s$ has length $0 = \texttt{dist}[s]$. Any other $u$ is marked in the pass that removes some $v$ from $Q$, where $v$ was marked earlier and $u$ is in the list of $v$. A walk from $s$ to $v$ of length $\texttt{dist}[v]$, followed by the edge from $v$ to $u$, is a walk from $s$ to $u$ of length $\texttt{dist}[v] + 1 = \texttt{dist}[u]$. So every marked vertex has a walk from $s$, and $\texttt{dist}[u] \ge \operatorname{dist}(s, u)$.
+> **Each label is the length of a walk.** We show, by induction ([Definition 1 in Mathematical Induction (Mathematics for Computational Sciences)](https://morrison-lab.github.io/mcs/chapters/induction.html#def-proof-by-induction)) on the order in which the vertices are marked, that for each marked $u$ there is a walk from $s$ to $u$ of length $\texttt{dist}[u]$. For $s$, the walk $s$ has length $0 = \texttt{dist}[s]$. Any other $u$ is marked in the pass that removes some $v$ from $Q$, where $v$ was marked earlier and $u$ is in the list of $v$. A walk from $s$ to $v$ of length $\texttt{dist}[v]$, followed by the edge from $v$ to $u$, is a walk from $s$ to $u$ of length $\texttt{dist}[v] + 1 = \texttt{dist}[u]$. So every marked vertex has a walk from $s$, and $\texttt{dist}[u] \ge \operatorname{dist}(s, u)$.
 >
 > **The labels leave** $Q$ in order. Let $I$ be the statement that, if $x_1, \ldots, x_k$ are the vertices in $Q$ from front to back, then
 >
 > $$\texttt{dist}[x_1] \le \texttt{dist}[x_2] \le \cdots \le \texttt{dist}[x_k] \le \texttt{dist}[x_1] + 1.$$
 >
-> $I$ is true at the first test of the loop, when $Q$ holds only $s$. Suppose $I$ is true at a test, and the pass removes $v = x_1$. The vertices $x_2, \ldots, x_k$ that remain have labels from $\texttt{dist}[v]$ to $\texttt{dist}[v] + 1$, in order, and every vertex added in the pass gets the label $\texttt{dist}[v] + 1$. So the labels are still in order, and the last is at most $\texttt{dist}[v] + 1$, which is at most the new first label plus 1. So $I$ is a loop invariant, by [Theorem 1 in Loop Invariants (Math for Computer Science)](https://morrison-lab.github.io/mcs/chapters/loop-invariants.html#thm-loop-invariant). Every label in $Q$ after the pass is at least $\texttt{dist}[v]$, so the next vertex removed has a label at least $\texttt{dist}[v]$. So the vertices leave $Q$ with labels in nondecreasing order.
+> $I$ is true at the first test of the loop, when $Q$ holds only $s$. Suppose $I$ is true at a test, and the pass removes $v = x_1$. The vertices $x_2, \ldots, x_k$ that remain have labels from $\texttt{dist}[v]$ to $\texttt{dist}[v] + 1$, in order, and every vertex added in the pass gets the label $\texttt{dist}[v] + 1$. So the labels are still in order, and the last is at most $\texttt{dist}[v] + 1$, which is at most the new first label plus 1. So $I$ is a loop invariant, by [Theorem 1 in Loop Invariants (Mathematics for Computational Sciences)](https://morrison-lab.github.io/mcs/chapters/loop-invariants.html#thm-loop-invariant). Every label in $Q$ after the pass is at least $\texttt{dist}[v]$, so the next vertex removed has a label at least $\texttt{dist}[v]$. So the vertices leave $Q$ with labels in nondecreasing order.
 >
-> **Each label is the distance.** We show, by strong induction ([Definition 2 in Mathematical Induction (Math for Computer Science)](https://morrison-lab.github.io/mcs/chapters/induction.html#def-strong-induction)) on $k \ge 0$, that every vertex $v$ with a walk from $s$ and $\operatorname{dist}(s, v) = k$ is marked with $\texttt{dist}[v] \le k$. If $k = 0$, then $v = s$, which is marked with label 0. Let $k \ge 1$, and let $s = w_0, w_1, \ldots, w_k = v$ be a walk of length $k$ from $s$ to $v$. Then $w = w_{k - 1}$ has a walk of length $k - 1$ from $s$, so $\operatorname{dist}(s, w) \le k - 1$. By the induction hypothesis, $w$ is marked with $\texttt{dist}[w] \le k - 1$. Then $w$ was added to $Q$, so some pass removed it, since the loop runs until $Q$ is empty. That pass looks at $v$, which is in the list of $w$.
+> **Each label is the distance.** We show, by strong induction ([Definition 2 in Mathematical Induction (Mathematics for Computational Sciences)](https://morrison-lab.github.io/mcs/chapters/induction.html#def-strong-induction)) on $k \ge 0$, that every vertex $v$ with a walk from $s$ and $\operatorname{dist}(s, v) = k$ is marked with $\texttt{dist}[v] \le k$. If $k = 0$, then $v = s$, which is marked with label 0. Let $k \ge 1$, and let $s = w_0, w_1, \ldots, w_k = v$ be a walk of length $k$ from $s$ to $v$. Then $w = w_{k - 1}$ has a walk of length $k - 1$ from $s$, so $\operatorname{dist}(s, w) \le k - 1$. By the induction hypothesis, $w$ is marked with $\texttt{dist}[w] \le k - 1$. Then $w$ was added to $Q$, so some pass removed it, since the loop runs until $Q$ is empty. That pass looks at $v$, which is in the list of $w$.
 >
 > - If $v$ is not marked yet, the pass marks it with $\texttt{dist}[v] = \texttt{dist}[w] + 1 \le k$.
 > - If $v$ is already marked, then, since $v \ne s$, it was marked in an earlier pass that removed some $x$, with $\texttt{dist}[v] = \texttt{dist}[x] + 1$. Since $x$ left $Q$ before $w$, $\texttt{dist}[x] \le \texttt{dist}[w] \le k - 1$, so $\texttt{dist}[v] \le k$.
@@ -239,7 +239,7 @@ flowchart TB
 
 > **NOTE:**
 >
-> **Definition 4 (Depth-first search)** Let $G$ be a graph ([Definition: Graph](../chapters/graphs.llms.md#def-graph-vertices-edges)) or a directed graph ([Definition: Directed graph (digraph)](../chapters/graphs.llms.md#def-directed-graph)) with no parallel edges ([Definition: Parallel edges](../chapters/graphs.llms.md#def-parallel-edges)), given by an adjacency list ([Definition: Adjacency list](../chapters/special-graphs.llms.md#def-adjacency-list)), and let $s$ be a vertex of $G$. **[Depth-first search](https://en.wiktionary.org/wiki/depth-first_search)** ([Wikipedia contributors 2026b](#ref-wikipedia_depth_first_search)) from $s$ is the recursive algorithm ([Definition 9 in Recursion (Math for Computer Science)](https://morrison-lab.github.io/mcs/chapters/recursion.html#def-recursive-algorithm)) `dfs`, called as `dfs(G, s)` with no vertex marked:
+> **Definition 4 (Depth-first search)** Let $G$ be a graph ([Definition: Graph](../chapters/graphs.llms.md#def-graph-vertices-edges)) or a directed graph ([Definition: Directed graph (digraph)](../chapters/graphs.llms.md#def-directed-graph)) with no parallel edges ([Definition: Parallel edges](../chapters/graphs.llms.md#def-parallel-edges)), given by an adjacency list ([Definition: Adjacency list](../chapters/special-graphs.llms.md#def-adjacency-list)), and let $s$ be a vertex of $G$. **[Depth-first search](https://en.wiktionary.org/wiki/depth-first_search)** [\[4\]](#ref-wikipedia_depth_first_search) from $s$ is the recursive algorithm ([Definition 9 in Recursion (Mathematics for Computational Sciences)](https://morrison-lab.github.io/mcs/chapters/recursion.html#def-recursive-algorithm)) `dfs`, called as `dfs(G, s)` with no vertex marked:
 >
 > ``` text
 > procedure dfs(G, v)
@@ -277,9 +277,9 @@ flowchart TB
 >
 > *Proof*. **It stops.** Each call `dfs(G, u)` is made only when $u$ is not marked, and it marks $u$ first, so there is at most one call for each vertex. Each call goes once through a finite list.
 >
-> **Only vertices with a walk from** $s$ are marked. The call `dfs(G, u)` is either the first call, with $u = s$, or is made by a call `dfs(G, v)` with $u$ in the list of $v$, so that there is an edge from $v$ to $u$. By induction ([Definition 1 in Mathematical Induction (Math for Computer Science)](https://morrison-lab.github.io/mcs/chapters/induction.html#def-proof-by-induction)) on the order of the calls, each marked vertex has a walk from $s$: a walk from $s$ to $v$ followed by the edge from $v$ to $u$ is a walk from $s$ to $u$.
+> **Only vertices with a walk from** $s$ are marked. The call `dfs(G, u)` is either the first call, with $u = s$, or is made by a call `dfs(G, v)` with $u$ in the list of $v$, so that there is an edge from $v$ to $u$. By induction ([Definition 1 in Mathematical Induction (Mathematics for Computational Sciences)](https://morrison-lab.github.io/mcs/chapters/induction.html#def-proof-by-induction)) on the order of the calls, each marked vertex has a walk from $s$: a walk from $s$ to $v$ followed by the edge from $v$ to $u$ is a walk from $s$ to $u$.
 >
-> **Every vertex with a walk from** $s$ is marked. Suppose, for contradiction ([Definition 3 in Contrapositive and Contradiction (Math for Computer Science)](https://morrison-lab.github.io/mcs/chapters/contrapositive-contradiction.html#def-proof-by-contradiction)), that some vertex $v$ with a walk $s = w_0, w_1, \ldots, w_k = v$ is not marked. Let $i$ be the smallest index with $w_i$ not marked. Then $i \ge 1$, since $s$ is marked, and $w_{i - 1}$ is marked, so the call to `dfs` on $w_{i - 1}$ was made. That call looks at $w_i$, which is in the list of $w_{i - 1}$. Either $w_i$ is marked already, or the call to `dfs` on $w_i$ marks it. Either way $w_i$ is marked, which contradicts the choice of $i$.
+> **Every vertex with a walk from** $s$ is marked. Suppose, for contradiction ([Definition 3 in Contrapositive and Contradiction (Mathematics for Computational Sciences)](https://morrison-lab.github.io/mcs/chapters/contrapositive-contradiction.html#def-proof-by-contradiction)), that some vertex $v$ with a walk $s = w_0, w_1, \ldots, w_k = v$ is not marked. Let $i$ be the smallest index with $w_i$ not marked. Then $i \ge 1$, since $s$ is marked, and $w_{i - 1}$ is marked, so the call to `dfs` on $w_{i - 1}$ was made. That call looks at $w_i$, which is in the list of $w_{i - 1}$. Either $w_i$ is marked already, or the call to `dfs` on $w_i$ marks it. Either way $w_i$ is marked, which contradicts the choice of $i$.
 
 > **NOTE:**
 >
@@ -364,12 +364,20 @@ flowchart TB
 
 # References
 
-Wikipedia contributors. 2026a. *Breadth-First Search — Wikipedia, the Free Encyclopedia*. <https://en.wikipedia.org/wiki/Breadth-first_search>.
+\[1\]
 
-Wikipedia contributors. 2026b. *Depth-First Search — Wikipedia, the Free Encyclopedia*. <https://en.wikipedia.org/wiki/Depth-first_search>.
+Wikipedia contributors, “Distance (graph theory) — Wikipedia, the free encyclopedia.” 2026. Available: <https://en.wikipedia.org/wiki/Distance_(graph_theory)>
 
-Wikipedia contributors. 2026c. *Distance (Graph Theory) — Wikipedia, the Free Encyclopedia*. <https://en.wikipedia.org/wiki/Distance_(graph_theory)>.
+\[2\]
 
-Wikipedia contributors. 2026d. *Queue (Abstract Data Type) — Wikipedia, the Free Encyclopedia*. <https://en.wikipedia.org/wiki/Queue_(abstract_data_type)>.
+Wikipedia contributors, “Queue (abstract data type) — Wikipedia, the free encyclopedia.” 2026. Available: <https://en.wikipedia.org/wiki/Queue_(abstract_data_type)>
+
+\[3\]
+
+Wikipedia contributors, “Breadth-first search — Wikipedia, the free encyclopedia.” 2026. Available: <https://en.wikipedia.org/wiki/Breadth-first_search>
+
+\[4\]
+
+Wikipedia contributors, “Depth-first search — Wikipedia, the free encyclopedia.” 2026. Available: <https://en.wikipedia.org/wiki/Depth-first_search>
 
 Back to top
