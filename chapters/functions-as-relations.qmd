@@ -93,6 +93,10 @@ The wording of our outlines and their examples are new.
 
 {{< slidebreak >}}
 
+{{< include _subfiles/relations/_injective-disproof_rem.qmd >}}
+
+{{< slidebreak >}}
+
 {{< include _subfiles/relations/_injective-proof_exm.qmd >}}
 
 {{< slidebreak >}}
@@ -110,6 +114,10 @@ The wording of our outlines and their examples are new.
 {{< slidebreak >}}
 
 {{< include _subfiles/relations/_surjective-proof_rem.qmd >}}
+
+{{< slidebreak >}}
+
+{{< include _subfiles/relations/_surjective-disproof_rem.qmd >}}
 
 {{< slidebreak >}}
 

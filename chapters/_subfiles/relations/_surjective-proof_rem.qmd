@@ -1,5 +1,5 @@
 ::: {#rem-surjective-proof}
-#### Proving or disproving that a function is surjective
+#### Proving that a function is surjective
 
 To prove that a [function](@mcs:def-function) $f : A \to B$ is [surjective](#def-surjective),
 start from an element of the [codomain](@mcs:def-codomain):
@@ -13,12 +13,5 @@ Students often skip step 3.
 Solving the equation can give a value outside $A$,
 such as a fraction
 when $A$ is a set of integers.
-
-To prove that $f$ is not surjective,
-name one specific $b \in B$
-and show that no $a \in A$ has $f(a) = b$.
-That second part is a claim about every input,
-so it needs a general argument.
-Trying a few values proves nothing.
 
 :::

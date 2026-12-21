@@ -1,5 +1,5 @@
 ::: {#rem-injective-proof}
-#### Proving or disproving that a function is injective
+#### Proving that a function is injective
 
 To prove that a [function](@mcs:def-function) $f : A \to B$ is [injective](#def-injective),
 show that the implication in the definition holds for every pair of inputs:
@@ -11,13 +11,5 @@ The proof may choose no particular values for $a$ and $a'$,
 because the definition makes a claim about all pairs.
 Proving the [contrapositive](@mcs:def-contrapositive) also works:
 assume $a \ne a'$ and show $f(a) \ne f(a')$.
-
-To prove that $f$ is not injective,
-one [counterexample](@mcs:def-counterexample) is enough:
-name two specific inputs $a \ne a'$ and show that $f(a) = f(a')$.
-
-Showing that each input has only one output proves nothing here,
-since every function has that property.
-Injectivity is the converse claim, that each output comes from only one input.
 
 :::

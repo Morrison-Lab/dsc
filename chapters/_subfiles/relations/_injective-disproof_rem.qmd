@@ -1,0 +1,12 @@
+::: {#rem-injective-disproof}
+#### Disproving that a function is injective
+
+To prove that a [function](@mcs:def-function) $f : A \to B$ is not [injective](#def-injective),
+one [counterexample](@mcs:def-counterexample) is enough:
+name two specific inputs $a \ne a'$ and show that $f(a) = f(a')$.
+
+Showing that each input has only one output proves nothing here,
+since every function has that property.
+Injectivity is the converse claim, that each output comes from only one input.
+
+:::
