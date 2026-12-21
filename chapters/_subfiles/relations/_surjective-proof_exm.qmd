@@ -6,13 +6,16 @@ and let $h : \bbZ \to \bbZ$ be the function with $h(n) = 2n$.
 
 **$f$ is [surjective](#def-surjective).**
 Let $b \in \bbZ$, and let $a = b - 5$.
-The difference of two integers is an integer, so $a \in \bbZ$.
+The difference of two integers is an integer,
+so $a \in \bbZ$.
 Then $f(a) = (b - 5) + 5 = b$.
 
 **$h$ is not surjective.**
 The integer $1$ is not a value of $h$.
-For every $n \in \bbZ$, $h(n) = 2n$ is even, and $1$ is odd.
-Solving $2n = 1$ gives $n = 1/2$, which is not in $\bbZ$.
+For every $n \in \bbZ$, $h(n) = 2n$ is even,
+and $1$ is odd.
+Solving $2n = 1$ gives $n = 1/2$,
+which is not in $\bbZ$.
 
 <!-- no-figure: a short algebraic proof and one missed value; nothing to plot -->
 

@@ -9,10 +9,11 @@ show that the implication in the definition holds for every pair of inputs:
 
 The proof may choose no particular values for $a$ and $a'$,
 because the definition makes a claim about all pairs.
-Proving the contrapositive also works:
+Proving the [contrapositive](@mcs:def-contrapositive) also works:
 assume $a \ne a'$ and show $f(a) \ne f(a')$.
 
-To prove that $f$ is not injective, one counterexample is enough:
+To prove that $f$ is not injective,
+one [counterexample](@mcs:def-counterexample) is enough:
 name two specific inputs $a \ne a'$ and show that $f(a) = f(a')$.
 
 Showing that each input has only one output proves nothing here,

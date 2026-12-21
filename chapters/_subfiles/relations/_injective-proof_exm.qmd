@@ -11,7 +11,8 @@ Subtracting 3 from both sides gives $2m = 2n$,
 and dividing both sides by 2 gives $m = n$.
 
 **$g$ is not injective.**
-The inputs $2$ and $-2$ are different, and $g(2) = 4 = g(-2)$.
+The inputs $2$ and $-2$ are different,
+and $g(2) = 4 = g(-2)$.
 
 <!-- no-figure: a short algebraic proof and one counterexample; nothing to plot -->
 
