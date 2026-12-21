@@ -6,7 +6,7 @@ The identity function, inverse functions, and composing functions
 
 Published
 
-Last modified: 2026-12-20 22:13:46 (PST)
+Last modified: 2026-12-20 22:29:49 (PST)
 
 > **NOTE:**
 >
@@ -45,7 +45,7 @@ Last modified: 2026-12-20 22:13:46 (PST)
 >
 > **Example 3 (Inverse functions of strings and games)**  
 >
-> - $\operatorname{flip}$ is its own inverse function ([Definition 15 in Functions (Mathematics for Computational Sciences)](https://morrison-lab.github.io/mcs/chapters/functions.html#def-inverse-function)), $\operatorname{flip}^{-1} = \operatorname{flip}$, since $\operatorname{flip}(\operatorname{flip}(s)) = s$ for every $s \in {\mathopen{}\left\{0, 1\right\}\mathclose{}}^*$ ([Example 1](#exm-identity-function)).
+> - $\operatorname{flip}$ is its own inverse function ([Definition 16 in Functions (Mathematics for Computational Sciences)](https://morrison-lab.github.io/mcs/chapters/functions.html#def-inverse-function)), $\operatorname{flip}^{-1} = \operatorname{flip}$, since $\operatorname{flip}(\operatorname{flip}(s)) = s$ for every $s \in {\mathopen{}\left\{0, 1\right\}\mathclose{}}^*$ ([Example 1](#exm-identity-function)).
 > - The function $b : G \to G$ of [Example: Relations that are functions and relations that are not](../chapters/functions-as-relations.llms.md#exm-function-or-not) has the inverse function “the element that beats $a$”, with $b^{-1}(\text{scissors}) = \text{rock}$, $b^{-1}(\text{paper}) = \text{scissors}$ and $b^{-1}(\text{rock}) = \text{paper}$. Its graph is the inverse relation $B^{-1}$ of [Example: Reversing pairs](../chapters/relation-composition.llms.md#exm-inverse-relation).
 > - The function $\operatorname{len}_K$ of [Example: The graph of a length function](../chapters/functions-as-relations.llms.md#exm-graph-length) has no inverse function, since an inverse $g$ would need $g(4)$ to be cond, list and cons at once.
 
@@ -65,7 +65,7 @@ Last modified: 2026-12-20 22:13:46 (PST)
 
 > **NOTE:**
 >
-> **Theorem 1 (A function has an inverse exactly when it is a bijection)** A function $f : A \to B$ ([Definition 1 in Functions (Mathematics for Computational Sciences)](https://morrison-lab.github.io/mcs/chapters/functions.html#def-function)) has an inverse function ([Definition 15 in Functions (Mathematics for Computational Sciences)](https://morrison-lab.github.io/mcs/chapters/functions.html#def-inverse-function)) if and only if $f$ is bijective ([Definition: Bijective function (bijection)](../chapters/functions-as-relations.llms.md#def-bijective)). The graph ([Definition 11 in Functions (Mathematics for Computational Sciences)](https://morrison-lab.github.io/mcs/chapters/functions.html#def-graph)) of the inverse function is then the inverse relation ([Definition: Inverse relation (converse relation)](../chapters/relation-composition.llms.md#def-inverse-relation)) of the graph of $f$.
+> **Theorem 1 (A function has an inverse exactly when it is a bijection)** A function $f : A \to B$ ([Definition 1 in Functions (Mathematics for Computational Sciences)](https://morrison-lab.github.io/mcs/chapters/functions.html#def-function)) has an inverse function ([Definition 16 in Functions (Mathematics for Computational Sciences)](https://morrison-lab.github.io/mcs/chapters/functions.html#def-inverse-function)) if and only if $f$ is bijective ([Definition: Bijective function (bijection)](../chapters/functions-as-relations.llms.md#def-bijective)). The graph ([Definition 11 in Functions (Mathematics for Computational Sciences)](https://morrison-lab.github.io/mcs/chapters/functions.html#def-graph)) of the inverse function is then the inverse relation ([Definition: Inverse relation (converse relation)](../chapters/relation-composition.llms.md#def-inverse-relation)) of the graph of $f$.
 
 > **NOTE:**
 >
@@ -81,7 +81,7 @@ Last modified: 2026-12-20 22:13:46 (PST)
 
 > **NOTE:**
 >
-> **Theorem 2 (The graph of a composition is a composition of graphs)** Let $g : A \to B$ and $f : B \to C$ be functions ([Definition 1 in Functions (Mathematics for Computational Sciences)](https://morrison-lab.github.io/mcs/chapters/functions.html#def-function)), and write $\Gamma_f$ for the graph ([Definition 11 in Functions (Mathematics for Computational Sciences)](https://morrison-lab.github.io/mcs/chapters/functions.html#def-graph)) of $f$. Then the graph of the composition $f \circ g$ ([Definition 16 in Functions (Mathematics for Computational Sciences)](https://morrison-lab.github.io/mcs/chapters/functions.html#def-composition)) is the composition of relations ([Definition: Composition of relations](../chapters/relation-composition.llms.md#def-relation-composition))
+> **Theorem 2 (The graph of a composition is a composition of graphs)** Let $g : A \to B$ and $f : B \to C$ be functions ([Definition 1 in Functions (Mathematics for Computational Sciences)](https://morrison-lab.github.io/mcs/chapters/functions.html#def-function)), and write $\Gamma_f$ for the graph ([Definition 11 in Functions (Mathematics for Computational Sciences)](https://morrison-lab.github.io/mcs/chapters/functions.html#def-graph)) of $f$. Then the graph of the composition $f \circ g$ ([Definition 17 in Functions (Mathematics for Computational Sciences)](https://morrison-lab.github.io/mcs/chapters/functions.html#def-composition)) is the composition of relations ([Definition: Composition of relations](../chapters/relation-composition.llms.md#def-relation-composition))
 >
 > $$\Gamma_{f \circ g} = \Gamma_f \circ \Gamma_g.$$
 
@@ -93,7 +93,7 @@ Last modified: 2026-12-20 22:13:46 (PST)
 >
 > **Example 5 (Composing functions of strings and games)**  
 >
-> - Let $\operatorname{pad} : {\mathopen{}\left\{0, 1\right\}\mathclose{}}^* \to {\mathopen{}\left\{0, 1\right\}\mathclose{}}^*$ put a 0 at the end of a string, so $\operatorname{pad}(s) = s 0$, the string $s$ followed by $0$. The order of a composition ([Definition 16 in Functions (Mathematics for Computational Sciences)](https://morrison-lab.github.io/mcs/chapters/functions.html#def-composition)) matters:
+> - Let $\operatorname{pad} : {\mathopen{}\left\{0, 1\right\}\mathclose{}}^* \to {\mathopen{}\left\{0, 1\right\}\mathclose{}}^*$ put a 0 at the end of a string, so $\operatorname{pad}(s) = s 0$, the string $s$ followed by $0$. The order of a composition ([Definition 17 in Functions (Mathematics for Computational Sciences)](https://morrison-lab.github.io/mcs/chapters/functions.html#def-composition)) matters:
 >
 >   $$\begin{aligned}
 >   (\operatorname{flip} \circ \operatorname{pad})(1) &= \operatorname{flip}(10) = 01,

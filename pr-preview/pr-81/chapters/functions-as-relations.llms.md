@@ -6,7 +6,7 @@ A function as a relation with one output for each input, and injective, surjecti
 
 Published
 
-Last modified: 2026-12-20 22:13:46 (PST)
+Last modified: 2026-12-20 22:29:49 (PST)
 
 > **NOTE:**
 >
@@ -203,7 +203,7 @@ Last modified: 2026-12-20 22:13:46 (PST)
 > 3.  Check that this $a$ is in $A$.
 > 4.  Compute $f(a)$ and show that it equals $b$.
 >
-> Students often skip step 3. Solving the equation can give a value outside $A$, such as a fraction when $A$ is a set of integers.
+> Do not skip step 3, since solving can give a value outside $A$, such as a fraction when $A$ is a set of integers.
 
 > **NOTE:**
 >
