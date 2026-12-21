@@ -10,7 +10,7 @@ In @fig-injective-len, three arrows end at 4.
 ![$\operatorname{dup}$ on four strings.](../images/functions-dup.svg){#fig-injective-dup fig-alt="Arrow diagram from four inputs, 0, 1, 01, and 10, to four outputs, 00, 11, 0101, and 1010.
 Each input has one arrow, straight across, and each output receives one arrow." height="200px"}
 
-![$\operatorname{len}_K$.](../images/functions-len-collision.svg){#fig-injective-len fig-alt="Arrow diagram from the six words of K to the natural numbers 0 through 6 followed by dots.
+![$\operatorname{len}_K$.](../images/functions-len-collision.svg){#fig-injective-len fig-alt="Arrow diagram from the six words of K to the non-negative integers 0 through 6 followed by dots.
 if goes to 2, let to 3, and define to 6.
 cond, list, and cons all go to 4, and those three arrows and the 4 are in orange." height="200px"}
 
