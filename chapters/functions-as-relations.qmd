@@ -25,6 +25,10 @@ These come from Kameron Decker Harris's Fall 2026 lecture notes on relations:
 - injective, surjective and bijective functions.
 
 The exercises, the other examples, the Racket functions and the proofs are new.
+
+The idea of giving a proof outline for each of [injective](#def-injective), [surjective](#def-surjective), and [bijective](#def-bijective) comes from Stanford CS 103's
+[Guide to Proofs on Discrete Structures](https://web.stanford.edu/class/archive/cs/cs103/cs103.1272/guide_to_proofs_on_discrete_structures).
+The wording of our outlines and their examples are new.
 :::
 
 # Functions as relations {#sec-functions-relations}
@@ -85,6 +89,14 @@ The exercises, the other examples, the Racket functions and the proofs are new.
 
 {{< slidebreak >}}
 
+{{< include _subfiles/relations/_injective-proof_rem.qmd >}}
+
+{{< slidebreak >}}
+
+{{< include _subfiles/relations/_injective-proof_exm.qmd >}}
+
+{{< slidebreak >}}
+
 {{< include _subfiles/relations/_injective_exm.qmd >}}
 
 {{< slidebreak >}}
@@ -97,6 +109,14 @@ The exercises, the other examples, the Racket functions and the proofs are new.
 
 {{< slidebreak >}}
 
+{{< include _subfiles/relations/_surjective-proof_rem.qmd >}}
+
+{{< slidebreak >}}
+
+{{< include _subfiles/relations/_surjective-proof_exm.qmd >}}
+
+{{< slidebreak >}}
+
 {{< include _subfiles/relations/_surjective_exm.qmd >}}
 
 {{< slidebreak >}}
@@ -106,6 +126,10 @@ The exercises, the other examples, the Racket functions and the proofs are new.
 {{< slidebreak >}}
 
 {{< include _subfiles/relations/_bijective_def.qmd >}}
+
+{{< slidebreak >}}
+
+{{< include _subfiles/relations/_bijective-proof_rem.qmd >}}
 
 {{< slidebreak >}}
 

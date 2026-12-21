@@ -1,0 +1,13 @@
+::: {#rem-bijective-proof}
+#### Proving or disproving that a function is bijective
+
+A proof that a [function](@mcs:def-function) is [bijective](#def-bijective) has two parts,
+each with its own label:
+
+1. a proof that it is [injective](#def-injective), following @rem-injective-proof;
+2. a proof that it is [surjective](#def-surjective), following @rem-surjective-proof.
+
+To prove that a function is not bijective,
+show that one of the two properties fails, using one of the counterexamples those remarks describe.
+
+:::
