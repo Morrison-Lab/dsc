@@ -5,7 +5,8 @@ Let $f : \bbZ \to \bbZ$ be the [function](@mcs:def-function) with $f(n) = n + 5$
 and let $h : \bbZ \to \bbZ$ be the function with $h(n) = 2n$.
 
 **$f$ is [surjective](#def-surjective).**
-Let $b \in \bbZ$, and let $a = b - 5$.
+Let $b \in \bbZ$,
+and let $a = b - 5$.
 The difference of two integers is an integer,
 so $a \in \bbZ$.
 Then $f(a) = (b - 5) + 5 = b$.
