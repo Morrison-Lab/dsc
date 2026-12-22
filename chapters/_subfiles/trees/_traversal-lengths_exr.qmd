@@ -1,0 +1,9 @@
+::: {#exr-traversal-lengths}
+#### Counting the entries of each traversal
+
+The [binary tree](#def-binary-tree) $B$ of @fig-binary has the nine vertices $m, f, c, h, j, t, r, p, w$.
+Its [preorder](#def-preorder) is the list of @sol-root-first, its [inorder](#def-inorder) is the list of @exm-inorder, and its [postorder](#def-postorder) is the list of @exm-postorder.
+
+Compare the number of entries in each of these three lists with the number of vertices of $B$.
+
+:::

@@ -1,0 +1,7 @@
+::: {#sol-traversal-lengths}
+
+Each of the three lists has nine entries, one for each vertex of $B$,
+so each list is as long as $B$ has vertices.
+@thm-traversal-length shows that the same holds for every [binary tree](#def-binary-tree).
+
+:::

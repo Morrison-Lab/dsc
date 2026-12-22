@@ -4,14 +4,12 @@
 For every binary tree $T$ (@def-binary-tree),
 
 $$
-\operatorname{len}\paren{\operatorname{preorder}(T)} = \operatorname{len}\paren{\operatorname{inorder}(T)} = \operatorname{len}\paren{\operatorname{postorder}(T)} = \operatorname{size}(T),
-$$
+\lenf{\preorderf{T}} = \lenf{\inorderf{T}} = \lenf{\postorderf{T}} = \sizef{T},
+$$ {#eq-traversal-length}
 
-where $\operatorname{len}$ is the length of a list (@mcs:def-list-length) and $\operatorname{size}(T)$ is the number of vertices (@rem-size-height).
+where $\len$ is the length of a list (@mcs:def-list-length) and $\sizef{T}$ is the number of vertices (@rem-size-height).
 
 :::
-
-::: {.content-hidden when-format="revealjs"}
 
 {{< slidebreak >}}
 
@@ -20,46 +18,44 @@ where $\operatorname{len}$ is the length of a list (@mcs:def-list-length) and $\
 We use structural induction (@mcs:def-structural-induction) on $T$.
 
 **Base case.**
-All three traversals of $\mathtt{nil}$ are $\mathtt{empty}$, of length $0 = \operatorname{size}(\mathtt{nil})$.
+All three traversals of $\mathtt{nil}$ are $\mathtt{empty}$, of length $0 = \sizef{\mathtt{nil}}$.
 
 **Inductive step.**
-Let $T = \operatorname{node}(x, L, R)$, where the three lengths for $L$ are $\operatorname{size}(L)$ and those for $R$ are $\operatorname{size}(R)$.
-By @mcs:thm-append-length and the definition of $\operatorname{len}$, for the preorder (@def-preorder),
+Let $T = \treenodef{x}{L}{R}$, where the three lengths for $L$ are $\sizef{L}$ and those for $R$ are $\sizef{R}$.
+By @mcs:thm-append-length and the definition of the length of a list, the length of the [preorder](#def-preorder) of $T$ is
 
 $$
 \ba
-& \operatorname{len}\paren{\operatorname{preorder}(T)}
-\\&= 1 + \operatorname{len}\paren{\operatorname{app}\paren{\operatorname{preorder}(L), \operatorname{preorder}(R)}}
-\\&= 1 + \operatorname{len}\paren{\operatorname{preorder}(L)} + \operatorname{len}\paren{\operatorname{preorder}(R)}
-\\&= 1 + \operatorname{size}(L) + \operatorname{size}(R),
+& \lenf{\preorderf{T}}
+\\&= 1 + \lenf{\appf{\preorderf{L}}{\preorderf{R}}}
+\\&= 1 + \lenf{\preorderf{L}} + \lenf{\preorderf{R}}
+\\&= 1 + \sizef{L} + \sizef{R}.
 \ea
-$$
+$$ {#eq-preorder-length}
 
-for the inorder (@def-inorder),
+In the same way, the length of the [inorder](#def-inorder) of $T$ is
 
 $$
 \ba
-& \operatorname{len}\paren{\operatorname{inorder}(T)}
-\\&= \operatorname{len}\paren{\operatorname{inorder}(L)} + \operatorname{len}\paren{\operatorname{cons}\paren{x, \operatorname{inorder}(R)}}
-\\&= \operatorname{len}\paren{\operatorname{inorder}(L)} + 1 + \operatorname{len}\paren{\operatorname{inorder}(R)}
-\\&= \operatorname{size}(L) + 1 + \operatorname{size}(R),
+& \lenf{\inorderf{T}}
+\\&= \lenf{\inorderf{L}} + \lenf{\consf{x}{\inorderf{R}}}
+\\&= \lenf{\inorderf{L}} + 1 + \lenf{\inorderf{R}}
+\\&= \sizef{L} + 1 + \sizef{R},
 \ea
-$$
+$$ {#eq-inorder-length}
 
-and for the postorder (@def-postorder),
+and the length of the [postorder](#def-postorder) of $T$ is
 
 $$
 \ba
-& \operatorname{len}\paren{\operatorname{postorder}(T)}
-\\&= \operatorname{len}\paren{\operatorname{postorder}(L)} + \operatorname{len}\paren{\operatorname{app}\paren{\operatorname{postorder}(R), \operatorname{cons}(x, \mathtt{empty})}}
-\\&= \operatorname{len}\paren{\operatorname{postorder}(L)} + \operatorname{len}\paren{\operatorname{postorder}(R)} + \operatorname{len}\paren{\operatorname{cons}(x, \mathtt{empty})}
-\\&= \operatorname{size}(L) + \operatorname{size}(R) + 1.
+& \lenf{\postorderf{T}}
+\\&= \lenf{\postorderf{L}} + \lenf{\appf{\postorderf{R}}{\consf{x}{\mathtt{empty}}}}
+\\&= \lenf{\postorderf{L}} + \lenf{\postorderf{R}} + \lenf{\consf{x}{\mathtt{empty}}}
+\\&= \sizef{L} + \sizef{R} + 1.
 \ea
-$$
+$$ {#eq-postorder-length}
 
-Each of these is $\operatorname{size}(T)$, by @rem-size-height.
+Each of these three lengths is $\sizef{T}$, by @rem-size-height.
 By structural induction, the equations hold for every binary tree.
-
-:::
 
 :::
