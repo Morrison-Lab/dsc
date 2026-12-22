@@ -2,7 +2,7 @@
 #### A binary tree in Racket
 
 In Racket, store the empty tree (@def-binary-tree) as `'()`,
-and $\treenodef{x}{L}{R}$ as the list `(list x L R)` of its label and its two [subtrees](#def-binary-tree).
+and $\treenodef{x}{L}{R}$ as the list `(list x L R)` of its label and its two [subtrees](#def-subtree).
 The binary tree $B$ of @exm-binary-tree is then
 
 ```{racket}

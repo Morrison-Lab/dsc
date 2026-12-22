@@ -28,7 +28,8 @@ which has length $0 = \sizef{\mathtt{nil}}$.
 **Inductive step.**
 Let $T = \treenodef{x}{L}{R}$,
 where $L$ and $R$ are [binary trees](#def-binary-tree).
-The induction hypothesis is that every traversal of a [subtree](#def-subtree) of the root has the [size](#def-binary-size) of that subtree as its length.
+The induction hypothesis is that each of the three traversals of $L$ has $\sizef{L}$ entries,
+and each of the three traversals of $R$ has $\sizef{R}$ entries.
 
 For the [preorder](#def-preorder):
 
