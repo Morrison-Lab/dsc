@@ -6,7 +6,7 @@ A function as a relation with one output for each input, and injective, surjecti
 
 Published
 
-Last modified: 2026-12-21 03:35:44 (PST)
+Last modified: 2026-12-21 20:42:18 (PST)
 
 > **NOTE:**
 >
@@ -32,7 +32,7 @@ Last modified: 2026-12-21 03:35:44 (PST)
 
 > **NOTE:**
 >
-> **Example 1 (The graph of a length function)** Let $\operatorname{len}_K : K \to {\mathbb{Z}_{\geq 0}}$ ([Definition 1 in Functions (Mathematics for Computational Sciences)](https://morrison-lab.github.io/mcs/chapters/functions.html#def-function), [Definition 6 in Sets (Mathematics for Computational Sciences)](https://morrison-lab.github.io/mcs/chapters/sets.html#def-nonnegative-integers)) give the length of each word of the set $K$ of [Exercise: Words of the same length](../chapters/equivalence-relations.llms.md#exr-same-length), so $\operatorname{len}_K(a) = \operatorname{len}(a)$, as in [Example: Having the same length is an equivalence relation](../chapters/equivalence-relations.llms.md#exm-same-length). Its [domain](https://morrison-lab.github.io/mcs/chapters/functions.html#def-domain) is $K$ and its [codomain](https://morrison-lab.github.io/mcs/chapters/functions.html#def-codomain) is ${\mathbb{Z}_{\geq 0}}$. Its graph ([Definition 11 in Functions (Mathematics for Computational Sciences)](https://morrison-lab.github.io/mcs/chapters/functions.html#def-graph)) is the set of six pairs
+> **Example 1 (The graph of a length function)** Let $\operatorname{len}_K : K \to {\mathbb{Z}_{\geq 0}}$ ([Definition 1 in Functions (Mathematics for Computational Sciences)](https://morrison-lab.github.io/mcs/chapters/functions.html#def-function), [Definition 5 in Sets (Mathematics for Computational Sciences)](https://morrison-lab.github.io/mcs/chapters/sets.html#def-nonnegative-integers)) give the length of each word of the set $K$ of [Exercise: Words of the same length](../chapters/equivalence-relations.llms.md#exr-same-length), so $\operatorname{len}_K(a) = {\operatorname{len}\mathopen{}\left(a\right)\mathclose{}}$, as in [Example: Having the same length is an equivalence relation](../chapters/equivalence-relations.llms.md#exm-same-length). Its [domain](https://morrison-lab.github.io/mcs/chapters/functions.html#def-domain) is $K$ and its [codomain](https://morrison-lab.github.io/mcs/chapters/functions.html#def-codomain) is ${\mathbb{Z}_{\geq 0}}$. Its graph ([Definition 11 in Functions (Mathematics for Computational Sciences)](https://morrison-lab.github.io/mcs/chapters/functions.html#def-graph)) is the set of six pairs
 >
 > $${\mathopen{}\left\{(\text{if}, 2), (\text{let}, 3), (\text{cond}, 4), (\text{list}, 4), (\text{cons}, 4), (\text{define}, 6)\right\}\mathclose{}},$$
 >
@@ -174,7 +174,7 @@ Last modified: 2026-12-21 03:35:44 (PST)
 >
 > - The function $\operatorname{dup}$ of [Exercise 2](#exr-dup-odd) is injective. Suppose $\operatorname{dup}(s) = \operatorname{dup}(t)$, so $s s = t t$. The two sides have the same length, so $s$ and $t$ have the same length $n$, and the first $n$ symbols of each side are $s$ on the left and $t$ on the right. So $s = t$.
 > - The function $\operatorname{len}_K$ of [Example 1](#exm-graph-length) is not injective, since $\operatorname{len}_K(\text{cond}) = \operatorname{len}_K(\text{list}) = 4$ but $\text{cond} \ne \text{list}$.
-> - The function $\operatorname{len} : {\mathopen{}\left\{0, 1\right\}\mathclose{}}^* \to {\mathbb{Z}_{\geq 0}}$ that gives the length of a [string](https://morrison-lab.github.io/mcs/chapters/recursion.html#def-string), its number of symbols, as for the length of a list ([Definition 7 in Recursion (Mathematics for Computational Sciences)](https://morrison-lab.github.io/mcs/chapters/recursion.html#def-list-length)), is not injective, since $\operatorname{len}(01) = \operatorname{len}(10) = 2$.
+> - The function $\operatorname{len}: {\mathopen{}\left\{0, 1\right\}\mathclose{}}^* \to {\mathbb{Z}_{\geq 0}}$ that gives the length of a [string](https://morrison-lab.github.io/mcs/chapters/recursion.html#def-string), its number of symbols, as for the length of a list ([Definition 7 in Recursion (Mathematics for Computational Sciences)](https://morrison-lab.github.io/mcs/chapters/recursion.html#def-list-length)), is not injective, since ${\operatorname{len}\mathopen{}\left(01\right)\mathclose{}} = {\operatorname{len}\mathopen{}\left(10\right)\mathclose{}} = 2$.
 
 > **NOTE:**
 >
@@ -221,7 +221,7 @@ Last modified: 2026-12-21 03:35:44 (PST)
 >
 > **Example 11 (Surjective or not)** A function is surjective ([Definition 2](#def-surjective)) exactly when its image ([Definition 12 in Functions (Mathematics for Computational Sciences)](https://morrison-lab.github.io/mcs/chapters/functions.html#def-image)) is its whole codomain ([Definition 10 in Functions (Mathematics for Computational Sciences)](https://morrison-lab.github.io/mcs/chapters/functions.html#def-codomain)).
 >
-> - The function $\operatorname{len} : {\mathopen{}\left\{0, 1\right\}\mathclose{}}^* \to {\mathbb{Z}_{\geq 0}}$ of [Example 8](#exm-injective-or-not) is surjective: for each $n \ge 0$, the string of $n$ zeros has length $n$.
+> - The function $\operatorname{len}: {\mathopen{}\left\{0, 1\right\}\mathclose{}}^* \to {\mathbb{Z}_{\geq 0}}$ of [Example 8](#exm-injective-or-not) is surjective: for each $n \ge 0$, the string of $n$ zeros has length $n$.
 > - The function $\operatorname{dup}$ of [Exercise 2](#exr-dup-odd) is not surjective, since $010$ is not in its image ([Solution 2](#sol-dup-odd)).
 > - The function $\operatorname{len}_K$ of [Example 1](#exm-graph-length) is not surjective, since no word of $K$ has length 5.
 

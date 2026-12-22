@@ -6,7 +6,7 @@ Deterministic finite automata, their languages, dead states and complements, and
 
 Published
 
-Last modified: 2026-12-21 03:35:44 (PST)
+Last modified: 2026-12-21 20:42:18 (PST)
 
 What this page builds on in CSCI 201: arrows lead from earlier topics to this page's topics, in bold. See the [full topic map](https://morrison-lab.github.io/csci201/chapters/topic-map.html).
 
@@ -102,7 +102,7 @@ flowchart TB
 >
 > **Example 4 (Languages over a and b)** Let $\Sigma = {\mathopen{}\left\{\mathtt{a}, \mathtt{b}\right\}\mathclose{}}$. Each of these sets is a language ([Definition 3](#def-formal-language)) over $\Sigma$:
 >
-> - the empty set $\emptyset$ ([Definition 10 in Sets (Mathematics for Computational Sciences)](https://morrison-lab.github.io/mcs/chapters/sets.html#def-empty-set)), which has no strings;
+> - the empty set $\emptyset$ ([Definition 9 in Sets (Mathematics for Computational Sciences)](https://morrison-lab.github.io/mcs/chapters/sets.html#def-empty-set)), which has no strings;
 > - ${\mathopen{}\left\{\lambda\right\}\mathclose{}}$, which has one string, the empty string;
 > - ${\mathopen{}\left\{\mathtt{b}, \mathtt{ba}, \mathtt{baa}\right\}\mathclose{}}$, which has three strings;
 > - the set of strings with an even number of symbols, which is infinite;
