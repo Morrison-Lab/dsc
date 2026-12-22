@@ -2,20 +2,20 @@
 #### Having the same length is an equivalence relation
 
 The relation $\sim$ of @exr-same-length is an equivalence relation (@def-equivalence-relation).
-Let $\lenf{a}$ denote the length of the word $a$, its number of letters,
+Write $\operatorname{len}(a)$ for the length of the word $a$, its number of letters,
 as for the length of a list (@mcs:def-list-length),
-so that $a \sim b$ means $\lenf{a} = \lenf{b}$.
+so that $a \sim b$ means $\operatorname{len}(a) = \operatorname{len}(b)$.
 
 **Reflexive.**
-For each word $a$, $\lenf{a} = \lenf{a}$, so $a \sim a$, and $\sim$ is [reflexive](#def-reflexive). <!-- check-tautological-equations: allow -->
+For each word $a$, $\operatorname{len}(a) = \operatorname{len}(a)$, so $a \sim a$ (@def-reflexive).
 
 **Symmetric.**
-If $\lenf{a} = \lenf{b}$, then $\lenf{b} = \lenf{a}$,
+If $\operatorname{len}(a) = \operatorname{len}(b)$, then $\operatorname{len}(b) = \operatorname{len}(a)$,
 so $a \sim b$ implies $b \sim a$ (@def-symmetric-relation).
 
 **Transitive.**
-If $\lenf{a} = \lenf{b}$ and $\lenf{b} = \lenf{c}$,
-then $\lenf{a} = \lenf{c}$ (@mds:thm-equal-trans),
+If $\operatorname{len}(a) = \operatorname{len}(b)$ and $\operatorname{len}(b) = \operatorname{len}(c)$,
+then $\operatorname{len}(a) = \operatorname{len}(c)$ (@mds:thm-equal-trans),
 so $a \sim b$ and $b \sim c$ imply $a \sim c$ (@def-transitive).
 
 The relation $T$ of @exm-shares-letter is not an equivalence relation,
