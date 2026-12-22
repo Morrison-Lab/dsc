@@ -6,7 +6,7 @@ Roots, parents and children, leaves, subtrees, levels and height, counting edges
 
 Published
 
-Last modified: 2026-12-20 22:57:26 (PST)
+Last modified: 2026-12-21 20:45:20 (PST)
 
 > **NOTE:**
 >
@@ -202,7 +202,7 @@ Last modified: 2026-12-20 22:57:26 (PST)
 >
 > which is false.
 >
-> So, listing the $n - 1$ vertices other than $r$ as $v_1, \ldots, v_{n - 1}$, the list $e(v_1), \ldots, e(v_{n - 1})$ has each edge of $T$ exactly once, and ${\mathopen{}\left|E\right|\mathclose{}} = n - 1$ ([Definition 12 in Sets (Mathematics for Computational Sciences)](https://morrison-lab.github.io/mcs/chapters/sets.html#def-cardinality)).
+> So, listing the $n - 1$ vertices other than $r$ as $v_1, \ldots, v_{n - 1}$, the list $e(v_1), \ldots, e(v_{n - 1})$ has each edge of $T$ exactly once, and ${\mathopen{}\left|E\right|\mathclose{}} = n - 1$ ([Definition 2 in Cardinality (Mathematics for Computational Sciences)](https://morrison-lab.github.io/mcs/chapters/cardinality.html#def-cardinality)).
 
 > **NOTE:**
 >

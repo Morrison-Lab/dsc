@@ -6,7 +6,7 @@ Relations between sets, and three ways to draw them
 
 Published
 
-Last modified: 2026-12-20 22:57:26 (PST)
+Last modified: 2026-12-21 20:45:20 (PST)
 
 What this page builds on in CSCI 201: arrows lead from earlier topics to this page's topics, in bold. See the [full topic map](https://morrison-lab.github.io/csci201/chapters/topic-map.html).
 
@@ -39,7 +39,7 @@ flowchart TB
 
 > **NOTE:**
 >
-> **Exercise 1 (Letters in words)** Let $W = {\mathopen{}\left\{\text{cat}, \text{dog}, \text{owl}\right\}\mathclose{}}$ be a set of words and $L = {\mathopen{}\left\{\text{c}, \text{d}, \text{o}, \text{t}\right\}\mathclose{}}$ a set of letters. List the ordered pairs $(w, x)$ in the [Cartesian product](https://morrison-lab.github.io/mcs/chapters/sets.html#def-cartesian-product) $W \times L$ for which the letter $x$ appears in the word $w$.
+> **Exercise 1 (Letters in words)** Let $W = {\mathopen{}\left\{\text{cat}, \text{dog}, \text{owl}\right\}\mathclose{}}$ be a set of words and $L = {\mathopen{}\left\{\text{c}, \text{d}, \text{o}, \text{t}\right\}\mathclose{}}$ a set of letters. List the ordered pairs $(w, x)$ in the [Cartesian product](https://morrison-lab.github.io/mcs/chapters/cartesian-products.html#def-cartesian-product) $W \times L$ for which the letter $x$ appears in the word $w$.
 
 > **NOTE:**
 >
@@ -61,7 +61,7 @@ flowchart TB
 
 > **NOTE:**
 >
-> **Definition 1 (Relation from one set to another)** Let $A$ and $B$ be [sets](https://morrison-lab.github.io/mcs/chapters/sets.html#def-set). A **[relation](https://en.wiktionary.org/wiki/relation) from** $A$ to $B$ [\[1\]](#ref-wikipedia_binary_relation) is a [subset](https://morrison-lab.github.io/mcs/chapters/subsets.html#def-subset) $R$ of the [Cartesian product](https://morrison-lab.github.io/mcs/chapters/sets.html#def-cartesian-product) $A \times B$. When $(a, b) \in R$, we write $a \mathrel{R} b$ and say that $a$ is related to $b$.
+> **Definition 1 (Relation from one set to another)** Let $A$ and $B$ be [sets](https://morrison-lab.github.io/mcs/chapters/sets.html#def-set). A **[relation](https://en.wiktionary.org/wiki/relation) from** $A$ to $B$ [\[1\]](#ref-wikipedia_binary_relation) is a [subset](https://morrison-lab.github.io/mcs/chapters/subsets.html#def-subset) $R$ of the [Cartesian product](https://morrison-lab.github.io/mcs/chapters/cartesian-products.html#def-cartesian-product) $A \times B$. When $(a, b) \in R$, we write $a \mathrel{R} b$ and say that $a$ is related to $b$.
 
 > **NOTE:**
 >
@@ -145,7 +145,7 @@ flowchart TB
 
 > **NOTE:**
 >
-> **Definition 4 (Matrix of a relation)** Let $R$ be a [relation](#def-binary-relation) from a [finite set](https://morrison-lab.github.io/mcs/chapters/sets.html#def-finite-set) $A$ to a finite set $B$, and list their elements in a chosen order as $A = {\mathopen{}\left\{a_1, \ldots, a_m\right\}\mathclose{}}$ and $B = {\mathopen{}\left\{b_1, \ldots, b_n\right\}\mathclose{}}$. The **matrix** of $R$ is the $m \times n$ [matrix](https://morrison-lab.github.io/lads/linear-algebra-matrices.html#def-matrix) $M_R$ whose entry in row $i$ and column $j$ is [\[4\]](#ref-wiktionary_matrix), [\[5\]](#ref-wikipedia_logical_matrix):
+> **Definition 4 (Matrix of a relation)** Let $R$ be a [relation](#def-binary-relation) from a [finite set](https://morrison-lab.github.io/mcs/chapters/cardinality.html#def-finite-set) $A$ to a finite set $B$, and list their elements in a chosen order as $A = {\mathopen{}\left\{a_1, \ldots, a_m\right\}\mathclose{}}$ and $B = {\mathopen{}\left\{b_1, \ldots, b_n\right\}\mathclose{}}$. The **matrix** of $R$ is the $m \times n$ [matrix](https://morrison-lab.github.io/lads/linear-algebra-matrices.html#def-matrix) $M_R$ whose entry in row $i$ and column $j$ is [\[4\]](#ref-wiktionary_matrix), [\[5\]](#ref-wikipedia_logical_matrix):
 >
 > $$m_{ij} \stackrel{\text{def}}{=}
 > \begin{cases}

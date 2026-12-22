@@ -6,7 +6,7 @@ A function as a relation with one output for each input, and injective, surjecti
 
 Published
 
-Last modified: 2026-12-20 22:57:26 (PST)
+Last modified: 2026-12-21 20:45:20 (PST)
 
 > **NOTE:**
 >
@@ -32,11 +32,11 @@ Last modified: 2026-12-20 22:57:26 (PST)
 
 > **NOTE:**
 >
-> **Example 1 (The graph of a length function)** Let $\operatorname{len}_K : K \to \mathbb{N}$ ([Definition 1 in Functions (Mathematics for Computational Sciences)](https://morrison-lab.github.io/mcs/chapters/functions.html#def-function), [Definition 4 in Sets (Mathematics for Computational Sciences)](https://morrison-lab.github.io/mcs/chapters/sets.html#def-natural-numbers)) give the length of each word of the set $K$ of [Exercise: Words of the same length](../chapters/equivalence-relations.llms.md#exr-same-length), so $\operatorname{len}_K(a) = \operatorname{len}(a)$, as in [Example: Having the same length is an equivalence relation](../chapters/equivalence-relations.llms.md#exm-same-length). Its [domain](https://morrison-lab.github.io/mcs/chapters/functions.html#def-domain) is $K$ and its [codomain](https://morrison-lab.github.io/mcs/chapters/functions.html#def-codomain) is $\mathbb{N}$. Its graph ([Definition 11 in Functions (Mathematics for Computational Sciences)](https://morrison-lab.github.io/mcs/chapters/functions.html#def-graph)) is the set of six pairs
+> **Example 1 (The graph of a length function)** Let $\operatorname{len}_K : K \to {\mathbb{Z}_{\geq 0}}$ ([Definition 1 in Functions (Mathematics for Computational Sciences)](https://morrison-lab.github.io/mcs/chapters/functions.html#def-function), [Definition 5 in Sets (Mathematics for Computational Sciences)](https://morrison-lab.github.io/mcs/chapters/sets.html#def-nonnegative-integers)) give the length of each word of the set $K$ of [Exercise: Words of the same length](../chapters/equivalence-relations.llms.md#exr-same-length), so $\operatorname{len}_K(a) = {\operatorname{len}\mathopen{}\left(a\right)\mathclose{}}$, as in [Example: Having the same length is an equivalence relation](../chapters/equivalence-relations.llms.md#exm-same-length). Its [domain](https://morrison-lab.github.io/mcs/chapters/functions.html#def-domain) is $K$ and its [codomain](https://morrison-lab.github.io/mcs/chapters/functions.html#def-codomain) is ${\mathbb{Z}_{\geq 0}}$. Its graph ([Definition 11 in Functions (Mathematics for Computational Sciences)](https://morrison-lab.github.io/mcs/chapters/functions.html#def-graph)) is the set of six pairs
 >
 > $${\mathopen{}\left\{(\text{if}, 2), (\text{let}, 3), (\text{cond}, 4), (\text{list}, 4), (\text{cons}, 4), (\text{define}, 6)\right\}\mathclose{}},$$
 >
-> a subset of $K \times \mathbb{N}$, and so a relation from $K$ to $\mathbb{N}$ ([Definition: Relation from one set to another](../chapters/relations.llms.md#def-binary-relation)). Each word appears as the first entry of exactly one pair.
+> a subset of $K \times {\mathbb{Z}_{\geq 0}}$, and so [a relation from](../chapters/relations.llms.md#def-binary-relation) $K$ to ${\mathbb{Z}_{\geq 0}}$. Each word appears as the first entry of exactly one pair.
 
 > **NOTE:**
 >
@@ -56,7 +56,7 @@ Last modified: 2026-12-20 22:57:26 (PST)
 
 > **NOTE:**
 >
-> *Proof*. ($\Rightarrow$) Suppose $R = {\mathopen{}\left\{(a, f(a)) : a \in A\right\}\mathclose{}}$ for a function $f : A \to B$, and let $a \in A$. Then $a \mathrel{R} f(a)$. If also $a \mathrel{R} b$, then $(a, b) = (a', f(a'))$ for some $a' \in A$, so $a' = a$ and $b = f(a)$ ([Definition 16 in Sets (Mathematics for Computational Sciences)](https://morrison-lab.github.io/mcs/chapters/sets.html#def-ordered-pair)). So $f(a)$ is the only element of $B$ related to $a$.
+> *Proof*. ($\Rightarrow$) Suppose $R = {\mathopen{}\left\{(a, f(a)) : a \in A\right\}\mathclose{}}$ for a function $f : A \to B$, and let $a \in A$. Then $a \mathrel{R} f(a)$. If also $a \mathrel{R} b$, then $(a, b) = (a', f(a'))$ for some $a' \in A$, so $a' = a$ and $b = f(a)$ ([Definition 1 in Cartesian Products (Mathematics for Computational Sciences)](https://morrison-lab.github.io/mcs/chapters/cartesian-products.html#def-ordered-pair)). So $f(a)$ is the only element of $B$ related to $a$.
 >
 > ($\Leftarrow$) Suppose each $a \in A$ is related to exactly one element of $B$, and let $f(a)$ be that element. Then $f$ assigns exactly one element of $B$ to each $a \in A$, so it is a function $f : A \to B$. Its graph is $R$, since $(a, b) \in R$ exactly when $b$ is the element related to $a$, which is $f(a)$.
 >
@@ -130,7 +130,7 @@ Last modified: 2026-12-20 22:57:26 (PST)
 >
 > **Example 6 (The images of two functions)**  
 >
-> - The function $\operatorname{len}_K : K \to \mathbb{N}$ of [Example 1](#exm-graph-length) has the image ([Definition 12 in Functions (Mathematics for Computational Sciences)](https://morrison-lab.github.io/mcs/chapters/functions.html#def-image)) $\operatorname{len}_K(K) = {\mathopen{}\left\{2, 3, 4, 6\right\}\mathclose{}}$, the lengths that occur. Most natural numbers, such as 1 and 5, are in its codomain ([Definition 10 in Functions (Mathematics for Computational Sciences)](https://morrison-lab.github.io/mcs/chapters/functions.html#def-codomain)) $\mathbb{N}$ but not in its image.
+> - [The function](#exm-graph-length) $\operatorname{len}_K : K \to {\mathbb{Z}_{\geq 0}}$ has the [image](https://morrison-lab.github.io/mcs/chapters/functions.html#def-image) $\operatorname{len}_K(K) = {\mathopen{}\left\{2, 3, 4, 6\right\}\mathclose{}}$, the lengths that occur. Most non-negative integers, such as 1 and 5, are in its [codomain](https://morrison-lab.github.io/mcs/chapters/functions.html#def-codomain) ${\mathbb{Z}_{\geq 0}}$ but not in its image.
 > - The function $b : G \to G$ of [Example 3](#exm-function-or-not) has [domain](https://morrison-lab.github.io/mcs/chapters/functions.html#def-domain) and codomain $G$, and its image is all of $G$, since each element of $G$ is beaten by some element.
 
 > **NOTE:**
@@ -174,7 +174,7 @@ Last modified: 2026-12-20 22:57:26 (PST)
 >
 > - The function $\operatorname{dup}$ of [Exercise 2](#exr-dup-odd) is injective. Suppose $\operatorname{dup}(s) = \operatorname{dup}(t)$, so $s s = t t$. The two sides have the same length, so $s$ and $t$ have the same length $n$, and the first $n$ symbols of each side are $s$ on the left and $t$ on the right. So $s = t$.
 > - The function $\operatorname{len}_K$ of [Example 1](#exm-graph-length) is not injective, since $\operatorname{len}_K(\text{cond}) = \operatorname{len}_K(\text{list}) = 4$ but $\text{cond} \ne \text{list}$.
-> - The function $\operatorname{len} : {\mathopen{}\left\{0, 1\right\}\mathclose{}}^* \to \mathbb{N}$ that gives the length of a [string](https://morrison-lab.github.io/mcs/chapters/recursion.html#def-string), its number of symbols, as for the length of a list ([Definition 7 in Recursion (Mathematics for Computational Sciences)](https://morrison-lab.github.io/mcs/chapters/recursion.html#def-list-length)), is not injective, since $\operatorname{len}(01) = \operatorname{len}(10) = 2$.
+> - The function $\operatorname{len}: {\mathopen{}\left\{0, 1\right\}\mathclose{}}^* \to {\mathbb{Z}_{\geq 0}}$ that gives the length of a [string](https://morrison-lab.github.io/mcs/chapters/recursion.html#def-string), its number of symbols, as for the length of a list ([Definition 7 in Recursion (Mathematics for Computational Sciences)](https://morrison-lab.github.io/mcs/chapters/recursion.html#def-list-length)), is not injective, since ${\operatorname{len}\mathopen{}\left(01\right)\mathclose{}} = {\operatorname{len}\mathopen{}\left(10\right)\mathclose{}} = 2$.
 
 > **NOTE:**
 >
@@ -184,7 +184,7 @@ Last modified: 2026-12-20 22:57:26 (PST)
 >
 > \(a\) $\operatorname{dup}$ on four strings.
 >
-> [![Arrow diagram from the six words of K to the natural numbers 0 through 6 followed by dots. if goes to 2, let to 3, and define to 6. cond, list, and cons all go to 4, and those three arrows and the 4 are in orange.](../images/functions-len-collision.svg)](../images/functions-len-collision.svg "Figure 3 (b): \operatorname{len}_K.")
+> [![Arrow diagram from the six words of K to the non-negative integers 0 through 6 followed by dots. if goes to 2, let to 3, and define to 6. cond, list, and cons all go to 4, and those three arrows and the 4 are in orange.](../images/functions-len-collision.svg)](../images/functions-len-collision.svg "Figure 3 (b): \operatorname{len}_K.")
 >
 > \(b\) $\operatorname{len}_K$.
 >
@@ -221,7 +221,7 @@ Last modified: 2026-12-20 22:57:26 (PST)
 >
 > **Example 11 (Surjective or not)** A function is surjective ([Definition 2](#def-surjective)) exactly when its image ([Definition 12 in Functions (Mathematics for Computational Sciences)](https://morrison-lab.github.io/mcs/chapters/functions.html#def-image)) is its whole codomain ([Definition 10 in Functions (Mathematics for Computational Sciences)](https://morrison-lab.github.io/mcs/chapters/functions.html#def-codomain)).
 >
-> - The function $\operatorname{len} : {\mathopen{}\left\{0, 1\right\}\mathclose{}}^* \to \mathbb{N}$ of [Example 8](#exm-injective-or-not) is surjective: for each $n \ge 0$, the string of $n$ zeros has length $n$.
+> - The function $\operatorname{len}: {\mathopen{}\left\{0, 1\right\}\mathclose{}}^* \to {\mathbb{Z}_{\geq 0}}$ of [Example 8](#exm-injective-or-not) is surjective: for each $n \ge 0$, the string of $n$ zeros has length $n$.
 > - The function $\operatorname{dup}$ of [Exercise 2](#exr-dup-odd) is not surjective, since $010$ is not in its image ([Solution 2](#sol-dup-odd)).
 > - The function $\operatorname{len}_K$ of [Example 1](#exm-graph-length) is not surjective, since no word of $K$ has length 5.
 
@@ -233,7 +233,7 @@ Last modified: 2026-12-20 22:57:26 (PST)
 >
 > \(a\) The function $b$.
 >
-> [![Arrow diagram from the six words of K to the natural numbers 0 through 6 followed by dots. if goes to 2, let to 3, cond, list, and cons to 4, and define to 6. The numbers 0, 1, and 5 are in gray italics and receive no arrow.](../images/functions-len-missed.svg)](../images/functions-len-missed.svg "Figure 4 (b): \operatorname{len}_K.")
+> [![Arrow diagram from the six words of K to the non-negative integers 0 through 6 followed by dots. if goes to 2, let to 3, cond, list, and cons to 4, and define to 6. The numbers 0, 1, and 5 are in gray italics and receive no arrow.](../images/functions-len-missed.svg)](../images/functions-len-missed.svg "Figure 4 (b): \operatorname{len}_K.")
 >
 > \(b\) $\operatorname{len}_K$.
 >

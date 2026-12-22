@@ -6,7 +6,7 @@ Complete, cycle and bipartite graphs, subgraphs, isomorphic graphs, and adjacenc
 
 Published
 
-Last modified: 2026-12-20 22:57:26 (PST)
+Last modified: 2026-12-21 20:45:20 (PST)
 
 > **NOTE:**
 >
@@ -151,7 +151,7 @@ Last modified: 2026-12-20 22:57:26 (PST)
 
 > **NOTE:**
 >
-> *Proof*. **Vertices.** $f$ is a bijection from $V_G$ to $V_H$, so ${\mathopen{}\left|V_G\right|\mathclose{}} = {\mathopen{}\left|V_H\right|\mathclose{}}$ ([Definition 12 in Sets (Mathematics for Computational Sciences)](https://morrison-lab.github.io/mcs/chapters/sets.html#def-cardinality)).
+> *Proof*. **Vertices.** $f$ is a bijection from $V_G$ to $V_H$, so ${\mathopen{}\left|V_G\right|\mathclose{}} = {\mathopen{}\left|V_H\right|\mathclose{}}$ ([Definition 2 in Cardinality (Mathematics for Computational Sciences)](https://morrison-lab.github.io/mcs/chapters/cardinality.html#def-cardinality)).
 >
 > **Edges.** In a simple graph, each edge is the only edge with its two endpoints, so we name an edge by the set ${\mathopen{}\left\{u, v\right\}\mathclose{}}$ of its endpoints. Let $g$ send the edge ${\mathopen{}\left\{u, v\right\}\mathclose{}}$ of $G$ to ${\mathopen{}\left\{f(u), f(v)\right\}\mathclose{}}$, which is an edge of $H$ by [Definition 5](#def-isomorphism).
 >

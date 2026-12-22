@@ -6,7 +6,7 @@ State machines and their state diagrams, and runs
 
 Published
 
-Last modified: 2026-12-20 22:57:26 (PST)
+Last modified: 2026-12-21 20:45:20 (PST)
 
 > **NOTE:**
 >
@@ -66,7 +66,7 @@ Last modified: 2026-12-20 22:57:26 (PST)
 >
 > - a nonempty finite set $S$ ([Definition 1 in Sets (Mathematics for Computational Sciences)](https://morrison-lab.github.io/mcs/chapters/sets.html#def-set)), whose elements are called *states*;
 > - an alphabet $\Sigma$ ([Definition 3 in Recursion (Mathematics for Computational Sciences)](https://morrison-lab.github.io/mcs/chapters/recursion.html#def-alphabet)), whose symbols are called *inputs*;
-> - a function ([Definition 1 in Functions (Mathematics for Computational Sciences)](https://morrison-lab.github.io/mcs/chapters/functions.html#def-function)) $\delta : S \times \Sigma \to S$ on the Cartesian product ([Definition 18 in Sets (Mathematics for Computational Sciences)](https://morrison-lab.github.io/mcs/chapters/sets.html#def-cartesian-product)) $S \times \Sigma$, called the *transition function*;
+> - a function ([Definition 1 in Functions (Mathematics for Computational Sciences)](https://morrison-lab.github.io/mcs/chapters/functions.html#def-function)) $\delta : S \times \Sigma \to S$ on the Cartesian product ([Definition 3 in Cartesian Products (Mathematics for Computational Sciences)](https://morrison-lab.github.io/mcs/chapters/cartesian-products.html#def-cartesian-product)) $S \times \Sigma$, called the *transition function*;
 > - an *initial state* $s_0 \in S$.
 >
 > When $M$ is in state $s$ and reads the input $x$, it moves to the state $\delta(s, x)$. Names and tuples for these machines vary between sources: for example, the finite-state machines of [\[5\]](#ref-wikipedia_finite_state_machine) also carry a set of final states in the tuple.
