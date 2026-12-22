@@ -1,21 +1,10 @@
 ::: {#exm-preorder}
-#### Preorder, step by step
+#### Preorder of a two-vertex tree
 
 Let $B$ be the [binary tree](#def-binary-tree) of @exm-binary-tree.
 Its [subtree](#def-subtree) with root $r$ is $\treenodef{r}{\singletreef{p}}{\mathtt{nil}}$.
-To find the [preorder](#def-preorder) of that subtree, first find the preorder of its left subtree:
-
-$$
-\ba
-\preorderf{\singletreef{p}}
-&= \consf{p}{\appf{\mathtt{empty}}{\mathtt{empty}}}
-&& \text{(both subtrees are empty)}
-\\&= \consf{p}{\mathtt{empty}}
-&& \text{(append two empty lists)}
-\ea
-$$ {#eq-preorder-single}
-
-Then use it in the preorder of the whole subtree:
+@exm-preorder-single gives the [preorder](#def-preorder) of the left subtree.
+Use it in the preorder of the whole subtree:
 
 $$
 \ba

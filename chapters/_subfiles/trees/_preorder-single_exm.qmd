@@ -1,0 +1,18 @@
+::: {#exm-preorder-single}
+#### Preorder of a one-vertex tree
+
+The [preorder](#def-preorder) of the one-vertex [binary tree](#def-binary-tree) $\singletreef{p}$ is a [list](@mcs:def-list) with one entry:
+
+$$
+\ba
+\preorderf{\singletreef{p}}
+&= \consf{p}{\appf{\mathtt{empty}}{\mathtt{empty}}}
+&& \text{(both subtrees are empty)}
+\\&= \consf{p}{\mathtt{empty}}
+&& \text{(append two empty lists)}
+\ea
+$$ {#eq-preorder-single}
+
+<!-- no-figure: the example is a list computation on a tree with one vertex, so a drawing would be a single dot -->
+
+:::

@@ -31,6 +31,12 @@ where $L$ and $R$ are [binary trees](#def-binary-tree).
 The induction hypothesis is that each of the three traversals of $L$ has $\sizef{L}$ entries,
 and each of the three traversals of $R$ has $\sizef{R}$ entries.
 
+:::
+
+{{< slidebreak >}}
+
+::: {.proof name="continued"}
+
 For the [preorder](#def-preorder):
 
 $$
@@ -93,7 +99,13 @@ $$
 \ea
 $$ {#eq-postorder-length}
 
-The step "length of an append" is @mcs:thm-append-length.
+:::
+
+{{< slidebreak >}}
+
+::: {.proof name="continued"}
+
+@mcs:thm-append-length gives the length of an append in all three cases.
 Each of the three results is $\sizef{T}$, by the definition of [size](#def-binary-size).
 By structural induction, the three equations hold for every [binary tree](#def-binary-tree).
 
