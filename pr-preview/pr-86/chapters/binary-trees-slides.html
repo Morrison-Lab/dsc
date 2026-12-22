@@ -276,7 +276,7 @@
 <div class="quarto-title-authors">
 </div>
 
-  <p class="date">Last modified: 2026-12-22 06:37:22 (PST)</p>
+  <p class="date">Last modified: 2026-12-22 06:55:06 (PST)</p>
 </section>
 <section class="slide level2">
 
@@ -338,7 +338,7 @@ Figure&nbsp;1: The five binary trees with three vertices.
 <div id="def-binary-tree" class="theorem definition">
 <p><span class="theorem-title"><strong>Definition 2 (Binary tree)</strong></span> Let <span class="math inline">\(A\)</span> be a <a href="https://morrison-lab.github.io/mcs/chapters/sets.html#def-set" class="cross-site-xref">set</a> of labels. The set of <strong>binary trees</strong> with labels in <span class="math inline">\(A\)</span> is the <a href="https://morrison-lab.github.io/mcs/chapters/recursion.html#def-recursive-set" class="cross-site-xref">recursively defined set</a> with these two rules <span class="citation" data-cites="wiktionary_binary_tree wikipedia_binary_tree"><a href="#/references" role="doc-biblioref" onclick="">[2]</a>, <a href="#/references" role="doc-biblioref" onclick="">[3]</a></span>:</p>
 <ul>
-<li>base case: the <em>empty tree</em>, written <span class="math inline">\(\mathtt{nil}\)</span>, is a binary tree;</li>
+<li>base case: the <em>empty tree</em>, denoted <span class="math inline">\(\mathtt{nil}\)</span>, is a binary tree;</li>
 <li>recursive rule: if <span class="math inline">\(x \in A\)</span> and <span class="math inline">\(L\)</span> and <span class="math inline">\(R\)</span> are binary trees, then <span class="math inline">\({\operatorname{node}\mathopen{}\left(x, L, R\right)\mathclose{}}\)</span> is a binary tree, whose <em>root</em> has the label <span class="math inline">\(x\)</span>, and whose <em>left subtree</em> is <span class="math inline">\(L\)</span> and <em>right subtree</em> is <span class="math inline">\(R\)</span>.</li>
 </ul>
 <p>The vertices of <span class="math inline">\({\operatorname{node}\mathopen{}\left(x, L, R\right)\mathclose{}}\)</span> are its root and the vertices of <span class="math inline">\(L\)</span> and of <span class="math inline">\(R\)</span>. The empty tree has no vertices. The root, the vertices of <span class="math inline">\(L\)</span> and the vertices of <span class="math inline">\(R\)</span> are taken as different vertices, even when <span class="math inline">\(L\)</span> and <span class="math inline">\(R\)</span> are the same binary tree: a vertex is a position in the tree, such as “the root of the left subtree”, and its label is the element of <span class="math inline">\(A\)</span> at that position. So <span class="math inline">\({\operatorname{node}\mathopen{}\left(x, L, R\right)\mathclose{}}\)</span> has one more vertex than <span class="math inline">\(L\)</span> and <span class="math inline">\(R\)</span> together, and two vertices may have the same label.</p>

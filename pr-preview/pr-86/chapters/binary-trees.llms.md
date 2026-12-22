@@ -6,7 +6,7 @@ Ordered rooted trees, binary trees, and how many vertices a binary tree of a giv
 
 Published
 
-Last modified: 2026-12-22 06:37:22 (PST)
+Last modified: 2026-12-22 06:55:06 (PST)
 
 > **NOTE:**
 >
@@ -38,7 +38,7 @@ Last modified: 2026-12-22 06:37:22 (PST)
 >
 > **Definition 2 (Binary tree)** Let $A$ be a [set](https://morrison-lab.github.io/mcs/chapters/sets.html#def-set) of labels. The set of **binary trees** with labels in $A$ is the [recursively defined set](https://morrison-lab.github.io/mcs/chapters/recursion.html#def-recursive-set) with these two rules [\[2\]](#ref-wiktionary_binary_tree), [\[3\]](#ref-wikipedia_binary_tree):
 >
-> - base case: the *empty tree*, written $\mathtt{nil}$, is a binary tree;
+> - base case: the *empty tree*, denoted $\mathtt{nil}$, is a binary tree;
 > - recursive rule: if $x \in A$ and $L$ and $R$ are binary trees, then ${\operatorname{node}\mathopen{}\left(x, L, R\right)\mathclose{}}$ is a binary tree, whose *root* has the label $x$, and whose *left subtree* is $L$ and *right subtree* is $R$.
 >
 > The vertices of ${\operatorname{node}\mathopen{}\left(x, L, R\right)\mathclose{}}$ are its root and the vertices of $L$ and of $R$. The empty tree has no vertices. The root, the vertices of $L$ and the vertices of $R$ are taken as different vertices, even when $L$ and $R$ are the same binary tree: a vertex is a position in the tree, such as “the root of the left subtree”, and its label is the element of $A$ at that position. So ${\operatorname{node}\mathopen{}\left(x, L, R\right)\mathclose{}}$ has one more vertex than $L$ and $R$ together, and two vertices may have the same label.
