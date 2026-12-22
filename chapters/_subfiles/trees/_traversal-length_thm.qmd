@@ -7,7 +7,8 @@ $$
 \lenf{\preorderf{T}} = \lenf{\inorderf{T}} = \lenf{\postorderf{T}} = \sizef{T},
 $$ {#eq-traversal-length}
 
-where $\len$ is the length of a list (@mcs:def-list-length) and $\sizef{T}$ is the number of vertices (@rem-size-height).
+where $\len$ is the length of a list (@mcs:def-list-length)
+and $\sizef{T}$ is the number of vertices (@rem-size-height).
 
 :::
 
@@ -21,7 +22,9 @@ We use structural induction (@mcs:def-structural-induction) on $T$.
 All three traversals of $\mathtt{nil}$ are $\mathtt{empty}$, of length $0 = \sizef{\mathtt{nil}}$.
 
 **Inductive step.**
-Let $T = \treenodef{x}{L}{R}$, where the three lengths for $L$ are $\sizef{L}$ and those for $R$ are $\sizef{R}$.
+Let $T = \treenodef{x}{L}{R}$,
+where the three lengths for $L$ are $\sizef{L}$
+and those for $R$ are $\sizef{R}$.
 By @mcs:thm-append-length and the definition of the length of a list, the length of the [preorder](#def-preorder) of $T$ is
 
 $$
