@@ -60,7 +60,31 @@ The proofs, the examples and the exercises are new.
 
 {{< slidebreak >}}
 
+{{< include _subfiles/trees/_binary-size_def.qmd >}}
+
+{{< slidebreak >}}
+
+{{< include _subfiles/trees/_binary-size-steps_exm.qmd >}}
+
+{{< slidebreak >}}
+
+{{< include _subfiles/trees/_binary-height_def.qmd >}}
+
+{{< slidebreak >}}
+
+{{< include _subfiles/trees/_binary-height-steps_exm.qmd >}}
+
+{{< slidebreak >}}
+
 {{< include _subfiles/trees/_size-height_rem.qmd >}}
+
+{{< slidebreak >}}
+
+{{< include _subfiles/trees/_largest-size_exr.qmd >}}
+
+{{< slidebreak >}}
+
+{{< include _subfiles/trees/_largest-size_sol.qmd >}}
 
 {{< slidebreak >}}
 

@@ -1,0 +1,22 @@
+::: {#def-binary-height}
+#### Height of a binary tree
+<!-- local-definition-ok: this height is defined by recursion on a binary tree and gives the empty tree -1, which has no level; rem-size-height shows that it matches def-tree-height on the other binary trees -->
+
+The **height** $\treeheightf{T}$ of a [binary tree](#def-binary-tree) $T$
+[@wiktionary_height;
+@wiktionary_binary_tree]
+is defined recursively,
+following the two parts of the definition of a binary tree.
+The height of the [empty tree](#def-binary-tree) is
+
+$$
+\treeheightf{\mathtt{nil}} \eqdef -1,
+$$ {#eq-binary-height-base}
+
+and the height of a binary tree built by the recursive rule is
+
+$$
+\treeheightf{\treenodef{x}{L}{R}} \eqdef 1 + \maxf{\treeheightf{L}, \treeheightf{R}}.
+$$ {#eq-binary-height-rule}
+
+:::

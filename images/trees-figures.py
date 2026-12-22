@@ -209,6 +209,11 @@ def level_order(tree):
     return labels
 
 
+def positions(labels):
+    """Map each label to its place in the list, counting from 1."""
+    return {label: place for place, label in enumerate(labels, start=1)}
+
+
 TRAVERSAL_DY = 1.2
 TRAVERSAL_POS, TRAVERSAL_EDGES = binary_positions(B, 0, 0, 2.4, TRAVERSAL_DY)
 # Where each number sits beside its vertex: away from the edges at that vertex.
@@ -219,8 +224,8 @@ BADGE_OFFSET = {
 BADGE_RADIUS = 0.21
 
 
-def numbered_tree(name, labels, shade_levels=False):
-    """Draw B with each vertex numbered by its position in labels."""
+def numbered_tree(name, numbers, shade_levels=False):
+    """Draw B with a number beside each vertex; numbers maps each label to its number."""
     fig, ax = plt.subplots(figsize=(4.6, 3.3), dpi=200)
     if shade_levels:
         for k in range(4):
@@ -233,7 +238,7 @@ def numbered_tree(name, labels, shade_levels=False):
         node(ax, (x, y), label)
         dx, dy = BADGE_OFFSET[label]
         ax.add_patch(Circle((x + dx, y + dy), BADGE_RADIUS, fc="black", ec="black", zorder=4))
-        ax.text(x + dx, y + dy, str(labels.index(label) + 1), ha="center", va="center",
+        ax.text(x + dx, y + dy, str(numbers[label]), ha="center", va="center",
                 fontsize=9, color="white", fontweight="bold", zorder=5)
     if shade_levels:
         finish(fig, ax, name, (-4.6, 7.0), (-4.25, 0.65))
@@ -242,5 +247,29 @@ def numbered_tree(name, labels, shade_levels=False):
 
 
 for order in ("preorder", "inorder", "postorder"):
-    numbered_tree(f"trees-{order}.svg", traversal(B, order))
-numbered_tree("trees-level-bands.svg", level_order(B), shade_levels=True)
+    numbered_tree(f"trees-{order}.svg", positions(traversal(B, order)))
+numbered_tree("trees-level-bands.svg", positions(level_order(B)), shade_levels=True)
+
+
+# The size and the height of the binary tree rooted at each vertex of B
+# (exm-binary-size-steps, exm-binary-height-steps).
+def measures(tree):
+    """Return the size and the height of a binary tree, and both for every vertex, keyed by label."""
+    if tree is None:
+        return 0, -1, {}
+    label, left, right = tree
+    left_size, left_height, left_all = measures(left)
+    right_size, right_height, right_all = measures(right)
+    size = 1 + left_size + right_size
+    height = 1 + max(left_height, right_height)
+    return size, height, {**left_all, **right_all, label: (size, height)}
+
+
+MEASURES = measures(B)[2]
+numbered_tree("trees-sizes.svg", {label: size for label, (size, _) in MEASURES.items()})
+numbered_tree("trees-heights.svg", {label: height for label, (_, height) in MEASURES.items()})
+
+# The binary tree of height 2 with seven vertices (exm-binary-size).
+fig, ax = plt.subplots(figsize=(3.4, 2.2), dpi=200)
+draw_binary(ax, ("d", ("b", ("a", None, None), ("c", None, None)), ("f", ("e", None, None), ("g", None, None))), 0, 0, 1.6)
+finish(fig, ax, "trees-seven.svg", (-2.9, 2.9), (-2.9, 0.5))

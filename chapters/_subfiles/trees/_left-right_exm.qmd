@@ -1,13 +1,13 @@
 ::: {#exm-left-right}
 #### Left is not right
 
-The binary trees (@def-binary-tree), with $\operatorname{single}$ as in @rem-single,
+With $\singletree$ as in @rem-single, the [binary trees](#def-binary-tree)
 
 $$
-\operatorname{node}\paren{x, \operatorname{single}(y), \mathtt{nil}}
+\treenodef{x}{\singletreef{y}}{\mathtt{nil}}
 \quad \text{and} \quad
-\operatorname{node}\paren{x, \mathtt{nil}, \operatorname{single}(y)}
-$$
+\treenodef{x}{\mathtt{nil}}{\singletreef{y}}
+$$ {#eq-left-right}
 
 are different: $y$ is the root of the left subtree of the first, and of the right subtree of the second.
 @fig-left-right draws them.
