@@ -13,8 +13,8 @@
   \ea
   $$
 
-- $\lenf{\strdupf{s}} = 2 \lenf{s}$ for every $s \in \set{0, 1}^*$,
-  so $\len \circ \strdup$ doubles the length of a string.
+- $\operatorname{len}(\operatorname{dup}(s)) = 2 \operatorname{len}(s)$ for every $s \in \set{0, 1}^*$,
+  so $\operatorname{len} \circ \operatorname{dup}$ doubles the length of a string.
 - The graph of $b$ is $B$, so by @thm-composition-graph the graph of $b \circ b$ is $B \circ B = B^2$,
   which is $B^{-1}$ by @exm-relation-power.
   By @thm-inverse-bijective, $B^{-1}$ is also the graph of $b^{-1}$,
