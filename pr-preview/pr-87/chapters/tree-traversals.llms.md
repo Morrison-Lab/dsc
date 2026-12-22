@@ -6,7 +6,7 @@ Preorder, inorder, postorder and level order, and binary trees in Racket
 
 Published
 
-Last modified: 2026-12-22 12:27:40 (PST)
+Last modified: 2026-12-22 12:36:29 (PST)
 
 > **NOTE:**
 >
@@ -42,7 +42,7 @@ Last modified: 2026-12-22 12:27:40 (PST)
 
 > **NOTE:**
 >
-> **Example 1 (Preorder, step by step)** Let $B$ be the [binary tree](../chapters/binary-trees.llms.md#def-binary-tree) of [Example: A binary tree with nine vertices](../chapters/binary-trees.llms.md#exm-binary-tree). Its [subtree](../chapters/rooted-trees.llms.md#def-subtree) with root $r$ is ${\operatorname{node}\mathopen{}\left(r, {\operatorname{single}\mathopen{}\left(p\right)\mathclose{}}, \mathtt{nil}\right)\mathclose{}}$. To find the [preorder](#def-preorder) of that subtree, first find the preorder of its left subtree:
+> **Example 1 (Preorder of a one-vertex tree)** The [preorder](#def-preorder) of the one-vertex [binary tree](../chapters/binary-trees.llms.md#def-binary-tree) ${\operatorname{single}\mathopen{}\left(p\right)\mathclose{}}$ is a [list](https://morrison-lab.github.io/mcs/chapters/recursion.html#def-list) with one entry:
 >
 > $$\begin{aligned}
 > {\operatorname{preorder}\mathopen{}\left({\operatorname{single}\mathopen{}\left(p\right)\mathclose{}}\right)\mathclose{}}
@@ -52,8 +52,10 @@ Last modified: 2026-12-22 12:27:40 (PST)
 > && \text{(append two empty lists)}
 > \end{aligned}
 > \tag{2}$$
+
+> **NOTE:**
 >
-> Then use it in the preorder of the whole subtree:
+> **Example 2 (Preorder of a two-vertex tree)** Let $B$ be the [binary tree](../chapters/binary-trees.llms.md#def-binary-tree) of [Example: A binary tree with nine vertices](../chapters/binary-trees.llms.md#exm-binary-tree). Its [subtree](../chapters/rooted-trees.llms.md#def-subtree) with root $r$ is ${\operatorname{node}\mathopen{}\left(r, {\operatorname{single}\mathopen{}\left(p\right)\mathclose{}}, \mathtt{nil}\right)\mathclose{}}$. [Example 1](#exm-preorder-single) gives the [preorder](#def-preorder) of the left subtree. Use it in the preorder of the whole subtree:
 >
 > $$\begin{aligned}
 > & {\operatorname{preorder}\mathopen{}\left({\operatorname{node}\mathopen{}\left(r, {\operatorname{single}\mathopen{}\left(p\right)\mathclose{}}, \mathtt{nil}\right)\mathclose{}}\right)\mathclose{}}
@@ -78,7 +80,7 @@ Last modified: 2026-12-22 12:27:40 (PST)
 
 > **NOTE:**
 >
-> **Example 2 (Inorder of** $B$) The inorder ([Definition 2](#def-inorder)) of the binary tree $B$ of [Example: A binary tree with nine vertices](../chapters/binary-trees.llms.md#exm-binary-tree) is the list
+> **Example 3 (Inorder of** $B$) The inorder ([Definition 2](#def-inorder)) of the binary tree $B$ of [Example: A binary tree with nine vertices](../chapters/binary-trees.llms.md#exm-binary-tree) is the list
 >
 > $$c, f, h, j, m, p, r, t, w.$$
 >
@@ -90,7 +92,7 @@ Last modified: 2026-12-22 12:27:40 (PST)
 
 > **NOTE:**
 >
-> *Remark 1* (The inorder of $B$ is alphabetical). The labels of $B$ come out in alphabetical order in its [inorder](#def-inorder) ([Example 2](#exm-inorder)), because $B$ was built so that every label in a left [subtree](../chapters/rooted-trees.llms.md#def-subtree) comes before the label of its root in the alphabet, and every label in a right subtree comes after it.
+> *Remark 1* (The inorder of $B$ is alphabetical). The labels of $B$ come out in alphabetical order in its [inorder](#def-inorder) ([Example 3](#exm-inorder)), because $B$ was built so that every label in a left [subtree](../chapters/rooted-trees.llms.md#def-subtree) comes before the label of its root in the alphabet, and every label in a right subtree comes after it.
 
 > **NOTE:**
 >
@@ -104,7 +106,7 @@ Last modified: 2026-12-22 12:27:40 (PST)
 
 > **NOTE:**
 >
-> **Example 3 (Postorder of** $B$) The postorder ([Definition 3](#def-postorder)) of the binary tree $B$ of [Example: A binary tree with nine vertices](../chapters/binary-trees.llms.md#exm-binary-tree) is the list
+> **Example 4 (Postorder of** $B$) The postorder ([Definition 3](#def-postorder)) of the binary tree $B$ of [Example: A binary tree with nine vertices](../chapters/binary-trees.llms.md#exm-binary-tree) is the list
 >
 > $$c, j, h, f, p, r, w, t, m.$$
 >
@@ -116,7 +118,7 @@ Last modified: 2026-12-22 12:27:40 (PST)
 
 > **NOTE:**
 >
-> *Remark 2* (Postorder visits each subtree before its root). In [postorder](#def-postorder), each vertex comes after all of its [descendants](../chapters/rooted-trees.llms.md#def-descendant) ([Example 3](#exm-postorder)). So postorder is the order to use when the work at a vertex needs the results from its [subtrees](../chapters/rooted-trees.llms.md#def-subtree), such as finding the size of each subtree, or deleting the files in a folder before the folder.
+> *Remark 2* (Postorder visits each subtree before its root). In [postorder](#def-postorder), each vertex comes after all of its [descendants](../chapters/rooted-trees.llms.md#def-descendant) ([Example 4](#exm-postorder)). So postorder is the order to use when the work at a vertex needs the results from its [subtrees](../chapters/rooted-trees.llms.md#def-subtree), such as finding the size of each subtree, or deleting the files in a folder before the folder.
 
 > **NOTE:**
 >
@@ -146,8 +148,10 @@ Last modified: 2026-12-22 12:27:40 (PST)
 > **Base case.** Let $T = \mathtt{nil}$. All three traversals of $T$ are $\mathtt{empty}$, which has length $0 = {\operatorname{size}\mathopen{}\left(\mathtt{nil}\right)\mathclose{}}$.
 >
 > **Inductive step.** Let $T = {\operatorname{node}\mathopen{}\left(x, L, R\right)\mathclose{}}$, where $L$ and $R$ are [binary trees](../chapters/binary-trees.llms.md#def-binary-tree). The induction hypothesis is that each of the three traversals of $L$ has ${\operatorname{size}\mathopen{}\left(L\right)\mathclose{}}$ entries, and each of the three traversals of $R$ has ${\operatorname{size}\mathopen{}\left(R\right)\mathclose{}}$ entries.
+
+> **NOTE:**
 >
-> For the [preorder](#def-preorder):
+> *Proof* (continued). For the [preorder](#def-preorder):
 >
 > $$\begin{aligned}
 > & {\operatorname{len}\mathopen{}\left({\operatorname{preorder}\mathopen{}\left(T\right)\mathclose{}}\right)\mathclose{}}
@@ -197,8 +201,10 @@ Last modified: 2026-12-22 12:27:40 (PST)
 > && \text{(induction hypothesis)}
 > \end{aligned}
 > \tag{9}$$
+
+> **NOTE:**
 >
-> The step “length of an append” is [Theorem 4 in Recursion (Mathematics for Computational Sciences)](https://morrison-lab.github.io/mcs/chapters/recursion.html#thm-append-length). Each of the three results is ${\operatorname{size}\mathopen{}\left(T\right)\mathclose{}}$, by the definition of [size](../chapters/binary-trees.llms.md#def-binary-size). By structural induction, the three equations hold for every [binary tree](../chapters/binary-trees.llms.md#def-binary-tree).
+> *Proof* (continued). [Theorem 4 in Recursion (Mathematics for Computational Sciences)](https://morrison-lab.github.io/mcs/chapters/recursion.html#thm-append-length) gives the length of an append in all three cases. Each of the three results is ${\operatorname{size}\mathopen{}\left(T\right)\mathclose{}}$, by the definition of [size](../chapters/binary-trees.llms.md#def-binary-size). By structural induction, the three equations hold for every [binary tree](../chapters/binary-trees.llms.md#def-binary-tree).
 
 > **NOTE:**
 >
@@ -233,7 +239,7 @@ Last modified: 2026-12-22 12:27:40 (PST)
 
 > **NOTE:**
 >
-> **Example 4 (Level order of** $B$) Run `bfs` ([Definition: Breadth-first search](../chapters/graph-search.llms.md#def-bfs)) on the drawing of the binary tree $B$ ([Figure](../chapters/binary-trees.llms.md#fig-binary)) from its root $m$, with the lists of [Definition 4](#def-level-order). Each row of the table is one pass through the `while` loop:
+> **Example 5 (Level order of** $B$) Run `bfs` ([Definition: Breadth-first search](../chapters/graph-search.llms.md#def-bfs)) on the drawing of the binary tree $B$ ([Figure](../chapters/binary-trees.llms.md#fig-binary)) from its root $m$, with the lists of [Definition 4](#def-level-order). Each row of the table is one pass through the `while` loop:
 >
 > | Removed $v$ | Newly marked $u$, with `dist[u]` | $Q$ after the pass |
 > |:-----------:|:--------------------------------:|:------------------:|
@@ -251,7 +257,7 @@ Last modified: 2026-12-22 12:27:40 (PST)
 
 > **NOTE:**
 >
-> *Remark 4* (A marked vertex is not added again). In the table of [Example 4](#exm-level-order), the row that removes $f$ reads the list of $f$ in the [adjacency list](../chapters/special-graphs.llms.md#def-adjacency-list) of [Definition 4](#def-level-order): its [parent](../chapters/rooted-trees.llms.md#def-tree-parent) $m$, then $c$ and $h$, the roots of its [subtrees](../chapters/rooted-trees.llms.md#def-subtree). [`bfs`](../chapters/graph-search.llms.md#def-bfs) has already marked $m$, so only $c$ and $h$ join $Q$.
+> *Remark 4* (A marked vertex is not added again). In the table of [Example 5](#exm-level-order), the row that removes $f$ reads the list of $f$ in the [adjacency list](../chapters/special-graphs.llms.md#def-adjacency-list) of [Definition 4](#def-level-order): its [parent](../chapters/rooted-trees.llms.md#def-tree-parent) $m$, then $c$ and $h$, the roots of its [subtrees](../chapters/rooted-trees.llms.md#def-subtree). [`bfs`](../chapters/graph-search.llms.md#def-bfs) has already marked $m$, so only $c$ and $h$ join $Q$.
 
 > **NOTE:**
 >
@@ -310,7 +316,7 @@ Last modified: 2026-12-22 12:27:40 (PST)
 
 > **NOTE:**
 >
-> **Example 5 (The three traversals in Racket)** These functions follow the definitions of preorder ([Definition 1](#def-preorder)), inorder ([Definition 2](#def-inorder)) and postorder ([Definition 3](#def-postorder)), with `B` as in [Exercise 4](#exr-racket-tree):
+> **Example 6 (The three traversals in Racket)** These functions follow the definitions of preorder ([Definition 1](#def-preorder)), inorder ([Definition 2](#def-inorder)) and postorder ([Definition 3](#def-postorder)), with `B` as in [Exercise 4](#exr-racket-tree):
 >
 > ``` racket
 > (define (preorder T)
@@ -346,7 +352,7 @@ Last modified: 2026-12-22 12:27:40 (PST)
 
 > **NOTE:**
 >
-> **Example 6 (Size and height in Racket)** The recursive definitions of the [size of a binary tree](../chapters/binary-trees.llms.md#def-binary-size) and the [height of a binary tree](../chapters/binary-trees.llms.md#def-binary-height) become
+> **Example 7 (Size and height in Racket)** The recursive definitions of the [size of a binary tree](../chapters/binary-trees.llms.md#def-binary-size) and the [height of a binary tree](../chapters/binary-trees.llms.md#def-binary-height) become
 >
 > ``` racket
 > (define (size T)
@@ -375,7 +381,7 @@ Last modified: 2026-12-22 12:27:40 (PST)
 
 > **NOTE:**
 >
-> **Example 7 (Level order in Racket)** The level order ([Definition 4](#def-level-order)) needs a queue ([Definition: Queue](../chapters/graph-search.llms.md#def-queue)). Here the queue holds subtrees rather than vertices: removing a subtree that is not empty lists its root and adds its two subtrees at the back, and removing an empty tree adds nothing.
+> **Example 8 (Level order in Racket)** The level order ([Definition 4](#def-level-order)) needs a queue ([Definition: Queue](../chapters/graph-search.llms.md#def-queue)). Here the queue holds subtrees rather than vertices: removing a subtree that is not empty lists its root and adds its two subtrees at the back, and removing an empty tree adds nothing.
 >
 > ``` racket
 > (define (level-loop queue)
@@ -395,7 +401,7 @@ Last modified: 2026-12-22 12:27:40 (PST)
 > - `(let ([name value]) body)` gives `name` the value `value`, and then returns the value of `body`. Here it names the front of the queue `T`.
 > - `(append xs ys)` is the list of the elements of `xs` followed by those of `ys`, so the two subtrees go to the back of the queue.
 >
-> With `B` as in [Exercise 4](#exr-racket-tree), `level-order` returns the level order of [Example 4](#exm-level-order):
+> With `B` as in [Exercise 4](#exr-racket-tree), `level-order` returns the level order of [Example 5](#exm-level-order):
 >
 > ``` racket
 > (level-order B)
