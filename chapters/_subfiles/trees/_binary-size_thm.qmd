@@ -18,10 +18,12 @@ We use [structural induction](@mcs:def-structural-induction) on $T$.
 
 **Base case.**
 The [empty tree](#def-binary-tree) has [size](#def-binary-size) 0 and [height](#def-binary-height) $-1$.
-Since $2^0 - 1 = 0$, both sides of @eq-binary-size-bound are 0.
+Since $2^0 - 1 = 0$,
+both sides of @eq-binary-size-bound are 0.
 
 **Inductive step.**
-Let $T = \treenodef{x}{L}{R}$, where $L$ and $R$ satisfy the inequality.
+Let $T = \treenodef{x}{L}{R}$,
+where $L$ and $R$ satisfy the inequality.
 By @def-binary-height, the heights of $L$ and $R$ are at most $\treeheightf{T} - 1$.
 Then
 

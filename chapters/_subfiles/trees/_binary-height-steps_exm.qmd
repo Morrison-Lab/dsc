@@ -5,7 +5,8 @@ Take the [binary tree](#def-binary-tree) $B$ of @exm-binary-tree again.
 The [height](#def-binary-height) of $\singletreef{p}$ is $1 + \maxf{-1, -1} = 0$.
 Next, $\treenodef{r}{\singletreef{p}}{\mathtt{nil}}$ has height $1 + \maxf{0, -1} = 1$,
 and $B_2$ has height $1 + \maxf{1, 0} = 2$.
-In the same way, $B_1$ has height 2, so
+In the same way, $B_1$ has height 2,
+so
 
 $$
 \treeheightf{B} = 1 + \maxf{\treeheightf{B_1}, \treeheightf{B_2}} = 1 + \maxf{2, 2} = 3.

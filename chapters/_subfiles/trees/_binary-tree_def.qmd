@@ -7,8 +7,9 @@ is the [recursively defined set](@mcs:def-recursive-set) with these two rules
 [@wiktionary_binary_tree;
 @wikipedia_binary_tree]:
 
-- base case: the *empty tree*, written $\mathtt{nil}$, is a binary tree;
-- recursive rule: if $x \in A$ and $L$ and $R$ are binary trees, then $\treenodef{x}{L}{R}$ is a binary tree,
+- base case: the *empty tree*, denoted $\mathtt{nil}$, is a binary tree;
+- recursive rule: if $x \in A$ and $L$ and $R$ are binary trees,
+  then $\treenodef{x}{L}{R}$ is a binary tree,
   whose *root* has the label $x$, and whose *left subtree* is $L$ and *right subtree* is $R$.
 
 The vertices of $\treenodef{x}{L}{R}$ are its root and the vertices of $L$ and of $R$.
