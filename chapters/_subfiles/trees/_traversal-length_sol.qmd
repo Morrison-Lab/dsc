@@ -1,0 +1,9 @@
+::: {#sol-traversal-length}
+
+The [preorder](#def-preorder) has 9 entries.
+Each step of the recursion puts one label in the list, the label of a root,
+and each vertex is the root of exactly one [subtree](#def-subtree).
+So each vertex gives one entry.
+<!-- restated-ok: thm-traversal-length states it for all three traversals -->
+
+:::

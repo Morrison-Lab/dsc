@@ -1,28 +1,34 @@
 ::: {#exm-preorder}
 #### Preorder, step by step
 
-For the subtree $\operatorname{node}\paren{h, \mathtt{nil}, \operatorname{single}(j)}$ of $B$ (@exm-binary-tree),
-the definition of preorder (@def-preorder) gives first
+Let $B$ be the [binary tree](#def-binary-tree) of @exm-binary-tree.
+Its [subtree](#def-subtree) with root $r$ is $\treenodef{r}{\singletreef{p}}{\mathtt{nil}}$.
+To find the [preorder](#def-preorder) of that subtree, first find the preorder of its left subtree:
 
 $$
 \ba
-\operatorname{preorder}\paren{\operatorname{single}(j)}
-&= \operatorname{cons}\paren{j, \operatorname{app}(\mathtt{empty}, \mathtt{empty})}
-\\&= \operatorname{cons}(j, \mathtt{empty}),
+\preorderf{\singletreef{p}}
+&= \consf{p}{\appf{\mathtt{empty}}{\mathtt{empty}}}
+&& \text{(both subtrees are empty)}
+\\&= \consf{p}{\mathtt{empty}}
+&& \text{(append two empty lists)}
 \ea
-$$
+$$ {#eq-preorder-single}
 
-and then
+Then use it in the preorder of the whole subtree:
 
 $$
 \ba
-& \operatorname{preorder}\paren{\operatorname{node}\paren{h, \mathtt{nil}, \operatorname{single}(j)}}
-\\&= \operatorname{cons}\paren{h, \operatorname{app}\paren{\mathtt{empty}, \operatorname{cons}(j, \mathtt{empty})}}
-\\&= \operatorname{cons}\paren{h, \operatorname{cons}(j, \mathtt{empty})},
+& \preorderf{\treenodef{r}{\singletreef{p}}{\mathtt{nil}}}
+\\&= \consf{r}{\appf{\consf{p}{\mathtt{empty}}}{\mathtt{empty}}}
+&& \text{(preorder of each subtree)}
+\\&= \consf{r}{\consf{p}{\mathtt{empty}}}
+&& \text{(append the empty list)}
 \ea
-$$
+$$ {#eq-preorder-two}
 
-the list $h, j$.
-In the same way, $\operatorname{preorder}(B)$ is the list of @sol-root-first, numbered in @fig-preorder.
+The result is the list $r, p$.
+In the same way, $\preorderf{B}$ is the list of @sol-root-first,
+and @fig-preorder numbers the vertices in that order.
 
 :::

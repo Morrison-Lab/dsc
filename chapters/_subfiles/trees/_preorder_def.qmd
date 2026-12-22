@@ -1,18 +1,20 @@
 ::: {#def-preorder}
 #### Preorder
 
-The **[preorder](https://en.wiktionary.org/wiki/preorder)** $\operatorname{preorder}(T)$ of a binary tree $T$ (@def-binary-tree) [@wikipedia_tree_traversal]
-is the list (@mcs:def-list) of the labels of its vertices defined recursively,
+The **preorder** of a [binary tree](#def-binary-tree) $T$ is the [list](@mcs:def-list) of the labels of its vertices
+with the root first, then the preorder of its left [subtree](#def-subtree), then the preorder of its right subtree
+[@wiktionary_preorder;
+@wikipedia_tree_traversal].
+In symbols, the preorder $\preorderf{T}$ is defined recursively,
 following the recursive definition of binary trees:
 
 $$
 \ba
-\operatorname{preorder}(\mathtt{nil}) &= \mathtt{empty},
-\\ \operatorname{preorder}\paren{\operatorname{node}(x, L, R)} &= \operatorname{cons}\paren{x, \operatorname{app}\paren{\operatorname{preorder}(L), \operatorname{preorder}(R)}},
+\preorderf{\mathtt{nil}} &\eqdef \mathtt{empty},
+\\ \preorderf{\treenodef{x}{L}{R}} &\eqdef \consf{x}{\appf{\preorderf{L}}{\preorderf{R}}},
 \ea
-$$
+$$ {#eq-preorder}
 
-where $\operatorname{app}$ is the append (@mcs:def-append).
-The root comes before its subtrees.
+where $\app$ is the [append](@mcs:def-append).
 
 :::
