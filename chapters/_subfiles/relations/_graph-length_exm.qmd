@@ -1,8 +1,8 @@
 ::: {#exm-graph-length}
 #### The graph of a length function
 
-Let $\operatorname{len}_K : K \to \nonnegints$ (@mcs:def-function, @mcs:def-nonnegative-integers) give the length of each word of the set $K$ of @exr-same-length,
-so $\operatorname{len}_K(a) = \operatorname{len}(a)$, as in @exm-same-length.
+Let $\len_K : K \to \nonnegints$ (@mcs:def-function, @mcs:def-nonnegative-integers) give the length of each word of the set $K$ of @exr-same-length,
+so $\len_K(a) = \lenf{a}$, as in @exm-same-length.
 Its [domain](@mcs:def-domain) is $K$ and its [codomain](@mcs:def-codomain) is $\nonnegints$.
 Its graph (@mcs:def-graph) is the set of six pairs
 

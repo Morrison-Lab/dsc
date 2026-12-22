@@ -1,7 +1,7 @@
 ::: {#exm-surjective-figure}
 #### Drawing a surjective function and one that is not
 
-@fig-surjective draws $b$ from @exm-function-or-not and $\operatorname{len}_K$ from @exm-surjective-or-not as [arrow diagrams](#def-arrow-diagram).
+@fig-surjective draws $b$ from @exm-function-or-not and $\len_K$ from @exm-surjective-or-not as [arrow diagrams](#def-arrow-diagram).
 In @fig-surjective-b, every element of $G$ on the right receives an arrow,
 so $b$ is [surjective](#def-surjective).
 In @fig-surjective-len, no arrow reaches 0, 1, or 5.
@@ -11,7 +11,7 @@ In @fig-surjective-len, no arrow reaches 0, 1, or 5.
 ![The function $b$.](../images/functions-b.svg){#fig-surjective-b fig-alt="Arrow diagram from G to G, both columns listing rock, paper, and scissors.
 rock goes to scissors, paper to rock, and scissors to paper, so each element on the right receives one arrow." height="200px"}
 
-![$\operatorname{len}_K$.](../images/functions-len-missed.svg){#fig-surjective-len fig-alt="Arrow diagram from the six words of K to the non-negative integers 0 through 6 followed by dots.
+![$\len_K$.](../images/functions-len-missed.svg){#fig-surjective-len fig-alt="Arrow diagram from the six words of K to the non-negative integers 0 through 6 followed by dots.
 if goes to 2, let to 3, cond, list, and cons to 4, and define to 6.
 The numbers 0, 1, and 5 are in gray italics and receive no arrow." height="200px"}
 
