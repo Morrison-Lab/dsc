@@ -339,7 +339,7 @@
 <div class="quarto-title-authors">
 </div>
 
-  <p class="date">Last modified: 2026-12-21 20:45:20 (PST)</p>
+  <p class="date">Last modified: 2026-12-22 07:07:56 (PST)</p>
 </section><section class="slide level2"><!-- Registers the knitr engine for `racket` chunks (tools/racket-engine.R).
 Include it once, near the top of a chapter, before its first racket chunk.
 The paths are relative to chapters/, where knitr runs a chapter's chunks. --><div class="callout callout-note callout-titled callout-style-simple">
@@ -491,7 +491,7 @@ Figure&nbsp;3: The <a href="../chapters/binary-trees.html#def-binary-tree">binar
 <p><span class="math display">\[
 \operatorname{len}\mathopen{}\left(\operatorname{preorder}(T)\right)\mathclose{} = \operatorname{len}\mathopen{}\left(\operatorname{inorder}(T)\right)\mathclose{} = \operatorname{len}\mathopen{}\left(\operatorname{postorder}(T)\right)\mathclose{} = \operatorname{size}(T),
 \]</span></p>
-<p>where <span class="math inline">\(\operatorname{len}\)</span> is the length of a list (<a href="https://morrison-lab.github.io/mcs/chapters/recursion.html#def-list-length" class="cross-site-xref">Definition&nbsp;7 in Recursion (Mathematics for Computational Sciences)</a>) and <span class="math inline">\(\operatorname{size}(T)\)</span> is the number of vertices (<a href="../chapters/binary-trees.html#rem-size-height">Remark: Size and height, recursively</a>).</p>
+<p>where <span class="math inline">\(\operatorname{len}\)</span> is the length of a list (<a href="https://morrison-lab.github.io/mcs/chapters/recursion.html#def-list-length" class="cross-site-xref">Definition&nbsp;7 in Recursion (Mathematics for Computational Sciences)</a>) and <span class="math inline">\(\operatorname{size}(T)\)</span> is the number of vertices (<a href="../chapters/binary-trees.html#rem-size-height">Remark: The size counts vertices, and the height measures the drawing</a>).</p>
 </div>
 </section><section class="slide level2"><div id="rem-ordered-traversals" class="proof remark">
 <p><span class="proof-title"><em>Remark 3</em> (Preorder and postorder of ordered rooted trees). </span>Preorder (<a href="#/def-preorder" class="quarto-xref">Definition&nbsp;1</a>) and postorder (<a href="#/def-postorder" class="quarto-xref">Definition&nbsp;3</a>) make sense for any ordered rooted tree (<a href="../chapters/binary-trees.html#def-ordered-rooted-tree">Definition: Ordered rooted tree</a>). If the root <span class="math inline">\(x\)</span> has the children <span class="math inline">\(c_1, \ldots, c_k\)</span>, in order, the preorder is <span class="math inline">\(x\)</span> followed by the preorders of the subtrees (<a href="../chapters/rooted-trees.html#def-subtree">Definition: Subtree</a>) rooted at <span class="math inline">\(c_1, \ldots, c_k\)</span>, in turn, and the postorder is the postorders of those subtrees, in turn, followed by <span class="math inline">\(x\)</span>. For the ordered phone tree of <a href="../chapters/binary-trees.html#exm-ordered-phone">Example: The order of the calls</a>,</p>
@@ -669,7 +669,7 @@ Figure&nbsp;4: The <a href="../chapters/binary-trees.html#def-binary-tree">binar
 </div>
 </div>
 </section><section class="slide level2"><div id="exm-racket-height" class="theorem example">
-<p><span class="theorem-title"><strong>Example 6 (Size and height in Racket)</strong></span> The recursive formulas of <a href="../chapters/binary-trees.html#rem-size-height">Remark: Size and height, recursively</a> become</p>
+<p><span class="theorem-title"><strong>Example 6 (Size and height in Racket)</strong></span> The recursive definitions of the <a href="../chapters/binary-trees.html#def-binary-size">size of a binary tree</a> and the <a href="../chapters/binary-trees.html#def-binary-height">height of a binary tree</a> become</p>
 <div class="cell">
 <div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb5"><pre class="sourceCode numberSource racket number-lines code-with-copy"><code class="sourceCode racket"><span id="cb5-1"><a aria-label="1"></a><span class="op">(</span><span class="ex">define</span><span class="fu"> </span><span class="op">(</span>size T<span class="op">)</span></span>
 <span id="cb5-2"><a aria-label="2"></a>  <span class="op">(</span><span class="kw">if</span> <span class="op">(</span>empty? T<span class="op">)</span></span>
@@ -691,6 +691,7 @@ Figure&nbsp;4: The <a href="../chapters/binary-trees.html#def-binary-tree">binar
 <span id="cb6-5"><a aria-label="5"></a><span class="op">(</span>height '<span class="op">())</span></span>
 <span id="cb6-6"><a aria-label="6"></a><span class="co">; -1</span></span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
 </div>
+<!-- no-figure: the example shows two Racket functions and the three numbers they return, so there is nothing to plot -->
 </div>
 </section><section class="slide level2"><div id="exm-racket-level-order" class="theorem example">
 <p><span class="theorem-title"><strong>Example 7 (Level order in Racket)</strong></span> The level order (<a href="#/def-level-order" class="quarto-xref">Definition&nbsp;4</a>) needs a queue (<a href="../chapters/graph-search.html#def-queue">Definition: Queue</a>). Here the queue holds subtrees rather than vertices: removing a subtree that is not empty lists its root and adds its two subtrees at the back, and removing an empty tree adds nothing.</p>

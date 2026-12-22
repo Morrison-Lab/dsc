@@ -6,7 +6,7 @@ Walks, trails, paths, circuits and cycles, counting walks, and connected graphs
 
 Published
 
-Last modified: 2026-12-21 20:45:20 (PST)
+Last modified: 2026-12-22 07:07:56 (PST)
 
 > **NOTE:**
 >
@@ -102,7 +102,7 @@ Last modified: 2026-12-21 20:45:20 (PST)
 
 > **NOTE:**
 >
-> *Proof*. The lengths of the walks from $u$ to $v$, each plus 1, form a nonempty set of positive integers, so that set has a smallest element ([Remark 4 in Contrapositive and Contradiction (Mathematics for Computational Sciences)](https://morrison-lab.github.io/mcs/chapters/contrapositive-contradiction.html#rem-well-ordering)), and subtracting 1 from it gives the smallest length of a walk from $u$ to $v$. Let $v_0, e_1, v_1, \ldots, e_n, v_n$ be a walk from $u$ to $v$ of that smallest length $n$.
+> *Proof*. The lengths of the walks from $u$ to $v$, each plus 1, form a nonempty set of positive integers, so that set has a smallest element ([Remark 5 in Contrapositive and Contradiction (Mathematics for Computational Sciences)](https://morrison-lab.github.io/mcs/chapters/contrapositive-contradiction.html#rem-well-ordering)), and subtracting 1 from it gives the smallest length of a walk from $u$ to $v$. Let $v_0, e_1, v_1, \ldots, e_n, v_n$ be a walk from $u$ to $v$ of that smallest length $n$.
 >
 > Suppose, for contradiction ([Definition 3 in Contrapositive and Contradiction (Mathematics for Computational Sciences)](https://morrison-lab.github.io/mcs/chapters/contrapositive-contradiction.html#def-proof-by-contradiction)), that it is not a path. Then $v_i = v_j$ for some $i < j$. Leaving out the part between them gives the sequence
 >

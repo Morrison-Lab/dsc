@@ -6,7 +6,7 @@ Preorder, inorder, postorder and level order, and binary trees in Racket
 
 Published
 
-Last modified: 2026-12-21 20:45:20 (PST)
+Last modified: 2026-12-22 07:07:56 (PST)
 
 > **NOTE:**
 >
@@ -119,7 +119,7 @@ Last modified: 2026-12-21 20:45:20 (PST)
 >
 > $$\operatorname{len}\mathopen{}\left(\operatorname{preorder}(T)\right)\mathclose{} = \operatorname{len}\mathopen{}\left(\operatorname{inorder}(T)\right)\mathclose{} = \operatorname{len}\mathopen{}\left(\operatorname{postorder}(T)\right)\mathclose{} = \operatorname{size}(T),$$
 >
-> where $\operatorname{len}$ is the length of a list ([Definition 7 in Recursion (Mathematics for Computational Sciences)](https://morrison-lab.github.io/mcs/chapters/recursion.html#def-list-length)) and $\operatorname{size}(T)$ is the number of vertices ([Remark: Size and height, recursively](../chapters/binary-trees.llms.md#rem-size-height)).
+> where $\operatorname{len}$ is the length of a list ([Definition 7 in Recursion (Mathematics for Computational Sciences)](https://morrison-lab.github.io/mcs/chapters/recursion.html#def-list-length)) and $\operatorname{size}(T)$ is the number of vertices ([Remark: The size counts vertices, and the height measures the drawing](../chapters/binary-trees.llms.md#rem-size-height)).
 
 > **NOTE:**
 >
@@ -154,7 +154,7 @@ Last modified: 2026-12-21 20:45:20 (PST)
 > \\&= \operatorname{size}(L) + \operatorname{size}(R) + 1.
 > \end{aligned}$$
 >
-> Each of these is $\operatorname{size}(T)$, by [Remark: Size and height, recursively](../chapters/binary-trees.llms.md#rem-size-height). By structural induction, the equations hold for every binary tree.
+> Each of these is $\operatorname{size}(T)$, by [Remark: The size counts vertices, and the height measures the drawing](../chapters/binary-trees.llms.md#rem-size-height). By structural induction, the equations hold for every binary tree.
 
 > **NOTE:**
 >
@@ -302,7 +302,7 @@ Last modified: 2026-12-21 20:45:20 (PST)
 
 > **NOTE:**
 >
-> **Example 6 (Size and height in Racket)** The recursive formulas of [Remark: Size and height, recursively](../chapters/binary-trees.llms.md#rem-size-height) become
+> **Example 6 (Size and height in Racket)** The recursive definitions of the [size of a binary tree](../chapters/binary-trees.llms.md#def-binary-size) and the [height of a binary tree](../chapters/binary-trees.llms.md#def-binary-height) become
 >
 > ``` racket
 > (define (size T)
