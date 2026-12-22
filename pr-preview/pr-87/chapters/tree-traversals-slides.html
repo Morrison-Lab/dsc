@@ -339,7 +339,7 @@
 <div class="quarto-title-authors">
 </div>
 
-  <p class="date">Last modified: 2026-12-22 12:02:59 (PST)</p>
+  <p class="date">Last modified: 2026-12-22 12:27:40 (PST)</p>
 </section><section class="slide level2"><!-- Registers the knitr engine for `racket` chunks (tools/racket-engine.R).
 Include it once, near the top of a chapter, before its first racket chunk.
 The paths are relative to chapters/, where knitr runs a chapter's chunks. --><div class="callout callout-note callout-titled callout-style-simple">
@@ -508,7 +508,7 @@ Figure&nbsp;3: The <a href="../chapters/binary-trees.html#def-binary-tree">binar
 </section><section class="slide level2"><div class="proof">
 <p><span class="proof-title"><em>Proof</em>. </span>We use <a href="https://morrison-lab.github.io/mcs/chapters/recursion.html#def-structural-induction" class="cross-site-xref">structural induction</a> on <span class="math inline">\(T\)</span>.</p>
 <p><strong>Base case.</strong> Let <span class="math inline">\(T = \mathtt{nil}\)</span>. All three traversals of <span class="math inline">\(T\)</span> are <span class="math inline">\(\mathtt{empty}\)</span>, which has length <span class="math inline">\(0 = {\operatorname{size}\mathopen{}\left(\mathtt{nil}\right)\mathclose{}}\)</span>.</p>
-<p><strong>Inductive step.</strong> Let <span class="math inline">\(T = {\operatorname{node}\mathopen{}\left(x, L, R\right)\mathclose{}}\)</span>, where <span class="math inline">\(L\)</span> and <span class="math inline">\(R\)</span> are <a href="../chapters/binary-trees.html#def-binary-tree">binary trees</a>. The induction hypothesis is that every traversal of a <a href="../chapters/rooted-trees.html#def-subtree">subtree</a> of the root has the <a href="../chapters/binary-trees.html#def-binary-size">size</a> of that subtree as its length.</p>
+<p><strong>Inductive step.</strong> Let <span class="math inline">\(T = {\operatorname{node}\mathopen{}\left(x, L, R\right)\mathclose{}}\)</span>, where <span class="math inline">\(L\)</span> and <span class="math inline">\(R\)</span> are <a href="../chapters/binary-trees.html#def-binary-tree">binary trees</a>. The induction hypothesis is that each of the three traversals of <span class="math inline">\(L\)</span> has <span class="math inline">\({\operatorname{size}\mathopen{}\left(L\right)\mathclose{}}\)</span> entries, and each of the three traversals of <span class="math inline">\(R\)</span> has <span class="math inline">\({\operatorname{size}\mathopen{}\left(R\right)\mathclose{}}\)</span> entries.</p>
 <p>For the <a href="#/def-preorder">preorder</a>:</p>
 <p><span id="eq-preorder-length"><span class="math display">\[
 \begin{aligned}
@@ -680,7 +680,7 @@ Figure&nbsp;4: The <a href="../chapters/binary-trees.html#def-binary-tree">binar
 <span class="header-section-number">3</span> Binary trees in Racket</h1>
 
 </section><section class="slide level2"><div id="exr-racket-tree" class="theorem exercise">
-<p><span class="theorem-title"><strong>Exercise 4 (A binary tree in Racket)</strong></span> In Racket, store the empty tree (<a href="../chapters/binary-trees.html#def-binary-tree">Definition: Binary tree</a>) as <code>'()</code>, and <span class="math inline">\({\operatorname{node}\mathopen{}\left(x, L, R\right)\mathclose{}}\)</span> as the list <code>(list x L R)</code> of its label and its two <a href="../chapters/binary-trees.html#def-binary-tree">subtrees</a>. The binary tree <span class="math inline">\(B\)</span> of <a href="../chapters/binary-trees.html#exm-binary-tree">Example: A binary tree with nine vertices</a> is then</p>
+<p><span class="theorem-title"><strong>Exercise 4 (A binary tree in Racket)</strong></span> In Racket, store the empty tree (<a href="../chapters/binary-trees.html#def-binary-tree">Definition: Binary tree</a>) as <code>'()</code>, and <span class="math inline">\({\operatorname{node}\mathopen{}\left(x, L, R\right)\mathclose{}}\)</span> as the list <code>(list x L R)</code> of its label and its two <a href="../chapters/rooted-trees.html#def-subtree">subtrees</a>. The binary tree <span class="math inline">\(B\)</span> of <a href="../chapters/binary-trees.html#exm-binary-tree">Example: A binary tree with nine vertices</a> is then</p>
 <div class="cell">
 <div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb1"><pre class="sourceCode numberSource racket number-lines code-with-copy"><code class="sourceCode racket"><span id="cb1-1"><a aria-label="1"></a><span class="op">(</span><span class="ex">define</span><span class="fu"> B</span></span>
 <span id="cb1-2"><a aria-label="2"></a>  '<span class="op">(</span>m <span class="op">(</span>f <span class="op">(</span>c <span class="op">()</span> <span class="op">())</span></span>

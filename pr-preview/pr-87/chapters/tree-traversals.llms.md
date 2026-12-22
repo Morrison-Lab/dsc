@@ -6,7 +6,7 @@ Preorder, inorder, postorder and level order, and binary trees in Racket
 
 Published
 
-Last modified: 2026-12-22 12:02:59 (PST)
+Last modified: 2026-12-22 12:27:40 (PST)
 
 > **NOTE:**
 >
@@ -145,7 +145,7 @@ Last modified: 2026-12-22 12:02:59 (PST)
 >
 > **Base case.** Let $T = \mathtt{nil}$. All three traversals of $T$ are $\mathtt{empty}$, which has length $0 = {\operatorname{size}\mathopen{}\left(\mathtt{nil}\right)\mathclose{}}$.
 >
-> **Inductive step.** Let $T = {\operatorname{node}\mathopen{}\left(x, L, R\right)\mathclose{}}$, where $L$ and $R$ are [binary trees](../chapters/binary-trees.llms.md#def-binary-tree). The induction hypothesis is that every traversal of a [subtree](../chapters/rooted-trees.llms.md#def-subtree) of the root has the [size](../chapters/binary-trees.llms.md#def-binary-size) of that subtree as its length.
+> **Inductive step.** Let $T = {\operatorname{node}\mathopen{}\left(x, L, R\right)\mathclose{}}$, where $L$ and $R$ are [binary trees](../chapters/binary-trees.llms.md#def-binary-tree). The induction hypothesis is that each of the three traversals of $L$ has ${\operatorname{size}\mathopen{}\left(L\right)\mathclose{}}$ entries, and each of the three traversals of $R$ has ${\operatorname{size}\mathopen{}\left(R\right)\mathclose{}}$ entries.
 >
 > For the [preorder](#def-preorder):
 >
@@ -281,7 +281,7 @@ Last modified: 2026-12-22 12:02:59 (PST)
 
 > **NOTE:**
 >
-> **Exercise 4 (A binary tree in Racket)** In Racket, store the empty tree ([Definition: Binary tree](../chapters/binary-trees.llms.md#def-binary-tree)) as `'()`, and ${\operatorname{node}\mathopen{}\left(x, L, R\right)\mathclose{}}$ as the list `(list x L R)` of its label and its two [subtrees](../chapters/binary-trees.llms.md#def-binary-tree). The binary tree $B$ of [Example: A binary tree with nine vertices](../chapters/binary-trees.llms.md#exm-binary-tree) is then
+> **Exercise 4 (A binary tree in Racket)** In Racket, store the empty tree ([Definition: Binary tree](../chapters/binary-trees.llms.md#def-binary-tree)) as `'()`, and ${\operatorname{node}\mathopen{}\left(x, L, R\right)\mathclose{}}$ as the list `(list x L R)` of its label and its two [subtrees](../chapters/rooted-trees.llms.md#def-subtree). The binary tree $B$ of [Example: A binary tree with nine vertices](../chapters/binary-trees.llms.md#exm-binary-tree) is then
 >
 > ``` racket
 > (define B
