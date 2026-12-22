@@ -228,8 +228,8 @@ partition_panel(
 # The classes of "has the same length as", for comparison (exm-first-letter).
 partition_panel("relations-partition-length.svg", [["if"], ["let"], ["list", "cond", "cons"], ["define"]])
 
-# The relation "has the same length as" on K as a directed graph (exm-equivalence-classes).
-fig, ax = plt.subplots(figsize=(6.4, 3.0))
+# The relation "has the same length as" on K as a directed graph: plain
+# (exm-same-length), and with its classes circled (exm-equivalence-classes).
 NODE_RADIUS = 0.62
 length_pos = {
     "if": (0, 0),
@@ -239,18 +239,28 @@ length_pos = {
     "cons": (5.6, 2.2),
     "define": (9.4, 0),
 }
-for label, xy in length_pos.items():
-    node(ax, xy, label, fontsize=10 if len(label) > 4 else 12)
-    loop(ax, xy, 270 if label != "cons" else 90)
-for a, b in [("list", "cond"), ("cond", "cons"), ("cons", "list")]:
-    arrow(ax, length_pos[a], length_pos[b], rad=0.18)
-    arrow(ax, length_pos[b], length_pos[a], rad=0.18)
-for (x, y), (w, h) in [((0, -0.45), (1.8, 3.0)), ((2.0, -0.45), (1.8, 3.0)), ((5.6, 0.55), (4.8, 4.9)),
-                       ((9.4, -0.45), (1.8, 3.0))]:
-    ax.add_patch(Ellipse((x, y), w, h, fill=False, lw=1.2, ls="--", ec="#555555"))
-ax.set_xlim(-1.1, 10.5)
-ax.set_ylim(-2.1, 3.8)
-save_svg(fig, ax, "relations-same-length.svg")
+
+
+def same_length_graph(name, classes):
+    """Draw "has the same length as" on K, circling its classes if classes is true."""
+    fig, ax = plt.subplots(figsize=(6.4, 3.0))
+    for label, xy in length_pos.items():
+        node(ax, xy, label, fontsize=10 if len(label) > 4 else 12)
+        loop(ax, xy, 270 if label != "cons" else 90)
+    for a, b in [("list", "cond"), ("cond", "cons"), ("cons", "list")]:
+        arrow(ax, length_pos[a], length_pos[b], rad=0.18)
+        arrow(ax, length_pos[b], length_pos[a], rad=0.18)
+    if classes:
+        for (x, y), (w, h) in [((0, -0.45), (1.8, 3.0)), ((2.0, -0.45), (1.8, 3.0)), ((5.6, 0.55), (4.8, 4.9)),
+                               ((9.4, -0.45), (1.8, 3.0))]:
+            ax.add_patch(Ellipse((x, y), w, h, fill=False, lw=1.2, ls="--", ec="#555555"))
+    ax.set_xlim(-1.1, 10.5)
+    ax.set_ylim(-2.1, 3.8)
+    save_svg(fig, ax, name)
+
+
+same_length_graph("relations-same-length-graph.svg", classes=False)
+same_length_graph("relations-same-length.svg", classes=True)
 
 # The classes of congruence modulo 3 (exm-congruence-mod-three-classes): each
 # integer from -6 to 8 sits in the row of its remainder, at its place on the number line.
