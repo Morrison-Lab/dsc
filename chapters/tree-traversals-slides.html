@@ -339,7 +339,7 @@
 <div class="quarto-title-authors">
 </div>
 
-  <p class="date">Last modified: 2026-12-22 07:07:56 (PST)</p>
+  <p class="date">Last modified: 2026-12-22 14:23:46 (PST)</p>
 </section><section class="slide level2"><!-- Registers the knitr engine for `racket` chunks (tools/racket-engine.R).
 Include it once, near the top of a chapter, before its first racket chunk.
 The paths are relative to chapters/, where knitr runs a chapter's chunks. --><div class="callout callout-note callout-titled callout-style-simple">
@@ -378,46 +378,52 @@ Figure&nbsp;1: The <a href="../chapters/binary-trees.html#def-binary-tree">binar
 </div></div>
 </div>
 </section><section class="slide level2"><div id="def-preorder" class="theorem definition">
-<p><span class="theorem-title"><strong>Definition 1 (Preorder)</strong></span> The <strong><a href="https://en.wiktionary.org/wiki/preorder">preorder</a></strong> <span class="math inline">\(\operatorname{preorder}(T)\)</span> of a binary tree <span class="math inline">\(T\)</span> (<a href="../chapters/binary-trees.html#def-binary-tree">Definition: Binary tree</a>) <span class="citation" data-cites="wikipedia_tree_traversal"><a href="#/references" role="doc-biblioref" onclick="">[1]</a></span> is the list (<a href="https://morrison-lab.github.io/mcs/chapters/recursion.html#def-list" class="cross-site-xref">Definition&nbsp;6 in Recursion (Mathematics for Computational Sciences)</a>) of the labels of its vertices defined recursively, following the recursive definition of binary trees:</p>
-<p><span class="math display">\[
+<p><span class="theorem-title"><strong>Definition 1 (Preorder)</strong></span> The <strong>preorder</strong> of a <a href="../chapters/binary-trees.html#def-binary-tree">binary tree</a> <span class="math inline">\(T\)</span> is the <a href="https://morrison-lab.github.io/mcs/chapters/recursion.html#def-list" class="cross-site-xref">list</a> of the labels of its vertices with the root first, then the preorder of its left <a href="../chapters/rooted-trees.html#def-subtree">subtree</a>, then the preorder of its right subtree <span class="citation" data-cites="wiktionary_preorder wikipedia_tree_traversal"><a href="#/references" role="doc-biblioref" onclick="">[1]</a>, <a href="#/references" role="doc-biblioref" onclick="">[2]</a></span>. In symbols, the preorder <span class="math inline">\({\operatorname{preorder}\mathopen{}\left(T\right)\mathclose{}}\)</span> is defined recursively, following the recursive definition of binary trees:</p>
+<p><span id="eq-preorder"><span class="math display">\[
 \begin{aligned}
-\operatorname{preorder}(\mathtt{nil}) &amp;= \mathtt{empty},
-\\ \operatorname{preorder}\mathopen{}\left(\operatorname{node}(x, L, R)\right)\mathclose{} &amp;= \operatorname{cons}\mathopen{}\left(x, \operatorname{app}\mathopen{}\left(\operatorname{preorder}(L), \operatorname{preorder}(R)\right)\mathclose{}\right)\mathclose{},
+{\operatorname{preorder}\mathopen{}\left(\mathtt{nil}\right)\mathclose{}} &amp;\stackrel{\text{def}}{=}\mathtt{empty},
+\\ {\operatorname{preorder}\mathopen{}\left({\operatorname{node}\mathopen{}\left(x, L, R\right)\mathclose{}}\right)\mathclose{}} &amp;\stackrel{\text{def}}{=}{\operatorname{cons}\mathopen{}\left(x, {\operatorname{app}\mathopen{}\left({\operatorname{preorder}\mathopen{}\left(L\right)\mathclose{}}, {\operatorname{preorder}\mathopen{}\left(R\right)\mathclose{}}\right)\mathclose{}}\right)\mathclose{}},
 \end{aligned}
-\]</span></p>
-<p>where <span class="math inline">\(\operatorname{app}\)</span> is the append (<a href="https://morrison-lab.github.io/mcs/chapters/recursion.html#def-append" class="cross-site-xref">Definition&nbsp;8 in Recursion (Mathematics for Computational Sciences)</a>). The root comes before its subtrees.</p>
+\tag{1}\]</span></span></p>
+<p>where <span class="math inline">\(\operatorname{app}\)</span> is the <a href="https://morrison-lab.github.io/mcs/chapters/recursion.html#def-append" class="cross-site-xref">append</a>.</p>
+</div>
+</section><section class="slide level2"><div id="exm-preorder-single" class="theorem example">
+<p><span class="theorem-title"><strong>Example 1 (Preorder of a one-vertex tree)</strong></span> The <a href="#/def-preorder">preorder</a> of the one-vertex <a href="../chapters/binary-trees.html#def-binary-tree">binary tree</a> <span class="math inline">\({\operatorname{single}\mathopen{}\left(p\right)\mathclose{}}\)</span> is a <a href="https://morrison-lab.github.io/mcs/chapters/recursion.html#def-list" class="cross-site-xref">list</a> with one entry:</p>
+<p><span id="eq-preorder-single"><span class="math display">\[
+\begin{aligned}
+{\operatorname{preorder}\mathopen{}\left({\operatorname{single}\mathopen{}\left(p\right)\mathclose{}}\right)\mathclose{}}
+&amp;= {\operatorname{cons}\mathopen{}\left(p, {\operatorname{app}\mathopen{}\left(\mathtt{empty}, \mathtt{empty}\right)\mathclose{}}\right)\mathclose{}}
+&amp;&amp; \text{(both subtrees are empty)}
+\\&amp;= {\operatorname{cons}\mathopen{}\left(p, \mathtt{empty}\right)\mathclose{}}
+&amp;&amp; \text{(append two empty lists)}
+\end{aligned}
+\tag{2}\]</span></span></p>
+<!-- no-figure: the example is a list computation on a tree with one vertex, so a drawing would be a single dot -->
 </div>
 </section><section class="slide level2"><div id="exm-preorder" class="theorem example">
-<p><span class="theorem-title"><strong>Example 1 (Preorder, step by step)</strong></span> For the subtree <span class="math inline">\(\operatorname{node}\mathopen{}\left(h, \mathtt{nil}, \operatorname{single}(j)\right)\mathclose{}\)</span> of <span class="math inline">\(B\)</span> (<a href="../chapters/binary-trees.html#exm-binary-tree">Example: A binary tree with nine vertices</a>), the definition of preorder (<a href="#/def-preorder" class="quarto-xref">Definition&nbsp;1</a>) gives first</p>
-<p><span class="math display">\[
+<p><span class="theorem-title"><strong>Example 2 (Preorder of a two-vertex tree)</strong></span> Let <span class="math inline">\(B\)</span> be the <a href="../chapters/binary-trees.html#def-binary-tree">binary tree</a> of <a href="../chapters/binary-trees.html#exm-binary-tree">Example: A binary tree with nine vertices</a>. Its <a href="../chapters/rooted-trees.html#def-subtree">subtree</a> with root <span class="math inline">\(r\)</span> is <span class="math inline">\({\operatorname{node}\mathopen{}\left(r, {\operatorname{single}\mathopen{}\left(p\right)\mathclose{}}, \mathtt{nil}\right)\mathclose{}}\)</span>. <a href="#/exm-preorder-single" class="quarto-xref">Example&nbsp;1</a> gives the <a href="#/def-preorder">preorder</a> of the left subtree. Use it in the preorder of the whole subtree:</p>
+<p><span id="eq-preorder-two"><span class="math display">\[
 \begin{aligned}
-\operatorname{preorder}\mathopen{}\left(\operatorname{single}(j)\right)\mathclose{}
-&amp;= \operatorname{cons}\mathopen{}\left(j, \operatorname{app}(\mathtt{empty}, \mathtt{empty})\right)\mathclose{}
-\\&amp;= \operatorname{cons}(j, \mathtt{empty}),
+&amp; {\operatorname{preorder}\mathopen{}\left({\operatorname{node}\mathopen{}\left(r, {\operatorname{single}\mathopen{}\left(p\right)\mathclose{}}, \mathtt{nil}\right)\mathclose{}}\right)\mathclose{}}
+\\&amp;= {\operatorname{cons}\mathopen{}\left(r, {\operatorname{app}\mathopen{}\left({\operatorname{cons}\mathopen{}\left(p, \mathtt{empty}\right)\mathclose{}}, \mathtt{empty}\right)\mathclose{}}\right)\mathclose{}}
+&amp;&amp; \text{(preorder of each subtree)}
+\\&amp;= {\operatorname{cons}\mathopen{}\left(r, {\operatorname{cons}\mathopen{}\left(p, \mathtt{empty}\right)\mathclose{}}\right)\mathclose{}}
+&amp;&amp; \text{(append the empty list)}
 \end{aligned}
-\]</span></p>
-<p>and then</p>
-<p><span class="math display">\[
-\begin{aligned}
-&amp; \operatorname{preorder}\mathopen{}\left(\operatorname{node}\mathopen{}\left(h, \mathtt{nil}, \operatorname{single}(j)\right)\mathclose{}\right)\mathclose{}
-\\&amp;= \operatorname{cons}\mathopen{}\left(h, \operatorname{app}\mathopen{}\left(\mathtt{empty}, \operatorname{cons}(j, \mathtt{empty})\right)\mathclose{}\right)\mathclose{}
-\\&amp;= \operatorname{cons}\mathopen{}\left(h, \operatorname{cons}(j, \mathtt{empty})\right)\mathclose{},
-\end{aligned}
-\]</span></p>
-<p>the list <span class="math inline">\(h, j\)</span>. In the same way, <span class="math inline">\(\operatorname{preorder}(B)\)</span> is the list of <a href="#/sol-root-first" class="quarto-xref">Solution&nbsp;1</a>, numbered in <a href="#/fig-preorder" class="quarto-xref">Figure&nbsp;1</a>.</p>
+\tag{3}\]</span></span></p>
+<p>The result is the list <span class="math inline">\(r, p\)</span>. In the same way, <span class="math inline">\({\operatorname{preorder}\mathopen{}\left(B\right)\mathclose{}}\)</span> is the list of <a href="#/sol-root-first" class="quarto-xref">Solution&nbsp;1</a>, and <a href="#/fig-preorder" class="quarto-xref">Figure&nbsp;1</a> numbers the vertices in that order.</p>
 </div>
 </section><section class="slide level2"><div id="def-inorder" class="theorem definition">
-<p><span class="theorem-title"><strong>Definition 2 (Inorder)</strong></span> The <strong><a href="https://en.wiktionary.org/wiki/inorder">inorder</a></strong> <span class="math inline">\(\operatorname{inorder}(T)\)</span> of a binary tree <span class="math inline">\(T\)</span> (<a href="../chapters/binary-trees.html#def-binary-tree">Definition: Binary tree</a>) <span class="citation" data-cites="wikipedia_tree_traversal"><a href="#/references" role="doc-biblioref" onclick="">[1]</a></span> is the list (<a href="https://morrison-lab.github.io/mcs/chapters/recursion.html#def-list" class="cross-site-xref">Definition&nbsp;6 in Recursion (Mathematics for Computational Sciences)</a>) of the labels of its vertices defined recursively by</p>
-<p><span class="math display">\[
+<p><span class="theorem-title"><strong>Definition 2 (Inorder)</strong></span> The <strong>inorder</strong> of a <a href="../chapters/binary-trees.html#def-binary-tree">binary tree</a> <span class="math inline">\(T\)</span> is the <a href="https://morrison-lab.github.io/mcs/chapters/recursion.html#def-list" class="cross-site-xref">list</a> of the labels of its vertices with the inorder of its left <a href="../chapters/rooted-trees.html#def-subtree">subtree</a> first, then the root, then the inorder of its right subtree <span class="citation" data-cites="wiktionary_inorder wikipedia_tree_traversal"><a href="#/references" role="doc-biblioref" onclick="">[2]</a>, <a href="#/references" role="doc-biblioref" onclick="">[3]</a></span>. In symbols, the inorder <span class="math inline">\({\operatorname{inorder}\mathopen{}\left(T\right)\mathclose{}}\)</span> is defined recursively:</p>
+<p><span id="eq-inorder"><span class="math display">\[
 \begin{aligned}
-\operatorname{inorder}(\mathtt{nil}) &amp;= \mathtt{empty},
-\\ \operatorname{inorder}\mathopen{}\left(\operatorname{node}(x, L, R)\right)\mathclose{} &amp;= \operatorname{app}\mathopen{}\left(\operatorname{inorder}(L), \operatorname{cons}\mathopen{}\left(x, \operatorname{inorder}(R)\right)\mathclose{}\right)\mathclose{}.
+{\operatorname{inorder}\mathopen{}\left(\mathtt{nil}\right)\mathclose{}} &amp;\stackrel{\text{def}}{=}\mathtt{empty},
+\\ {\operatorname{inorder}\mathopen{}\left({\operatorname{node}\mathopen{}\left(x, L, R\right)\mathclose{}}\right)\mathclose{}} &amp;\stackrel{\text{def}}{=}{\operatorname{app}\mathopen{}\left({\operatorname{inorder}\mathopen{}\left(L\right)\mathclose{}}, {\operatorname{cons}\mathopen{}\left(x, {\operatorname{inorder}\mathopen{}\left(R\right)\mathclose{}}\right)\mathclose{}}\right)\mathclose{}}.
 \end{aligned}
-\]</span></p>
-<p>The root comes between its left subtree and its right subtree.</p>
+\tag{4}\]</span></span></p>
 </div>
 </section><section class="slide level2"><div id="exm-inorder" class="theorem example">
-<p><span class="theorem-title"><strong>Example 2 (Inorder of <span class="math inline">\(B\)</span>)</strong></span> The inorder (<a href="#/def-inorder" class="quarto-xref">Definition&nbsp;2</a>) of the binary tree <span class="math inline">\(B\)</span> of <a href="../chapters/binary-trees.html#exm-binary-tree">Example: A binary tree with nine vertices</a> is the list</p>
+<p><span class="theorem-title"><strong>Example 3 (Inorder of <span class="math inline">\(B\)</span>)</strong></span> The inorder (<a href="#/def-inorder" class="quarto-xref">Definition&nbsp;2</a>) of the binary tree <span class="math inline">\(B\)</span> of <a href="../chapters/binary-trees.html#exm-binary-tree">Example: A binary tree with nine vertices</a> is the list</p>
 <div class="columns">
 <div class="column" style="width:60%;">
 <p><span class="math display">\[
@@ -435,7 +441,7 @@ Figure&nbsp;2: The <a href="../chapters/binary-trees.html#def-binary-tree">binar
 </div>
 </div></div>
 </div>
-<aside id="rem-inorder-alphabetical" class="notes proof remark"><p><span class="proof-title"><em>Remark 1</em> (The inorder of <span class="math inline">\(B\)</span> is alphabetical). </span>The labels of <span class="math inline">\(B\)</span> come out in alphabetical order in its <a href="#/def-inorder">inorder</a> (<a href="#/exm-inorder" class="quarto-xref">Example&nbsp;2</a>), because <span class="math inline">\(B\)</span> was built so that every label in a left <a href="../chapters/rooted-trees.html#def-subtree">subtree</a> comes before the label of its root in the alphabet, and every label in a right subtree comes after it.</p>
+<aside id="rem-inorder-alphabetical" class="notes proof remark"><p><span class="proof-title"><em>Remark 1</em> (The inorder of <span class="math inline">\(B\)</span> is alphabetical). </span>The labels of <span class="math inline">\(B\)</span> come out in alphabetical order in its <a href="#/def-inorder">inorder</a> (<a href="#/exm-inorder" class="quarto-xref">Example&nbsp;3</a>), because <span class="math inline">\(B\)</span> was built so that every label in a left <a href="../chapters/rooted-trees.html#def-subtree">subtree</a> comes before the label of its root in the alphabet, and every label in a right subtree comes after it.</p>
 <style type="text/css">
         span.MJX_Assistive_MathML {
           position:absolute!important;
@@ -447,17 +453,16 @@ Figure&nbsp;2: The <a href="../chapters/binary-trees.html#def-binary-tree">binar
           overflow: hidden!important;
           display:block!important;
       }</style></aside></section><section class="slide level2"><div id="def-postorder" class="theorem definition">
-<p><span class="theorem-title"><strong>Definition 3 (Postorder)</strong></span> The <strong><a href="https://en.wiktionary.org/wiki/postorder">postorder</a></strong> <span class="math inline">\(\operatorname{postorder}(T)\)</span> of a binary tree <span class="math inline">\(T\)</span> (<a href="../chapters/binary-trees.html#def-binary-tree">Definition: Binary tree</a>) <span class="citation" data-cites="wikipedia_tree_traversal"><a href="#/references" role="doc-biblioref" onclick="">[1]</a></span> is the list (<a href="https://morrison-lab.github.io/mcs/chapters/recursion.html#def-list" class="cross-site-xref">Definition&nbsp;6 in Recursion (Mathematics for Computational Sciences)</a>) of the labels of its vertices defined recursively by</p>
-<p><span class="math display">\[
+<p><span class="theorem-title"><strong>Definition 3 (Postorder)</strong></span> The <strong>postorder</strong> of a <a href="../chapters/binary-trees.html#def-binary-tree">binary tree</a> <span class="math inline">\(T\)</span> is the <a href="https://morrison-lab.github.io/mcs/chapters/recursion.html#def-list" class="cross-site-xref">list</a> of the labels of its vertices with the postorder of its left <a href="../chapters/rooted-trees.html#def-subtree">subtree</a> first, then the postorder of its right subtree, then the root <span class="citation" data-cites="wiktionary_postorder wikipedia_tree_traversal"><a href="#/references" role="doc-biblioref" onclick="">[2]</a>, <a href="#/references" role="doc-biblioref" onclick="">[4]</a></span>. In symbols, the postorder <span class="math inline">\({\operatorname{postorder}\mathopen{}\left(T\right)\mathclose{}}\)</span> is defined recursively:</p>
+<p><span id="eq-postorder"><span class="math display">\[
 \begin{aligned}
-\operatorname{postorder}(\mathtt{nil}) &amp;= \mathtt{empty},
-\\ \operatorname{postorder}\mathopen{}\left(\operatorname{node}(x, L, R)\right)\mathclose{} &amp;= \operatorname{app}\mathopen{}\left(\operatorname{postorder}(L), \operatorname{app}\mathopen{}\left(\operatorname{postorder}(R), \operatorname{cons}(x, \mathtt{empty})\right)\mathclose{}\right)\mathclose{}.
+{\operatorname{postorder}\mathopen{}\left(\mathtt{nil}\right)\mathclose{}} &amp;\stackrel{\text{def}}{=}\mathtt{empty},
+\\ {\operatorname{postorder}\mathopen{}\left({\operatorname{node}\mathopen{}\left(x, L, R\right)\mathclose{}}\right)\mathclose{}} &amp;\stackrel{\text{def}}{=}{\operatorname{app}\mathopen{}\left({\operatorname{postorder}\mathopen{}\left(L\right)\mathclose{}}, {\operatorname{app}\mathopen{}\left({\operatorname{postorder}\mathopen{}\left(R\right)\mathclose{}}, {\operatorname{cons}\mathopen{}\left(x, \mathtt{empty}\right)\mathclose{}}\right)\mathclose{}}\right)\mathclose{}}.
 \end{aligned}
-\]</span></p>
-<p>The root comes after its subtrees.</p>
+\tag{5}\]</span></span></p>
 </div>
 </section><section class="slide level2"><div id="exm-postorder" class="theorem example">
-<p><span class="theorem-title"><strong>Example 3 (Postorder of <span class="math inline">\(B\)</span>)</strong></span> The postorder (<a href="#/def-postorder" class="quarto-xref">Definition&nbsp;3</a>) of the binary tree <span class="math inline">\(B\)</span> of <a href="../chapters/binary-trees.html#exm-binary-tree">Example: A binary tree with nine vertices</a> is the list</p>
+<p><span class="theorem-title"><strong>Example 4 (Postorder of <span class="math inline">\(B\)</span>)</strong></span> The postorder (<a href="#/def-postorder" class="quarto-xref">Definition&nbsp;3</a>) of the binary tree <span class="math inline">\(B\)</span> of <a href="../chapters/binary-trees.html#exm-binary-tree">Example: A binary tree with nine vertices</a> is the list</p>
 <div class="columns">
 <div class="column" style="width:60%;">
 <p><span class="math display">\[
@@ -475,7 +480,7 @@ Figure&nbsp;3: The <a href="../chapters/binary-trees.html#def-binary-tree">binar
 </div>
 </div></div>
 </div>
-<aside id="rem-postorder-use" class="notes proof remark"><p><span class="proof-title"><em>Remark 2</em> (Postorder visits each subtree before its root). </span>In <a href="#/def-postorder">postorder</a>, each vertex comes after all of its <a href="../chapters/rooted-trees.html#def-descendant">descendants</a> (<a href="#/exm-postorder" class="quarto-xref">Example&nbsp;3</a>). So postorder is the order to use when the work at a vertex needs the results from its <a href="../chapters/rooted-trees.html#def-subtree">subtrees</a>, such as finding the size of each subtree, or deleting the files in a folder before the folder.</p>
+<aside id="rem-postorder-use" class="notes proof remark"><p><span class="proof-title"><em>Remark 2</em> (Postorder visits each subtree before its root). </span>In <a href="#/def-postorder">postorder</a>, each vertex comes after all of its <a href="../chapters/rooted-trees.html#def-descendant">descendants</a> (<a href="#/exm-postorder" class="quarto-xref">Example&nbsp;4</a>). So postorder is the order to use when the work at a vertex needs the results from its <a href="../chapters/rooted-trees.html#def-subtree">subtrees</a>, such as finding the size of each subtree, or deleting the files in a folder before the folder.</p>
 <style type="text/css">
         span.MJX_Assistive_MathML {
           position:absolute!important;
@@ -486,12 +491,80 @@ Figure&nbsp;3: The <a href="../chapters/binary-trees.html#def-binary-tree">binar
           width: 1px!important;
           overflow: hidden!important;
           display:block!important;
-      }</style></aside></section><section class="slide level2"><div id="thm-traversal-length" class="theorem">
-<p><span class="theorem-title"><strong>Theorem 1 (A traversal has one entry for each vertex)</strong></span> For every binary tree <span class="math inline">\(T\)</span> (<a href="../chapters/binary-trees.html#def-binary-tree">Definition: Binary tree</a>),</p>
-<p><span class="math display">\[
-\operatorname{len}\mathopen{}\left(\operatorname{preorder}(T)\right)\mathclose{} = \operatorname{len}\mathopen{}\left(\operatorname{inorder}(T)\right)\mathclose{} = \operatorname{len}\mathopen{}\left(\operatorname{postorder}(T)\right)\mathclose{} = \operatorname{size}(T),
-\]</span></p>
-<p>where <span class="math inline">\(\operatorname{len}\)</span> is the length of a list (<a href="https://morrison-lab.github.io/mcs/chapters/recursion.html#def-list-length" class="cross-site-xref">Definition&nbsp;7 in Recursion (Mathematics for Computational Sciences)</a>) and <span class="math inline">\(\operatorname{size}(T)\)</span> is the number of vertices (<a href="../chapters/binary-trees.html#rem-size-height">Remark: The size counts vertices, and the height measures the drawing</a>).</p>
+      }</style></aside></section><section class="slide level2"><div id="exr-traversal-length" class="theorem exercise">
+<p><span class="theorem-title"><strong>Exercise 2 (Entries of a preorder)</strong></span> Let <span class="math inline">\(T\)</span> be a <a href="../chapters/binary-trees.html#def-binary-tree">binary tree</a> with 9 vertices.</p>
+<p>How many entries does the <a href="#/def-preorder">preorder</a> of <span class="math inline">\(T\)</span> have?</p>
+</div>
+</section><section class="slide level2"><div id="sol-traversal-length" class="proof solution">
+<p><span class="proof-title"><em>Solution 2</em>. </span>The <a href="#/def-preorder">preorder</a> has 9 entries. Each step of the recursion puts one label in the list, the label of a root, and each vertex is the root of exactly one <a href="../chapters/rooted-trees.html#def-subtree">subtree</a>. So each vertex gives one entry. <!-- restated-ok: thm-traversal-length states it for all three traversals --></p>
+</div>
+</section><section class="slide level2"><div id="thm-traversal-length" class="theorem">
+<p><span class="theorem-title"><strong>Theorem 1 (A traversal has one entry for each vertex)</strong></span> The <a href="#/def-preorder">preorder</a>, the <a href="#/def-inorder">inorder</a>, and the <a href="#/def-postorder">postorder</a> of a <a href="../chapters/binary-trees.html#def-binary-tree">binary tree</a> <span class="math inline">\(T\)</span> all have the same <a href="https://morrison-lab.github.io/mcs/chapters/recursion.html#def-list-length" class="cross-site-xref">length</a>, the <a href="../chapters/binary-trees.html#def-binary-size">size</a> of <span class="math inline">\(T\)</span>:</p>
+<p><span id="eq-traversal-length"><span class="math display">\[
+\begin{aligned}
+{\operatorname{len}\mathopen{}\left({\operatorname{preorder}\mathopen{}\left(T\right)\mathclose{}}\right)\mathclose{}} &amp;= {\operatorname{size}\mathopen{}\left(T\right)\mathclose{}}
+\\ {\operatorname{len}\mathopen{}\left({\operatorname{inorder}\mathopen{}\left(T\right)\mathclose{}}\right)\mathclose{}} &amp;= {\operatorname{size}\mathopen{}\left(T\right)\mathclose{}}
+\\ {\operatorname{len}\mathopen{}\left({\operatorname{postorder}\mathopen{}\left(T\right)\mathclose{}}\right)\mathclose{}} &amp;= {\operatorname{size}\mathopen{}\left(T\right)\mathclose{}}
+\end{aligned}
+\tag{6}\]</span></span></p>
+</div>
+</section><section class="slide level2"><div class="proof">
+<p><span class="proof-title"><em>Proof</em>. </span>We use <a href="https://morrison-lab.github.io/mcs/chapters/recursion.html#def-structural-induction" class="cross-site-xref">structural induction</a> on <span class="math inline">\(T\)</span>.</p>
+<p><strong>Base case.</strong> Let <span class="math inline">\(T = \mathtt{nil}\)</span>. All three traversals of <span class="math inline">\(T\)</span> are <span class="math inline">\(\mathtt{empty}\)</span>, which has length <span class="math inline">\(0 = {\operatorname{size}\mathopen{}\left(\mathtt{nil}\right)\mathclose{}}\)</span>.</p>
+<p><strong>Inductive step.</strong> Let <span class="math inline">\(T = {\operatorname{node}\mathopen{}\left(x, L, R\right)\mathclose{}}\)</span>, where <span class="math inline">\(L\)</span> and <span class="math inline">\(R\)</span> are <a href="../chapters/binary-trees.html#def-binary-tree">binary trees</a>. The induction hypothesis is that each of the three traversals of <span class="math inline">\(L\)</span> has <span class="math inline">\({\operatorname{size}\mathopen{}\left(L\right)\mathclose{}}\)</span> entries, and each of the three traversals of <span class="math inline">\(R\)</span> has <span class="math inline">\({\operatorname{size}\mathopen{}\left(R\right)\mathclose{}}\)</span> entries.</p>
+</div>
+</section><section class="slide level2"><div class="proof">
+<p><span class="proof-title"><em>Proof</em> (continued). </span>For the <a href="#/def-preorder">preorder</a>:</p>
+<p><span id="eq-preorder-length"><span class="math display">\[
+\begin{aligned}
+&amp; {\operatorname{len}\mathopen{}\left({\operatorname{preorder}\mathopen{}\left(T\right)\mathclose{}}\right)\mathclose{}}
+\\&amp;= {\operatorname{len}\mathopen{}\left({\operatorname{cons}\mathopen{}\left(x, {\operatorname{app}\mathopen{}\left({\operatorname{preorder}\mathopen{}\left(L\right)\mathclose{}}, {\operatorname{preorder}\mathopen{}\left(R\right)\mathclose{}}\right)\mathclose{}}\right)\mathclose{}}\right)\mathclose{}}
+&amp;&amp; \text{(definition of $\operatorname{preorder}$)}
+\\&amp;= 1 + {\operatorname{len}\mathopen{}\left({\operatorname{app}\mathopen{}\left({\operatorname{preorder}\mathopen{}\left(L\right)\mathclose{}}, {\operatorname{preorder}\mathopen{}\left(R\right)\mathclose{}}\right)\mathclose{}}\right)\mathclose{}}
+&amp;&amp; \text{(definition of $\operatorname{len}$)}
+\\&amp;= 1 + {\operatorname{len}\mathopen{}\left({\operatorname{preorder}\mathopen{}\left(L\right)\mathclose{}}\right)\mathclose{}} + {\operatorname{len}\mathopen{}\left({\operatorname{preorder}\mathopen{}\left(R\right)\mathclose{}}\right)\mathclose{}}
+&amp;&amp; \text{(length of an append)}
+\\&amp;= 1 + {\operatorname{size}\mathopen{}\left(L\right)\mathclose{}} + {\operatorname{size}\mathopen{}\left(R\right)\mathclose{}}
+&amp;&amp; \text{(induction hypothesis)}
+\end{aligned}
+\tag{7}\]</span></span></p>
+</div>
+</section><section class="slide level2"><div class="proof">
+<p><span class="proof-title"><em>Proof</em> (continued). </span>For the <a href="#/def-inorder">inorder</a>:</p>
+<p><span id="eq-inorder-length"><span class="math display">\[
+\begin{aligned}
+&amp; {\operatorname{len}\mathopen{}\left({\operatorname{inorder}\mathopen{}\left(T\right)\mathclose{}}\right)\mathclose{}}
+\\&amp;= {\operatorname{len}\mathopen{}\left({\operatorname{app}\mathopen{}\left({\operatorname{inorder}\mathopen{}\left(L\right)\mathclose{}}, {\operatorname{cons}\mathopen{}\left(x, {\operatorname{inorder}\mathopen{}\left(R\right)\mathclose{}}\right)\mathclose{}}\right)\mathclose{}}\right)\mathclose{}}
+&amp;&amp; \text{(definition of $\operatorname{inorder}$)}
+\\&amp;= {\operatorname{len}\mathopen{}\left({\operatorname{inorder}\mathopen{}\left(L\right)\mathclose{}}\right)\mathclose{}} + {\operatorname{len}\mathopen{}\left({\operatorname{cons}\mathopen{}\left(x, {\operatorname{inorder}\mathopen{}\left(R\right)\mathclose{}}\right)\mathclose{}}\right)\mathclose{}}
+&amp;&amp; \text{(length of an append)}
+\\&amp;= {\operatorname{len}\mathopen{}\left({\operatorname{inorder}\mathopen{}\left(L\right)\mathclose{}}\right)\mathclose{}} + 1 + {\operatorname{len}\mathopen{}\left({\operatorname{inorder}\mathopen{}\left(R\right)\mathclose{}}\right)\mathclose{}}
+&amp;&amp; \text{(definition of $\operatorname{len}$)}
+\\&amp;= {\operatorname{size}\mathopen{}\left(L\right)\mathclose{}} + 1 + {\operatorname{size}\mathopen{}\left(R\right)\mathclose{}}
+&amp;&amp; \text{(induction hypothesis)}
+\end{aligned}
+\tag{8}\]</span></span></p>
+</div>
+</section><section class="slide level2"><div class="proof">
+<p><span class="proof-title"><em>Proof</em> (continued). </span>For the <a href="#/def-postorder">postorder</a>:</p>
+<p><span id="eq-postorder-length"><span class="math display">\[
+\begin{aligned}
+&amp; {\operatorname{len}\mathopen{}\left({\operatorname{postorder}\mathopen{}\left(T\right)\mathclose{}}\right)\mathclose{}}
+\\&amp;= {\operatorname{len}\mathopen{}\left({\operatorname{app}\mathopen{}\left({\operatorname{postorder}\mathopen{}\left(L\right)\mathclose{}}, {\operatorname{app}\mathopen{}\left({\operatorname{postorder}\mathopen{}\left(R\right)\mathclose{}}, {\operatorname{cons}\mathopen{}\left(x, \mathtt{empty}\right)\mathclose{}}\right)\mathclose{}}\right)\mathclose{}}\right)\mathclose{}}
+&amp;&amp; \text{(definition of $\operatorname{postorder}$)}
+\\&amp;= {\operatorname{len}\mathopen{}\left({\operatorname{postorder}\mathopen{}\left(L\right)\mathclose{}}\right)\mathclose{}} + {\operatorname{len}\mathopen{}\left({\operatorname{app}\mathopen{}\left({\operatorname{postorder}\mathopen{}\left(R\right)\mathclose{}}, {\operatorname{cons}\mathopen{}\left(x, \mathtt{empty}\right)\mathclose{}}\right)\mathclose{}}\right)\mathclose{}}
+&amp;&amp; \text{(length of an append)}
+\\&amp;= {\operatorname{len}\mathopen{}\left({\operatorname{postorder}\mathopen{}\left(L\right)\mathclose{}}\right)\mathclose{}} + {\operatorname{len}\mathopen{}\left({\operatorname{postorder}\mathopen{}\left(R\right)\mathclose{}}\right)\mathclose{}} + {\operatorname{len}\mathopen{}\left({\operatorname{cons}\mathopen{}\left(x, \mathtt{empty}\right)\mathclose{}}\right)\mathclose{}}
+&amp;&amp; \text{(length of an append)}
+\\&amp;= {\operatorname{len}\mathopen{}\left({\operatorname{postorder}\mathopen{}\left(L\right)\mathclose{}}\right)\mathclose{}} + {\operatorname{len}\mathopen{}\left({\operatorname{postorder}\mathopen{}\left(R\right)\mathclose{}}\right)\mathclose{}} + 1
+&amp;&amp; \text{(definition of $\operatorname{len}$, twice)}
+\\&amp;= {\operatorname{size}\mathopen{}\left(L\right)\mathclose{}} + {\operatorname{size}\mathopen{}\left(R\right)\mathclose{}} + 1
+&amp;&amp; \text{(induction hypothesis)}
+\end{aligned}
+\tag{9}\]</span></span></p>
+</div>
+</section><section class="slide level2"><div class="proof">
+<p><span class="proof-title"><em>Proof</em> (continued). </span><a href="https://morrison-lab.github.io/mcs/chapters/recursion.html#thm-append-length" class="cross-site-xref">Theorem&nbsp;4 in Recursion (Mathematics for Computational Sciences)</a> gives the length of an append in all three cases. Each of the three results is <span class="math inline">\({\operatorname{size}\mathopen{}\left(T\right)\mathclose{}}\)</span>, by the definition of <a href="../chapters/binary-trees.html#def-binary-size">size</a>. By structural induction, the three equations hold for every <a href="../chapters/binary-trees.html#def-binary-tree">binary tree</a>.</p>
 </div>
 </section><section class="slide level2"><div id="rem-ordered-traversals" class="proof remark">
 <p><span class="proof-title"><em>Remark 3</em> (Preorder and postorder of ordered rooted trees). </span>Preorder (<a href="#/def-preorder" class="quarto-xref">Definition&nbsp;1</a>) and postorder (<a href="#/def-postorder" class="quarto-xref">Definition&nbsp;3</a>) make sense for any ordered rooted tree (<a href="../chapters/binary-trees.html#def-ordered-rooted-tree">Definition: Ordered rooted tree</a>). If the root <span class="math inline">\(x\)</span> has the children <span class="math inline">\(c_1, \ldots, c_k\)</span>, in order, the preorder is <span class="math inline">\(x\)</span> followed by the preorders of the subtrees (<a href="../chapters/rooted-trees.html#def-subtree">Definition: Subtree</a>) rooted at <span class="math inline">\(c_1, \ldots, c_k\)</span>, in turn, and the postorder is the postorders of those subtrees, in turn, followed by <span class="math inline">\(x\)</span>. For the ordered phone tree of <a href="../chapters/binary-trees.html#exm-ordered-phone">Example: The order of the calls</a>,</p>
@@ -505,10 +578,10 @@ Figure&nbsp;3: The <a href="../chapters/binary-trees.html#def-binary-tree">binar
 <span class="header-section-number">2</span> Level order</h1>
 
 </section><section class="slide level2"><div id="exr-level-by-level" class="theorem exercise">
-<p><span class="theorem-title"><strong>Exercise 2 (Level by level)</strong></span> List the labels of the binary tree <span class="math inline">\(B\)</span> of <a href="../chapters/binary-trees.html#fig-binary">Figure</a> level by level (<a href="../chapters/rooted-trees.html#def-tree-level">Definition: Level</a>): first the vertices at level 0, then those at level 1, and so on, each level from left to right as drawn. What list do you get?</p>
+<p><span class="theorem-title"><strong>Exercise 3 (Level by level)</strong></span> List the labels of the binary tree <span class="math inline">\(B\)</span> of <a href="../chapters/binary-trees.html#fig-binary">Figure</a> level by level (<a href="../chapters/rooted-trees.html#def-tree-level">Definition: Level</a>): first the vertices at level 0, then those at level 1, and so on, each level from left to right as drawn. What list do you get?</p>
 </div>
 </section><section class="slide level2"><div id="sol-level-by-level" class="proof solution">
-<p><span class="proof-title"><em>Solution 2</em>. </span></p>
+<p><span class="proof-title"><em>Solution 3</em>. </span></p>
 <div class="columns">
 <div class="column" style="width:60%;">
 <p><span class="math inline">\(m, f, t, c, h, r, w, j, p\)</span>. Level 0 holds <span class="math inline">\(m\)</span>; level 1 holds <span class="math inline">\(f\)</span> and <span class="math inline">\(t\)</span>; level 2 holds <span class="math inline">\(c\)</span>, <span class="math inline">\(h\)</span>, <span class="math inline">\(r\)</span> and <span class="math inline">\(w\)</span>; and level 3 holds <span class="math inline">\(j\)</span> and <span class="math inline">\(p\)</span>.</p>
@@ -525,10 +598,10 @@ Figure&nbsp;4: The <a href="../chapters/binary-trees.html#def-binary-tree">binar
 </div></div>
 </div>
 </section><section class="slide level2"><div id="def-level-order" class="theorem definition">
-<p><span class="theorem-title"><strong>Definition 4 (Level order)</strong></span> Let <span class="math inline">\(B\)</span> be a binary tree (<a href="../chapters/binary-trees.html#def-binary-tree">Definition: Binary tree</a>) that is not empty, and let <span class="math inline">\(T\)</span> be its drawing (<a href="../chapters/binary-trees.html#rem-binary-drawing">Remark: A binary tree as a rooted tree</a>), with root <span class="math inline">\(r\)</span>. Give <span class="math inline">\(T\)</span> the adjacency list (<a href="../chapters/special-graphs.html#def-adjacency-list">Definition: Adjacency list</a>) in which the list of each vertex <span class="math inline">\(v\)</span> is its parent (<a href="../chapters/rooted-trees.html#def-tree-parent">Definition: Parent</a>), if <span class="math inline">\(v\)</span> has one, then the root of its left subtree and the root of its right subtree, if these subtrees are not empty. The <strong><a href="https://en.wikipedia.org/wiki/Level_order">level order</a></strong> of <span class="math inline">\(B\)</span> <span class="citation" data-cites="wikipedia_tree_traversal"><a href="#/references" role="doc-biblioref" onclick="">[1]</a></span> is the order in which <code>bfs(T, r)</code> (<a href="../chapters/graph-search.html#def-bfs">Definition: Breadth-first search</a>) removes the vertices of <span class="math inline">\(T\)</span> from its queue (<a href="../chapters/graph-search.html#def-queue">Definition: Queue</a>).</p>
+<p><span class="theorem-title"><strong>Definition 4 (Level order)</strong></span> Let <span class="math inline">\(B\)</span> be a binary tree (<a href="../chapters/binary-trees.html#def-binary-tree">Definition: Binary tree</a>) that is not empty, and let <span class="math inline">\(T\)</span> be its drawing (<a href="../chapters/binary-trees.html#rem-binary-drawing">Remark: A binary tree as a rooted tree</a>), with root <span class="math inline">\(r\)</span>. Give <span class="math inline">\(T\)</span> the adjacency list (<a href="../chapters/special-graphs.html#def-adjacency-list">Definition: Adjacency list</a>) in which the list of each vertex <span class="math inline">\(v\)</span> is its parent (<a href="../chapters/rooted-trees.html#def-tree-parent">Definition: Parent</a>), if <span class="math inline">\(v\)</span> has one, then the root of its left subtree and the root of its right subtree, if these subtrees are not empty. The <strong><a href="https://en.wikipedia.org/wiki/Level_order">level order</a></strong> of <span class="math inline">\(B\)</span> <span class="citation" data-cites="wikipedia_tree_traversal"><a href="#/references" role="doc-biblioref" onclick="">[2]</a></span> is the order in which <code>bfs(T, r)</code> (<a href="../chapters/graph-search.html#def-bfs">Definition: Breadth-first search</a>) removes the vertices of <span class="math inline">\(T\)</span> from its queue (<a href="../chapters/graph-search.html#def-queue">Definition: Queue</a>).</p>
 </div>
 </section><section class="slide level2"><div id="exm-level-order" class="theorem example">
-<p><span class="theorem-title"><strong>Example 4 (Level order of <span class="math inline">\(B\)</span>)</strong></span> Run <code>bfs</code> (<a href="../chapters/graph-search.html#def-bfs">Definition: Breadth-first search</a>) on the drawing of the binary tree <span class="math inline">\(B\)</span> (<a href="../chapters/binary-trees.html#fig-binary">Figure</a>) from its root <span class="math inline">\(m\)</span>, with the lists of <a href="#/def-level-order" class="quarto-xref">Definition&nbsp;4</a>. Each row of the table is one pass through the <code>while</code> loop:</p>
+<p><span class="theorem-title"><strong>Example 5 (Level order of <span class="math inline">\(B\)</span>)</strong></span> Run <code>bfs</code> (<a href="../chapters/graph-search.html#def-bfs">Definition: Breadth-first search</a>) on the drawing of the binary tree <span class="math inline">\(B\)</span> (<a href="../chapters/binary-trees.html#fig-binary">Figure</a>) from its root <span class="math inline">\(m\)</span>, with the lists of <a href="#/def-level-order" class="quarto-xref">Definition&nbsp;4</a>. Each row of the table is one pass through the <code>while</code> loop:</p>
 <table class="caption-top">
 <thead><tr class="header">
 <th style="text-align: center;">Removed <span class="math inline">\(v\)</span>
@@ -591,9 +664,9 @@ Figure&nbsp;4: The <a href="../chapters/binary-trees.html#def-binary-tree">binar
 </tr>
 </tbody>
 </table>
-<p>The level order (<a href="#/def-level-order" class="quarto-xref">Definition&nbsp;4</a>) of <span class="math inline">\(B\)</span> is the order of the first column, <span class="math inline">\(m, f, t, c, h, r, w, j, p\)</span>, the list of <a href="#/sol-level-by-level" class="quarto-xref">Solution&nbsp;2</a>, and each label <code>dist[u]</code> is the level of <span class="math inline">\(u\)</span>. <a href="#/fig-level-order" class="quarto-xref">Figure&nbsp;4</a> numbers this list on the drawing of <span class="math inline">\(B\)</span>.</p>
+<p>The level order (<a href="#/def-level-order" class="quarto-xref">Definition&nbsp;4</a>) of <span class="math inline">\(B\)</span> is the order of the first column, <span class="math inline">\(m, f, t, c, h, r, w, j, p\)</span>, the list of <a href="#/sol-level-by-level" class="quarto-xref">Solution&nbsp;3</a>, and each label <code>dist[u]</code> is the level of <span class="math inline">\(u\)</span>. <a href="#/fig-level-order" class="quarto-xref">Figure&nbsp;4</a> numbers this list on the drawing of <span class="math inline">\(B\)</span>.</p>
 </div>
-<aside id="rem-level-order-dist" class="notes proof remark"><p><span class="proof-title"><em>Remark 4</em> (A marked vertex is not added again). </span>In the table of <a href="#/exm-level-order" class="quarto-xref">Example&nbsp;4</a>, the row that removes <span class="math inline">\(f\)</span> reads the list of <span class="math inline">\(f\)</span> in the <a href="../chapters/special-graphs.html#def-adjacency-list">adjacency list</a> of <a href="#/def-level-order" class="quarto-xref">Definition&nbsp;4</a>: its <a href="../chapters/rooted-trees.html#def-tree-parent">parent</a> <span class="math inline">\(m\)</span>, then <span class="math inline">\(c\)</span> and <span class="math inline">\(h\)</span>, the roots of its <a href="../chapters/rooted-trees.html#def-subtree">subtrees</a>. <a href="../chapters/graph-search.html#def-bfs"><code>bfs</code></a> has already marked <span class="math inline">\(m\)</span>, so only <span class="math inline">\(c\)</span> and <span class="math inline">\(h\)</span> join <span class="math inline">\(Q\)</span>.</p>
+<aside id="rem-level-order-dist" class="notes proof remark"><p><span class="proof-title"><em>Remark 4</em> (A marked vertex is not added again). </span>In the table of <a href="#/exm-level-order" class="quarto-xref">Example&nbsp;5</a>, the row that removes <span class="math inline">\(f\)</span> reads the list of <span class="math inline">\(f\)</span> in the <a href="../chapters/special-graphs.html#def-adjacency-list">adjacency list</a> of <a href="#/def-level-order" class="quarto-xref">Definition&nbsp;4</a>: its <a href="../chapters/rooted-trees.html#def-tree-parent">parent</a> <span class="math inline">\(m\)</span>, then <span class="math inline">\(c\)</span> and <span class="math inline">\(h\)</span>, the roots of its <a href="../chapters/rooted-trees.html#def-subtree">subtrees</a>. <a href="../chapters/graph-search.html#def-bfs"><code>bfs</code></a> has already marked <span class="math inline">\(m\)</span>, so only <span class="math inline">\(c\)</span> and <span class="math inline">\(h\)</span> join <span class="math inline">\(Q\)</span>.</p>
 <style type="text/css">
         span.MJX_Assistive_MathML {
           position:absolute!important;
@@ -614,7 +687,7 @@ Figure&nbsp;4: The <a href="../chapters/binary-trees.html#def-binary-tree">binar
 <span class="header-section-number">3</span> Binary trees in Racket</h1>
 
 </section><section class="slide level2"><div id="exr-racket-tree" class="theorem exercise">
-<p><span class="theorem-title"><strong>Exercise 3 (A binary tree in Racket)</strong></span> In Racket, store the empty tree (<a href="../chapters/binary-trees.html#def-binary-tree">Definition: Binary tree</a>) as <code>'()</code>, and <span class="math inline">\(\operatorname{node}(x, L, R)\)</span> as the list <code>(list x L R)</code> of its label and its two subtrees. The binary tree <span class="math inline">\(B\)</span> of <a href="../chapters/binary-trees.html#exm-binary-tree">Example: A binary tree with nine vertices</a> is then</p>
+<p><span class="theorem-title"><strong>Exercise 4 (A binary tree in Racket)</strong></span> In Racket, store the empty tree (<a href="../chapters/binary-trees.html#def-binary-tree">Definition: Binary tree</a>) as <code>'()</code>, and <span class="math inline">\({\operatorname{node}\mathopen{}\left(x, L, R\right)\mathclose{}}\)</span> as the list <code>(list x L R)</code> of its label and its two <a href="../chapters/rooted-trees.html#def-subtree">subtrees</a>. The binary tree <span class="math inline">\(B\)</span> of <a href="../chapters/binary-trees.html#exm-binary-tree">Example: A binary tree with nine vertices</a> is then</p>
 <div class="cell">
 <div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb1"><pre class="sourceCode numberSource racket number-lines code-with-copy"><code class="sourceCode racket"><span id="cb1-1"><a aria-label="1"></a><span class="op">(</span><span class="ex">define</span><span class="fu"> B</span></span>
 <span id="cb1-2"><a aria-label="2"></a>  '<span class="op">(</span>m <span class="op">(</span>f <span class="op">(</span>c <span class="op">()</span> <span class="op">())</span></span>
@@ -625,7 +698,7 @@ Figure&nbsp;4: The <a href="../chapters/binary-trees.html#def-binary-tree">binar
 <p><code>(second L)</code> and <code>(third L)</code> return the second and the third element of a list <code>L</code>. What does <code>(first (second (third B)))</code> return?</p>
 </div>
 </section><section class="slide level2"><div id="sol-racket-tree" class="proof solution">
-<p><span class="proof-title"><em>Solution 3</em>. </span>It returns <code>'r</code>. <code>(third B)</code> is the right subtree of <span class="math inline">\(B\)</span>, <code>'(t (r (p () ()) ()) (w () ()))</code>. Its second element is its left subtree, <code>'(r (p () ()) ())</code>, and the first element of that is its label, <code>'r</code>.</p>
+<p><span class="proof-title"><em>Solution 4</em>. </span>It returns <code>'r</code>. <code>(third B)</code> is the right subtree of <span class="math inline">\(B\)</span>, <code>'(t (r (p () ()) ()) (w () ()))</code>. Its second element is its left subtree, <code>'(r (p () ()) ())</code>, and the first element of that is its label, <code>'r</code>.</p>
 <p>Racket returns the same values:</p>
 <div class="cell">
 <div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb2"><pre class="sourceCode numberSource racket number-lines code-with-copy"><code class="sourceCode racket"><span id="cb2-1"><a aria-label="1"></a><span class="op">(</span>third B<span class="op">)</span></span>
@@ -637,7 +710,7 @@ Figure&nbsp;4: The <a href="../chapters/binary-trees.html#def-binary-tree">binar
 </div>
 </div>
 </section><section class="slide level2"><div id="exm-racket-traversals" class="theorem example">
-<p><span class="theorem-title"><strong>Example 5 (The three traversals in Racket)</strong></span> These functions follow the definitions of preorder (<a href="#/def-preorder" class="quarto-xref">Definition&nbsp;1</a>), inorder (<a href="#/def-inorder" class="quarto-xref">Definition&nbsp;2</a>) and postorder (<a href="#/def-postorder" class="quarto-xref">Definition&nbsp;3</a>), with <code>B</code> as in <a href="#/exr-racket-tree" class="quarto-xref">Exercise&nbsp;3</a>:</p>
+<p><span class="theorem-title"><strong>Example 6 (The three traversals in Racket)</strong></span> These functions follow the definitions of preorder (<a href="#/def-preorder" class="quarto-xref">Definition&nbsp;1</a>), inorder (<a href="#/def-inorder" class="quarto-xref">Definition&nbsp;2</a>) and postorder (<a href="#/def-postorder" class="quarto-xref">Definition&nbsp;3</a>), with <code>B</code> as in <a href="#/exr-racket-tree" class="quarto-xref">Exercise&nbsp;4</a>:</p>
 <div class="cell">
 <div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb3"><pre class="sourceCode numberSource racket number-lines code-with-copy"><code class="sourceCode racket"><span id="cb3-1"><a aria-label="1"></a><span class="op">(</span><span class="ex">define</span><span class="fu"> </span><span class="op">(</span>preorder T<span class="op">)</span></span>
 <span id="cb3-2"><a aria-label="2"></a>  <span class="op">(</span><span class="kw">if</span> <span class="op">(</span>empty? T<span class="op">)</span></span>
@@ -669,7 +742,7 @@ Figure&nbsp;4: The <a href="../chapters/binary-trees.html#def-binary-tree">binar
 </div>
 </div>
 </section><section class="slide level2"><div id="exm-racket-height" class="theorem example">
-<p><span class="theorem-title"><strong>Example 6 (Size and height in Racket)</strong></span> The recursive definitions of the <a href="../chapters/binary-trees.html#def-binary-size">size of a binary tree</a> and the <a href="../chapters/binary-trees.html#def-binary-height">height of a binary tree</a> become</p>
+<p><span class="theorem-title"><strong>Example 7 (Size and height in Racket)</strong></span> The recursive definitions of the <a href="../chapters/binary-trees.html#def-binary-size">size of a binary tree</a> and the <a href="../chapters/binary-trees.html#def-binary-height">height of a binary tree</a> become</p>
 <div class="cell">
 <div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb5"><pre class="sourceCode numberSource racket number-lines code-with-copy"><code class="sourceCode racket"><span id="cb5-1"><a aria-label="1"></a><span class="op">(</span><span class="ex">define</span><span class="fu"> </span><span class="op">(</span>size T<span class="op">)</span></span>
 <span id="cb5-2"><a aria-label="2"></a>  <span class="op">(</span><span class="kw">if</span> <span class="op">(</span>empty? T<span class="op">)</span></span>
@@ -682,7 +755,7 @@ Figure&nbsp;4: The <a href="../chapters/binary-trees.html#def-binary-tree">binar
 <span id="cb5-9"><a aria-label="9"></a>      <span class="op">(+</span> <span class="dv">1</span> <span class="op">(</span><span class="kw">max</span> <span class="op">(</span>height <span class="op">(</span>second T<span class="op">))</span> <span class="op">(</span>height <span class="op">(</span>third T<span class="op">))))))</span></span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
 </div>
 <p>Here <code>(max a b)</code> returns the larger of the numbers <code>a</code> and <code>b</code>.</p>
-<p>With <code>B</code> as in <a href="#/exr-racket-tree" class="quarto-xref">Exercise&nbsp;3</a>, these calls give the size and the height of <span class="math inline">\(B\)</span>, and the height of the empty tree:</p>
+<p>With <code>B</code> as in <a href="#/exr-racket-tree" class="quarto-xref">Exercise&nbsp;4</a>, these calls give the size and the height of <span class="math inline">\(B\)</span>, and the height of the empty tree:</p>
 <div class="cell">
 <div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb6"><pre class="sourceCode numberSource racket number-lines code-with-copy"><code class="sourceCode racket"><span id="cb6-1"><a aria-label="1"></a><span class="op">(</span>size B<span class="op">)</span></span>
 <span id="cb6-2"><a aria-label="2"></a><span class="co">; 9</span></span>
@@ -694,7 +767,7 @@ Figure&nbsp;4: The <a href="../chapters/binary-trees.html#def-binary-tree">binar
 <!-- no-figure: the example shows two Racket functions and the three numbers they return, so there is nothing to plot -->
 </div>
 </section><section class="slide level2"><div id="exm-racket-level-order" class="theorem example">
-<p><span class="theorem-title"><strong>Example 7 (Level order in Racket)</strong></span> The level order (<a href="#/def-level-order" class="quarto-xref">Definition&nbsp;4</a>) needs a queue (<a href="../chapters/graph-search.html#def-queue">Definition: Queue</a>). Here the queue holds subtrees rather than vertices: removing a subtree that is not empty lists its root and adds its two subtrees at the back, and removing an empty tree adds nothing.</p>
+<p><span class="theorem-title"><strong>Example 8 (Level order in Racket)</strong></span> The level order (<a href="#/def-level-order" class="quarto-xref">Definition&nbsp;4</a>) needs a queue (<a href="../chapters/graph-search.html#def-queue">Definition: Queue</a>). Here the queue holds subtrees rather than vertices: removing a subtree that is not empty lists its root and adds its two subtrees at the back, and removing an empty tree adds nothing.</p>
 <div class="cell">
 <div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb7"><pre class="sourceCode numberSource racket number-lines code-with-copy"><code class="sourceCode racket"><span id="cb7-1"><a aria-label="1"></a><span class="op">(</span><span class="ex">define</span><span class="fu"> </span><span class="op">(</span>level-loop queue<span class="op">)</span></span>
 <span id="cb7-2"><a aria-label="2"></a>  <span class="op">(</span><span class="kw">if</span> <span class="op">(</span>empty? queue<span class="op">)</span></span>
@@ -715,7 +788,7 @@ Figure&nbsp;4: The <a href="../chapters/binary-trees.html#def-binary-tree">binar
 <li>
 <code>(append xs ys)</code> is the list of the elements of <code>xs</code> followed by those of <code>ys</code>, so the two subtrees go to the back of the queue.</li>
 </ul>
-<p>With <code>B</code> as in <a href="#/exr-racket-tree" class="quarto-xref">Exercise&nbsp;3</a>, <code>level-order</code> returns the level order of <a href="#/exm-level-order" class="quarto-xref">Example&nbsp;4</a>:</p>
+<p>With <code>B</code> as in <a href="#/exr-racket-tree" class="quarto-xref">Exercise&nbsp;4</a>, <code>level-order</code> returns the level order of <a href="#/exm-level-order" class="quarto-xref">Example&nbsp;5</a>:</p>
 <div class="cell">
 <div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb8"><pre class="sourceCode numberSource racket number-lines code-with-copy"><code class="sourceCode racket"><span id="cb8-1"><a aria-label="1"></a><span class="op">(</span>level-order B<span class="op">)</span></span>
 <span id="cb8-2"><a aria-label="2"></a><span class="co">; '(m f t c h r w j p)</span></span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
@@ -725,9 +798,24 @@ Figure&nbsp;4: The <a href="../chapters/binary-trees.html#def-binary-tree">binar
 </section></section><section><section id="references" class="title-slide slide level1 unnumbered center"><h1>References</h1>
 
 </section><section class="slide level2 smaller scrollable" id="references"><div id="refs" class="references csl-bib-body" data-entry-spacing="0" role="list">
-<div id="ref-wikipedia_tree_traversal" class="csl-entry" role="listitem">
+<div id="ref-wiktionary_preorder" class="csl-entry" role="listitem">
 <div class="csl-left-margin">[1] </div>
+<div class="csl-right-inline">Wiktionary contributors, <span>“Preorder — <span>Wiktionary</span><span>,</span> the free dictionary.”</span> 2026. Available: <a href="https://en.wiktionary.org/wiki/preorder">https://en.wiktionary.org/wiki/preorder</a>
+</div>
+</div>
+<div id="ref-wikipedia_tree_traversal" class="csl-entry" role="listitem">
+<div class="csl-left-margin">[2] </div>
 <div class="csl-right-inline">Wikipedia contributors, <span>“Tree traversal — <span>Wikipedia</span><span>,</span> the free encyclopedia.”</span> 2026. Available: <a href="https://en.wikipedia.org/wiki/Tree_traversal">https://en.wikipedia.org/wiki/Tree_traversal</a>
+</div>
+</div>
+<div id="ref-wiktionary_inorder" class="csl-entry" role="listitem">
+<div class="csl-left-margin">[3] </div>
+<div class="csl-right-inline">Wiktionary contributors, <span>“Inorder — <span>Wiktionary</span><span>,</span> the free dictionary.”</span> 2026. Available: <a href="https://en.wiktionary.org/wiki/inorder">https://en.wiktionary.org/wiki/inorder</a>
+</div>
+</div>
+<div id="ref-wiktionary_postorder" class="csl-entry" role="listitem">
+<div class="csl-left-margin">[4] </div>
+<div class="csl-right-inline">Wiktionary contributors, <span>“Postorder — <span>Wiktionary</span><span>,</span> the free dictionary.”</span> 2026. Available: <a href="https://en.wiktionary.org/wiki/postorder">https://en.wiktionary.org/wiki/postorder</a>
 </div>
 </div>
 </div>
