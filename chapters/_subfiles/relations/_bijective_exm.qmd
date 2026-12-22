@@ -11,7 +11,7 @@
   It is surjective, since each $s \in \set{0, 1}^*$ is $\operatorname{flip}(t)$ for $t = \operatorname{flip}(s)$.
 - The function $b : G \to G$ of @exm-function-or-not is bijective:
   its three values are the three different elements of $G$.
-- The functions $\operatorname{dup}$, $\operatorname{len}$ and $\operatorname{len}_K$ of @exm-injective-or-not are not bijective,
+- The functions $\strdup$, $\len$, and $\len_K$ of @exm-injective-or-not are not bijective,
   since each fails to be injective or fails to be surjective.
 
 :::

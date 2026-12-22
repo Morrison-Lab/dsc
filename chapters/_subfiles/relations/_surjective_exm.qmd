@@ -5,7 +5,7 @@ A function is surjective (@def-surjective) exactly when its image (@mcs:def-imag
 
 - The function $\len : \set{0, 1}^* \to \nonnegints$ of @exm-injective-or-not is surjective:
   for each $n \ge 0$, the string of $n$ zeros has length $n$.
-- The function $\operatorname{dup}$ of @exr-dup-odd is not surjective,
+- The function $\strdup$ of @exr-dup-odd is not surjective,
   since $010$ is not in its image (@sol-dup-odd).
 - The function $\len_K$ of @exm-graph-length is not surjective,
   since no word of $K$ has length 5.
