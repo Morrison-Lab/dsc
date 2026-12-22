@@ -1,11 +1,23 @@
 ::: {#exm-binary-size}
 #### Using the bound
 
-- The binary tree $B$ of @exm-binary-tree has size 9 and height 3,
+- The [binary tree](#def-binary-tree) $B$ of @exm-binary-tree has size 9 and height 3,
   and $9 \le 2^{4} - 1 = 15$, as @thm-binary-size says.
-- The binary tree $\operatorname{node}\paren{d, \operatorname{node}\paren{b, \operatorname{single}(a), \operatorname{single}(c)}, \operatorname{node}\paren{f, \operatorname{single}(e), \operatorname{single}(g)}}$
-  (with $\operatorname{single}$ as in @rem-single) has size 7 and height 2, and $7 = 2^{3} - 1$, so the bound can be reached.
+- The binary tree $\treenodef{d}{\treenodef{b}{\singletreef{a}}{\singletreef{c}}}{\treenodef{f}{\singletreef{e}}{\singletreef{g}}}$
+  (with $\singletree$ as in @rem-single) has size 7 and height 2, and $7 = 2^{3} - 1$, so the bound can be reached.
+  @fig-seven-vertices draws it.
 - A binary tree with 1000 vertices has height at least 9:
   a binary tree of height at most 8 has at most $2^{9} - 1 = 511$ vertices.
+
+::: {#fig-seven-vertices}
+
+![](../images/trees-seven.svg){fig-alt="A binary tree with three full rows.
+Row 1 holds d.
+Row 2 holds b and f.
+Row 3 holds a and c, below b, and e and g, below f." width="45%"}
+
+A [binary tree](#def-binary-tree) of [height](#def-binary-height) 2 with 7 vertices, the most that its height allows.
+
+:::
 
 :::

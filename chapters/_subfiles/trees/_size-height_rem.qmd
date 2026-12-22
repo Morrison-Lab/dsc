@@ -1,25 +1,18 @@
 ::: {#rem-size-height}
-#### Size and height, recursively
+#### The size counts vertices, and the height measures the drawing
 
-For a [binary tree](#def-binary-tree) $T$, we denote its number of vertices by $\operatorname{size}(T)$,
-and the [height](#def-tree-height) of its drawing (@rem-binary-drawing) by $\treeheightf{T}$,
-with $\treeheightf{\mathtt{nil}} = -1$ for the empty binary tree.
-These follow the recursive definition of binary trees:
+The [size of a binary tree](#def-binary-size) is its number of vertices.
+The [empty tree](#def-binary-tree) has none,
+and the vertices of $\treenodef{x}{L}{R}$ are its root and the vertices of $L$ and of $R$.
 
-$$
-\ba
-\operatorname{size}(\mathtt{nil}) &= 0,
-\\ \operatorname{size}\paren{\operatorname{node}(x, L, R)} &= 1 + \operatorname{size}(L) + \operatorname{size}(R),
-\\ \treeheightf{\operatorname{node}(x, L, R)} &= 1 + \maxf{\treeheightf{L}, \treeheightf{R}}.
-\ea
-$$
-
-For the height:
-in the drawing of $\operatorname{node}(x, L, R)$, the path from the root to a vertex $v$ of $L$
+For a [binary tree](#def-binary-tree) that is not empty, the [height](#def-binary-height)
+is the [height of its drawing](#def-tree-height), the largest [level](#def-tree-level) of a vertex (@rem-binary-drawing).
+In the drawing of $\treenodef{x}{L}{R}$, the [path](#def-graph-path) from the root to a vertex $v$ of $L$
 is the root followed by the path from the root of $L$ to $v$ in the drawing of $L$ (@thm-tree-paths),
-so the level of $v$ is one more than its level in $L$, and the same holds for $R$.
+so the level of $v$ is one more than its level in $L$.
+A vertex of $R$ also moves down one level.
 So the largest level is 0 when $L$ and $R$ are both empty,
 and otherwise 1 plus the largest height of the subtrees that are not empty.
-With $\treeheightf{\mathtt{nil}} = -1$, both cases give the formula above.
+Giving the empty tree the height $-1$ makes one formula cover both cases.
 
 :::

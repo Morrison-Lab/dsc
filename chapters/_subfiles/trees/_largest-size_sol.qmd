@@ -1,0 +1,17 @@
+::: {#sol-largest-size}
+
+A [binary tree](#def-binary-tree) is largest for its [height](#def-binary-height) when every [level](#def-tree-level) has as many vertices as it can.
+Level 0 has only the root, and each vertex has at most two children,
+so each level can have twice as many vertices as the level above it.
+
+| Height $k$ | Most vertices on each level | Largest [size](#def-binary-size) |
+|:---:|:---|:---:|
+| 0 | 1 | 1 |
+| 1 | 1, 2 | 3 |
+| 2 | 1, 2, 4 | 7 |
+| 3 | 1, 2, 4, 8 | 15 |
+
+Each largest size is one less than a power of 2, so a good guess is $2^{k + 1} - 1$.
+Four heights do not prove the guess for every height.
+
+:::

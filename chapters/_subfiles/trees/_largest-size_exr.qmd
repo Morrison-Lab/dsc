@@ -1,0 +1,6 @@
+::: {#exr-largest-size}
+#### The largest binary tree of a given height
+
+What is the largest [size](#def-binary-size) that a [binary tree](#def-binary-tree) of [height](#def-binary-height) $k$ can have?
+
+:::

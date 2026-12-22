@@ -1,7 +1,7 @@
 ::: {#exm-racket-height}
 #### Size and height in Racket
 
-The recursive formulas of @rem-size-height become
+The recursive definitions of the [size of a binary tree](#def-binary-size) and the [height of a binary tree](#def-binary-height) become
 
 ```{racket}
 #| code-fold: false
@@ -27,5 +27,7 @@ these calls give the size and the height of $B$, and the height of the empty tre
 (height B)
 (height '())
 ```
+
+<!-- no-figure: the example shows two Racket functions and the three numbers they return, so there is nothing to plot -->
 
 :::

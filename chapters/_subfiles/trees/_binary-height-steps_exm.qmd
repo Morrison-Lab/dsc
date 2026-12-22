@@ -1,0 +1,30 @@
+::: {#exm-binary-height-steps}
+#### The height of $B$, step by step
+
+Take the [binary tree](#def-binary-tree) $B$ of @exm-binary-tree again.
+The [height](#def-binary-height) of $\singletreef{p}$ is $1 + \maxf{-1, -1} = 0$.
+Next, $\treenodef{r}{\singletreef{p}}{\mathtt{nil}}$ has height $1 + \maxf{0, -1} = 1$,
+and $B_2$ has height $1 + \maxf{1, 0} = 2$.
+In the same way, $B_1$ has height 2, so
+
+$$
+\treeheightf{B} = 1 + \maxf{\treeheightf{B_1}, \treeheightf{B_2}} = 1 + \maxf{2, 2} = 3.
+$$ {#eq-binary-height-b}
+
+@fig-binary-heights shows the height at each vertex.
+
+::: {#fig-binary-heights}
+
+![](../images/trees-heights.svg){fig-alt="The binary tree B, with a black numbered disc beside each vertex.
+The root m has 3.
+Its children f and t have 2 each.
+Below f are c with 0, and h with 1.
+Below t are r with 1, and w with 0.
+In the bottom row, j and p have 0 each." width="55%"}
+
+The [binary tree](#def-binary-tree) $B$.
+The number beside each vertex is the [height](#def-binary-height) of the binary tree whose root is that vertex.
+
+:::
+
+:::
