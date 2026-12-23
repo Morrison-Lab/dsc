@@ -20,6 +20,9 @@ These come from Kameron Decker Harris's Fall 2026 lecture notes on trees:
 
 - rooted trees, with the root, parents, children, ancestors, descendants, leaves, internal vertices and subtrees,
   and the fact that choosing a different root gives a different rooted tree;
+- the idea of [splitting a rooted tree into smaller ones](#thm-root-and-subtrees),
+  and the second proof about the number of [edges](#def-graph-vertices-edges),
+  which uses it;
 - the level of a vertex and the height of a rooted tree;
 - the theorem that a tree with $n$ vertices has $n - 1$ edges;
 - $m$-ary and [full $m$-ary trees](#def-full-m-ary-tree),
@@ -27,7 +30,7 @@ These come from Kameron Decker Harris's Fall 2026 lecture notes on trees:
 - the [bound on the number of leaves from the height](#thm-leaf-bound), with its proof.
 
 Siblings are left out.
-The proof that a tree with $n$ vertices has $n - 1$ edges, the other proofs, the examples and the exercises are new.
+The first proof that a tree with $n$ vertices has $n - 1$ edges, the other proofs, the examples, and the exercises are new.
 :::
 
 # Rooted trees {#sec-rooted-trees}
@@ -153,6 +156,26 @@ The proof that a tree with $n$ vertices has $n - 1$ edges, the other proofs, the
 {{< slidebreak >}}
 
 {{< include _subfiles/trees/_tree-edges_exm.qmd >}}
+
+{{< slidebreak >}}
+
+{{< include _subfiles/trees/_join-phone-trees_exr.qmd >}}
+
+{{< slidebreak >}}
+
+{{< include _subfiles/trees/_join-phone-trees_sol.qmd >}}
+
+{{< slidebreak >}}
+
+{{< include _subfiles/trees/_root-and-subtrees_thm.qmd >}}
+
+{{< slidebreak >}}
+
+{{< include _subfiles/trees/_root-and-subtrees_exm.qmd >}}
+
+{{< slidebreak >}}
+
+{{< include _subfiles/trees/_tree-edges-again_proof.qmd >}}
 
 # Full $m$-ary trees {#sec-m-ary-trees}
 

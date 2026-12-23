@@ -1,0 +1,19 @@
+::: {#exm-root-and-subtrees}
+#### The three subtrees of the phone tree
+
+The root $a$ of the phone [tree](#def-tree) of @exm-phone-tree has three [children](#def-tree-child): $b$, $c$, and $d$.
+@fig-root-and-subtrees draws the [subtrees](#def-subtree) rooted at them,
+which have 3, 1, and 3 [vertices](#def-graph-vertices-edges).
+So the tree has $1 + 3 + 1 + 3 = 8$ vertices, by @thm-root-and-subtrees.
+
+::: {#fig-root-and-subtrees}
+
+![](../images/trees-root-subtrees.svg){fig-alt="The phone tree with root a at the top.
+A box surrounds each of the three subtrees below it: b with its children e and f, c alone, and d with its child g and grandchild h.
+Three edges join a to b, c, and d." width="60%"}
+
+The phone [tree](#def-tree), with a box around the [subtree](#def-subtree) of each [child](#def-tree-child) of the root.
+
+:::
+
+:::

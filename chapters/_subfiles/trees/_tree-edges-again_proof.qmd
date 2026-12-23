@@ -1,0 +1,39 @@
+::: {.proof name="a second one, that a tree with $n$ vertices has $n - 1$ edges"}
+
+@thm-root-and-subtrees gives another proof of @thm-tree-edges,
+by [strong induction](@mcs:def-strong-induction) on $n$.
+
+A [tree](#def-tree) with one [vertex](#def-graph-vertices-edges) has no [edges](#def-graph-vertices-edges),
+since a tree has no [loops](#def-graph-loop).
+
+Now let $T = (V, E)$ be a tree with $n \ge 2$ vertices,
+and suppose that the claim holds for every tree with fewer vertices.
+Choose a root,
+and let $T_1, \ldots, T_j$ be the [subtrees](#def-subtree) of its [children](#def-tree-child),
+with $n_1, \ldots, n_j$ vertices and edge sets $E_1, \ldots, E_j$.
+By @rem-subtree-tree, each $T_i$ is a tree,
+and it has fewer vertices than $T$.
+
+:::
+
+{{< slidebreak >}}
+
+::: {.proof name="continued"}
+
+So by @thm-root-and-subtrees and the induction hypothesis,
+
+$$
+\ba
+\card{E}
+&= j + \card{E_1} + \cdots + \card{E_j}
+&& \text{(split at the root)}
+\\&= j + (n_1 - 1) + \cdots + (n_j - 1)
+&& \text{(induction hypothesis)}
+\\&= n_1 + \cdots + n_j
+&& \text{($j$ terms of $-1$ cancel $j$)}
+\\&= n - 1.
+&& \text{(count of the vertices)}
+\ea
+$$ {#eq-tree-edges-again}
+
+:::

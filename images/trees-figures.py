@@ -104,6 +104,16 @@ for name, pos, height in [
     finish(fig, ax, name, (-3.4, 5.0), (-1.3 * height - 0.6, 0.6))
 
 
+# The phone tree with a box around the subtree of each child of the root (exm-root-and-subtrees).
+fig, ax = plt.subplots(figsize=(4.6, 3.6), dpi=200)
+SUBTREES = {"a": (0, 0), "b": (-2.2, -1.5), "c": (0, -1.5), "d": (2.2, -1.5),
+            "e": (-3.0, -2.8), "f": (-1.4, -2.8), "g": (2.2, -2.8), "h": (2.2, -4.1)}
+draw(ax, SUBTREES, PHONE_EDGES)
+for left, bottom, width, height in [(-3.6, -3.4, 2.8, 2.5), (-0.55, -2.1, 1.1, 1.2), (1.6, -4.7, 1.2, 3.8)]:
+    ax.add_patch(Rectangle((left, bottom), width, height, fill=False, ec="#0072B2", lw=1.6, ls=(0, (5, 3)), zorder=0))
+finish(fig, ax, "trees-root-subtrees.svg", (-3.8, 3.0), (-4.9, 0.6))
+
+
 def binary_positions(tree, x, y, dx, dy=1.2, out=None):
     """tree = (label, left, right); returns {key: (x, y)} and the edges, keyed by path."""
     if out is None:
