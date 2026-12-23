@@ -2,21 +2,41 @@
 #### Having the same length is an equivalence relation
 
 The relation $\sim$ of @exr-same-length is an equivalence relation (@def-equivalence-relation).
-Write $\operatorname{len}(a)$ for the length of the word $a$, its number of letters,
+Let $\lenf{a}$ denote the length of the word $a$, its number of letters,
 as for the length of a list (@mcs:def-list-length),
-so that $a \sim b$ means $\operatorname{len}(a) = \operatorname{len}(b)$.
+so that $a \sim b$ means $\lenf{a} = \lenf{b}$.
 
 **Reflexive.**
-For each word $a$, $\operatorname{len}(a) = \operatorname{len}(a)$, so $a \sim a$ (@def-reflexive).
+For each word $a$, $\lenf{a} = \lenf{a}$, so $a \sim a$, <!-- check-tautological-equations: allow -->
+and $\sim$ is [reflexive](#def-reflexive).
 
 **Symmetric.**
-If $\operatorname{len}(a) = \operatorname{len}(b)$, then $\operatorname{len}(b) = \operatorname{len}(a)$,
-so $a \sim b$ implies $b \sim a$ (@def-symmetric-relation).
+If $\lenf{a} = \lenf{b}$,
+then $\lenf{b} = \lenf{a}$,
+so $a \sim b$ implies $b \sim a$,
+and $\sim$ is [symmetric](#def-symmetric-relation).
 
 **Transitive.**
-If $\operatorname{len}(a) = \operatorname{len}(b)$ and $\operatorname{len}(b) = \operatorname{len}(c)$,
-then $\operatorname{len}(a) = \operatorname{len}(c)$ (@mds:thm-equal-trans),
-so $a \sim b$ and $b \sim c$ imply $a \sim c$ (@def-transitive).
+If $\lenf{a} = \lenf{b}$ and $\lenf{b} = \lenf{c}$,
+then $\lenf{a} = \lenf{c}$ (@mds:thm-equal-trans),
+so $a \sim b$ and $b \sim c$ imply $a \sim c$,
+and $\sim$ is [transitive](#def-transitive).
+
+@fig-same-length draws $\sim$ on the set $K$ of @exr-same-length as a [directed graph](#def-relation-digraph).
+The arrow from each word to itself shows that $\sim$ is reflexive,
+and each arrow between two words has a partner pointing back,
+since $\sim$ is symmetric.
+
+::: {#fig-same-length}
+
+![](../images/relations-same-length-graph.svg){fig-alt="A directed graph on the six words if, let, list, cond, cons, and define.
+Every word has an arrow to itself.
+The words list, cond, and cons form a triangle with arrows both ways along each side.
+No arrow joins any other pair of words." width="55%"}
+
+The [relation](@mcs:def-relation) "has the same length as" on $K$, drawn as a [directed graph](#def-relation-digraph).
+
+:::
 
 The relation $T$ of @exm-shares-letter is not an equivalence relation,
 since it is not transitive (@exm-transitive-or-not).
