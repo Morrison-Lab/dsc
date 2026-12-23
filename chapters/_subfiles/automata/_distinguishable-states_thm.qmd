@@ -1,0 +1,37 @@
+::: {#thm-distinguishable-states}
+#### Two distinguishable strings have different end states
+
+Let $M = (S, \Sigma, \delta, s_0, F)$ be a [DFA](#def-dfa),
+and let $u$ and $v$ be two strings that are [distinguishable](#def-distinguishable) by the [language of $M$](#def-automaton-language).
+Then the states that $M$ reaches on $u$ and $v$ are different:
+
+$$
+\delta^*(s_0, u) \ne \delta^*(s_0, v).
+$$ {#eq-distinguishable-states}
+
+:::
+
+{{< slidebreak >}}
+
+::: proof
+
+We use [proof by contradiction](@mcs:def-proof-by-contradiction).
+Suppose that $M$ reaches the same state $s$ on $u$ and on $v$,
+and let $z$ be any string over $\Sigma$.
+
+To read $u z$, $M$ reads $u$,
+which ends at $s$,
+and then reads $z$ starting from $s$.
+To read $v z$, $M$ reads $v$,
+which also ends at $s$,
+and then reads $z$ starting from $s$.
+So $M$ reaches the same state on $u z$ and on $v z$.
+
+If that state is accepting,
+then both strings are in the [language of $M$](#def-automaton-language).
+If it is not,
+then neither is.
+So no string $z$ puts exactly one of them in the [language](#def-formal-language),
+which contradicts that $u$ and $v$ are [distinguishable](#def-distinguishable).
+
+:::

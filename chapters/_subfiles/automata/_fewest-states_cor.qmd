@@ -1,0 +1,21 @@
+::: {#cor-fewest-states}
+#### A DFA has at least as many states as strings that are distinguishable in pairs
+
+Suppose that every two of $n$ given strings are [distinguishable](#def-distinguishable) by the [language of a DFA](#def-automaton-language).
+Then by @thm-distinguishable-states, the [DFA](#def-dfa) has at least $n$ states.
+If $S$ is its set of states, then
+
+$$
+\card{S} \ge n.
+$$ {#eq-fewest-states}
+
+:::
+
+{{< slidebreak >}}
+
+::: proof
+
+By @thm-distinguishable-states, the [DFA](#def-dfa) reaches different states on every two of the $n$ strings.
+So it reaches $n$ different states.
+
+:::

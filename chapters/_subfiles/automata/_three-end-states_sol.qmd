@@ -1,0 +1,6 @@
+::: {#sol-three-end-states}
+
+$T$ ends at $t_0$ on $\lambda$, at $t_1$ on $\mathtt{0}$, and at $t_2$ on $\mathtt{00}$.
+The three states are different.
+
+:::

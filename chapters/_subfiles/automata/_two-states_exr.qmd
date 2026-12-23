@@ -1,0 +1,8 @@
+::: {#exr-two-states}
+#### A smaller machine for the same job
+
+A programmer wants a [DFA](#def-dfa) with only two states that has the same [language](#def-automaton-language) as the DFA $T$ of @exm-zeros-mod-3.
+
+Explain why no such DFA exists, using the strings $\lambda$, $\mathtt{0}$, and $\mathtt{00}$.
+
+:::

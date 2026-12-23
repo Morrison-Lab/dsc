@@ -1,0 +1,12 @@
+::: {#sol-tell-apart}
+
+Take $z = \mathtt{0}$.
+The string $\mathtt{00}$ has two $\mathtt{0}$s,
+so $T$ [accepts](#def-accept) it.
+The string $\mathtt{10}$ has one $\mathtt{0}$,
+so $T$ rejects it.
+
+So $T$ must remember something different after $\mathtt{0}$ than after $\mathtt{1}$,
+even though it rejects both.
+
+:::

@@ -1,0 +1,11 @@
+::: {#exm-fewest-states}
+#### Three states are the fewest for counting modulo 3
+
+By @exm-distinguishable, every two of the strings $\lambda$, $\mathtt{0}$, and $\mathtt{00}$ are [distinguishable](#def-distinguishable) by the [language of $T$](#def-automaton-language).
+So by @cor-fewest-states, every [DFA](#def-dfa) with this [language](#def-formal-language) has at least three states.
+The DFA $T$ has exactly three,
+so no DFA with the same language has fewer states than $T$.
+
+<!-- no-figure: the example compares two numbers of states, with nothing to plot -->
+
+:::

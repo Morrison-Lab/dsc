@@ -17,6 +17,8 @@ format:
 ## Source
 
 Accepting a string when the machine ends in an accepting state follows the course's handout on graph extensions.
+The [idea that two strings need different states](#thm-distinguishable-states) when some continuation separates them
+comes from Kameron Decker Harris's Fall 2026 lecture notes on automata.
 Languages, dead states and complements are added here.
 The notes do not cover nondeterministic automata or regular expressions, so these pages do not either.
 The examples, the exercises and the proofs are new.
@@ -101,6 +103,54 @@ The examples, the exercises and the proofs are new.
 {{< slidebreak >}}
 
 {{< include _subfiles/automata/_zeros-mod-3_exm.qmd >}}
+
+# Counting the states a language needs {#sec-fewest-states}
+
+{{< include _subfiles/automata/_tell-apart_exr.qmd >}}
+
+{{< slidebreak >}}
+
+{{< include _subfiles/automata/_tell-apart_sol.qmd >}}
+
+{{< slidebreak >}}
+
+{{< include _subfiles/automata/_distinguishable_def.qmd >}}
+
+{{< slidebreak >}}
+
+{{< include _subfiles/automata/_distinguishable_exm.qmd >}}
+
+{{< slidebreak >}}
+
+{{< include _subfiles/automata/_not-distinguishable_exm.qmd >}}
+
+{{< slidebreak >}}
+
+{{< include _subfiles/automata/_three-end-states_exr.qmd >}}
+
+{{< slidebreak >}}
+
+{{< include _subfiles/automata/_three-end-states_sol.qmd >}}
+
+{{< slidebreak >}}
+
+{{< include _subfiles/automata/_distinguishable-states_thm.qmd >}}
+
+{{< slidebreak >}}
+
+{{< include _subfiles/automata/_two-states_exr.qmd >}}
+
+{{< slidebreak >}}
+
+{{< include _subfiles/automata/_two-states_sol.qmd >}}
+
+{{< slidebreak >}}
+
+{{< include _subfiles/automata/_fewest-states_cor.qmd >}}
+
+{{< slidebreak >}}
+
+{{< include _subfiles/automata/_fewest-states_exm.qmd >}}
 
 # References {.unnumbered}
 

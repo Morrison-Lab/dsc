@@ -1,0 +1,9 @@
+::: {#sol-two-states}
+
+A [DFA](#def-dfa) with two states reaches the same state on two of the three strings.
+By @exm-distinguishable, those two strings are [distinguishable](#def-distinguishable) by the [language of $T$](#def-automaton-language).
+So by @thm-distinguishable-states, a DFA with that [language](#def-formal-language) reaches different states on them.
+Both cannot be true,
+so no DFA with two states has that language.
+
+:::

@@ -1,0 +1,8 @@
+::: {#exr-three-end-states}
+#### The end states of three strings
+
+@exm-distinguishable shows that every two of the strings $\lambda$, $\mathtt{0}$, and $\mathtt{00}$ are [distinguishable](#def-distinguishable).
+
+At which state does the [DFA](#def-dfa) $T$ of @fig-zeros-mod-3 end on each of the three strings?
+
+:::
