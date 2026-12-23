@@ -1,0 +1,19 @@
+::: {#exm-complete-bipartite-figure}
+#### Drawing $K_{3,3}$
+
+@fig-k33 draws the [complete bipartite graph](#def-complete-bipartite) $K_{3,3}$,
+with $V_1 = \set{a, b, c}$ in the top row and $V_2 = \set{x, y, z}$ in the bottom row.
+Each of the three [vertices](#def-graph-vertices-edges) in the top row has an [edge](#def-graph-vertices-edges) to each of the three in the bottom row,
+so there are $3 \cdot 3 = 9$ edges.
+
+::: {#fig-k33}
+
+![](../images/graphs-k33.svg){fig-alt="Six vertices in two rows: a, b, and c on top, and x, y, and z below.
+Nine lines join every top vertex to every bottom vertex.
+No line joins two vertices in the same row." width="40%"}
+
+The [complete bipartite graph](#def-complete-bipartite) $K_{3,3}$.
+
+:::
+
+:::

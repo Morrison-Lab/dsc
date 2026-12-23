@@ -133,6 +133,10 @@ The examples, the exercises and the other proofs are new.
 
 {{< include _subfiles/graphs/_weakly-connected_exm.qmd >}}
 
+{{< slidebreak >}}
+
+{{< include _subfiles/graphs/_weakly-connected-figure_exm.qmd >}}
+
 # References {.unnumbered}
 
 ::: {#refs}

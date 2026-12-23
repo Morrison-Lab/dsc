@@ -112,6 +112,10 @@ The examples and the exercises are new.
 
 {{< slidebreak >}}
 
+{{< include _subfiles/graphs/_same-network-figure_exm.qmd >}}
+
+{{< slidebreak >}}
+
 {{< include _subfiles/graphs/_isomorphism-invariants_thm.qmd >}}
 
 {{< slidebreak >}}

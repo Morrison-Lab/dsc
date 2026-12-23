@@ -1,0 +1,20 @@
+::: {#exm-same-network-figure}
+#### Drawing the two networks
+
+@fig-same-network draws the [graphs](#def-graph-vertices-edges) $G$ and $H$ of @exm-same-network,
+each with its names in order, clockwise from the top.
+$G$ looks like a pentagon
+and $H$ looks like a star,
+but the [isomorphism](#def-isomorphism) of @exm-same-network sends the [edges](#def-graph-vertices-edges) of one to the edges of the other.
+
+::: {#fig-same-network}
+
+![](../images/graphs-same-network.svg){fig-alt="Two graphs with five vertices each, placed around a circle.
+On the left, the vertices 1 to 5 are joined in order to make a pentagon: 1 to 2, 2 to 3, 3 to 4, 4 to 5, and 5 to 1.
+On the right, the vertices p, q, r, s, and t are joined to make a five-pointed star: p to r, r to t, t to q, q to s, and s to p." width="62%"}
+
+Two [isomorphic](#def-isomorphism) [graphs](#def-graph-vertices-edges): $G$ on the left and $H$ on the right.
+
+:::
+
+:::
