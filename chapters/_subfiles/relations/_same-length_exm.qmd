@@ -11,7 +11,8 @@ For each word $a$, $\lenf{a} = \lenf{a}$, so $a \sim a$, <!-- check-tautological
 and $\sim$ is [reflexive](#def-reflexive).
 
 **Symmetric.**
-If $\lenf{a} = \lenf{b}$, then $\lenf{b} = \lenf{a}$,
+If $\lenf{a} = \lenf{b}$,
+then $\lenf{b} = \lenf{a}$,
 so $a \sim b$ implies $b \sim a$,
 and $\sim$ is [symmetric](#def-symmetric-relation).
 
@@ -23,7 +24,8 @@ and $\sim$ is [transitive](#def-transitive).
 
 @fig-same-length draws $\sim$ on the set $K$ of @exr-same-length as a [directed graph](#def-relation-digraph).
 The arrow from each word to itself shows that $\sim$ is reflexive,
-and each arrow between two words has a partner pointing back, since $\sim$ is symmetric.
+and each arrow between two words has a partner pointing back,
+since $\sim$ is symmetric.
 
 ::: {#fig-same-length}
 
