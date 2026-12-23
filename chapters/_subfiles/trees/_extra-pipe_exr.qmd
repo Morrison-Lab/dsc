@@ -1,0 +1,9 @@
+::: {#exr-extra-pipe}
+#### One pipe too many
+
+The pipes [graph](#def-graph-vertices-edges) $P$ of @exm-pipes-tree is a [tree](#def-tree).
+Suppose that one more pipe is built, between houses $p$ and $t$.
+
+Name a [cycle](#def-graph-cycle) in the new graph.
+
+:::

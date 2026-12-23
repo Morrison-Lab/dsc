@@ -1,0 +1,10 @@
+::: {#exr-ten-computers}
+#### Ten computers and eight cables
+
+An office has 10 computers and 8 cables.
+Each cable joins two of the computers.
+
+Can the cables be placed
+so that every computer can reach every other one along cables?
+
+:::

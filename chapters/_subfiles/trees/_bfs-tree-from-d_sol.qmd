@@ -1,0 +1,14 @@
+::: {#sol-bfs-tree-from-d}
+
+`bfs` removes the [vertices](#def-graph-vertices-edges) in the order $d, c, e, b, g, f, a$.
+Only four of them mark new vertices:
+
+- $d$ marks $c$ and $e$
+- $c$ marks $b$ and $g$
+- $e$ marks $f$
+- $b$ marks $a$
+
+So the [breadth-first search tree](#def-bfs-tree) from $d$ has the [edges](#def-graph-vertices-edges)
+$\set{d, c}$, $\set{d, e}$, $\set{c, b}$, $\set{c, g}$, $\set{e, f}$, and $\set{b, a}$.
+
+:::
