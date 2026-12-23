@@ -3,6 +3,6 @@
 
 An office wants a separate cable from each of its 3 printers to each of its 4 computers.
 
-Explain why some two of the cables must cross on any flat drawing.
+Explain why no drawing of this network in the plane keeps every two cables from crossing.
 
 :::

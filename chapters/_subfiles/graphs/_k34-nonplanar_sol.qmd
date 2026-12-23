@@ -11,4 +11,9 @@ A drawing with no crossings would make $K_{3,4}$ [planar](#def-planar-graph).
 Then @thm-triangle-free-edge-bound would give $12 \le 2 \cdot 7 - 4 = 10$,
 which is false.
 
+There is also a shorter argument.
+Without one of the computers, the [graph](#def-graph-vertices-edges) is $K_{3,3}$,
+so a drawing of $K_{3,4}$ with no crossings would hold one of $K_{3,3}$,
+and @cor-k33-nonplanar says that there is none.
+
 :::

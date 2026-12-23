@@ -1,0 +1,7 @@
+::: {#sol-soccer-panels}
+
+[Euler's formula](#thm-euler-formula) with $n = 60$ and $m = 90$ gives $60 - 90 + f = 2$,
+so the drawing has $f = 32$ [faces](#def-face),
+and the ball has 32 panels, one for each face.
+
+:::

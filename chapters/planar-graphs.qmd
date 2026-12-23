@@ -67,11 +67,11 @@ The examples and the exercises are new.
 
 {{< slidebreak >}}
 
-{{< include _subfiles/graphs/_cube-faces_exr.qmd >}}
+{{< include _subfiles/graphs/_soccer-panels_exr.qmd >}}
 
 {{< slidebreak >}}
 
-{{< include _subfiles/graphs/_cube-faces_sol.qmd >}}
+{{< include _subfiles/graphs/_soccer-panels_sol.qmd >}}
 
 # Graphs that are not planar {#sec-nonplanar}
 
@@ -95,15 +95,15 @@ The examples and the exercises are new.
 
 {{< slidebreak >}}
 
+{{< include _subfiles/graphs/_kuratowski_rem.qmd >}}
+
+{{< slidebreak >}}
+
 {{< include _subfiles/graphs/_k34-nonplanar_exr.qmd >}}
 
 {{< slidebreak >}}
 
 {{< include _subfiles/graphs/_k34-nonplanar_sol.qmd >}}
-
-{{< slidebreak >}}
-
-{{< include _subfiles/graphs/_kuratowski_rem.qmd >}}
 
 {{< slidebreak >}}
 
