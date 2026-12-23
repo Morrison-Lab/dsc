@@ -1,0 +1,9 @@
+::: {#exr-four-computers}
+#### Every cable among four computers
+
+Take the [office graph](#exm-office-graph),
+and keep only the computers $b$, $c$, $d$, and $e$.
+
+Which cables join two of these four computers?
+
+:::

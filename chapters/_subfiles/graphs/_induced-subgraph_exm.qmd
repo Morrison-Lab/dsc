@@ -1,0 +1,22 @@
+::: {#exm-induced-subgraph}
+#### Two subgraphs with the same vertices
+
+@fig-induced-subgraph draws the [office graph](#exm-office-graph) and two of its [subgraphs](#def-subgraph) with vertex set $\set{b, c, d, e}$.
+The middle one is [induced](#def-induced-subgraph),
+because it has all four [edges](#def-graph-vertices-edges) of @sol-four-computers.
+The right one is not,
+because it lacks the edge $\set{b, c}$.
+
+::: {#fig-induced-subgraph}
+
+![](../images/graphs-induced.svg){fig-alt="Three drawings side by side.
+On the left, the office graph, with six vertices a to f and eight edges, has the vertices b, c, d, and e shaded.
+In the middle, only b, c, d, and e are left, with the four edges bc, bd, ce, and de.
+On the right, the same four vertices have only the three edges bd, ce, and de." width="100%"}
+
+The office [graph](#def-graph-vertices-edges), an [induced subgraph](#def-induced-subgraph),
+and a [subgraph](#def-subgraph) on the same four vertices that lacks an [edge](#def-graph-vertices-edges).
+
+:::
+
+:::

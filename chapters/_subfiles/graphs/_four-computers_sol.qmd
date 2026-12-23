@@ -1,0 +1,6 @@
+::: {#sol-four-computers}
+
+Four cables do: $\set{b, c}$, $\set{b, d}$, $\set{c, e}$, and $\set{d, e}$.
+Each of the other four cables has $a$ or $f$ as an [endpoint](#def-graph-vertices-edges).
+
+:::

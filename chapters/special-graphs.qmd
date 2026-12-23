@@ -18,7 +18,8 @@ format:
 
 These come from Kameron Decker Harris's Fall 2026 lecture notes on graphs:
 
-- complete graphs $K_n$, cycle graphs $C_n$, bipartite graphs and subgraphs;
+- [complete graphs](#def-complete-graph) $K_n$, [cycle graphs](#def-cycle-graph) $C_n$, [bipartite graphs](#def-bipartite), [subgraphs](#def-subgraph),
+  and [induced subgraphs](#def-induced-subgraph);
 - isomorphic graphs, and invariants (numbers of vertices and edges, degrees, connectedness) that show two graphs are not isomorphic;
 - adjacency lists and adjacency matrices, with parallel edges counted in the matrix, and when a list takes less space than a matrix.
 
@@ -72,6 +73,22 @@ The examples and the exercises are new.
 {{< slidebreak >}}
 
 {{< include _subfiles/graphs/_subgraph_exm.qmd >}}
+
+{{< slidebreak >}}
+
+{{< include _subfiles/graphs/_four-computers_exr.qmd >}}
+
+{{< slidebreak >}}
+
+{{< include _subfiles/graphs/_four-computers_sol.qmd >}}
+
+{{< slidebreak >}}
+
+{{< include _subfiles/graphs/_induced-subgraph_def.qmd >}}
+
+{{< slidebreak >}}
+
+{{< include _subfiles/graphs/_induced-subgraph_exm.qmd >}}
 
 # Isomorphic graphs {#sec-graph-isomorphism}
 
