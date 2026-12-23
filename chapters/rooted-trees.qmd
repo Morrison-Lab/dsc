@@ -188,11 +188,11 @@ The proof that a tree with $n$ vertices has $n - 1$ edges, the other proofs, the
 
 # Leaves and height {#sec-leaves-height}
 
-{{< include _subfiles/trees/_two-rounds_exr.qmd >}}
+{{< include _subfiles/trees/_fourth-round_exr.qmd >}}
 
 {{< slidebreak >}}
 
-{{< include _subfiles/trees/_two-rounds_sol.qmd >}}
+{{< include _subfiles/trees/_fourth-round_sol.qmd >}}
 
 {{< slidebreak >}}
 

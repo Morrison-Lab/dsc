@@ -19,22 +19,33 @@ A [path](#def-graph-path) in $T$ visits no vertex twice,
 so its length is less than the number of vertices.
 So $T$ has a path of the largest possible length, $v_0, v_1, \ldots, v_k$.
 A [tree](#def-tree) is [connected](#def-connected), and $T$ has at least two vertices,
-so this path has at least one [edge](#def-graph-vertices-edges),
+so there is a path between two different vertices.
+The longest path is at least as long,
+so it has at least one [edge](#def-graph-vertices-edges),
 and its two ends $v_0$ and $v_k$ are different.
 
-Suppose, for contradiction (@mcs:def-proof-by-contradiction),
-that $v_0$ has a [neighbor](#def-adjacent) $w$ other than $v_1$.
+A tree has no [loops](#def-graph-loop) or [parallel edges](#def-parallel-edges) (@rem-tree-simple),
+so the [degree](#def-degree) of $v_0$ is the number of its [neighbors](#def-adjacent),
+and $v_0$ is not a neighbor of itself.
 
-- If $w$ is not on the path,
+:::
+
+{{< slidebreak >}}
+
+::: {.proof name="continued"}
+
+Suppose, for [contradiction](@mcs:def-proof-by-contradiction),
+that $v_0$ has a neighbor $w$ other than $v_1$.
+
+- If $w$ is not on the [path](#def-graph-path),
   then $w, v_0, v_1, \ldots, v_k$ is a longer path,
   which contradicts the choice of the path.
 - If $w = v_i$ for some $i \ge 2$,
   then $v_0, v_1, \ldots, v_i, v_0$ is a [cycle](#def-graph-cycle),
-  which contradicts that $T$ is a tree.
+  which contradicts that $T$ is a [tree](#def-tree).
 
-So $v_1$ is the only neighbor of $v_0$.
-A tree has no [loops](#def-graph-loop) or [parallel edges](#def-parallel-edges) (@rem-tree-simple),
-so $v_0$ has [degree](#def-degree) $1$.
+So $v_1$ is the only neighbor of $v_0$,
+and $v_0$ has [degree](#def-degree) $1$.
 Reading the path backward, the same argument shows that $v_k$ has degree $1$.
 
 :::

@@ -1,5 +1,5 @@
-::: {#exr-two-rounds}
-#### People reached by the last round of calls
+::: {#exr-fourth-round}
+#### People called in the fourth round
 
 A coach spreads the news of a canceled game by phone.
 In the first round, the coach calls at most $3$ people.

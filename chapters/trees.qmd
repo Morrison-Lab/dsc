@@ -20,14 +20,12 @@ The topics of the Trees pages follow the course calendar,
 and their order follows Kameron Decker Harris's Fall 2026 lecture notes on trees.
 These on this page come from those notes:
 
-- a tree as a connected graph with no cycles (the notes say no simple circuits), and a forest, whose connected components are trees;
+- a [tree](#def-tree) as a [connected graph](#def-connected) with no [cycles](#def-graph-cycle),
+  and a [forest](#def-forest) as a [graph](#def-graph-vertices-edges) with no cycles;
 - the theorem that a [graph](#def-graph-vertices-edges) is a tree
   if and only if there is exactly one [path](#def-graph-path) between every two of its vertices;
 - the [theorem on vertices of degree 1](#thm-degree-one-two), with its proof.
 
-In the notes, a forest is not [connected](#def-connected).
-Here, a forest is any graph with no cycles,
-so a tree is a forest too.
 The other proofs, the examples, and the exercises are new.
 :::
 

@@ -1,4 +1,4 @@
-::: {#sol-two-rounds}
+::: {#sol-fourth-round}
 
 $3^4 = 81$ people.
 The first round reaches at most $3$ people,

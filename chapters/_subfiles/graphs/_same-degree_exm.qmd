@@ -1,5 +1,5 @@
 ::: {#exm-same-degree}
-#### Three different degrees need parallel edges
+#### Three different degrees in a graph that is not simple
 
 The [graph](#def-graph-vertices-edges) in @fig-three-degrees has three vertices,
 and no two of them have the same [degree](#def-degree).

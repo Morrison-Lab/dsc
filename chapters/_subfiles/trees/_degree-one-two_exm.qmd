@@ -4,7 +4,9 @@
 @fig-path-star draws two [trees](#def-tree) with five vertices.
 The one on the left has two vertices of [degree](#def-degree) $1$,
 the fewest that @thm-degree-one-two allows.
-The one on the right has four.
+The one on the right has four, the most possible:
+if all five vertices had degree $1$, the degrees would add up to $5$,
+but [the degrees add up to an even number](#thm-handshake).
 
 ::: {#fig-path-star}
 
