@@ -1,0 +1,33 @@
+::: {#exm-binary-size-steps}
+#### The size of $B$, step by step
+
+Take the [binary tree](#def-binary-tree) $B$ of @exm-binary-tree,
+and work from the bottom of its drawing to the top.
+The binary tree $\singletreef{p}$ has two empty [subtrees](#def-binary-tree),
+so its [size](#def-binary-size) is $1 + 0 + 0 = 1$.
+Next, $\treenodef{r}{\singletreef{p}}{\mathtt{nil}}$ has size $1 + 1 + 0 = 2$,
+and $B_2$ has size $1 + 2 + 1 = 4$.
+In the same way, $B_1$ has size 4,
+so
+
+$$
+\sizef{B} = 1 + \sizef{B_1} + \sizef{B_2} = 1 + 4 + 4 = 9.
+$$ {#eq-binary-size-b}
+
+@fig-binary-sizes shows the size at each vertex.
+
+::: {#fig-binary-sizes}
+
+![](../images/trees-sizes.svg){fig-alt="The binary tree B, with a black numbered disc beside each vertex.
+The root m has 9.
+Its children f and t have 4 each.
+Below f are c with 1, and h with 2.
+Below t are r with 2, and w with 1.
+In the bottom row, j and p have 1 each." width="55%"}
+
+The [binary tree](#def-binary-tree) $B$.
+The number beside each vertex is the [size](#def-binary-size) of the binary tree whose root is that vertex.
+
+:::
+
+:::

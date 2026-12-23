@@ -1,0 +1,21 @@
+::: {#def-binary-size}
+#### Size of a binary tree
+
+The **size** $\sizef{T}$ of a [binary tree](#def-binary-tree) $T$
+[@wiktionary_size;
+@wiktionary_binary_tree]
+is defined recursively,
+following the two parts of the definition of a binary tree.
+The size of the [empty tree](#def-binary-tree) is
+
+$$
+\sizef{\mathtt{nil}} \eqdef 0,
+$$ {#eq-binary-size-base}
+
+and the size of a binary tree built by the recursive rule is
+
+$$
+\sizef{\treenodef{x}{L}{R}} \eqdef 1 + \sizef{L} + \sizef{R}.
+$$ {#eq-binary-size-rule}
+
+:::

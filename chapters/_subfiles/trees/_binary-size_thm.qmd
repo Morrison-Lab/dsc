@@ -1,44 +1,48 @@
 ::: {#thm-binary-size}
 #### A short binary tree has few vertices
 
-For every binary tree $T$ (@def-binary-tree), with size and height as in @rem-size-height,
+The [size of a binary tree](#def-binary-size) is less than 2 to the power of one more than its [height](#def-binary-height).
+If $T$ is a [binary tree](#def-binary-tree), then
 
 $$
-\operatorname{size}(T) \le 2^{\treeheightf{T} + 1} - 1.
-$$
+\sizef{T} \le 2^{\treeheightf{T} + 1} - 1.
+$$ {#eq-binary-size-bound}
 
 :::
-
-::: {.content-hidden when-format="revealjs"}
 
 {{< slidebreak >}}
 
 ::: proof
 
-We use structural induction (@mcs:def-structural-induction) on $T$.
+We use [structural induction](@mcs:def-structural-induction) on $T$.
 
 **Base case.**
-$\operatorname{size}(\mathtt{nil}) = 0 = 2^{-1 + 1} - 1$.
+The [empty tree](#def-binary-tree) has [size](#def-binary-size) 0 and [height](#def-binary-height) $-1$.
+Since $2^0 - 1 = 0$,
+both sides of @eq-binary-size-bound are 0.
 
 **Inductive step.**
-Let $T = \operatorname{node}(x, L, R)$, where $L$ and $R$ satisfy the inequality.
-By @rem-size-height, $\treeheightf{L} \le \treeheightf{T} - 1$ and $\treeheightf{R} \le \treeheightf{T} - 1$.
-Then, using the formula for size in @rem-size-height first,
+Let $T = \treenodef{x}{L}{R}$,
+where $L$ and $R$ satisfy the inequality.
+By @def-binary-height, the heights of $L$ and $R$ are at most $\treeheightf{T} - 1$.
+Then
 
 $$
 \ba
-\operatorname{size}(T)
-&= 1 + \operatorname{size}(L) + \operatorname{size}(R)
-&& \text{(formula for size)}
+& \sizef{T}
+\\&= 1 + \sizef{L} + \sizef{R}
+&& \text{(definition of size)}
 \\&\le 1 + \paren{2^{\treeheightf{L} + 1} - 1} + \paren{2^{\treeheightf{R} + 1} - 1}
 && \text{(induction hypothesis)}
 \\&\le 1 + \paren{2^{\treeheightf{T}} - 1} + \paren{2^{\treeheightf{T}} - 1}
+&& \text{(heights of $L$ and $R$)}
+\\&= 2 \cdot 2^{\treeheightf{T}} - 1
+&& \text{(adding like terms)}
 \\&= 2^{\treeheightf{T} + 1} - 1.
+&& \text{(adding exponents)}
 \ea
-$$
+$$ {#eq-binary-size-step}
 
 By structural induction, the inequality holds for every binary tree.
-
-:::
 
 :::

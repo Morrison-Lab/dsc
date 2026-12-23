@@ -1,16 +1,17 @@
 ::: {#def-postorder}
 #### Postorder
 
-The **[postorder](https://en.wiktionary.org/wiki/postorder)** $\operatorname{postorder}(T)$ of a binary tree $T$ (@def-binary-tree) [@wikipedia_tree_traversal]
-is the list (@mcs:def-list) of the labels of its vertices defined recursively by
+The **postorder** of a [binary tree](#def-binary-tree) $T$ is the [list](@mcs:def-list) of the labels of its vertices
+with the postorder of its left [subtree](#def-subtree) first, then the postorder of its right subtree, then the root
+[@wiktionary_postorder;
+@wikipedia_tree_traversal].
+In symbols, the postorder $\postorderf{T}$ is defined recursively:
 
 $$
 \ba
-\operatorname{postorder}(\mathtt{nil}) &= \mathtt{empty},
-\\ \operatorname{postorder}\paren{\operatorname{node}(x, L, R)} &= \operatorname{app}\paren{\operatorname{postorder}(L), \operatorname{app}\paren{\operatorname{postorder}(R), \operatorname{cons}(x, \mathtt{empty})}}.
+\postorderf{\mathtt{nil}} &\eqdef \mathtt{empty},
+\\ \postorderf{\treenodef{x}{L}{R}} &\eqdef \appf{\postorderf{L}}{\appf{\postorderf{R}}{\consf{x}{\mathtt{empty}}}}.
 \ea
-$$
-
-The root comes after its subtrees.
+$$ {#eq-postorder}
 
 :::

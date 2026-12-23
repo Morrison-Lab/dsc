@@ -1,0 +1,8 @@
+::: {#exr-traversal-length}
+#### Entries of a preorder
+
+Let $T$ be a [binary tree](#def-binary-tree) with 9 vertices.
+
+How many entries does the [preorder](#def-preorder) of $T$ have?
+
+:::

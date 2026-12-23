@@ -40,6 +40,10 @@ The proofs, the examples, the exercises and the Racket functions are new.
 
 {{< slidebreak >}}
 
+{{< include _subfiles/trees/_preorder-single_exm.qmd >}}
+
+{{< slidebreak >}}
+
 {{< include _subfiles/trees/_preorder_exm.qmd >}}
 
 {{< slidebreak >}}
@@ -61,6 +65,14 @@ The proofs, the examples, the exercises and the Racket functions are new.
 {{< include _subfiles/trees/_postorder_exm.qmd >}}
 
 {{< include _subfiles/trees/_postorder-use_rem.qmd >}}
+
+{{< slidebreak >}}
+
+{{< include _subfiles/trees/_traversal-length_exr.qmd >}}
+
+{{< slidebreak >}}
+
+{{< include _subfiles/trees/_traversal-length_sol.qmd >}}
 
 {{< slidebreak >}}
 

@@ -1,16 +1,17 @@
 ::: {#def-inorder}
 #### Inorder
 
-The **[inorder](https://en.wiktionary.org/wiki/inorder)** $\operatorname{inorder}(T)$ of a binary tree $T$ (@def-binary-tree) [@wikipedia_tree_traversal]
-is the list (@mcs:def-list) of the labels of its vertices defined recursively by
+The **inorder** of a [binary tree](#def-binary-tree) $T$ is the [list](@mcs:def-list) of the labels of its vertices
+with the inorder of its left [subtree](#def-subtree) first, then the root, then the inorder of its right subtree
+[@wiktionary_inorder;
+@wikipedia_tree_traversal].
+In symbols, the inorder $\inorderf{T}$ is defined recursively:
 
 $$
 \ba
-\operatorname{inorder}(\mathtt{nil}) &= \mathtt{empty},
-\\ \operatorname{inorder}\paren{\operatorname{node}(x, L, R)} &= \operatorname{app}\paren{\operatorname{inorder}(L), \operatorname{cons}\paren{x, \operatorname{inorder}(R)}}.
+\inorderf{\mathtt{nil}} &\eqdef \mathtt{empty},
+\\ \inorderf{\treenodef{x}{L}{R}} &\eqdef \appf{\inorderf{L}}{\consf{x}{\inorderf{R}}}.
 \ea
-$$
-
-The root comes between its left subtree and its right subtree.
+$$ {#eq-inorder}
 
 :::
