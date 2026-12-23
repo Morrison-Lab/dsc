@@ -2,7 +2,7 @@
 #### Drawing two bijective functions
 
 @fig-bijective draws the [bijective functions](#def-bijective) $\strflip$ of @exm-bijective-or-not and $b$ of @exm-bijective-game.
-In @fig-bijective-flip and in @fig-bijective-b, every output receives exactly one arrow,
+In both diagrams, every output receives exactly one arrow,
 so each output is paired with exactly one input.
 @fig-injective-len and @fig-surjective-len show the two ways $\len_K$ fails.
 

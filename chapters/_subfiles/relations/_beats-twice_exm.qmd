@@ -12,7 +12,7 @@ $$
 b \circ b = \invn{b}.
 $$ {#eq-beats-twice}
 
-So for each $a \in G$, the element that $a$'s victim beats is the element that beats $a$.
+So for each $a \in G$, $a$'s victim beats the element that beats $a$.
 
 <!-- no-figure: an equation derived from three theorems, with nothing to plot -->
 
