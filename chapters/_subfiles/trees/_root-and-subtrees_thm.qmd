@@ -51,6 +51,6 @@ By @lem-parent-edge, each edge joins a [vertex](#def-graph-vertices-edges) $w$ t
   So the edge is in $T_i$ and in no other subtree.
 
 Each [child](#def-tree-child) of $r$ is joined to $r$ by one edge,
-so exactly $j$ edges join $r$ to its children.
+so exactly $j$ edges join $r$ to its [children](#def-tree-child).
 
 :::
