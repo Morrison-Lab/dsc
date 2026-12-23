@@ -6,7 +6,7 @@ Equivalence relations, equivalence classes, and the partitions they make
 
 Published
 
-Last modified: 2026-12-23 05:52:19 (PST)
+Last modified: 2026-12-23 06:02:30 (PST)
 
 > **NOTE:**
 >
@@ -32,13 +32,19 @@ Last modified: 2026-12-23 05:52:19 (PST)
 
 > **NOTE:**
 >
-> **Example 1 (Having the same length is an equivalence relation)** The relation $\sim$ of [Exercise 1](#exr-same-length) is an equivalence relation ([Definition 1](#def-equivalence-relation)). Write $\operatorname{len}(a)$ for the length of the word $a$, its number of letters, as for the length of a list ([Definition 7 in Recursion (Mathematics for Computational Sciences)](https://morrison-lab.github.io/mcs/chapters/recursion.html#def-list-length)), so that $a \sim b$ means $\operatorname{len}(a) = \operatorname{len}(b)$.
+> **Example 1 (Having the same length is an equivalence relation)** The relation $\sim$ of [Exercise 1](#exr-same-length) is an equivalence relation ([Definition 1](#def-equivalence-relation)). Let ${\operatorname{len}\mathopen{}\left(a\right)\mathclose{}}$ denote the length of the word $a$, its number of letters, as for the length of a list ([Definition 7 in Recursion (Mathematics for Computational Sciences)](https://morrison-lab.github.io/mcs/chapters/recursion.html#def-list-length)), so that $a \sim b$ means ${\operatorname{len}\mathopen{}\left(a\right)\mathclose{}} = {\operatorname{len}\mathopen{}\left(b\right)\mathclose{}}$.
 >
-> **Reflexive.** For each word $a$, $\operatorname{len}(a) = \operatorname{len}(a)$, so $a \sim a$ ([Definition: Reflexive relation](../chapters/relation-properties.llms.md#def-reflexive)).
+> **Reflexive.** For each word $a$, ${\operatorname{len}\mathopen{}\left(a\right)\mathclose{}} = {\operatorname{len}\mathopen{}\left(a\right)\mathclose{}}$, so $a \sim a$, and $\sim$ is [reflexive](../chapters/relation-properties.llms.md#def-reflexive).
 >
-> **Symmetric.** If $\operatorname{len}(a) = \operatorname{len}(b)$, then $\operatorname{len}(b) = \operatorname{len}(a)$, so $a \sim b$ implies $b \sim a$ ([Definition: Symmetric relation](../chapters/relation-properties.llms.md#def-symmetric-relation)).
+> **Symmetric.** If ${\operatorname{len}\mathopen{}\left(a\right)\mathclose{}} = {\operatorname{len}\mathopen{}\left(b\right)\mathclose{}}$, then ${\operatorname{len}\mathopen{}\left(b\right)\mathclose{}} = {\operatorname{len}\mathopen{}\left(a\right)\mathclose{}}$, so $a \sim b$ implies $b \sim a$, and $\sim$ is [symmetric](../chapters/relation-properties.llms.md#def-symmetric-relation).
 >
-> **Transitive.** If $\operatorname{len}(a) = \operatorname{len}(b)$ and $\operatorname{len}(b) = \operatorname{len}(c)$, then $\operatorname{len}(a) = \operatorname{len}(c)$ ([Theorem 1 in Equalities, Inequalities and Minimizers (Math for Data Science)](https://morrison-lab.github.io/mds/algebra-basics.html#thm-equal-trans)), so $a \sim b$ and $b \sim c$ imply $a \sim c$ ([Definition: Transitive relation](../chapters/relation-properties.llms.md#def-transitive)).
+> **Transitive.** If ${\operatorname{len}\mathopen{}\left(a\right)\mathclose{}} = {\operatorname{len}\mathopen{}\left(b\right)\mathclose{}}$ and ${\operatorname{len}\mathopen{}\left(b\right)\mathclose{}} = {\operatorname{len}\mathopen{}\left(c\right)\mathclose{}}$, then ${\operatorname{len}\mathopen{}\left(a\right)\mathclose{}} = {\operatorname{len}\mathopen{}\left(c\right)\mathclose{}}$ ([Theorem 1 in Equalities, Inequalities and Minimizers (Math for Data Science)](https://morrison-lab.github.io/mds/algebra-basics.html#thm-equal-trans)), so $a \sim b$ and $b \sim c$ imply $a \sim c$, and $\sim$ is [transitive](../chapters/relation-properties.llms.md#def-transitive).
+>
+> [Figure 1](#fig-same-length) draws $\sim$ on the set $K$ of [Exercise 1](#exr-same-length) as a [directed graph](../chapters/relations.llms.md#def-relation-digraph). The arrow from each word to itself shows that $\sim$ is reflexive, and each arrow between two words has a partner pointing back, since $\sim$ is symmetric.
+>
+> [![A directed graph on the six words if, let, list, cond, cons, and define. Every word has an arrow to itself. The words list, cond, and cons form a triangle with arrows both ways along each side. No arrow joins any other pair of words.](../images/relations-same-length-graph.svg)](../images/relations-same-length-graph.svg "Figure 1: The relation “has the same length as” on K, drawn as a directed graph.")
+>
+> Figure 1: The [relation](https://morrison-lab.github.io/mcs/chapters/functions.html#def-relation) “has the same length as” on $K$, drawn as a [directed graph](../chapters/relations.llms.md#def-relation-digraph).
 >
 > The relation $T$ of [Example: Words that share a letter](../chapters/relation-properties.llms.md#exm-shares-letter) is not an equivalence relation, since it is not transitive ([Example: Transitive or not](../chapters/relation-properties.llms.md#exm-transitive-or-not)).
 
@@ -141,11 +147,11 @@ Last modified: 2026-12-23 05:52:19 (PST)
 
 > **NOTE:**
 >
-> **Example 5 (Drawing the classes of “has the same length as”)** [Figure 1](#fig-same-length-classes) draws the [relation](https://morrison-lab.github.io/mcs/chapters/functions.html#def-relation) $\sim$ of [Example 1](#exm-same-length) as a [directed graph](../chapters/relations.llms.md#def-relation-digraph). A dashed line goes around each of the four [classes](#def-equivalence-class) from [Example 4](#exm-equivalence-classes).
+> **Example 5 (Drawing the classes of “has the same length as”)** [Figure 2](#fig-same-length-classes) draws the [relation](https://morrison-lab.github.io/mcs/chapters/functions.html#def-relation) $\sim$ of [Example 1](#exm-same-length) as a [directed graph](../chapters/relations.llms.md#def-relation-digraph). A dashed line goes around each of the four [classes](#def-equivalence-class) from [Example 4](#exm-equivalence-classes).
 >
-> [![A directed graph on the six words if, let, list, cond, cons, and define. Every word has a loop. The words list, cond, and cons form a triangle with arrows both ways along each side. No arrow joins any other pair of words. Dashed ovals enclose the four classes: if alone, let alone, define alone, and the triangle of list, cond, and cons.](../images/relations-same-length.svg)](../images/relations-same-length.svg "Figure 1: The relation “has the same length as” on K, with each of its four equivalence classes circled.")
+> [![A directed graph on the six words if, let, list, cond, cons, and define. Every word has a loop. The words list, cond, and cons form a triangle with arrows both ways along each side. No arrow joins any other pair of words. Dashed ovals enclose the four classes: if alone, let alone, define alone, and the triangle of list, cond, and cons.](../images/relations-same-length.svg)](../images/relations-same-length.svg "Figure 2: The relation “has the same length as” on K, with each of its four equivalence classes circled.")
 >
-> Figure 1: The [relation](https://morrison-lab.github.io/mcs/chapters/functions.html#def-relation) “has the same length as” on $K$, with each of its four [equivalence classes](#def-equivalence-class) circled.
+> Figure 2: The [relation](https://morrison-lab.github.io/mcs/chapters/functions.html#def-relation) “has the same length as” on $K$, with each of its four [equivalence classes](#def-equivalence-class) circled.
 
 > **NOTE:**
 >
@@ -176,11 +182,11 @@ Last modified: 2026-12-23 05:52:19 (PST)
 >
 > $${\mathopen{}\left\{\text{if}\right\}\mathclose{}}, \quad {\mathopen{}\left\{\text{let}, \text{list}\right\}\mathclose{}}, \quad {\mathopen{}\left\{\text{cond}, \text{cons}\right\}\mathclose{}}, \quad {\mathopen{}\left\{\text{define}\right\}\mathclose{}}.$$
 >
-> Every word of $K$ is in one of them, and no word is in two, as the boxes of [Figure 2](#fig-first-letter-groups) show.
+> Every word of $K$ is in one of them, and no word is in two, as the boxes of [Figure 3](#fig-first-letter-groups) show.
 >
-> [![The six words if, let, list, cond, cons, and define in a row. Four outlined boxes hold them: if alone, let with list, cond with cons, and define alone. No two boxes overlap, and every word is in a box.](../images/relations-partition-first-letter.svg)](../images/relations-partition-first-letter.svg "Figure 2: The words of K in four groups, one for each first letter.")
+> [![The six words if, let, list, cond, cons, and define in a row. Four outlined boxes hold them: if alone, let with list, cond with cons, and define alone. No two boxes overlap, and every word is in a box.](../images/relations-partition-first-letter.svg)](../images/relations-partition-first-letter.svg "Figure 3: The words of K in four groups, one for each first letter.")
 >
-> Figure 2: The words of $K$ in four groups, one for each first letter.
+> Figure 3: The words of $K$ in four groups, one for each first letter.
 
 > **NOTE:**
 >
@@ -203,17 +209,17 @@ Last modified: 2026-12-23 05:52:19 (PST)
 
 > **NOTE:**
 >
-> **Example 8 (Drawing two collections that are not partitions)** [Figure 3](#fig-set-partition) draws the two collections of [Example 7](#exm-set-partition) that are not [partitions](#def-set-partition) of $K$. In [Figure 3 (a)](#fig-set-partition-overlap), let is in two boxes. In [Figure 3 (b)](#fig-set-partition-gap), define is in no box.
+> **Example 8 (Drawing two collections that are not partitions)** [Figure 4](#fig-set-partition) draws the two collections of [Example 7](#exm-set-partition) that are not [partitions](#def-set-partition) of $K$. In [Figure 4 (a)](#fig-set-partition-overlap), let is in two boxes. In [Figure 4 (b)](#fig-set-partition-gap), define is in no box.
 >
-> [![The six words if, let, list, cond, cons, and define in a row. A solid box holds if and let. A dashed box holds let, list, cond, cons, and define, so the two boxes overlap at let.](../images/relations-partition-overlap.svg)](../images/relations-partition-overlap.svg "Figure 3 (a): The sets overlap: let is in both boxes.")
+> [![The six words if, let, list, cond, cons, and define in a row. A solid box holds if and let. A dashed box holds let, list, cond, cons, and define, so the two boxes overlap at let.](../images/relations-partition-overlap.svg)](../images/relations-partition-overlap.svg "Figure 4 (a): The sets overlap: let is in both boxes.")
 >
 > \(a\) The sets overlap: let is in both boxes.
 >
-> [![The same six words. Three boxes hold if alone, let with list, and cond with cons. The word define stands outside every box, labeled in no set.](../images/relations-partition-gap.svg)](../images/relations-partition-gap.svg "Figure 3 (b): The sets leave a gap: define is in no box.")
+> [![The same six words. Three boxes hold if alone, let with list, and cond with cons. The word define stands outside every box, labeled in no set.](../images/relations-partition-gap.svg)](../images/relations-partition-gap.svg "Figure 4 (b): The sets leave a gap: define is in no box.")
 >
 > \(b\) The sets leave a gap: define is in no box.
 >
-> Figure 3: Two collections of subsets of the set $K$ of words that are not [partitions](#def-set-partition) of $K$.
+> Figure 4: Two collections of subsets of the set $K$ of words that are not [partitions](#def-set-partition) of $K$.
 
 > **NOTE:**
 >
@@ -274,11 +280,11 @@ Last modified: 2026-12-23 05:52:19 (PST)
 
 > **NOTE:**
 >
-> **Example 10 (Drawing the three classes of congruence modulo 3)** [Figure 4](#fig-mod-three-classes) puts each integer from $-6$ to $8$ in the row of its set from [Example 9](#exm-congruence-mod-three-classes).
+> **Example 10 (Drawing the three classes of congruence modulo 3)** [Figure 5](#fig-mod-three-classes) puts each integer from $-6$ to $8$ in the row of its set from [Example 9](#exm-congruence-mod-three-classes).
 >
-> [![Three rows of integers, labeled R0, R1, and R2, each in its own outlined box. Each integer from -6 to 8 sits in exactly one row, lined up with its place on the number line. R0 holds -6, -3, 0, 3, and 6. R1 holds -5, -2, 1, 4, and 7. R2 holds -4, -1, 2, 5, and 8. Each row ends with an ellipsis on both sides, since it goes on forever.](../images/relations-mod-three.svg)](../images/relations-mod-three.svg "Figure 4: The integers from -6 to 8, each in the one set R_0, R_1, or R_2 that holds it.")
+> [![Three rows of integers, labeled R0, R1, and R2, each in its own outlined box. Each integer from -6 to 8 sits in exactly one row, lined up with its place on the number line. R0 holds -6, -3, 0, 3, and 6. R1 holds -5, -2, 1, 4, and 7. R2 holds -4, -1, 2, 5, and 8. Each row ends with an ellipsis on both sides, since it goes on forever.](../images/relations-mod-three.svg)](../images/relations-mod-three.svg "Figure 5: The integers from -6 to 8, each in the one set R_0, R_1, or R_2 that holds it.")
 >
-> Figure 4: The integers from $-6$ to $8$, each in the one set $R_0$, $R_1$, or $R_2$ that holds it.
+> Figure 5: The integers from $-6$ to $8$, each in the one set $R_0$, $R_1$, or $R_2$ that holds it.
 
 > **NOTE:**
 >
@@ -286,17 +292,17 @@ Last modified: 2026-12-23 05:52:19 (PST)
 
 > **NOTE:**
 >
-> **Example 12 (Drawing two partitions of the same set)** [Figure 5](#fig-two-partitions) draws the two [partitions](#def-set-partition) of [Example 11](#exm-first-letter) side by side. [Figure 5 (a)](#fig-two-partitions-letter) puts let in a box with list. [Figure 5 (b)](#fig-two-partitions-length) puts let in a box of its own, and list, cond, and cons in one box.
+> **Example 12 (Drawing two partitions of the same set)** [Figure 6](#fig-two-partitions) draws the two [partitions](#def-set-partition) of [Example 11](#exm-first-letter) side by side. [Figure 6 (a)](#fig-two-partitions-letter) puts let in a box with list. [Figure 6 (b)](#fig-two-partitions-length) puts let in a box of its own, and list, cond, and cons in one box.
 >
-> [![The six words if, let, list, cond, cons, and define in a row, in four boxes: if alone, let with list, cond with cons, and define alone.](../images/relations-partition-first-letter.svg)](../images/relations-partition-first-letter.svg "Figure 5 (a): The classes of “starts with the same letter as”.")
+> [![The six words if, let, list, cond, cons, and define in a row, in four boxes: if alone, let with list, cond with cons, and define alone.](../images/relations-partition-first-letter.svg)](../images/relations-partition-first-letter.svg "Figure 6 (a): The classes of “starts with the same letter as”.")
 >
 > \(a\) The classes of “starts with the same letter as”.
 >
-> [![The same six words in four boxes: if alone, let alone, define alone, and list, cond, and cons together.](../images/relations-partition-length.svg)](../images/relations-partition-length.svg "Figure 5 (b): The classes of “has the same length as”.")
+> [![The same six words in four boxes: if alone, let alone, define alone, and list, cond, and cons together.](../images/relations-partition-length.svg)](../images/relations-partition-length.svg "Figure 6 (b): The classes of “has the same length as”.")
 >
 > \(b\) The classes of “has the same length as”.
 >
-> Figure 5: Two [partitions](#def-set-partition) of the set $K$ of words, each from its own [equivalence relation](#def-equivalence-relation). Both have four sets, but only if and define are alone in both.
+> Figure 6: Two [partitions](#def-set-partition) of the set $K$ of words, each from its own [equivalence relation](#def-equivalence-relation). Both have four sets, but only if and define are alone in both.
 
 # Definitions on this page
 
