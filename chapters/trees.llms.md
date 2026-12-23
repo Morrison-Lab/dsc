@@ -6,7 +6,7 @@ Trees as connected graphs with no cycles, the unique path between two vertices, 
 
 Published
 
-Last modified: 2026-12-23 11:20:27 (PST)
+Last modified: 2026-12-23 12:03:54 (PST)
 
 What this page builds on in CSCI 201: arrows lead from earlier topics to this page's topics, in bold. A solid arrow joins two CSCI 201 topics in the order the notes teach them. A dashed arrow is an inferred link: the later topic uses the earlier one, but no syllabus or catalog description links them. Each box's color names the notes site that teaches it: blue for Math for Computer Science, green for Introduction to Functional Programming, and orange for Discrete Structures for Computing. See the [full topic map](https://morrison-lab.github.io/csci201/chapters/topic-map.html).
 
@@ -138,7 +138,7 @@ flowchart TB
 
 > **NOTE:**
 >
-> *Remark 2* (Why [Theorem 1](#thm-tree-paths) needs no loops). The graph with one vertex and one loop ([Definition: Loop](../chapters/graphs.llms.md#def-graph-loop)) shows that the condition of no loops in [Theorem 1](#thm-tree-paths) is needed: its only path ([Definition: Path](../chapters/walks.llms.md#def-graph-path)) from its vertex to itself is the path of length 0, but the loop is a cycle ([Remark 1](#rem-tree-simple)), so the graph is not a tree ([Definition 1](#def-tree)).
+> *Remark 2* (A graph with a loop can have unique paths without being a tree). The graph with one vertex and one loop ([Definition: Loop](../chapters/graphs.llms.md#def-graph-loop)) shows that the condition of no loops in [Theorem 1](#thm-tree-paths) is needed: its only path ([Definition: Path](../chapters/walks.llms.md#def-graph-path)) from its vertex to itself is the path of length 0, but the loop is a cycle ([Remark 1](#rem-tree-simple)), so the graph is not a tree ([Definition 1](#def-tree)).
 
 > **NOTE:**
 >
