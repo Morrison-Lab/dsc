@@ -6,7 +6,7 @@ Reflexive, symmetric, antisymmetric and transitive relations, and checking them 
 
 Published
 
-Last modified: 2026-12-23 11:10:17 (PST)
+Last modified: 2026-12-23 11:20:27 (PST)
 
 > **NOTE:**
 >
@@ -156,6 +156,18 @@ Last modified: 2026-12-23 11:10:17 (PST)
 
 > **NOTE:**
 >
+> **Exercise 2 (Comparing powers of 2 by “divides”)** By [Example 9](#exm-partial-orders), “[divides](https://morrison-lab.github.io/mcs/chapters/divisibility.html#def-divides)” is a [partial order](#def-partial-order) on ${\mathbb{Z}_{> 0}}$, so it is one on the smaller set ${\mathopen{}\left\{1, 2, 4, 8\right\}\mathclose{}}$ too.
+>
+> Is it a [total order](#def-total-order) on ${\mathopen{}\left\{1, 2, 4, 8\right\}\mathclose{}}$?
+
+> **NOTE:**
+>
+> *Solution 2*. Yes, it is a [total order](#def-total-order). Each number after the first is 2 times the one before it, so $1 \mid 2$, $2 \mid 4$, and $4 \mid 8$. “Divides” is [transitive](#def-transitive), so every number in the list divides all of the later ones. Each number also divides itself. So of any two of these numbers, one divides the other.
+>
+> On all of ${\mathbb{Z}_{> 0}}$ it is not a total order, because of pairs such as 2 and 3 ([Example 10](#exm-total-orders)).
+
+> **NOTE:**
+>
 > **Definition 7 (Hasse diagram)** Let $R$ be a [partial order](#def-partial-order) on a finite set $S$. For distinct elements $a$ and $b$ of $S$ with ${a} \mathrel{R} {b}$, say that $a$ is below $b$. The **Hasse diagram** of $R$ draws each element of $S$ as a point, with each element higher on the page than every element below it [\[9\]](#ref-wiktionary_hasse_diagram). It draws a line from $a$ up to $b$ exactly when $a$ is below $b$ and no element $c$ of $S$ has $a$ below $c$ and $c$ below $b$.
 
 > **NOTE:**
@@ -170,7 +182,7 @@ Last modified: 2026-12-23 11:10:17 (PST)
 
 > **NOTE:**
 >
-> **Exercise 2 (Looking up a pair)** In Racket, the relation $B$ of [Example: The relation “beats”](../chapters/relations.llms.md#exm-beats) can be stored as a list of two-element lists:
+> **Exercise 3 (Looking up a pair)** In Racket, the relation $B$ of [Example: The relation “beats”](../chapters/relations.llms.md#exm-beats) can be stored as a list of two-element lists:
 >
 > ``` racket
 > (define beats
@@ -183,7 +195,7 @@ Last modified: 2026-12-23 11:10:17 (PST)
 
 > **NOTE:**
 >
-> *Solution 2*. Yes. The list `(list 'rock 'paper)` is not an element of `beats`, since rock does not beat paper ([Solution 1](#sol-beats-transitive)), so `member` returns `#f`. When `x` is an element of `L`, `member` returns the part of `L` that starts at `x`, which is not `#f`, as the second of these two calls shows:
+> *Solution 3*. Yes. The list `(list 'rock 'paper)` is not an element of `beats`, since rock does not beat paper ([Solution 1](#sol-beats-transitive)), so `member` returns `#f`. When `x` is an element of `L`, `member` returns the part of `L` that starts at `x`, which is not `#f`, as the second of these two calls shows:
 >
 > ``` racket
 > (member (list 'rock 'paper) beats)

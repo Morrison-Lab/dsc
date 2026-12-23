@@ -276,7 +276,7 @@
 <div class="quarto-title-authors">
 </div>
 
-  <p class="date">Last modified: 2026-12-23 11:10:17 (PST)</p>
+  <p class="date">Last modified: 2026-12-23 11:20:27 (PST)</p>
 </section>
 <section class="slide level2">
 
@@ -505,6 +505,22 @@ f(1) = p, \quad f(2) = r, \quad f(3) = t, \quad f(4) = q, \quad f(5) = s.
 </section>
 <section class="slide level2">
 
+<div id="exm-same-network-figure" class="theorem example">
+<p><span class="theorem-title"><strong>Example 7 (Drawing the two networks)</strong></span> <a href="#/fig-same-network" class="quarto-xref">Figure&nbsp;3</a> draws the <a href="../chapters/graphs.html#def-graph-vertices-edges">graphs</a> <span class="math inline">\(G\)</span> and <span class="math inline">\(H\)</span> of <a href="#/exm-same-network" class="quarto-xref">Example&nbsp;6</a>, each with its names in order, clockwise from the top. <span class="math inline">\(G\)</span> looks like a pentagon and <span class="math inline">\(H\)</span> looks like a star, but the <a href="#/def-isomorphism">isomorphism</a> of <a href="#/exm-same-network" class="quarto-xref">Example&nbsp;6</a> sends the <a href="../chapters/graphs.html#def-graph-vertices-edges">edges</a> of one to the edges of the other.</p>
+<div id="fig-same-network" class="quarto-float quarto-figure quarto-figure-center" alt="Two graphs with five vertices each, placed around a circle. On the left, the vertices 1 to 5 are joined in order to make a pentagon: 1 to 2, 2 to 3, 3 to 4, 4 to 5, and 5 to 1. On the right, the vertices p, q, r, s, and t are joined to make a five-pointed star: p to r, r to t, t to q, q to s, and s to p.">
+<figure class="quarto-float quarto-float-fig">
+<figcaption class="quarto-float-caption-top quarto-float-caption quarto-float-fig" id="fig-same-network-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+Figure&nbsp;3: Two <a href="#/def-isomorphism">isomorphic</a> <a href="../chapters/graphs.html#def-graph-vertices-edges">graphs</a>: <span class="math inline">\(G\)</span> on the left and <span class="math inline">\(H\)</span> on the right.
+</figcaption>
+<div aria-describedby="fig-same-network-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+<a href="../images/graphs-same-network.svg" class="lightbox" data-gallery="quarto-lightbox-gallery-3" title="Figure&nbsp;3: Two isomorphic graphs: G on the left and H on the right."><img data-src="../images/graphs-same-network.svg" style="width:62.0%" alt="Two graphs with five vertices each, placed around a circle. On the left, the vertices 1 to 5 are joined in order to make a pentagon: 1 to 2, 2 to 3, 3 to 4, 4 to 5, and 5 to 1. On the right, the vertices p, q, r, s, and t are joined to make a five-pointed star: p to r, r to t, t to q, q to s, and s to p."></a>
+</div>
+</figure>
+</div>
+</div>
+</section>
+<section class="slide level2">
+
 <div id="thm-isomorphism-invariants" class="theorem">
 <p><span class="theorem-title"><strong>Theorem 1 (What an isomorphism keeps)</strong></span> Let <span class="math inline">\(f\)</span> be an isomorphism (<a href="#/def-isomorphism" class="quarto-xref">Definition&nbsp;6</a>) from a simple graph <span class="math inline">\(G = (V_G, E_G)\)</span> to a simple graph <span class="math inline">\(H = (V_H, E_H)\)</span>. Then</p>
 <ul>
@@ -519,7 +535,7 @@ f(1) = p, \quad f(2) = r, \quad f(3) = t, \quad f(4) = q, \quad f(5) = s.
 <section class="slide level2">
 
 <div id="exm-path-or-star" class="theorem example">
-<p><span class="theorem-title"><strong>Example 7 (A path and a star are not isomorphic)</strong></span> &nbsp;</p>
+<p><span class="theorem-title"><strong>Example 8 (A path and a star are not isomorphic)</strong></span> &nbsp;</p>
 <!-- no-figure: two graphs of three edges each, given by their edge lists -->
 <p>Let <span class="math inline">\(P\)</span> have the vertices <span class="math inline">\(a\)</span>, <span class="math inline">\(b\)</span>, <span class="math inline">\(c\)</span> and <span class="math inline">\(d\)</span> and the edges <span class="math inline">\({\mathopen{}\left\{a, b\right\}\mathclose{}}\)</span>, <span class="math inline">\({\mathopen{}\left\{b, c\right\}\mathclose{}}\)</span> and <span class="math inline">\({\mathopen{}\left\{c, d\right\}\mathclose{}}\)</span>. Let <span class="math inline">\(S\)</span> have the vertices <span class="math inline">\(w\)</span>, <span class="math inline">\(x\)</span>, <span class="math inline">\(y\)</span> and <span class="math inline">\(z\)</span> and the edges <span class="math inline">\({\mathopen{}\left\{w, x\right\}\mathclose{}}\)</span>, <span class="math inline">\({\mathopen{}\left\{w, y\right\}\mathclose{}}\)</span> and <span class="math inline">\({\mathopen{}\left\{w, z\right\}\mathclose{}}\)</span>. Both have four vertices and three edges. But <span class="math inline">\(w\)</span> has degree 3 in <span class="math inline">\(S\)</span> (<a href="../chapters/graphs.html#def-degree">Definition: Degree</a>). No vertex of <span class="math inline">\(P\)</span> has degree 3: the degrees in <span class="math inline">\(P\)</span> are <span class="math inline">\(2\)</span>, <span class="math inline">\(2\)</span>, <span class="math inline">\(1\)</span> and <span class="math inline">\(1\)</span>. An isomorphism <span class="math inline">\(f\)</span> from <span class="math inline">\(P\)</span> to <span class="math inline">\(S\)</span> would need a vertex <span class="math inline">\(v\)</span> of <span class="math inline">\(P\)</span> with <span class="math inline">\(f(v) = w\)</span>, and then <span class="math inline">\(\deg(v) = \deg(w) = 3\)</span> by <a href="#/thm-isomorphism-invariants" class="quarto-xref">Theorem&nbsp;1</a>. So <span class="math inline">\(P\)</span> and <span class="math inline">\(S\)</span> are not isomorphic.</p>
 <p>To show that two graphs are isomorphic, give an isomorphism and check it. To show that they are not, find an invariant on which they differ, as here. Trying every bijection takes too long: four vertices already have <span class="math inline">\(4! = 24\)</span> of them.</p>
@@ -568,7 +584,7 @@ f(1) = p, \quad f(2) = r, \quad f(3) = t, \quad f(4) = q, \quad f(5) = s.
 <section class="slide level2">
 
 <div id="exm-adjacency-list" class="theorem example">
-<p><span class="theorem-title"><strong>Example 8 (Two adjacency lists)</strong></span> The adjacency list (<a href="#/def-adjacency-list" class="quarto-xref">Definition&nbsp;7</a>) of the office graph (<a href="../chapters/graphs.html#exm-office-graph">Example: The office graph</a>), on the left, and of the web pages (<a href="../chapters/graphs.html#exm-web-links">Example: Links between web pages</a>), on the right, are</p>
+<p><span class="theorem-title"><strong>Example 9 (Two adjacency lists)</strong></span> The adjacency list (<a href="#/def-adjacency-list" class="quarto-xref">Definition&nbsp;7</a>) of the office graph (<a href="../chapters/graphs.html#exm-office-graph">Example: The office graph</a>), on the left, and of the web pages (<a href="../chapters/graphs.html#exm-web-links">Example: Links between web pages</a>), on the right, are</p>
 <div class="columns">
 <div class="column" style="width:50%;">
 <table class="caption-top">
@@ -650,7 +666,7 @@ f(1) = p, \quad f(2) = r, \quad f(3) = t, \quad f(4) = q, \quad f(5) = s.
 <section class="slide level2">
 
 <div id="exm-adjacency-matrix" class="theorem example">
-<p><span class="theorem-title"><strong>Example 9 (The adjacency matrix of the office graph)</strong></span> With its vertices in the order <span class="math inline">\(a, b, c, d, e, f\)</span>, the office graph (<a href="../chapters/graphs.html#exm-office-graph">Example: The office graph</a>) has the adjacency matrix (<a href="#/def-adjacency-matrix" class="quarto-xref">Definition&nbsp;8</a>)</p>
+<p><span class="theorem-title"><strong>Example 10 (The adjacency matrix of the office graph)</strong></span> With its vertices in the order <span class="math inline">\(a, b, c, d, e, f\)</span>, the office graph (<a href="../chapters/graphs.html#exm-office-graph">Example: The office graph</a>) has the adjacency matrix (<a href="#/def-adjacency-matrix" class="quarto-xref">Definition&nbsp;8</a>)</p>
 <p><span class="math display">\[
 A_G =
 \begin{bmatrix}
@@ -673,7 +689,7 @@ A_G =
 <section class="slide level2">
 
 <div id="exm-konigsberg-matrix" class="theorem example">
-<p><span class="theorem-title"><strong>Example 10 (Counting parallel edges)</strong></span> With its vertices in the order <span class="math inline">\(A, B, C, D\)</span>, the bridge graph of <a href="../chapters/graphs.html#exm-konigsberg">Example: The bridges of Königsberg</a> has the adjacency matrix (<a href="#/def-adjacency-matrix" class="quarto-xref">Definition&nbsp;8</a>)</p>
+<p><span class="theorem-title"><strong>Example 11 (Counting parallel edges)</strong></span> With its vertices in the order <span class="math inline">\(A, B, C, D\)</span>, the bridge graph of <a href="../chapters/graphs.html#exm-konigsberg">Example: The bridges of Königsberg</a> has the adjacency matrix (<a href="#/def-adjacency-matrix" class="quarto-xref">Definition&nbsp;8</a>)</p>
 <p><span class="math display">\[
 \begin{bmatrix}
 0 &amp; 2 &amp; 2 &amp; 1
@@ -691,7 +707,7 @@ A_G =
 <section class="slide level2">
 
 <div id="exm-web-matrix" class="theorem example">
-<p><span class="theorem-title"><strong>Example 11 (The adjacency matrix of a directed graph)</strong></span> With its vertices in the order home, about, blog, contact, the directed graph of <a href="../chapters/graphs.html#exm-web-links">Example: Links between web pages</a> has the adjacency matrix (<a href="#/def-adjacency-matrix" class="quarto-xref">Definition&nbsp;8</a>)</p>
+<p><span class="theorem-title"><strong>Example 12 (The adjacency matrix of a directed graph)</strong></span> With its vertices in the order home, about, blog, contact, the directed graph of <a href="../chapters/graphs.html#exm-web-links">Example: Links between web pages</a> has the adjacency matrix (<a href="#/def-adjacency-matrix" class="quarto-xref">Definition&nbsp;8</a>)</p>
 <p><span class="math display">\[
 \begin{bmatrix}
 0 &amp; 1 &amp; 1 &amp; 0

@@ -6,7 +6,7 @@ A function as a relation with one output for each input, and injective, surjecti
 
 Published
 
-Last modified: 2026-12-23 11:10:17 (PST)
+Last modified: 2026-12-23 11:20:27 (PST)
 
 > **NOTE:**
 >
@@ -280,7 +280,7 @@ Last modified: 2026-12-23 11:10:17 (PST)
 
 > **NOTE:**
 >
-> **Example 15 (Drawing two bijective functions)** [Figure 5](#fig-bijective) draws the [bijective functions](#def-bijective) $\operatorname{flip}$ of [Example 13](#exm-bijective-or-not) and $b$ of [Example 14](#exm-bijective-game). In [Figure 5 (a)](#fig-bijective-flip) and in [Figure 5 (b)](#fig-bijective-b), every output receives exactly one arrow, so each output is paired with exactly one input. [Figure 3 (b)](#fig-injective-len) and [Figure 4 (b)](#fig-surjective-len) show the two ways $\operatorname{len}_K$ fails.
+> **Example 15 (Drawing two bijective functions)** [Figure 5](#fig-bijective) draws the [bijective functions](#def-bijective) $\operatorname{flip}$ of [Example 13](#exm-bijective-or-not) and $b$ of [Example 14](#exm-bijective-game). In both diagrams, every output receives exactly one arrow, so each output is paired with exactly one input. [Figure 3 (b)](#fig-injective-len) and [Figure 4 (b)](#fig-surjective-len) show the two ways $\operatorname{len}_K$ fails.
 >
 > [![Arrow diagram from the four strings 00, 01, 10, and 11 to the same four strings. 00 goes to 11, 01 to 10, 10 to 01, and 11 to 00, so each output receives one arrow.](../images/functions-flip.svg)](../images/functions-flip.svg "Figure 5 (a): \operatorname{flip} on the strings of length 2.")
 >

@@ -6,7 +6,7 @@ Complete, cycle and bipartite graphs, subgraphs and induced subgraphs, isomorphi
 
 Published
 
-Last modified: 2026-12-23 11:10:17 (PST)
+Last modified: 2026-12-23 11:20:27 (PST)
 
 > **NOTE:**
 >
@@ -167,6 +167,14 @@ Last modified: 2026-12-23 11:10:17 (PST)
 
 > **NOTE:**
 >
+> **Example 7 (Drawing the two networks)** [Figure 3](#fig-same-network) draws the [graphs](../chapters/graphs.llms.md#def-graph-vertices-edges) $G$ and $H$ of [Example 6](#exm-same-network), each with its names in order, clockwise from the top. $G$ looks like a pentagon and $H$ looks like a star, but the [isomorphism](#def-isomorphism) of [Example 6](#exm-same-network) sends the [edges](../chapters/graphs.llms.md#def-graph-vertices-edges) of one to the edges of the other.
+>
+> [![Two graphs with five vertices each, placed around a circle. On the left, the vertices 1 to 5 are joined in order to make a pentagon: 1 to 2, 2 to 3, 3 to 4, 4 to 5, and 5 to 1. On the right, the vertices p, q, r, s, and t are joined to make a five-pointed star: p to r, r to t, t to q, q to s, and s to p.](../images/graphs-same-network.svg)](../images/graphs-same-network.svg "Figure 3: Two isomorphic graphs: G on the left and H on the right.")
+>
+> Figure 3: Two [isomorphic](#def-isomorphism) [graphs](../chapters/graphs.llms.md#def-graph-vertices-edges): $G$ on the left and $H$ on the right.
+
+> **NOTE:**
+>
 > **Theorem 1 (What an isomorphism keeps)** Let $f$ be an isomorphism ([Definition 6](#def-isomorphism)) from a simple graph $G = (V_G, E_G)$ to a simple graph $H = (V_H, E_H)$. Then
 >
 > - $G$ and $H$ have the same number of vertices;
@@ -195,7 +203,7 @@ Last modified: 2026-12-23 11:10:17 (PST)
 
 > **NOTE:**
 >
-> **Example 7 (A path and a star are not isomorphic)**  
+> **Example 8 (A path and a star are not isomorphic)**  
 >
 > Let $P$ have the vertices $a$, $b$, $c$ and $d$ and the edges ${\mathopen{}\left\{a, b\right\}\mathclose{}}$, ${\mathopen{}\left\{b, c\right\}\mathclose{}}$ and ${\mathopen{}\left\{c, d\right\}\mathclose{}}$. Let $S$ have the vertices $w$, $x$, $y$ and $z$ and the edges ${\mathopen{}\left\{w, x\right\}\mathclose{}}$, ${\mathopen{}\left\{w, y\right\}\mathclose{}}$ and ${\mathopen{}\left\{w, z\right\}\mathclose{}}$. Both have four vertices and three edges. But $w$ has degree 3 in $S$ ([Definition: Degree](../chapters/graphs.llms.md#def-degree)). No vertex of $P$ has degree 3: the degrees in $P$ are $2$, $2$, $1$ and $1$. An isomorphism $f$ from $P$ to $S$ would need a vertex $v$ of $P$ with $f(v) = w$, and then $\deg(v) = \deg(w) = 3$ by [Theorem 1](#thm-isomorphism-invariants). So $P$ and $S$ are not isomorphic.
 >
@@ -231,7 +239,7 @@ Last modified: 2026-12-23 11:10:17 (PST)
 
 > **NOTE:**
 >
-> **Example 8 (Two adjacency lists)** The adjacency list ([Definition 7](#def-adjacency-list)) of the office graph ([Example: The office graph](../chapters/graphs.llms.md#exm-office-graph)), on the left, and of the web pages ([Example: Links between web pages](../chapters/graphs.llms.md#exm-web-links)), on the right, are
+> **Example 9 (Two adjacency lists)** The adjacency list ([Definition 7](#def-adjacency-list)) of the office graph ([Example: The office graph](../chapters/graphs.llms.md#exm-office-graph)), on the left, and of the web pages ([Example: Links between web pages](../chapters/graphs.llms.md#exm-web-links)), on the right, are
 >
 > | Vertex | Neighbors |
 > |:------:|:---------:|
@@ -262,7 +270,7 @@ Last modified: 2026-12-23 11:10:17 (PST)
 
 > **NOTE:**
 >
-> **Example 9 (The adjacency matrix of the office graph)** With its vertices in the order $a, b, c, d, e, f$, the office graph ([Example: The office graph](../chapters/graphs.llms.md#exm-office-graph)) has the adjacency matrix ([Definition 8](#def-adjacency-matrix))
+> **Example 10 (The adjacency matrix of the office graph)** With its vertices in the order $a, b, c, d, e, f$, the office graph ([Example: The office graph](../chapters/graphs.llms.md#exm-office-graph)) has the adjacency matrix ([Definition 8](#def-adjacency-matrix))
 >
 > $$A_G =
 > \begin{bmatrix}
@@ -283,7 +291,7 @@ Last modified: 2026-12-23 11:10:17 (PST)
 
 > **NOTE:**
 >
-> **Example 10 (Counting parallel edges)** With its vertices in the order $A, B, C, D$, the bridge graph of [Example: The bridges of Königsberg](../chapters/graphs.llms.md#exm-konigsberg) has the adjacency matrix ([Definition 8](#def-adjacency-matrix))
+> **Example 11 (Counting parallel edges)** With its vertices in the order $A, B, C, D$, the bridge graph of [Example: The bridges of Königsberg](../chapters/graphs.llms.md#exm-konigsberg) has the adjacency matrix ([Definition 8](#def-adjacency-matrix))
 >
 > $$\begin{bmatrix}
 > 0 & 2 & 2 & 1
@@ -299,7 +307,7 @@ Last modified: 2026-12-23 11:10:17 (PST)
 
 > **NOTE:**
 >
-> **Example 11 (The adjacency matrix of a directed graph)** With its vertices in the order home, about, blog, contact, the directed graph of [Example: Links between web pages](../chapters/graphs.llms.md#exm-web-links) has the adjacency matrix ([Definition 8](#def-adjacency-matrix))
+> **Example 12 (The adjacency matrix of a directed graph)** With its vertices in the order home, about, blog, contact, the directed graph of [Example: Links between web pages](../chapters/graphs.llms.md#exm-web-links) has the adjacency matrix ([Definition 8](#def-adjacency-matrix))
 >
 > $$\begin{bmatrix}
 > 0 & 1 & 1 & 0

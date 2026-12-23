@@ -339,7 +339,7 @@
 <div class="quarto-title-authors">
 </div>
 
-  <p class="date">Last modified: 2026-12-23 11:10:17 (PST)</p>
+  <p class="date">Last modified: 2026-12-23 11:20:27 (PST)</p>
 </section><section class="slide level2"><!-- Registers the knitr engine for `racket` chunks (tools/racket-engine.R).
 Include it once, near the top of a chapter, before its first racket chunk.
 The paths are relative to chapters/, where knitr runs a chapter's chunks. --><div class="callout callout-note callout-titled callout-style-simple">
@@ -495,6 +495,14 @@ Figure&nbsp;1: The directed graph of the relation “shares a letter with” on 
 </ul>
 <!-- no-figure: each item names one pair of elements, and the Hasse diagram example draws the divisibility order -->
 </div>
+</section><section class="slide level2"><div id="exr-powers-of-two-order" class="theorem exercise">
+<p><span class="theorem-title"><strong>Exercise 2 (Comparing powers of 2 by “divides”)</strong></span> By <a href="#/exm-partial-orders" class="quarto-xref">Example&nbsp;9</a>, “<a href="https://morrison-lab.github.io/mcs/chapters/divisibility.html#def-divides" class="cross-site-xref">divides</a>” is a <a href="#/def-partial-order">partial order</a> on <span class="math inline">\({\mathbb{Z}_{&gt; 0}}\)</span>, so it is one on the smaller set <span class="math inline">\({\mathopen{}\left\{1, 2, 4, 8\right\}\mathclose{}}\)</span> too.</p>
+<p>Is it a <a href="#/def-total-order">total order</a> on <span class="math inline">\({\mathopen{}\left\{1, 2, 4, 8\right\}\mathclose{}}\)</span>?</p>
+</div>
+</section><section class="slide level2"><div id="sol-powers-of-two-order" class="proof solution">
+<p><span class="proof-title"><em>Solution 2</em>. </span>Yes, it is a <a href="#/def-total-order">total order</a>. Each number after the first is 2 times the one before it, so <span class="math inline">\(1 \mid 2\)</span>, <span class="math inline">\(2 \mid 4\)</span>, and <span class="math inline">\(4 \mid 8\)</span>. “Divides” is <a href="#/def-transitive">transitive</a>, so every number in the list divides all of the later ones. Each number also divides itself. So of any two of these numbers, one divides the other.</p>
+<p>On all of <span class="math inline">\({\mathbb{Z}_{&gt; 0}}\)</span> it is not a total order, because of pairs such as 2 and 3 (<a href="#/exm-total-orders" class="quarto-xref">Example&nbsp;10</a>).</p>
+</div>
 </section><section class="slide level2"><div id="def-hasse-diagram" class="theorem definition">
 <p><span class="theorem-title"><strong>Definition 7 (Hasse diagram)</strong></span> Let <span class="math inline">\(R\)</span> be a <a href="#/def-partial-order">partial order</a> on a finite set <span class="math inline">\(S\)</span>. For distinct elements <span class="math inline">\(a\)</span> and <span class="math inline">\(b\)</span> of <span class="math inline">\(S\)</span> with <span class="math inline">\({a} \mathrel{R} {b}\)</span>, say that <span class="math inline">\(a\)</span> is below <span class="math inline">\(b\)</span>. The <strong>Hasse diagram</strong> of <span class="math inline">\(R\)</span> draws each element of <span class="math inline">\(S\)</span> as a point, with each element higher on the page than every element below it <span class="citation" data-cites="wiktionary_hasse_diagram"><a href="#/references" role="doc-biblioref" onclick="">[9]</a></span>. It draws a line from <span class="math inline">\(a\)</span> up to <span class="math inline">\(b\)</span> exactly when <span class="math inline">\(a\)</span> is below <span class="math inline">\(b\)</span> and no element <span class="math inline">\(c\)</span> of <span class="math inline">\(S\)</span> has <span class="math inline">\(a\)</span> below <span class="math inline">\(c\)</span> and <span class="math inline">\(c\)</span> below <span class="math inline">\(b\)</span>.</p>
 </div>
@@ -513,7 +521,7 @@ Figure&nbsp;2: The <a href="#/def-hasse-diagram">Hasse diagram</a> of “divides
 <span class="header-section-number">3</span> Relations in Racket</h1>
 
 </section><section class="slide level2"><div id="exr-racket-member" class="theorem exercise">
-<p><span class="theorem-title"><strong>Exercise 2 (Looking up a pair)</strong></span> In Racket, the relation <span class="math inline">\(B\)</span> of <a href="../chapters/relations.html#exm-beats">Example: The relation “beats”</a> can be stored as a list of two-element lists:</p>
+<p><span class="theorem-title"><strong>Exercise 3 (Looking up a pair)</strong></span> In Racket, the relation <span class="math inline">\(B\)</span> of <a href="../chapters/relations.html#exm-beats">Example: The relation “beats”</a> can be stored as a list of two-element lists:</p>
 <div class="cell">
 <div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb1"><pre class="sourceCode numberSource racket number-lines code-with-copy"><code class="sourceCode racket"><span id="cb1-1"><a aria-label="1"></a><span class="op">(</span><span class="ex">define</span><span class="fu"> beats</span></span>
 <span id="cb1-2"><a aria-label="2"></a>  <span class="op">(</span><span class="kw">list</span> <span class="op">(</span><span class="kw">list</span> 'rock 'scissors<span class="op">)</span></span>
@@ -523,7 +531,7 @@ Figure&nbsp;2: The <a href="#/def-hasse-diagram">Hasse diagram</a> of “divides
 <p><code>(member x L)</code> returns <code>#f</code> when <code>x</code> is not an element of the list <code>L</code>. Does <code>(member (list 'rock 'paper) beats)</code> return <code>#f</code>?</p>
 </div>
 </section><section class="slide level2"><div id="sol-racket-member" class="proof solution">
-<p><span class="proof-title"><em>Solution 2</em>. </span>Yes. The list <code>(list 'rock 'paper)</code> is not an element of <code>beats</code>, since rock does not beat paper (<a href="#/sol-beats-transitive" class="quarto-xref">Solution&nbsp;1</a>), so <code>member</code> returns <code>#f</code>. When <code>x</code> is an element of <code>L</code>, <code>member</code> returns the part of <code>L</code> that starts at <code>x</code>, which is not <code>#f</code>, as the second of these two calls shows:</p>
+<p><span class="proof-title"><em>Solution 3</em>. </span>Yes. The list <code>(list 'rock 'paper)</code> is not an element of <code>beats</code>, since rock does not beat paper (<a href="#/sol-beats-transitive" class="quarto-xref">Solution&nbsp;1</a>), so <code>member</code> returns <code>#f</code>. When <code>x</code> is an element of <code>L</code>, <code>member</code> returns the part of <code>L</code> that starts at <code>x</code>, which is not <code>#f</code>, as the second of these two calls shows:</p>
 <div class="cell">
 <div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb2"><pre class="sourceCode numberSource racket number-lines code-with-copy"><code class="sourceCode racket"><span id="cb2-1"><a aria-label="1"></a><span class="op">(</span><span class="kw">member</span> <span class="op">(</span><span class="kw">list</span> 'rock 'paper<span class="op">)</span> beats<span class="op">)</span></span>
 <span id="cb2-2"><a aria-label="2"></a><span class="co">; #f</span></span>

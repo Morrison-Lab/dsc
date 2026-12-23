@@ -276,7 +276,7 @@
 <div class="quarto-title-authors">
 </div>
 
-  <p class="date">Last modified: 2026-12-23 11:10:17 (PST)</p>
+  <p class="date">Last modified: 2026-12-23 11:20:27 (PST)</p>
 </section>
 <section class="slide level2">
 
@@ -564,6 +564,22 @@ a, b \qquad a, c \qquad a, b, d \qquad a, c, e \qquad a, b, d, f
 (\text{plan}, \text{code}), \quad (\text{code}, \text{test}), \quad (\text{test}, \text{code}), \quad (\text{test}, \text{ship}),
 \]</span></p>
 <p>since after testing, the team either fixes the code or ships. It is weakly connected (<a href="#/def-weakly-connected" class="quarto-xref">Definition&nbsp;9</a>): ignoring the directions, the walk plan, code, test, ship visits every vertex, and the part of it between any two vertices, read in one direction or the other, is a walk between them. It is not strongly connected (<a href="#/def-strongly-connected" class="quarto-xref">Definition&nbsp;8</a>), since no edge starts at ship, so there is no walk from ship to any other step.</p>
+</div>
+</section>
+<section class="slide level2">
+
+<div id="exm-weakly-connected-figure" class="theorem example">
+<p><span class="theorem-title"><strong>Example 9 (Drawing the steps of a software project)</strong></span> <a href="#/fig-project-steps" class="quarto-xref">Figure&nbsp;3</a> draws the <a href="../chapters/graphs.html#def-directed-graph">directed graph</a> of <a href="#/exm-weakly-connected" class="quarto-xref">Example&nbsp;8</a>. Arrows go both ways between code and test, but no arrow leads back from ship.</p>
+<div id="fig-project-steps" class="quarto-float quarto-figure quarto-figure-center" alt="Four vertices in a row: plan, code, test, and ship. One arrow goes from plan to code, one from code to test, one back from test to code, and one from test to ship.">
+<figure class="quarto-float quarto-float-fig">
+<figcaption class="quarto-float-caption-top quarto-float-caption quarto-float-fig" id="fig-project-steps-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+Figure&nbsp;3: A <a href="../chapters/graphs.html#def-directed-graph">directed graph</a> that is <a href="#/def-weakly-connected">weakly connected</a> but not <a href="#/def-strongly-connected">strongly connected</a>.
+</figcaption>
+<div aria-describedby="fig-project-steps-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+<a href="../images/graphs-project-steps.svg" class="lightbox" data-gallery="quarto-lightbox-gallery-3" title="Figure&nbsp;3: A directed graph that is weakly connected but not strongly connected."><img data-src="../images/graphs-project-steps.svg" style="width:75.0%" alt="Four vertices in a row: plan, code, test, and ship. One arrow goes from plan to code, one from code to test, one back from test to code, and one from test to ship."></a>
+</div>
+</figure>
+</div>
 </div>
 </section></section>
 <section>

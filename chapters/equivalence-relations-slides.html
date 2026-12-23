@@ -276,7 +276,7 @@
 <div class="quarto-title-authors">
 </div>
 
-  <p class="date">Last modified: 2026-12-23 11:10:17 (PST)</p>
+  <p class="date">Last modified: 2026-12-23 11:20:27 (PST)</p>
 </section>
 <section class="slide level2">
 
@@ -472,6 +472,19 @@ Figure&nbsp;2: The <a href="https://morrison-lab.github.io/mcs/chapters/function
 <div id="thm-related-classes" class="theorem">
 <p><span class="theorem-title"><strong>Theorem 2 (Related elements have the same class)</strong></span> Let <span class="math inline">\(\sim\)</span> be an equivalence relation on a set <span class="math inline">\(S\)</span> (<a href="#/def-equivalence-relation" class="quarto-xref">Definition&nbsp;1</a>), and let <span class="math inline">\(a, b \in S\)</span>. Then <span class="math inline">\(a \sim b\)</span> if and only if <span class="math inline">\([a] = [b]\)</span> (<a href="#/def-equivalence-class" class="quarto-xref">Definition&nbsp;2</a>).</p>
 </div>
+</section>
+<section class="slide level2">
+
+<div id="exr-clock-classes" class="theorem exercise">
+<p><span class="theorem-title"><strong>Exercise 2 (Hours that look the same on a clock)</strong></span> Let <span class="math inline">\(H = {\mathopen{}\left\{0, 1, \ldots, 23\right\}\mathclose{}}\)</span> be the hours of a day. On <span class="math inline">\(H\)</span>, let <span class="math inline">\(a \sim b\)</span> when hours <span class="math inline">\(a\)</span> and <span class="math inline">\(b\)</span> look the same on a clock with 12 numbers. By <a href="#/thm-same-value" class="quarto-xref">Theorem&nbsp;1</a>, <span class="math inline">\(\sim\)</span> is an <a href="#/def-equivalence-relation">equivalence relation</a>.</p>
+<p>Find the <a href="#/def-equivalence-class">equivalence class</a> <span class="math inline">\([20]\)</span>.</p>
+</div>
+</section>
+<section class="slide level2">
+
+<div id="sol-clock-classes" class="proof solution">
+<p><span class="proof-title"><em>Solution 2</em>. </span>Hour 20 looks like hour 8, since the clock starts over at noon and hour 20 comes 8 hours after noon. No other hour of the day looks like 8, so the <a href="#/def-equivalence-class">equivalence class</a> is <span class="math inline">\([20] = {\mathopen{}\left\{8, 20\right\}\mathclose{}}\)</span>.</p>
+</div>
 </section></section>
 <section>
 <section id="sec-partitions" class="title-slide slide level1 center" data-number="2">
@@ -481,13 +494,13 @@ Figure&nbsp;2: The <a href="https://morrison-lab.github.io/mcs/chapters/function
 <section class="slide level2">
 
 <div id="exr-first-letter" class="theorem exercise">
-<p><span class="theorem-title"><strong>Exercise 2 (Grouping words by their first letter)</strong></span> Split the words of the set <span class="math inline">\(K\)</span> of <a href="#/exr-same-length" class="quarto-xref">Exercise&nbsp;1</a> into groups, so that each word is in exactly one group, and two words are in the same group exactly when they start with the same letter. List the groups.</p>
+<p><span class="theorem-title"><strong>Exercise 3 (Grouping words by their first letter)</strong></span> Split the words of the set <span class="math inline">\(K\)</span> of <a href="#/exr-same-length" class="quarto-xref">Exercise&nbsp;1</a> into groups, so that each word is in exactly one group, and two words are in the same group exactly when they start with the same letter. List the groups.</p>
 </div>
 </section>
 <section class="slide level2">
 
 <div id="sol-first-letter" class="proof solution">
-<p><span class="proof-title"><em>Solution 2</em>. </span>The first letters are i, l, c and d, which give four groups:</p>
+<p><span class="proof-title"><em>Solution 3</em>. </span>The first letters are i, l, c and d, which give four groups:</p>
 <p><span class="math display">\[
 {\mathopen{}\left\{\text{if}\right\}\mathclose{}}, \quad {\mathopen{}\left\{\text{let}, \text{list}\right\}\mathclose{}}, \quad {\mathopen{}\left\{\text{cond}, \text{cons}\right\}\mathclose{}}, \quad {\mathopen{}\left\{\text{define}\right\}\mathclose{}}.
 \]</span></p>
@@ -521,7 +534,7 @@ Figure&nbsp;3: The words of <span class="math inline">\(K\)</span> in four group
 <div id="exm-set-partition" class="theorem example">
 <p><span class="theorem-title"><strong>Example 7 (Partitions and collections that are not partitions)</strong></span> &nbsp;</p>
 <ul>
-<li>The four groups of <a href="#/sol-first-letter" class="quarto-xref">Solution&nbsp;2</a> are a partition (<a href="#/def-set-partition" class="quarto-xref">Definition&nbsp;3</a>) of <span class="math inline">\(K\)</span>.</li>
+<li>The four groups of <a href="#/sol-first-letter" class="quarto-xref">Solution&nbsp;3</a> are a partition (<a href="#/def-set-partition" class="quarto-xref">Definition&nbsp;3</a>) of <span class="math inline">\(K\)</span>.</li>
 <li>The collection <span class="math inline">\({\mathopen{}\left\{{\mathopen{}\left\{\text{if}, \text{let}\right\}\mathclose{}}, {\mathopen{}\left\{\text{let}, \text{list}, \text{cond}, \text{cons}, \text{define}\right\}\mathclose{}}\right\}\mathclose{}}\)</span> is not a partition of <span class="math inline">\(K\)</span>, since let is in both of its sets.</li>
 <li>The collection <span class="math inline">\({\mathopen{}\left\{{\mathopen{}\left\{\text{if}\right\}\mathclose{}}, {\mathopen{}\left\{\text{let}, \text{list}\right\}\mathclose{}}, {\mathopen{}\left\{\text{cond}, \text{cons}\right\}\mathclose{}}\right\}\mathclose{}}\)</span> is not a partition of <span class="math inline">\(K\)</span>, since define is in none of its sets.</li>
 <li>The set of even integers and the set of odd integers (<a href="https://morrison-lab.github.io/mcs/chapters/divisibility.html#def-even-odd" class="cross-site-xref">Definition&nbsp;5 in Divisibility (Mathematics for Computational Sciences)</a>) form a partition of <span class="math inline">\(\mathbb{Z}\)</span>, since every integer is even or odd, and none is both.</li>
@@ -622,7 +635,7 @@ Figure&nbsp;5: The integers from <span class="math inline">\(-6\)</span> to <spa
 <section class="slide level2">
 
 <div id="exm-first-letter" class="theorem example">
-<p><span class="theorem-title"><strong>Example 11 (Starting with the same letter)</strong></span> By <a href="#/thm-partition-equivalence" class="quarto-xref">Theorem&nbsp;4</a>, the partition of <span class="math inline">\(K\)</span> in <a href="#/sol-first-letter" class="quarto-xref">Solution&nbsp;2</a> gives the equivalence relation “starts with the same letter as”, whose equivalence classes are the four groups. For example, <span class="math inline">\([\text{let}] = {\mathopen{}\left\{\text{let}, \text{list}\right\}\mathclose{}}\)</span>. By <a href="#/thm-classes-partition" class="quarto-xref">Theorem&nbsp;3</a>, the relation “has the same length as” of <a href="#/exm-same-length" class="quarto-xref">Example&nbsp;1</a> gives the partition of <span class="math inline">\(K\)</span> into its four classes from <a href="#/exm-equivalence-classes" class="quarto-xref">Example&nbsp;4</a>, which is a different partition of the same set.</p>
+<p><span class="theorem-title"><strong>Example 11 (Starting with the same letter)</strong></span> By <a href="#/thm-partition-equivalence" class="quarto-xref">Theorem&nbsp;4</a>, the partition of <span class="math inline">\(K\)</span> in <a href="#/sol-first-letter" class="quarto-xref">Solution&nbsp;3</a> gives the equivalence relation “starts with the same letter as”, whose equivalence classes are the four groups. For example, <span class="math inline">\([\text{let}] = {\mathopen{}\left\{\text{let}, \text{list}\right\}\mathclose{}}\)</span>. By <a href="#/thm-classes-partition" class="quarto-xref">Theorem&nbsp;3</a>, the relation “has the same length as” of <a href="#/exm-same-length" class="quarto-xref">Example&nbsp;1</a> gives the partition of <span class="math inline">\(K\)</span> into its four classes from <a href="#/exm-equivalence-classes" class="quarto-xref">Example&nbsp;4</a>, which is a different partition of the same set.</p>
 </div>
 </section>
 <section class="slide level2">

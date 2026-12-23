@@ -6,7 +6,7 @@ Walks, trails, paths, circuits and cycles, counting walks, and connected graphs
 
 Published
 
-Last modified: 2026-12-23 11:10:17 (PST)
+Last modified: 2026-12-23 11:20:27 (PST)
 
 > **NOTE:**
 >
@@ -222,6 +222,14 @@ Last modified: 2026-12-23 11:10:17 (PST)
 > $$(\text{plan}, \text{code}), \quad (\text{code}, \text{test}), \quad (\text{test}, \text{code}), \quad (\text{test}, \text{ship}),$$
 >
 > since after testing, the team either fixes the code or ships. It is weakly connected ([Definition 9](#def-weakly-connected)): ignoring the directions, the walk plan, code, test, ship visits every vertex, and the part of it between any two vertices, read in one direction or the other, is a walk between them. It is not strongly connected ([Definition 8](#def-strongly-connected)), since no edge starts at ship, so there is no walk from ship to any other step.
+
+> **NOTE:**
+>
+> **Example 9 (Drawing the steps of a software project)** [Figure 3](#fig-project-steps) draws the [directed graph](../chapters/graphs.llms.md#def-directed-graph) of [Example 8](#exm-weakly-connected). Arrows go both ways between code and test, but no arrow leads back from ship.
+>
+> [![Four vertices in a row: plan, code, test, and ship. One arrow goes from plan to code, one from code to test, one back from test to code, and one from test to ship.](../images/graphs-project-steps.svg)](../images/graphs-project-steps.svg "Figure 3: A directed graph that is weakly connected but not strongly connected.")
+>
+> Figure 3: A [directed graph](../chapters/graphs.llms.md#def-directed-graph) that is [weakly connected](#def-weakly-connected) but not [strongly connected](#def-strongly-connected).
 
 # Definitions on this page
 

@@ -339,7 +339,7 @@
 <div class="quarto-title-authors">
 </div>
 
-  <p class="date">Last modified: 2026-12-23 11:10:17 (PST)</p>
+  <p class="date">Last modified: 2026-12-23 11:20:27 (PST)</p>
 </section><section class="slide level2"><div class="callout callout-note callout-titled callout-style-simple">
 <div class="callout-body">
 <div class="callout-title">
@@ -421,6 +421,13 @@ n - m + f = 2.
 </ul>
 <p>Two plane drawings of the same connected graph can have different faces, but by <a href="#/thm-euler-formula">Euler’s formula</a> they always have the same number of faces, <span class="math inline">\(f = 2 - n + m\)</span>.</p>
 </div>
+</section><section class="slide level2"><div id="exr-soccer-panels" class="theorem exercise">
+<p><span class="theorem-title"><strong>Exercise 2 (Counting the panels of a soccer ball)</strong></span> The seams of a classic soccer ball form a <a href="../chapters/walks.html#def-connected">connected graph</a> with 60 <a href="../chapters/graphs.html#def-graph-vertices-edges">vertices</a>, where the seams meet, and 90 <a href="../chapters/graphs.html#def-graph-vertices-edges">edges</a>. Cutting a hole in one panel and stretching the ball flat gives a <a href="#/def-planar-graph">plane drawing</a> of this <a href="../chapters/graphs.html#def-graph-vertices-edges">graph</a>. Each panel becomes one <a href="#/def-face">face</a> of the drawing, and the panel with the hole becomes the outer face.</p>
+<p>How many panels does the ball have?</p>
+</div>
+</section><section class="slide level2"><div id="sol-soccer-panels" class="proof solution">
+<p><span class="proof-title"><em>Solution 2</em>. </span><a href="#/thm-euler-formula">Euler’s formula</a> with <span class="math inline">\(n = 60\)</span> and <span class="math inline">\(m = 90\)</span> gives <span class="math inline">\(60 - 90 + f = 2\)</span>, so the drawing has <span class="math inline">\(f = 32\)</span> <a href="#/def-face">faces</a>, and the ball has 32 panels, one for each face.</p>
+</div>
 </section></section><section><section id="sec-nonplanar" class="title-slide slide level1 center" data-number="3"><h1>
 <span class="header-section-number">3</span> Graphs that are not planar</h1>
 
@@ -436,6 +443,17 @@ m \le 3n - 6.
 </section><section class="slide level2"><div id="def-complete-bipartite" class="theorem definition">
 <p><span class="theorem-title"><strong>Definition 3 (Complete bipartite graph)</strong></span> For <a href="https://morrison-lab.github.io/mcs/chapters/divisibility.html#def-positive-integer" class="cross-site-xref">positive integers</a> <span class="math inline">\(i\)</span> and <span class="math inline">\(j\)</span>, the <strong><a href="https://en.wiktionary.org/wiki/complete_bipartite_graph">complete bipartite graph</a></strong> <span class="math inline">\(K_{i,j}\)</span> <span class="citation" data-cites="koltun2008cs103x"><a href="#/references" role="doc-biblioref" onclick="">[1, Sec. 15.3]</a></span> is the <a href="../chapters/graphs.html#def-simple-graph">simple graph</a> whose vertices are split into a set <span class="math inline">\(V_1\)</span> of <span class="math inline">\(i\)</span> vertices and a set <span class="math inline">\(V_2\)</span> of <span class="math inline">\(j\)</span> vertices, with an <a href="../chapters/graphs.html#def-graph-vertices-edges">edge</a> joining each vertex of <span class="math inline">\(V_1\)</span> to each vertex of <span class="math inline">\(V_2\)</span> and no other edges. It is <a href="../chapters/special-graphs.html#def-bipartite">bipartite</a>, and it has <span class="math inline">\(ij\)</span> edges.</p>
 </div>
+</section><section class="slide level2"><div id="exm-complete-bipartite-figure" class="theorem example">
+<p><span class="theorem-title"><strong>Example 3 (Drawing <span class="math inline">\(K_{3,3}\)</span>)</strong></span> <a href="#/fig-k33" class="quarto-xref">Figure&nbsp;2</a> draws the <a href="#/def-complete-bipartite">complete bipartite graph</a> <span class="math inline">\(K_{3,3}\)</span>, with <span class="math inline">\(V_1 = {\mathopen{}\left\{a, b, c\right\}\mathclose{}}\)</span> in the top row and <span class="math inline">\(V_2 = {\mathopen{}\left\{x, y, z\right\}\mathclose{}}\)</span> in the bottom row. Each of the three <a href="../chapters/graphs.html#def-graph-vertices-edges">vertices</a> in the top row has an <a href="../chapters/graphs.html#def-graph-vertices-edges">edge</a> to each of the three in the bottom row, so there are <span class="math inline">\(3 \cdot 3 = 9\)</span> edges.</p>
+<div id="fig-k33" class="quarto-float quarto-figure quarto-figure-center" alt="Six vertices in two rows: a, b, and c on top, and x, y, and z below. Nine lines join every top vertex to every bottom vertex. No line joins two vertices in the same row.">
+<figure class="quarto-float quarto-float-fig"><figcaption class="quarto-float-caption-top quarto-float-caption quarto-float-fig" id="fig-k33-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+Figure&nbsp;2: The <a href="#/def-complete-bipartite">complete bipartite graph</a> <span class="math inline">\(K_{3,3}\)</span>.
+</figcaption><div aria-describedby="fig-k33-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+<a href="../images/graphs-k33.svg" class="lightbox" data-gallery="quarto-lightbox-gallery-2" title="Figure&nbsp;2: The complete bipartite graph K_{3,3}."><img data-src="../images/graphs-k33.svg" style="width:40.0%" alt="Six vertices in two rows: a, b, and c on top, and x, y, and z below. Nine lines join every top vertex to every bottom vertex. No line joins two vertices in the same row."></a>
+</div>
+</figure>
+</div>
+</div>
 </section><section class="slide level2"><div id="thm-triangle-free-edge-bound" class="theorem">
 <p><span class="theorem-title"><strong>Theorem 4 (A simple planar graph with no 3-cycle has at most <span class="math inline">\(2n - 4\)</span> edges)</strong></span> Let <span class="math inline">\(G\)</span> be a <a href="../chapters/graphs.html#def-simple-graph">simple</a> <a href="#/def-planar-graph">planar graph</a> with <span class="math inline">\(n \ge 3\)</span> vertices and <span class="math inline">\(m\)</span> <a href="../chapters/graphs.html#def-graph-vertices-edges">edges</a>, and no <a href="../chapters/walks.html#def-graph-cycle">cycle</a> of three edges. Then <span class="citation" data-cites="koltun2008cs103x"><a href="#/references" role="doc-biblioref" onclick="">[1]</a>, Proposition 17.2.3</span></p>
 <p><span id="eq-triangle-free-edge-bound"><span class="math display">\[
@@ -448,11 +466,20 @@ m \le 2n - 4.
 </section><section class="slide level2"><div id="rem-kuratowski" class="proof remark">
 <p><span class="proof-title"><em>Remark 2</em> (Every nonplanar graph contains <span class="math inline">\(K_5\)</span> or <span class="math inline">\(K_{3,3}\)</span> in a stretched form). </span>Replacing an edge by a path of two edges through a new vertex is called <em>subdividing</em> it. Kuratowski’s theorem says that a graph is <a href="#/def-planar-graph">planar</a> exactly when it has no <a href="../chapters/special-graphs.html#def-subgraph">subgraph</a> that can be made from <span class="math inline">\(K_5\)</span> or <span class="math inline">\(K_{3,3}\)</span> by subdividing edges <span class="citation" data-cites="koltun2008cs103x"><a href="#/references" role="doc-biblioref" onclick="">[1]</a>, Theorem 17.2.6</span>. So <a href="#/cor-k5-nonplanar" class="quarto-xref">Corollary&nbsp;2</a> and <a href="#/cor-k33-nonplanar" class="quarto-xref">Corollary&nbsp;3</a> find the only two obstacles to planarity. These notes do not prove the theorem.</p>
 </div>
+</section><section class="slide level2"><div id="exr-k34-nonplanar" class="theorem exercise">
+<p><span class="theorem-title"><strong>Exercise 3 (Three printers and four computers)</strong></span> An office wants a separate cable from each of its 3 printers to each of its 4 computers.</p>
+<p>Explain why no drawing of this network in the plane keeps every two cables from crossing.</p>
+</div>
+</section><section class="slide level2"><div id="sol-k34-nonplanar" class="proof solution">
+<p><span class="proof-title"><em>Solution 3</em>. </span>The printers, computers, and cables form the <a href="#/def-complete-bipartite">complete bipartite graph</a> <span class="math inline">\(K_{3,4}\)</span>, which has <span class="math inline">\(n = 3 + 4 = 7\)</span> <a href="../chapters/graphs.html#def-graph-vertices-edges">vertices</a> and <span class="math inline">\(m = 3 \cdot 4 = 12\)</span> <a href="../chapters/graphs.html#def-graph-vertices-edges">edges</a>. Every edge joins a printer to a computer, so a <a href="../chapters/walks.html#def-graph-cycle">cycle</a> alternates between the two kinds and has an even number of edges, never three.</p>
+<p>A drawing with no crossings would make <span class="math inline">\(K_{3,4}\)</span> <a href="#/def-planar-graph">planar</a>. Then <a href="#/thm-triangle-free-edge-bound" class="quarto-xref">Theorem&nbsp;4</a> would give <span class="math inline">\(12 \le 2 \cdot 7 - 4 = 10\)</span>, which is false.</p>
+<p>There is also a shorter argument. Without one of the computers, the <a href="../chapters/graphs.html#def-graph-vertices-edges">graph</a> is <span class="math inline">\(K_{3,3}\)</span>, so a drawing of <span class="math inline">\(K_{3,4}\)</span> with no crossings would hold one of <span class="math inline">\(K_{3,3}\)</span>, and <a href="#/cor-k33-nonplanar" class="quarto-xref">Corollary&nbsp;3</a> says that there is none.</p>
+</div>
 </section><section class="slide level2"><div id="exr-too-many-edges" class="theorem exercise">
-<p><span class="theorem-title"><strong>Exercise 2 (A network with too many links)</strong></span> A network design has 8 routers and 19 cables. Each cable joins two different routers, and no two cables join the same two routers. Can the network be laid out on a circuit board with no two cables crossing?</p>
+<p><span class="theorem-title"><strong>Exercise 4 (A network with too many links)</strong></span> A network design has 8 routers and 19 cables. Each cable joins two different routers, and no two cables join the same two routers. Can the network be laid out on a circuit board with no two cables crossing?</p>
 </div>
 </section><section class="slide level2"><div id="sol-too-many-edges" class="proof solution">
-<p><span class="proof-title"><em>Solution 2</em>. </span>No. The routers and cables form a <a href="../chapters/graphs.html#def-simple-graph">simple graph</a> with <span class="math inline">\(n = 8\)</span> vertices and <span class="math inline">\(m = 19\)</span> edges. A layout with no crossings would be a <a href="#/def-planar-graph">plane drawing</a>, and then <a href="#/thm-planar-edge-bound" class="quarto-xref">Theorem&nbsp;3</a> would give <span class="math inline">\(19 \le 3 \cdot 8 - 6 = 18\)</span>, which is false.</p>
+<p><span class="proof-title"><em>Solution 4</em>. </span>No. The routers and cables form a <a href="../chapters/graphs.html#def-simple-graph">simple graph</a> with <span class="math inline">\(n = 8\)</span> vertices and <span class="math inline">\(m = 19\)</span> edges. A layout with no crossings would be a <a href="#/def-planar-graph">plane drawing</a>, and then <a href="#/thm-planar-edge-bound" class="quarto-xref">Theorem&nbsp;3</a> would give <span class="math inline">\(19 \le 3 \cdot 8 - 6 = 18\)</span>, which is false.</p>
 </div>
 </section></section><section><section id="sec-planar-coloring" class="title-slide slide level1 center" data-number="4"><h1>
 <span class="header-section-number">4</span> Coloring planar graphs</h1>
