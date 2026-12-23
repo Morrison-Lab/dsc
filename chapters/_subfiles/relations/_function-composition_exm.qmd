@@ -2,7 +2,7 @@
 #### The order of a composition matters
 
 Let $\strpad : \set{0, 1}^* \to \set{0, 1}^*$ put a 0 at the end of a [string](@mcs:def-string),
-so $\strpadf{1} = 10$.
+so $\strpadf{s} = s 0$ for every string $s$.
 The two [compositions](@mcs:def-composition) of $\strpad$ with the function $\strflip$ of @exm-bijective-or-not send 1 to different strings:
 
 $$

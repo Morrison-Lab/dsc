@@ -2,7 +2,7 @@
 #### The element that beats a given one
 
 The [function](@mcs:def-function) $b : G \to G$ of @exm-function-or-not has an [inverse function](@mcs:def-inverse-function),
-"the element that beats $a$":
+which takes each $a \in G$ to the element that beats $a$:
 
 $$
 \ba

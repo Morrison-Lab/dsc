@@ -4,7 +4,7 @@
 Let $b$ be the [function](@mcs:def-function) of @exm-function-or-not, whose [graph](@mcs:def-graph) is $B$.
 By @thm-composition-graph and @exm-relation-power,
 the graph of $b \circ b$ is $B^2 = \invn{B}$.
-By @thm-inverse-bijective, $\invn{B}$ is also the graph of $\invn{b}$.
+By @thm-inverse-bijective, $\invn{B}$ is also the graph of the [inverse function](@mcs:def-inverse-function) $\invn{b}$ of @exm-inverse-game.
 By @thm-function-relation, only one function has that graph,
 so
 
@@ -12,7 +12,7 @@ $$
 b \circ b = \invn{b}.
 $$ {#eq-beats-twice}
 
-So the element that $a$'s victim beats is the element that beats $a$.
+So for each $a \in G$, the element that $a$'s victim beats is the element that beats $a$.
 
 <!-- no-figure: an equation derived from three theorems, with nothing to plot -->
 

@@ -1,7 +1,9 @@
 ::: {#exm-length-of-double}
 #### The length of a string written twice
 
-For every [string](@mcs:def-string) $s \in \set{0, 1}^*$,
+Take the length function $\len$ of @exm-injective-or-not and the function $\strdup$ of @exr-dup-odd,
+which writes a [string](@mcs:def-string) twice.
+For every string $s \in \set{0, 1}^*$,
 
 $$
 (\len \circ \strdup)(s) = \lenf{\strdupf{s}} = 2 \lenf{s}.
