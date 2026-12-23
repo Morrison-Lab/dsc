@@ -1,0 +1,8 @@
+::: {#sol-join-phone-trees}
+
+$1 + 4 + 5 = 10$ members are in the joined [tree](#def-tree).
+By @thm-tree-edges, the old trees make $3$ and $4$ calls.
+The president makes $2$ more,
+so the new tree makes $3 + 4 + 2 = 9$ calls.
+
+:::

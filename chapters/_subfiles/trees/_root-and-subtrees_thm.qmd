@@ -1,0 +1,45 @@
+::: {#thm-root-and-subtrees}
+#### A rooted tree is its root joined to the subtrees of its children
+
+Let $c_1, \ldots, c_j$ be the [children](#def-tree-child) of the root $r$ of a [rooted tree](#def-rooted-tree) $T$,
+and let $T_i$ be the [subtree](#def-subtree) of $T$ rooted at $c_i$.
+Each [vertex](#def-graph-vertices-edges) other than $r$ is in exactly one $T_i$.
+Each [edge](#def-graph-vertices-edges) that does not have $r$ as an endpoint is in exactly one $T_i$ too.
+If $T$ has $n$ vertices and $T_i$ has $n_i$, then
+
+$$
+n = 1 + n_1 + \cdots + n_j.
+$$ {#eq-root-and-subtrees}
+
+:::
+
+{{< slidebreak >}}
+
+::: proof
+
+**[Vertices](#def-graph-vertices-edges).**
+Let $v \ne r$ be a vertex,
+and let $r, x_1, \ldots, x_k = v$ be the [path](#def-graph-path) from $r$ to $v$.
+By @thm-tree-paths, it is the only one.
+Its second vertex $x_1$ is a [child](#def-tree-child) of $r$, say $c_i$.
+So $v$ is $c_i$ or a [descendant](#def-descendant) of $c_i$,
+and $v$ is in $T_i$.
+The path does not go through any other child of $r$,
+so $v$ is in no other [subtree](#def-subtree).
+
+:::
+
+{{< slidebreak >}}
+
+::: {.proof name="continued"}
+
+**[Edges](#def-graph-vertices-edges).**
+Take an edge that does not have $r$ as an endpoint.
+By @lem-parent-edge, it joins a [vertex](#def-graph-vertices-edges) $w$ to its [parent](#def-tree-parent) $u$.
+Since $u \ne r$,
+$u$ is in exactly one [subtree](#def-subtree) $T_i$.
+The [path](#def-graph-path) from $r$ to $w$ is the path from $r$ to $u$ followed by $w$,
+so $w$ is in $T_i$ too,
+and the edge is in $T_i$ and in no other subtree.
+
+:::

@@ -21,7 +21,9 @@ These come from Kameron Decker Harris's Fall 2026 lecture notes on trees:
 - rooted trees, with the root, parents, children, ancestors, descendants, leaves, internal vertices and subtrees,
   and the fact that choosing a different root gives a different rooted tree;
 - the level of a vertex and the height of a rooted tree;
-- the theorem that a tree with $n$ vertices has $n - 1$ edges;
+- the theorem that a tree with $n$ vertices has $n - 1$ [edges](#def-graph-vertices-edges),
+  and the idea of [building a rooted tree from smaller ones](#thm-root-and-subtrees),
+  which gives a second proof;
 - $m$-ary and full $m$-ary trees, and the counts of vertices and leaves of a full $m$-ary tree from its internal vertices.
 
 Siblings are left out.
@@ -151,6 +153,26 @@ The proof that a tree with $n$ vertices has $n - 1$ edges, the other proofs, the
 {{< slidebreak >}}
 
 {{< include _subfiles/trees/_tree-edges_exm.qmd >}}
+
+{{< slidebreak >}}
+
+{{< include _subfiles/trees/_join-phone-trees_exr.qmd >}}
+
+{{< slidebreak >}}
+
+{{< include _subfiles/trees/_join-phone-trees_sol.qmd >}}
+
+{{< slidebreak >}}
+
+{{< include _subfiles/trees/_root-and-subtrees_thm.qmd >}}
+
+{{< slidebreak >}}
+
+{{< include _subfiles/trees/_root-and-subtrees_exm.qmd >}}
+
+{{< slidebreak >}}
+
+{{< include _subfiles/trees/_tree-edges-again_exm.qmd >}}
 
 # Full $m$-ary trees {#sec-m-ary-trees}
 
