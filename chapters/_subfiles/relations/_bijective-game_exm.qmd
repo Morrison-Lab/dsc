@@ -1,0 +1,9 @@
+::: {#exm-bijective-game}
+#### Beating is bijective
+
+The [function](@mcs:def-function) $b : G \to G$ of @exm-function-or-not is [bijective](#def-bijective):
+its three values are the three different elements of $G$.
+
+<!-- no-figure: a one-sentence reason about three values, with nothing to plot -->
+
+:::

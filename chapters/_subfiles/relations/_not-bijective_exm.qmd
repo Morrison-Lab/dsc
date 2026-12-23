@@ -1,0 +1,11 @@
+::: {#exm-not-bijective}
+#### Three functions that are not bijective
+
+@exm-injective-or-not shows that $\len$ and $\len_K$ are not [injective](#def-injective),
+so they are not [bijective](#def-bijective).
+@exm-surjective-or-not shows that $\strdup$ is not [surjective](#def-surjective),
+so it is not bijective either.
+
+<!-- no-figure: the example only names a property that each function lacks, with nothing to plot -->
+
+:::
