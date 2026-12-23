@@ -19,7 +19,8 @@ A [path](#def-graph-path) in $T$ visits no vertex twice,
 so its length is less than the number of vertices.
 So $T$ has a path of the largest possible length, $v_0, v_1, \ldots, v_k$.
 A [tree](#def-tree) is [connected](#def-connected), and $T$ has at least two vertices,
-so this path has at least one edge, and its two ends $v_0$ and $v_k$ are different.
+so this path has at least one [edge](#def-graph-vertices-edges),
+and its two ends $v_0$ and $v_k$ are different.
 
 Suppose, for contradiction (@mcs:def-proof-by-contradiction),
 that $v_0$ has a [neighbor](#def-adjacent) $w$ other than $v_1$.

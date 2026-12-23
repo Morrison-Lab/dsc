@@ -22,7 +22,8 @@ These come from Kameron Decker Harris's Fall 2026 lecture notes on trees:
   and the fact that choosing a different root gives a different rooted tree;
 - the level of a vertex and the height of a rooted tree;
 - the theorem that a tree with $n$ vertices has $n - 1$ edges;
-- $m$-ary and full $m$-ary trees, and the counts of vertices and leaves of a full $m$-ary tree from its internal vertices;
+- $m$-ary and [full $m$-ary trees](#def-full-m-ary-tree),
+  and the counts of vertices and leaves of a full $m$-ary tree from its internal vertices;
 - the [bound on the number of leaves from the height](#thm-leaf-bound), with its proof.
 
 Siblings are left out.
