@@ -101,15 +101,15 @@ The exercises, the other examples and the proofs are new.
 
 {{< slidebreak >}}
 
+{{< include _subfiles/relations/_beats-square-figure_exm.qmd >}}
+
+{{< slidebreak >}}
+
 {{< include _subfiles/relations/_bus-transitive_exr.qmd >}}
 
 {{< slidebreak >}}
 
 {{< include _subfiles/relations/_bus-transitive_sol.qmd >}}
-
-{{< slidebreak >}}
-
-{{< include _subfiles/relations/_beats-square-figure_exm.qmd >}}
 
 # References {.unnumbered}
 
