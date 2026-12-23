@@ -1,0 +1,16 @@
+::: {#exm-not-bijective}
+#### Three functions that are not bijective
+
+- The function $\len$ of @exm-injective-or-not is not [injective](#def-injective),
+  since $\lenf{01} = \lenf{10}$,
+  so it is not [bijective](#def-bijective).
+- The function $\len_K$ of @exm-graph-length is not injective,
+  since $\len_K(\text{cond}) = \len_K(\text{list})$,
+  so it is not bijective.
+- The function $\strdup$ of @exr-dup-odd is not [surjective](#def-surjective),
+  since $010$ is not in its [image](@mcs:def-image),
+  so it is not bijective.
+
+<!-- no-figure: the example only names a property that each function lacks, with nothing to plot -->
+
+:::

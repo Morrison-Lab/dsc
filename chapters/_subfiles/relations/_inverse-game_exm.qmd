@@ -1,0 +1,19 @@
+::: {#exm-inverse-game}
+#### The element that beats a given one
+
+The [function](@mcs:def-function) $b : G \to G$ of @exm-function-or-not has an [inverse function](@mcs:def-inverse-function),
+which takes each $a \in G$ to the element that beats $a$:
+
+$$
+\ba
+\invn{b}(\text{scissors}) &= \text{rock}
+\\ \invn{b}(\text{paper}) &= \text{scissors}
+\\ \invn{b}(\text{rock}) &= \text{paper}
+\ea
+$$ {#eq-inverse-b}
+
+Its [graph](@mcs:def-graph) is the [inverse relation](#def-inverse-relation) $\invn{B}$ of @exm-inverse-relation.
+
+<!-- no-figure: the three equations list the whole function, with nothing further to plot -->
+
+:::

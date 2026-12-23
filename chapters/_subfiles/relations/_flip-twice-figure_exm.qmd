@@ -1,11 +1,11 @@
 ::: {#exm-flip-twice-figure}
 #### Flipping twice
 
-@fig-flip-twice draws $\operatorname{flip}$ followed by $\operatorname{flip}$ on the four strings of length 2.
+@fig-flip-twice draws $\strflip$ followed by $\strflip$ on the four strings of length 2.
 Following the two arrows from any string on the left leads back to the same string on the right,
 as the [identity function](#def-identity-function) of @exm-identity-function does.
 
-![$\operatorname{flip}$ followed by $\operatorname{flip}$.](../images/functions-flip-twice.svg){#fig-flip-twice fig-alt="Three columns, each listing 00, 01, 10, and 11.
+![$\strflip$ followed by $\strflip$.](../images/functions-flip-twice.svg){#fig-flip-twice fig-alt="Three columns, each listing 00, 01, 10, and 11.
 Arrows go from each string to its flip in the next column: 00 to 11, 01 to 10, 10 to 01, and 11 to 00.
 So each string on the left reaches the same string on the right." width="70%"}
 

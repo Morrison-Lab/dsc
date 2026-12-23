@@ -1,0 +1,16 @@
+::: {#exm-length-of-double}
+#### The length of a string written twice
+
+Take the length function $\len$ of @exm-injective-or-not and the function $\strdup$ of @exr-dup-odd,
+which writes a [string](@mcs:def-string) twice.
+For every string $s \in \set{0, 1}^*$,
+
+$$
+(\len \circ \strdup)(s) = \lenf{\strdupf{s}} = 2 \lenf{s}.
+$$ {#eq-length-of-double}
+
+So the [composition](@mcs:def-composition) $\len \circ \strdup$ doubles the length of a string.
+
+<!-- no-figure: a one-line identity, with nothing further to plot -->
+
+:::

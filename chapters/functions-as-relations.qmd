@@ -149,7 +149,15 @@ The wording of our outlines and their examples are new.
 
 {{< slidebreak >}}
 
+{{< include _subfiles/relations/_bijective-game_exm.qmd >}}
+
+{{< slidebreak >}}
+
 {{< include _subfiles/relations/_bijective-figure_exm.qmd >}}
+
+{{< slidebreak >}}
+
+{{< include _subfiles/relations/_not-bijective_exm.qmd >}}
 
 # References {.unnumbered}
 
