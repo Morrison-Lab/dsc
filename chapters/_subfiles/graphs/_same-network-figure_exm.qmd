@@ -3,7 +3,8 @@
 
 @fig-same-network draws the [graphs](#def-graph-vertices-edges) $G$ and $H$ of @exm-same-network,
 each with its names in order, clockwise from the top.
-$G$ looks like a pentagon and $H$ looks like a star,
+$G$ looks like a pentagon
+and $H$ looks like a star,
 but the [isomorphism](#def-isomorphism) of @exm-same-network sends the [edges](#def-graph-vertices-edges) of one to the edges of the other.
 
 ::: {#fig-same-network}
