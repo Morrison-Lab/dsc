@@ -1,0 +1,11 @@
+::: {#exr-dup-after-pad}
+#### Padding and then doubling a string
+
+Take $\strpad$ of @exm-function-composition,
+which puts a $0$ at the end of a [string](@mcs:def-string),
+and $\strdup$ of @exr-dup-odd,
+which writes a string twice.
+
+Find $(\strdup \circ \strpad)(10)$.
+
+:::

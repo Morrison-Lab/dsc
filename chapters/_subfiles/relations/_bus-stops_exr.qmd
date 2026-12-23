@@ -1,0 +1,14 @@
+::: {#exr-bus-stops}
+#### Two bus rides in a row
+
+Four buses each make one trip:
+from the library to the station,
+from the station to the campus,
+from the station to the museum,
+and from the campus to the library.
+Let $R$ be the [relation](#rem-relation-on-set) on these four places
+with $(a, b) \in R$ when a bus goes from $a$ to $b$.
+
+Find the pairs of $R \circ R$, the [composition](#def-relation-composition) of $R$ with itself.
+
+:::

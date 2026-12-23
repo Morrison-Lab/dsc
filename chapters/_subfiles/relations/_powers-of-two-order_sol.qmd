@@ -1,0 +1,14 @@
+::: {#sol-powers-of-two-order}
+
+Yes, it is a [total order](#def-total-order).
+Each number after the first is 2 times the one before it,
+so $1 \divides 2$, $2 \divides 4$, and $4 \divides 8$.
+"Divides" is [transitive](#def-transitive),
+so every number in the list divides all of the later ones.
+Each number also divides itself.
+So of any two of these numbers, one divides the other.
+
+On all of $\posints$ it is not a total order,
+because of pairs such as 2 and 3 (@exm-total-orders).
+
+:::

@@ -1,0 +1,9 @@
+::: {#exr-powers-of-two-order}
+#### Comparing powers of 2 by "divides"
+
+By @exm-partial-orders, "[divides](@mcs:def-divides)" is a [partial order](#def-partial-order) on $\posints$,
+so it is one on the smaller set $\set{1, 2, 4, 8}$ too.
+
+Is it a [total order](#def-total-order) on $\set{1, 2, 4, 8}$?
+
+:::

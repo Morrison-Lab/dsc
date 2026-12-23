@@ -55,6 +55,14 @@ The exercises, the other examples and the proofs are new.
 
 {{< slidebreak >}}
 
+{{< include _subfiles/relations/_next-day_exr.qmd >}}
+
+{{< slidebreak >}}
+
+{{< include _subfiles/relations/_next-day_sol.qmd >}}
+
+{{< slidebreak >}}
+
 {{< include _subfiles/relations/_length-no-inverse_exm.qmd >}}
 
 {{< slidebreak >}}
@@ -72,6 +80,14 @@ The exercises, the other examples and the proofs are new.
 {{< slidebreak >}}
 
 {{< include _subfiles/relations/_function-composition-figure_exm.qmd >}}
+
+{{< slidebreak >}}
+
+{{< include _subfiles/relations/_dup-after-pad_exr.qmd >}}
+
+{{< slidebreak >}}
+
+{{< include _subfiles/relations/_dup-after-pad_sol.qmd >}}
 
 {{< slidebreak >}}
 

@@ -1,0 +1,10 @@
+::: {#sol-bus-transitive}
+
+$R$ is not [transitive](#def-transitive).
+By @thm-transitive-composition,
+$R$ is transitive exactly when $R^2 \subseteq R$.
+By @sol-bus-stops, $(\text{library}, \text{campus}) \in R^2$.
+But no bus goes from the library to the campus,
+so $(\text{library}, \text{campus}) \notin R$.
+
+:::

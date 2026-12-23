@@ -1,0 +1,13 @@
+::: {#sol-bus-stops}
+
+Follow each bus with every bus that starts where the first one arrives,
+and sort the results by the stop in the middle:
+
+- the station: $(\text{library}, \text{campus})$ and $(\text{library}, \text{museum})$
+- the campus: $(\text{station}, \text{library})$
+- the library: $(\text{campus}, \text{station})$
+
+No bus starts at the museum,
+so the [composition](#def-relation-composition) $R \circ R$ has only these four pairs.
+
+:::
