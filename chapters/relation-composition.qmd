@@ -51,6 +51,14 @@ The exercises, the other examples and the proofs are new.
 
 {{< slidebreak >}}
 
+{{< include _subfiles/relations/_teaches-inverse_exr.qmd >}}
+
+{{< slidebreak >}}
+
+{{< include _subfiles/relations/_teaches-inverse_sol.qmd >}}
+
+{{< slidebreak >}}
+
 {{< include _subfiles/relations/_symmetric-inverse_thm.qmd >}}
 
 {{< slidebreak >}}
@@ -69,6 +77,14 @@ The exercises, the other examples and the proofs are new.
 
 {{< slidebreak >}}
 
+{{< include _subfiles/relations/_bus-stops_exr.qmd >}}
+
+{{< slidebreak >}}
+
+{{< include _subfiles/relations/_bus-stops_sol.qmd >}}
+
+{{< slidebreak >}}
+
 {{< include _subfiles/relations/_relation-power_def.qmd >}}
 
 {{< slidebreak >}}
@@ -82,6 +98,14 @@ The exercises, the other examples and the proofs are new.
 {{< slidebreak >}}
 
 {{< include _subfiles/relations/_transitive-composition_exm.qmd >}}
+
+{{< slidebreak >}}
+
+{{< include _subfiles/relations/_bus-transitive_exr.qmd >}}
+
+{{< slidebreak >}}
+
+{{< include _subfiles/relations/_bus-transitive_sol.qmd >}}
 
 {{< slidebreak >}}
 

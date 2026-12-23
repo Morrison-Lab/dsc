@@ -1,0 +1,15 @@
+::: {#exr-teaches-inverse}
+#### Reversing "teaches"
+
+Kim teaches logic and music,
+and Lee teaches music.
+As a set of pairs,
+this [relation](@mcs:def-relation) from teachers to courses is
+
+$$
+T = \set{(\text{Kim}, \text{logic}), (\text{Kim}, \text{music}), (\text{Lee}, \text{music})}.
+$$ {#eq-teaches}
+
+Find the pairs of the [inverse](#def-inverse-relation) $\invn{T}$.
+
+:::

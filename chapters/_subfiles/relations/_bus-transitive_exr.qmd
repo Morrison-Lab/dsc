@@ -1,0 +1,10 @@
+::: {#exr-bus-transitive}
+#### Testing the bus relation with its square
+
+Let $R$ be the bus [relation](@mcs:def-relation) of @exr-bus-stops.
+In the [notation for powers](#def-relation-power), $R \circ R$ is $R^2$.
+
+Is $R$ [transitive](#def-transitive)?
+Explain how $R^2$ shows the answer.
+
+:::

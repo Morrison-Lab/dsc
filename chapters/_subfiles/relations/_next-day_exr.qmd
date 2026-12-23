@@ -1,0 +1,10 @@
+::: {#exr-next-day}
+#### Undoing "the next day"
+
+Let $D$ be the [set](@mcs:def-set) of the seven days of the week,
+and let $t : D \to D$ be the [function](@mcs:def-function) that sends each day to the next day,
+so $t(\text{Monday}) = \text{Tuesday}$ and $t(\text{Sunday}) = \text{Monday}$.
+
+What does the [inverse function](@mcs:def-inverse-function) of $t$ do to a day?
+
+:::

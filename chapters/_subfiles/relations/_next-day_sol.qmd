@@ -1,0 +1,19 @@
+::: {#sol-next-day}
+
+The [inverse function](@mcs:def-inverse-function) sends each day to the day before.
+Going to the next day and then back one day returns to the start,
+and so does going back one day and then to the next:
+
+$$
+\ba
+\invn{t}(t(x)) &= x
+\\ t(\invn{t}(x)) &= x
+\ea
+$$ {#eq-next-day-inverse}
+
+for every $x \in D$.
+For example, $\invn{t}(\text{Monday}) = \text{Sunday}$.
+
+<!-- restated-ok: one worked function, not a general result -->
+
+:::

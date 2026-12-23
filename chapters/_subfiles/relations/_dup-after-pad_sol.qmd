@@ -1,0 +1,18 @@
+::: {#sol-dup-after-pad}
+
+In a [composition](@mcs:def-composition),
+the [function](@mcs:def-function) on the right acts first:
+
+$$
+\ba
+(\strdup \circ \strpad)(10) &= \strdupf{\strpadf{10}}
+\\ &= \strdupf{100}
+\\ &= 100100.
+\ea
+$$ {#eq-dup-after-pad}
+
+In the other order, the result is $\strpadf{\strdupf{10}} = 10100$.
+
+<!-- restated-ok: one worked string, not a general result -->
+
+:::

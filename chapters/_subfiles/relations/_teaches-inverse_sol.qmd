@@ -1,0 +1,14 @@
+::: {#sol-teaches-inverse}
+
+Reverse each pair:
+
+$$
+\invn{T} = \set{(\text{logic}, \text{Kim}), (\text{music}, \text{Kim}), (\text{music}, \text{Lee})}.
+$$ {#eq-teaches-inverse}
+
+The [inverse](#def-inverse-relation) is the [relation](@mcs:def-relation) "is taught by",
+from courses to teachers.
+
+<!-- restated-ok: one worked relation, not a general result -->
+
+:::
