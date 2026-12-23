@@ -1,0 +1,39 @@
+::: {#thm-degree-one-two}
+#### A tree with at least two vertices has at least two vertices of degree 1
+
+Every [tree](#def-tree) with at least two vertices
+has at least two different vertices of [degree](#def-degree) $1$.
+If $T = (V, E)$ is a tree with at least two vertices, then
+
+$$
+\card{\set{v \in V : \deg(v) = 1}} \ge 2.
+$$ {#eq-degree-one-two}
+
+:::
+
+{{< slidebreak >}}
+
+::: proof
+
+A [path](#def-graph-path) in $T$ visits no vertex twice,
+so its length is less than the number of vertices.
+So $T$ has a path of the largest possible length, $v_0, v_1, \ldots, v_k$.
+A [tree](#def-tree) is [connected](#def-connected), and $T$ has at least two vertices,
+so this path has at least one edge, and its two ends $v_0$ and $v_k$ are different.
+
+Suppose, for contradiction (@mcs:def-proof-by-contradiction),
+that $v_0$ has a [neighbor](#def-adjacent) $w$ other than $v_1$.
+
+- If $w$ is not on the path,
+  then $w, v_0, v_1, \ldots, v_k$ is a longer path,
+  which contradicts the choice of the path.
+- If $w = v_i$ for some $i \ge 2$,
+  then $v_0, v_1, \ldots, v_i, v_0$ is a [cycle](#def-graph-cycle),
+  which contradicts that $T$ is a tree.
+
+So $v_1$ is the only neighbor of $v_0$.
+A tree has no [loops](#def-graph-loop) or [parallel edges](#def-parallel-edges) (@rem-tree-simple),
+so $v_0$ has [degree](#def-degree) $1$.
+Reading the path backward, the same argument shows that $v_k$ has degree $1$.
+
+:::

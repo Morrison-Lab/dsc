@@ -1,0 +1,13 @@
+::: {#sol-dead-ends}
+
+Two.
+Joining the houses in a row, with four pipes, gives two dead ends, one at each end of the row.
+
+Fewer is not possible.
+Start at any house and follow pipes, never turning back along the last pipe used.
+The pipes form no [cycle](#def-graph-cycle),
+so this [walk](#def-walk) never returns to a house it has visited.
+It must stop, and it can stop only at a dead end.
+A second walk that starts from that dead end stops at another one.
+
+:::

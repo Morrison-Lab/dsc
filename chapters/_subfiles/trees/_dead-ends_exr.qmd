@@ -1,0 +1,12 @@
+::: {#exr-dead-ends}
+#### Dead ends in a pipe network
+
+Five houses share a water system.
+Pipes join pairs of houses,
+every house can be reached from every other house along pipes,
+and the pipes form no [cycle](#def-graph-cycle).
+Call a house with only one pipe a dead end.
+
+What is the smallest possible number of dead ends?
+
+:::

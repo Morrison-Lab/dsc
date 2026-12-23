@@ -1,0 +1,19 @@
+::: {#exm-degree-one-two}
+#### Trees with the fewest and the most vertices of degree 1
+
+@fig-path-star draws two [trees](#def-tree) with five vertices.
+The one on the left has two vertices of [degree](#def-degree) $1$,
+the fewest that @thm-degree-one-two allows.
+The one on the right has four.
+
+::: {#fig-path-star}
+
+![](../images/trees-path-star.svg){fig-alt="Two trees with five vertices each.
+On the left, the vertices form a row, and the two vertices at its ends are shaded.
+On the right, one vertex in the center is joined to the four others, and those four are shaded." width="75%"}
+
+Two [trees](#def-tree) with five vertices, with the vertices of [degree](#def-degree) $1$ shaded.
+
+:::
+
+:::

@@ -1,0 +1,9 @@
+::: {#sol-party-friends}
+
+A person with $3$ friends at the party is a friend of each of the other three people.
+One of those three is the person with $0$ friends,
+who would then have at least one.
+
+So the numbers $0$ and $3$ cannot both occur.
+
+:::

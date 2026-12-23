@@ -1,0 +1,10 @@
+::: {#exr-two-rounds}
+#### People reached by the last round of calls
+
+A coach spreads the news of a canceled game by phone.
+In the first round, the coach calls at most $3$ people.
+In each later round, every person called in the round before calls at most $3$ people who have not been called yet.
+
+At most how many people are called in the fourth round?
+
+:::

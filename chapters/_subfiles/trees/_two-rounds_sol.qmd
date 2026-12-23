@@ -1,0 +1,8 @@
+::: {#sol-two-rounds}
+
+$3^4 = 81$ people.
+The first round reaches at most $3$ people,
+and each later round reaches at most $3$ times as many as the round before:
+at most $9$ in the second round, $27$ in the third, and $81$ in the fourth.
+
+:::

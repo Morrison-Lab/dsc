@@ -23,7 +23,8 @@ These on this page come from those notes:
 - loops, parallel (multiple) edges, simple graphs and directed graphs;
 - adjacent vertices, the degree of a vertex, with a loop counted twice, and the in-degree and out-degree in a directed graph;
 - the handshake theorem, the fact that a graph has an even number of vertices of odd degree, and the sums of the in-degrees and out-degrees,
-  with the proofs of the first two.
+  with the proofs of the first two;
+- the [theorem on two equal degrees](#thm-same-degree), with its proof.
 
 Incident edges and neighborhoods are added here.
 The examples, the exercises and the other proofs are new.
@@ -148,6 +149,22 @@ The examples, the exercises and the other proofs are new.
 {{< slidebreak >}}
 
 {{< include _subfiles/graphs/_degree-list_exm.qmd >}}
+
+{{< slidebreak >}}
+
+{{< include _subfiles/graphs/_party-friends_exr.qmd >}}
+
+{{< slidebreak >}}
+
+{{< include _subfiles/graphs/_party-friends_sol.qmd >}}
+
+{{< slidebreak >}}
+
+{{< include _subfiles/graphs/_same-degree_thm.qmd >}}
+
+{{< slidebreak >}}
+
+{{< include _subfiles/graphs/_same-degree_exm.qmd >}}
 
 {{< slidebreak >}}
 

@@ -269,3 +269,13 @@ project_graph("graphs-project-hall.svg", LISTS, shaded=["Ana", "Ben", "Cal", "1"
 project_graph(
     "graphs-project-hall-fails.svg", {**LISTS, "Ana": ["1"]}, shaded=["Ana", "Ben", "1"],
 )
+
+# Three vertices of different degrees, with two parallel edges (exm-same-degree).
+fig, ax = plt.subplots(figsize=(3.4, 1.2), dpi=200)
+ROW = {"x": (0, 0), "y": (1.8, 0), "z": (3.6, 0)}
+for label, xy in ROW.items():
+    node(ax, xy, label)
+for rad in (0.35, -0.35):
+    edge(ax, ROW["x"], ROW["y"], rad=rad)
+edge(ax, ROW["y"], ROW["z"])
+finish(fig, ax, "graphs-three-degrees.svg", (-0.6, 4.2), (-0.7, 0.7))
