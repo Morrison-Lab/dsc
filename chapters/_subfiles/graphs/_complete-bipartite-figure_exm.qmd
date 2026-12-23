@@ -10,7 +10,7 @@ so there are $3 \cdot 3 = 9$ edges.
 
 ![](../images/graphs-k33.svg){fig-alt="Six vertices in two rows: a, b, and c on top, and x, y, and z below.
 Nine lines join every top vertex to every bottom vertex.
-No line joins two vertices in the same row." width="45%"}
+No line joins two vertices in the same row." width="40%"}
 
 The [complete bipartite graph](#def-complete-bipartite) $K_{3,3}$.
 
