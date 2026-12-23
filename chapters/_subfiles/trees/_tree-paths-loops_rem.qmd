@@ -1,5 +1,5 @@
 ::: {#rem-tree-paths-loops}
-#### Why @thm-tree-paths needs no loops
+#### A graph with a loop can have unique paths without being a tree
 
 The graph with one vertex and one loop (@def-graph-loop) shows that the condition of no loops in @thm-tree-paths is needed:
 its only path (@def-graph-path) from its vertex to itself is the path of length 0,
