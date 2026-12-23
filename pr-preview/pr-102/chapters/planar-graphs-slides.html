@@ -339,7 +339,7 @@
 <div class="quarto-title-authors">
 </div>
 
-  <p class="date">Last modified: 2026-12-23 10:19:03 (PST)</p>
+  <p class="date">Last modified: 2026-12-23 11:12:16 (PST)</p>
 </section><section class="slide level2"><div class="callout callout-note callout-titled callout-style-simple">
 <div class="callout-body">
 <div class="callout-title">
@@ -421,6 +421,13 @@ n - m + f = 2.
 </ul>
 <p>Two plane drawings of the same connected graph can have different faces, but by <a href="#/thm-euler-formula">Euler’s formula</a> they always have the same number of faces, <span class="math inline">\(f = 2 - n + m\)</span>.</p>
 </div>
+</section><section class="slide level2"><div id="exr-soccer-panels" class="theorem exercise">
+<p><span class="theorem-title"><strong>Exercise 2 (Counting the panels of a soccer ball)</strong></span> The seams of a classic soccer ball form a <a href="../chapters/walks.html#def-connected">connected graph</a> with 60 <a href="../chapters/graphs.html#def-graph-vertices-edges">vertices</a>, where the seams meet, and 90 <a href="../chapters/graphs.html#def-graph-vertices-edges">edges</a>. Cutting a hole in one panel and stretching the ball flat gives a <a href="#/def-planar-graph">plane drawing</a> of this <a href="../chapters/graphs.html#def-graph-vertices-edges">graph</a>. Each panel becomes one <a href="#/def-face">face</a> of the drawing, and the panel with the hole becomes the outer face.</p>
+<p>How many panels does the ball have?</p>
+</div>
+</section><section class="slide level2"><div id="sol-soccer-panels" class="proof solution">
+<p><span class="proof-title"><em>Solution 2</em>. </span><a href="#/thm-euler-formula">Euler’s formula</a> with <span class="math inline">\(n = 60\)</span> and <span class="math inline">\(m = 90\)</span> gives <span class="math inline">\(60 - 90 + f = 2\)</span>, so the drawing has <span class="math inline">\(f = 32\)</span> <a href="#/def-face">faces</a>, and the ball has 32 panels, one for each face.</p>
+</div>
 </section></section><section><section id="sec-nonplanar" class="title-slide slide level1 center" data-number="3"><h1>
 <span class="header-section-number">3</span> Graphs that are not planar</h1>
 
@@ -448,11 +455,20 @@ m \le 2n - 4.
 </section><section class="slide level2"><div id="rem-kuratowski" class="proof remark">
 <p><span class="proof-title"><em>Remark 2</em> (Every nonplanar graph contains <span class="math inline">\(K_5\)</span> or <span class="math inline">\(K_{3,3}\)</span> in a stretched form). </span>Replacing an edge by a path of two edges through a new vertex is called <em>subdividing</em> it. Kuratowski’s theorem says that a graph is <a href="#/def-planar-graph">planar</a> exactly when it has no <a href="../chapters/special-graphs.html#def-subgraph">subgraph</a> that can be made from <span class="math inline">\(K_5\)</span> or <span class="math inline">\(K_{3,3}\)</span> by subdividing edges <span class="citation" data-cites="koltun2008cs103x"><a href="#/references" role="doc-biblioref" onclick="">[1]</a>, Theorem 17.2.6</span>. So <a href="#/cor-k5-nonplanar" class="quarto-xref">Corollary&nbsp;2</a> and <a href="#/cor-k33-nonplanar" class="quarto-xref">Corollary&nbsp;3</a> find the only two obstacles to planarity. These notes do not prove the theorem.</p>
 </div>
+</section><section class="slide level2"><div id="exr-k34-nonplanar" class="theorem exercise">
+<p><span class="theorem-title"><strong>Exercise 3 (Three printers and four computers)</strong></span> An office wants a separate cable from each of its 3 printers to each of its 4 computers.</p>
+<p>Explain why no drawing of this network in the plane keeps every two cables from crossing.</p>
+</div>
+</section><section class="slide level2"><div id="sol-k34-nonplanar" class="proof solution">
+<p><span class="proof-title"><em>Solution 3</em>. </span>The printers, computers, and cables form the <a href="#/def-complete-bipartite">complete bipartite graph</a> <span class="math inline">\(K_{3,4}\)</span>, which has <span class="math inline">\(n = 3 + 4 = 7\)</span> <a href="../chapters/graphs.html#def-graph-vertices-edges">vertices</a> and <span class="math inline">\(m = 3 \cdot 4 = 12\)</span> <a href="../chapters/graphs.html#def-graph-vertices-edges">edges</a>. Every edge joins a printer to a computer, so a <a href="../chapters/walks.html#def-graph-cycle">cycle</a> alternates between the two kinds and has an even number of edges, never three.</p>
+<p>A drawing with no crossings would make <span class="math inline">\(K_{3,4}\)</span> <a href="#/def-planar-graph">planar</a>. Then <a href="#/thm-triangle-free-edge-bound" class="quarto-xref">Theorem&nbsp;4</a> would give <span class="math inline">\(12 \le 2 \cdot 7 - 4 = 10\)</span>, which is false.</p>
+<p>There is also a shorter argument. Without one of the computers, the <a href="../chapters/graphs.html#def-graph-vertices-edges">graph</a> is <span class="math inline">\(K_{3,3}\)</span>, so a drawing of <span class="math inline">\(K_{3,4}\)</span> with no crossings would hold one of <span class="math inline">\(K_{3,3}\)</span>, and <a href="#/cor-k33-nonplanar" class="quarto-xref">Corollary&nbsp;3</a> says that there is none.</p>
+</div>
 </section><section class="slide level2"><div id="exr-too-many-edges" class="theorem exercise">
-<p><span class="theorem-title"><strong>Exercise 2 (A network with too many links)</strong></span> A network design has 8 routers and 19 cables. Each cable joins two different routers, and no two cables join the same two routers. Can the network be laid out on a circuit board with no two cables crossing?</p>
+<p><span class="theorem-title"><strong>Exercise 4 (A network with too many links)</strong></span> A network design has 8 routers and 19 cables. Each cable joins two different routers, and no two cables join the same two routers. Can the network be laid out on a circuit board with no two cables crossing?</p>
 </div>
 </section><section class="slide level2"><div id="sol-too-many-edges" class="proof solution">
-<p><span class="proof-title"><em>Solution 2</em>. </span>No. The routers and cables form a <a href="../chapters/graphs.html#def-simple-graph">simple graph</a> with <span class="math inline">\(n = 8\)</span> vertices and <span class="math inline">\(m = 19\)</span> edges. A layout with no crossings would be a <a href="#/def-planar-graph">plane drawing</a>, and then <a href="#/thm-planar-edge-bound" class="quarto-xref">Theorem&nbsp;3</a> would give <span class="math inline">\(19 \le 3 \cdot 8 - 6 = 18\)</span>, which is false.</p>
+<p><span class="proof-title"><em>Solution 4</em>. </span>No. The routers and cables form a <a href="../chapters/graphs.html#def-simple-graph">simple graph</a> with <span class="math inline">\(n = 8\)</span> vertices and <span class="math inline">\(m = 19\)</span> edges. A layout with no crossings would be a <a href="#/def-planar-graph">plane drawing</a>, and then <a href="#/thm-planar-edge-bound" class="quarto-xref">Theorem&nbsp;3</a> would give <span class="math inline">\(19 \le 3 \cdot 8 - 6 = 18\)</span>, which is false.</p>
 </div>
 </section></section><section><section id="sec-planar-coloring" class="title-slide slide level1 center" data-number="4"><h1>
 <span class="header-section-number">4</span> Coloring planar graphs</h1>

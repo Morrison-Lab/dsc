@@ -6,7 +6,7 @@ The identity function, inverse functions, and composing functions
 
 Published
 
-Last modified: 2026-12-23 10:19:03 (PST)
+Last modified: 2026-12-23 11:12:16 (PST)
 
 > **NOTE:**
 >
@@ -77,6 +77,24 @@ Last modified: 2026-12-23 10:19:03 (PST)
 
 > **NOTE:**
 >
+> **Exercise 2 (Undoing “the next day”)** Let $D$ be the [set](https://morrison-lab.github.io/mcs/chapters/sets.html#def-set) of the seven days of the week, and let $t : D \to D$ be the [function](https://morrison-lab.github.io/mcs/chapters/functions.html#def-function) that sends each day to the next day, so $t(\text{Monday}) = \text{Tuesday}$ and $t(\text{Sunday}) = \text{Monday}$.
+>
+> What does the [inverse function](https://morrison-lab.github.io/mcs/chapters/functions.html#def-inverse-function) of $t$ do to a day?
+
+> **NOTE:**
+>
+> *Solution 2*. The [inverse function](https://morrison-lab.github.io/mcs/chapters/functions.html#def-inverse-function) sends each day to the day before. Going to the next day and then back one day returns to the start, and so does going back one day and then to the next:
+>
+> $$\begin{aligned}
+> {t^{-1}}(t(x)) &= x
+> \\ t({t^{-1}}(x)) &= x
+> \end{aligned}
+> \tag{3}$$
+>
+> for every $x \in D$. For example, ${t^{-1}}(\text{Monday}) = \text{Sunday}$.
+
+> **NOTE:**
+>
 > **Example 6 (A function with no inverse)** The [function](https://morrison-lab.github.io/mcs/chapters/functions.html#def-function) $\operatorname{len}_K$ of [Example: The graph of a length function](../chapters/functions-as-relations.llms.md#exm-graph-length) has no [inverse function](https://morrison-lab.github.io/mcs/chapters/functions.html#def-inverse-function). An inverse $g$ would need $g(4)$ to be cond, list, and cons at once.
 
 > **NOTE:**
@@ -113,7 +131,7 @@ Last modified: 2026-12-23 10:19:03 (PST)
 > (\operatorname{flip}\circ \operatorname{pad})(1) &= {\operatorname{flip}\mathopen{}\left(10\right)\mathclose{}} = 01
 > \\ (\operatorname{pad}\circ \operatorname{flip})(1) &= {\operatorname{pad}\mathopen{}\left(0\right)\mathclose{}} = 00
 > \end{aligned}
-> \tag{3}$$
+> \tag{4}$$
 
 > **NOTE:**
 >
@@ -131,10 +149,29 @@ Last modified: 2026-12-23 10:19:03 (PST)
 
 > **NOTE:**
 >
+> **Exercise 3 (Padding and then doubling a string)** Take $\operatorname{pad}$ of [Example 7](#exm-function-composition), which puts a $0$ at the end of a [string](https://morrison-lab.github.io/mcs/chapters/recursion.html#def-string), and $\operatorname{dup}$ of [Exercise: Writing a string twice](../chapters/functions-as-relations.llms.md#exr-dup-odd), which writes a string twice.
+>
+> Find $(\operatorname{dup}\circ \operatorname{pad})(10)$.
+
+> **NOTE:**
+>
+> *Solution 3*. In a [composition](https://morrison-lab.github.io/mcs/chapters/functions.html#def-composition), the [function](https://morrison-lab.github.io/mcs/chapters/functions.html#def-function) on the right acts first:
+>
+> $$\begin{aligned}
+> (\operatorname{dup}\circ \operatorname{pad})(10) &= {\operatorname{dup}\mathopen{}\left({\operatorname{pad}\mathopen{}\left(10\right)\mathclose{}}\right)\mathclose{}}
+> \\ &= {\operatorname{dup}\mathopen{}\left(100\right)\mathclose{}}
+> \\ &= 100100.
+> \end{aligned}
+> \tag{5}$$
+>
+> In the other order, the result is ${\operatorname{pad}\mathopen{}\left({\operatorname{dup}\mathopen{}\left(10\right)\mathclose{}}\right)\mathclose{}} = 10100$.
+
+> **NOTE:**
+>
 > **Example 9 (The length of a string written twice)** Take the length function $\operatorname{len}$ of [Example: Injective or not](../chapters/functions-as-relations.llms.md#exm-injective-or-not) and the function $\operatorname{dup}$ of [Exercise: Writing a string twice](../chapters/functions-as-relations.llms.md#exr-dup-odd), which writes a [string](https://morrison-lab.github.io/mcs/chapters/recursion.html#def-string) twice. For every string $s \in {\mathopen{}\left\{0, 1\right\}\mathclose{}}^*$,
 >
 > $$(\operatorname{len}\circ \operatorname{dup})(s) = {\operatorname{len}\mathopen{}\left({\operatorname{dup}\mathopen{}\left(s\right)\mathclose{}}\right)\mathclose{}} = 2 {\operatorname{len}\mathopen{}\left(s\right)\mathclose{}}.
-> \tag{4}$$
+> \tag{6}$$
 >
 > So the [composition](https://morrison-lab.github.io/mcs/chapters/functions.html#def-composition) $\operatorname{len}\circ \operatorname{dup}$ doubles the length of a string.
 
@@ -143,7 +180,7 @@ Last modified: 2026-12-23 10:19:03 (PST)
 > **Example 10 (Beating the element that beats you)** Let $b$ be the [function](https://morrison-lab.github.io/mcs/chapters/functions.html#def-function) of [Example: Relations that are functions and relations that are not](../chapters/functions-as-relations.llms.md#exm-function-or-not), whose [graph](https://morrison-lab.github.io/mcs/chapters/functions.html#def-graph) is $B$. By [Theorem 2](#thm-composition-graph) and [Example: Powers of “beats”](../chapters/relation-composition.llms.md#exm-relation-power), the graph of $b \circ b$ is $B^2 = {B^{-1}}$. By [Theorem 1](#thm-inverse-bijective), ${B^{-1}}$ is also the graph of the [inverse function](https://morrison-lab.github.io/mcs/chapters/functions.html#def-inverse-function) ${b^{-1}}$ of [Example 4](#exm-inverse-game). By [Theorem: Functions are relations with one output per input](../chapters/functions-as-relations.llms.md#thm-function-relation), only one function has that graph, so
 >
 > $$b \circ b = {b^{-1}}.
-> \tag{5}$$
+> \tag{7}$$
 >
 > So for each $a \in G$, the element that $a$’s victim beats is the element that beats $a$.
 

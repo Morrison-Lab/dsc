@@ -276,7 +276,7 @@
 <div class="quarto-title-authors">
 </div>
 
-  <p class="date">Last modified: 2026-12-23 10:19:03 (PST)</p>
+  <p class="date">Last modified: 2026-12-23 11:12:16 (PST)</p>
 </section>
 <section class="slide level2">
 
@@ -396,20 +396,33 @@ Figure&nbsp;2: A tree <span class="math inline">\(T\)</span> and two graphs, <sp
 <section class="slide level2">
 
 <div id="rem-tree-paths-loops" class="proof remark">
-<p><span class="proof-title"><em>Remark 2</em> (The condition of no loops is needed). </span>The graph with one vertex and one loop (<a href="../chapters/graphs.html#def-graph-loop">Definition: Loop</a>) shows that the condition of no loops in <a href="#/thm-tree-paths" class="quarto-xref">Theorem&nbsp;1</a> is needed: its only path (<a href="../chapters/walks.html#def-graph-path">Definition: Path</a>) from its vertex to itself is the path of length 0, but the loop is a cycle (<a href="#/rem-tree-simple" class="quarto-xref">Remark&nbsp;1</a>), so the graph is not a tree (<a href="#/def-tree" class="quarto-xref">Definition&nbsp;1</a>).</p>
+<p><span class="proof-title"><em>Remark 2</em> (A graph with a loop can have unique paths without being a tree). </span>The graph with one vertex and one loop (<a href="../chapters/graphs.html#def-graph-loop">Definition: Loop</a>) shows that the condition of no loops in <a href="#/thm-tree-paths" class="quarto-xref">Theorem&nbsp;1</a> is needed: its only path (<a href="../chapters/walks.html#def-graph-path">Definition: Path</a>) from its vertex to itself is the path of length 0, but the loop is a cycle (<a href="#/rem-tree-simple" class="quarto-xref">Remark&nbsp;1</a>), so the graph is not a tree (<a href="#/def-tree" class="quarto-xref">Definition&nbsp;1</a>).</p>
+</div>
+</section>
+<section class="slide level2">
+
+<div id="exr-extra-pipe" class="theorem exercise">
+<p><span class="theorem-title"><strong>Exercise 2 (One pipe too many)</strong></span> The pipes <a href="../chapters/graphs.html#def-graph-vertices-edges">graph</a> <span class="math inline">\(P\)</span> of <a href="#/exm-pipes-tree" class="quarto-xref">Example&nbsp;1</a> is a <a href="#/def-tree">tree</a>. Suppose that one more pipe is built, between houses <span class="math inline">\(p\)</span> and <span class="math inline">\(t\)</span>.</p>
+<p>Name a <a href="../chapters/walks.html#def-graph-cycle">cycle</a> in the new graph.</p>
+</div>
+</section>
+<section class="slide level2">
+
+<div id="sol-extra-pipe" class="proof solution">
+<p><span class="proof-title"><em>Solution 2</em>. </span>The new <a href="../chapters/graphs.html#def-graph-vertices-edges">graph</a> has the <a href="../chapters/walks.html#def-graph-cycle">cycle</a> <span class="math inline">\(p, q, s, t, p\)</span>. By <a href="#/thm-tree-paths" class="quarto-xref">Theorem&nbsp;1</a>, <span class="math inline">\(p, q, s, t\)</span> is the only <a href="../chapters/walks.html#def-graph-path">path</a> from <span class="math inline">\(p\)</span> to <span class="math inline">\(t\)</span> in <span class="math inline">\(P\)</span>, and the new pipe leads from <span class="math inline">\(t\)</span> back to <span class="math inline">\(p\)</span>.</p>
 </div>
 </section>
 <section class="slide level2">
 
 <div id="exr-dead-ends" class="theorem exercise">
-<p><span class="theorem-title"><strong>Exercise 2 (Dead ends in a pipe network)</strong></span> Five houses share a water system. Pipes join pairs of houses, every house can be reached from every other house along pipes, and the pipes form no <a href="../chapters/walks.html#def-graph-cycle">cycle</a>. Call a house with only one pipe a dead end.</p>
+<p><span class="theorem-title"><strong>Exercise 3 (Dead ends in a pipe network)</strong></span> Five houses share a water system. Pipes join pairs of houses, every house can be reached from every other house along pipes, and the pipes form no <a href="../chapters/walks.html#def-graph-cycle">cycle</a>. Call a house with only one pipe a dead end.</p>
 <p>What is the smallest possible number of dead ends?</p>
 </div>
 </section>
 <section class="slide level2">
 
 <div id="sol-dead-ends" class="proof solution">
-<p><span class="proof-title"><em>Solution 2</em>. </span>Two. Joining the houses in a row, with four pipes, gives two dead ends, one at each end of the row.</p>
+<p><span class="proof-title"><em>Solution 3</em>. </span>Two. Joining the houses in a row, with four pipes, gives two dead ends, one at each end of the row.</p>
 <p>Fewer is not possible. Start at any house and follow pipes, never turning back along the last pipe used. The pipes form no <a href="../chapters/walks.html#def-graph-cycle">cycle</a>, so this <a href="../chapters/walks.html#def-walk">walk</a> never returns to a house it has visited. It must stop, and it can stop only at a dead end. A second walk that starts from that dead end stops at another one.</p>
 </div>
 </section>

@@ -6,7 +6,7 @@ Equivalence relations, equivalence classes, and the partitions they make
 
 Published
 
-Last modified: 2026-12-23 10:19:03 (PST)
+Last modified: 2026-12-23 11:12:16 (PST)
 
 > **NOTE:**
 >
@@ -170,15 +170,25 @@ Last modified: 2026-12-23 10:19:03 (PST)
 > - Let $x \in [a]$, so $x \sim a$. Since $a \sim b$ and $\sim$ is transitive, $x \sim b$, so $x \in [b]$. So $[a] \subseteq [b]$.
 > - Let $x \in [b]$, so $x \sim b$. Since $\sim$ is symmetric, $a \sim b$ gives $b \sim a$, and then transitivity gives $x \sim a$, so $x \in [a]$. So $[b] \subseteq [a]$.
 
+> **NOTE:**
+>
+> **Exercise 2 (Hours that look the same on a clock)** Let $H = {\mathopen{}\left\{0, 1, \ldots, 23\right\}\mathclose{}}$ be the hours of a day. On $H$, let $a \sim b$ when hours $a$ and $b$ look the same on a clock with 12 numbers. By [Theorem 1](#thm-same-value), $\sim$ is an [equivalence relation](#def-equivalence-relation).
+>
+> Find the [equivalence class](#def-equivalence-class) $[20]$.
+
+> **NOTE:**
+>
+> *Solution 2*. Hour 20 looks like hour 8, since the clock starts over at noon and hour 20 comes 8 hours after noon. No other hour of the day looks like 8, so the [equivalence class](#def-equivalence-class) is $[20] = {\mathopen{}\left\{8, 20\right\}\mathclose{}}$.
+
 # 2 Partitions
 
 > **NOTE:**
 >
-> **Exercise 2 (Grouping words by their first letter)** Split the words of the set $K$ of [Exercise 1](#exr-same-length) into groups, so that each word is in exactly one group, and two words are in the same group exactly when they start with the same letter. List the groups.
+> **Exercise 3 (Grouping words by their first letter)** Split the words of the set $K$ of [Exercise 1](#exr-same-length) into groups, so that each word is in exactly one group, and two words are in the same group exactly when they start with the same letter. List the groups.
 
 > **NOTE:**
 >
-> *Solution 2*. The first letters are i, l, c and d, which give four groups:
+> *Solution 3*. The first letters are i, l, c and d, which give four groups:
 >
 > $${\mathopen{}\left\{\text{if}\right\}\mathclose{}}, \quad {\mathopen{}\left\{\text{let}, \text{list}\right\}\mathclose{}}, \quad {\mathopen{}\left\{\text{cond}, \text{cons}\right\}\mathclose{}}, \quad {\mathopen{}\left\{\text{define}\right\}\mathclose{}}.$$
 >
@@ -202,7 +212,7 @@ Last modified: 2026-12-23 10:19:03 (PST)
 >
 > **Example 7 (Partitions and collections that are not partitions)**  
 >
-> - The four groups of [Solution 2](#sol-first-letter) are a partition ([Definition 3](#def-set-partition)) of $K$.
+> - The four groups of [Solution 3](#sol-first-letter) are a partition ([Definition 3](#def-set-partition)) of $K$.
 > - The collection ${\mathopen{}\left\{{\mathopen{}\left\{\text{if}, \text{let}\right\}\mathclose{}}, {\mathopen{}\left\{\text{let}, \text{list}, \text{cond}, \text{cons}, \text{define}\right\}\mathclose{}}\right\}\mathclose{}}$ is not a partition of $K$, since let is in both of its sets.
 > - The collection ${\mathopen{}\left\{{\mathopen{}\left\{\text{if}\right\}\mathclose{}}, {\mathopen{}\left\{\text{let}, \text{list}\right\}\mathclose{}}, {\mathopen{}\left\{\text{cond}, \text{cons}\right\}\mathclose{}}\right\}\mathclose{}}$ is not a partition of $K$, since define is in none of its sets.
 > - The set of even integers and the set of odd integers ([Definition 5 in Divisibility (Mathematics for Computational Sciences)](https://morrison-lab.github.io/mcs/chapters/divisibility.html#def-even-odd)) form a partition of $\mathbb{Z}$, since every integer is even or odd, and none is both.
@@ -288,7 +298,7 @@ Last modified: 2026-12-23 10:19:03 (PST)
 
 > **NOTE:**
 >
-> **Example 11 (Starting with the same letter)** By [Theorem 4](#thm-partition-equivalence), the partition of $K$ in [Solution 2](#sol-first-letter) gives the equivalence relation “starts with the same letter as”, whose equivalence classes are the four groups. For example, $[\text{let}] = {\mathopen{}\left\{\text{let}, \text{list}\right\}\mathclose{}}$. By [Theorem 3](#thm-classes-partition), the relation “has the same length as” of [Example 1](#exm-same-length) gives the partition of $K$ into its four classes from [Example 4](#exm-equivalence-classes), which is a different partition of the same set.
+> **Example 11 (Starting with the same letter)** By [Theorem 4](#thm-partition-equivalence), the partition of $K$ in [Solution 3](#sol-first-letter) gives the equivalence relation “starts with the same letter as”, whose equivalence classes are the four groups. For example, $[\text{let}] = {\mathopen{}\left\{\text{let}, \text{list}\right\}\mathclose{}}$. By [Theorem 3](#thm-classes-partition), the relation “has the same length as” of [Example 1](#exm-same-length) gives the partition of $K$ into its four classes from [Example 4](#exm-equivalence-classes), which is a different partition of the same set.
 
 > **NOTE:**
 >

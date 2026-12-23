@@ -16,7 +16,7 @@ Drawings without crossings, Euler’s formula, and coloring planar graphs
 
 Published
 
-Last modified: 2026-12-23 10:19:03 (PST)
+Last modified: 2026-12-23 11:12:16 (PST)
 
 > **NOTE:**
 >
@@ -124,6 +124,16 @@ Last modified: 2026-12-23 10:19:03 (PST)
 >
 > Two plane drawings of the same connected graph can have different faces, but by [Euler’s formula](#thm-euler-formula) they always have the same number of faces, $f = 2 - n + m$.
 
+> **NOTE:**
+>
+> **Exercise 2 (Counting the panels of a soccer ball)** The seams of a classic soccer ball form a [connected graph](../chapters/walks.llms.md#def-connected) with 60 [vertices](../chapters/graphs.llms.md#def-graph-vertices-edges), where the seams meet, and 90 [edges](../chapters/graphs.llms.md#def-graph-vertices-edges). Cutting a hole in one panel and stretching the ball flat gives a [plane drawing](#def-planar-graph) of this [graph](../chapters/graphs.llms.md#def-graph-vertices-edges). Each panel becomes one [face](#def-face) of the drawing, and the panel with the hole becomes the outer face.
+>
+> How many panels does the ball have?
+
+> **NOTE:**
+>
+> *Solution 2*. [Euler’s formula](#thm-euler-formula) with $n = 60$ and $m = 90$ gives $60 - 90 + f = 2$, so the drawing has $f = 32$ [faces](#def-face), and the ball has 32 panels, one for each face.
+
 # 3 Graphs that are not planar
 
 > **NOTE:**
@@ -216,11 +226,25 @@ Last modified: 2026-12-23 10:19:03 (PST)
 
 > **NOTE:**
 >
-> **Exercise 2 (A network with too many links)** A network design has 8 routers and 19 cables. Each cable joins two different routers, and no two cables join the same two routers. Can the network be laid out on a circuit board with no two cables crossing?
+> **Exercise 3 (Three printers and four computers)** An office wants a separate cable from each of its 3 printers to each of its 4 computers.
+>
+> Explain why no drawing of this network in the plane keeps every two cables from crossing.
 
 > **NOTE:**
 >
-> *Solution 2*. No. The routers and cables form a [simple graph](../chapters/graphs.llms.md#def-simple-graph) with $n = 8$ vertices and $m = 19$ edges. A layout with no crossings would be a [plane drawing](#def-planar-graph), and then [Theorem 3](#thm-planar-edge-bound) would give $19 \le 3 \cdot 8 - 6 = 18$, which is false.
+> *Solution 3*. The printers, computers, and cables form the [complete bipartite graph](#def-complete-bipartite) $K_{3,4}$, which has $n = 3 + 4 = 7$ [vertices](../chapters/graphs.llms.md#def-graph-vertices-edges) and $m = 3 \cdot 4 = 12$ [edges](../chapters/graphs.llms.md#def-graph-vertices-edges). Every edge joins a printer to a computer, so a [cycle](../chapters/walks.llms.md#def-graph-cycle) alternates between the two kinds and has an even number of edges, never three.
+>
+> A drawing with no crossings would make $K_{3,4}$ [planar](#def-planar-graph). Then [Theorem 4](#thm-triangle-free-edge-bound) would give $12 \le 2 \cdot 7 - 4 = 10$, which is false.
+>
+> There is also a shorter argument. Without one of the computers, the [graph](../chapters/graphs.llms.md#def-graph-vertices-edges) is $K_{3,3}$, so a drawing of $K_{3,4}$ with no crossings would hold one of $K_{3,3}$, and [Corollary 3](#cor-k33-nonplanar) says that there is none.
+
+> **NOTE:**
+>
+> **Exercise 4 (A network with too many links)** A network design has 8 routers and 19 cables. Each cable joins two different routers, and no two cables join the same two routers. Can the network be laid out on a circuit board with no two cables crossing?
+
+> **NOTE:**
+>
+> *Solution 4*. No. The routers and cables form a [simple graph](../chapters/graphs.llms.md#def-simple-graph) with $n = 8$ vertices and $m = 19$ edges. A layout with no crossings would be a [plane drawing](#def-planar-graph), and then [Theorem 3](#thm-planar-edge-bound) would give $19 \le 3 \cdot 8 - 6 = 18$, which is false.
 
 # 4 Coloring planar graphs
 

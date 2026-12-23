@@ -342,7 +342,7 @@
 <div class="quarto-title-authors">
 </div>
 
-  <p class="date">Last modified: 2026-12-23 10:19:03 (PST)</p>
+  <p class="date">Last modified: 2026-12-23 11:12:16 (PST)</p>
 </section>
 <section class="slide level2">
 
@@ -444,6 +444,19 @@ Figure&nbsp;2: A spanning tree <span class="math inline">\(S\)</span> of the tow
 </section>
 <section class="slide level2">
 
+<div id="exr-ten-computers" class="theorem exercise">
+<p><span class="theorem-title"><strong>Exercise 2 (Ten computers and eight cables)</strong></span> An office has 10 computers and 8 cables. Each cable joins two of the computers.</p>
+<p>Can the cables be placed so that every computer can reach every other one along cables?</p>
+</div>
+</section>
+<section class="slide level2">
+
+<div id="sol-ten-computers" class="proof solution">
+<p><span class="proof-title"><em>Solution 2</em>. </span>No, 8 cables are too few. Let the computers be the <a href="../chapters/graphs.html#def-graph-vertices-edges">vertices</a> of a <a href="../chapters/graphs.html#def-graph-vertices-edges">graph</a> and the cables its <a href="../chapters/graphs.html#def-graph-vertices-edges">edges</a>. If every computer could reach every other one, the graph would be <a href="../chapters/walks.html#def-connected">connected</a>. By <a href="#/cor-connected-edges" class="quarto-xref">Corollary&nbsp;1</a>, a <a href="../chapters/walks.html#def-connected">connected graph</a> with 10 vertices has at least <span class="math inline">\(10 - 1 = 9\)</span> edges, and there are only 8 cables.</p>
+</div>
+</section>
+<section class="slide level2">
+
 <div id="def-bfs-tree" class="theorem definition">
 <p><span class="theorem-title"><strong>Definition 2 (Breadth-first search tree)</strong></span> Let <span class="math inline">\(G\)</span> be a connected (<a href="../chapters/walks.html#def-connected">Definition: Connected graph</a>) graph with no parallel edges (<a href="../chapters/graphs.html#def-parallel-edges">Definition: Parallel edges</a>), given by an adjacency list (<a href="../chapters/special-graphs.html#def-adjacency-list">Definition: Adjacency list</a>), and let <span class="math inline">\(s\)</span> be a vertex of <span class="math inline">\(G\)</span>. By <a href="../chapters/graph-search.html#thm-bfs-distance">Theorem: Breadth-first search finds distances</a>, <code>bfs(G, s)</code> (<a href="../chapters/graph-search.html#def-bfs">Definition: Breadth-first search</a>) marks every vertex, and it marks each vertex <span class="math inline">\(u \ne s\)</span> in the pass through its loop that removes some vertex <span class="math inline">\(v\)</span> from its queue. The <strong><a href="https://en.wiktionary.org/wiki/breadth-first_search">breadth-first search</a> <a href="https://en.wiktionary.org/wiki/tree">tree</a></strong> of <span class="math inline">\(G\)</span> from <span class="math inline">\(s\)</span> <span class="citation" data-cites="wikipedia_breadth_first_search"><a href="#/references" role="doc-biblioref" onclick="">[3]</a></span> is the subgraph (<a href="../chapters/special-graphs.html#def-subgraph">Definition: Subgraph</a>) of <span class="math inline">\(G\)</span> with every vertex of <span class="math inline">\(G\)</span> and, for each vertex <span class="math inline">\(u \ne s\)</span>, the edge <span class="math inline">\({\mathopen{}\left\{v, u\right\}\mathclose{}}\)</span>.</p>
 </div>
@@ -535,6 +548,26 @@ Figure&nbsp;3: The breadth-first search tree of the town graph from <span class=
 </section>
 <section class="slide level2">
 
+<div id="exr-bfs-tree-from-d" class="theorem exercise">
+<p><span class="theorem-title"><strong>Exercise 3 (Breadth-first search from another town)</strong></span> Take the town <a href="../chapters/graphs.html#def-graph-vertices-edges">graph</a> with the <a href="../chapters/special-graphs.html#def-adjacency-list">adjacency list</a> of <a href="#/exm-bfs-tree" class="quarto-xref">Example&nbsp;3</a>.</p>
+<p>Find the <a href="../chapters/graphs.html#def-graph-vertices-edges">edges</a> of the town graph’s <a href="#/def-bfs-tree">breadth-first search tree</a> from <span class="math inline">\(d\)</span>.</p>
+</div>
+</section>
+<section class="slide level2">
+
+<div id="sol-bfs-tree-from-d" class="proof solution">
+<p><span class="proof-title"><em>Solution 3</em>. </span><code>bfs</code> removes the <a href="../chapters/graphs.html#def-graph-vertices-edges">vertices</a> in the order <span class="math inline">\(d, c, e, b, g, f, a\)</span>. Only four of them mark new vertices:</p>
+<ul>
+<li><span class="math inline">\(d\)</span> marks <span class="math inline">\(c\)</span> and <span class="math inline">\(e\)</span></li>
+<li><span class="math inline">\(c\)</span> marks <span class="math inline">\(b\)</span> and <span class="math inline">\(g\)</span></li>
+<li><span class="math inline">\(e\)</span> marks <span class="math inline">\(f\)</span></li>
+<li><span class="math inline">\(b\)</span> marks <span class="math inline">\(a\)</span></li>
+</ul>
+<p>So the <a href="#/def-bfs-tree">breadth-first search tree</a> from <span class="math inline">\(d\)</span> has the <a href="../chapters/graphs.html#def-graph-vertices-edges">edges</a> <span class="math inline">\({\mathopen{}\left\{d, c\right\}\mathclose{}}\)</span>, <span class="math inline">\({\mathopen{}\left\{d, e\right\}\mathclose{}}\)</span>, <span class="math inline">\({\mathopen{}\left\{c, b\right\}\mathclose{}}\)</span>, <span class="math inline">\({\mathopen{}\left\{c, g\right\}\mathclose{}}\)</span>, <span class="math inline">\({\mathopen{}\left\{e, f\right\}\mathclose{}}\)</span>, and <span class="math inline">\({\mathopen{}\left\{b, a\right\}\mathclose{}}\)</span>.</p>
+</div>
+</section>
+<section class="slide level2">
+
 <div id="lem-dfs-one-call" class="theorem lemma">
 <p><span class="theorem-title"><strong>Lemma 1 (Depth-first search calls itself once on each vertex)</strong></span> Let <span class="math inline">\(G\)</span> be a connected (<a href="../chapters/walks.html#def-connected">Definition: Connected graph</a>) graph with no parallel edges (<a href="../chapters/graphs.html#def-parallel-edges">Definition: Parallel edges</a>), given by an adjacency list (<a href="../chapters/special-graphs.html#def-adjacency-list">Definition: Adjacency list</a>), and let <span class="math inline">\(s\)</span> be a vertex of <span class="math inline">\(G\)</span>. Then <code>dfs(G, s)</code> (<a href="../chapters/graph-search.html#def-dfs">Definition: Depth-first search</a>) makes exactly one call <code>dfs(G, u)</code> on each vertex <span class="math inline">\(u\)</span> of <span class="math inline">\(G\)</span>, and for <span class="math inline">\(u \ne s\)</span> that call is made by a call <code>dfs(G, v)</code> with <span class="math inline">\(v\)</span> adjacent (<a href="../chapters/graphs.html#def-adjacent">Definition: Adjacent vertices (neighbors)</a>) to <span class="math inline">\(u\)</span>.</p>
 </div>
@@ -577,6 +610,20 @@ Figure&nbsp;4: The depth-first search tree of the town graph from <span class="m
 </div>
 </figure>
 </div>
+</div>
+</section>
+<section class="slide level2">
+
+<div id="exr-dfs-tree-from-d" class="theorem exercise">
+<p><span class="theorem-title"><strong>Exercise 4 (Depth-first search from another town)</strong></span> Take the town <a href="../chapters/graphs.html#def-graph-vertices-edges">graph</a> with the <a href="../chapters/special-graphs.html#def-adjacency-list">adjacency list</a> of <a href="#/exm-bfs-tree" class="quarto-xref">Example&nbsp;3</a> again.</p>
+<p>Find the <a href="../chapters/graphs.html#def-graph-vertices-edges">edges</a> of the town graph’s <a href="#/def-dfs-tree">depth-first search tree</a> from <span class="math inline">\(d\)</span>.</p>
+</div>
+</section>
+<section class="slide level2">
+
+<div id="sol-dfs-tree-from-d" class="proof solution">
+<p><span class="proof-title"><em>Solution 4</em>. </span>Each call goes to the first <a href="../chapters/graphs.html#def-graph-vertices-edges">vertex</a> on its list that is not marked yet. So <span class="math inline">\(d\)</span> calls <span class="math inline">\(c\)</span>, which calls <span class="math inline">\(b\)</span>, which calls <span class="math inline">\(a\)</span>, which calls <span class="math inline">\(f\)</span>, which calls <span class="math inline">\(e\)</span>, which calls <span class="math inline">\(g\)</span>. Then every vertex is marked, so no later call is made.</p>
+<p>The <a href="#/def-dfs-tree">depth-first search tree</a> from <span class="math inline">\(d\)</span> has the <a href="../chapters/graphs.html#def-graph-vertices-edges">edges</a> <span class="math inline">\({\mathopen{}\left\{d, c\right\}\mathclose{}}\)</span>, <span class="math inline">\({\mathopen{}\left\{c, b\right\}\mathclose{}}\)</span>, <span class="math inline">\({\mathopen{}\left\{b, a\right\}\mathclose{}}\)</span>, <span class="math inline">\({\mathopen{}\left\{a, f\right\}\mathclose{}}\)</span>, <span class="math inline">\({\mathopen{}\left\{f, e\right\}\mathclose{}}\)</span>, and <span class="math inline">\({\mathopen{}\left\{e, g\right\}\mathclose{}}\)</span>.</p>
 </div>
 </section>
 <section class="slide level2">

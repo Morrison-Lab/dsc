@@ -6,7 +6,7 @@ The inverse of a relation, composing relations, and the powers of a relation
 
 Published
 
-Last modified: 2026-12-23 10:19:03 (PST)
+Last modified: 2026-12-23 11:12:16 (PST)
 
 > **NOTE:**
 >
@@ -81,6 +81,24 @@ Last modified: 2026-12-23 10:19:03 (PST)
 
 > **NOTE:**
 >
+> **Exercise 2 (Reversing “teaches”)** Kim teaches logic and music, and Lee teaches music. As a set of pairs, this [relation](https://morrison-lab.github.io/mcs/chapters/functions.html#def-relation) from teachers to courses is
+>
+> $$T = {\mathopen{}\left\{(\text{Kim}, \text{logic}), (\text{Kim}, \text{music}), (\text{Lee}, \text{music})\right\}\mathclose{}}.
+> \tag{1}$$
+>
+> Find the pairs of the [inverse](#def-inverse-relation) ${T^{-1}}$.
+
+> **NOTE:**
+>
+> *Solution 2*. Reverse each pair:
+>
+> $${T^{-1}} = {\mathopen{}\left\{(\text{logic}, \text{Kim}), (\text{music}, \text{Kim}), (\text{music}, \text{Lee})\right\}\mathclose{}}.
+> \tag{2}$$
+>
+> The [inverse](#def-inverse-relation) is the [relation](https://morrison-lab.github.io/mcs/chapters/functions.html#def-relation) “is taught by”, from courses to teachers.
+
+> **NOTE:**
+>
 > **Theorem 1 (Symmetric relations are their own inverses)** Let $R$ be a relation on a set $S$ ([Remark: A relation on a set is a set of pairs](../chapters/relations.llms.md#rem-relation-on-set)). Then $R$ is symmetric ([Definition: Symmetric relation](../chapters/relation-properties.llms.md#def-symmetric-relation)) if and only if $R^{-1} = R$ ([Definition 1](#def-inverse-relation)).
 
 > **NOTE:**
@@ -140,6 +158,22 @@ Last modified: 2026-12-23 10:19:03 (PST)
 
 > **NOTE:**
 >
+> **Exercise 3 (Two bus rides in a row)** Four buses each make one trip: from the library to the station, from the station to the campus, from the station to the museum, and from the campus to the library. Let $R$ be the [relation](../chapters/relations.llms.md#rem-relation-on-set) on these four places with $(a, b) \in R$ when a bus goes from $a$ to $b$.
+>
+> Find the pairs of $R \circ R$, the [composition](#def-relation-composition) of $R$ with itself.
+
+> **NOTE:**
+>
+> *Solution 3*. Follow each bus with every bus that starts where the first one arrives, and sort the results by the stop in the middle:
+>
+> - the station: $(\text{library}, \text{campus})$ and $(\text{library}, \text{museum})$
+> - the campus: $(\text{station}, \text{library})$
+> - the library: $(\text{campus}, \text{station})$
+>
+> No bus starts at the museum, so the [composition](#def-relation-composition) $R \circ R$ has only these four pairs.
+
+> **NOTE:**
+>
 > **Definition 3 (Power of a relation)** Let $R$ be a relation on a set $S$ ([Remark: A relation on a set is a set of pairs](../chapters/relations.llms.md#rem-relation-on-set)). The **powers** of $R$ are the relations $R^n$ on $S$, for integers $n \ge 1$, given by the recursive definition ([Definition 1 in Recursion (Mathematics for Computational Sciences)](https://morrison-lab.github.io/mcs/chapters/recursion.html#def-recursive-definition))
 >
 > - base case: $R^1 = R$;
@@ -185,6 +219,16 @@ Last modified: 2026-12-23 10:19:03 (PST)
 > [![Directed graph on rock, paper, and scissors. Solid black arrows go from rock to scissors, scissors to paper, and paper to rock. Dashed orange arrows go the other way: rock to paper, paper to scissors, and scissors to rock.](../images/relations-beats-square.svg)](../images/relations-beats-square.svg "Figure 3: The relation B, solid, and B^2, dashed.")
 >
 > Figure 3: The relation $B$, solid, and $B^2$, dashed.
+
+> **NOTE:**
+>
+> **Exercise 4 (Testing the bus relation with its square)** Let $R$ be the bus [relation](https://morrison-lab.github.io/mcs/chapters/functions.html#def-relation) of [Exercise 3](#exr-bus-stops). In the [notation for powers](#def-relation-power), $R \circ R$ is $R^2$.
+>
+> Explain, using $R^2$, whether $R$ is [transitive](../chapters/relation-properties.llms.md#def-transitive).
+
+> **NOTE:**
+>
+> *Solution 4*. $R$ is not [transitive](../chapters/relation-properties.llms.md#def-transitive). By [Theorem 2](#thm-transitive-composition), $R$ is transitive exactly when $R^2 \subseteq R$. By [Solution 3](#sol-bus-stops), $(\text{library}, \text{campus}) \in R^2$. But no bus goes from the library to the campus, so $(\text{library}, \text{campus}) \notin R$.
 
 # Definitions on this page
 
