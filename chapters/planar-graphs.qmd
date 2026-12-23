@@ -79,6 +79,10 @@ The examples and the exercises are new.
 
 {{< slidebreak >}}
 
+{{< include _subfiles/graphs/_complete-bipartite-figure_exm.qmd >}}
+
+{{< slidebreak >}}
+
 {{< include _subfiles/graphs/_triangle-free-edge-bound_thm.qmd >}}
 
 {{< slidebreak >}}

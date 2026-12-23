@@ -299,3 +299,37 @@ for rad in (0.35, -0.35):
     edge(ax, ROW["x"], ROW["y"], rad=rad)
 edge(ax, ROW["y"], ROW["z"])
 finish(fig, ax, "graphs-three-degrees.svg", (-0.6, 4.2), (-0.7, 0.7))
+
+# The two descriptions of one network: a pentagon and a five-pointed star (exm-same-network-figure).
+fig, ax = plt.subplots(figsize=(5.6, 2.9), dpi=200)
+CORNERS = [(1.4 * math.sin(2 * math.pi * k / 5), 1.4 * math.cos(2 * math.pi * k / 5)) for k in range(5)]
+for shift, labels, steps in [(0, "12345", 1), (4.4, "pqrst", 2)]:
+    spots = [(x + shift, y) for x, y in CORNERS]
+    for label, xy in zip(labels, spots):
+        node(ax, xy, label)
+    for k in range(5):
+        edge(ax, spots[k], spots[(k + steps) % 5])
+finish(fig, ax, "graphs-same-network.svg", (-2, 6.4), (-1.8, 1.9))
+
+# The complete bipartite graph K_{3,3} (exm-complete-bipartite-figure).
+fig, ax = plt.subplots(figsize=(3.4, 2.4), dpi=200)
+TOP = {"a": (0, 2), "b": (1.8, 2), "c": (3.6, 2)}
+BOTTOM = {"x": (0, 0), "y": (1.8, 0), "z": (3.6, 0)}
+for label, xy in {**TOP, **BOTTOM}.items():
+    node(ax, xy, label)
+for start in TOP.values():
+    for end in BOTTOM.values():
+        edge(ax, start, end)
+finish(fig, ax, "graphs-k33.svg", (-0.6, 4.2), (-0.6, 2.6))
+
+# The steps of a software project (exm-weakly-connected-figure).
+fig, ax = plt.subplots(figsize=(5.6, 1.5), dpi=200)
+STEPS = {"plan": (0, 0), "code": (2.2, 0), "test": (4.4, 0), "ship": (6.6, 0)}
+R = 0.52
+for label, xy in STEPS.items():
+    node(ax, xy, label, radius=R)
+edge(ax, STEPS["plan"], STEPS["code"], directed=True, radius=R)
+edge(ax, STEPS["code"], STEPS["test"], rad=-0.3, directed=True, radius=R)
+edge(ax, STEPS["test"], STEPS["code"], rad=-0.3, directed=True, radius=R)
+edge(ax, STEPS["test"], STEPS["ship"], directed=True, radius=R)
+finish(fig, ax, "graphs-project-steps.svg", (-0.7, 7.3), (-0.9, 0.9))

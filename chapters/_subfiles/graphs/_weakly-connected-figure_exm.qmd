@@ -1,0 +1,19 @@
+::: {#exm-weakly-connected-figure}
+#### Drawing the steps of a software project
+
+@fig-project-steps draws the [directed graph](#def-directed-graph) of @exm-weakly-connected.
+Without the arrowheads, every step can be reached from every other step,
+so the [graph](#def-graph-vertices-edges) is [weakly connected](#def-weakly-connected).
+No arrow starts at ship,
+so the graph is not [strongly connected](#def-strongly-connected).
+
+::: {#fig-project-steps}
+
+![](../images/graphs-project-steps.svg){fig-alt="Four vertices in a row: plan, code, test, and ship.
+One arrow goes from plan to code, one from code to test, one back from test to code, and one from test to ship." width="75%"}
+
+A [directed graph](#def-directed-graph) that is [weakly connected](#def-weakly-connected) but not [strongly connected](#def-strongly-connected).
+
+:::
+
+:::
