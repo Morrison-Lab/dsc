@@ -12,6 +12,6 @@ Every two of $\lambda$, $\mathtt{0}$, and $\mathtt{00}$ are [distinguishable](#d
 
 : Distinguishing extensions. {#tbl-distinguishable}
 
-<!-- no-figure: the table lists every pair of strings, so there is nothing further to plot -->
+<!-- no-figure: the table lists every pair of the three strings, so there is nothing further to plot -->
 
 :::

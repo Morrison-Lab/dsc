@@ -6,7 +6,9 @@ so $T$ [accepts](#def-accept) it.
 The string $\mathtt{10}$ has one $\mathtt{0}$,
 so $T$ rejects it.
 
-So $T$ must remember something different after $\mathtt{0}$ than after $\mathtt{1}$,
+If $T$ were in the same state after $\mathtt{0}$ as after $\mathtt{1}$,
+reading one more $\mathtt{0}$ would give the same answer both times.
+So $T$ is in different states after $\mathtt{0}$ and after $\mathtt{1}$,
 even though it rejects both.
 
 :::

@@ -19,19 +19,27 @@ We use [proof by contradiction](@mcs:def-proof-by-contradiction).
 Suppose that $M$ reaches the same state $s$ on $u$ and on $v$,
 and let $z$ be any string over $\Sigma$.
 
-To read $u z$, $M$ reads $u$,
+By @thm-run-last, the state that $M$ reaches on a string is the last state of its [run](#def-run) on that string.
+The run on $u z$ is the run on $u$,
 which ends at $s$,
-and then reads $z$ starting from $s$.
-To read $v z$, $M$ reads $v$,
+followed by reading $z$ from $s$.
+The run on $v z$ is the run on $v$,
 which also ends at $s$,
-and then reads $z$ starting from $s$.
+followed by reading $z$ from $s$.
 So $M$ reaches the same state on $u z$ and on $v z$.
 
-If that state is accepting,
+:::
+
+{{< slidebreak >}}
+
+::: {.proof name="continued"}
+
+Let $t$ be the state that $M$ reaches on $u z$ and on $v z$.
+If $t$ is accepting,
 then both strings are in the [language of $M$](#def-automaton-language).
-If it is not,
+If $t$ is not accepting,
 then neither is.
-So no string $z$ puts exactly one of them in the [language](#def-formal-language),
+So no string $z$ puts exactly one of $u z$ and $v z$ in the language of $M$,
 which contradicts that $u$ and $v$ are [distinguishable](#def-distinguishable).
 
 :::
