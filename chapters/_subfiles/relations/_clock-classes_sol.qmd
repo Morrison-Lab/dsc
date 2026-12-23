@@ -1,0 +1,8 @@
+::: {#sol-clock-classes}
+
+Hour 20 looks like hour 8,
+since the clock starts over at noon and hour 20 comes 8 hours later.
+No other hour of the day looks like 8,
+so the [equivalence class](#def-equivalence-class) is $[20] = \set{8, 20}$.
+
+:::

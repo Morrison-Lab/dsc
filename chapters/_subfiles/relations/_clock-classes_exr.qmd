@@ -1,0 +1,12 @@
+::: {#exr-clock-classes}
+#### Hours that look the same on a clock
+
+Let $H = \set{0, 1, \ldots, 23}$ be the hours of a day.
+On $H$, let $a \sim b$
+when hours $a$ and $b$ look the same on a clock with 12 numbers,
+so $15 \sim 3$.
+By @thm-same-value, $\sim$ is an [equivalence relation](#def-equivalence-relation).
+
+Find the [equivalence class](#def-equivalence-class) $[20]$.
+
+:::

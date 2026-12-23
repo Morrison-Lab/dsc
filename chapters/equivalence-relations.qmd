@@ -71,6 +71,14 @@ The exercises, the examples and the proofs are new.
 
 {{< slidebreak >}}
 
+{{< include _subfiles/relations/_clock-classes_exr.qmd >}}
+
+{{< slidebreak >}}
+
+{{< include _subfiles/relations/_clock-classes_sol.qmd >}}
+
+{{< slidebreak >}}
+
 {{< include _subfiles/relations/_related-classes_thm.qmd >}}
 
 # Partitions {#sec-partitions}
