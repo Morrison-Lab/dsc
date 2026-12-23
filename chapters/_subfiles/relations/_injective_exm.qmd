@@ -3,8 +3,8 @@
 
 By its contrapositive (@mcs:def-contrapositive), a function is injective (@def-injective) exactly when different inputs always give different outputs.
 
-- The function $\operatorname{dup}$ of @exr-dup-odd is injective.
-  Suppose $\operatorname{dup}(s) = \operatorname{dup}(t)$, so $s s = t t$.
+- The function $\strdup$ of @exr-dup-odd is injective.
+  Suppose $\strdupf{s} = \strdupf{t}$, so $s s = t t$.
   The two sides have the same length, so $s$ and $t$ have the same length $n$,
   and the first $n$ symbols of each side are $s$ on the left and $t$ on the right.
   So $s = t$.

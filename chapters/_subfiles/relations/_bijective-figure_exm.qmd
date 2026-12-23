@@ -4,7 +4,7 @@
 @fig-bijective draws the two [bijective functions](#def-bijective) of @exm-bijective-or-not.
 In @fig-bijective-flip and in @fig-bijective-b, every output receives exactly one arrow,
 so each output is paired with exactly one input.
-@fig-injective-len and @fig-surjective-len show the two ways $\operatorname{len}_K$ fails.
+@fig-injective-len and @fig-surjective-len show the two ways $\len_K$ fails.
 
 ::: {#fig-bijective layout-ncol=2}
 
