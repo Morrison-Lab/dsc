@@ -339,7 +339,7 @@
 <div class="quarto-title-authors">
 </div>
 
-  <p class="date">Last modified: 2026-12-23 10:12:52 (PST)</p>
+  <p class="date">Last modified: 2026-12-23 10:30:26 (PST)</p>
 </section><section class="slide level2"><div class="callout callout-note callout-titled callout-style-simple">
 <div class="callout-body">
 <div class="callout-title">
@@ -460,7 +460,7 @@ m \le 2n - 4.
 <p>Explain why no drawing of this network in the plane keeps every two cables from crossing.</p>
 </div>
 </section><section class="slide level2"><div id="sol-k34-nonplanar" class="proof solution">
-<p><span class="proof-title"><em>Solution 3</em>. </span>The printers, computers, and cables form the <a href="#/def-complete-bipartite">complete bipartite graph</a> <span class="math inline">\(K_{3,4}\)</span>, which has <span class="math inline">\(n = 3 + 4 = 7\)</span> <a href="../chapters/graphs.html#def-graph-vertices-edges">vertices</a> and <span class="math inline">\(m = 3 \cdot 4 = 12\)</span> <a href="../chapters/graphs.html#def-graph-vertices-edges">edges</a>. Every edge joins a printer to a computer, so a <a href="../chapters/walks.html#def-graph-cycle">cycle</a> alternates between the two kinds and has an even number of edges. So <span class="math inline">\(K_{3,4}\)</span> has no cycle of three edges.</p>
+<p><span class="proof-title"><em>Solution 3</em>. </span>The printers, computers, and cables form the <a href="#/def-complete-bipartite">complete bipartite graph</a> <span class="math inline">\(K_{3,4}\)</span>, which has <span class="math inline">\(n = 3 + 4 = 7\)</span> <a href="../chapters/graphs.html#def-graph-vertices-edges">vertices</a> and <span class="math inline">\(m = 3 \cdot 4 = 12\)</span> <a href="../chapters/graphs.html#def-graph-vertices-edges">edges</a>. Every edge joins a printer to a computer, so a <a href="../chapters/walks.html#def-graph-cycle">cycle</a> alternates between the two kinds and has an even number of edges, never three.</p>
 <p>A drawing with no crossings would make <span class="math inline">\(K_{3,4}\)</span> <a href="#/def-planar-graph">planar</a>. Then <a href="#/thm-triangle-free-edge-bound" class="quarto-xref">Theorem&nbsp;4</a> would give <span class="math inline">\(12 \le 2 \cdot 7 - 4 = 10\)</span>, which is false.</p>
 <p>There is also a shorter argument. Without one of the computers, the <a href="../chapters/graphs.html#def-graph-vertices-edges">graph</a> is <span class="math inline">\(K_{3,3}\)</span>, so a drawing of <span class="math inline">\(K_{3,4}\)</span> with no crossings would hold one of <span class="math inline">\(K_{3,3}\)</span>, and <a href="#/cor-k33-nonplanar" class="quarto-xref">Corollary&nbsp;3</a> says that there is none.</p>
 </div>

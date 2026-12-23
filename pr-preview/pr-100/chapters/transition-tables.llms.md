@@ -6,7 +6,7 @@ State-transition tables, and running automata in Racket
 
 Published
 
-Last modified: 2026-12-23 10:12:52 (PST)
+Last modified: 2026-12-23 10:30:26 (PST)
 
 > **NOTE:**
 >

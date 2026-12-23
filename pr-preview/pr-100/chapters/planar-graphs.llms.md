@@ -16,7 +16,7 @@ Drawings without crossings, Euler’s formula, and coloring planar graphs
 
 Published
 
-Last modified: 2026-12-23 10:12:52 (PST)
+Last modified: 2026-12-23 10:30:26 (PST)
 
 > **NOTE:**
 >
@@ -232,7 +232,7 @@ Last modified: 2026-12-23 10:12:52 (PST)
 
 > **NOTE:**
 >
-> *Solution 3*. The printers, computers, and cables form the [complete bipartite graph](#def-complete-bipartite) $K_{3,4}$, which has $n = 3 + 4 = 7$ [vertices](../chapters/graphs.llms.md#def-graph-vertices-edges) and $m = 3 \cdot 4 = 12$ [edges](../chapters/graphs.llms.md#def-graph-vertices-edges). Every edge joins a printer to a computer, so a [cycle](../chapters/walks.llms.md#def-graph-cycle) alternates between the two kinds and has an even number of edges. So $K_{3,4}$ has no cycle of three edges.
+> *Solution 3*. The printers, computers, and cables form the [complete bipartite graph](#def-complete-bipartite) $K_{3,4}$, which has $n = 3 + 4 = 7$ [vertices](../chapters/graphs.llms.md#def-graph-vertices-edges) and $m = 3 \cdot 4 = 12$ [edges](../chapters/graphs.llms.md#def-graph-vertices-edges). Every edge joins a printer to a computer, so a [cycle](../chapters/walks.llms.md#def-graph-cycle) alternates between the two kinds and has an even number of edges, never three.
 >
 > A drawing with no crossings would make $K_{3,4}$ [planar](#def-planar-graph). Then [Theorem 4](#thm-triangle-free-edge-bound) would give $12 \le 2 \cdot 7 - 4 = 10$, which is false.
 >
