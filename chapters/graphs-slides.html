@@ -276,7 +276,7 @@
 <div class="quarto-title-authors">
 </div>
 
-  <p class="date">Last modified: 2026-12-23 07:55:48 (PST)</p>
+  <p class="date">Last modified: 2026-12-23 09:44:27 (PST)</p>
 </section>
 <section class="slide level2">
 
@@ -294,7 +294,8 @@
 <li>a graph as a set of vertices and a set of edges, each edge with one or two endpoints;</li>
 <li>loops, parallel (multiple) edges, simple graphs and directed graphs;</li>
 <li>adjacent vertices, the degree of a vertex, with a loop counted twice, and the in-degree and out-degree in a directed graph;</li>
-<li>the handshake theorem, the fact that a graph has an even number of vertices of odd degree, and the sums of the in-degrees and out-degrees, with the proofs of the first two.</li>
+<li>the handshake theorem, the fact that a graph has an even number of vertices of odd degree, and the sums of the in-degrees and out-degrees, with the proofs of the first two;</li>
+<li>the <a href="#/thm-same-degree">theorem on two equal degrees</a>, with its proof.</li>
 </ul>
 <p>Incident edges and neighborhoods are added here. The examples, the exercises and the other proofs are new.</p>
 </div>
@@ -619,6 +620,53 @@ N(p) = {\mathopen{}\left\{p, q\right\}\mathclose{}}, \qquad N(q) = {\mathopen{}\
 </section>
 <section class="slide level2">
 
+<div id="exr-party-friends" class="theorem exercise">
+<p><span class="theorem-title"><strong>Exercise 3 (Counting friends at a party)</strong></span> Four people are at a party. Some pairs of them are friends, and friendship goes both ways. A guest claims that the four people have <span class="math inline">\(0\)</span>, <span class="math inline">\(1\)</span>, <span class="math inline">\(2\)</span>, and <span class="math inline">\(3\)</span> friends at the party.</p>
+<p>Why is the guest wrong?</p>
+</div>
+</section>
+<section class="slide level2">
+
+<div id="sol-party-friends" class="proof solution">
+<p><span class="proof-title"><em>Solution 3</em>. </span>A person with <span class="math inline">\(3\)</span> friends at the party is a friend of each of the other three people. One of those three is the person with <span class="math inline">\(0\)</span> friends, who would then have at least one.</p>
+<p>So the numbers <span class="math inline">\(0\)</span> and <span class="math inline">\(3\)</span> cannot both occur.</p>
+</div>
+</section>
+<section class="slide level2">
+
+<div id="thm-same-degree" class="theorem">
+<p><span class="theorem-title"><strong>Theorem 2 (Two vertices of a simple graph have the same degree)</strong></span> Every <a href="#/def-simple-graph">simple graph</a> with at least two vertices has two different vertices with the same <a href="#/def-degree">degree</a>. If <span class="math inline">\(G = (V, E)\)</span> is a simple graph with at least two vertices, then</p>
+<p><span id="eq-same-degree"><span class="math display">\[
+\exists u, v \in V : (u \ne v) \land (\deg(u) = \deg(v)).
+\tag{1}\]</span></span></p>
+</div>
+</section>
+<section class="slide level2">
+
+<div class="proof">
+<p><span class="proof-title"><em>Proof</em>. </span>Let <span class="math inline">\(n\)</span> be the number of vertices, a number at least <span class="math inline">\(2\)</span>. A <a href="#/def-simple-graph">simple graph</a> has no <a href="#/def-graph-loop">loops</a> and no <a href="#/def-parallel-edges">parallel edges</a>, so the <a href="#/def-degree">degree</a> of a vertex is its number of <a href="#/def-adjacent">neighbors</a>. Each vertex has at most <span class="math inline">\(n - 1\)</span> neighbors, so each degree is one of the <span class="math inline">\(n\)</span> numbers <span class="math inline">\(0, 1, \ldots, n - 1\)</span>.</p>
+<p>A vertex of degree <span class="math inline">\(n - 1\)</span> is a neighbor of every other vertex, so no other vertex has degree <span class="math inline">\(0\)</span>. So <span class="math inline">\(0\)</span> and <span class="math inline">\(n - 1\)</span> are not both degrees of vertices. They are different numbers, because <span class="math inline">\(n \ge 2\)</span>.</p>
+<p>So the degrees of the <span class="math inline">\(n\)</span> vertices take at most <span class="math inline">\(n - 1\)</span> different values. By <a href="https://morrison-lab.github.io/mcs/chapters/counting.html#thm-pigeonhole" class="cross-site-xref">Theorem&nbsp;8 in Counting (Mathematics for Computational Sciences)</a>, two different vertices have the same degree.</p>
+</div>
+</section>
+<section class="slide level2">
+
+<div id="exm-same-degree" class="theorem example">
+<p><span class="theorem-title"><strong>Example 12 (Three different degrees in a graph that is not simple)</strong></span> The <a href="#/def-graph-vertices-edges">graph</a> in <a href="#/fig-three-degrees" class="quarto-xref">Figure&nbsp;5</a> has three vertices, and no two of them have the same <a href="#/def-degree">degree</a>. It does not break <a href="#/thm-same-degree" class="quarto-xref">Theorem&nbsp;2</a>, because its two <a href="#/def-parallel-edges">parallel edges</a> keep it from being <a href="#/def-simple-graph">simple</a>.</p>
+<div id="fig-three-degrees" class="quarto-float quarto-figure quarto-figure-center" alt="Three vertices in a row, named x, y, and z. Two edges join x and y, and one edge joins y and z.">
+<figure class="quarto-float quarto-float-fig">
+<figcaption class="quarto-float-caption-top quarto-float-caption quarto-float-fig" id="fig-three-degrees-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+Figure&nbsp;5: A <a href="#/def-graph-vertices-edges">graph</a> that is not <a href="#/def-simple-graph">simple</a>. Its vertices <span class="math inline">\(x\)</span>, <span class="math inline">\(y\)</span>, and <span class="math inline">\(z\)</span> have <a href="#/def-degree">degrees</a> <span class="math inline">\(2\)</span>, <span class="math inline">\(3\)</span>, and <span class="math inline">\(1\)</span>.
+</figcaption>
+<div aria-describedby="fig-three-degrees-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+<a href="../images/graphs-three-degrees.svg" class="lightbox" data-gallery="quarto-lightbox-gallery-5" title="Figure&nbsp;5: A graph that is not simple. Its vertices x, y, and z have degrees 2, 3, and 1."><img data-src="../images/graphs-three-degrees.svg" style="width:50.0%" alt="Three vertices in a row, named x, y, and z. Two edges join x and y, and one edge joins y and z."></a>
+</div>
+</figure>
+</div>
+</div>
+</section>
+<section class="slide level2">
+
 <div id="def-out-degree" class="theorem definition">
 <p><span class="theorem-title"><strong>Definition 10 (Out-degree)</strong></span> The <strong><a href="https://en.wikipedia.org/wiki/Out-degree">out-degree</a></strong> <span class="math inline">\(\deg^+(v)\)</span> of a vertex <span class="math inline">\(v\)</span> of a directed graph (<a href="#/def-directed-graph" class="quarto-xref">Definition&nbsp;5</a>) <span class="citation" data-cites="wikipedia_directed_graph"><a href="#/references" role="doc-biblioref" onclick="">[8]</a></span> is the number of edges that start at <span class="math inline">\(v\)</span>.</p>
 </div>
@@ -632,7 +680,7 @@ N(p) = {\mathopen{}\left\{p, q\right\}\mathclose{}}, \qquad N(q) = {\mathopen{}\
 <section class="slide level2">
 
 <div id="thm-directed-degrees" class="theorem">
-<p><span class="theorem-title"><strong>Theorem 2 (Degrees in a directed graph)</strong></span> For every directed graph <span class="math inline">\(G = (V, E)\)</span> (<a href="#/def-directed-graph" class="quarto-xref">Definition&nbsp;5</a>),</p>
+<p><span class="theorem-title"><strong>Theorem 3 (Degrees in a directed graph)</strong></span> For every directed graph <span class="math inline">\(G = (V, E)\)</span> (<a href="#/def-directed-graph" class="quarto-xref">Definition&nbsp;5</a>),</p>
 <p><span class="math display">\[
 \sum_{v \in V} \deg^+(v) = {\mathopen{}\left|E\right|\mathclose{}} = \sum_{v \in V} \deg^-(v),
 \]</span></p>
@@ -642,7 +690,7 @@ N(p) = {\mathopen{}\left\{p, q\right\}\mathclose{}}, \qquad N(q) = {\mathopen{}\
 <section class="slide level2">
 
 <div id="exm-web-degrees" class="theorem example">
-<p><span class="theorem-title"><strong>Example 12 (Degrees of the web pages)</strong></span> In the directed graph of <a href="#/exm-web-links" class="quarto-xref">Example&nbsp;5</a>:</p>
+<p><span class="theorem-title"><strong>Example 13 (Degrees of the web pages)</strong></span> In the directed graph of <a href="#/exm-web-links" class="quarto-xref">Example&nbsp;5</a>:</p>
 <table class="caption-top">
 <thead>
 <tr class="header">
@@ -673,7 +721,7 @@ N(p) = {\mathopen{}\left\{p, q\right\}\mathclose{}}, \qquad N(q) = {\mathopen{}\
 </tr>
 </tbody>
 </table>
-<p>Both rows add up to 7, the number of edges, as <a href="#/thm-directed-degrees" class="quarto-xref">Theorem&nbsp;2</a> says. The loop at blog counts once in its out-degree (<a href="#/def-out-degree" class="quarto-xref">Definition&nbsp;10</a>) and once in its in-degree (<a href="#/def-in-degree" class="quarto-xref">Definition&nbsp;11</a>).</p>
+<p>Both rows add up to 7, the number of edges, as <a href="#/thm-directed-degrees" class="quarto-xref">Theorem&nbsp;3</a> says. The loop at blog counts once in its out-degree (<a href="#/def-out-degree" class="quarto-xref">Definition&nbsp;10</a>) and once in its in-degree (<a href="#/def-in-degree" class="quarto-xref">Definition&nbsp;11</a>).</p>
 </div>
 </section></section>
 <section>

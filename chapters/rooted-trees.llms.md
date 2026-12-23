@@ -6,7 +6,7 @@ Roots, parents and children, leaves, subtrees, levels and height, counting edges
 
 Published
 
-Last modified: 2026-12-23 07:55:48 (PST)
+Last modified: 2026-12-23 09:44:27 (PST)
 
 > **NOTE:**
 >
@@ -15,7 +15,8 @@ Last modified: 2026-12-23 07:55:48 (PST)
 > - rooted trees, with the root, parents, children, ancestors, descendants, leaves, internal vertices and subtrees, and the fact that choosing a different root gives a different rooted tree;
 > - the level of a vertex and the height of a rooted tree;
 > - the theorem that a tree with $n$ vertices has $n - 1$ edges;
-> - $m$-ary and full $m$-ary trees, and the counts of vertices and leaves of a full $m$-ary tree from its internal vertices.
+> - $m$-ary and [full](#def-full-m-ary-tree) $m$-ary trees, and the counts of vertices and leaves of a full $m$-ary tree from its internal vertices;
+> - the [bound on the number of leaves from the height](#thm-leaf-bound), with its proof.
 >
 > Siblings are left out. The proof that a tree with $n$ vertices has $n - 1$ edges, the other proofs, the examples and the exercises are new.
 
@@ -266,6 +267,49 @@ Last modified: 2026-12-23 07:55:48 (PST)
 > **NOTE:**
 >
 > **Example 15 (Counting games from players)** Take the full 3-ary tree of the tournament in [Example 14](#exm-full-m-ary-tree). Its internal vertices are the games, and its $l = 81$ leaves are the players. By [Theorem 2](#thm-full-m-ary-count), $81 = (3 - 1) i + 1$, so there are $i = 40$ games, as [Solution 3](#sol-three-player-games) found. The tree has $n = 3 \cdot 40 + 1 = 121$ vertices. The same count works for any number of players that a full 3-ary tree can have as leaves, without listing the rounds.
+
+# 4 Leaves and height
+
+> **NOTE:**
+>
+> **Exercise 4 (People called in the fourth round)** A coach spreads the news of a canceled game by phone. In the first round, the coach calls at most $3$ people. In each later round, every person called in the round before calls at most $3$ people who have not been called yet.
+>
+> At most how many people are called in the fourth round?
+
+> **NOTE:**
+>
+> *Solution 4*. $3^4 = 81$ people. The first round reaches at most $3$ people, and each later round reaches at most $3$ times as many as the round before: at most $9$ in the second round, $27$ in the third, and $81$ in the fourth.
+
+> **NOTE:**
+>
+> **Theorem 3 (An** $m$-ary tree of height $h$ has at most $m^h$ leaves) Let $m$ be a [positive integer](https://morrison-lab.github.io/mcs/chapters/divisibility.html#def-positive-integer), and let $T$ be an $m$-ary tree of [height](#def-tree-height) $h$. The number of [leaves](#def-tree-leaf) of $T$ is at most $m$ to the power of its height. If $T$ has $l$ leaves, then
+>
+> $$l \le m^h.
+> \tag{1}$$
+
+> **NOTE:**
+>
+> *Proof*. We prove by induction on $h$ ([Definition 1 in Mathematical Induction (Mathematics for Computational Sciences)](https://morrison-lab.github.io/mcs/chapters/induction.html#def-proof-by-induction)) that every $m$-ary tree of [height](#def-tree-height) at most $h$ has at most $m^h$ [leaves](#def-tree-leaf).
+>
+> **Base case.** A tree of height $0$ is a single vertex, which is a leaf, and $m^0$ is $1$.
+
+> **NOTE:**
+>
+> *Proof* (continued). **Inductive step.** Suppose that every $m$-ary tree of [height](#def-tree-height) at most $h$ has at most $m^h$ [leaves](#def-tree-leaf), and let $T$ be an $m$-ary tree of height at most $h + 1$. If the root of $T$ has no children, then $T$ has only one leaf. A power of a positive integer is at least $1$, so the bound holds.
+
+> **NOTE:**
+>
+> *Proof* (continued). If the root of $T$ has children, then it is not a [leaf](#def-tree-leaf), so each leaf of $T$ is a leaf of the [subtree](#def-subtree) rooted at one of the root’s children. The [level](#def-tree-level) of each vertex in such a subtree is one less than its level in $T$, so the subtree is an $m$-ary tree of [height](#def-tree-height) at most $h$. By the assumption, each of these subtrees has at most $m^h$ leaves. The root has at most $m$ children, so $T$ has at most $m \cdot m^h = m^{h + 1}$ leaves.
+>
+> By induction, the statement holds for every $h$, so it holds for a tree whose height is exactly $h$.
+
+> **NOTE:**
+>
+> **Example 16 (A height that 100 leaves need)**  
+>
+> Let $T$ be a [3-ary tree](#def-m-ary-tree) with $100$ [leaves](#def-tree-leaf) and [height](#def-tree-height) $h$. By [Theorem 3](#thm-leaf-bound), $100 \le 3^h$. Since $3^4 = 81 < 100 \le 243 = 3^5$, the height is at least $5$.
+>
+> A phone menu works the same way. If each screen offers at most $3$ choices and the menu leads to $100$ different items, then some item takes at least $5$ choices to reach.
 
 # Definitions on this page
 

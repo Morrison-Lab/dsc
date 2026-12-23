@@ -6,7 +6,7 @@ Trees as connected graphs with no cycles, the unique path between two vertices, 
 
 Published
 
-Last modified: 2026-12-23 07:55:48 (PST)
+Last modified: 2026-12-23 09:44:27 (PST)
 
 What this page builds on in CSCI 201: arrows lead from earlier topics to this page's topics, in bold. A solid arrow joins two CSCI 201 topics in the order the notes teach them. A dashed arrow is an inferred link: the later topic uses the earlier one, but no syllabus or catalog description links them. Each box's color names the notes site that teaches it: blue for Math for Computer Science, green for Introduction to Functional Programming, and orange for Discrete Structures for Computing. See the [full topic map](https://morrison-lab.github.io/csci201/chapters/topic-map.html).
 
@@ -37,10 +37,11 @@ flowchart TB
 >
 > The topics of the Trees pages follow the course calendar, and their order follows Kameron Decker Harris’s Fall 2026 lecture notes on trees. These on this page come from those notes:
 >
-> - a tree as a connected graph with no cycles (the notes say no simple circuits), and a forest, whose connected components are trees;
-> - the theorem that a graph is a tree if and only if there is exactly one path between every two of its vertices.
+> - a [tree](#def-tree) as a [connected graph](../chapters/walks.llms.md#def-connected) with no [cycles](../chapters/walks.llms.md#def-graph-cycle), and a [forest](#def-forest) as a [graph](../chapters/graphs.llms.md#def-graph-vertices-edges) with no cycles;
+> - the theorem that a [graph](../chapters/graphs.llms.md#def-graph-vertices-edges) is a tree if and only if there is exactly one [path](../chapters/walks.llms.md#def-graph-path) between every two of its vertices;
+> - the [theorem on vertices of degree 1](#thm-degree-one-two), with its proof.
 >
-> In the notes a forest is not connected; here a forest is any graph with no cycles, so a tree is a forest too. The proofs, the examples and the exercises are new.
+> The other proofs, the examples, and the exercises are new.
 
 # 1 Trees and forests
 
@@ -141,11 +142,53 @@ flowchart TB
 
 > **NOTE:**
 >
+> **Exercise 2 (Dead ends in a pipe network)** Five houses share a water system. Pipes join pairs of houses, every house can be reached from every other house along pipes, and the pipes form no [cycle](../chapters/walks.llms.md#def-graph-cycle). Call a house with only one pipe a dead end.
+>
+> What is the smallest possible number of dead ends?
+
+> **NOTE:**
+>
+> *Solution 2*. Two. Joining the houses in a row, with four pipes, gives two dead ends, one at each end of the row.
+>
+> Fewer is not possible. Start at any house and follow pipes, never turning back along the last pipe used. The pipes form no [cycle](../chapters/walks.llms.md#def-graph-cycle), so this [walk](../chapters/walks.llms.md#def-walk) never returns to a house it has visited. It must stop, and it can stop only at a dead end. A second walk that starts from that dead end stops at another one.
+
+> **NOTE:**
+>
+> **Theorem 2 (A tree with at least two vertices has at least two vertices of degree 1)** Every [tree](#def-tree) with at least two vertices has at least two different vertices of [degree](../chapters/graphs.llms.md#def-degree) $1$. If $T = (V, E)$ is a tree with at least two vertices, then
+>
+> $${\mathopen{}\left|{\mathopen{}\left\{v \in V : \deg(v) = 1\right\}\mathclose{}}\right|\mathclose{}} \ge 2.
+> \tag{1}$$
+
+> **NOTE:**
+>
+> *Proof*. A [path](../chapters/walks.llms.md#def-graph-path) in $T$ visits no vertex twice, so its length is less than the number of vertices. So $T$ has a path of the largest possible length, $v_0, v_1, \ldots, v_k$. A [tree](#def-tree) is [connected](../chapters/walks.llms.md#def-connected), and $T$ has at least two vertices, so there is a path between two different vertices. The longest path is at least as long, so it has at least one [edge](../chapters/graphs.llms.md#def-graph-vertices-edges), and its two ends $v_0$ and $v_k$ are different.
+>
+> A tree has no [loops](../chapters/graphs.llms.md#def-graph-loop) or [parallel edges](../chapters/graphs.llms.md#def-parallel-edges) ([Remark 1](#rem-tree-simple)), so the [degree](../chapters/graphs.llms.md#def-degree) of $v_0$ is the number of its [neighbors](../chapters/graphs.llms.md#def-adjacent), and $v_0$ is not a neighbor of itself.
+
+> **NOTE:**
+>
+> *Proof* (continued). Suppose, for [contradiction](https://morrison-lab.github.io/mcs/chapters/contrapositive-contradiction.html#def-proof-by-contradiction), that $v_0$ has a neighbor $w$ other than $v_1$.
+>
+> - If $w$ is not on the [path](../chapters/walks.llms.md#def-graph-path), then $w, v_0, v_1, \ldots, v_k$ is a longer path, which contradicts the choice of the path.
+> - If $w = v_i$ for some $i \ge 2$, then $v_0, v_1, \ldots, v_i, v_0$ is a [cycle](../chapters/walks.llms.md#def-graph-cycle), which contradicts that $T$ is a [tree](#def-tree).
+>
+> So $v_1$ is the only neighbor of $v_0$, and $v_0$ has [degree](../chapters/graphs.llms.md#def-degree) $1$. Reading the path backward, the same argument shows that $v_k$ has degree $1$.
+
+> **NOTE:**
+>
+> **Example 3 (Trees with the fewest and the most vertices of degree 1)** [Figure 3](#fig-path-star) draws two [trees](#def-tree) with five vertices. The one on the left has two vertices of [degree](../chapters/graphs.llms.md#def-degree) $1$, the fewest that [Theorem 2](#thm-degree-one-two) allows. The one on the right has four, the most possible: if all five vertices had degree $1$, the degrees would add up to $5$, but [the degrees add up to an even number](../chapters/graphs.llms.md#thm-handshake).
+>
+> [![Two trees with five vertices each. On the left, the vertices form a row, and the two vertices at its ends are shaded. On the right, one vertex in the center is joined to the four others, and those four are shaded.](../images/trees-path-star.svg)](../images/trees-path-star.svg "Figure 3: Two trees with five vertices, with the vertices of degree 1 shaded.")
+>
+> Figure 3: Two [trees](#def-tree) with five vertices, with the vertices of [degree](../chapters/graphs.llms.md#def-degree) $1$ shaded.
+
+> **NOTE:**
+>
 > **Definition 2 (Forest)** A **[forest](https://en.wiktionary.org/wiki/forest)** [\[1\]](#ref-wikipedia_tree_graph_theory) is a graph ([Definition: Graph](../chapters/graphs.llms.md#def-graph-vertices-edges)) with no cycles ([Definition: Cycle](../chapters/walks.llms.md#def-graph-cycle)).
 
 > **NOTE:**
 >
-> **Example 3 (A forest of four trees)** The graph $F$ of [Figure 2](#fig-trees-or-not) is a forest ([Definition 2](#def-forest)): taking out $d$, $f$, $g$ and $h$, which have degree 1, leaves no edges, so $F$ has no cycles, by [Lemma 1](#lem-degree-one). Its connected components ([Definition: Connected component](../chapters/walks.llms.md#def-connected-component)) are
+> **Example 4 (A forest of four trees)** The graph $F$ of [Figure 2](#fig-trees-or-not) is a forest ([Definition 2](#def-forest)): taking out $d$, $f$, $g$ and $h$, which have degree 1, leaves no edges, so $F$ has no cycles, by [Lemma 1](#lem-degree-one). Its connected components ([Definition: Connected component](../chapters/walks.llms.md#def-connected-component)) are
 >
 > - the vertex $a$, with no edges;
 > - the vertex $b$, with no edges;

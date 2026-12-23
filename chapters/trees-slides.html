@@ -276,7 +276,7 @@
 <div class="quarto-title-authors">
 </div>
 
-  <p class="date">Last modified: 2026-12-23 07:55:48 (PST)</p>
+  <p class="date">Last modified: 2026-12-23 09:44:27 (PST)</p>
 </section>
 <section class="slide level2">
 
@@ -291,10 +291,11 @@
 <div class="callout-content">
 <p>The topics of the Trees pages follow the course calendar, and their order follows Kameron Decker Harris’s Fall 2026 lecture notes on trees. These on this page come from those notes:</p>
 <ul>
-<li>a tree as a connected graph with no cycles (the notes say no simple circuits), and a forest, whose connected components are trees;</li>
-<li>the theorem that a graph is a tree if and only if there is exactly one path between every two of its vertices.</li>
+<li>a <a href="#/def-tree">tree</a> as a <a href="../chapters/walks.html#def-connected">connected graph</a> with no <a href="../chapters/walks.html#def-graph-cycle">cycles</a>, and a <a href="#/def-forest">forest</a> as a <a href="../chapters/graphs.html#def-graph-vertices-edges">graph</a> with no cycles;</li>
+<li>the theorem that a <a href="../chapters/graphs.html#def-graph-vertices-edges">graph</a> is a tree if and only if there is exactly one <a href="../chapters/walks.html#def-graph-path">path</a> between every two of its vertices;</li>
+<li>the <a href="#/thm-degree-one-two">theorem on vertices of degree 1</a>, with its proof.</li>
 </ul>
-<p>In the notes a forest is not connected; here a forest is any graph with no cycles, so a tree is a forest too. The proofs, the examples and the exercises are new.</p>
+<p>The other proofs, the examples, and the exercises are new.</p>
 </div>
 </div>
 </div>
@@ -400,6 +401,63 @@ Figure&nbsp;2: A tree <span class="math inline">\(T\)</span> and two graphs, <sp
 </section>
 <section class="slide level2">
 
+<div id="exr-dead-ends" class="theorem exercise">
+<p><span class="theorem-title"><strong>Exercise 2 (Dead ends in a pipe network)</strong></span> Five houses share a water system. Pipes join pairs of houses, every house can be reached from every other house along pipes, and the pipes form no <a href="../chapters/walks.html#def-graph-cycle">cycle</a>. Call a house with only one pipe a dead end.</p>
+<p>What is the smallest possible number of dead ends?</p>
+</div>
+</section>
+<section class="slide level2">
+
+<div id="sol-dead-ends" class="proof solution">
+<p><span class="proof-title"><em>Solution 2</em>. </span>Two. Joining the houses in a row, with four pipes, gives two dead ends, one at each end of the row.</p>
+<p>Fewer is not possible. Start at any house and follow pipes, never turning back along the last pipe used. The pipes form no <a href="../chapters/walks.html#def-graph-cycle">cycle</a>, so this <a href="../chapters/walks.html#def-walk">walk</a> never returns to a house it has visited. It must stop, and it can stop only at a dead end. A second walk that starts from that dead end stops at another one.</p>
+</div>
+</section>
+<section class="slide level2">
+
+<div id="thm-degree-one-two" class="theorem">
+<p><span class="theorem-title"><strong>Theorem 2 (A tree with at least two vertices has at least two vertices of degree 1)</strong></span> Every <a href="#/def-tree">tree</a> with at least two vertices has at least two different vertices of <a href="../chapters/graphs.html#def-degree">degree</a> <span class="math inline">\(1\)</span>. If <span class="math inline">\(T = (V, E)\)</span> is a tree with at least two vertices, then</p>
+<p><span id="eq-degree-one-two"><span class="math display">\[
+{\mathopen{}\left|{\mathopen{}\left\{v \in V : \deg(v) = 1\right\}\mathclose{}}\right|\mathclose{}} \ge 2.
+\tag{1}\]</span></span></p>
+</div>
+</section>
+<section class="slide level2">
+
+<div class="proof">
+<p><span class="proof-title"><em>Proof</em>. </span>A <a href="../chapters/walks.html#def-graph-path">path</a> in <span class="math inline">\(T\)</span> visits no vertex twice, so its length is less than the number of vertices. So <span class="math inline">\(T\)</span> has a path of the largest possible length, <span class="math inline">\(v_0, v_1, \ldots, v_k\)</span>. A <a href="#/def-tree">tree</a> is <a href="../chapters/walks.html#def-connected">connected</a>, and <span class="math inline">\(T\)</span> has at least two vertices, so there is a path between two different vertices. The longest path is at least as long, so it has at least one <a href="../chapters/graphs.html#def-graph-vertices-edges">edge</a>, and its two ends <span class="math inline">\(v_0\)</span> and <span class="math inline">\(v_k\)</span> are different.</p>
+<p>A tree has no <a href="../chapters/graphs.html#def-graph-loop">loops</a> or <a href="../chapters/graphs.html#def-parallel-edges">parallel edges</a> (<a href="#/rem-tree-simple" class="quarto-xref">Remark&nbsp;1</a>), so the <a href="../chapters/graphs.html#def-degree">degree</a> of <span class="math inline">\(v_0\)</span> is the number of its <a href="../chapters/graphs.html#def-adjacent">neighbors</a>, and <span class="math inline">\(v_0\)</span> is not a neighbor of itself.</p>
+</div>
+</section>
+<section class="slide level2">
+
+<div class="proof">
+<p><span class="proof-title"><em>Proof</em> (continued). </span>Suppose, for <a href="https://morrison-lab.github.io/mcs/chapters/contrapositive-contradiction.html#def-proof-by-contradiction" class="cross-site-xref">contradiction</a>, that <span class="math inline">\(v_0\)</span> has a neighbor <span class="math inline">\(w\)</span> other than <span class="math inline">\(v_1\)</span>.</p>
+<ul>
+<li>If <span class="math inline">\(w\)</span> is not on the <a href="../chapters/walks.html#def-graph-path">path</a>, then <span class="math inline">\(w, v_0, v_1, \ldots, v_k\)</span> is a longer path, which contradicts the choice of the path.</li>
+<li>If <span class="math inline">\(w = v_i\)</span> for some <span class="math inline">\(i \ge 2\)</span>, then <span class="math inline">\(v_0, v_1, \ldots, v_i, v_0\)</span> is a <a href="../chapters/walks.html#def-graph-cycle">cycle</a>, which contradicts that <span class="math inline">\(T\)</span> is a <a href="#/def-tree">tree</a>.</li>
+</ul>
+<p>So <span class="math inline">\(v_1\)</span> is the only neighbor of <span class="math inline">\(v_0\)</span>, and <span class="math inline">\(v_0\)</span> has <a href="../chapters/graphs.html#def-degree">degree</a> <span class="math inline">\(1\)</span>. Reading the path backward, the same argument shows that <span class="math inline">\(v_k\)</span> has degree <span class="math inline">\(1\)</span>.</p>
+</div>
+</section>
+<section class="slide level2">
+
+<div id="exm-degree-one-two" class="theorem example">
+<p><span class="theorem-title"><strong>Example 3 (Trees with the fewest and the most vertices of degree 1)</strong></span> <a href="#/fig-path-star" class="quarto-xref">Figure&nbsp;3</a> draws two <a href="#/def-tree">trees</a> with five vertices. The one on the left has two vertices of <a href="../chapters/graphs.html#def-degree">degree</a> <span class="math inline">\(1\)</span>, the fewest that <a href="#/thm-degree-one-two" class="quarto-xref">Theorem&nbsp;2</a> allows. The one on the right has four, the most possible: if all five vertices had degree <span class="math inline">\(1\)</span>, the degrees would add up to <span class="math inline">\(5\)</span>, but <a href="../chapters/graphs.html#thm-handshake">the degrees add up to an even number</a>.</p>
+<div id="fig-path-star" class="quarto-float quarto-figure quarto-figure-center" alt="Two trees with five vertices each. On the left, the vertices form a row, and the two vertices at its ends are shaded. On the right, one vertex in the center is joined to the four others, and those four are shaded.">
+<figure class="quarto-float quarto-float-fig">
+<figcaption class="quarto-float-caption-top quarto-float-caption quarto-float-fig" id="fig-path-star-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+Figure&nbsp;3: Two <a href="#/def-tree">trees</a> with five vertices, with the vertices of <a href="../chapters/graphs.html#def-degree">degree</a> <span class="math inline">\(1\)</span> shaded.
+</figcaption>
+<div aria-describedby="fig-path-star-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+<a href="../images/trees-path-star.svg" class="lightbox" data-gallery="quarto-lightbox-gallery-3" title="Figure&nbsp;3: Two trees with five vertices, with the vertices of degree 1 shaded."><img data-src="../images/trees-path-star.svg" style="width:75.0%" alt="Two trees with five vertices each. On the left, the vertices form a row, and the two vertices at its ends are shaded. On the right, one vertex in the center is joined to the four others, and those four are shaded."></a>
+</div>
+</figure>
+</div>
+</div>
+</section>
+<section class="slide level2">
+
 <div id="def-forest" class="theorem definition">
 <p><span class="theorem-title"><strong>Definition 2 (Forest)</strong></span> A <strong><a href="https://en.wiktionary.org/wiki/forest">forest</a></strong> <span class="citation" data-cites="wikipedia_tree_graph_theory"><a href="#/references" role="doc-biblioref" onclick="">[1]</a></span> is a graph (<a href="../chapters/graphs.html#def-graph-vertices-edges">Definition: Graph</a>) with no cycles (<a href="../chapters/walks.html#def-graph-cycle">Definition: Cycle</a>).</p>
 </div>
@@ -407,7 +465,7 @@ Figure&nbsp;2: A tree <span class="math inline">\(T\)</span> and two graphs, <sp
 <section class="slide level2">
 
 <div id="exm-forest" class="theorem example">
-<p><span class="theorem-title"><strong>Example 3 (A forest of four trees)</strong></span> The graph <span class="math inline">\(F\)</span> of <a href="#/fig-trees-or-not" class="quarto-xref">Figure&nbsp;2</a> is a forest (<a href="#/def-forest" class="quarto-xref">Definition&nbsp;2</a>): taking out <span class="math inline">\(d\)</span>, <span class="math inline">\(f\)</span>, <span class="math inline">\(g\)</span> and <span class="math inline">\(h\)</span>, which have degree 1, leaves no edges, so <span class="math inline">\(F\)</span> has no cycles, by <a href="#/lem-degree-one" class="quarto-xref">Lemma&nbsp;1</a>. Its connected components (<a href="../chapters/walks.html#def-connected-component">Definition: Connected component</a>) are</p>
+<p><span class="theorem-title"><strong>Example 4 (A forest of four trees)</strong></span> The graph <span class="math inline">\(F\)</span> of <a href="#/fig-trees-or-not" class="quarto-xref">Figure&nbsp;2</a> is a forest (<a href="#/def-forest" class="quarto-xref">Definition&nbsp;2</a>): taking out <span class="math inline">\(d\)</span>, <span class="math inline">\(f\)</span>, <span class="math inline">\(g\)</span> and <span class="math inline">\(h\)</span>, which have degree 1, leaves no edges, so <span class="math inline">\(F\)</span> has no cycles, by <a href="#/lem-degree-one" class="quarto-xref">Lemma&nbsp;1</a>. Its connected components (<a href="../chapters/walks.html#def-connected-component">Definition: Connected component</a>) are</p>
 <ul>
 <li>the vertex <span class="math inline">\(a\)</span>, with no edges;</li>
 <li>the vertex <span class="math inline">\(b\)</span>, with no edges;</li>

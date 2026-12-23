@@ -6,7 +6,7 @@ Vertices and edges, loops and parallel edges, directed graphs, and degree
 
 Published
 
-Last modified: 2026-12-23 07:55:48 (PST)
+Last modified: 2026-12-23 09:44:27 (PST)
 
 What this page builds on in CSCI 201: arrows lead from earlier topics to this page's topics, in bold. A solid arrow joins two CSCI 201 topics in the order the notes teach them. See the [full topic map](https://morrison-lab.github.io/csci201/chapters/topic-map.html).
 
@@ -34,7 +34,8 @@ flowchart TB
 > - a graph as a set of vertices and a set of edges, each edge with one or two endpoints;
 > - loops, parallel (multiple) edges, simple graphs and directed graphs;
 > - adjacent vertices, the degree of a vertex, with a loop counted twice, and the in-degree and out-degree in a directed graph;
-> - the handshake theorem, the fact that a graph has an even number of vertices of odd degree, and the sums of the in-degrees and out-degrees, with the proofs of the first two.
+> - the handshake theorem, the fact that a graph has an even number of vertices of odd degree, and the sums of the in-degrees and out-degrees, with the proofs of the first two;
+> - the [theorem on two equal degrees](#thm-same-degree), with its proof.
 >
 > Incident edges and neighborhoods are added here. The examples, the exercises and the other proofs are new.
 
@@ -269,6 +270,41 @@ flowchart TB
 
 > **NOTE:**
 >
+> **Exercise 3 (Counting friends at a party)** Four people are at a party. Some pairs of them are friends, and friendship goes both ways. A guest claims that the four people have $0$, $1$, $2$, and $3$ friends at the party.
+>
+> Why is the guest wrong?
+
+> **NOTE:**
+>
+> *Solution 3*. A person with $3$ friends at the party is a friend of each of the other three people. One of those three is the person with $0$ friends, who would then have at least one.
+>
+> So the numbers $0$ and $3$ cannot both occur.
+
+> **NOTE:**
+>
+> **Theorem 2 (Two vertices of a simple graph have the same degree)** Every [simple graph](#def-simple-graph) with at least two vertices has two different vertices with the same [degree](#def-degree). If $G = (V, E)$ is a simple graph with at least two vertices, then
+>
+> $$\exists u, v \in V : (u \ne v) \land (\deg(u) = \deg(v)).
+> \tag{1}$$
+
+> **NOTE:**
+>
+> *Proof*. Let $n$ be the number of vertices, a number at least $2$. A [simple graph](#def-simple-graph) has no [loops](#def-graph-loop) and no [parallel edges](#def-parallel-edges), so the [degree](#def-degree) of a vertex is its number of [neighbors](#def-adjacent). Each vertex has at most $n - 1$ neighbors, so each degree is one of the $n$ numbers $0, 1, \ldots, n - 1$.
+>
+> A vertex of degree $n - 1$ is a neighbor of every other vertex, so no other vertex has degree $0$. So $0$ and $n - 1$ are not both degrees of vertices. They are different numbers, because $n \ge 2$.
+>
+> So the degrees of the $n$ vertices take at most $n - 1$ different values. By [Theorem 8 in Counting (Mathematics for Computational Sciences)](https://morrison-lab.github.io/mcs/chapters/counting.html#thm-pigeonhole), two different vertices have the same degree.
+
+> **NOTE:**
+>
+> **Example 12 (Three different degrees in a graph that is not simple)** The [graph](#def-graph-vertices-edges) in [Figure 5](#fig-three-degrees) has three vertices, and no two of them have the same [degree](#def-degree). It does not break [Theorem 2](#thm-same-degree), because its two [parallel edges](#def-parallel-edges) keep it from being [simple](#def-simple-graph).
+>
+> [![Three vertices in a row, named x, y, and z. Two edges join x and y, and one edge joins y and z.](../images/graphs-three-degrees.svg)](../images/graphs-three-degrees.svg "Figure 5: A graph that is not simple. Its vertices x, y, and z have degrees 2, 3, and 1.")
+>
+> Figure 5: A [graph](#def-graph-vertices-edges) that is not [simple](#def-simple-graph). Its vertices $x$, $y$, and $z$ have [degrees](#def-degree) $2$, $3$, and $1$.
+
+> **NOTE:**
+>
 > **Definition 10 (Out-degree)** The **[out-degree](https://en.wikipedia.org/wiki/Out-degree)** $\deg^+(v)$ of a vertex $v$ of a directed graph ([Definition 5](#def-directed-graph)) [\[8\]](#ref-wikipedia_directed_graph) is the number of edges that start at $v$.
 
 > **NOTE:**
@@ -277,7 +313,7 @@ flowchart TB
 
 > **NOTE:**
 >
-> **Theorem 2 (Degrees in a directed graph)** For every directed graph $G = (V, E)$ ([Definition 5](#def-directed-graph)),
+> **Theorem 3 (Degrees in a directed graph)** For every directed graph $G = (V, E)$ ([Definition 5](#def-directed-graph)),
 >
 > $$\sum_{v \in V} \deg^+(v) = {\mathopen{}\left|E\right|\mathclose{}} = \sum_{v \in V} \deg^-(v),$$
 >
@@ -289,14 +325,14 @@ flowchart TB
 
 > **NOTE:**
 >
-> **Example 12 (Degrees of the web pages)** In the directed graph of [Example 5](#exm-web-links):
+> **Example 13 (Degrees of the web pages)** In the directed graph of [Example 5](#exm-web-links):
 >
 > |        Page         | home | about | blog | contact | Sum |
 > |:-------------------:|:----:|:-----:|:----:|:-------:|:---:|
 > | Out-degree $\deg^+$ |  2   |   1   |  3   |    1    |  7  |
 > | In-degree $\deg^-$  |  2   |   1   |  2   |    2    |  7  |
 >
-> Both rows add up to 7, the number of edges, as [Theorem 2](#thm-directed-degrees) says. The loop at blog counts once in its out-degree ([Definition 10](#def-out-degree)) and once in its in-degree ([Definition 11](#def-in-degree)).
+> Both rows add up to 7, the number of edges, as [Theorem 3](#thm-directed-degrees) says. The loop at blog counts once in its out-degree ([Definition 10](#def-out-degree)) and once in its in-degree ([Definition 11](#def-in-degree)).
 
 What builds on this page in CSCI 201: arrows lead from this page's topics, in bold, to later topics. A solid arrow joins two CSCI 201 topics in the order the notes teach them. A dashed arrow is an inferred link: the later topic uses the earlier one, but no syllabus or catalog description links them. See the [full topic map](https://morrison-lab.github.io/csci201/chapters/topic-map.html).
 

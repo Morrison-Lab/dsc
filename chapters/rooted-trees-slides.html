@@ -276,7 +276,7 @@
 <div class="quarto-title-authors">
 </div>
 
-  <p class="date">Last modified: 2026-12-23 07:55:48 (PST)</p>
+  <p class="date">Last modified: 2026-12-23 09:44:27 (PST)</p>
 </section>
 <section class="slide level2">
 
@@ -294,7 +294,8 @@
 <li>rooted trees, with the root, parents, children, ancestors, descendants, leaves, internal vertices and subtrees, and the fact that choosing a different root gives a different rooted tree;</li>
 <li>the level of a vertex and the height of a rooted tree;</li>
 <li>the theorem that a tree with <span class="math inline">\(n\)</span> vertices has <span class="math inline">\(n - 1\)</span> edges;</li>
-<li><span class="math inline">\(m\)</span>-ary and full <span class="math inline">\(m\)</span>-ary trees, and the counts of vertices and leaves of a full <span class="math inline">\(m\)</span>-ary tree from its internal vertices.</li>
+<li><span class="math inline">\(m\)</span>-ary and <a href="#/def-full-m-ary-tree">full <span class="math inline">\(m\)</span>-ary trees</a>, and the counts of vertices and leaves of a full <span class="math inline">\(m\)</span>-ary tree from its internal vertices;</li>
+<li>the <a href="#/thm-leaf-bound">bound on the number of leaves from the height</a>, with its proof.</li>
 </ul>
 <p>Siblings are left out. The proof that a tree with <span class="math inline">\(n\)</span> vertices has <span class="math inline">\(n - 1\)</span> edges, the other proofs, the examples and the exercises are new.</p>
 </div>
@@ -611,6 +612,62 @@ l = (m - 1) i + 1 \text{ leaves}
 
 <div id="exm-full-m-ary-count" class="theorem example">
 <p><span class="theorem-title"><strong>Example 15 (Counting games from players)</strong></span> Take the full 3-ary tree of the tournament in <a href="#/exm-full-m-ary-tree" class="quarto-xref">Example&nbsp;14</a>. Its internal vertices are the games, and its <span class="math inline">\(l = 81\)</span> leaves are the players. By <a href="#/thm-full-m-ary-count" class="quarto-xref">Theorem&nbsp;2</a>, <span class="math inline">\(81 = (3 - 1) i + 1\)</span>, so there are <span class="math inline">\(i = 40\)</span> games, as <a href="#/sol-three-player-games" class="quarto-xref">Solution&nbsp;3</a> found. The tree has <span class="math inline">\(n = 3 \cdot 40 + 1 = 121\)</span> vertices. The same count works for any number of players that a full 3-ary tree can have as leaves, without listing the rounds.</p>
+</div>
+</section></section>
+<section>
+<section id="sec-leaves-height" class="title-slide slide level1 center" data-number="4">
+<h1><span class="header-section-number">4</span> Leaves and height</h1>
+
+</section>
+<section class="slide level2">
+
+<div id="exr-fourth-round" class="theorem exercise">
+<p><span class="theorem-title"><strong>Exercise 4 (People called in the fourth round)</strong></span> A coach spreads the news of a canceled game by phone. In the first round, the coach calls at most <span class="math inline">\(3\)</span> people. In each later round, every person called in the round before calls at most <span class="math inline">\(3\)</span> people who have not been called yet.</p>
+<p>At most how many people are called in the fourth round?</p>
+</div>
+</section>
+<section class="slide level2">
+
+<div id="sol-fourth-round" class="proof solution">
+<p><span class="proof-title"><em>Solution 4</em>. </span><span class="math inline">\(3^4 = 81\)</span> people. The first round reaches at most <span class="math inline">\(3\)</span> people, and each later round reaches at most <span class="math inline">\(3\)</span> times as many as the round before: at most <span class="math inline">\(9\)</span> in the second round, <span class="math inline">\(27\)</span> in the third, and <span class="math inline">\(81\)</span> in the fourth.</p>
+</div>
+</section>
+<section class="slide level2">
+
+<div id="thm-leaf-bound" class="theorem">
+<p><span class="theorem-title"><strong>Theorem 3 (An <span class="math inline">\(m\)</span>-ary tree of height <span class="math inline">\(h\)</span> has at most <span class="math inline">\(m^h\)</span> leaves)</strong></span> Let <span class="math inline">\(m\)</span> be a <a href="https://morrison-lab.github.io/mcs/chapters/divisibility.html#def-positive-integer" class="cross-site-xref">positive integer</a>, and let <span class="math inline">\(T\)</span> be an <a href="#/def-m-ary-tree"><span class="math inline">\(m\)</span>-ary tree</a> of <a href="#/def-tree-height">height</a> <span class="math inline">\(h\)</span>. The number of <a href="#/def-tree-leaf">leaves</a> of <span class="math inline">\(T\)</span> is at most <span class="math inline">\(m\)</span> to the power of its height. If <span class="math inline">\(T\)</span> has <span class="math inline">\(l\)</span> leaves, then</p>
+<p><span id="eq-leaf-bound"><span class="math display">\[
+l \le m^h.
+\tag{1}\]</span></span></p>
+</div>
+</section>
+<section class="slide level2">
+
+<div class="proof">
+<p><span class="proof-title"><em>Proof</em>. </span>We prove by induction on <span class="math inline">\(h\)</span> (<a href="https://morrison-lab.github.io/mcs/chapters/induction.html#def-proof-by-induction" class="cross-site-xref">Definition&nbsp;1 in Mathematical Induction (Mathematics for Computational Sciences)</a>) that every <a href="#/def-m-ary-tree"><span class="math inline">\(m\)</span>-ary tree</a> of <a href="#/def-tree-height">height</a> at most <span class="math inline">\(h\)</span> has at most <span class="math inline">\(m^h\)</span> <a href="#/def-tree-leaf">leaves</a>.</p>
+<p><strong>Base case.</strong> A tree of height <span class="math inline">\(0\)</span> is a single vertex, which is a leaf, and <span class="math inline">\(m^0\)</span> is <span class="math inline">\(1\)</span>. <!-- hybrid-ok: compares the count of one leaf with its bound --></p>
+</div>
+</section>
+<section class="slide level2">
+
+<div class="proof">
+<p><span class="proof-title"><em>Proof</em> (continued). </span><strong>Inductive step.</strong> Suppose that every <a href="#/def-m-ary-tree"><span class="math inline">\(m\)</span>-ary tree</a> of <a href="#/def-tree-height">height</a> at most <span class="math inline">\(h\)</span> has at most <span class="math inline">\(m^h\)</span> <a href="#/def-tree-leaf">leaves</a>, and let <span class="math inline">\(T\)</span> be an <span class="math inline">\(m\)</span>-ary tree of height at most <span class="math inline">\(h + 1\)</span>. If the root of <span class="math inline">\(T\)</span> has no children, then <span class="math inline">\(T\)</span> has only one leaf. A power of a positive integer is at least <span class="math inline">\(1\)</span>, so the bound holds.</p>
+</div>
+</section>
+<section class="slide level2">
+
+<div class="proof">
+<p><span class="proof-title"><em>Proof</em> (continued). </span>If the root of <span class="math inline">\(T\)</span> has children, then it is not a <a href="#/def-tree-leaf">leaf</a>, so each leaf of <span class="math inline">\(T\)</span> is a leaf of the <a href="#/def-subtree">subtree</a> rooted at one of the root’s children. The <a href="#/def-tree-level">level</a> of each vertex in such a subtree is one less than its level in <span class="math inline">\(T\)</span>, so the subtree is an <a href="#/def-m-ary-tree"><span class="math inline">\(m\)</span>-ary tree</a> of <a href="#/def-tree-height">height</a> at most <span class="math inline">\(h\)</span>. By the assumption, each of these subtrees has at most <span class="math inline">\(m^h\)</span> leaves. The root has at most <span class="math inline">\(m\)</span> children, so <span class="math inline">\(T\)</span> has at most <span class="math inline">\(m \cdot m^h = m^{h + 1}\)</span> leaves.</p>
+<p>By induction, the statement holds for every <span class="math inline">\(h\)</span>, so it holds for a tree whose height is exactly <span class="math inline">\(h\)</span>.</p>
+</div>
+</section>
+<section class="slide level2">
+
+<div id="exm-leaf-bound" class="theorem example">
+<p><span class="theorem-title"><strong>Example 16 (A height that 100 leaves need)</strong></span> &nbsp;</p>
+<!-- no-figure: one inequality between powers of 3, with no graph to draw -->
+<p>Let <span class="math inline">\(T\)</span> be a <a href="#/def-m-ary-tree">3-ary tree</a> with <span class="math inline">\(100\)</span> <a href="#/def-tree-leaf">leaves</a> and <a href="#/def-tree-height">height</a> <span class="math inline">\(h\)</span>. By <a href="#/thm-leaf-bound" class="quarto-xref">Theorem&nbsp;3</a>, <span class="math inline">\(100 \le 3^h\)</span>. Since <span class="math inline">\(3^4 = 81 &lt; 100 \le 243 = 3^5\)</span>, the height is at least <span class="math inline">\(5\)</span>.</p>
+<p>A phone menu works the same way. If each screen offers at most <span class="math inline">\(3\)</span> choices and the menu leads to <span class="math inline">\(100\)</span> different items, then some item takes at least <span class="math inline">\(5\)</span> choices to reach.</p>
 </div>
 </section></section>
 <section>
