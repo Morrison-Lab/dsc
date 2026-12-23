@@ -273,3 +273,14 @@ numbered_tree("trees-heights.svg", {label: height for label, (_, height) in MEAS
 fig, ax = plt.subplots(figsize=(3.4, 2.2), dpi=200)
 draw_binary(ax, ("d", ("b", ("a", None, None), ("c", None, None)), ("f", ("e", None, None), ("g", None, None))), 0, 0, 1.6)
 finish(fig, ax, "trees-seven.svg", (-2.9, 2.9), (-2.9, 0.5))
+
+# A path and a star with five vertices, the vertices of degree 1 shaded (exm-degree-one-two).
+fig, ax = plt.subplots(figsize=(6.4, 1.8), dpi=200)
+SHADED = "#9ecae1"
+PATH = {k: (1.2 * i, 0) for i, k in enumerate("abcde")}
+STAR = {"c": (7.6, 0), "a": (6.4, 0.9), "b": (8.8, 0.9), "d": (6.4, -0.9), "e": (8.8, -0.9)}
+draw(ax, PATH, list(zip("abcd", "bcde")), labels=False)
+draw(ax, STAR, [("c", k) for k in "abde"], labels=False)
+for xy in [PATH["a"], PATH["e"], *(STAR[k] for k in "abde")]:
+    ax.add_patch(Circle(xy, NODE_RADIUS, fill=True, fc=SHADED, ec="black", lw=1.4, zorder=3))
+finish(fig, ax, "trees-path-star.svg", (-0.6, 9.4), (-1.4, 1.4))

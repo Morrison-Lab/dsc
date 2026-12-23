@@ -1,0 +1,59 @@
+::: {#thm-leaf-bound}
+#### An $m$-ary tree of height $h$ has at most $m^h$ leaves
+
+Let $m$ be a [positive integer](@mcs:def-positive-integer),
+and let $T$ be an [$m$-ary tree](#def-m-ary-tree) of [height](#def-tree-height) $h$.
+The number of [leaves](#def-tree-leaf) of $T$ is at most $m$ to the power of its height.
+If $T$ has $l$ leaves, then
+
+$$
+l \le m^h.
+$$ {#eq-leaf-bound}
+
+:::
+
+{{< slidebreak >}}
+
+::: proof
+
+We prove by induction on $h$ (@mcs:def-proof-by-induction)
+that every [$m$-ary tree](#def-m-ary-tree) of [height](#def-tree-height) at most $h$ has at most $m^h$ [leaves](#def-tree-leaf).
+
+**Base case.**
+A tree of height $0$ is a single vertex,
+which is a leaf,
+and $m^0$ is $1$. <!-- hybrid-ok: compares the count of one leaf with its bound -->
+
+:::
+
+{{< slidebreak >}}
+
+::: {.proof name="continued"}
+
+**Inductive step.**
+Suppose that every [$m$-ary tree](#def-m-ary-tree) of [height](#def-tree-height) at most $h$ has at most $m^h$ [leaves](#def-tree-leaf),
+and let $T$ be an $m$-ary tree of height at most $h + 1$.
+If the root of $T$ has no children,
+then $T$ has only one leaf.
+A power of a positive integer is at least $1$,
+so the bound holds.
+
+:::
+
+{{< slidebreak >}}
+
+::: {.proof name="continued"}
+
+If the root of $T$ has children,
+then it is not a [leaf](#def-tree-leaf),
+so each leaf of $T$ is a leaf of the [subtree](#def-subtree) rooted at one of the root's children.
+The [level](#def-tree-level) of each vertex in such a subtree is one less than its level in $T$,
+so the subtree is an [$m$-ary tree](#def-m-ary-tree) of [height](#def-tree-height) at most $h$.
+By the assumption, each of these subtrees has at most $m^h$ leaves.
+The root has at most $m$ children,
+so $T$ has at most $m \cdot m^h = m^{h + 1}$ leaves.
+
+By induction, the statement holds for every $h$,
+so it holds for a tree whose height is exactly $h$.
+
+:::

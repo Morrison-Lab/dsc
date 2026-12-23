@@ -1,0 +1,33 @@
+::: {#thm-same-degree}
+#### Two vertices of a simple graph have the same degree
+
+Every [simple graph](#def-simple-graph) with at least two vertices
+has two different vertices with the same [degree](#def-degree).
+If $G = (V, E)$ is a simple graph with at least two vertices, then
+
+$$
+\exists u, v \in V : (u \ne v) \land (\deg(u) = \deg(v)).
+$$ {#eq-same-degree}
+
+:::
+
+{{< slidebreak >}}
+
+::: proof
+
+Let $n$ be the number of vertices, a number at least $2$.
+A [simple graph](#def-simple-graph) has no [loops](#def-graph-loop) and no [parallel edges](#def-parallel-edges),
+so the [degree](#def-degree) of a vertex is its number of [neighbors](#def-adjacent).
+Each vertex has at most $n - 1$ neighbors,
+so each degree is one of the $n$ numbers $0, 1, \ldots, n - 1$.
+
+A vertex of degree $n - 1$ is a neighbor of every other vertex,
+so no other vertex has degree $0$.
+So $0$ and $n - 1$ are not both degrees of vertices.
+They are different numbers,
+because $n \ge 2$.
+
+So the degrees of the $n$ vertices take at most $n - 1$ different values.
+By @mcs:thm-pigeonhole, two different vertices have the same degree.
+
+:::

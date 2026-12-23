@@ -1,0 +1,11 @@
+::: {#exr-party-friends}
+#### Counting friends at a party
+
+Four people are at a party.
+Some pairs of them are friends,
+and friendship goes both ways.
+A guest claims that the four people have $0$, $1$, $2$, and $3$ friends at the party.
+
+Why is the guest wrong?
+
+:::

@@ -1,0 +1,15 @@
+::: {#exm-leaf-bound}
+#### A height that 100 leaves need
+
+<!-- no-figure: one inequality between powers of 3, with no graph to draw -->
+
+Let $T$ be a [3-ary tree](#def-m-ary-tree) with $100$ [leaves](#def-tree-leaf) and [height](#def-tree-height) $h$.
+By @thm-leaf-bound, $100 \le 3^h$.
+Since $3^4 = 81 < 100 \le 243 = 3^5$,
+the height is at least $5$.
+
+A phone menu works the same way.
+If each screen offers at most $3$ choices and the menu leads to $100$ different items,
+then some item takes at least $5$ choices to reach.
+
+:::
