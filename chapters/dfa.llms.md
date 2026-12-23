@@ -6,7 +6,7 @@ Deterministic finite automata, their languages, dead states and complements, and
 
 Published
 
-Last modified: 2026-12-23 09:53:36 (PST)
+Last modified: 2026-12-23 11:10:17 (PST)
 
 What this page builds on in CSCI 201: arrows lead from earlier topics to this page's topics, in bold. A solid arrow joins two CSCI 201 topics in the order the notes teach them. A dashed arrow is an inferred link: the later topic uses the earlier one, but no syllabus or catalog description links them. Each box's color names the notes site that teaches it: blue for Math for Computer Science and orange for Discrete Structures for Computing. See the [full topic map](https://morrison-lab.github.io/csci201/chapters/topic-map.html).
 

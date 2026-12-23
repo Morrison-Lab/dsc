@@ -6,7 +6,7 @@ Trees as connected graphs with no cycles, the unique path between two vertices, 
 
 Published
 
-Last modified: 2026-12-23 09:53:36 (PST)
+Last modified: 2026-12-23 11:10:17 (PST)
 
 What this page builds on in CSCI 201: arrows lead from earlier topics to this page's topics, in bold. A solid arrow joins two CSCI 201 topics in the order the notes teach them. A dashed arrow is an inferred link: the later topic uses the earlier one, but no syllabus or catalog description links them. Each box's color names the notes site that teaches it: blue for Math for Computer Science, green for Introduction to Functional Programming, and orange for Discrete Structures for Computing. See the [full topic map](https://morrison-lab.github.io/csci201/chapters/topic-map.html).
 
@@ -142,13 +142,23 @@ flowchart TB
 
 > **NOTE:**
 >
-> **Exercise 2 (Dead ends in a pipe network)** Five houses share a water system. Pipes join pairs of houses, every house can be reached from every other house along pipes, and the pipes form no [cycle](../chapters/walks.llms.md#def-graph-cycle). Call a house with only one pipe a dead end.
+> **Exercise 2 (One pipe too many)** The pipes [graph](../chapters/graphs.llms.md#def-graph-vertices-edges) $P$ of [Example 1](#exm-pipes-tree) is a [tree](#def-tree). Suppose that one more pipe is built, between houses $p$ and $t$.
+>
+> Name a [cycle](../chapters/walks.llms.md#def-graph-cycle) in the new graph.
+
+> **NOTE:**
+>
+> *Solution 2*. The new [graph](../chapters/graphs.llms.md#def-graph-vertices-edges) has the [cycle](../chapters/walks.llms.md#def-graph-cycle) $p, q, s, t, p$. By [Theorem 1](#thm-tree-paths), $p, q, s, t$ is the only [path](../chapters/walks.llms.md#def-graph-path) from $p$ to $t$ in $P$, and the new pipe leads from $t$ back to $p$.
+
+> **NOTE:**
+>
+> **Exercise 3 (Dead ends in a pipe network)** Five houses share a water system. Pipes join pairs of houses, every house can be reached from every other house along pipes, and the pipes form no [cycle](../chapters/walks.llms.md#def-graph-cycle). Call a house with only one pipe a dead end.
 >
 > What is the smallest possible number of dead ends?
 
 > **NOTE:**
 >
-> *Solution 2*. Two. Joining the houses in a row, with four pipes, gives two dead ends, one at each end of the row.
+> *Solution 3*. Two. Joining the houses in a row, with four pipes, gives two dead ends, one at each end of the row.
 >
 > Fewer is not possible. Start at any house and follow pipes, never turning back along the last pipe used. The pipes form no [cycle](../chapters/walks.llms.md#def-graph-cycle), so this [walk](../chapters/walks.llms.md#def-walk) never returns to a house it has visited. It must stop, and it can stop only at a dead end. A second walk that starts from that dead end stops at another one.
 

@@ -6,7 +6,7 @@ Spanning trees, and the spanning trees that breadth-first and depth-first search
 
 Published
 
-Last modified: 2026-12-23 09:53:36 (PST)
+Last modified: 2026-12-23 11:10:17 (PST)
 
 What this page builds on in CSCI 201: arrows lead from earlier topics to this page's topics, in bold. A solid arrow joins two CSCI 201 topics in the order the notes teach them. See the [full topic map](https://morrison-lab.github.io/csci201/chapters/topic-map.html).
 
@@ -98,6 +98,16 @@ flowchart TB
 
 > **NOTE:**
 >
+> **Exercise 2 (Ten computers and eight cables)** An office has 10 computers and 8 cables. Each cable joins two of the computers.
+>
+> Can the cables be placed so that every computer can reach every other one along cables?
+
+> **NOTE:**
+>
+> *Solution 2*. No, 8 cables are too few. Let the computers be the [vertices](../chapters/graphs.llms.md#def-graph-vertices-edges) of a [graph](../chapters/graphs.llms.md#def-graph-vertices-edges) and the cables its [edges](../chapters/graphs.llms.md#def-graph-vertices-edges). If every computer could reach every other one, the graph would be [connected](../chapters/walks.llms.md#def-connected). By [Corollary 1](#cor-connected-edges), a [connected graph](../chapters/walks.llms.md#def-connected) with 10 vertices has at least $10 - 1 = 9$ edges, and there are only 8 cables.
+
+> **NOTE:**
+>
 > **Definition 2 (Breadth-first search tree)** Let $G$ be a connected ([Definition: Connected graph](../chapters/walks.llms.md#def-connected)) graph with no parallel edges ([Definition: Parallel edges](../chapters/graphs.llms.md#def-parallel-edges)), given by an adjacency list ([Definition: Adjacency list](../chapters/special-graphs.llms.md#def-adjacency-list)), and let $s$ be a vertex of $G$. By [Theorem: Breadth-first search finds distances](../chapters/graph-search.llms.md#thm-bfs-distance), `bfs(G, s)` ([Definition: Breadth-first search](../chapters/graph-search.llms.md#def-bfs)) marks every vertex, and it marks each vertex $u \ne s$ in the pass through its loop that removes some vertex $v$ from its queue. The **[breadth-first search](https://en.wiktionary.org/wiki/breadth-first_search) [tree](https://en.wiktionary.org/wiki/tree)** of $G$ from $s$ [\[3\]](#ref-wikipedia_breadth_first_search) is the subgraph ([Definition: Subgraph](../chapters/special-graphs.llms.md#def-subgraph)) of $G$ with every vertex of $G$ and, for each vertex $u \ne s$, the edge ${\mathopen{}\left\{v, u\right\}\mathclose{}}$.
 
 > **NOTE:**
@@ -152,6 +162,23 @@ flowchart TB
 
 > **NOTE:**
 >
+> **Exercise 3 (Breadth-first search from another town)** Take the town [graph](../chapters/graphs.llms.md#def-graph-vertices-edges) with the [adjacency list](../chapters/special-graphs.llms.md#def-adjacency-list) of [Example 3](#exm-bfs-tree).
+>
+> Find the [edges](../chapters/graphs.llms.md#def-graph-vertices-edges) of the town graph’s [breadth-first search tree](#def-bfs-tree) from $d$.
+
+> **NOTE:**
+>
+> *Solution 3*. `bfs` removes the [vertices](../chapters/graphs.llms.md#def-graph-vertices-edges) in the order $d, c, e, b, g, f, a$. Only four of them mark new vertices:
+>
+> - $d$ marks $c$ and $e$
+> - $c$ marks $b$ and $g$
+> - $e$ marks $f$
+> - $b$ marks $a$
+>
+> So the [breadth-first search tree](#def-bfs-tree) from $d$ has the [edges](../chapters/graphs.llms.md#def-graph-vertices-edges) ${\mathopen{}\left\{d, c\right\}\mathclose{}}$, ${\mathopen{}\left\{d, e\right\}\mathclose{}}$, ${\mathopen{}\left\{c, b\right\}\mathclose{}}$, ${\mathopen{}\left\{c, g\right\}\mathclose{}}$, ${\mathopen{}\left\{e, f\right\}\mathclose{}}$, and ${\mathopen{}\left\{b, a\right\}\mathclose{}}$.
+
+> **NOTE:**
+>
 > **Lemma 1 (Depth-first search calls itself once on each vertex)** Let $G$ be a connected ([Definition: Connected graph](../chapters/walks.llms.md#def-connected)) graph with no parallel edges ([Definition: Parallel edges](../chapters/graphs.llms.md#def-parallel-edges)), given by an adjacency list ([Definition: Adjacency list](../chapters/special-graphs.llms.md#def-adjacency-list)), and let $s$ be a vertex of $G$. Then `dfs(G, s)` ([Definition: Depth-first search](../chapters/graph-search.llms.md#def-dfs)) makes exactly one call `dfs(G, u)` on each vertex $u$ of $G$, and for $u \ne s$ that call is made by a call `dfs(G, v)` with $v$ adjacent ([Definition: Adjacent vertices (neighbors)](../chapters/graphs.llms.md#def-adjacent)) to $u$.
 
 > **NOTE:**
@@ -203,6 +230,18 @@ flowchart TB
 > [![Seven points, a to f at the corners of a hexagon and g in the middle, joined by the nine roads of the town graph. Six edges are drawn thick: a to b, b to c, c to d, d to e, e to f, and e to g. The other three edges, f to a, g to a, and g to c, are drawn dashed.](../images/trees-hub-dfs.png)](../images/trees-hub-dfs.png "Figure 4: The depth-first search tree of the town graph from a, in thick lines.")
 >
 > Figure 4: The depth-first search tree of the town graph from $a$, in thick lines.
+
+> **NOTE:**
+>
+> **Exercise 4 (Depth-first search from another town)** Take the town [graph](../chapters/graphs.llms.md#def-graph-vertices-edges) with the [adjacency list](../chapters/special-graphs.llms.md#def-adjacency-list) of [Example 3](#exm-bfs-tree) again.
+>
+> Find the [edges](../chapters/graphs.llms.md#def-graph-vertices-edges) of the town graph’s [depth-first search tree](#def-dfs-tree) from $d$.
+
+> **NOTE:**
+>
+> *Solution 4*. Each call goes to the first [vertex](../chapters/graphs.llms.md#def-graph-vertices-edges) on its list that is not marked yet. So $d$ calls $c$, which calls $b$, which calls $a$, which calls $f$, which calls $e$, which calls $g$. Then every vertex is marked, so no later call is made.
+>
+> The [depth-first search tree](#def-dfs-tree) from $d$ has the [edges](../chapters/graphs.llms.md#def-graph-vertices-edges) ${\mathopen{}\left\{d, c\right\}\mathclose{}}$, ${\mathopen{}\left\{c, b\right\}\mathclose{}}$, ${\mathopen{}\left\{b, a\right\}\mathclose{}}$, ${\mathopen{}\left\{a, f\right\}\mathclose{}}$, ${\mathopen{}\left\{f, e\right\}\mathclose{}}$, and ${\mathopen{}\left\{e, g\right\}\mathclose{}}$.
 
 > **NOTE:**
 >
