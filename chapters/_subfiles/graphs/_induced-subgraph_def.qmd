@@ -5,7 +5,13 @@ Let $G = (V, E)$ be a [graph](#def-graph-vertices-edges),
 and let $W \subseteq V$ be a nonempty [subset](@mcs:def-subset).
 The **induced subgraph** of $G$ on $W$
 is the [subgraph](#def-subgraph) whose vertex set is $W$
-and whose [edges](#def-graph-vertices-edges) are all the edges of $G$ with both [endpoints](#def-graph-vertices-edges) in $W$
-[@wiktionary_induced_subgraph; @wikipedia_induced_subgraph].
+and whose [edges](#def-graph-vertices-edges) are all the edges of $G$ with every [endpoint](#def-graph-vertices-edges) in $W$
+[@wiktionary_induced_subgraph; @wikipedia_induced_subgraph]:
+
+$$
+(W, F),
+\quad\text{where }
+F = \set{e \in E : \text{every endpoint of } e \text{ is in } W}.
+$$ {#eq-induced-subgraph}
 
 :::

@@ -1,6 +1,6 @@
 ---
 title: "Special Graphs and Representations"
-subtitle: "Complete, cycle and bipartite graphs, subgraphs, isomorphic graphs, and adjacency lists and matrices"
+subtitle: "Complete, cycle and bipartite graphs, subgraphs and induced subgraphs, isomorphic graphs, and adjacency lists and matrices"
 format:
   html: default
   revealjs:
