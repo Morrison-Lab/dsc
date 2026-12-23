@@ -59,6 +59,14 @@ The proofs, the examples and the exercises are new.
 
 {{< slidebreak >}}
 
+{{< include _subfiles/trees/_ten-computers_exr.qmd >}}
+
+{{< slidebreak >}}
+
+{{< include _subfiles/trees/_ten-computers_sol.qmd >}}
+
+{{< slidebreak >}}
+
 {{< include _subfiles/trees/_bfs-tree_def.qmd >}}
 
 {{< slidebreak >}}
@@ -68,6 +76,14 @@ The proofs, the examples and the exercises are new.
 {{< slidebreak >}}
 
 {{< include _subfiles/trees/_bfs-tree_exm.qmd >}}
+
+{{< slidebreak >}}
+
+{{< include _subfiles/trees/_bfs-tree-from-d_exr.qmd >}}
+
+{{< slidebreak >}}
+
+{{< include _subfiles/trees/_bfs-tree-from-d_sol.qmd >}}
 
 {{< slidebreak >}}
 
@@ -84,6 +100,14 @@ The proofs, the examples and the exercises are new.
 {{< slidebreak >}}
 
 {{< include _subfiles/trees/_dfs-tree_exm.qmd >}}
+
+{{< slidebreak >}}
+
+{{< include _subfiles/trees/_dfs-tree-from-d_exr.qmd >}}
+
+{{< slidebreak >}}
+
+{{< include _subfiles/trees/_dfs-tree-from-d_sol.qmd >}}
 
 {{< slidebreak >}}
 

@@ -71,6 +71,14 @@ The other proofs, the examples, and the exercises are new.
 
 {{< slidebreak >}}
 
+{{< include _subfiles/trees/_extra-pipe_exr.qmd >}}
+
+{{< slidebreak >}}
+
+{{< include _subfiles/trees/_extra-pipe_sol.qmd >}}
+
+{{< slidebreak >}}
+
 {{< include _subfiles/trees/_dead-ends_exr.qmd >}}
 
 {{< slidebreak >}}

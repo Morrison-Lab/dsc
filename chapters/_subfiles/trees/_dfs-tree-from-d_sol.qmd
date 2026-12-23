@@ -1,0 +1,16 @@
+::: {#sol-dfs-tree-from-d}
+
+Each call goes to the first [vertex](#def-graph-vertices-edges) on its list that is not marked yet.
+So $d$ calls $c$,
+which calls $b$,
+which calls $a$,
+which calls $f$,
+which calls $e$,
+which calls $g$.
+Then every vertex is marked,
+so no later call is made.
+
+The [depth-first search tree](#def-dfs-tree) from $d$ has the [edges](#def-graph-vertices-edges)
+$\set{d, c}$, $\set{c, b}$, $\set{b, a}$, $\set{a, f}$, $\set{f, e}$, and $\set{e, g}$.
+
+:::

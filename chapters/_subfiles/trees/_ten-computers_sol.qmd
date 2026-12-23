@@ -1,0 +1,11 @@
+::: {#sol-ten-computers}
+
+No, 8 cables are too few.
+Let the computers be the [vertices](#def-graph-vertices-edges) of a [graph](#def-graph-vertices-edges)
+and the cables its [edges](#def-graph-vertices-edges).
+If every computer could reach every other one,
+the graph would be [connected](#def-connected).
+By @cor-connected-edges, a [connected graph](#def-connected) with 10 vertices has at least $10 - 1 = 9$ edges,
+and there are only 8 cables.
+
+:::
