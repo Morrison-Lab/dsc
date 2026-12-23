@@ -6,7 +6,7 @@ A function as a relation with one output for each input, and injective, surjecti
 
 Published
 
-Last modified: 2026-12-22 14:23:46 (PST)
+Last modified: 2026-12-23 05:52:19 (PST)
 
 > **NOTE:**
 >
@@ -135,11 +135,13 @@ Last modified: 2026-12-22 14:23:46 (PST)
 
 > **NOTE:**
 >
-> **Exercise 2 (Writing a string twice)** Let ${\mathopen{}\left\{0, 1\right\}\mathclose{}}^*$ be the set of strings over the alphabet ${\mathopen{}\left\{0, 1\right\}\mathclose{}}$ ([Definition 4 in Recursion (Mathematics for Computational Sciences)](https://morrison-lab.github.io/mcs/chapters/recursion.html#def-string), [Definition 3 in Recursion (Mathematics for Computational Sciences)](https://morrison-lab.github.io/mcs/chapters/recursion.html#def-alphabet)), and let $\operatorname{dup} : {\mathopen{}\left\{0, 1\right\}\mathclose{}}^* \to {\mathopen{}\left\{0, 1\right\}\mathclose{}}^*$ write a string twice: $\operatorname{dup}(s) = s s$, the string $s$ followed by $s$. For example, $\operatorname{dup}(01) = 0101$. Is there a string $s \in {\mathopen{}\left\{0, 1\right\}\mathclose{}}^*$ with $\operatorname{dup}(s) = 010$?
+> **Exercise 2 (Writing a string twice)** Let ${\mathopen{}\left\{0, 1\right\}\mathclose{}}^*$ be the set of strings over the alphabet ${\mathopen{}\left\{0, 1\right\}\mathclose{}}$ ([Definition 4 in Recursion (Mathematics for Computational Sciences)](https://morrison-lab.github.io/mcs/chapters/recursion.html#def-string), [Definition 3 in Recursion (Mathematics for Computational Sciences)](https://morrison-lab.github.io/mcs/chapters/recursion.html#def-alphabet)), and let $\operatorname{dup}: {\mathopen{}\left\{0, 1\right\}\mathclose{}}^* \to {\mathopen{}\left\{0, 1\right\}\mathclose{}}^*$ write a string twice: ${\operatorname{dup}\mathopen{}\left(s\right)\mathclose{}} = s s$, the string $s$ followed by $s$. For example, ${\operatorname{dup}\mathopen{}\left(01\right)\mathclose{}} = 0101$.
+>
+> Is there a string $s \in {\mathopen{}\left\{0, 1\right\}\mathclose{}}^*$ with ${\operatorname{dup}\mathopen{}\left(s\right)\mathclose{}} = 010$?
 
 > **NOTE:**
 >
-> *Solution 2*. No. If $s$ has $n$ symbols, then $\operatorname{dup}(s) = s s$ has $2n$ symbols, an even number. The string $010$ has 3 symbols, an odd number, so it is not $\operatorname{dup}(s)$ for any $s$. So $010$ is in the codomain ${\mathopen{}\left\{0, 1\right\}\mathclose{}}^*$ of $\operatorname{dup}$ but not in its image ([Definition 12 in Functions (Mathematics for Computational Sciences)](https://morrison-lab.github.io/mcs/chapters/functions.html#def-image)).
+> *Solution 2*. No. If $s$ has $n$ symbols, then ${\operatorname{dup}\mathopen{}\left(s\right)\mathclose{}} = s s$ has $2n$ symbols, an even number. The string $010$ has 3 symbols, an odd number, so it is not ${\operatorname{dup}\mathopen{}\left(s\right)\mathclose{}}$ for any $s$. So $010$ is in the codomain ${\mathopen{}\left\{0, 1\right\}\mathclose{}}^*$ of $\operatorname{dup}$ but not in its image ([Definition 12 in Functions (Mathematics for Computational Sciences)](https://morrison-lab.github.io/mcs/chapters/functions.html#def-image)).
 
 > **NOTE:**
 >
@@ -172,7 +174,7 @@ Last modified: 2026-12-22 14:23:46 (PST)
 >
 > **Example 8 (Injective or not)** By its contrapositive ([Definition 1 in Contrapositive and Contradiction (Mathematics for Computational Sciences)](https://morrison-lab.github.io/mcs/chapters/contrapositive-contradiction.html#def-contrapositive)), a function is injective ([Definition 1](#def-injective)) exactly when different inputs always give different outputs.
 >
-> - The function $\operatorname{dup}$ of [Exercise 2](#exr-dup-odd) is injective. Suppose $\operatorname{dup}(s) = \operatorname{dup}(t)$, so $s s = t t$. The two sides have the same length, so $s$ and $t$ have the same length $n$, and the first $n$ symbols of each side are $s$ on the left and $t$ on the right. So $s = t$.
+> - The function $\operatorname{dup}$ of [Exercise 2](#exr-dup-odd) is injective. Suppose ${\operatorname{dup}\mathopen{}\left(s\right)\mathclose{}} = {\operatorname{dup}\mathopen{}\left(t\right)\mathclose{}}$, so $s s = t t$. The two sides have the same length, so $s$ and $t$ have the same length $n$, and the first $n$ symbols of each side are $s$ on the left and $t$ on the right. So $s = t$.
 > - The function $\operatorname{len}_K$ of [Example 1](#exm-graph-length) is not injective, since $\operatorname{len}_K(\text{cond}) = \operatorname{len}_K(\text{list}) = 4$ but $\text{cond} \ne \text{list}$.
 > - The function $\operatorname{len}: {\mathopen{}\left\{0, 1\right\}\mathclose{}}^* \to {\mathbb{Z}_{\geq 0}}$ that gives the length of a [string](https://morrison-lab.github.io/mcs/chapters/recursion.html#def-string), its number of symbols, as for the length of a list ([Definition 7 in Recursion (Mathematics for Computational Sciences)](https://morrison-lab.github.io/mcs/chapters/recursion.html#def-list-length)), is not injective, since ${\operatorname{len}\mathopen{}\left(01\right)\mathclose{}} = {\operatorname{len}\mathopen{}\left(10\right)\mathclose{}} = 2$.
 
