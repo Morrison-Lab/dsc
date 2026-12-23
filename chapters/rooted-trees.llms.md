@@ -6,19 +6,20 @@ Roots, parents and children, leaves, subtrees, levels and height, counting edges
 
 Published
 
-Last modified: 2026-12-23 09:44:27 (PST)
+Last modified: 2026-12-23 09:53:36 (PST)
 
 > **NOTE:**
 >
 > These come from Kameron Decker Harris’s Fall 2026 lecture notes on trees:
 >
 > - rooted trees, with the root, parents, children, ancestors, descendants, leaves, internal vertices and subtrees, and the fact that choosing a different root gives a different rooted tree;
+> - the idea of [splitting a rooted tree into smaller ones](#thm-root-and-subtrees), and the second proof about the number of [edges](../chapters/graphs.llms.md#def-graph-vertices-edges), which uses it;
 > - the level of a vertex and the height of a rooted tree;
 > - the theorem that a tree with $n$ vertices has $n - 1$ edges;
 > - $m$-ary and [full](#def-full-m-ary-tree) $m$-ary trees, and the counts of vertices and leaves of a full $m$-ary tree from its internal vertices;
 > - the [bound on the number of leaves from the height](#thm-leaf-bound), with its proof.
 >
-> Siblings are left out. The proof that a tree with $n$ vertices has $n - 1$ edges, the other proofs, the examples and the exercises are new.
+> Siblings are left out. The first proof that a tree with $n$ vertices has $n - 1$ edges, the other proofs, the examples, and the exercises are new.
 
 # 1 Rooted trees
 
@@ -213,15 +214,82 @@ Last modified: 2026-12-23 09:44:27 (PST)
 > - Each connected component of the forest $F$ of [Example: A forest of four trees](../chapters/trees.llms.md#exm-forest) is a tree, with 1, 1, 2 and 4 vertices, so it has 0, 0, 1 and 3 edges. $F$ has 8 vertices and $0 + 0 + 1 + 3 = 4$ edges.
 > - The graph $H$ of [Figure](../chapters/trees.llms.md#fig-trees-or-not) is connected and has 5 vertices and 5 edges, so it is not a tree, by [Theorem 1](#thm-tree-edges), without finding its cycle.
 
+> **NOTE:**
+>
+> **Exercise 3 (Joining two phone trees)** Two clubs each pass news by phone along a [rooted tree](#def-rooted-tree). The first club has 4 members, and the second has 5. The clubs merge. Someone from neither club joins as president, and calls the two members who used to hear the news first.
+>
+> How many calls does it now take to reach everyone?
+
+> **NOTE:**
+>
+> *Solution 3*. By [Theorem 1](#thm-tree-edges), the old phone [trees](../chapters/trees.llms.md#def-tree) need $3$ and $4$ calls. The president makes $2$ more, so it takes $3 + 4 + 2 = 9$ calls.
+>
+> The merged club has $1 + 4 + 5 = 10$ members, so the answer is again one less than the number of members.
+
+> **NOTE:**
+>
+> **Theorem 2 (A rooted tree is its root joined to the subtrees of its children)** Let $c_1, \ldots, c_j$ be the [children](#def-tree-child) of the root $r$ of a [rooted tree](#def-rooted-tree) $T$, and let $T_i$ be the [subtree](#def-subtree) of $T$ rooted at $c_i$. Each [vertex](../chapters/graphs.llms.md#def-graph-vertices-edges) other than $r$ is in exactly one $T_i$. Each [edge](../chapters/graphs.llms.md#def-graph-vertices-edges) of $T$ either joins $r$ to one of its $j$ children or is in exactly one $T_i$. If $T$ has $n$ vertices and $T_i$ has $n_i$, then
+>
+> $$n = 1 + n_1 + \cdots + n_j.
+> \tag{1}$$
+
+> **NOTE:**
+>
+> *Proof*. **[Vertices](../chapters/graphs.llms.md#def-graph-vertices-edges).** Let $v \ne r$ be a vertex, and let $r, x_1, \ldots, x_k = v$ be the [path](../chapters/walks.llms.md#def-graph-path) from $r$ to $v$. By [Theorem: A tree has exactly one path between two vertices](../chapters/trees.llms.md#thm-tree-paths), it is the only one, and the path from $r$ to each $x_m$ is $r, x_1, \ldots, x_m$. So the [parent](#def-tree-parent) of $x_1$ is $r$, and the parent of each later $x_m$ is $x_{m - 1}$, which is not $r$. So $x_1$ is the only [child](#def-tree-child) of $r$ on the path. Let $c_i$ be that child. Then $v$ is in $T_i$ and in no other [subtree](#def-subtree) $T_1, \ldots, T_j$.
+>
+> Counting $r$ and the vertices of each $T_i$ gives [Equation 1](#eq-root-and-subtrees).
+
+> **NOTE:**
+>
+> *Proof* (continued). **[Edges](../chapters/graphs.llms.md#def-graph-vertices-edges).** By [Lemma 1](#lem-parent-edge), each edge joins a [vertex](../chapters/graphs.llms.md#def-graph-vertices-edges) $w$ to its [parent](#def-tree-parent) $u$.
+>
+> - If $u = r$, then $w$ is a [child](#def-tree-child) of $r$, and the edge joins $r$ to that child.
+> - If $u \ne r$, then $u$ is in exactly one [subtree](#def-subtree) $T_i$. The [path](../chapters/walks.llms.md#def-graph-path) from $r$ to $w$ goes through $u$, so $w$ is in $T_i$ too. So the edge is in $T_i$ and in no other subtree.
+>
+> Each [child](#def-tree-child) of $r$ is joined to $r$ by one edge, so exactly $j$ edges join $r$ to its [children](#def-tree-child).
+
+> **NOTE:**
+>
+> **Example 13 (The three subtrees of the phone tree)** The root $a$ of the phone [tree](../chapters/trees.llms.md#def-tree) of [Example 1](#exm-phone-tree) has three [children](#def-tree-child): $b$, $c$, and $d$. [Figure 3](#fig-root-and-subtrees) draws the [subtrees](#def-subtree) rooted at them, which have 3, 1, and 3 [vertices](../chapters/graphs.llms.md#def-graph-vertices-edges). So the tree has $1 + 3 + 1 + 3 = 8$ vertices, by [Theorem 2](#thm-root-and-subtrees).
+>
+> [![The phone tree with root a at the top. A box surrounds each of the three subtrees below it: b with its children e and f, c alone, and d with its child g and grandchild h. Three edges join a to b, c, and d.](../images/trees-root-subtrees.svg)](../images/trees-root-subtrees.svg "Figure 3: The phone tree, with a box around the subtree of each child of the root.")
+>
+> Figure 3: The phone [tree](../chapters/trees.llms.md#def-tree), with a box around the [subtree](#def-subtree) of each [child](#def-tree-child) of the root.
+
+> **NOTE:**
+>
+> *Proof* (a second one, that a tree with $n$ vertices has $n - 1$ edges). [Theorem 2](#thm-root-and-subtrees) gives another proof of [Theorem 1](#thm-tree-edges), by [strong induction](https://morrison-lab.github.io/mcs/chapters/induction.html#def-strong-induction) on $n$.
+>
+> A [tree](../chapters/trees.llms.md#def-tree) with one [vertex](../chapters/graphs.llms.md#def-graph-vertices-edges) has no [edges](../chapters/graphs.llms.md#def-graph-vertices-edges), since a tree has no [loops](../chapters/graphs.llms.md#def-graph-loop).
+>
+> Now let $T = (V, E)$ be a tree with $n \ge 2$ vertices, and suppose that the claim holds for every tree with fewer vertices. Choose a root, and let $T_1, \ldots, T_j$ be the [subtrees](#def-subtree) of its [children](#def-tree-child), with $n_1, \ldots, n_j$ vertices and edge sets $E_1, \ldots, E_j$. By [Remark 1](#rem-subtree-tree), each $T_i$ is a tree, and it has fewer vertices than $T$.
+
+> **NOTE:**
+>
+> *Proof* (continued). So by [Theorem 2](#thm-root-and-subtrees) and the induction hypothesis,
+>
+> $$\begin{aligned}
+> {\mathopen{}\left|E\right|\mathclose{}}
+> &= j + {\mathopen{}\left|E_1\right|\mathclose{}} + \cdots + {\mathopen{}\left|E_j\right|\mathclose{}}
+> && \text{(split at the root)}
+> \\&= j + (n_1 - 1) + \cdots + (n_j - 1)
+> && \text{(induction hypothesis)}
+> \\&= n_1 + \cdots + n_j
+> && \text{($j$ terms of $-1$ cancel $j$)}
+> \\&= n - 1.
+> && \text{(count of the vertices)}
+> \end{aligned}
+> \tag{2}$$
+
 # 3 Full $m$-ary trees
 
 > **NOTE:**
 >
-> **Exercise 3 (A tournament of three-player games)** A game club holds a knockout tournament for 81 players of a three-player game. Each game has three players, the winner goes on to a game in the next round, and the other two are out. The first round has 27 games, and the tournament ends with one game whose winner is the champion. How many games are played in all?
+> **Exercise 4 (A tournament of three-player games)** A game club holds a knockout tournament for 81 players of a three-player game. Each game has three players, the winner goes on to a game in the next round, and the other two are out. The first round has 27 games, and the tournament ends with one game whose winner is the champion. How many games are played in all?
 
 > **NOTE:**
 >
-> *Solution 3*. Each game puts exactly two players out, and every player except the champion goes out in exactly one game. So the $81 - 1 = 80$ players who go out take $80 / 2 = 40$ games. Round by round, there are $27 + 9 + 3 + 1 = 40$ games.
+> *Solution 4*. Each game puts exactly two players out, and every player except the champion goes out in exactly one game. So the $81 - 1 = 80$ players who go out take $80 / 2 = 40$ games. Round by round, there are $27 + 9 + 3 + 1 = 40$ games.
 
 > **NOTE:**
 >
@@ -229,7 +297,7 @@ Last modified: 2026-12-23 09:44:27 (PST)
 
 > **NOTE:**
 >
-> **Example 13 (The phone tree is 3-ary)** In the phone tree of [Example 1](#exm-phone-tree), $a$ has 3 children, $b$ has 2, and $d$ and $g$ have 1 each. Every vertex has at most 3 children, so it is a 3-ary tree ([Definition 11](#def-m-ary-tree)).
+> **Example 14 (The phone tree is 3-ary)** In the phone tree of [Example 1](#exm-phone-tree), $a$ has 3 children, $b$ has 2, and $d$ and $g$ have 1 each. Every vertex has at most 3 children, so it is a 3-ary tree ([Definition 11](#def-m-ary-tree)).
 
 > **NOTE:**
 >
@@ -237,13 +305,13 @@ Last modified: 2026-12-23 09:44:27 (PST)
 
 > **NOTE:**
 >
-> **Example 14 (Which trees are full)** **Not full:** the internal vertices of the phone tree of [Example 13](#exm-m-ary-tree) have 3, 2, 1 and 1 children. They have different numbers of children, so it is not a full $m$-ary tree ([Definition 12](#def-full-m-ary-tree)) for any $m$.
+> **Example 15 (Which trees are full)** **Not full:** the internal vertices of the phone tree of [Example 14](#exm-m-ary-tree) have 3, 2, 1 and 1 children. They have different numbers of children, so it is not a full $m$-ary tree ([Definition 12](#def-full-m-ary-tree)) for any $m$.
 >
-> **Full:** the games of [Exercise 3](#exr-three-player-games) form a rooted tree, with the final game as the root. The children of a game in round 2 or later are the three games of the round before whose winners play in it. The children of a game in round 1 are its three players, which are the leaves ([Definition 6](#def-tree-leaf)). Every internal vertex is a game with exactly 3 children, so the tree is a full 3-ary tree.
+> **Full:** the games of [Exercise 4](#exr-three-player-games) form a rooted tree, with the final game as the root. The children of a game in round 2 or later are the three games of the round before whose winners play in it. The children of a game in round 1 are its three players, which are the leaves ([Definition 6](#def-tree-leaf)). Every internal vertex is a game with exactly 3 children, so the tree is a full 3-ary tree.
 
 > **NOTE:**
 >
-> **Theorem 2 (Counting the vertices of a full** $m$-ary tree) A full $m$-ary tree ([Definition 12](#def-full-m-ary-tree)) with $i$ internal vertices ([Definition 7](#def-internal-vertex)) has
+> **Theorem 3 (Counting the vertices of a full** $m$-ary tree) A full $m$-ary tree ([Definition 12](#def-full-m-ary-tree)) with $i$ internal vertices ([Definition 7](#def-internal-vertex)) has
 >
 > $$n = m i + 1 \text{ vertices}
 > \quad\text{and}\quad
@@ -266,26 +334,26 @@ Last modified: 2026-12-23 09:44:27 (PST)
 
 > **NOTE:**
 >
-> **Example 15 (Counting games from players)** Take the full 3-ary tree of the tournament in [Example 14](#exm-full-m-ary-tree). Its internal vertices are the games, and its $l = 81$ leaves are the players. By [Theorem 2](#thm-full-m-ary-count), $81 = (3 - 1) i + 1$, so there are $i = 40$ games, as [Solution 3](#sol-three-player-games) found. The tree has $n = 3 \cdot 40 + 1 = 121$ vertices. The same count works for any number of players that a full 3-ary tree can have as leaves, without listing the rounds.
+> **Example 16 (Counting games from players)** Take the full 3-ary tree of the tournament in [Example 15](#exm-full-m-ary-tree). Its internal vertices are the games, and its $l = 81$ leaves are the players. By [Theorem 3](#thm-full-m-ary-count), $81 = (3 - 1) i + 1$, so there are $i = 40$ games, as [Solution 4](#sol-three-player-games) found. The tree has $n = 3 \cdot 40 + 1 = 121$ vertices. The same count works for any number of players that a full 3-ary tree can have as leaves, without listing the rounds.
 
 # 4 Leaves and height
 
 > **NOTE:**
 >
-> **Exercise 4 (People called in the fourth round)** A coach spreads the news of a canceled game by phone. In the first round, the coach calls at most $3$ people. In each later round, every person called in the round before calls at most $3$ people who have not been called yet.
+> **Exercise 5 (People called in the fourth round)** A coach spreads the news of a canceled game by phone. In the first round, the coach calls at most $3$ people. In each later round, every person called in the round before calls at most $3$ people who have not been called yet.
 >
 > At most how many people are called in the fourth round?
 
 > **NOTE:**
 >
-> *Solution 4*. $3^4 = 81$ people. The first round reaches at most $3$ people, and each later round reaches at most $3$ times as many as the round before: at most $9$ in the second round, $27$ in the third, and $81$ in the fourth.
+> *Solution 5*. $3^4 = 81$ people. The first round reaches at most $3$ people, and each later round reaches at most $3$ times as many as the round before: at most $9$ in the second round, $27$ in the third, and $81$ in the fourth.
 
 > **NOTE:**
 >
-> **Theorem 3 (An** $m$-ary tree of height $h$ has at most $m^h$ leaves) Let $m$ be a [positive integer](https://morrison-lab.github.io/mcs/chapters/divisibility.html#def-positive-integer), and let $T$ be an $m$-ary tree of [height](#def-tree-height) $h$. The number of [leaves](#def-tree-leaf) of $T$ is at most $m$ to the power of its height. If $T$ has $l$ leaves, then
+> **Theorem 4 (An** $m$-ary tree of height $h$ has at most $m^h$ leaves) Let $m$ be a [positive integer](https://morrison-lab.github.io/mcs/chapters/divisibility.html#def-positive-integer), and let $T$ be an $m$-ary tree of [height](#def-tree-height) $h$. The number of [leaves](#def-tree-leaf) of $T$ is at most $m$ to the power of its height. If $T$ has $l$ leaves, then
 >
 > $$l \le m^h.
-> \tag{1}$$
+> \tag{3}$$
 
 > **NOTE:**
 >
@@ -305,9 +373,9 @@ Last modified: 2026-12-23 09:44:27 (PST)
 
 > **NOTE:**
 >
-> **Example 16 (A height that 100 leaves need)**  
+> **Example 17 (A height that 100 leaves need)**  
 >
-> Let $T$ be a [3-ary tree](#def-m-ary-tree) with $100$ [leaves](#def-tree-leaf) and [height](#def-tree-height) $h$. By [Theorem 3](#thm-leaf-bound), $100 \le 3^h$. Since $3^4 = 81 < 100 \le 243 = 3^5$, the height is at least $5$.
+> Let $T$ be a [3-ary tree](#def-m-ary-tree) with $100$ [leaves](#def-tree-leaf) and [height](#def-tree-height) $h$. By [Theorem 4](#thm-leaf-bound), $100 \le 3^h$. Since $3^4 = 81 < 100 \le 243 = 3^5$, the height is at least $5$.
 >
 > A phone menu works the same way. If each screen offers at most $3$ choices and the menu leads to $100$ different items, then some item takes at least $5$ choices to reach.
 

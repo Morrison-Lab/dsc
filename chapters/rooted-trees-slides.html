@@ -276,7 +276,7 @@
 <div class="quarto-title-authors">
 </div>
 
-  <p class="date">Last modified: 2026-12-23 09:44:27 (PST)</p>
+  <p class="date">Last modified: 2026-12-23 09:53:36 (PST)</p>
 </section>
 <section class="slide level2">
 
@@ -292,12 +292,13 @@
 <p>These come from Kameron Decker Harris’s Fall 2026 lecture notes on trees:</p>
 <ul>
 <li>rooted trees, with the root, parents, children, ancestors, descendants, leaves, internal vertices and subtrees, and the fact that choosing a different root gives a different rooted tree;</li>
+<li>the idea of <a href="#/thm-root-and-subtrees">splitting a rooted tree into smaller ones</a>, and the second proof about the number of <a href="../chapters/graphs.html#def-graph-vertices-edges">edges</a>, which uses it;</li>
 <li>the level of a vertex and the height of a rooted tree;</li>
 <li>the theorem that a tree with <span class="math inline">\(n\)</span> vertices has <span class="math inline">\(n - 1\)</span> edges;</li>
 <li><span class="math inline">\(m\)</span>-ary and <a href="#/def-full-m-ary-tree">full <span class="math inline">\(m\)</span>-ary trees</a>, and the counts of vertices and leaves of a full <span class="math inline">\(m\)</span>-ary tree from its internal vertices;</li>
 <li>the <a href="#/thm-leaf-bound">bound on the number of leaves from the height</a>, with its proof.</li>
 </ul>
-<p>Siblings are left out. The proof that a tree with <span class="math inline">\(n\)</span> vertices has <span class="math inline">\(n - 1\)</span> edges, the other proofs, the examples and the exercises are new.</p>
+<p>Siblings are left out. The first proof that a tree with <span class="math inline">\(n\)</span> vertices has <span class="math inline">\(n - 1\)</span> edges, the other proofs, the examples, and the exercises are new.</p>
 </div>
 </div>
 </div>
@@ -553,6 +554,90 @@ Figure&nbsp;2: The tree <span class="math inline">\(C\)</span> with root <span c
 <li>The graph <span class="math inline">\(H\)</span> of <a href="../chapters/trees.html#fig-trees-or-not">Figure</a> is connected and has 5 vertices and 5 edges, so it is not a tree, by <a href="#/thm-tree-edges" class="quarto-xref">Theorem&nbsp;1</a>, without finding its cycle.</li>
 </ul>
 </div>
+</section>
+<section class="slide level2">
+
+<div id="exr-join-phone-trees" class="theorem exercise">
+<p><span class="theorem-title"><strong>Exercise 3 (Joining two phone trees)</strong></span> Two clubs each pass news by phone along a <a href="#/def-rooted-tree">rooted tree</a>. The first club has 4 members, and the second has 5. The clubs merge. Someone from neither club joins as president, and calls the two members who used to hear the news first.</p>
+<p>How many calls does it now take to reach everyone?</p>
+</div>
+</section>
+<section class="slide level2">
+
+<div id="sol-join-phone-trees" class="proof solution">
+<p><span class="proof-title"><em>Solution 3</em>. </span>By <a href="#/thm-tree-edges" class="quarto-xref">Theorem&nbsp;1</a>, the old phone <a href="../chapters/trees.html#def-tree">trees</a> need <span class="math inline">\(3\)</span> and <span class="math inline">\(4\)</span> calls. The president makes <span class="math inline">\(2\)</span> more, so it takes <span class="math inline">\(3 + 4 + 2 = 9\)</span> calls.</p>
+<p>The merged club has <span class="math inline">\(1 + 4 + 5 = 10\)</span> members, so the answer is again one less than the number of members.</p>
+</div>
+</section>
+<section class="slide level2">
+
+<div id="thm-root-and-subtrees" class="theorem">
+<p><span class="theorem-title"><strong>Theorem 2 (A rooted tree is its root joined to the subtrees of its children)</strong></span> Let <span class="math inline">\(c_1, \ldots, c_j\)</span> be the <a href="#/def-tree-child">children</a> of the root <span class="math inline">\(r\)</span> of a <a href="#/def-rooted-tree">rooted tree</a> <span class="math inline">\(T\)</span>, and let <span class="math inline">\(T_i\)</span> be the <a href="#/def-subtree">subtree</a> of <span class="math inline">\(T\)</span> rooted at <span class="math inline">\(c_i\)</span>. Each <a href="../chapters/graphs.html#def-graph-vertices-edges">vertex</a> other than <span class="math inline">\(r\)</span> is in exactly one <span class="math inline">\(T_i\)</span>. Each <a href="../chapters/graphs.html#def-graph-vertices-edges">edge</a> of <span class="math inline">\(T\)</span> either joins <span class="math inline">\(r\)</span> to one of its <span class="math inline">\(j\)</span> children or is in exactly one <span class="math inline">\(T_i\)</span>. If <span class="math inline">\(T\)</span> has <span class="math inline">\(n\)</span> vertices and <span class="math inline">\(T_i\)</span> has <span class="math inline">\(n_i\)</span>, then</p>
+<p><span id="eq-root-and-subtrees"><span class="math display">\[
+n = 1 + n_1 + \cdots + n_j.
+\tag{1}\]</span></span></p>
+</div>
+</section>
+<section class="slide level2">
+
+<div class="proof">
+<p><span class="proof-title"><em>Proof</em>. </span><strong><a href="../chapters/graphs.html#def-graph-vertices-edges">Vertices</a>.</strong> Let <span class="math inline">\(v \ne r\)</span> be a vertex, and let <span class="math inline">\(r, x_1, \ldots, x_k = v\)</span> be the <a href="../chapters/walks.html#def-graph-path">path</a> from <span class="math inline">\(r\)</span> to <span class="math inline">\(v\)</span>. By <a href="../chapters/trees.html#thm-tree-paths">Theorem: A tree has exactly one path between two vertices</a>, it is the only one, and the path from <span class="math inline">\(r\)</span> to each <span class="math inline">\(x_m\)</span> is <span class="math inline">\(r, x_1, \ldots, x_m\)</span>. So the <a href="#/def-tree-parent">parent</a> of <span class="math inline">\(x_1\)</span> is <span class="math inline">\(r\)</span>, and the parent of each later <span class="math inline">\(x_m\)</span> is <span class="math inline">\(x_{m - 1}\)</span>, which is not <span class="math inline">\(r\)</span>. So <span class="math inline">\(x_1\)</span> is the only <a href="#/def-tree-child">child</a> of <span class="math inline">\(r\)</span> on the path. Let <span class="math inline">\(c_i\)</span> be that child. Then <span class="math inline">\(v\)</span> is in <span class="math inline">\(T_i\)</span> and in no other <a href="#/def-subtree">subtree</a> <span class="math inline">\(T_1, \ldots, T_j\)</span>.</p>
+<p>Counting <span class="math inline">\(r\)</span> and the vertices of each <span class="math inline">\(T_i\)</span> gives <a href="#/eq-root-and-subtrees" class="quarto-xref">Equation&nbsp;1</a>.</p>
+</div>
+</section>
+<section class="slide level2">
+
+<div class="proof">
+<p><span class="proof-title"><em>Proof</em> (continued). </span><strong><a href="../chapters/graphs.html#def-graph-vertices-edges">Edges</a>.</strong> By <a href="#/lem-parent-edge" class="quarto-xref">Lemma&nbsp;1</a>, each edge joins a <a href="../chapters/graphs.html#def-graph-vertices-edges">vertex</a> <span class="math inline">\(w\)</span> to its <a href="#/def-tree-parent">parent</a> <span class="math inline">\(u\)</span>.</p>
+<ul>
+<li>If <span class="math inline">\(u = r\)</span>, then <span class="math inline">\(w\)</span> is a <a href="#/def-tree-child">child</a> of <span class="math inline">\(r\)</span>, and the edge joins <span class="math inline">\(r\)</span> to that child.</li>
+<li>If <span class="math inline">\(u \ne r\)</span>, then <span class="math inline">\(u\)</span> is in exactly one <a href="#/def-subtree">subtree</a> <span class="math inline">\(T_i\)</span>. The <a href="../chapters/walks.html#def-graph-path">path</a> from <span class="math inline">\(r\)</span> to <span class="math inline">\(w\)</span> goes through <span class="math inline">\(u\)</span>, so <span class="math inline">\(w\)</span> is in <span class="math inline">\(T_i\)</span> too. So the edge is in <span class="math inline">\(T_i\)</span> and in no other subtree.</li>
+</ul>
+<p>Each <a href="#/def-tree-child">child</a> of <span class="math inline">\(r\)</span> is joined to <span class="math inline">\(r\)</span> by one edge, so exactly <span class="math inline">\(j\)</span> edges join <span class="math inline">\(r\)</span> to its <a href="#/def-tree-child">children</a>.</p>
+</div>
+</section>
+<section class="slide level2">
+
+<div id="exm-root-and-subtrees" class="theorem example">
+<p><span class="theorem-title"><strong>Example 13 (The three subtrees of the phone tree)</strong></span> The root <span class="math inline">\(a\)</span> of the phone <a href="../chapters/trees.html#def-tree">tree</a> of <a href="#/exm-phone-tree" class="quarto-xref">Example&nbsp;1</a> has three <a href="#/def-tree-child">children</a>: <span class="math inline">\(b\)</span>, <span class="math inline">\(c\)</span>, and <span class="math inline">\(d\)</span>. <a href="#/fig-root-and-subtrees" class="quarto-xref">Figure&nbsp;3</a> draws the <a href="#/def-subtree">subtrees</a> rooted at them, which have 3, 1, and 3 <a href="../chapters/graphs.html#def-graph-vertices-edges">vertices</a>. So the tree has <span class="math inline">\(1 + 3 + 1 + 3 = 8\)</span> vertices, by <a href="#/thm-root-and-subtrees" class="quarto-xref">Theorem&nbsp;2</a>.</p>
+<div id="fig-root-and-subtrees" class="quarto-float quarto-figure quarto-figure-center" alt="The phone tree with root a at the top. A box surrounds each of the three subtrees below it: b with its children e and f, c alone, and d with its child g and grandchild h. Three edges join a to b, c, and d.">
+<figure class="quarto-float quarto-float-fig">
+<figcaption class="quarto-float-caption-top quarto-float-caption quarto-float-fig" id="fig-root-and-subtrees-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+Figure&nbsp;3: The phone <a href="../chapters/trees.html#def-tree">tree</a>, with a box around the <a href="#/def-subtree">subtree</a> of each <a href="#/def-tree-child">child</a> of the root.
+</figcaption>
+<div aria-describedby="fig-root-and-subtrees-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+<a href="../images/trees-root-subtrees.svg" class="lightbox" data-gallery="quarto-lightbox-gallery-3" title="Figure&nbsp;3: The phone tree, with a box around the subtree of each child of the root."><img data-src="../images/trees-root-subtrees.svg" style="width:60.0%" alt="The phone tree with root a at the top. A box surrounds each of the three subtrees below it: b with its children e and f, c alone, and d with its child g and grandchild h. Three edges join a to b, c, and d."></a>
+</div>
+</figure>
+</div>
+</div>
+</section>
+<section class="slide level2">
+
+<div class="proof">
+<p><span class="proof-title"><em>Proof</em> (a second one, that a tree with <span class="math inline">\(n\)</span> vertices has <span class="math inline">\(n - 1\)</span> edges). </span><a href="#/thm-root-and-subtrees" class="quarto-xref">Theorem&nbsp;2</a> gives another proof of <a href="#/thm-tree-edges" class="quarto-xref">Theorem&nbsp;1</a>, by <a href="https://morrison-lab.github.io/mcs/chapters/induction.html#def-strong-induction" class="cross-site-xref">strong induction</a> on <span class="math inline">\(n\)</span>.</p>
+<p>A <a href="../chapters/trees.html#def-tree">tree</a> with one <a href="../chapters/graphs.html#def-graph-vertices-edges">vertex</a> has no <a href="../chapters/graphs.html#def-graph-vertices-edges">edges</a>, since a tree has no <a href="../chapters/graphs.html#def-graph-loop">loops</a>.</p>
+<p>Now let <span class="math inline">\(T = (V, E)\)</span> be a tree with <span class="math inline">\(n \ge 2\)</span> vertices, and suppose that the claim holds for every tree with fewer vertices. Choose a root, and let <span class="math inline">\(T_1, \ldots, T_j\)</span> be the <a href="#/def-subtree">subtrees</a> of its <a href="#/def-tree-child">children</a>, with <span class="math inline">\(n_1, \ldots, n_j\)</span> vertices and edge sets <span class="math inline">\(E_1, \ldots, E_j\)</span>. By <a href="#/rem-subtree-tree" class="quarto-xref">Remark&nbsp;1</a>, each <span class="math inline">\(T_i\)</span> is a tree, and it has fewer vertices than <span class="math inline">\(T\)</span>.</p>
+</div>
+</section>
+<section class="slide level2">
+
+<div class="proof">
+<p><span class="proof-title"><em>Proof</em> (continued). </span>So by <a href="#/thm-root-and-subtrees" class="quarto-xref">Theorem&nbsp;2</a> and the induction hypothesis,</p>
+<p><span id="eq-tree-edges-again"><span class="math display">\[
+\begin{aligned}
+{\mathopen{}\left|E\right|\mathclose{}}
+&amp;= j + {\mathopen{}\left|E_1\right|\mathclose{}} + \cdots + {\mathopen{}\left|E_j\right|\mathclose{}}
+&amp;&amp; \text{(split at the root)}
+\\&amp;= j + (n_1 - 1) + \cdots + (n_j - 1)
+&amp;&amp; \text{(induction hypothesis)}
+\\&amp;= n_1 + \cdots + n_j
+&amp;&amp; \text{($j$ terms of $-1$ cancel $j$)}
+\\&amp;= n - 1.
+&amp;&amp; \text{(count of the vertices)}
+\end{aligned}
+\tag{2}\]</span></span></p>
+</div>
 </section></section>
 <section>
 <section id="sec-m-ary-trees" class="title-slide slide level1 center" data-number="3">
@@ -562,13 +647,13 @@ Figure&nbsp;2: The tree <span class="math inline">\(C\)</span> with root <span c
 <section class="slide level2">
 
 <div id="exr-three-player-games" class="theorem exercise">
-<p><span class="theorem-title"><strong>Exercise 3 (A tournament of three-player games)</strong></span> A game club holds a knockout tournament for 81 players of a three-player game. Each game has three players, the winner goes on to a game in the next round, and the other two are out. The first round has 27 games, and the tournament ends with one game whose winner is the champion. How many games are played in all?</p>
+<p><span class="theorem-title"><strong>Exercise 4 (A tournament of three-player games)</strong></span> A game club holds a knockout tournament for 81 players of a three-player game. Each game has three players, the winner goes on to a game in the next round, and the other two are out. The first round has 27 games, and the tournament ends with one game whose winner is the champion. How many games are played in all?</p>
 </div>
 </section>
 <section class="slide level2">
 
 <div id="sol-three-player-games" class="proof solution">
-<p><span class="proof-title"><em>Solution 3</em>. </span>Each game puts exactly two players out, and every player except the champion goes out in exactly one game. So the <span class="math inline">\(81 - 1 = 80\)</span> players who go out take <span class="math inline">\(80 / 2 = 40\)</span> games. Round by round, there are <span class="math inline">\(27 + 9 + 3 + 1 = 40\)</span> games.</p>
+<p><span class="proof-title"><em>Solution 4</em>. </span>Each game puts exactly two players out, and every player except the champion goes out in exactly one game. So the <span class="math inline">\(81 - 1 = 80\)</span> players who go out take <span class="math inline">\(80 / 2 = 40\)</span> games. Round by round, there are <span class="math inline">\(27 + 9 + 3 + 1 = 40\)</span> games.</p>
 </div>
 </section>
 <section class="slide level2">
@@ -580,7 +665,7 @@ Figure&nbsp;2: The tree <span class="math inline">\(C\)</span> with root <span c
 <section class="slide level2">
 
 <div id="exm-m-ary-tree" class="theorem example">
-<p><span class="theorem-title"><strong>Example 13 (The phone tree is 3-ary)</strong></span> In the phone tree of <a href="#/exm-phone-tree" class="quarto-xref">Example&nbsp;1</a>, <span class="math inline">\(a\)</span> has 3 children, <span class="math inline">\(b\)</span> has 2, and <span class="math inline">\(d\)</span> and <span class="math inline">\(g\)</span> have 1 each. Every vertex has at most 3 children, so it is a 3-ary tree (<a href="#/def-m-ary-tree" class="quarto-xref">Definition&nbsp;11</a>).</p>
+<p><span class="theorem-title"><strong>Example 14 (The phone tree is 3-ary)</strong></span> In the phone tree of <a href="#/exm-phone-tree" class="quarto-xref">Example&nbsp;1</a>, <span class="math inline">\(a\)</span> has 3 children, <span class="math inline">\(b\)</span> has 2, and <span class="math inline">\(d\)</span> and <span class="math inline">\(g\)</span> have 1 each. Every vertex has at most 3 children, so it is a 3-ary tree (<a href="#/def-m-ary-tree" class="quarto-xref">Definition&nbsp;11</a>).</p>
 </div>
 </section>
 <section class="slide level2">
@@ -592,14 +677,14 @@ Figure&nbsp;2: The tree <span class="math inline">\(C\)</span> with root <span c
 <section class="slide level2">
 
 <div id="exm-full-m-ary-tree" class="theorem example">
-<p><span class="theorem-title"><strong>Example 14 (Which trees are full)</strong></span> <strong>Not full:</strong> the internal vertices of the phone tree of <a href="#/exm-m-ary-tree" class="quarto-xref">Example&nbsp;13</a> have 3, 2, 1 and 1 children. They have different numbers of children, so it is not a full <span class="math inline">\(m\)</span>-ary tree (<a href="#/def-full-m-ary-tree" class="quarto-xref">Definition&nbsp;12</a>) for any <span class="math inline">\(m\)</span>.</p>
-<p><strong>Full:</strong> the games of <a href="#/exr-three-player-games" class="quarto-xref">Exercise&nbsp;3</a> form a rooted tree, with the final game as the root. The children of a game in round 2 or later are the three games of the round before whose winners play in it. The children of a game in round 1 are its three players, which are the leaves (<a href="#/def-tree-leaf" class="quarto-xref">Definition&nbsp;6</a>). Every internal vertex is a game with exactly 3 children, so the tree is a full 3-ary tree.</p>
+<p><span class="theorem-title"><strong>Example 15 (Which trees are full)</strong></span> <strong>Not full:</strong> the internal vertices of the phone tree of <a href="#/exm-m-ary-tree" class="quarto-xref">Example&nbsp;14</a> have 3, 2, 1 and 1 children. They have different numbers of children, so it is not a full <span class="math inline">\(m\)</span>-ary tree (<a href="#/def-full-m-ary-tree" class="quarto-xref">Definition&nbsp;12</a>) for any <span class="math inline">\(m\)</span>.</p>
+<p><strong>Full:</strong> the games of <a href="#/exr-three-player-games" class="quarto-xref">Exercise&nbsp;4</a> form a rooted tree, with the final game as the root. The children of a game in round 2 or later are the three games of the round before whose winners play in it. The children of a game in round 1 are its three players, which are the leaves (<a href="#/def-tree-leaf" class="quarto-xref">Definition&nbsp;6</a>). Every internal vertex is a game with exactly 3 children, so the tree is a full 3-ary tree.</p>
 </div>
 </section>
 <section class="slide level2">
 
 <div id="thm-full-m-ary-count" class="theorem">
-<p><span class="theorem-title"><strong>Theorem 2 (Counting the vertices of a full <span class="math inline">\(m\)</span>-ary tree)</strong></span> A full <span class="math inline">\(m\)</span>-ary tree (<a href="#/def-full-m-ary-tree" class="quarto-xref">Definition&nbsp;12</a>) with <span class="math inline">\(i\)</span> internal vertices (<a href="#/def-internal-vertex" class="quarto-xref">Definition&nbsp;7</a>) has</p>
+<p><span class="theorem-title"><strong>Theorem 3 (Counting the vertices of a full <span class="math inline">\(m\)</span>-ary tree)</strong></span> A full <span class="math inline">\(m\)</span>-ary tree (<a href="#/def-full-m-ary-tree" class="quarto-xref">Definition&nbsp;12</a>) with <span class="math inline">\(i\)</span> internal vertices (<a href="#/def-internal-vertex" class="quarto-xref">Definition&nbsp;7</a>) has</p>
 <p><span class="math display">\[
 n = m i + 1 \text{ vertices}
 \quad\text{and}\quad
@@ -611,7 +696,7 @@ l = (m - 1) i + 1 \text{ leaves}
 <section class="slide level2">
 
 <div id="exm-full-m-ary-count" class="theorem example">
-<p><span class="theorem-title"><strong>Example 15 (Counting games from players)</strong></span> Take the full 3-ary tree of the tournament in <a href="#/exm-full-m-ary-tree" class="quarto-xref">Example&nbsp;14</a>. Its internal vertices are the games, and its <span class="math inline">\(l = 81\)</span> leaves are the players. By <a href="#/thm-full-m-ary-count" class="quarto-xref">Theorem&nbsp;2</a>, <span class="math inline">\(81 = (3 - 1) i + 1\)</span>, so there are <span class="math inline">\(i = 40\)</span> games, as <a href="#/sol-three-player-games" class="quarto-xref">Solution&nbsp;3</a> found. The tree has <span class="math inline">\(n = 3 \cdot 40 + 1 = 121\)</span> vertices. The same count works for any number of players that a full 3-ary tree can have as leaves, without listing the rounds.</p>
+<p><span class="theorem-title"><strong>Example 16 (Counting games from players)</strong></span> Take the full 3-ary tree of the tournament in <a href="#/exm-full-m-ary-tree" class="quarto-xref">Example&nbsp;15</a>. Its internal vertices are the games, and its <span class="math inline">\(l = 81\)</span> leaves are the players. By <a href="#/thm-full-m-ary-count" class="quarto-xref">Theorem&nbsp;3</a>, <span class="math inline">\(81 = (3 - 1) i + 1\)</span>, so there are <span class="math inline">\(i = 40\)</span> games, as <a href="#/sol-three-player-games" class="quarto-xref">Solution&nbsp;4</a> found. The tree has <span class="math inline">\(n = 3 \cdot 40 + 1 = 121\)</span> vertices. The same count works for any number of players that a full 3-ary tree can have as leaves, without listing the rounds.</p>
 </div>
 </section></section>
 <section>
@@ -622,23 +707,23 @@ l = (m - 1) i + 1 \text{ leaves}
 <section class="slide level2">
 
 <div id="exr-fourth-round" class="theorem exercise">
-<p><span class="theorem-title"><strong>Exercise 4 (People called in the fourth round)</strong></span> A coach spreads the news of a canceled game by phone. In the first round, the coach calls at most <span class="math inline">\(3\)</span> people. In each later round, every person called in the round before calls at most <span class="math inline">\(3\)</span> people who have not been called yet.</p>
+<p><span class="theorem-title"><strong>Exercise 5 (People called in the fourth round)</strong></span> A coach spreads the news of a canceled game by phone. In the first round, the coach calls at most <span class="math inline">\(3\)</span> people. In each later round, every person called in the round before calls at most <span class="math inline">\(3\)</span> people who have not been called yet.</p>
 <p>At most how many people are called in the fourth round?</p>
 </div>
 </section>
 <section class="slide level2">
 
 <div id="sol-fourth-round" class="proof solution">
-<p><span class="proof-title"><em>Solution 4</em>. </span><span class="math inline">\(3^4 = 81\)</span> people. The first round reaches at most <span class="math inline">\(3\)</span> people, and each later round reaches at most <span class="math inline">\(3\)</span> times as many as the round before: at most <span class="math inline">\(9\)</span> in the second round, <span class="math inline">\(27\)</span> in the third, and <span class="math inline">\(81\)</span> in the fourth.</p>
+<p><span class="proof-title"><em>Solution 5</em>. </span><span class="math inline">\(3^4 = 81\)</span> people. The first round reaches at most <span class="math inline">\(3\)</span> people, and each later round reaches at most <span class="math inline">\(3\)</span> times as many as the round before: at most <span class="math inline">\(9\)</span> in the second round, <span class="math inline">\(27\)</span> in the third, and <span class="math inline">\(81\)</span> in the fourth.</p>
 </div>
 </section>
 <section class="slide level2">
 
 <div id="thm-leaf-bound" class="theorem">
-<p><span class="theorem-title"><strong>Theorem 3 (An <span class="math inline">\(m\)</span>-ary tree of height <span class="math inline">\(h\)</span> has at most <span class="math inline">\(m^h\)</span> leaves)</strong></span> Let <span class="math inline">\(m\)</span> be a <a href="https://morrison-lab.github.io/mcs/chapters/divisibility.html#def-positive-integer" class="cross-site-xref">positive integer</a>, and let <span class="math inline">\(T\)</span> be an <a href="#/def-m-ary-tree"><span class="math inline">\(m\)</span>-ary tree</a> of <a href="#/def-tree-height">height</a> <span class="math inline">\(h\)</span>. The number of <a href="#/def-tree-leaf">leaves</a> of <span class="math inline">\(T\)</span> is at most <span class="math inline">\(m\)</span> to the power of its height. If <span class="math inline">\(T\)</span> has <span class="math inline">\(l\)</span> leaves, then</p>
+<p><span class="theorem-title"><strong>Theorem 4 (An <span class="math inline">\(m\)</span>-ary tree of height <span class="math inline">\(h\)</span> has at most <span class="math inline">\(m^h\)</span> leaves)</strong></span> Let <span class="math inline">\(m\)</span> be a <a href="https://morrison-lab.github.io/mcs/chapters/divisibility.html#def-positive-integer" class="cross-site-xref">positive integer</a>, and let <span class="math inline">\(T\)</span> be an <a href="#/def-m-ary-tree"><span class="math inline">\(m\)</span>-ary tree</a> of <a href="#/def-tree-height">height</a> <span class="math inline">\(h\)</span>. The number of <a href="#/def-tree-leaf">leaves</a> of <span class="math inline">\(T\)</span> is at most <span class="math inline">\(m\)</span> to the power of its height. If <span class="math inline">\(T\)</span> has <span class="math inline">\(l\)</span> leaves, then</p>
 <p><span id="eq-leaf-bound"><span class="math display">\[
 l \le m^h.
-\tag{1}\]</span></span></p>
+\tag{3}\]</span></span></p>
 </div>
 </section>
 <section class="slide level2">
@@ -664,9 +749,9 @@ l \le m^h.
 <section class="slide level2">
 
 <div id="exm-leaf-bound" class="theorem example">
-<p><span class="theorem-title"><strong>Example 16 (A height that 100 leaves need)</strong></span> &nbsp;</p>
+<p><span class="theorem-title"><strong>Example 17 (A height that 100 leaves need)</strong></span> &nbsp;</p>
 <!-- no-figure: one inequality between powers of 3, with no graph to draw -->
-<p>Let <span class="math inline">\(T\)</span> be a <a href="#/def-m-ary-tree">3-ary tree</a> with <span class="math inline">\(100\)</span> <a href="#/def-tree-leaf">leaves</a> and <a href="#/def-tree-height">height</a> <span class="math inline">\(h\)</span>. By <a href="#/thm-leaf-bound" class="quarto-xref">Theorem&nbsp;3</a>, <span class="math inline">\(100 \le 3^h\)</span>. Since <span class="math inline">\(3^4 = 81 &lt; 100 \le 243 = 3^5\)</span>, the height is at least <span class="math inline">\(5\)</span>.</p>
+<p>Let <span class="math inline">\(T\)</span> be a <a href="#/def-m-ary-tree">3-ary tree</a> with <span class="math inline">\(100\)</span> <a href="#/def-tree-leaf">leaves</a> and <a href="#/def-tree-height">height</a> <span class="math inline">\(h\)</span>. By <a href="#/thm-leaf-bound" class="quarto-xref">Theorem&nbsp;4</a>, <span class="math inline">\(100 \le 3^h\)</span>. Since <span class="math inline">\(3^4 = 81 &lt; 100 \le 243 = 3^5\)</span>, the height is at least <span class="math inline">\(5\)</span>.</p>
 <p>A phone menu works the same way. If each screen offers at most <span class="math inline">\(3\)</span> choices and the menu leads to <span class="math inline">\(100\)</span> different items, then some item takes at least <span class="math inline">\(5\)</span> choices to reach.</p>
 </div>
 </section></section>

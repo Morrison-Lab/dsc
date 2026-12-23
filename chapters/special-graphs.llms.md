@@ -2,17 +2,17 @@
 
 Code
 
-Complete, cycle and bipartite graphs, subgraphs, isomorphic graphs, and adjacency lists and matrices
+Complete, cycle and bipartite graphs, subgraphs and induced subgraphs, isomorphic graphs, and adjacency lists and matrices
 
 Published
 
-Last modified: 2026-12-23 09:44:27 (PST)
+Last modified: 2026-12-23 09:53:36 (PST)
 
 > **NOTE:**
 >
 > These come from Kameron Decker Harris’s Fall 2026 lecture notes on graphs:
 >
-> - complete graphs $K_n$, cycle graphs $C_n$, bipartite graphs and subgraphs;
+> - [complete graphs](#def-complete-graph) $K_n$, [cycle graphs](#def-cycle-graph) $C_n$, [bipartite graphs](#def-bipartite), [subgraphs](#def-subgraph), and [induced subgraphs](#def-induced-subgraph);
 > - isomorphic graphs, and invariants (numbers of vertices and edges, degrees, connectedness) that show two graphs are not isomorphic;
 > - adjacency lists and adjacency matrices, with parallel edges counted in the matrix, and when a list takes less space than a matrix.
 >
@@ -88,11 +88,38 @@ Last modified: 2026-12-23 09:44:27 (PST)
 >
 > Taking out $b$ but keeping the edge ${\mathopen{}\left\{b, d\right\}\mathclose{}}$ would not give a subgraph, since one endpoint of that edge would not be a vertex.
 
+> **NOTE:**
+>
+> **Exercise 2 (Every cable among four computers)** Take the [office graph](../chapters/graphs.llms.md#exm-office-graph), and keep only the computers $b$, $c$, $d$, and $e$.
+>
+> Which cables join two of these four computers?
+
+> **NOTE:**
+>
+> *Solution 2*. Four cables do: ${\mathopen{}\left\{b, c\right\}\mathclose{}}$, ${\mathopen{}\left\{b, d\right\}\mathclose{}}$, ${\mathopen{}\left\{c, e\right\}\mathclose{}}$, and ${\mathopen{}\left\{d, e\right\}\mathclose{}}$. Each of the other four cables has $a$ or $f$ as an [endpoint](../chapters/graphs.llms.md#def-graph-vertices-edges).
+
+> **NOTE:**
+>
+> **Definition 5 (Induced subgraph)** Let $G = (V, E)$ be a [graph](../chapters/graphs.llms.md#def-graph-vertices-edges), and let $W \subseteq V$ be a nonempty [subset](https://morrison-lab.github.io/mcs/chapters/subsets.html#def-subset). The **induced subgraph** of $G$ on $W$ is the [subgraph](#def-subgraph) whose vertex set is $W$ and whose [edges](../chapters/graphs.llms.md#def-graph-vertices-edges) are all the edges of $G$ with every [endpoint](../chapters/graphs.llms.md#def-graph-vertices-edges) in $W$ [\[7\]](#ref-wiktionary_induced_subgraph), [\[8\]](#ref-wikipedia_induced_subgraph):
+>
+> $$(W, F),
+> \quad\text{where }
+> F = {\mathopen{}\left\{e \in E : \text{every endpoint of } e \text{ is in } W\right\}\mathclose{}}.
+> \tag{1}$$
+
+> **NOTE:**
+>
+> **Example 5 (Two subgraphs with the same vertices)** [Figure 2](#fig-induced-subgraph) draws the [office graph](../chapters/graphs.llms.md#exm-office-graph), and then two of its [subgraphs](#def-subgraph), each with vertex set ${\mathopen{}\left\{b, c, d, e\right\}\mathclose{}}$. The middle one is [induced](#def-induced-subgraph), because it has all four [edges](../chapters/graphs.llms.md#def-graph-vertices-edges) of [Solution 2](#sol-four-computers). The right one is not, because it lacks the edge ${\mathopen{}\left\{b, c\right\}\mathclose{}}$.
+>
+> [![Three drawings side by side. On the left, the office graph, with six vertices a to f and eight edges, has the vertices b, c, d, and e shaded. In the middle, only b, c, d, and e are left, with the four edges bc, bd, ce, and de. On the right, the same four vertices have only the three edges bd, ce, and de.](../images/graphs-induced.svg)](../images/graphs-induced.svg "Figure 2: The office graph, an induced subgraph, and a subgraph on the same four vertices that lacks an edge. Kept vertices are shaded.")
+>
+> Figure 2: The office [graph](../chapters/graphs.llms.md#def-graph-vertices-edges), an [induced subgraph](#def-induced-subgraph), and a [subgraph](#def-subgraph) on the same four vertices that lacks an [edge](../chapters/graphs.llms.md#def-graph-vertices-edges). Kept vertices are shaded.
+
 # 2 Isomorphic graphs
 
 > **NOTE:**
 >
-> **Exercise 2 (Two descriptions of one network)** Two technicians each describe the cables of a five-computer network. The first names the computers $1$, $2$, $3$, $4$ and $5$ and lists the cables
+> **Exercise 3 (Two descriptions of one network)** Two technicians each describe the cables of a five-computer network. The first names the computers $1$, $2$, $3$, $4$ and $5$ and lists the cables
 >
 > $${\mathopen{}\left\{1, 2\right\}\mathclose{}}, {\mathopen{}\left\{2, 3\right\}\mathclose{}}, {\mathopen{}\left\{3, 4\right\}\mathclose{}}, {\mathopen{}\left\{4, 5\right\}\mathclose{}}, {\mathopen{}\left\{5, 1\right\}\mathclose{}}.$$
 >
@@ -104,7 +131,7 @@ Last modified: 2026-12-23 09:44:27 (PST)
 
 > **NOTE:**
 >
-> *Solution 2*. Yes. In the first list, the cables join the computers in the order $1, 2, 3, 4, 5$ and back to $1$. In the second list, they join $p, r, t, q, s$ and back to $p$. Name $1, 2, 3, 4, 5$ as $p, r, t, q, s$, in that order. Then each cable of the first list becomes a cable of the second:
+> *Solution 3*. Yes. In the first list, the cables join the computers in the order $1, 2, 3, 4, 5$ and back to $1$. In the second list, they join $p, r, t, q, s$ and back to $p$. Name $1, 2, 3, 4, 5$ as $p, r, t, q, s$, in that order. Then each cable of the first list becomes a cable of the second:
 >
 > $${\mathopen{}\left\{1, 2\right\}\mathclose{}} \mapsto {\mathopen{}\left\{p, r\right\}\mathclose{}}, \quad
 > {\mathopen{}\left\{2, 3\right\}\mathclose{}} \mapsto {\mathopen{}\left\{r, t\right\}\mathclose{}}, \quad
@@ -116,7 +143,7 @@ Last modified: 2026-12-23 09:44:27 (PST)
 
 > **NOTE:**
 >
-> **Definition 5 (Graph isomorphism)** Let $G = (V_G, E_G)$ and $H = (V_H, E_H)$ be simple graphs ([Definition: Simple graph](../chapters/graphs.llms.md#def-simple-graph)). An **[isomorphism](https://en.wiktionary.org/wiki/isomorphism)** from $G$ to $H$ [\[7\]](#ref-wikipedia_graph_isomorphism) is a bijective function ([Definition: Bijective function (bijection)](../chapters/functions-as-relations.llms.md#def-bijective)) $f : V_G \to V_H$ such that, for every two vertices $u$ and $v$ of $G$,
+> **Definition 6 (Graph isomorphism)** Let $G = (V_G, E_G)$ and $H = (V_H, E_H)$ be simple graphs ([Definition: Simple graph](../chapters/graphs.llms.md#def-simple-graph)). An **[isomorphism](https://en.wiktionary.org/wiki/isomorphism)** from $G$ to $H$ [\[9\]](#ref-wikipedia_graph_isomorphism) is a bijective function ([Definition: Bijective function (bijection)](../chapters/functions-as-relations.llms.md#def-bijective)) $f : V_G \to V_H$ such that, for every two vertices $u$ and $v$ of $G$,
 >
 > $$u \text{ and } v \text{ are adjacent in } G
 > \quad\text{if and only if}\quad
@@ -130,45 +157,45 @@ Last modified: 2026-12-23 09:44:27 (PST)
 
 > **NOTE:**
 >
-> **Example 5 (The two networks are isomorphic)** Let $G$ and $H$ be the graphs of the two cable lists in [Exercise 2](#exr-same-network), and let $f$ be the renaming of [Solution 2](#sol-same-network):
+> **Example 6 (The two networks are isomorphic)** Let $G$ and $H$ be the graphs of the two cable lists in [Exercise 3](#exr-same-network), and let $f$ be the renaming of [Solution 3](#sol-same-network):
 >
 > $$f(1) = p, \quad f(2) = r, \quad f(3) = t, \quad f(4) = q, \quad f(5) = s.$$
 >
-> $f$ is bijective ([Definition: Bijective function (bijection)](../chapters/functions-as-relations.llms.md#def-bijective)), since it gives the five numbers five different letters. [Solution 2](#sol-same-network) checks that $f$ sends each edge of $G$ to an edge of $H$. For the converse, suppose $f(u)$ and $f(v)$ are adjacent in $H$. The edge ${\mathopen{}\left\{f(u), f(v)\right\}\mathclose{}}$ is one of the five edges of $H$, and each of those is the image of one of the five edges of $G$. Since $f$ is injective, that edge of $G$ is ${\mathopen{}\left\{u, v\right\}\mathclose{}}$, so $u$ and $v$ are adjacent in $G$. So $f$ is an isomorphism ([Definition 5](#def-isomorphism)), and $G \cong H$.
+> $f$ is bijective ([Definition: Bijective function (bijection)](../chapters/functions-as-relations.llms.md#def-bijective)), since it gives the five numbers five different letters. [Solution 3](#sol-same-network) checks that $f$ sends each edge of $G$ to an edge of $H$. For the converse, suppose $f(u)$ and $f(v)$ are adjacent in $H$. The edge ${\mathopen{}\left\{f(u), f(v)\right\}\mathclose{}}$ is one of the five edges of $H$, and each of those is the image of one of the five edges of $G$. Since $f$ is injective, that edge of $G$ is ${\mathopen{}\left\{u, v\right\}\mathclose{}}$, so $u$ and $v$ are adjacent in $G$. So $f$ is an isomorphism ([Definition 6](#def-isomorphism)), and $G \cong H$.
 >
 > Both graphs are cycle graphs $C_5$ ([Definition 2](#def-cycle-graph)). The edges of $H$ join its vertices in the order $p, r, t, q, s$, and its alphabetical names hide that order.
 
 > **NOTE:**
 >
-> **Theorem 1 (What an isomorphism keeps)** Let $f$ be an isomorphism ([Definition 5](#def-isomorphism)) from a simple graph $G = (V_G, E_G)$ to a simple graph $H = (V_H, E_H)$. Then
+> **Theorem 1 (What an isomorphism keeps)** Let $f$ be an isomorphism ([Definition 6](#def-isomorphism)) from a simple graph $G = (V_G, E_G)$ to a simple graph $H = (V_H, E_H)$. Then
 >
 > - $G$ and $H$ have the same number of vertices;
 > - $G$ and $H$ have the same number of edges;
 > - $\deg(f(v)) = \deg(v)$ for every vertex $v$ of $G$ ([Definition: Degree](../chapters/graphs.llms.md#def-degree)), so $G$ and $H$ have the same list of degrees, in decreasing order;
 > - $G$ is connected ([Definition: Connected graph](../chapters/walks.llms.md#def-connected)) if and only if $H$ is connected.
 >
-> A property that every two isomorphic graphs share, such as these four, is called an *invariant* [\[7\]](#ref-wikipedia_graph_isomorphism).
+> A property that every two isomorphic graphs share, such as these four, is called an *invariant* [\[9\]](#ref-wikipedia_graph_isomorphism).
 
 > **NOTE:**
 >
 > *Proof*. **Vertices.** $f$ is a bijection from $V_G$ to $V_H$, so ${\mathopen{}\left|V_G\right|\mathclose{}} = {\mathopen{}\left|V_H\right|\mathclose{}}$ ([Definition 2 in Cardinality (Mathematics for Computational Sciences)](https://morrison-lab.github.io/mcs/chapters/cardinality.html#def-cardinality)).
 >
-> **Edges.** In a simple graph, each edge is the only edge with its two endpoints, so we name an edge by the set ${\mathopen{}\left\{u, v\right\}\mathclose{}}$ of its endpoints. Let $g$ send the edge ${\mathopen{}\left\{u, v\right\}\mathclose{}}$ of $G$ to ${\mathopen{}\left\{f(u), f(v)\right\}\mathclose{}}$, which is an edge of $H$ by [Definition 5](#def-isomorphism).
+> **Edges.** In a simple graph, each edge is the only edge with its two endpoints, so we name an edge by the set ${\mathopen{}\left\{u, v\right\}\mathclose{}}$ of its endpoints. Let $g$ send the edge ${\mathopen{}\left\{u, v\right\}\mathclose{}}$ of $G$ to ${\mathopen{}\left\{f(u), f(v)\right\}\mathclose{}}$, which is an edge of $H$ by [Definition 6](#def-isomorphism).
 >
 > - $g$ is injective ([Definition: Injective function (one-to-one function)](../chapters/functions-as-relations.llms.md#def-injective)). Suppose ${\mathopen{}\left\{f(u), f(v)\right\}\mathclose{}} = {\mathopen{}\left\{f(x), f(y)\right\}\mathclose{}}$. Since $f$ is injective, ${\mathopen{}\left\{u, v\right\}\mathclose{}} = {\mathopen{}\left\{x, y\right\}\mathclose{}}$.
-> - $g$ is surjective ([Definition: Surjective function (onto function)](../chapters/functions-as-relations.llms.md#def-surjective)). Let ${\mathopen{}\left\{a, b\right\}\mathclose{}}$ be an edge of $H$. Since $f$ is surjective, $a = f(u)$ and $b = f(v)$ for some vertices $u$ and $v$ of $G$. By [Definition 5](#def-isomorphism), $u$ and $v$ are adjacent in $G$, so ${\mathopen{}\left\{a, b\right\}\mathclose{}} = g({\mathopen{}\left\{u, v\right\}\mathclose{}})$.
+> - $g$ is surjective ([Definition: Surjective function (onto function)](../chapters/functions-as-relations.llms.md#def-surjective)). Let ${\mathopen{}\left\{a, b\right\}\mathclose{}}$ be an edge of $H$. Since $f$ is surjective, $a = f(u)$ and $b = f(v)$ for some vertices $u$ and $v$ of $G$. By [Definition 6](#def-isomorphism), $u$ and $v$ are adjacent in $G$, so ${\mathopen{}\left\{a, b\right\}\mathclose{}} = g({\mathopen{}\left\{u, v\right\}\mathclose{}})$.
 >
 > So $g$ is a bijection from $E_G$ to $E_H$, and ${\mathopen{}\left|E_G\right|\mathclose{}} = {\mathopen{}\left|E_H\right|\mathclose{}}$.
 >
-> **Degrees.** A simple graph has no loops. It also has no two edges with the same endpoints. So $\deg(v)$ is the number of vertices adjacent to $v$. By [Definition 5](#def-isomorphism), $f$ sends the vertices adjacent to $v$ in $G$ to vertices adjacent to $f(v)$ in $H$, and every vertex adjacent to $f(v)$ is $f(u)$ for some $u$ adjacent to $v$. Since $f$ is injective, it is a bijection between the two sets of adjacent vertices. So $\deg(f(v)) = \deg(v)$.
+> **Degrees.** A simple graph has no loops. It also has no two edges with the same endpoints. So $\deg(v)$ is the number of vertices adjacent to $v$. By [Definition 6](#def-isomorphism), $f$ sends the vertices adjacent to $v$ in $G$ to vertices adjacent to $f(v)$ in $H$, and every vertex adjacent to $f(v)$ is $f(u)$ for some $u$ adjacent to $v$. Since $f$ is injective, it is a bijection between the two sets of adjacent vertices. So $\deg(f(v)) = \deg(v)$.
 >
 > **Connected.** Suppose $G$ is connected, and let $a$ and $b$ be vertices of $H$. Let $u$ and $v$ be the vertices of $G$ with $f(u) = a$ and $f(v) = b$. There is a walk ([Definition: Walk](../chapters/walks.llms.md#def-walk)) from $u$ to $v$ in $G$. Let its vertices be $u = v_0, v_1, \ldots, v_k = v$. Each two consecutive vertices $v_{j - 1}$ and $v_j$ are adjacent in $G$. So $f(v_{j - 1})$ and $f(v_j)$ are adjacent in $H$. Then $f(v_0), f(v_1), \ldots, f(v_k)$, with the edges joining them, is a walk from $a$ to $b$ in $H$. So $H$ is connected.
 >
-> The condition in [Definition 5](#def-isomorphism) is an “if and only if”. So the inverse of $f$ is an isomorphism from $H$ to $G$, and the same argument shows that if $H$ is connected, then $G$ is connected.
+> The condition in [Definition 6](#def-isomorphism) is an “if and only if”. So the inverse of $f$ is an isomorphism from $H$ to $G$, and the same argument shows that if $H$ is connected, then $G$ is connected.
 
 > **NOTE:**
 >
-> **Example 6 (A path and a star are not isomorphic)**  
+> **Example 7 (A path and a star are not isomorphic)**  
 >
 > Let $P$ have the vertices $a$, $b$, $c$ and $d$ and the edges ${\mathopen{}\left\{a, b\right\}\mathclose{}}$, ${\mathopen{}\left\{b, c\right\}\mathclose{}}$ and ${\mathopen{}\left\{c, d\right\}\mathclose{}}$. Let $S$ have the vertices $w$, $x$, $y$ and $z$ and the edges ${\mathopen{}\left\{w, x\right\}\mathclose{}}$, ${\mathopen{}\left\{w, y\right\}\mathclose{}}$ and ${\mathopen{}\left\{w, z\right\}\mathclose{}}$. Both have four vertices and three edges. But $w$ has degree 3 in $S$ ([Definition: Degree](../chapters/graphs.llms.md#def-degree)). No vertex of $P$ has degree 3: the degrees in $P$ are $2$, $2$, $1$ and $1$. An isomorphism $f$ from $P$ to $S$ would need a vertex $v$ of $P$ with $f(v) = w$, and then $\deg(v) = \deg(w) = 3$ by [Theorem 1](#thm-isomorphism-invariants). So $P$ and $S$ are not isomorphic.
 >
@@ -184,7 +211,7 @@ Last modified: 2026-12-23 09:44:27 (PST)
 
 > **NOTE:**
 >
-> **Exercise 3 (Storing the office graph)** A program can store the office graph ([Example: The office graph](../chapters/graphs.llms.md#exm-office-graph)) in either of two ways:
+> **Exercise 4 (Storing the office graph)** A program can store the office graph ([Example: The office graph](../chapters/graphs.llms.md#exm-office-graph)) in either of two ways:
 >
 > - for each vertex, a list of its neighbors ([Definition: Adjacent vertices (neighbors)](../chapters/graphs.llms.md#def-adjacent));
 > - a table with a row and a column for each vertex, and a 1 or a 0 in each of its cells, for “adjacent” or “not adjacent”.
@@ -193,18 +220,18 @@ Last modified: 2026-12-23 09:44:27 (PST)
 
 > **NOTE:**
 >
-> *Solution 3*. The lists of neighbors. The list of $v$ has $\deg(v)$ entries ([Definition: Degree](../chapters/graphs.llms.md#def-degree)), since the office graph is simple ([Example: Simple or not](../chapters/graphs.llms.md#exm-simple-graph)), so the lists have $16$ entries in all, by [Solution](../chapters/graphs.llms.md#sol-degree-sum). The table has $6 \cdot 6 = 36$ cells.
+> *Solution 4*. The lists of neighbors. The list of $v$ has $\deg(v)$ entries ([Definition: Degree](../chapters/graphs.llms.md#def-degree)), since the office graph is simple ([Example: Simple or not](../chapters/graphs.llms.md#exm-simple-graph)), so the lists have $16$ entries in all, by [Solution](../chapters/graphs.llms.md#sol-degree-sum). The table has $6 \cdot 6 = 36$ cells.
 
 > **NOTE:**
 >
-> **Definition 6 (Adjacency list)** Let $G$ be a graph ([Definition: Graph](../chapters/graphs.llms.md#def-graph-vertices-edges)) or a directed graph ([Definition: Directed graph (digraph)](../chapters/graphs.llms.md#def-directed-graph)) with no parallel edges ([Definition: Parallel edges](../chapters/graphs.llms.md#def-parallel-edges)). An **[adjacency list](https://en.wiktionary.org/wiki/adjacency_list)** of $G$ [\[8\]](#ref-wikipedia_adjacency_list) lists, for each vertex $v$,
+> **Definition 7 (Adjacency list)** Let $G$ be a graph ([Definition: Graph](../chapters/graphs.llms.md#def-graph-vertices-edges)) or a directed graph ([Definition: Directed graph (digraph)](../chapters/graphs.llms.md#def-directed-graph)) with no parallel edges ([Definition: Parallel edges](../chapters/graphs.llms.md#def-parallel-edges)). An **[adjacency list](https://en.wiktionary.org/wiki/adjacency_list)** of $G$ [\[10\]](#ref-wikipedia_adjacency_list) lists, for each vertex $v$,
 >
 > - if $G$ is a graph, the neighbors of $v$ ([Definition: Adjacent vertices (neighbors)](../chapters/graphs.llms.md#def-adjacent));
 > - if $G$ is a directed graph, the vertices $u$ with an edge $(v, u)$ from $v$ to $u$.
 
 > **NOTE:**
 >
-> **Example 7 (Two adjacency lists)** The adjacency list ([Definition 6](#def-adjacency-list)) of the office graph ([Example: The office graph](../chapters/graphs.llms.md#exm-office-graph)), on the left, and of the web pages ([Example: Links between web pages](../chapters/graphs.llms.md#exm-web-links)), on the right, are
+> **Example 8 (Two adjacency lists)** The adjacency list ([Definition 7](#def-adjacency-list)) of the office graph ([Example: The office graph](../chapters/graphs.llms.md#exm-office-graph)), on the left, and of the web pages ([Example: Links between web pages](../chapters/graphs.llms.md#exm-web-links)), on the right, are
 >
 > | Vertex | Neighbors |
 > |:------:|:---------:|
@@ -226,7 +253,7 @@ Last modified: 2026-12-23 09:44:27 (PST)
 
 > **NOTE:**
 >
-> **Definition 7 (Adjacency matrix)** Let $G$ be a graph ([Definition: Graph](../chapters/graphs.llms.md#def-graph-vertices-edges)) or a directed graph ([Definition: Directed graph (digraph)](../chapters/graphs.llms.md#def-directed-graph)), and list its vertices in a chosen order as $v_1, \ldots, v_n$. The **adjacency matrix** of $G$ is the $n \times n$ [matrix](https://morrison-lab.github.io/lads/linear-algebra-matrices.html#def-matrix) $A_G$ whose entry $a_{ij}$ in row $i$ and column $j$ is [\[9\]](#ref-wiktionary_adjacency_matrix), [\[10\]](#ref-wikipedia_adjacency_matrix):
+> **Definition 8 (Adjacency matrix)** Let $G$ be a graph ([Definition: Graph](../chapters/graphs.llms.md#def-graph-vertices-edges)) or a directed graph ([Definition: Directed graph (digraph)](../chapters/graphs.llms.md#def-directed-graph)), and list its vertices in a chosen order as $v_1, \ldots, v_n$. The **adjacency matrix** of $G$ is the $n \times n$ [matrix](https://morrison-lab.github.io/lads/linear-algebra-matrices.html#def-matrix) $A_G$ whose entry $a_{ij}$ in row $i$ and column $j$ is [\[11\]](#ref-wiktionary_adjacency_matrix), [\[12\]](#ref-wikipedia_adjacency_matrix):
 >
 > - if $G$ is a graph, the number of edges with endpoints $v_i$ and $v_j$;
 > - if $G$ is a directed graph, the number of edges from $v_i$ to $v_j$.
@@ -235,7 +262,7 @@ Last modified: 2026-12-23 09:44:27 (PST)
 
 > **NOTE:**
 >
-> **Example 8 (The adjacency matrix of the office graph)** With its vertices in the order $a, b, c, d, e, f$, the office graph ([Example: The office graph](../chapters/graphs.llms.md#exm-office-graph)) has the adjacency matrix ([Definition 7](#def-adjacency-matrix))
+> **Example 9 (The adjacency matrix of the office graph)** With its vertices in the order $a, b, c, d, e, f$, the office graph ([Example: The office graph](../chapters/graphs.llms.md#exm-office-graph)) has the adjacency matrix ([Definition 8](#def-adjacency-matrix))
 >
 > $$A_G =
 > \begin{bmatrix}
@@ -256,7 +283,7 @@ Last modified: 2026-12-23 09:44:27 (PST)
 
 > **NOTE:**
 >
-> **Example 9 (Counting parallel edges)** With its vertices in the order $A, B, C, D$, the bridge graph of [Example: The bridges of Königsberg](../chapters/graphs.llms.md#exm-konigsberg) has the adjacency matrix ([Definition 7](#def-adjacency-matrix))
+> **Example 10 (Counting parallel edges)** With its vertices in the order $A, B, C, D$, the bridge graph of [Example: The bridges of Königsberg](../chapters/graphs.llms.md#exm-konigsberg) has the adjacency matrix ([Definition 8](#def-adjacency-matrix))
 >
 > $$\begin{bmatrix}
 > 0 & 2 & 2 & 1
@@ -272,7 +299,7 @@ Last modified: 2026-12-23 09:44:27 (PST)
 
 > **NOTE:**
 >
-> **Example 10 (The adjacency matrix of a directed graph)** With its vertices in the order home, about, blog, contact, the directed graph of [Example: Links between web pages](../chapters/graphs.llms.md#exm-web-links) has the adjacency matrix ([Definition 7](#def-adjacency-matrix))
+> **Example 11 (The adjacency matrix of a directed graph)** With its vertices in the order home, about, blog, contact, the directed graph of [Example: Links between web pages](../chapters/graphs.llms.md#exm-web-links) has the adjacency matrix ([Definition 8](#def-adjacency-matrix))
 >
 > $$\begin{bmatrix}
 > 0 & 1 & 1 & 0
@@ -288,13 +315,13 @@ Last modified: 2026-12-23 09:44:27 (PST)
 
 > **NOTE:**
 >
-> *Remark 2* (What the adjacency matrix shows). Let $A_G = (a_{ij})$ be the adjacency matrix ([Definition 7](#def-adjacency-matrix)) of $G$.
+> *Remark 2* (What the adjacency matrix shows). Let $A_G = (a_{ij})$ be the adjacency matrix ([Definition 8](#def-adjacency-matrix)) of $G$.
 >
 > - If $G$ is a graph, then $a_{ij} = a_{ji}$ for all $i$ and $j$, since an edge with endpoints $v_i$ and $v_j$ has endpoints $v_j$ and $v_i$.
-> - If $G$ is a graph with no loops ([Definition: Loop](../chapters/graphs.llms.md#def-graph-loop)), then row $i$ adds up to $\deg(v_i)$ ([Definition: Degree](../chapters/graphs.llms.md#def-degree)). Some books put 2 on the diagonal for each loop [\[10\]](#ref-wikipedia_adjacency_matrix), which makes the rows add up to the degrees even with loops.
+> - If $G$ is a graph with no loops ([Definition: Loop](../chapters/graphs.llms.md#def-graph-loop)), then row $i$ adds up to $\deg(v_i)$ ([Definition: Degree](../chapters/graphs.llms.md#def-degree)). Some books put 2 on the diagonal for each loop [\[12\]](#ref-wikipedia_adjacency_matrix), which makes the rows add up to the degrees even with loops.
 > - If $G$ is a directed graph, then row $i$ adds up to the out-degree $\deg^+(v_i)$ ([Definition: Out-degree](../chapters/graphs.llms.md#def-out-degree)), and column $i$ adds up to the in-degree $\deg^-(v_i)$ ([Definition: In-degree](../chapters/graphs.llms.md#def-in-degree)).
 >
-> An adjacency list ([Definition 6](#def-adjacency-list)) of a graph with no loops has $2 {\mathopen{}\left|E\right|\mathclose{}}$ entries, by [Theorem: The handshake theorem](../chapters/graphs.llms.md#thm-handshake), and an adjacency matrix has $n^2$ entries. When there are few edges, as in [Exercise 3](#exr-list-or-table), the list is shorter. When most pairs of vertices are adjacent, the matrix is about as long, and it answers “are $v_i$ and $v_j$ adjacent?” with a single entry.
+> An adjacency list ([Definition 7](#def-adjacency-list)) of a graph with no loops has $2 {\mathopen{}\left|E\right|\mathclose{}}$ entries, by [Theorem: The handshake theorem](../chapters/graphs.llms.md#thm-handshake), and an adjacency matrix has $n^2$ entries. When there are few edges, as in [Exercise 4](#exr-list-or-table), the list is shorter. When most pairs of vertices are adjacent, the matrix is about as long, and it answers “are $v_i$ and $v_j$ adjacent?” with a single entry.
 
 # Definitions on this page
 
@@ -302,9 +329,10 @@ Last modified: 2026-12-23 09:44:27 (PST)
 - [Definition 2 (Cycle graph)](#def-cycle-graph)
 - [Definition 3 (Bipartite graph)](#def-bipartite)
 - [Definition 4 (Subgraph)](#def-subgraph)
-- [Definition 5 (Graph isomorphism)](#def-isomorphism)
-- [Definition 6 (Adjacency list)](#def-adjacency-list)
-- [Definition 7 (Adjacency matrix)](#def-adjacency-matrix)
+- [Definition 5 (Induced subgraph)](#def-induced-subgraph)
+- [Definition 6 (Graph isomorphism)](#def-isomorphism)
+- [Definition 7 (Adjacency list)](#def-adjacency-list)
+- [Definition 8 (Adjacency matrix)](#def-adjacency-matrix)
 
 # References
 
@@ -334,17 +362,25 @@ Wikipedia contributors, “Hypercube graph — Wikipedia, the free encyclopedia.
 
 \[7\]
 
-Wikipedia contributors, “Graph isomorphism — Wikipedia, the free encyclopedia.” 2026. Available: <https://en.wikipedia.org/wiki/Graph_isomorphism>
+Wiktionary contributors, “Induced subgraph — Wiktionary, the free dictionary.” 2026. Available: <https://en.wiktionary.org/wiki/induced_subgraph>
 
 \[8\]
 
-Wikipedia contributors, “Adjacency list — Wikipedia, the free encyclopedia.” 2026. Available: <https://en.wikipedia.org/wiki/Adjacency_list>
+Wikipedia contributors, “Induced subgraph — Wikipedia, the free encyclopedia.” 2026. Available: <https://en.wikipedia.org/wiki/Induced_subgraph>
 
 \[9\]
 
-Wiktionary contributors, “Adjacency matrix — Wiktionary, the free dictionary.” 2026. Available: <https://en.wiktionary.org/wiki/adjacency_matrix>
+Wikipedia contributors, “Graph isomorphism — Wikipedia, the free encyclopedia.” 2026. Available: <https://en.wikipedia.org/wiki/Graph_isomorphism>
 
 \[10\]
+
+Wikipedia contributors, “Adjacency list — Wikipedia, the free encyclopedia.” 2026. Available: <https://en.wikipedia.org/wiki/Adjacency_list>
+
+\[11\]
+
+Wiktionary contributors, “Adjacency matrix — Wiktionary, the free dictionary.” 2026. Available: <https://en.wiktionary.org/wiki/adjacency_matrix>
+
+\[12\]
 
 Wikipedia contributors, “Adjacency matrix — Wikipedia, the free encyclopedia.” 2026. Available: <https://en.wikipedia.org/wiki/Adjacency_matrix>
 

@@ -6,7 +6,7 @@ A function as a relation with one output for each input, and injective, surjecti
 
 Published
 
-Last modified: 2026-12-23 09:44:27 (PST)
+Last modified: 2026-12-23 09:53:36 (PST)
 
 > **NOTE:**
 >
@@ -266,15 +266,21 @@ Last modified: 2026-12-23 09:44:27 (PST)
 
 > **NOTE:**
 >
-> **Example 13 (Bijective or not)**  
+> **Example 13 (Flipping a string is bijective)** Let $\operatorname{flip}: {\mathopen{}\left\{0, 1\right\}\mathclose{}}^* \to {\mathopen{}\left\{0, 1\right\}\mathclose{}}^*$ change every 0 of a [string](https://morrison-lab.github.io/mcs/chapters/recursion.html#def-string) to 1 and every 1 to 0, so that ${\operatorname{flip}\mathopen{}\left(0010\right)\mathclose{}} = 1101$. Flipping twice changes each symbol back:
 >
-> - Let $\operatorname{flip} : {\mathopen{}\left\{0, 1\right\}\mathclose{}}^* \to {\mathopen{}\left\{0, 1\right\}\mathclose{}}^*$ change every 0 of a string to 1 and every 1 to 0, so that $\operatorname{flip}(0010) = 1101$. Flipping twice changes each symbol back, so $\operatorname{flip}(\operatorname{flip}(s)) = s$ for every $s \in {\mathopen{}\left\{0, 1\right\}\mathclose{}}^*$. It follows that $\operatorname{flip}$ is bijective ([Definition 3](#def-bijective)). It is injective, since $\operatorname{flip}(s) = \operatorname{flip}(t)$ gives $s = \operatorname{flip}(\operatorname{flip}(s)) = \operatorname{flip}(\operatorname{flip}(t)) = t$. It is surjective, since each $s \in {\mathopen{}\left\{0, 1\right\}\mathclose{}}^*$ is $\operatorname{flip}(t)$ for $t = \operatorname{flip}(s)$.
-> - The function $b : G \to G$ of [Example 3](#exm-function-or-not) is bijective: its three values are the three different elements of $G$.
-> - The functions $\operatorname{dup}$, $\operatorname{len}$ and $\operatorname{len}_K$ of [Example 8](#exm-injective-or-not) are not bijective, since each fails to be injective or fails to be surjective.
+> $${\operatorname{flip}\mathopen{}\left({\operatorname{flip}\mathopen{}\left(s\right)\mathclose{}}\right)\mathclose{}} = s
+> \quad\text{for every } s \in {\mathopen{}\left\{0, 1\right\}\mathclose{}}^*.
+> \tag{1}$$
+>
+> If ${\operatorname{flip}\mathopen{}\left(s\right)\mathclose{}} = {\operatorname{flip}\mathopen{}\left(t\right)\mathclose{}}$, then flipping both sides gives $s = t$, so $\operatorname{flip}$ is [injective](#def-injective). Each $s$ is $\operatorname{flip}$ of the string ${\operatorname{flip}\mathopen{}\left(s\right)\mathclose{}}$, so $\operatorname{flip}$ is [surjective](#def-surjective). It is both, so it is [bijective](#def-bijective).
 
 > **NOTE:**
 >
-> **Example 14 (Drawing two bijective functions)** [Figure 5](#fig-bijective) draws the two [bijective functions](#def-bijective) of [Example 13](#exm-bijective-or-not). In [Figure 5 (a)](#fig-bijective-flip) and in [Figure 5 (b)](#fig-bijective-b), every output receives exactly one arrow, so each output is paired with exactly one input. [Figure 3 (b)](#fig-injective-len) and [Figure 4 (b)](#fig-surjective-len) show the two ways $\operatorname{len}_K$ fails.
+> **Example 14 (Beating is bijective)** The [function](https://morrison-lab.github.io/mcs/chapters/functions.html#def-function) $b : G \to G$ of [Example 3](#exm-function-or-not) is [bijective](#def-bijective): its three values are the three different elements of $G$.
+
+> **NOTE:**
+>
+> **Example 15 (Drawing two bijective functions)** [Figure 5](#fig-bijective) draws the [bijective functions](#def-bijective) $\operatorname{flip}$ of [Example 13](#exm-bijective-or-not) and $b$ of [Example 14](#exm-bijective-game). In [Figure 5 (a)](#fig-bijective-flip) and in [Figure 5 (b)](#fig-bijective-b), every output receives exactly one arrow, so each output is paired with exactly one input. [Figure 3 (b)](#fig-injective-len) and [Figure 4 (b)](#fig-surjective-len) show the two ways $\operatorname{len}_K$ fails.
 >
 > [![Arrow diagram from the four strings 00, 01, 10, and 11 to the same four strings. 00 goes to 11, 01 to 10, 10 to 01, and 11 to 00, so each output receives one arrow.](../images/functions-flip.svg)](../images/functions-flip.svg "Figure 5 (a): \operatorname{flip} on the strings of length 2.")
 >
@@ -285,6 +291,14 @@ Last modified: 2026-12-23 09:44:27 (PST)
 > \(b\) The function $b$.
 >
 > Figure 5: Two [bijective functions](#def-bijective).
+
+> **NOTE:**
+>
+> **Example 16 (Three functions that are not bijective)**  
+>
+> - The function $\operatorname{len}$ of [Example 8](#exm-injective-or-not) is not [injective](#def-injective), since ${\operatorname{len}\mathopen{}\left(01\right)\mathclose{}} = {\operatorname{len}\mathopen{}\left(10\right)\mathclose{}}$, so it is not [bijective](#def-bijective).
+> - The function $\operatorname{len}_K$ of [Example 1](#exm-graph-length) is not injective, since $\operatorname{len}_K(\text{cond}) = \operatorname{len}_K(\text{list})$, so it is not bijective.
+> - The function $\operatorname{dup}$ of [Exercise 2](#exr-dup-odd) is not [surjective](#def-surjective), since $010$ is not in its [image](https://morrison-lab.github.io/mcs/chapters/functions.html#def-image), so it is not bijective.
 
 # Definitions on this page
 

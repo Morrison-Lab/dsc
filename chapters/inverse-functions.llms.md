@@ -6,7 +6,7 @@ The identity function, inverse functions, and composing functions
 
 Published
 
-Last modified: 2026-12-23 09:44:27 (PST)
+Last modified: 2026-12-23 09:53:36 (PST)
 
 > **NOTE:**
 >
@@ -16,11 +16,11 @@ Last modified: 2026-12-23 09:44:27 (PST)
 
 > **NOTE:**
 >
-> **Exercise 1 (Flipping twice)** With $\operatorname{flip}$ as in [Example: Bijective or not](../chapters/functions-as-relations.llms.md#exm-bijective-or-not), what is $\operatorname{flip}(\operatorname{flip}(0110))$?
+> **Exercise 1 (Flipping twice)** With $\operatorname{flip}$ as in [Example: Flipping a string is bijective](../chapters/functions-as-relations.llms.md#exm-bijective-or-not), what is ${\operatorname{flip}\mathopen{}\left({\operatorname{flip}\mathopen{}\left(0110\right)\mathclose{}}\right)\mathclose{}}$?
 
 > **NOTE:**
 >
-> *Solution 1*. First $\operatorname{flip}(0110) = 1001$, and then $\operatorname{flip}(1001) = 0110$. So flipping twice gives back the string we started with, $0110$.
+> *Solution 1*. First ${\operatorname{flip}\mathopen{}\left(0110\right)\mathclose{}} = 1001$, and then ${\operatorname{flip}\mathopen{}\left(1001\right)\mathclose{}} = 0110$. So flipping twice gives back the string we started with, $0110$.
 
 > **NOTE:**
 >
@@ -30,7 +30,7 @@ Last modified: 2026-12-23 09:44:27 (PST)
 >
 > **Example 1 (Identity functions)**  
 >
-> - Flipping twice is the identity function ([Definition 1](#def-identity-function)) on ${\mathopen{}\left\{0, 1\right\}\mathclose{}}^*$: $\operatorname{flip}(\operatorname{flip}(s)) = s$ for every $s \in {\mathopen{}\left\{0, 1\right\}\mathclose{}}^*$, as [Solution 1](#sol-flip-twice) found for $s = 0110$.
+> - Flipping twice is the identity function ([Definition 1](#def-identity-function)) on ${\mathopen{}\left\{0, 1\right\}\mathclose{}}^*$: ${\operatorname{flip}\mathopen{}\left({\operatorname{flip}\mathopen{}\left(s\right)\mathclose{}}\right)\mathclose{}} = s$ for every $s \in {\mathopen{}\left\{0, 1\right\}\mathclose{}}^*$, as [Solution 1](#sol-flip-twice) found for $s = 0110$.
 > - The graph ([Definition 11 in Functions (Mathematics for Computational Sciences)](https://morrison-lab.github.io/mcs/chapters/functions.html#def-graph)) of $\operatorname{id}_G$ is the relation $B^3$ of [Example: Powers of “beats”](../chapters/relation-composition.llms.md#exm-relation-power), which relates each element of $G$ to itself.
 
 > **NOTE:**
@@ -43,15 +43,27 @@ Last modified: 2026-12-23 09:44:27 (PST)
 
 > **NOTE:**
 >
-> **Example 3 (Inverse functions of strings and games)**  
+> **Example 3 (A function that is its own inverse)** The [function](https://morrison-lab.github.io/mcs/chapters/functions.html#def-function) $\operatorname{flip}$ of [Example: Flipping a string is bijective](../chapters/functions-as-relations.llms.md#exm-bijective-or-not) is its own [inverse function](https://morrison-lab.github.io/mcs/chapters/functions.html#def-inverse-function), since ${\operatorname{flip}\mathopen{}\left({\operatorname{flip}\mathopen{}\left(s\right)\mathclose{}}\right)\mathclose{}} = s$ for every $s \in {\mathopen{}\left\{0, 1\right\}\mathclose{}}^*$:
 >
-> - $\operatorname{flip}$ is its own inverse function ([Definition 16 in Functions (Mathematics for Computational Sciences)](https://morrison-lab.github.io/mcs/chapters/functions.html#def-inverse-function)), $\operatorname{flip}^{-1} = \operatorname{flip}$, since $\operatorname{flip}(\operatorname{flip}(s)) = s$ for every $s \in {\mathopen{}\left\{0, 1\right\}\mathclose{}}^*$ ([Example 1](#exm-identity-function)).
-> - The function $b : G \to G$ of [Example: Relations that are functions and relations that are not](../chapters/functions-as-relations.llms.md#exm-function-or-not) has the inverse function “the element that beats $a$”, with $b^{-1}(\text{scissors}) = \text{rock}$, $b^{-1}(\text{paper}) = \text{scissors}$ and $b^{-1}(\text{rock}) = \text{paper}$. Its graph is the inverse relation $B^{-1}$ of [Example: Reversing pairs](../chapters/relation-composition.llms.md#exm-inverse-relation).
-> - The function $\operatorname{len}_K$ of [Example: The graph of a length function](../chapters/functions-as-relations.llms.md#exm-graph-length) has no inverse function, since an inverse $g$ would need $g(4)$ to be cond, list and cons at once.
+> $${\operatorname{flip}^{-1}} = \operatorname{flip}.
+> \tag{1}$$
 
 > **NOTE:**
 >
-> **Example 4 (Drawing a function and its inverse)** [Figure 2](#fig-inverse-b) draws the function $b$ and its [inverse function](https://morrison-lab.github.io/mcs/chapters/functions.html#def-inverse-function) ${b^{-1}}$ of [Example 3](#exm-inverse-strings). Each arrow of [Figure 2 (a)](#fig-inverse-b-b) is reversed in [Figure 2 (b)](#fig-inverse-b-inv). Each element of $G$ still has exactly one arrow leaving it. So ${b^{-1}}$ is a function.
+> **Example 4 (The element that beats a given one)** The [function](https://morrison-lab.github.io/mcs/chapters/functions.html#def-function) $b : G \to G$ of [Example: Relations that are functions and relations that are not](../chapters/functions-as-relations.llms.md#exm-function-or-not) has an [inverse function](https://morrison-lab.github.io/mcs/chapters/functions.html#def-inverse-function), which takes each $a \in G$ to the element that beats $a$:
+>
+> $$\begin{aligned}
+> {b^{-1}}(\text{scissors}) &= \text{rock}
+> \\ {b^{-1}}(\text{paper}) &= \text{scissors}
+> \\ {b^{-1}}(\text{rock}) &= \text{paper}
+> \end{aligned}
+> \tag{2}$$
+>
+> Its [graph](https://morrison-lab.github.io/mcs/chapters/functions.html#def-graph) is the [inverse relation](../chapters/relation-composition.llms.md#def-inverse-relation) ${B^{-1}}$ of [Example: Reversing pairs](../chapters/relation-composition.llms.md#exm-inverse-relation).
+
+> **NOTE:**
+>
+> **Example 5 (Drawing a function and its inverse)** [Figure 2](#fig-inverse-b) draws the function $b$ and its [inverse function](https://morrison-lab.github.io/mcs/chapters/functions.html#def-inverse-function) ${b^{-1}}$ of [Example 4](#exm-inverse-game). Each arrow of [Figure 2 (a)](#fig-inverse-b-b) is reversed in [Figure 2 (b)](#fig-inverse-b-inv). Each element of $G$ still has exactly one arrow leaving it. So ${b^{-1}}$ is a function.
 >
 > [![Arrow diagram from G to G, both columns listing rock, paper, and scissors. rock goes to scissors, paper to rock, and scissors to paper.](../images/functions-b.svg)](../images/functions-b.svg "Figure 2 (a): The function b.")
 >
@@ -62,6 +74,10 @@ Last modified: 2026-12-23 09:44:27 (PST)
 > \(b\) Its inverse function ${b^{-1}}$.
 >
 > Figure 2: A function and its [inverse function](https://morrison-lab.github.io/mcs/chapters/functions.html#def-inverse-function).
+
+> **NOTE:**
+>
+> **Example 6 (A function with no inverse)** The [function](https://morrison-lab.github.io/mcs/chapters/functions.html#def-function) $\operatorname{len}_K$ of [Example: The graph of a length function](../chapters/functions-as-relations.llms.md#exm-graph-length) has no [inverse function](https://morrison-lab.github.io/mcs/chapters/functions.html#def-inverse-function). An inverse $g$ would need $g(4)$ to be cond, list, and cons at once.
 
 > **NOTE:**
 >
@@ -91,33 +107,45 @@ Last modified: 2026-12-23 09:44:27 (PST)
 
 > **NOTE:**
 >
-> **Example 5 (Composing functions of strings and games)**  
+> **Example 7 (The order of a composition matters)** Let $\operatorname{pad}: {\mathopen{}\left\{0, 1\right\}\mathclose{}}^* \to {\mathopen{}\left\{0, 1\right\}\mathclose{}}^*$ put a 0 at the end of a [string](https://morrison-lab.github.io/mcs/chapters/recursion.html#def-string), so ${\operatorname{pad}\mathopen{}\left(s\right)\mathclose{}} = s 0$ for every string $s$. The two [compositions](https://morrison-lab.github.io/mcs/chapters/functions.html#def-composition) of $\operatorname{pad}$ with the function $\operatorname{flip}$ of [Example: Flipping a string is bijective](../chapters/functions-as-relations.llms.md#exm-bijective-or-not) send 1 to different strings:
 >
-> - Let $\operatorname{pad} : {\mathopen{}\left\{0, 1\right\}\mathclose{}}^* \to {\mathopen{}\left\{0, 1\right\}\mathclose{}}^*$ put a 0 at the end of a string, so $\operatorname{pad}(s) = s 0$, the string $s$ followed by $0$. The order of a composition ([Definition 17 in Functions (Mathematics for Computational Sciences)](https://morrison-lab.github.io/mcs/chapters/functions.html#def-composition)) matters:
->
->   $$\begin{aligned}
->   (\operatorname{flip} \circ \operatorname{pad})(1) &= \operatorname{flip}(10) = 01,
->   \\
->   (\operatorname{pad} \circ \operatorname{flip})(1) &= \operatorname{pad}(0) = 00.
->   \end{aligned}$$
->
-> - $\operatorname{len}(\operatorname{dup}(s)) = 2 \operatorname{len}(s)$ for every $s \in {\mathopen{}\left\{0, 1\right\}\mathclose{}}^*$, so $\operatorname{len} \circ \operatorname{dup}$ doubles the length of a string.
->
-> - The graph of $b$ is $B$, so by [Theorem 2](#thm-composition-graph) the graph of $b \circ b$ is $B \circ B = B^2$, which is $B^{-1}$ by [Example: Powers of “beats”](../chapters/relation-composition.llms.md#exm-relation-power). By [Theorem 1](#thm-inverse-bijective), $B^{-1}$ is also the graph of $b^{-1}$, and by [Theorem: Functions are relations with one output per input](../chapters/functions-as-relations.llms.md#thm-function-relation) only one function has that graph, so $b \circ b = b^{-1}$, the inverse function of [Example 3](#exm-inverse-strings): the element that $a$’s victim beats is the element that beats $a$.
+> $$\begin{aligned}
+> (\operatorname{flip}\circ \operatorname{pad})(1) &= {\operatorname{flip}\mathopen{}\left(10\right)\mathclose{}} = 01
+> \\ (\operatorname{pad}\circ \operatorname{flip})(1) &= {\operatorname{pad}\mathopen{}\left(0\right)\mathclose{}} = 00
+> \end{aligned}
+> \tag{3}$$
 
 > **NOTE:**
 >
-> **Example 6 (The order of a composition)** [Figure 3](#fig-function-composition) draws the two compositions of $\operatorname{flip}$ and $\operatorname{pad}$ from [Example 5](#exm-function-composition) on the strings 0 and 1. In [Figure 3 (a)](#fig-flip-after-pad), $\operatorname{pad}$ acts first. [Figure 3 (b)](#fig-pad-after-flip) takes them in the other order. The two compositions send 1 to different strings. The composition $\operatorname{flip} \circ \operatorname{pad}$ sends it to 01. The composition $\operatorname{pad} \circ \operatorname{flip}$ sends it to 00.
+> **Example 8 (The order of a composition)** [Figure 3](#fig-function-composition) draws the two compositions of $\operatorname{flip}$ and $\operatorname{pad}$ from [Example 7](#exm-function-composition) on the strings 0 and 1. In [Figure 3 (a)](#fig-flip-after-pad), $\operatorname{pad}$ acts first. [Figure 3 (b)](#fig-pad-after-flip) takes them in the other order. The two compositions send 1 to different strings. The composition $\operatorname{flip}\circ \operatorname{pad}$ sends it to 01. The composition $\operatorname{pad}\circ \operatorname{flip}$ sends it to 00.
 >
-> [![Three columns: pad sends 0 to 00 and 1 to 10, then flip sends 00 to 11 and 10 to 01.](../images/functions-flip-after-pad.svg)](../images/functions-flip-after-pad.svg "Figure 3 (a): \operatorname{flip} \circ \operatorname{pad}.")
+> [![Three columns: pad sends 0 to 00 and 1 to 10, then flip sends 00 to 11 and 10 to 01.](../images/functions-flip-after-pad.svg)](../images/functions-flip-after-pad.svg "Figure 3 (a): \operatorname{flip}\circ \operatorname{pad}.")
 >
-> \(a\) $\operatorname{flip} \circ \operatorname{pad}$.
+> \(a\) $\operatorname{flip}\circ \operatorname{pad}$.
 >
-> [![Three columns: flip sends 0 to 1 and 1 to 0, then pad sends 1 to 10 and 0 to 00.](../images/functions-pad-after-flip.svg)](../images/functions-pad-after-flip.svg "Figure 3 (b): \operatorname{pad} \circ \operatorname{flip}.")
+> [![Three columns: flip sends 0 to 1 and 1 to 0, then pad sends 1 to 10 and 0 to 00.](../images/functions-pad-after-flip.svg)](../images/functions-pad-after-flip.svg "Figure 3 (b): \operatorname{pad}\circ \operatorname{flip}.")
 >
-> \(b\) $\operatorname{pad} \circ \operatorname{flip}$.
+> \(b\) $\operatorname{pad}\circ \operatorname{flip}$.
 >
 > Figure 3: Two compositions of the same functions.
+
+> **NOTE:**
+>
+> **Example 9 (The length of a string written twice)** Take the length function $\operatorname{len}$ of [Example: Injective or not](../chapters/functions-as-relations.llms.md#exm-injective-or-not) and the function $\operatorname{dup}$ of [Exercise: Writing a string twice](../chapters/functions-as-relations.llms.md#exr-dup-odd), which writes a [string](https://morrison-lab.github.io/mcs/chapters/recursion.html#def-string) twice. For every string $s \in {\mathopen{}\left\{0, 1\right\}\mathclose{}}^*$,
+>
+> $$(\operatorname{len}\circ \operatorname{dup})(s) = {\operatorname{len}\mathopen{}\left({\operatorname{dup}\mathopen{}\left(s\right)\mathclose{}}\right)\mathclose{}} = 2 {\operatorname{len}\mathopen{}\left(s\right)\mathclose{}}.
+> \tag{4}$$
+>
+> So the [composition](https://morrison-lab.github.io/mcs/chapters/functions.html#def-composition) $\operatorname{len}\circ \operatorname{dup}$ doubles the length of a string.
+
+> **NOTE:**
+>
+> **Example 10 (Beating the element that beats you)** Let $b$ be the [function](https://morrison-lab.github.io/mcs/chapters/functions.html#def-function) of [Example: Relations that are functions and relations that are not](../chapters/functions-as-relations.llms.md#exm-function-or-not), whose [graph](https://morrison-lab.github.io/mcs/chapters/functions.html#def-graph) is $B$. By [Theorem 2](#thm-composition-graph) and [Example: Powers of “beats”](../chapters/relation-composition.llms.md#exm-relation-power), the graph of $b \circ b$ is $B^2 = {B^{-1}}$. By [Theorem 1](#thm-inverse-bijective), ${B^{-1}}$ is also the graph of the [inverse function](https://morrison-lab.github.io/mcs/chapters/functions.html#def-inverse-function) ${b^{-1}}$ of [Example 4](#exm-inverse-game). By [Theorem: Functions are relations with one output per input](../chapters/functions-as-relations.llms.md#thm-function-relation), only one function has that graph, so
+>
+> $$b \circ b = {b^{-1}}.
+> \tag{5}$$
+>
+> So for each $a \in G$, the element that $a$’s victim beats is the element that beats $a$.
 
 # Definitions on this page
 

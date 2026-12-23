@@ -6,7 +6,7 @@ Deterministic finite automata, their languages, dead states and complements, and
 
 Published
 
-Last modified: 2026-12-23 09:44:27 (PST)
+Last modified: 2026-12-23 09:53:36 (PST)
 
 What this page builds on in CSCI 201: arrows lead from earlier topics to this page's topics, in bold. A solid arrow joins two CSCI 201 topics in the order the notes teach them. A dashed arrow is an inferred link: the later topic uses the earlier one, but no syllabus or catalog description links them. Each box's color names the notes site that teaches it: blue for Math for Computer Science and orange for Discrete Structures for Computing. See the [full topic map](https://morrison-lab.github.io/csci201/chapters/topic-map.html).
 
@@ -30,7 +30,7 @@ flowchart TB
 
 > **NOTE:**
 >
-> Accepting a string when the machine ends in an accepting state follows the course’s handout on graph extensions. Languages, dead states and complements are added here. The notes do not cover nondeterministic automata or regular expressions, so these pages do not either. The examples, the exercises and the proofs are new.
+> Accepting a string when the machine ends in an accepting state follows the course’s handout on graph extensions. The idea that [distinguishable strings need different states](#thm-distinguishable-states), and so [give a least number of states](#cor-fewest-states), comes from Kameron Decker Harris’s Fall 2026 lecture notes on automata. Languages, dead states and complements are added here. The notes do not cover nondeterministic automata or regular expressions, so these pages do not either. The examples, the exercises and the proofs are new.
 
 # 1 Deterministic finite automata
 
@@ -246,6 +246,92 @@ flowchart TB
 >
 > Figure 5: The DFA $T$, which accepts the strings whose number of $\mathtt{0}$s leaves remainder 2 when divided by 3.
 
+# 3 Counting the states a language needs
+
+> **NOTE:**
+>
+> **Exercise 3 (Telling two rejected strings apart)** The [DFA](#def-dfa) $T$ of [Example 8](#exm-zeros-mod-3) [accepts](#def-accept) the [strings](https://morrison-lab.github.io/mcs/chapters/recursion.html#def-string) whose number of $\mathtt{0}$s has remainder 2 when it is divided by 3. It rejects both $\mathtt{0}$ and $\mathtt{1}$. For a string $z$, let $\mathtt{0}z$ be the string $\mathtt{0}$ followed by $z$, and let $\mathtt{1}z$ be the string $\mathtt{1}$ followed by $z$.
+>
+> Find a string $z$ such that $T$ accepts exactly one of $\mathtt{0}z$ and $\mathtt{1}z$.
+
+> **NOTE:**
+>
+> *Solution 3*. Take $z = \mathtt{0}$. The string $\mathtt{00}$ has two $\mathtt{0}$s, so $T$ [accepts](#def-accept) it. The string $\mathtt{10}$ has one $\mathtt{0}$, so $T$ rejects it.
+>
+> If $T$ were in the same state after $\mathtt{0}$ as after $\mathtt{1}$, reading one more $\mathtt{0}$ would give the same answer both times. So $T$ is in different states after $\mathtt{0}$ and after $\mathtt{1}$, even though it rejects both.
+
+> **NOTE:**
+>
+> **Definition 6 (Distinguishable strings)** Let $L$ be a [language](#def-formal-language) over an [alphabet](https://morrison-lab.github.io/mcs/chapters/recursion.html#def-alphabet) $\Sigma$. For two [strings](https://morrison-lab.github.io/mcs/chapters/recursion.html#def-string) $u$ and $z$ over $\Sigma$, let $u z$ be the string $u$ followed by the string $z$. Two strings $u$ and $v$ over $\Sigma$ are **[distinguishable](https://en.wiktionary.org/wiki/distinguishable)** by $L$ if there is a string $z \in \Sigma^*$ such that exactly one of the strings $u z$ and $v z$ is in $L$. Such a string $z$ is called a *distinguishing extension* of $u$ and $v$ [\[3\]](#ref-wikipedia_myhill_nerode_theorem).
+
+> **NOTE:**
+>
+> **Example 9 (Three strings, distinguishable in pairs)** Let $Z$ be the [language of the DFA](#def-automaton-language) $T$ of [Example 8](#exm-zeros-mod-3). Every two of $\lambda$, $\mathtt{0}$, and $\mathtt{00}$ are [distinguishable](#def-distinguishable) by $Z$:
+>
+> |     $u$      |      $v$      |     $z$      | $u z \in Z$?     | $v z \in Z$?       |
+> |:------------:|:-------------:|:------------:|:-----------------|:-------------------|
+> |  $\lambda$   | $\mathtt{0}$  | $\mathtt{0}$ | $\mathtt{0}$: no | $\mathtt{00}$: yes |
+> |  $\lambda$   | $\mathtt{00}$ |  $\lambda$   | $\lambda$: no    | $\mathtt{00}$: yes |
+> | $\mathtt{0}$ | $\mathtt{00}$ |  $\lambda$   | $\mathtt{0}$: no | $\mathtt{00}$: yes |
+>
+> Table 1: Distinguishing extensions.
+
+> **NOTE:**
+>
+> **Example 10 (Two strings that are not distinguishable)** The strings $\mathtt{0}$ and $\mathtt{0000}$ are not [distinguishable](#def-distinguishable) by $Z$, the [language of the DFA](#def-automaton-language) $T$. Let $z \in {\mathopen{}\left\{\mathtt{0}, \mathtt{1}\right\}\mathclose{}}^*$. Then $\mathtt{0000} z$ has three more $\mathtt{0}$s than $\mathtt{0} z$, so the two numbers of $\mathtt{0}$s have the same remainder when they are divided by 3. So $\mathtt{0} z$ and $\mathtt{0000} z$ are both in $Z$ or both not in $Z$.
+
+> **NOTE:**
+>
+> **Exercise 4 (The end states of three strings)** [Example 9](#exm-distinguishable) shows that every two of the strings $\lambda$, $\mathtt{0}$, and $\mathtt{00}$ are [distinguishable](#def-distinguishable).
+>
+> At which state does the [DFA](#def-dfa) $T$ of [Figure 5](#fig-zeros-mod-3) end on each of the three strings?
+
+> **NOTE:**
+>
+> *Solution 4*. $T$ ends at $t_0$ on $\lambda$, at $t_1$ on $\mathtt{0}$, and at $t_2$ on $\mathtt{00}$. The three states are different.
+
+> **NOTE:**
+>
+> **Theorem 3 (Two distinguishable strings have different end states)** Let $M = (S, \Sigma, \delta, s_0, F)$ be a [DFA](#def-dfa), and let $u$ and $v$ be two strings that are [distinguishable](#def-distinguishable) by the [language of](#def-automaton-language) $M$. Then the states that $M$ reaches on $u$ and $v$ are different:
+>
+> $$\delta^*(s_0, u) \ne \delta^*(s_0, v).
+> \tag{1}$$
+
+> **NOTE:**
+>
+> *Proof*. We use [proof by contradiction](https://morrison-lab.github.io/mcs/chapters/contrapositive-contradiction.html#def-proof-by-contradiction). Suppose that $M$ reaches the same state $s$ on $u$ and on $v$, and let $z$ be any string over $\Sigma$.
+>
+> By [Theorem: A run ends where the extended transition function says](../chapters/automata.llms.md#thm-run-last), the state that $M$ reaches on a string is the last state of its [run](../chapters/automata.llms.md#def-run) on that string. The run on $u z$ is the run on $u$, which ends at $s$, followed by reading $z$ from $s$. The run on $v z$ is the run on $v$, which also ends at $s$, followed by reading $z$ from $s$. So $M$ reaches the same state on $u z$ and on $v z$.
+
+> **NOTE:**
+>
+> *Proof* (continued). Let $t$ be the state that $M$ reaches on $u z$ and on $v z$. If $t$ is accepting, then both strings are in the [language of](#def-automaton-language) $M$. If $t$ is not accepting, then neither is. So no string $z$ puts exactly one of $u z$ and $v z$ in the language of $M$, which contradicts that $u$ and $v$ are [distinguishable](#def-distinguishable).
+
+> **NOTE:**
+>
+> **Exercise 5 (A smaller machine for the same job)** A programmer wants a [DFA](#def-dfa) with only two states that has the same [language](#def-automaton-language) as the DFA $T$ of [Example 8](#exm-zeros-mod-3).
+>
+> Explain why no such DFA exists, using the strings $\lambda$, $\mathtt{0}$, and $\mathtt{00}$.
+
+> **NOTE:**
+>
+> *Solution 5*. Suppose, for [contradiction](https://morrison-lab.github.io/mcs/chapters/contrapositive-contradiction.html#def-proof-by-contradiction), that a [DFA](#def-dfa) with two states has the same [language](#def-automaton-language) as $T$. By the pigeonhole principle ([Theorem 8 in Counting (Mathematics for Computational Sciences)](https://morrison-lab.github.io/mcs/chapters/counting.html#thm-pigeonhole)), the DFA reaches the same state on two of the three strings. By [Example 9](#exm-distinguishable), those two strings are [distinguishable](#def-distinguishable) by its language. So by [Theorem 3](#thm-distinguishable-states), the DFA reaches different states on them, which is a contradiction.
+
+> **NOTE:**
+>
+> **Corollary 1 (A DFA has at least as many states as strings that are distinguishable in pairs)** Let $M$ be a [DFA](#def-dfa) with set of states $S$, and suppose that every two of $n$ given strings are [distinguishable](#def-distinguishable) by the [language of](#def-automaton-language) $M$. Then by [Theorem 3](#thm-distinguishable-states), $M$ has at least $n$ states:
+>
+> $${\mathopen{}\left|S\right|\mathclose{}} \ge n.
+> \tag{2}$$
+
+> **NOTE:**
+>
+> *Proof*. By [Theorem 3](#thm-distinguishable-states), $M$ reaches different states on every two of the $n$ strings. So $M$ reaches $n$ different states.
+
+> **NOTE:**
+>
+> **Example 11 (Three states are the fewest for counting modulo 3)** By [Example 9](#exm-distinguishable), every two of the strings $\lambda$, $\mathtt{0}$, and $\mathtt{00}$ are [distinguishable](#def-distinguishable) by the [language of](#def-automaton-language) $T$. So by [Corollary 1](#cor-fewest-states), every [DFA](#def-dfa) with this [language](#def-formal-language) has at least three states. The DFA $T$ has exactly three, so no DFA with the same language has fewer states than $T$.
+
 > **NOTE:**
 >
 > - **After this:** [CSCI 401](https://web4u.banner.wwu.edu/pls/wwis/bwckctlg.p_disp_course_detail?cat_term_in=202710&subj_code_in=CSCI&crse_numb_in=401), [CSCI 510](https://web4u.banner.wwu.edu/pls/wwis/bwckctlg.p_disp_course_detail?cat_term_in=202710&subj_code_in=CSCI&crse_numb_in=510), [CSCI 450](https://web4u.banner.wwu.edu/pls/wwis/bwckctlg.p_disp_course_detail?cat_term_in=202710&subj_code_in=CSCI&crse_numb_in=450)
@@ -259,6 +345,7 @@ flowchart TB
 - [Definition 3 (Language)](#def-formal-language)
 - [Definition 4 (Language of an automaton)](#def-automaton-language)
 - [Definition 5 (Dead state)](#def-dead-state)
+- [Definition 6 (Distinguishable strings)](#def-distinguishable)
 
 # References
 
@@ -269,5 +356,9 @@ Wikipedia contributors, “Deterministic finite automaton — Wikipedia, the fre
 \[2\]
 
 Wikipedia contributors, “Formal language — Wikipedia, the free encyclopedia.” 2026. Available: <https://en.wikipedia.org/wiki/Formal_language>
+
+\[3\]
+
+Wikipedia contributors, “Myhill–Nerode theorem — Wikipedia, the free encyclopedia.” 2026. Available: <https://en.wikipedia.org/wiki/Myhill%E2%80%93Nerode_theorem>
 
 Back to top
