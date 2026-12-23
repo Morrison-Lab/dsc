@@ -65,6 +65,14 @@ The examples and the exercises are new.
 
 {{< include _subfiles/graphs/_euler-formula_exm.qmd >}}
 
+{{< slidebreak >}}
+
+{{< include _subfiles/graphs/_soccer-panels_exr.qmd >}}
+
+{{< slidebreak >}}
+
+{{< include _subfiles/graphs/_soccer-panels_sol.qmd >}}
+
 # Graphs that are not planar {#sec-nonplanar}
 
 {{< include _subfiles/graphs/_planar-edge-bound_thm.qmd >}}
@@ -88,6 +96,14 @@ The examples and the exercises are new.
 {{< slidebreak >}}
 
 {{< include _subfiles/graphs/_kuratowski_rem.qmd >}}
+
+{{< slidebreak >}}
+
+{{< include _subfiles/graphs/_k34-nonplanar_exr.qmd >}}
+
+{{< slidebreak >}}
+
+{{< include _subfiles/graphs/_k34-nonplanar_sol.qmd >}}
 
 {{< slidebreak >}}
 

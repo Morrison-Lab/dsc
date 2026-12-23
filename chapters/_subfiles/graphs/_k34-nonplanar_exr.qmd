@@ -1,0 +1,8 @@
+::: {#exr-k34-nonplanar}
+#### Three printers and four computers
+
+An office wants a separate cable from each of its 3 printers to each of its 4 computers.
+
+Explain why no drawing of this network in the plane keeps every two cables from crossing.
+
+:::

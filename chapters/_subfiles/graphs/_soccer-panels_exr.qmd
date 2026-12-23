@@ -1,0 +1,14 @@
+::: {#exr-soccer-panels}
+#### Counting the panels of a soccer ball
+
+The seams of a classic soccer ball form a [connected graph](#def-connected)
+with 60 [vertices](#def-graph-vertices-edges),
+where the seams meet,
+and 90 [edges](#def-graph-vertices-edges).
+Cutting a hole in one panel and stretching the ball flat gives a [plane drawing](#def-planar-graph) of this [graph](#def-graph-vertices-edges).
+Each panel becomes one [face](#def-face) of the drawing,
+and the panel with the hole becomes the outer face.
+
+How many panels does the ball have?
+
+:::

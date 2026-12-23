@@ -1,0 +1,18 @@
+::: {#sol-k34-nonplanar}
+
+The printers, computers, and cables form the [complete bipartite graph](#def-complete-bipartite) $K_{3,4}$,
+which has $n = 3 + 4 = 7$ [vertices](#def-graph-vertices-edges) and $m = 3 \cdot 4 = 12$ [edges](#def-graph-vertices-edges).
+Every edge joins a printer to a computer,
+so a [cycle](#def-graph-cycle) alternates between the two kinds
+and has an even number of edges, never three.
+
+A drawing with no crossings would make $K_{3,4}$ [planar](#def-planar-graph).
+Then @thm-triangle-free-edge-bound would give $12 \le 2 \cdot 7 - 4 = 10$,
+which is false.
+
+There is also a shorter argument.
+Without one of the computers, the [graph](#def-graph-vertices-edges) is $K_{3,3}$,
+so a drawing of $K_{3,4}$ with no crossings would hold one of $K_{3,3}$,
+and @cor-k33-nonplanar says that there is none.
+
+:::
