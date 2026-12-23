@@ -4,10 +4,10 @@
 Two clubs each pass news by phone along a [rooted tree](#def-rooted-tree).
 The first club has 4 members,
 and the second has 5.
-The clubs merge,
-and a new president calls the two members who used to hear the news first.
+The clubs merge.
+Someone from neither club joins as president,
+and calls the two members who used to hear the news first.
 
-How many members does the new phone [tree](#def-tree) have,
-and how many calls does it make? <!-- multipart-ok: one count of the same tree, by vertices and by edges -->
+How many calls does it now take to reach everyone?
 
 :::

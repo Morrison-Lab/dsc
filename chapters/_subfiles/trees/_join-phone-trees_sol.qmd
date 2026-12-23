@@ -1,8 +1,10 @@
 ::: {#sol-join-phone-trees}
 
-$1 + 4 + 5 = 10$ members are in the joined [tree](#def-tree).
-By @thm-tree-edges, the old trees make $3$ and $4$ calls.
+By @thm-tree-edges, the old phone [trees](#def-tree) need $3$ and $4$ calls.
 The president makes $2$ more,
-so the new tree makes $3 + 4 + 2 = 9$ calls.
+so it takes $3 + 4 + 2 = 9$ calls.
+
+The merged club has $1 + 4 + 5 = 10$ members,
+so the answer is again one less than the number of members.
 
 :::

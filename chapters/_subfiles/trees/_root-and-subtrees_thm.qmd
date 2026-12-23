@@ -4,7 +4,8 @@
 Let $c_1, \ldots, c_j$ be the [children](#def-tree-child) of the root $r$ of a [rooted tree](#def-rooted-tree) $T$,
 and let $T_i$ be the [subtree](#def-subtree) of $T$ rooted at $c_i$.
 Each [vertex](#def-graph-vertices-edges) other than $r$ is in exactly one $T_i$.
-Each [edge](#def-graph-vertices-edges) that does not have $r$ as an endpoint is in exactly one $T_i$ too.
+Each [edge](#def-graph-vertices-edges) of $T$ either joins $r$ to one of its $j$ children
+or is in exactly one $T_i$.
 If $T$ has $n$ vertices and $T_i$ has $n_i$, then
 
 $$
@@ -20,12 +21,16 @@ $$ {#eq-root-and-subtrees}
 **[Vertices](#def-graph-vertices-edges).**
 Let $v \ne r$ be a vertex,
 and let $r, x_1, \ldots, x_k = v$ be the [path](#def-graph-path) from $r$ to $v$.
-By @thm-tree-paths, it is the only one.
-Its second vertex $x_1$ is a [child](#def-tree-child) of $r$, say $c_i$.
-So $v$ is $c_i$ or a [descendant](#def-descendant) of $c_i$,
-and $v$ is in $T_i$.
-The path does not go through any other child of $r$,
-so $v$ is in no other [subtree](#def-subtree).
+By @thm-tree-paths, it is the only one,
+and the path from $r$ to each $x_m$ is $r, x_1, \ldots, x_m$.
+So the [parent](#def-tree-parent) of $x_1$ is $r$,
+and the parent of each later $x_m$ is $x_{m - 1}$,
+which is not $r$.
+So $x_1$ is the only [child](#def-tree-child) of $r$ on the path.
+Let $c_i$ be that child.
+Then $v$ is in $T_i$ and in no other [subtree](#def-subtree) $T_1, \ldots, T_j$.
+
+Counting $r$ and the vertices of each $T_i$ gives @eq-root-and-subtrees.
 
 :::
 
@@ -34,12 +39,18 @@ so $v$ is in no other [subtree](#def-subtree).
 ::: {.proof name="continued"}
 
 **[Edges](#def-graph-vertices-edges).**
-Take an edge that does not have $r$ as an endpoint.
-By @lem-parent-edge, it joins a [vertex](#def-graph-vertices-edges) $w$ to its [parent](#def-tree-parent) $u$.
-Since $u \ne r$,
-$u$ is in exactly one [subtree](#def-subtree) $T_i$.
-The [path](#def-graph-path) from $r$ to $w$ is the path from $r$ to $u$ followed by $w$,
-so $w$ is in $T_i$ too,
-and the edge is in $T_i$ and in no other subtree.
+By @lem-parent-edge, each edge joins a [vertex](#def-graph-vertices-edges) $w$ to its [parent](#def-tree-parent) $u$.
+
+- If $u = r$,
+  then $w$ is a [child](#def-tree-child) of $r$,
+  and the edge joins $r$ to that child.
+- If $u \ne r$,
+  then $u$ is in exactly one [subtree](#def-subtree) $T_i$.
+  The [path](#def-graph-path) from $r$ to $w$ goes through $u$,
+  so $w$ is in $T_i$ too.
+  So the edge is in $T_i$ and in no other subtree.
+
+Each [child](#def-tree-child) of $r$ is joined to $r$ by one edge,
+so exactly $j$ edges join $r$ to its children.
 
 :::
