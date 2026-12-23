@@ -1,6 +1,6 @@
 ::: {#sol-extra-pipe}
 
-One [cycle](#def-graph-cycle) is $p, q, s, t, p$.
+The new [graph](#def-graph-vertices-edges) has the [cycle](#def-graph-cycle) $p, q, s, t, p$.
 By @thm-tree-paths, $p, q, s, t$ is the only [path](#def-graph-path) from $p$ to $t$ in $P$,
 and the new pipe leads from $t$ back to $p$.
 

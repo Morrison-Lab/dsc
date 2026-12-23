@@ -3,6 +3,6 @@
 
 Take the town [graph](#def-graph-vertices-edges) with the [adjacency list](#def-adjacency-list) of @exm-bfs-tree.
 
-Find the [edges](#def-graph-vertices-edges) of its [breadth-first search tree](#def-bfs-tree) from $d$.
+Find the [edges](#def-graph-vertices-edges) of the town graph's [breadth-first search tree](#def-bfs-tree) from $d$.
 
 :::
