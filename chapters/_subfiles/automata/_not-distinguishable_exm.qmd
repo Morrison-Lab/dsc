@@ -1,0 +1,13 @@
+::: {#exm-not-distinguishable}
+#### Two strings that are not distinguishable
+
+The strings $\mathtt{0}$ and $\mathtt{0000}$ are not [distinguishable](#def-distinguishable) by $Z$, the [language of the DFA](#def-automaton-language) $T$.
+Let $z \in \set{\mathtt{0}, \mathtt{1}}^*$.
+Then $\mathtt{0000} z$ has three more $\mathtt{0}$s than $\mathtt{0} z$,
+so the two numbers of $\mathtt{0}$s have the same remainder
+when they are divided by 3.
+So $\mathtt{0} z$ and $\mathtt{0000} z$ are both in $Z$ or both not in $Z$.
+
+<!-- no-figure: a one-step argument about remainders, with nothing to plot -->
+
+:::

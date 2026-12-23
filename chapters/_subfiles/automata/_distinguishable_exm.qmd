@@ -1,0 +1,17 @@
+::: {#exm-distinguishable}
+#### Three strings, distinguishable in pairs
+
+Let $Z$ be the [language of the DFA](#def-automaton-language) $T$ of @exm-zeros-mod-3.
+Every two of $\lambda$, $\mathtt{0}$, and $\mathtt{00}$ are [distinguishable](#def-distinguishable) by $Z$:
+
+| $u$ | $v$ | $z$ | $u z \in Z$? | $v z \in Z$? |
+|:---:|:---:|:---:|:---|:---|
+| $\lambda$ | $\mathtt{0}$ | $\mathtt{0}$ | $\mathtt{0}$: no | $\mathtt{00}$: yes |
+| $\lambda$ | $\mathtt{00}$ | $\lambda$ | $\lambda$: no | $\mathtt{00}$: yes |
+| $\mathtt{0}$ | $\mathtt{00}$ | $\lambda$ | $\mathtt{0}$: no | $\mathtt{00}$: yes |
+
+: Distinguishing extensions. {#tbl-distinguishable}
+
+<!-- no-figure: the table lists every pair of the three strings, so there is nothing further to plot -->
+
+:::

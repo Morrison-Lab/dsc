@@ -1,0 +1,10 @@
+::: {#sol-two-states}
+
+Suppose, for [contradiction](@mcs:def-proof-by-contradiction),
+that a [DFA](#def-dfa) with two states has the same [language](#def-automaton-language) as $T$.
+By the pigeonhole principle (@mcs:thm-pigeonhole), the DFA reaches the same state on two of the three strings.
+By @exm-distinguishable, those two strings are [distinguishable](#def-distinguishable) by its language.
+So by @thm-distinguishable-states, the DFA reaches different states on them,
+which is a contradiction.
+
+:::

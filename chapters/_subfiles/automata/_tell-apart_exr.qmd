@@ -1,0 +1,13 @@
+::: {#exr-tell-apart}
+#### Telling two rejected strings apart
+
+The [DFA](#def-dfa) $T$ of @exm-zeros-mod-3 [accepts](#def-accept) the [strings](@mcs:def-string)
+whose number of $\mathtt{0}$s has remainder 2
+when it is divided by 3.
+It rejects both $\mathtt{0}$ and $\mathtt{1}$.
+For a string $z$, let $\mathtt{0}z$ be the string $\mathtt{0}$ followed by $z$,
+and let $\mathtt{1}z$ be the string $\mathtt{1}$ followed by $z$.
+
+Find a string $z$ such that $T$ accepts exactly one of $\mathtt{0}z$ and $\mathtt{1}z$.
+
+:::
