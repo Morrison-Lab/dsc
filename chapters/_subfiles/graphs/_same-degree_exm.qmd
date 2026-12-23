@@ -9,7 +9,8 @@ because its two [parallel edges](#def-parallel-edges) keep it from being [simple
 ::: {#fig-three-degrees}
 
 ![](../images/graphs-three-degrees.svg){fig-alt="Three vertices in a row, named x, y, and z.
-Two edges join x and y, and one edge joins y and z." width="50%"}
+Two edges join x and y,
+and one edge joins y and z." width="50%"}
 
 A [graph](#def-graph-vertices-edges) that is not [simple](#def-simple-graph).
 Its vertices $x$, $y$, and $z$ have [degrees](#def-degree) $2$, $3$, and $1$.

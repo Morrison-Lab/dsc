@@ -23,7 +23,9 @@ so each degree is one of the $n$ numbers $0, 1, \ldots, n - 1$.
 
 A vertex of degree $n - 1$ is a neighbor of every other vertex,
 so no other vertex has degree $0$.
-So $0$ and $n - 1$, which are different numbers, are not both degrees of vertices.
+So $0$ and $n - 1$ are not both degrees of vertices.
+They are different numbers,
+because $n \ge 2$.
 
 So the degrees of the $n$ vertices take at most $n - 1$ different values.
 By @mcs:thm-pigeonhole, two different vertices have the same degree.

@@ -20,7 +20,8 @@ We prove by induction on $h$ (@mcs:def-proof-by-induction)
 that every [$m$-ary tree](#def-m-ary-tree) of [height](#def-tree-height) at most $h$ has at most $m^h$ [leaves](#def-tree-leaf).
 
 **Base case.**
-A tree of height $0$ is a single vertex, which is a leaf,
+A tree of height $0$ is a single vertex,
+which is a leaf,
 and $m^0$ is $1$. <!-- hybrid-ok: compares the count of one leaf with its bound -->
 
 :::
@@ -32,8 +33,10 @@ and $m^0$ is $1$. <!-- hybrid-ok: compares the count of one leaf with its bound 
 **Inductive step.**
 Suppose that every [$m$-ary tree](#def-m-ary-tree) of [height](#def-tree-height) at most $h$ has at most $m^h$ [leaves](#def-tree-leaf),
 and let $T$ be an $m$-ary tree of height at most $h + 1$.
-If the root of $T$ has no children, then $T$ has only one leaf.
-A power of a positive integer is at least $1$, so the bound holds.
+If the root of $T$ has no children,
+then $T$ has only one leaf.
+A power of a positive integer is at least $1$,
+so the bound holds.
 
 :::
 
@@ -41,7 +44,8 @@ A power of a positive integer is at least $1$, so the bound holds.
 
 ::: {.proof name="continued"}
 
-If the root of $T$ has children, then it is not a [leaf](#def-tree-leaf),
+If the root of $T$ has children,
+then it is not a [leaf](#def-tree-leaf),
 so each leaf of $T$ is a leaf of the [subtree](#def-subtree) rooted at one of the root's children.
 The [level](#def-tree-level) of each vertex in such a subtree is one less than its level in $T$,
 so the subtree is an [$m$-ary tree](#def-m-ary-tree) of [height](#def-tree-height) at most $h$.

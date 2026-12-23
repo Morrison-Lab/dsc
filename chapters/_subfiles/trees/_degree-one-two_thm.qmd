@@ -18,7 +18,8 @@ $$ {#eq-degree-one-two}
 A [path](#def-graph-path) in $T$ visits no vertex twice,
 so its length is less than the number of vertices.
 So $T$ has a path of the largest possible length, $v_0, v_1, \ldots, v_k$.
-A [tree](#def-tree) is [connected](#def-connected), and $T$ has at least two vertices,
+A [tree](#def-tree) is [connected](#def-connected),
+and $T$ has at least two vertices,
 so there is a path between two different vertices.
 The longest path is at least as long,
 so it has at least one [edge](#def-graph-vertices-edges),

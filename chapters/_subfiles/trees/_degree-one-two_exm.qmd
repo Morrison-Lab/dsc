@@ -12,7 +12,8 @@ but [the degrees add up to an even number](#thm-handshake).
 
 ![](../images/trees-path-star.svg){fig-alt="Two trees with five vertices each.
 On the left, the vertices form a row, and the two vertices at its ends are shaded.
-On the right, one vertex in the center is joined to the four others, and those four are shaded." width="75%"}
+On the right, one vertex in the center is joined to the four others,
+and those four are shaded." width="75%"}
 
 Two [trees](#def-tree) with five vertices, with the vertices of [degree](#def-degree) $1$ shaded.
 
