@@ -16,7 +16,7 @@ Drawings without crossings, Euler’s formula, and coloring planar graphs
 
 Published
 
-Last modified: 2026-12-23 10:25:09 (PST)
+Last modified: 2026-12-23 10:36:17 (PST)
 
 > **NOTE:**
 >
