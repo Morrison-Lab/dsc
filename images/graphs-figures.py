@@ -237,6 +237,26 @@ finish(fig, ax, "graphs-bipartite-columns.svg", (-1.0, 3.4), (-1.2, 2.9))
 # The project-assignment graph: students on the left, projects on the right
 # (exm-matching, exm-hall-condition, exm-hall-fails).
 SHADE = "#d0d0d0"
+
+# The office graph, its induced subgraph on b, c, d, and e, and a subgraph on the same
+# vertices that leaves out one edge (exm-induced-subgraph).
+KEPT = ["b", "c", "d", "e"]
+KEPT_EDGES = [e for e in OFFICE_EDGES if e[0] in KEPT and e[1] in KEPT]
+fig, ax = plt.subplots(figsize=(8.6, 2.6), dpi=200)
+for dx, labels, edges in [
+    (0, list(OFFICE), OFFICE_EDGES),
+    (5.2, KEPT, KEPT_EDGES),
+    (9.0, KEPT, [e for e in KEPT_EDGES if e != ("b", "c")]),
+]:
+    spots = {k: (OFFICE[k][0] + dx, OFFICE[k][1]) for k in labels}
+    for label, xy in spots.items():
+        fc = SHADE if label in KEPT else "white"
+        ax.add_patch(Circle(xy, NODE_RADIUS, fill=True, fc=fc, ec="black", lw=1.4, zorder=2))
+        ax.text(xy[0], xy[1], label, ha="center", va="center", fontsize=13, zorder=3)
+    for u, v in edges:
+        edge(ax, spots[u], spots[v])
+finish(fig, ax, "graphs-induced.svg", (-0.6, 12.8), (-0.6, 2.6))
+
 R = 0.42
 STUDENTS = {"Ana": (0, 3.3), "Ben": (0, 2.2), "Cal": (0, 1.1), "Dee": (0, 0)}
 PROJECTS = {"1": (3.0, 3.3), "2": (3.0, 2.2), "3": (3.0, 1.1), "4": (3.0, 0)}
