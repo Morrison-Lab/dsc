@@ -7,16 +7,19 @@ as for the length of a list (@mcs:def-list-length),
 so that $a \sim b$ means $\lenf{a} = \lenf{b}$.
 
 **Reflexive.**
-For each word $a$, $\lenf{a} = \lenf{a}$, so $a \sim a$, and $\sim$ is [reflexive](#def-reflexive). <!-- check-tautological-equations: allow -->
+For each word $a$, $\lenf{a} = \lenf{a}$, so $a \sim a$, <!-- check-tautological-equations: allow -->
+and $\sim$ is [reflexive](#def-reflexive).
 
 **Symmetric.**
 If $\lenf{a} = \lenf{b}$, then $\lenf{b} = \lenf{a}$,
-so $a \sim b$ implies $b \sim a$, and $\sim$ is [symmetric](#def-symmetric-relation).
+so $a \sim b$ implies $b \sim a$,
+and $\sim$ is [symmetric](#def-symmetric-relation).
 
 **Transitive.**
 If $\lenf{a} = \lenf{b}$ and $\lenf{b} = \lenf{c}$,
 then $\lenf{a} = \lenf{c}$ (@mds:thm-equal-trans),
-so $a \sim b$ and $b \sim c$ imply $a \sim c$, and $\sim$ is [transitive](#def-transitive).
+so $a \sim b$ and $b \sim c$ imply $a \sim c$,
+and $\sim$ is [transitive](#def-transitive).
 
 @fig-same-length draws $\sim$ on the set $K$ of @exr-same-length as a [directed graph](#def-relation-digraph).
 The arrow from each word to itself shows that $\sim$ is reflexive,
