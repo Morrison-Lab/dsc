@@ -13,7 +13,7 @@ Then $\sim$ is an equivalence relation (@def-equivalence-relation).
 
 ::: proof
 
-The steps of @exm-same-length work for any function in place of $\operatorname{len}$.
+The steps of @exm-same-length work for any function in place of $\len$.
 
 **Reflexive.**
 For each $a \in A$, $f(a) = f(a)$, so $a \sim a$.
