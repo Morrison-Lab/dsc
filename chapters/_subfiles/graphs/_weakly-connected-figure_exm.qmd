@@ -2,10 +2,8 @@
 #### Drawing the steps of a software project
 
 @fig-project-steps draws the [directed graph](#def-directed-graph) of @exm-weakly-connected.
-Without the arrowheads, every step can be reached from every other step,
-so the [graph](#def-graph-vertices-edges) is [weakly connected](#def-weakly-connected).
-No arrow starts at ship,
-so the graph is not [strongly connected](#def-strongly-connected).
+Arrows go both ways between code and test,
+but no arrow leads back from ship.
 
 ::: {#fig-project-steps}
 
