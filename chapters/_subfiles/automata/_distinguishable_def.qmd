@@ -2,9 +2,10 @@
 #### Distinguishable strings
 
 Let $L$ be a [language](#def-formal-language) over an [alphabet](@mcs:def-alphabet) $\Sigma$.
-Two [strings](@mcs:def-string) $u$ and $v$ over $\Sigma$ are **[distinguishable](https://en.wiktionary.org/wiki/distinguishable)** by $L$
+For two [strings](@mcs:def-string) $u$ and $z$ over $\Sigma$,
+let $u z$ be the string $u$ followed by the string $z$.
+Two strings $u$ and $v$ over $\Sigma$ are **[distinguishable](https://en.wiktionary.org/wiki/distinguishable)** by $L$
 if there is a string $z \in \Sigma^*$ such that exactly one of the strings $u z$ and $v z$ is in $L$.
-Here $u z$ is the string $u$ followed by the string $z$.
 Such a string $z$ is called a *distinguishing extension* of $u$ and $v$ [@wikipedia_myhill_nerode_theorem].
 
 :::
