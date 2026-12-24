@@ -6,7 +6,7 @@ Roots, parents and children, leaves, subtrees, levels and height, counting edges
 
 Published
 
-Last modified: 2026-12-24 05:46:49 (PST)
+Last modified: 2026-12-24 05:53:45 (PST)
 
 > **NOTE:**
 >
@@ -22,6 +22,8 @@ Last modified: 2026-12-24 05:46:49 (PST)
 > Siblings are left out. The first proof that a tree with $n$ vertices has $n - 1$ edges, the other proofs, the examples, and the exercises are new.
 
 # 1 Rooted trees
+
+## 1.1 Roots, parents, and children
 
 > **NOTE:**
 >
@@ -81,6 +83,8 @@ Last modified: 2026-12-24 05:46:49 (PST)
 > - If $w$ is not on this path, then $p_0, \ldots, p_m, w$ is a path from $r$ to $w$, since its vertices are all different and ${\mathopen{}\left\{u, w\right\}\mathclose{}}$ is an edge. By [Theorem: A tree has exactly one path between two vertices](../chapters/trees.llms.md#thm-tree-paths) it is the path from $r$ to $w$, so $u$ is the parent of $w$.
 > - If $w$ is on this path, then $w = p_i$ for some $i < m$. If $i = m - 1$, then $w$ is the parent of $u$. Suppose, for contradiction ([Definition 3 in Contrapositive and Contradiction (Mathematics for Computational Sciences)](https://morrison-lab.github.io/mcs/chapters/contrapositive-contradiction.html#def-proof-by-contradiction)), that $i \le m - 2$. Then $p_i, p_{i + 1}, \ldots, p_m, p_i$, whose last step uses the edge ${\mathopen{}\left\{u, w\right\}\mathclose{}}$, is a closed walk of length $m - i + 1 \ge 3$ whose vertices before the last one are all different. As in the proof of [Theorem: A tree has exactly one path between two vertices](../chapters/trees.llms.md#thm-tree-paths), its edges are all different, so it is a cycle ([Definition: Cycle](../chapters/walks.llms.md#def-graph-cycle)), which a tree does not have.
 
+## 1.2 Ancestors, descendants, and leaves
+
 > **NOTE:**
 >
 > **Definition 4 (Ancestor)** Let $T$ be a rooted tree ([Definition 1](#def-rooted-tree)) with root $r$, and let $v$ be a vertex of $T$. A vertex $u \ne v$ is an **[ancestor](https://en.wiktionary.org/wiki/ancestor)** of $v$ [\[1\]](#ref-wikipedia_tree_graph_theory) if $u$ is on the path ([Definition: Path](../chapters/walks.llms.md#def-graph-path)) from $r$ to $v$.
@@ -116,6 +120,8 @@ Last modified: 2026-12-24 05:46:49 (PST)
 > **NOTE:**
 >
 > **Example 7 (Internal vertices of the phone tree)** The internal vertices ([Definition 7](#def-internal-vertex)) of the phone tree ([Example 1](#exm-phone-tree)) are $a$, $b$, $d$ and $g$, the members who call someone. Each vertex of a rooted tree is either a leaf ([Definition 6](#def-tree-leaf)) or an internal vertex, and not both.
+
+## 1.3 Subtrees, levels, and height
 
 > **NOTE:**
 >
@@ -297,7 +303,7 @@ Last modified: 2026-12-24 05:46:49 (PST)
 
 > **NOTE:**
 >
-> **Example 14 (The phone tree is 3-ary)** In the phone tree of [Example 1](#exm-phone-tree), $a$ has 3 children, $b$ has 2, and $d$ and $g$ have 1 each. Every vertex has at most 3 children, so it is a 3-ary tree ([Definition 11](#def-m-ary-tree)).
+> **Example 14 (The phone tree is 3-ary)** In the phone [tree](../chapters/trees.llms.md#def-tree) of [Example 1](#exm-phone-tree), drawn in [Figure 1](#fig-phone), $a$ has 3 [children](#def-tree-child), $b$ has 2, and $d$ and $g$ have 1 each. Every vertex has at most 3 children, so it is a 3-ary tree ([Definition 11](#def-m-ary-tree)).
 
 > **NOTE:**
 >
@@ -308,6 +314,12 @@ Last modified: 2026-12-24 05:46:49 (PST)
 > **Example 15 (Which trees are full)** **Not full:** the internal vertices of the phone tree of [Example 14](#exm-m-ary-tree) have 3, 2, 1 and 1 children. They have different numbers of children, so it is not a full $m$-ary tree ([Definition 12](#def-full-m-ary-tree)) for any $m$.
 >
 > **Full:** the games of [Exercise 4](#exr-three-player-games) form a rooted tree, with the final game as the root. The children of a game in round 2 or later are the three games of the round before whose winners play in it. The children of a game in round 1 are its three players, which are the leaves ([Definition 6](#def-tree-leaf)). Every internal vertex is a game with exactly 3 children, so the tree is a full 3-ary tree.
+>
+> For a smaller case, [Figure 4](#fig-full-3-ary) draws the same kind of tree for a smaller tournament of 9 players.
+>
+> [![A rooted tree in three rows, labeled final, round 1 and players. The root, a black dot in the final row, has three black children in the round 1 row. Each of them has three white children in the players row, nine white dots in all.](../images/trees-full-3-ary.svg)](../images/trees-full-3-ary.svg "Figure 4: A knockout tournament of 9 players in three-player games, as a full 3-ary tree. Black dots are games and white dots are players.")
+>
+> Figure 4: A knockout tournament of 9 players in three-player games, as a [full 3-ary tree](#def-full-m-ary-tree). Black dots are games and white dots are players.
 
 > **NOTE:**
 >
