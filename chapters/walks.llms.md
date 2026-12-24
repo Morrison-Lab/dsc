@@ -6,7 +6,7 @@ Walks, trails, paths, circuits and cycles, counting walks, and connected graphs
 
 Published
 
-Last modified: 2026-12-23 12:03:54 (PST)
+Last modified: 2026-12-23 19:27:34 (PST)
 
 > **NOTE:**
 >
@@ -114,7 +114,7 @@ Last modified: 2026-12-23 12:03:54 (PST)
 >
 > **Theorem 2 (The number of walks of a given length is an entry of a power of the adjacency matrix )**  
 >
-> Let $G$ be a graph ([Definition: Graph](../chapters/graphs.llms.md#def-graph-vertices-edges)) or a directed graph ([Definition: Directed graph (digraph)](../chapters/graphs.llms.md#def-directed-graph)) with vertices $v_1, \ldots, v_n$ and adjacency matrix $A_G$ ([Definition: Adjacency matrix](../chapters/special-graphs.llms.md#def-adjacency-matrix)). For every integer $r \ge 1$, the entry in row $i$ and column $j$ of the power $A_G^r$ ([Definition 2 in Special Matrices, Quadratic Forms and Trace (Linear Algebra for Data Science)](https://morrison-lab.github.io/lads/linear-algebra-special-matrices.html#def-matrix-power)) is the number of walks ([Definition 1](#def-walk)) of length $r$ from $v_i$ to $v_j$.
+> Let $G$ be a graph ([Definition: Graph](../chapters/graphs.llms.md#def-graph-vertices-edges)) or a directed graph ([Definition: Directed graph (digraph)](../chapters/graphs.llms.md#def-directed-graph)) with vertices $v_1, \ldots, v_n$ and adjacency matrix $A_G$ ([Definition: Adjacency matrix](../chapters/special-graphs.llms.md#def-adjacency-matrix)). For every integer $r \ge 1$, the entry in row $i$ and column $j$ of the power $A_G^r$ ([Definition 2 in Special Matrices (Linear Algebra for Data Science)](https://morrison-lab.github.io/lads/linear-algebra-special-matrices.html#def-matrix-power)) is the number of walks ([Definition 1](#def-walk)) of length $r$ from $v_i$ to $v_j$.
 
 > **NOTE:**
 >
