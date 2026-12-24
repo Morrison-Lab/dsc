@@ -333,3 +333,30 @@ edge(ax, STEPS["code"], STEPS["test"], rad=-0.3, directed=True, radius=R)
 edge(ax, STEPS["test"], STEPS["code"], rad=-0.3, directed=True, radius=R)
 edge(ax, STEPS["test"], STEPS["ship"], directed=True, radius=R)
 finish(fig, ax, "graphs-project-steps.svg", (-0.7, 7.3), (-0.9, 0.9))
+
+# The complete graphs K_1 to K_5, side by side (exm-complete-small).
+fig, ax = plt.subplots(figsize=(7.2, 1.9), dpi=200)
+R = 0.16
+for n in range(1, 6):
+    cx = 2.2 * (n - 1)
+    if n == 1:
+        spots = [(cx, 0)]
+    else:
+        spots = [(cx + 0.7 * math.sin(2 * math.pi * k / n), 0.7 * math.cos(2 * math.pi * k / n)) for k in range(n)]
+    for xy in spots:
+        node(ax, xy, "", radius=R)
+    for i in range(n):
+        for j in range(i + 1, n):
+            edge(ax, spots[i], spots[j], radius=R)
+    ax.text(cx, -1.15, f"$K_{n}$", ha="center", fontsize=12)
+finish(fig, ax, "graphs-complete-small.svg", (-0.9, 9.7), (-1.4, 1.0))
+
+# The office graph with computer b and its three cables left out (exm-subgraph).
+fig, ax = plt.subplots(figsize=(4.4, 2.4), dpi=200)
+for label, xy in OFFICE.items():
+    if label != "b":
+        node(ax, xy, label)
+for u, v in OFFICE_EDGES:
+    if "b" not in (u, v):
+        edge(ax, OFFICE[u], OFFICE[v])
+finish(fig, ax, "graphs-office-minus-b.svg", (-0.6, 5.4), (-0.6, 2.6))

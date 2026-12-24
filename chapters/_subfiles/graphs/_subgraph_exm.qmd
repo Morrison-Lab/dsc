@@ -2,7 +2,8 @@
 #### Leaving out a computer
 
 Take the computer $b$ out of the office (@exm-office-graph), with its cables $\set{a, b}$, $\set{b, c}$ and $\set{b, d}$.
-What is left is a subgraph (@def-subgraph) of the office graph, with vertex set $\set{a, c, d, e, f}$ and the five edges
+What is left, drawn in @fig-office-minus-b, is a [subgraph](#def-subgraph) of the office [graph](#def-graph-vertices-edges),
+with [vertex](#def-graph-vertices-edges) set $\set{a, c, d, e, f}$ and the five [edges](#def-graph-vertices-edges)
 
 $$
 \set{a, c}, \set{c, e}, \set{d, e}, \set{d, f}, \set{e, f}.
@@ -10,5 +11,14 @@ $$
 
 Taking out $b$ but keeping the edge $\set{b, d}$ would not give a subgraph,
 since one endpoint of that edge would not be a vertex.
+
+::: {#fig-office-minus-b}
+
+![](../images/graphs-office-minus-b.svg){fig-alt="Five labeled points: a on the left, c and e along the bottom, d above e, and f on the right.
+Lines join a to c, c to e, e to d, d to f and e to f, so d, e and f form a triangle." width="60%"}
+
+The office [graph](#def-graph-vertices-edges) with computer $b$ and its three cables taken out.
+
+:::
 
 :::

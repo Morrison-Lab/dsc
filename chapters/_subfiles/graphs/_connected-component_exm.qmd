@@ -1,7 +1,7 @@
 ::: {#exm-connected-component}
 #### The components of the cut office
 
-The graph $H$ of @exr-cut-cables has two connected components (@def-connected-component):
+The [graph](#def-graph-vertices-edges) $H$ of @exr-cut-cables, drawn in @fig-office-cut, has two [connected components](#def-connected-component):
 the subgraph with vertices $a, b, c$ and the three edges among them,
 and the subgraph with vertices $d, e, f$ and the three edges among them.
 Each of them is connected, and each already has every edge of $H$ between its vertices.

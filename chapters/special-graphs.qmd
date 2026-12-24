@@ -44,6 +44,10 @@ The examples and the exercises are new.
 
 {{< slidebreak >}}
 
+{{< include _subfiles/graphs/_complete-small_exm.qmd >}}
+
+{{< slidebreak >}}
+
 {{< include _subfiles/graphs/_round-robin_exm.qmd >}}
 
 {{< slidebreak >}}

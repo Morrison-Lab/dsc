@@ -1,0 +1,26 @@
+::: {#exm-complete-small}
+#### The first five complete graphs
+
+@fig-complete-small draws the [complete graphs](#def-complete-graph) $K_1$ to $K_5$.
+Each has one [edge](#def-graph-vertices-edges) for each pair of its [vertices](#def-graph-vertices-edges):
+
+- **$K_1$:** a single vertex with no edges.
+- **$K_2$:** one edge.
+- **$K_3$:** a triangle, with 3 edges.
+- **$K_4$:** 6 edges.
+- **$K_5$:** 10 edges.
+
+::: {#fig-complete-small}
+
+![](../images/graphs-complete-small.svg){fig-alt="Five drawings side by side, labeled K 1 to K 5.
+K 1 is one point.
+K 2 is two points joined by a line.
+K 3 is a triangle.
+K 4 is four points at the corners of a diamond with all six lines between them, the two diagonals crossing.
+K 5 is five points at the corners of a pentagon with all ten lines between them, forming a five-pointed star inside the pentagon." width="85%"}
+
+The [complete graphs](#def-complete-graph) from $K_1$ up to $K_5$.
+
+:::
+
+:::
