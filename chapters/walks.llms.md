@@ -6,7 +6,7 @@ Walks, trails, paths, circuits and cycles, counting walks, and connected graphs
 
 Published
 
-Last modified: 2026-12-23 19:27:34 (PST)
+Last modified: 2026-12-24 05:46:49 (PST)
 
 > **NOTE:**
 >
@@ -197,7 +197,7 @@ Last modified: 2026-12-23 19:27:34 (PST)
 
 > **NOTE:**
 >
-> **Example 6 (The components of the cut office)** The graph $H$ of [Exercise 2](#exr-cut-cables) has two connected components ([Definition 7](#def-connected-component)): the subgraph with vertices $a, b, c$ and the three edges among them, and the subgraph with vertices $d, e, f$ and the three edges among them. Each of them is connected, and each already has every edge of $H$ between its vertices. A connected subgraph of $H$ that contained $a$ and one of $d$, $e$, $f$ would have a walk from $a$ to that vertex, and [Solution 2](#sol-cut-cables) showed that a walk from $a$ in $H$ stays in ${\mathopen{}\left\{a, b, c\right\}\mathclose{}}$. The same argument from $d$ shows that no connected subgraph contains $d$ and one of $a$, $b$, $c$.
+> **Example 6 (The components of the cut office)** The [graph](../chapters/graphs.llms.md#def-graph-vertices-edges) $H$ of [Exercise 2](#exr-cut-cables), drawn in [Figure 2](#fig-office-cut), has two [connected components](#def-connected-component): the subgraph with vertices $a, b, c$ and the three edges among them, and the subgraph with vertices $d, e, f$ and the three edges among them. Each of them is connected, and each already has every edge of $H$ between its vertices. A connected subgraph of $H$ that contained $a$ and one of $d$, $e$, $f$ would have a walk from $a$ to that vertex, and [Solution 2](#sol-cut-cables) showed that a walk from $a$ in $H$ stays in ${\mathopen{}\left\{a, b, c\right\}\mathclose{}}$. The same argument from $d$ shows that no connected subgraph contains $d$ and one of $a$, $b$, $c$.
 >
 > A connected graph, such as the office graph, has one connected component: the whole graph.
 

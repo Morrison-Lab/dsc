@@ -6,7 +6,7 @@ Complete, cycle and bipartite graphs, subgraphs and induced subgraphs, isomorphi
 
 Published
 
-Last modified: 2026-12-23 19:27:34 (PST)
+Last modified: 2026-12-24 05:46:49 (PST)
 
 > **NOTE:**
 >
@@ -40,7 +40,21 @@ Last modified: 2026-12-23 19:27:34 (PST)
 
 > **NOTE:**
 >
-> **Example 1 (The tournament graph)** The graph of [Solution 1](#sol-round-robin), with a vertex for each member and an edge for each game, is a complete graph on 8 vertices, $K_8$ ([Definition 1](#def-complete-graph)).
+> **Example 1 (The first five complete graphs)** [Figure 1](#fig-complete-small) draws the [complete graphs](#def-complete-graph) $K_1$ to $K_5$. Each has one [edge](../chapters/graphs.llms.md#def-graph-vertices-edges) for each pair of its [vertices](../chapters/graphs.llms.md#def-graph-vertices-edges):
+>
+> - $K_1$: a single vertex with no edges.
+> - $K_2$: one edge.
+> - $K_3$: a triangle, with 3 edges.
+> - $K_4$: 6 edges.
+> - $K_5$: 10 edges.
+>
+> [![Five drawings side by side, labeled K 1 to K 5. K 1 is one point. K 2 is two points joined by a line. K 3 is a triangle. K 4 is four points at the corners of a diamond with all six lines between them, the two diagonals crossing. K 5 is five points at the corners of a pentagon with all ten lines between them, forming a five-pointed star inside the pentagon.](../images/graphs-complete-small.svg)](../images/graphs-complete-small.svg "Figure 1: The complete graphs from K_1 up to K_5.")
+>
+> Figure 1: The [complete graphs](#def-complete-graph) from $K_1$ up to $K_5$.
+
+> **NOTE:**
+>
+> **Example 2 (The tournament graph)** The graph of [Solution 1](#sol-round-robin), with a vertex for each member and an edge for each game, is a complete graph on 8 vertices, $K_8$ ([Definition 1](#def-complete-graph)).
 
 > **NOTE:**
 >
@@ -52,7 +66,7 @@ Last modified: 2026-12-23 19:27:34 (PST)
 
 > **NOTE:**
 >
-> **Example 2 (A round table)** Nine people sit around a round table. The graph with a vertex for each person, and an edge between each two people who sit next to each other, is a cycle graph on 9 vertices, $C_9$ ([Definition 2](#def-cycle-graph)): going around the table visits each person once, and each person sits next to exactly two others.
+> **Example 3 (A round table)** Nine people sit around a round table. The graph with a vertex for each person, and an edge between each two people who sit next to each other, is a cycle graph on 9 vertices, $C_9$ ([Definition 2](#def-cycle-graph)): going around the table visits each person once, and each person sits next to exactly two others.
 
 > **NOTE:**
 >
@@ -64,7 +78,7 @@ Last modified: 2026-12-23 19:27:34 (PST)
 
 > **NOTE:**
 >
-> **Example 3 (The cube graph is bipartite)** Let $Q_3$ be the graph whose vertices are the eight bit strings of length 3, with an edge between two strings when they differ in exactly one position [\[6\]](#ref-wikipedia_hypercube_graph). For example, $000$ and $010$ are adjacent ([Definition: Adjacent vertices (neighbors)](../chapters/graphs.llms.md#def-adjacent)), but $000$ and $011$ are not. [Figure 1](#fig-cube) draws $Q_3$ as the corners and edges of a cube.
+> **Example 4 (The cube graph is bipartite)** Let $Q_3$ be the graph whose vertices are the eight bit strings of length 3, with an edge between two strings when they differ in exactly one position [\[6\]](#ref-wikipedia_hypercube_graph). For example, $000$ and $010$ are adjacent ([Definition: Adjacent vertices (neighbors)](../chapters/graphs.llms.md#def-adjacent)), but $000$ and $011$ are not. [Figure 2](#fig-cube) draws $Q_3$ as the corners and edges of a cube.
 >
 > Let $V_1$ be the strings with an even number of ones, and $V_2$ the strings with an odd number of ones:
 >
@@ -72,9 +86,9 @@ Last modified: 2026-12-23 19:27:34 (PST)
 >
 > Changing one position of a string changes its number of ones by exactly one, from even to odd or from odd to even. So every edge has one endpoint in $V_1$ and the other in $V_2$, and $Q_3$ is bipartite ([Definition 3](#def-bipartite)).
 >
-> [![Eight circles labeled with the bit strings of length 3, drawn as an outer square 000, 100, 110, 010 and an inner square 001, 101, 111, 011, with each outer corner joined to the inner corner whose label differs in the last position. Lines join exactly the strings that differ in one position. The strings 000, 011, 101 and 110 are shaded gray, and every line joins a shaded circle to an unshaded one.](../images/graphs-cube.png)](../images/graphs-cube.png "Figure 1: The cube graph Q_3, with the strings in V_1 shaded.")
+> [![Eight circles labeled with the bit strings of length 3, drawn as an outer square 000, 100, 110, 010 and an inner square 001, 101, 111, 011, with each outer corner joined to the inner corner whose label differs in the last position. Lines join exactly the strings that differ in one position. The strings 000, 011, 101 and 110 are shaded gray, and every line joins a shaded circle to an unshaded one.](../images/graphs-cube.png)](../images/graphs-cube.png "Figure 2: The cube graph Q_3, with the strings in V_1 shaded.")
 >
-> Figure 1: The cube graph $Q_3$, with the strings in $V_1$ shaded.
+> Figure 2: The cube graph $Q_3$, with the strings in $V_1$ shaded.
 
 > **NOTE:**
 >
@@ -82,11 +96,15 @@ Last modified: 2026-12-23 19:27:34 (PST)
 
 > **NOTE:**
 >
-> **Example 4 (Leaving out a computer)** Take the computer $b$ out of the office ([Example: The office graph](../chapters/graphs.llms.md#exm-office-graph)), with its cables ${\mathopen{}\left\{a, b\right\}\mathclose{}}$, ${\mathopen{}\left\{b, c\right\}\mathclose{}}$ and ${\mathopen{}\left\{b, d\right\}\mathclose{}}$. What is left is a subgraph ([Definition 4](#def-subgraph)) of the office graph, with vertex set ${\mathopen{}\left\{a, c, d, e, f\right\}\mathclose{}}$ and the five edges
+> **Example 5 (Leaving out a computer)** Take the computer $b$ out of the office ([Example: The office graph](../chapters/graphs.llms.md#exm-office-graph)), with its cables ${\mathopen{}\left\{a, b\right\}\mathclose{}}$, ${\mathopen{}\left\{b, c\right\}\mathclose{}}$ and ${\mathopen{}\left\{b, d\right\}\mathclose{}}$. What is left, drawn in [Figure 3](#fig-office-minus-b), is a [subgraph](#def-subgraph) of the office [graph](../chapters/graphs.llms.md#def-graph-vertices-edges), with [vertex](../chapters/graphs.llms.md#def-graph-vertices-edges) set ${\mathopen{}\left\{a, c, d, e, f\right\}\mathclose{}}$ and the five [edges](../chapters/graphs.llms.md#def-graph-vertices-edges)
 >
 > $${\mathopen{}\left\{a, c\right\}\mathclose{}}, {\mathopen{}\left\{c, e\right\}\mathclose{}}, {\mathopen{}\left\{d, e\right\}\mathclose{}}, {\mathopen{}\left\{d, f\right\}\mathclose{}}, {\mathopen{}\left\{e, f\right\}\mathclose{}}.$$
 >
 > Taking out $b$ but keeping the edge ${\mathopen{}\left\{b, d\right\}\mathclose{}}$ would not give a subgraph, since one endpoint of that edge would not be a vertex.
+>
+> [![Five labeled points: a on the left, c and e along the bottom, d above e, and f on the right. Lines join a to c, c to e, e to d, d to f and e to f, so d, e and f form a triangle.](../images/graphs-office-minus-b.svg)](../images/graphs-office-minus-b.svg "Figure 3: The office graph with computer b and its three cables taken out.")
+>
+> Figure 3: The office [graph](../chapters/graphs.llms.md#def-graph-vertices-edges) with computer $b$ and its three cables taken out.
 
 > **NOTE:**
 >
@@ -109,11 +127,11 @@ Last modified: 2026-12-23 19:27:34 (PST)
 
 > **NOTE:**
 >
-> **Example 5 (Two subgraphs with the same vertices)** [Figure 2](#fig-induced-subgraph) draws the [office graph](../chapters/graphs.llms.md#exm-office-graph), and then two of its [subgraphs](#def-subgraph), each with vertex set ${\mathopen{}\left\{b, c, d, e\right\}\mathclose{}}$. The middle one is [induced](#def-induced-subgraph), because it has all four [edges](../chapters/graphs.llms.md#def-graph-vertices-edges) of [Solution 2](#sol-four-computers). The right one is not, because it lacks the edge ${\mathopen{}\left\{b, c\right\}\mathclose{}}$.
+> **Example 6 (Two subgraphs with the same vertices)** [Figure 4](#fig-induced-subgraph) draws the [office graph](../chapters/graphs.llms.md#exm-office-graph), and then two of its [subgraphs](#def-subgraph), each with vertex set ${\mathopen{}\left\{b, c, d, e\right\}\mathclose{}}$. The middle one is [induced](#def-induced-subgraph), because it has all four [edges](../chapters/graphs.llms.md#def-graph-vertices-edges) of [Solution 2](#sol-four-computers). The right one is not, because it lacks the edge ${\mathopen{}\left\{b, c\right\}\mathclose{}}$.
 >
-> [![Three drawings side by side. On the left, the office graph, with six vertices a to f and eight edges, has the vertices b, c, d, and e shaded. In the middle, only b, c, d, and e are left, with the four edges bc, bd, ce, and de. On the right, the same four vertices have only the three edges bd, ce, and de.](../images/graphs-induced.svg)](../images/graphs-induced.svg "Figure 2: The office graph, an induced subgraph, and a subgraph on the same four vertices that lacks an edge. Kept vertices are shaded.")
+> [![Three drawings side by side. On the left, the office graph, with six vertices a to f and eight edges, has the vertices b, c, d, and e shaded. In the middle, only b, c, d, and e are left, with the four edges bc, bd, ce, and de. On the right, the same four vertices have only the three edges bd, ce, and de.](../images/graphs-induced.svg)](../images/graphs-induced.svg "Figure 4: The office graph, an induced subgraph, and a subgraph on the same four vertices that lacks an edge. Kept vertices are shaded.")
 >
-> Figure 2: The office [graph](../chapters/graphs.llms.md#def-graph-vertices-edges), an [induced subgraph](#def-induced-subgraph), and a [subgraph](#def-subgraph) on the same four vertices that lacks an [edge](../chapters/graphs.llms.md#def-graph-vertices-edges). Kept vertices are shaded.
+> Figure 4: The office [graph](../chapters/graphs.llms.md#def-graph-vertices-edges), an [induced subgraph](#def-induced-subgraph), and a [subgraph](#def-subgraph) on the same four vertices that lacks an [edge](../chapters/graphs.llms.md#def-graph-vertices-edges). Kept vertices are shaded.
 
 # 2 Isomorphic graphs
 
@@ -157,7 +175,7 @@ Last modified: 2026-12-23 19:27:34 (PST)
 
 > **NOTE:**
 >
-> **Example 6 (The two networks are isomorphic)** Let $G$ and $H$ be the graphs of the two cable lists in [Exercise 3](#exr-same-network), and let $f$ be the renaming of [Solution 3](#sol-same-network):
+> **Example 7 (The two networks are isomorphic)** Let $G$ and $H$ be the graphs of the two cable lists in [Exercise 3](#exr-same-network), and let $f$ be the renaming of [Solution 3](#sol-same-network):
 >
 > $$f(1) = p, \quad f(2) = r, \quad f(3) = t, \quad f(4) = q, \quad f(5) = s.$$
 >
@@ -167,11 +185,11 @@ Last modified: 2026-12-23 19:27:34 (PST)
 
 > **NOTE:**
 >
-> **Example 7 (Drawing the two networks)** [Figure 3](#fig-same-network) draws the [graphs](../chapters/graphs.llms.md#def-graph-vertices-edges) $G$ and $H$ of [Example 6](#exm-same-network), each with its names in order, clockwise from the top. $G$ looks like a pentagon and $H$ looks like a star, but the [isomorphism](#def-isomorphism) of [Example 6](#exm-same-network) sends the [edges](../chapters/graphs.llms.md#def-graph-vertices-edges) of one to the edges of the other.
+> **Example 8 (Drawing the two networks)** [Figure 5](#fig-same-network) draws the [graphs](../chapters/graphs.llms.md#def-graph-vertices-edges) $G$ and $H$ of [Example 7](#exm-same-network), each with its names in order, clockwise from the top. $G$ looks like a pentagon and $H$ looks like a star, but the [isomorphism](#def-isomorphism) of [Example 7](#exm-same-network) sends the [edges](../chapters/graphs.llms.md#def-graph-vertices-edges) of one to the edges of the other.
 >
-> [![Two graphs with five vertices each, placed around a circle. On the left, the vertices 1 to 5 are joined in order to make a pentagon: 1 to 2, 2 to 3, 3 to 4, 4 to 5, and 5 to 1. On the right, the vertices p, q, r, s, and t are joined to make a five-pointed star: p to r, r to t, t to q, q to s, and s to p.](../images/graphs-same-network.svg)](../images/graphs-same-network.svg "Figure 3: Two isomorphic graphs: G on the left and H on the right.")
+> [![Two graphs with five vertices each, placed around a circle. On the left, the vertices 1 to 5 are joined in order to make a pentagon: 1 to 2, 2 to 3, 3 to 4, 4 to 5, and 5 to 1. On the right, the vertices p, q, r, s, and t are joined to make a five-pointed star: p to r, r to t, t to q, q to s, and s to p.](../images/graphs-same-network.svg)](../images/graphs-same-network.svg "Figure 5: Two isomorphic graphs: G on the left and H on the right.")
 >
-> Figure 3: Two [isomorphic](#def-isomorphism) [graphs](../chapters/graphs.llms.md#def-graph-vertices-edges): $G$ on the left and $H$ on the right.
+> Figure 5: Two [isomorphic](#def-isomorphism) [graphs](../chapters/graphs.llms.md#def-graph-vertices-edges): $G$ on the left and $H$ on the right.
 
 > **NOTE:**
 >
@@ -203,7 +221,7 @@ Last modified: 2026-12-23 19:27:34 (PST)
 
 > **NOTE:**
 >
-> **Example 8 (A path and a star are not isomorphic)**  
+> **Example 9 (A path and a star are not isomorphic)**  
 >
 > Let $P$ have the vertices $a$, $b$, $c$ and $d$ and the edges ${\mathopen{}\left\{a, b\right\}\mathclose{}}$, ${\mathopen{}\left\{b, c\right\}\mathclose{}}$ and ${\mathopen{}\left\{c, d\right\}\mathclose{}}$. Let $S$ have the vertices $w$, $x$, $y$ and $z$ and the edges ${\mathopen{}\left\{w, x\right\}\mathclose{}}$, ${\mathopen{}\left\{w, y\right\}\mathclose{}}$ and ${\mathopen{}\left\{w, z\right\}\mathclose{}}$. Both have four vertices and three edges. But $w$ has degree 3 in $S$ ([Definition: Degree](../chapters/graphs.llms.md#def-degree)). No vertex of $P$ has degree 3: the degrees in $P$ are $2$, $2$, $1$ and $1$. An isomorphism $f$ from $P$ to $S$ would need a vertex $v$ of $P$ with $f(v) = w$, and then $\deg(v) = \deg(w) = 3$ by [Theorem 1](#thm-isomorphism-invariants). So $P$ and $S$ are not isomorphic.
 >
@@ -239,7 +257,7 @@ Last modified: 2026-12-23 19:27:34 (PST)
 
 > **NOTE:**
 >
-> **Example 9 (Two adjacency lists)** The adjacency list ([Definition 7](#def-adjacency-list)) of the office graph ([Example: The office graph](../chapters/graphs.llms.md#exm-office-graph)), on the left, and of the web pages ([Example: Links between web pages](../chapters/graphs.llms.md#exm-web-links)), on the right, are
+> **Example 10 (Two adjacency lists)** The adjacency list ([Definition 7](#def-adjacency-list)) of the office graph ([Example: The office graph](../chapters/graphs.llms.md#exm-office-graph)), on the left, and of the web pages ([Example: Links between web pages](../chapters/graphs.llms.md#exm-web-links)), on the right, are
 >
 > | Vertex | Neighbors |
 > |:------:|:---------:|
@@ -270,7 +288,7 @@ Last modified: 2026-12-23 19:27:34 (PST)
 
 > **NOTE:**
 >
-> **Example 10 (The adjacency matrix of the office graph)** With its vertices in the order $a, b, c, d, e, f$, the office graph ([Example: The office graph](../chapters/graphs.llms.md#exm-office-graph)) has the adjacency matrix ([Definition 8](#def-adjacency-matrix))
+> **Example 11 (The adjacency matrix of the office graph)** With its vertices in the order $a, b, c, d, e, f$, the office graph ([Example: The office graph](../chapters/graphs.llms.md#exm-office-graph)) has the adjacency matrix ([Definition 8](#def-adjacency-matrix))
 >
 > $$A_G =
 > \begin{bmatrix}
@@ -291,7 +309,7 @@ Last modified: 2026-12-23 19:27:34 (PST)
 
 > **NOTE:**
 >
-> **Example 11 (Counting parallel edges)** With its vertices in the order $A, B, C, D$, the bridge graph of [Example: The bridges of Königsberg](../chapters/graphs.llms.md#exm-konigsberg) has the adjacency matrix ([Definition 8](#def-adjacency-matrix))
+> **Example 12 (Counting parallel edges)** With its vertices in the order $A, B, C, D$, the bridge graph of [Example: The bridges of Königsberg](../chapters/graphs.llms.md#exm-konigsberg) has the adjacency matrix ([Definition 8](#def-adjacency-matrix))
 >
 > $$\begin{bmatrix}
 > 0 & 2 & 2 & 1
@@ -307,7 +325,7 @@ Last modified: 2026-12-23 19:27:34 (PST)
 
 > **NOTE:**
 >
-> **Example 12 (The adjacency matrix of a directed graph)** With its vertices in the order home, about, blog, contact, the directed graph of [Example: Links between web pages](../chapters/graphs.llms.md#exm-web-links) has the adjacency matrix ([Definition 8](#def-adjacency-matrix))
+> **Example 13 (The adjacency matrix of a directed graph)** With its vertices in the order home, about, blog, contact, the directed graph of [Example: Links between web pages](../chapters/graphs.llms.md#exm-web-links) has the adjacency matrix ([Definition 8](#def-adjacency-matrix))
 >
 > $$\begin{bmatrix}
 > 0 & 1 & 1 & 0
