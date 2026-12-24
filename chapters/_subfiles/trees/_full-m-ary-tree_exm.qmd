@@ -14,5 +14,17 @@ The children of a game in round 1 are its three players,
 which are the leaves (@def-tree-leaf).
 Every internal vertex is a game with exactly 3 children,
 so the tree is a full 3-ary tree.
+@fig-full-3-ary draws the same kind of tree for a smaller tournament of 9 players.
+
+::: {#fig-full-3-ary}
+
+![](../images/trees-full-3-ary.svg){fig-alt="A rooted tree in three rows, labeled final, round 1 and players.
+The root, a black dot in the final row, has three black children in the round 1 row.
+Each of them has three white children in the players row, nine white dots in all." width="70%"}
+
+A knockout tournament of 9 players in three-player games, as a [full 3-ary tree](#def-full-m-ary-tree).
+Black dots are games and white dots are players.
+
+:::
 
 :::

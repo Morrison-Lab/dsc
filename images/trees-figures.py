@@ -294,3 +294,22 @@ draw(ax, STAR, [("c", k) for k in "abde"], labels=False)
 for xy in [PATH["a"], PATH["e"], *(STAR[k] for k in "abde")]:
     ax.add_patch(Circle(xy, NODE_RADIUS, fill=True, fc=SHADED, ec="black", lw=1.4, zorder=3))
 finish(fig, ax, "trees-path-star.svg", (-0.6, 9.4), (-1.4, 1.4))
+
+# A knockout tournament of 9 players in three-player games, a full 3-ary tree (exm-full-m-ary-tree).
+fig, ax = plt.subplots(figsize=(6.4, 2.6), dpi=200)
+R = 0.2
+FINAL = (4.0, 0)
+GAMES = [(1.3 * (3 * g + 1) - 0.3, -1.3) for g in range(3)]
+PLAYERS = [(1.3 * p - 0.3 + 0.0, -2.6) for p in range(9)]
+for g, gxy in enumerate(GAMES):
+    edge(ax, FINAL, gxy, radius=R)
+    for p in range(3 * g, 3 * g + 3):
+        edge(ax, gxy, PLAYERS[p], radius=R)
+for xy in [FINAL, *GAMES, *PLAYERS]:
+    ax.add_patch(Circle(xy, R, fill=True, fc="white", ec="black", lw=1.4, zorder=2))
+for xy in [FINAL, *GAMES]:
+    ax.add_patch(Circle(xy, R, fill=True, fc="black", ec="black", lw=1.4, zorder=3))
+ax.text(10.9, 0, "final", va="center", fontsize=10)
+ax.text(10.9, -1.3, "round 1", va="center", fontsize=10)
+ax.text(10.9, -2.6, "players", va="center", fontsize=10)
+finish(fig, ax, "trees-full-3-ary.svg", (-0.7, 12.2), (-3.0, 0.4))
