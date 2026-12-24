@@ -35,6 +35,8 @@ The first proof that a tree with $n$ vertices has $n - 1$ edges, the other proof
 
 # Rooted trees {#sec-rooted-trees}
 
+## Roots, parents, and children {#sec-tree-parents}
+
 {{< include _subfiles/trees/_phone-calls_exr.qmd >}}
 
 {{< slidebreak >}}
@@ -69,7 +71,7 @@ The first proof that a tree with $n$ vertices has $n - 1$ edges, the other proof
 
 {{< include _subfiles/trees/_parent-edge_lem.qmd >}}
 
-{{< slidebreak >}}
+## Ancestors, descendants, and leaves {#sec-tree-ancestors}
 
 {{< include _subfiles/trees/_ancestor_def.qmd >}}
 
@@ -101,7 +103,7 @@ The first proof that a tree with $n$ vertices has $n - 1$ edges, the other proof
 
 {{< include _subfiles/trees/_internal-vertex_exm.qmd >}}
 
-{{< slidebreak >}}
+## Subtrees, levels, and height {#sec-tree-levels}
 
 {{< include _subfiles/trees/_subtree_def.qmd >}}
 
