@@ -298,9 +298,9 @@ finish(fig, ax, "trees-path-star.svg", (-0.6, 9.4), (-1.4, 1.4))
 # A knockout tournament of 9 players in three-player games, a full 3-ary tree (exm-full-m-ary-tree).
 fig, ax = plt.subplots(figsize=(6.4, 2.6), dpi=200)
 R = 0.2
-FINAL = (4.0, 0)
+FINAL = (4.9, 0)
 GAMES = [(1.3 * (3 * g + 1) - 0.3, -1.3) for g in range(3)]
-PLAYERS = [(1.3 * p - 0.3 + 0.0, -2.6) for p in range(9)]
+PLAYERS = [(1.3 * p - 0.3, -2.6) for p in range(9)]
 for g, gxy in enumerate(GAMES):
     edge(ax, FINAL, gxy, radius=R)
     for p in range(3 * g, 3 * g + 3):
