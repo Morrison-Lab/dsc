@@ -38,6 +38,8 @@ filters:
   # filters after it see @site:label references as the links they become, and then
   # cross-page-refs.lua, which turns a cited id on another page of this site
   # into a link before Quarto's cross-reference filter marks it unresolved.
+  # Its other filters add accessibility fixes (HTML), keep a wide equation on
+  # the page (PDF), and print the apostrophe after a link or math correctly.
   - Morrison-Lab/qwx
   # Puts a "how this page connects" diagram, from the CSCI 201 topic map,
   # at the top of each page that teaches a CSCI 201 topic (HTML only).

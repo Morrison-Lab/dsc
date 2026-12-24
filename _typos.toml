@@ -5,3 +5,5 @@ thm = "thm"
 ba = "ba"
 # A triangle named by its vertices a, b and d on the Planar Graphs page.
 abd = "abd"
+# The amsmath environment, in the vendored qwx filter fit-equations.lua.
+multline = "multline"
