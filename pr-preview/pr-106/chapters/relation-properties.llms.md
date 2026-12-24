@@ -6,7 +6,7 @@ Reflexive, symmetric, antisymmetric and transitive relations, and checking them 
 
 Published
 
-Last modified: 2026-12-23 20:44:30 (PST)
+Last modified: 2026-12-23 21:02:34 (PST)
 
 > **NOTE:**
 >

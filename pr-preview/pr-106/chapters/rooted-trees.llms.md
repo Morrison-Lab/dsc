@@ -6,7 +6,7 @@ Roots, parents and children, leaves, subtrees, levels and height, counting edges
 
 Published
 
-Last modified: 2026-12-23 20:44:30 (PST)
+Last modified: 2026-12-23 21:02:34 (PST)
 
 > **NOTE:**
 >
@@ -313,7 +313,9 @@ Last modified: 2026-12-23 20:44:30 (PST)
 >
 > **Example 15 (Which trees are full)** **Not full:** the internal vertices of the phone tree of [Example 14](#exm-m-ary-tree) have 3, 2, 1 and 1 children. They have different numbers of children, so it is not a full $m$-ary tree ([Definition 12](#def-full-m-ary-tree)) for any $m$.
 >
-> **Full:** the games of [Exercise 4](#exr-three-player-games) form a rooted tree, with the final game as the root. The children of a game in round 2 or later are the three games of the round before whose winners play in it. The children of a game in round 1 are its three players, which are the leaves ([Definition 6](#def-tree-leaf)). Every internal vertex is a game with exactly 3 children, so the tree is a full 3-ary tree. [Figure 4](#fig-full-3-ary) draws the same kind of tree for a smaller tournament of 9 players.
+> **Full:** the games of [Exercise 4](#exr-three-player-games) form a rooted tree, with the final game as the root. The children of a game in round 2 or later are the three games of the round before whose winners play in it. The children of a game in round 1 are its three players, which are the leaves ([Definition 6](#def-tree-leaf)). Every internal vertex is a game with exactly 3 children, so the tree is a full 3-ary tree.
+>
+> For a smaller case, [Figure 4](#fig-full-3-ary) draws the same kind of tree for a smaller tournament of 9 players.
 >
 > [![A rooted tree in three rows, labeled final, round 1 and players. The root, a black dot in the final row, has three black children in the round 1 row. Each of them has three white children in the players row, nine white dots in all.](../images/trees-full-3-ary.svg)](../images/trees-full-3-ary.svg "Figure 4: A knockout tournament of 9 players in three-player games, as a full 3-ary tree. Black dots are games and white dots are players.")
 >
