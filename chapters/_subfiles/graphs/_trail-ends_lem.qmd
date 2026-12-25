@@ -14,9 +14,10 @@ Count the ends at $w$ of the edges $e_1, \ldots, e_n$, as in the proof of @thm-h
 ::: proof
 
 First take a [trail](#def-trail) with no [edges](#def-graph-vertices-edges).
-It starts and ends at the same vertex, and the count is 0, which is even.
+It starts and ends at the same [vertex](#def-graph-vertices-edges), and the count is 0, which is even.
 
-Now suppose $n \ge 1$.
+Now take a trail with at least one edge.
+
 The edge $e_i$ has one end at $v_{i - 1}$ and its other end at $v_i$,
 both at the same vertex when $e_i$ is a loop.
 The edges $e_1, \ldots, e_n$ are all different, so no end is counted twice.

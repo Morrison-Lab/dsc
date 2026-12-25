@@ -1,5 +1,5 @@
 ::: {#thm-hall}
-#### Hall's theorem: a matching covers one side exactly when every set of its vertices has enough neighbors <!-- check-exercise-before-result: allow -->
+#### Hall's theorem: a matching that covers one side exists exactly when every set of its vertices has enough neighbors <!-- check-exercise-before-result: allow -->
 
 Let $G$ be a [bipartite graph](#def-bipartite) with sides $X$ and $Y$ and neighbor sets $N(S)$,
 as in @def-hall-condition.
@@ -52,7 +52,8 @@ There are two cases.
 *Case 1: every nonempty $S \subsetneq X$ has $\card{N(S)} \ge \card{S} + 1$.*
 Pick $x \in X$.
 Hall's condition for $\set{x}$ gives a neighbor $y$ of $x$.
-If $x$ and $y$ are the only vertices of $G$, the edge from $x$ to $y$ alone is a matching that covers $X$.
+If $x$ and $y$ are the only [vertices](#def-graph-vertices-edges) of $G$,
+the [edge](#def-graph-vertices-edges) from $x$ to $y$ alone is a [matching](#def-matching) that [covers](#def-matching-cover) $X$.
 Suppose that $G$ has other vertices.
 Let $G'$ be the [subgraph](#def-subgraph) left after removing $x$ and $y$ and the edges at them.
 For a nonempty $S \subseteq X \setminus \set{x}$,
@@ -88,6 +89,7 @@ the induction hypothesis gives a matching $M_1$ of $G_1$ that covers $S_0$.
 
 ::: {.proof name="continued"}
 
+<!-- hybrid-ok: a step of the proof, which names the sets and matchings that its display uses -->
 *Case 2, continued.*
 Let $S \subseteq X \setminus S_0$,
 and let $T$ be its set of neighbors in $G_2$.
@@ -108,6 +110,7 @@ $$
 \ea
 $$ {#eq-hall-case-two}
 
+<!-- hybrid-ok: a step of the proof, which names the sets and matchings that its display uses -->
 so $\card{T} \ge \card{S}$,
 and $G_2$ meets Hall's condition.
 Since $S_0$ is nonempty,
