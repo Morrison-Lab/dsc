@@ -1,11 +1,12 @@
 ::: {#cor-k33-nonplanar}
-#### $K_{3,3}$ is not planar
+#### $K_{3,3}$ is not planar<!-- check-exercise-before-result: allow -->
 
-The [complete bipartite graph](#def-complete-bipartite) $K_{3,3}$ is not [planar](#def-planar-graph) [@koltun2008cs103x, Theorem 17.2.4].
+<!-- check-result-titles: allow-statement: the statement is that no plane drawing exists, which has no symbol in these notes -->
+
+The [complete bipartite graph](#def-complete-bipartite) $K_{3,3}$ is not [planar](#def-planar-graph) [@koltun2008cs103x, {Theorem 17.2.4}].
+This result follows from @thm-triangle-free-edge-bound.
 
 :::
-
-::: {.content-hidden when-format="revealjs"}
 
 {{< slidebreak >}}
 
@@ -15,13 +16,17 @@ $K_{3,3}$ has $n = 6$ vertices and $m = 3 \cdot 3 = 9$ edges,
 and $9 \le 3 \cdot 6 - 6 = 12$,
 so @thm-planar-edge-bound does not settle the question.
 
+:::
+
+{{< slidebreak >}}
+
+::: {.proof name="continued"}
+
 $K_{3,3}$ has no [cycle](#def-graph-cycle) of three edges.
 Any three of its vertices include two on the same side,
 and two vertices on the same side are not joined by an edge.
 If $K_{3,3}$ were planar,
 @thm-triangle-free-edge-bound would give $9 \le 2 \cdot 6 - 4 = 8$,
 which is false.
-
-:::
 
 :::

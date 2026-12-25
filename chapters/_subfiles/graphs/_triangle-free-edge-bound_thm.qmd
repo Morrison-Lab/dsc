@@ -1,18 +1,17 @@
 ::: {#thm-triangle-free-edge-bound}
-#### A simple planar graph with no 3-cycle has at most $2n - 4$ edges
+#### A simple planar graph with no 3-cycle has at most $2n - 4$ edges<!-- check-exercise-before-result: allow -->
 
 Let $G$ be a [simple](#def-simple-graph) [planar graph](#def-planar-graph)
-with $n \ge 3$ vertices and $m$ [edges](#def-graph-vertices-edges),
-and no [cycle](#def-graph-cycle) of three edges.
-Then [@koltun2008cs103x, Proposition 17.2.3]
+with $m$ [edges](#def-graph-vertices-edges) and $n$ [vertices](#def-graph-vertices-edges),
+where $n$ is at least 3,
+and with no [cycle](#def-graph-cycle) of three edges.
+Then the number of edges is at most 4 less than twice the number of vertices [@koltun2008cs103x, {Proposition 17.2.3}]:
 
 $$
 m \le 2n - 4.
 $$ {#eq-triangle-free-edge-bound}
 
 :::
-
-::: {.content-hidden when-format="revealjs"}
 
 {{< slidebreak >}}
 
@@ -30,6 +29,12 @@ then $m = n - 1$ by @thm-tree-edges,
 and $2n - 4 - \paren{n - 1} = n - 3 \ge 0$,
 so $m \le 2n - 4$.
 
+:::
+
+{{< slidebreak >}}
+
+::: {.proof name="continued"}
+
 Otherwise, take a [plane drawing](#def-planar-graph) of $G$ with $f$ [faces](#def-face),
 and let $\alpha(t)$ be the number of edges on the boundary of face $t$.
 The boundary of each face contains a cycle of $G$.
@@ -43,6 +48,12 @@ $$
 4f \le \sum_t \alpha(t) \le 2m.
 $$ {#eq-triangle-free-face-count}
 
+:::
+
+{{< slidebreak >}}
+
+::: {.proof name="continued"}
+
 By [Euler's formula](#thm-euler-formula), $f = 2 - n + m$,
 so
 
@@ -54,7 +65,5 @@ $$
 \\m &\le 2n - 4.
 \ea
 $$ {#eq-triangle-free-edge-bound-steps}
-
-:::
 
 :::

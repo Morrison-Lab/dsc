@@ -1,10 +1,10 @@
 ::: {#thm-degree-coloring}
-#### A graph whose degrees are at most $k$ is $(k + 1)$-colorable
+#### Every graph with degrees at most $k$ is $(k + 1)$-colorable<!-- check-exercise-before-result: allow -->
 
 Let $k$ be a [nonnegative integer](@mcs:def-nonnegative-integers),
 and let $G$ be a [graph](#def-graph-vertices-edges) with no [loops](#def-graph-loop)
 in which every vertex has [degree](#def-degree) at most $k$.
-Then $G$ is [$(k + 1)$-colorable](#def-coloring) [@koltun2008cs103x, Proposition 15.2.1],
+Then $G$ is [$(k + 1)$-colorable](#def-coloring) [@koltun2008cs103x, {Proposition 15.2.1}],
 so its [chromatic number](#def-chromatic-number) satisfies
 
 $$
@@ -12,8 +12,6 @@ $$
 $$ {#eq-degree-coloring}
 
 :::
-
-::: {.content-hidden when-format="revealjs"}
 
 {{< slidebreak >}}
 
@@ -28,6 +26,12 @@ with no [loops](#def-graph-loop),
 no [edges](#def-graph-vertices-edges),
 so giving that vertex color 1 is a $(k + 1)$-coloring.
 
+:::
+
+{{< slidebreak >}}
+
+::: {.proof name="continued"}
+
 Suppose $n \ge 1$,
 and that every [graph](#def-graph-vertices-edges) with $n$ vertices, no loops, and every [degree](#def-degree) at most $k$ is $(k + 1)$-colorable.
 Let $G$ have $n + 1$ vertices, no loops, and every degree at most $k$.
@@ -36,6 +40,12 @@ and let $G'$ be the [subgraph](#def-subgraph) left after removing $v$ and the ed
 $G'$ has $n$ vertices and no loops,
 and removing edges does not raise any degree,
 so the induction hypothesis gives a $(k + 1)$-coloring $c'$ of $G'$.
+
+:::
+
+{{< slidebreak >}}
+
+::: {.proof name="continued"}
 
 Give each vertex other than $v$ its color in $c'$.
 Since $\deg(v) \le k$,
@@ -48,7 +58,5 @@ where $c'$ colors its ends differently,
 or joins $v$ to a neighbor,
 whose color differs from $v$'s.
 So this is a $(k + 1)$-coloring of $G$.
-
-:::
 
 :::
