@@ -1,5 +1,5 @@
 ::: {#thm-euler-formula}
-#### Euler's formula: vertices minus edges plus faces is 2<!-- check-exercise-before-result: allow -->
+#### Euler's formula: in a plane drawing of a connected graph, vertices minus edges plus faces is 2<!-- check-exercise-before-result: allow -->
 
 <!-- local-definition-ok: mds uses this id for Euler's formula for complex exponentials, a different result -->
 
