@@ -21,7 +21,7 @@ come from Kameron Decker Harris's Fall 2026 lecture notes on relations.
 The exercises, the other examples and the proofs are new.
 :::
 
-# The identity function {#sec-identity-function}
+# The identity function {#sec-inverse-functions}
 
 {{< include _subfiles/relations/_flip-twice_exr.qmd >}}
 
@@ -41,7 +41,7 @@ The exercises, the other examples and the proofs are new.
 
 {{< include _subfiles/relations/_flip-twice-figure_exm.qmd >}}
 
-# Inverse functions {#sec-inverse-functions}
+# Inverse functions {#sec-inverses}
 
 {{< include _subfiles/relations/_inverse-function_exm.qmd >}}
 
