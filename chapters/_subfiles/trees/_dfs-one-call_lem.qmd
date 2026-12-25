@@ -1,5 +1,7 @@
 ::: {#lem-dfs-one-call}
-#### Depth-first search calls itself once on each vertex
+#### In a connected graph, depth-first search makes one call on each vertex<!-- check-exercise-before-result: allow -->
+
+<!-- check-result-titles: allow-statement: the statement is about the calls a program makes, which the notes have no symbols for -->
 
 Let $G$ be a connected (@def-connected) graph with no parallel edges (@def-parallel-edges),
 given by an adjacency list (@def-adjacency-list), and let $s$ be a vertex of $G$.
@@ -7,8 +9,6 @@ Then `dfs(G, s)` (@def-dfs) makes exactly one call `dfs(G, u)` on each vertex $u
 and for $u \ne s$ that call is made by a call `dfs(G, v)` with $v$ adjacent (@def-adjacent) to $u$.
 
 :::
-
-::: {.content-hidden when-format="revealjs"}
 
 {{< slidebreak >}}
 
@@ -28,7 +28,5 @@ A vertex is marked only by a call on it, so there is a call on every vertex.
 For $u \ne s$, the call on $u$ is not the first call,
 so it is made by a call `dfs(G, v)` while it goes through the list of $v$,
 and $u$ is in that list, so $u$ is adjacent to $v$.
-
-:::
 
 :::

@@ -1,5 +1,5 @@
 ::: {#thm-distinguishable-states}
-#### Two distinguishable strings have different end states
+#### If a DFA's language distinguishes two strings, their end states are different
 
 Let $M = (S, \Sigma, \delta, s_0, F)$ be a [DFA](#def-dfa),
 and let $u$ and $v$ be two strings that are [distinguishable](#def-distinguishable) by the [language of $M$](#def-automaton-language).

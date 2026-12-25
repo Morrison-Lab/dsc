@@ -7,8 +7,6 @@ for every two vertices $u$ and $v$ of $G$, there is exactly one path (@def-graph
 
 :::
 
-::: {.content-hidden when-format="revealjs"}
-
 {{< slidebreak >}}
 
 ::: proof
@@ -57,7 +55,13 @@ So the edges are all different, and the closed walk is a cycle (@def-graph-cycle
 which contradicts that $G$ is a tree.
 So there is exactly one path from $u$ to $v$.
 
-**A graph with exactly one path between every two vertices is a tree.**
+:::
+
+{{< slidebreak >}}
+
+::: {.proof name="continued"}
+
+**A [graph](#def-graph-vertices-edges) with no [loops](#def-graph-loop) and exactly one [path](#def-graph-path) between every two [vertices](#def-graph-vertices-edges) is a [tree](#def-tree).**
 Suppose that $G$ has no loops and exactly one path between every two vertices.
 A path is a walk, so $G$ is connected.
 Suppose, for contradiction, that $G$ has a cycle $v_0, e_1, v_1, \ldots, e_n, v_n$, with $v_n = v_0$.
@@ -77,7 +81,5 @@ if $n \ge 3$, the first has length 1 and the second has length $n - 1 \ge 2$,
 and if $n = 2$, they use the edges $e_1$ and $e_2$, which are different since a cycle is a trail (@def-trail).
 This contradicts that there is exactly one path from $v_0$ to $v_1$.
 So $G$ has no cycles, and $G$ is a tree.
-
-:::
 
 :::

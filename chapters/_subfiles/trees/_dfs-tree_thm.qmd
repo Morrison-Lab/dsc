@@ -1,12 +1,12 @@
 ::: {#thm-dfs-tree}
-#### Depth-first search builds a spanning tree
+#### A depth-first search tree of a connected graph is a spanning tree<!-- check-exercise-before-result: allow -->
+
+<!-- check-result-titles: allow-statement: the statement says that one graph is a spanning tree of another, which no formula says more plainly -->
 
 Let $G$ and $s$ be as in @def-dfs-tree.
 Then the depth-first search tree of $G$ from $s$ is a spanning tree (@def-spanning-tree) of $G$.
 
 :::
-
-::: {.content-hidden when-format="revealjs"}
 
 {{< slidebreak >}}
 
@@ -30,7 +30,5 @@ Two of these walks, one read backward, join any two vertices.
 
 $S$ is connected with $n$ vertices and $n - 1$ edges, so it is a tree by @cor-connected-edges,
 and it has every vertex of $G$.
-
-:::
 
 :::

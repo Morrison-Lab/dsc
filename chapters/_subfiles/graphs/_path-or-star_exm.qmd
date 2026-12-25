@@ -1,5 +1,5 @@
 ::: {#exm-path-or-star}
-#### A path and a star are not isomorphic
+#### A path and a star with four vertices are not isomorphic
 
 <!-- no-figure: two graphs of three edges each, given by their edge lists -->
 
