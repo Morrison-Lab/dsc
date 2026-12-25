@@ -366,7 +366,7 @@ P_PAIRS = [("Ada", "Ben"), ("Ada", "Cora"), ("Ben", "Dev"), ("Cora", "Eva")]
 K_LENGTHS = {"if": 2, "let": 3, "cond": 4, "list": 4, "cons": 4, "define": 6}
 LEN_PAIRS = [(w, str(n)) for w, n in K_LENGTHS.items()]
 LEN_OUTPUTS = [str(n) for n in range(7)] + ["..."]
-NATURALS = r"$\mathbb{N}$"
+NONNEG_INTS = r"$\mathbb{Z}_{\geq 0}$"
 
 # The function b and the relation P (exm-function-or-not-figure); b again in
 # exm-surjective-figure and exm-bijective-figure.
@@ -378,10 +378,10 @@ arrow_diagram("functions-parent.svg", F_ITEMS, F_ITEMS, P_PAIRS, ("F", "F"),
 arrow_diagram("functions-dup.svg", ["0", "1", "01", "10"], ["00", "11", "0101", "1010"],
               [("0", "00"), ("1", "11"), ("01", "0101"), ("10", "1010")], ("inputs", "outputs"))
 arrow_diagram("functions-len-collision.svg", list(K_LENGTHS), LEN_OUTPUTS, LEN_PAIRS,
-              ("K", NATURALS), marks=("4",))
+              ("K", NONNEG_INTS), marks=("4",))
 # len_K with the outputs it misses (exm-surjective-figure).
 arrow_diagram("functions-len-missed.svg", list(K_LENGTHS), LEN_OUTPUTS, LEN_PAIRS,
-              ("K", NATURALS), missed=("0", "1", "5"))
+              ("K", NONNEG_INTS), missed=("0", "1", "5"))
 # flip on the four strings of length 2 (exm-bijective-figure).
 arrow_diagram("functions-flip.svg", ["00", "01", "10", "11"], ["00", "01", "10", "11"],
               [("00", "11"), ("01", "10"), ("10", "01"), ("11", "00")], ("inputs", "outputs"))

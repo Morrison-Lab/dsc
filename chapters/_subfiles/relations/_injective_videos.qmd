@@ -1,0 +1,4 @@
+::: {.videos}
+Luvreet Sangha proves that a function is injective
+in [2.3.3 Proving a Function is Injective](https://www.youtube.com/watch?v=Y1Xzyo0KMMM) (10 min) [-@sangha2024discrete].
+:::

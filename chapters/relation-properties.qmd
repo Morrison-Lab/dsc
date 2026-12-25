@@ -23,7 +23,7 @@ The definition of an antisymmetric relation follows the standard one cited with 
 The exercises, the other examples, the Racket functions and the proofs are new.
 :::
 
-# Properties of relations {#sec-relation-properties}
+# Rules that a relation may follow {#sec-relation-properties}
 
 {{< include _subfiles/relations/_beats-transitive_exr.qmd >}}
 
@@ -35,7 +35,7 @@ The exercises, the other examples, the Racket functions and the proofs are new.
 
 {{< include _subfiles/relations/_shares-letter_exm.qmd >}}
 
-{{< slidebreak >}}
+# Reflexive relations {#sec-reflexive-relations}
 
 {{< include _subfiles/relations/_reflexive_def.qmd >}}
 
@@ -47,7 +47,7 @@ The exercises, the other examples, the Racket functions and the proofs are new.
 
 {{< include _subfiles/relations/_reflexive-reals_exm.qmd >}}
 
-{{< slidebreak >}}
+# Symmetric and antisymmetric relations {#sec-symmetric-relations}
 
 {{< include _subfiles/relations/_symmetric-relation_def.qmd >}}
 
@@ -67,13 +67,9 @@ The exercises, the other examples, the Racket functions and the proofs are new.
 
 {{< include _subfiles/relations/_antisymmetric_exm.qmd >}}
 
-{{< slidebreak >}}
+# Transitive relations {#sec-transitive-relations}
 
 {{< include _subfiles/relations/_transitive_def.qmd >}}
-
-{{< slidebreak >}}
-
-{{< include _subfiles/relations/_relation-properties_videos.qmd >}}
 
 {{< slidebreak >}}
 
@@ -83,13 +79,17 @@ The exercises, the other examples, the Racket functions and the proofs are new.
 
 {{< include _subfiles/relations/_transitive_exm.qmd >}}
 
-{{< slidebreak >}}
+# Comparing the properties {#sec-comparing-properties}
 
 {{< include _subfiles/relations/_symmetric-antisymmetric_rem.qmd >}}
 
 {{< slidebreak >}}
 
 {{< include _subfiles/relations/_properties-pictures_rem.qmd >}}
+
+{{< slidebreak >}}
+
+{{< include _subfiles/relations/_relation-properties_videos.qmd >}}
 
 # Partial orders {#sec-partial-orders}
 

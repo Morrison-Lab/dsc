@@ -8,7 +8,7 @@
   since $\len_K(\text{cond}) = \len_K(\text{list})$,
   so it is not bijective.
 - The function $\strdup$ of @exr-dup-odd is not [surjective](#def-surjective),
-  since $010$ is not in its [image](@mcs:def-image),
+  since $010$ is not in its [image](@mcs:def-image-of-subset),
   so it is not bijective.
 
 <!-- no-figure: the example only names a property that each function lacks, with nothing to plot -->

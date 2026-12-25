@@ -31,7 +31,7 @@ The idea of giving a proof outline for each of [injective](#def-injective), [sur
 The wording of our outlines and their examples are new.
 :::
 
-# Functions as relations {#sec-functions-relations}
+# Telling functions from other relations {#sec-functions-relations}
 
 {{< include _subfiles/relations/_beats-one_exr.qmd >}}
 
@@ -71,7 +71,7 @@ The wording of our outlines and their examples are new.
 
 {{< include _subfiles/relations/_racket-function_exm.qmd >}}
 
-{{< slidebreak >}}
+# The image of a function {#sec-function-image}
 
 {{< include _subfiles/relations/_domain-image_exm.qmd >}}
 
@@ -83,9 +83,13 @@ The wording of our outlines and their examples are new.
 
 {{< include _subfiles/relations/_dup-odd_sol.qmd >}}
 
-{{< slidebreak >}}
+# Injective functions {#sec-injective-functions}
 
 {{< include _subfiles/relations/_injective_def.qmd >}}
+
+{{< slidebreak >}}
+
+{{< include _subfiles/relations/_injective_videos.qmd >}}
 
 {{< slidebreak >}}
 
@@ -107,9 +111,13 @@ The wording of our outlines and their examples are new.
 
 {{< include _subfiles/relations/_injective-figure_exm.qmd >}}
 
-{{< slidebreak >}}
+# Surjective functions {#sec-surjective-functions}
 
 {{< include _subfiles/relations/_surjective_def.qmd >}}
+
+{{< slidebreak >}}
+
+{{< include _subfiles/relations/_surjective_videos.qmd >}}
 
 {{< slidebreak >}}
 
@@ -131,7 +139,7 @@ The wording of our outlines and their examples are new.
 
 {{< include _subfiles/relations/_surjective-figure_exm.qmd >}}
 
-{{< slidebreak >}}
+# Bijective functions {#sec-bijective-functions}
 
 {{< include _subfiles/relations/_bijective_def.qmd >}}
 
@@ -141,7 +149,7 @@ The wording of our outlines and their examples are new.
 
 {{< slidebreak >}}
 
-{{< include _subfiles/relations/_injective-surjective_videos.qmd >}}
+{{< include _subfiles/relations/_bijective_videos.qmd >}}
 
 {{< slidebreak >}}
 
