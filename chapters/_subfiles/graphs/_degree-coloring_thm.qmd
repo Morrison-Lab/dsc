@@ -1,5 +1,5 @@
 ::: {#thm-degree-coloring}
-#### Every graph with degrees at most $k$ is $(k + 1)$-colorable<!-- check-exercise-before-result: allow -->
+#### Every graph with no loops and degrees at most $k$ is $(k + 1)$-colorable<!-- check-exercise-before-result: allow -->
 
 Let $k$ be a [nonnegative integer](@mcs:def-nonnegative-integers),
 and let $G$ be a [graph](#def-graph-vertices-edges) with no [loops](#def-graph-loop)

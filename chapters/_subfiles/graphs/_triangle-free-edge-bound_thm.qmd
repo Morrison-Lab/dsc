@@ -1,5 +1,5 @@
 ::: {#thm-triangle-free-edge-bound}
-#### A simple planar graph with no 3-cycle has at most $2n - 4$ edges<!-- check-exercise-before-result: allow -->
+#### A simple planar graph with $n \ge 3$ vertices and no 3-cycle has at most $2n - 4$ edges<!-- check-exercise-before-result: allow -->
 
 Let $G$ be a [simple](#def-simple-graph) [planar graph](#def-planar-graph)
 with $m$ [edges](#def-graph-vertices-edges) and $n$ [vertices](#def-graph-vertices-edges),
