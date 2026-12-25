@@ -16,13 +16,14 @@ format:
 ::: {.callout-note appearance='simple' collapse=true}
 ## Source
 
-Ordered rooted trees, and binary trees with their left and right subtrees, come from Kameron Decker Harris's Fall 2026 lecture notes on trees.
-The notes' $m$-ary trees, full $m$-ary trees, balanced trees, and the counting theorems for them are left out.
-A bound on the number of vertices of a binary tree of a given height is in their place.
+[Ordered rooted trees](#def-ordered-rooted-tree), and [binary trees](#def-binary-tree) with their left and right subtrees, come from Kameron Decker Harris's Fall 2026 lecture notes on trees.
+The notes' [$m$-ary trees](#def-m-ary-tree), [full $m$-ary trees](#def-full-m-ary-tree), and the counting theorems for them are on the [Rooted Trees](rooted-trees.qmd) page.
+Balanced trees are left out.
+The [bound on the size from the height](#thm-binary-size) is added here.
 The proofs, the examples and the exercises are new.
 :::
 
-# Binary trees {#sec-binary-trees}
+# Ordered trees and binary trees {#sec-binary-trees}
 
 {{< include _subfiles/trees/_three-vertices_exr.qmd >}}
 
@@ -58,7 +59,7 @@ The proofs, the examples and the exercises are new.
 
 {{< include _subfiles/trees/_left-right_exm.qmd >}}
 
-{{< slidebreak >}}
+# Size and height {#sec-binary-size-height}
 
 {{< include _subfiles/trees/_binary-size_def.qmd >}}
 
@@ -78,7 +79,7 @@ The proofs, the examples and the exercises are new.
 
 {{< include _subfiles/trees/_size-height_rem.qmd >}}
 
-{{< slidebreak >}}
+# The most vertices a height allows {#sec-binary-size-bound}
 
 {{< include _subfiles/trees/_largest-size_exr.qmd >}}
 

@@ -34,7 +34,10 @@ With `B` as in @exr-racket-tree, `level-order` returns the level order of @exm-l
 (level-order B)
 ```
 
-Each subtree that is not empty enters the queue when its parent's subtree is removed,
-just as `bfs` marks a child when it removes the parent.
+The whole [tree](#def-binary-tree) is in the queue at the start.
+Removing a tree that is not empty adds its left and right subtrees to the queue,
+as removing a [parent](#def-tree-parent) in `bfs` adds its [children](#def-tree-child).
+
+<!-- no-figure: this shows two Racket functions and the list they return, so there is nothing to plot -->
 
 :::
