@@ -4,7 +4,7 @@
 Let $G$ be a [bipartite graph](#def-bipartite) with sides $X$ and $Y$ and neighbor sets $N(S)$,
 as in @def-hall-condition.
 Then $G$ has a [matching](#def-matching) that [covers](#def-matching-cover) every vertex of $X$
-exactly when $G$ meets [Hall's condition](#def-hall-condition) [@koltun2008cs103x, Theorem 15.3.4]:
+exactly when $G$ meets [Hall's condition](#def-hall-condition) [adapted from @koltun2008cs103x, {Theorem 15.3.4}]:
 
 $$
 \paren{\text{some matching covers } X}
@@ -42,6 +42,8 @@ There are two cases.
 *Case 1: every nonempty $S \subsetneq X$ has $\card{N(S)} \ge \card{S} + 1$.*
 Pick $x \in X$.
 Hall's condition for $\set{x}$ gives a neighbor $y$ of $x$.
+If $x$ and $y$ are the only vertices of $G$, the edge from $x$ to $y$ alone is a matching that covers $X$.
+Suppose that $G$ has other vertices.
 Let $G'$ be the [subgraph](#def-subgraph) left after removing $x$ and $y$ and the edges at them.
 For a nonempty $S \subseteq X \setminus \set{x}$,
 $S$ is a nonempty proper subset of $X$,
