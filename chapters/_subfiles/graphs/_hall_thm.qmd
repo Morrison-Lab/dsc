@@ -1,5 +1,5 @@
 ::: {#thm-hall}
-#### Hall's theorem: a matching that covers one side exists exactly when every set of its vertices has enough neighbors <!-- check-exercise-before-result: allow -->
+#### Hall's theorem: a matching can cover one side exactly when every set of its vertices has enough neighbors <!-- check-exercise-before-result: allow -->
 
 Let $G$ be a [bipartite graph](#def-bipartite) with sides $X$ and $Y$ and neighbor sets $N(S)$,
 as in @def-hall-condition.
