@@ -6,7 +6,7 @@ Graph coloring, the chromatic number, and Hall’s theorem
 
 Published
 
-Last modified: 2026-12-24 21:27:47 (PST)
+Last modified: 2026-12-24 22:21:09 (PST)
 
 > **NOTE:**
 >
@@ -120,7 +120,9 @@ Last modified: 2026-12-24 21:27:47 (PST)
 
 > **NOTE:**
 >
-> **Definition 3 (Matching)** Let $G = (V, E)$ be a [graph](../chapters/graphs.llms.md#def-graph-vertices-edges). A **[matching](https://en.wiktionary.org/wiki/matching)** in $G$ [\[1\]](#ref-koltun2008cs103x), Definition 15.3.3 is a [set](https://morrison-lab.github.io/mcs/chapters/sets.html#def-set) $M \subseteq E$ of [edges](../chapters/graphs.llms.md#def-graph-vertices-edges), none of them a [loop](../chapters/graphs.llms.md#def-graph-loop), such that no two edges of $M$ share an endpoint.
+> **Definition 3 (Matching)**  
+>
+> Let $G = (V, E)$ be a [graph](../chapters/graphs.llms.md#def-graph-vertices-edges). A **matching** in $G$ is a [set](https://morrison-lab.github.io/mcs/chapters/sets.html#def-set) $M \subseteq E$ of [edges](../chapters/graphs.llms.md#def-graph-vertices-edges), none of them a [loop](../chapters/graphs.llms.md#def-graph-loop), such that no two edges of $M$ share an [endpoint](../chapters/graphs.llms.md#def-graph-vertices-edges) [\[1, Definition 15.3.3\]](#ref-koltun2008cs103x), [\[2\]](#ref-wiktionary_matching).
 
 > **NOTE:**
 >
@@ -253,5 +255,9 @@ Last modified: 2026-12-24 21:27:47 (PST)
 \[1\]
 
 V. Koltun, “Discrete structures lecture notes.” Stanford University, CS 103X, 2008. Available: <https://web.stanford.edu/class/cs103x/cs103x-notes.pdf>
+
+\[2\]
+
+Wiktionary contributors, “Matching — Wiktionary, the free dictionary.” 2026. Available: <https://en.wiktionary.org/wiki/matching>
 
 Back to top
