@@ -12,7 +12,7 @@ c, j, h, f, p, r, w, t, m.
 $$
 
 Each vertex comes after all of its descendants (@def-descendant).
-In @fig-postorder, each number is larger than every number below it.
+In @fig-postorder, each number is larger than the numbers of all the vertex's descendants.
 
 :::
 
@@ -22,7 +22,7 @@ In @fig-postorder, each number is larger than every number below it.
 
 ![](../images/trees-postorder.svg){fig-alt="The binary tree B, with a black numbered disc beside each vertex giving its place in postorder.
 c is 1, j is 2, h is 3, f is 4, p is 5, r is 6, w is 7, t is 8, and m is 9.
-Each vertex has a larger number than every vertex below it, and the root m has the largest, 9." width="100%"}
+Each vertex has a larger number than each of its descendants, and the root m has the largest, 9." width="100%"}
 
 The [binary tree](#def-binary-tree) $B$, with each vertex numbered by its place in [postorder](#def-postorder).
 

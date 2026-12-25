@@ -4,10 +4,10 @@
 @fig-110 draws the DFA $W$ of @exr-table-trace.
 Its language (@def-automaton-language) is the set of strings over $\set{\mathtt{0}, \mathtt{1}}$
 that contain $\mathtt{110}$ as three symbols in a row.
-Each state records how much of $\mathtt{110}$ the last symbols read have matched:
+Until $\mathtt{110}$ appears, each state records how much of it the last symbols read have matched:
 
 - $p_0$: none of it;
-- $p_1$: the last symbol read is a $\mathtt{1}$ that follows no other $\mathtt{1}$, the start of $\mathtt{110}$;
+- $p_1$: the last symbol read is a $\mathtt{1}$ that does not come right after another $\mathtt{1}$, the start of $\mathtt{110}$;
 - $p_2$: the last two symbols read are $\mathtt{11}$;
 - $p_3$: $\mathtt{110}$ has appeared, and $p_3$ is accepting, with both of its arrows leading back to it.
 

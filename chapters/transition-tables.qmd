@@ -42,7 +42,7 @@ The examples, the exercises and the Racket functions are new.
 
 {{< include _subfiles/automata/_door-table_exm.qmd >}}
 
-{{< slidebreak >}}
+# Reading a table as a graph {#sec-table-graph}
 
 {{< include _subfiles/automata/_table-language_exm.qmd >}}
 

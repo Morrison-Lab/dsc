@@ -1,6 +1,6 @@
 ::: {#sol-decimal-numeral}
 
-Read from left to right, a numeral goes through four stages, and a string that is not a numeral can go wrong at any point.
+Read from left to right, a numeral goes through at most four stages, and a string that is not a numeral can go wrong along the way.
 Give the DFA one state for each thing it has to remember:
 
 - $n_0$: nothing has been read yet;
