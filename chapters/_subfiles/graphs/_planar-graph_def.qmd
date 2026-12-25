@@ -1,11 +1,16 @@
 ::: {#def-planar-graph}
 #### Planar graph
 
+<!-- def-prose-ok: the definition describes a drawing by curves in the plane, which has no symbol in these notes -->
+
 A *drawing* of a [graph](#def-graph-vertices-edges) puts each vertex at a different point of the plane
 and draws each [edge](#def-graph-vertices-edges) as a curve between the points of its endpoints [@koltun2008cs103x, Section 17.1].
-A **[planar graph](https://en.wiktionary.org/wiki/planar_graph)** is a graph that has a drawing
-in which no curve passes through a vertex other than its endpoints,
-and any two curves meet only at an endpoint they share.
+A **planar graph** is a graph that has a drawing with these three properties [@wiktionary_planar_graph]:
+
+- no curve crosses or touches itself, except that the curve of a [loop](#def-graph-loop) starts and ends at the same point;
+- no curve passes through a vertex other than its endpoints;
+- any two curves meet only at an endpoint they share.
+
 Such a drawing is called a *plane drawing*.
 
 :::

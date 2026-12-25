@@ -1,10 +1,10 @@
-::: {#exm-euler-formula}
+::: {#exm-euler-formula-faces}
 #### Checking Euler's formula on $K_4$ and on a tree
 
 - The drawing of $K_4$ in @fig-k4-plane has $n = 4$ vertices, $m = 6$ edges and $f = 4$ faces (@exm-k4-faces),
   and $4 - 6 + 4 = 2$.
 - A [tree](#def-tree) with $n$ vertices has $m = n - 1$ edges (@thm-tree-edges),
-  and each of its drawings has $f = 1$ face,
+  and each of its [plane drawings](#def-planar-graph) has $f = 1$ face,
   so $n - \paren{n - 1} + 1 = 2$.
 
 Two plane drawings of the same connected graph can have different faces,

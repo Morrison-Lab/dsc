@@ -9,15 +9,28 @@ Count the ends at $w$ of the edges $e_1, \ldots, e_n$, as in the proof of @thm-h
 
 :::
 
-::: {.content-hidden when-format="revealjs"}
-
 {{< slidebreak >}}
 
 ::: proof
 
+First take a [trail](#def-trail) with no [edges](#def-graph-vertices-edges).
+It starts and ends at the same [vertex](#def-graph-vertices-edges),
+and the count is 0,
+which is even.
+
+Now take a trail with at least one edge.
+
 The edge $e_i$ has one end at $v_{i - 1}$ and its other end at $v_i$,
 both at the same vertex when $e_i$ is a loop.
 The edges $e_1, \ldots, e_n$ are all different, so no end is counted twice.
+
+:::
+
+{{< slidebreak >}}
+
+::: {.proof name="continued"}
+
+<!-- hybrid-ok: this step names the notation that the count uses -->
 Let $k$ be the number of indices $i$ with $1 \le i \le n - 1$ and $v_i = w$,
 and write $[P]$ for 1 if $P$ is true and 0 if $P$ is false.
 The ends at $v_{i - 1}$, for $i = 1, \ldots, n$, give $k + [v_0 = w]$ ends at $w$,
@@ -30,7 +43,5 @@ $$
 
 If $v_0 = v_n$, the last two terms are equal, so the count is even.
 If $v_0 \ne v_n$, the last two terms add up to 1 when $w$ is $v_0$ or $v_n$, and to 0 otherwise.
-
-:::
 
 :::
