@@ -6,7 +6,7 @@ Graph coloring, the chromatic number, and Hall’s theorem
 
 Published
 
-Last modified: 2026-12-24 20:46:12 (PST)
+Last modified: 2026-12-24 20:56:21 (PST)
 
 > **NOTE:**
 >
@@ -168,7 +168,7 @@ Last modified: 2026-12-24 20:46:12 (PST)
 > \mathopen{}\left(\forall S \subseteq X : {\mathopen{}\left|N(S)\right|\mathclose{}} \ge {\mathopen{}\left|S\right|\mathclose{}}\right)\mathclose{}.
 > \tag{4}$$
 >
-> The version for [perfect matchings](#def-perfect-matching) is [\[1, Theorem 15.3.4\]](#ref-koltun2008cs103x).
+> The source proves the version for [perfect matchings](#def-perfect-matching) [\[1, Theorem 15.3.4\]](#ref-koltun2008cs103x).
 
 > **NOTE:**
 >
