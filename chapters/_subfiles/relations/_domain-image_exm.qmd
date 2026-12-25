@@ -1,7 +1,7 @@
 ::: {#exm-domain-image}
 #### The images of two functions
 
-- [The function $\len_K : K \to \nonnegints$](#exm-graph-length) has the [image](@mcs:def-image)
+- [The function $\len_K : K \to \nonnegints$](#exm-graph-length) has the [image](@mcs:def-image-of-subset)
   $\len_K(K) = \set{2, 3, 4, 6}$, the lengths that occur.
   Most non-negative integers, such as 1 and 5, are in its [codomain](@mcs:def-codomain) $\nonnegints$ but not in its image.
 - The function $b : G \to G$ of @exm-function-or-not has [domain](@mcs:def-domain) and codomain $G$,

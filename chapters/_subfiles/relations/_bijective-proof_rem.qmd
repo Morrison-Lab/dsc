@@ -8,8 +8,13 @@ each with its own label:
 2. a proof that it is [surjective](#def-surjective), following @rem-surjective-proof.
 
 To prove that a function is not bijective,
-show that one of the two properties fails,
-using one of the counterexamples those remarks describe.
+show that one of the two properties fails:
+
+- to show that it is not injective, follow @rem-injective-disproof;
+- to show that it is not surjective, follow @rem-surjective-disproof.
+
 @exm-injective-proof and @exm-surjective-proof work through each half.
+
+<!-- one-point-remark-ok: one point, that a bijectivity claim splits into the two properties, for a proof and for a disproof -->
 
 :::

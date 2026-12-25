@@ -31,7 +31,7 @@ The idea of giving a proof outline for each of [injective](#def-injective), [sur
 The wording of our outlines and their examples are new.
 :::
 
-# Functions as relations {#sec-functions-relations}
+# Telling functions from other relations {#sec-functions-relations}
 
 {{< include _subfiles/relations/_beats-one_exr.qmd >}}
 
@@ -83,7 +83,7 @@ The wording of our outlines and their examples are new.
 
 {{< include _subfiles/relations/_dup-odd_sol.qmd >}}
 
-{{< slidebreak >}}
+# Injective functions {#sec-injective-functions}
 
 {{< include _subfiles/relations/_injective_def.qmd >}}
 
@@ -107,7 +107,7 @@ The wording of our outlines and their examples are new.
 
 {{< include _subfiles/relations/_injective-figure_exm.qmd >}}
 
-{{< slidebreak >}}
+# Surjective functions {#sec-surjective-functions}
 
 {{< include _subfiles/relations/_surjective_def.qmd >}}
 
@@ -131,7 +131,7 @@ The wording of our outlines and their examples are new.
 
 {{< include _subfiles/relations/_surjective-figure_exm.qmd >}}
 
-{{< slidebreak >}}
+# Bijective functions {#sec-bijective-functions}
 
 {{< include _subfiles/relations/_bijective_def.qmd >}}
 

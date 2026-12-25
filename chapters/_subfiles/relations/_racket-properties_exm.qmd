@@ -9,8 +9,8 @@ The predicate `related?` turns the answer of `member` into `#t` or `#f`:
   (if (member (list a b) R) #t #f))
 ```
 
-`(for/and ([x L]) body)` evaluates `body` once for each element `x` of the list `L`,
-and returns `#f` as soon as `body` returns `#f`, and `#t` if it never does.
+`(for/and ([x L]) body)`, with a `body` that returns `#t` or `#f`, evaluates `body` for the elements `x` of the list `L` in order.
+It returns `#f` as soon as `body` returns `#f`, and `#t` if `body` never does.
 `for*/and`, which @mcs:rem-racket-equivalence uses to go through the rows of a truth table,
 does the same for every combination of values of its variables,
 here every two pairs of a relation:
@@ -48,5 +48,7 @@ as @exm-reflexive-or-not, @exm-symmetric-or-not and @exm-transitive-or-not found
 (symmetric? beats)
 (transitive? beats)
 ```
+
+<!-- no-figure: the example shows three Racket predicates and the three truth values they return, so there is nothing to plot -->
 
 :::
