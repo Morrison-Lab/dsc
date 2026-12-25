@@ -339,7 +339,7 @@
 <div class="quarto-title-authors">
 </div>
 
-  <p class="date">Last modified: 2026-12-24 22:58:33 (PST)</p>
+  <p class="date">Last modified: 2026-12-24 23:15:24 (PST)</p>
 </section><section class="slide level2"><div class="callout callout-note callout-titled callout-style-simple">
 <div class="callout-body">
 <div class="callout-title">
@@ -404,7 +404,7 @@ Figure&nbsp;1: A drawing of <span class="math inline">\(K_4\)</span> in which no
 <p><span class="theorem-title"><strong>Example 1 (The faces of a drawing of <span class="math inline">\(K_4\)</span>)</strong></span> The drawing of <span class="math inline">\(K_4\)</span> in <a href="#/fig-k4-plane" class="quarto-xref">Figure&nbsp;1</a> has four <a href="#/def-face">faces</a>: the three triangles <span class="math inline">\(abd\)</span>, <span class="math inline">\(bcd\)</span> and <span class="math inline">\(acd\)</span> inside the outer triangle, and the outer face, outside the triangle <span class="math inline">\(abc\)</span>. A point inside one of the small triangles cannot reach any other face without crossing one of the segments.</p>
 </div>
 </section><section class="slide level2"><div id="thm-jordan-curve" class="theorem">
-<p><span class="theorem-title"><strong>Theorem 1 (The Jordan curve theorem: a drawn cycle has two faces<!-- check-exercise-before-result: allow -->)</strong></span> A <a href="#/def-planar-graph">plane drawing</a> of a <a href="../chapters/walks.html#def-graph-cycle">cycle</a> has exactly two <a href="#/def-face">faces</a>, one bounded and one unbounded, and the drawing is the boundary of both <span class="citation" data-cites="koltun2008cs103x"><a href="#/references" role="doc-biblioref" onclick="">[1, Theorem 17.1.1]</a></span>. With <span class="math inline">\(f\)</span> for the number of faces,</p>
+<p><span class="theorem-title"><strong>Theorem 1 (The Jordan curve theorem: a drawn cycle has two faces<!-- check-exercise-before-result: allow -->)</strong></span> A <a href="#/def-planar-graph">plane drawing</a> of a <a href="../chapters/walks.html#def-graph-cycle">cycle</a> has exactly two <a href="#/def-face">faces</a>, one bounded and one unbounded, and the drawing is the boundary of both <span class="citation" data-cites="koltun2008cs103x"><a href="#/references" role="doc-biblioref" onclick="">[1, Theorem 17.1.1]</a></span>. Let <span class="math inline">\(f\)</span> denote the number of faces. Then</p>
 <p><span id="eq-jordan-curve"><span class="math display">\[
 f = 2.
 \tag{1}\]</span></span></p>
@@ -415,9 +415,9 @@ f = 2.
 </section><section class="slide level2"><div id="cor-cycle-edge-faces" class="theorem corollary">
 <p><span class="theorem-title"><strong>Corollary 1 (An edge on a cycle is on the boundary of two faces<!-- check-exercise-before-result: allow -->)</strong></span> In a <a href="#/def-planar-graph">plane drawing</a> of a <a href="../chapters/graphs.html#def-graph-vertices-edges">graph</a>, an <a href="../chapters/graphs.html#def-graph-vertices-edges">edge</a> <span class="math inline">\(e\)</span> that lies on a <a href="../chapters/walks.html#def-graph-cycle">cycle</a> is on the boundary of exactly two different <a href="#/def-face">faces</a> <span class="citation" data-cites="koltun2008cs103x"><a href="#/references" role="doc-biblioref" onclick="">[1, Corollary 17.1.2]</a></span>:</p>
 <p><span id="eq-cycle-edge-faces"><span class="math display">\[
-{\mathopen{}\left|{{\mathopen{}\left\{\text{face } t : e \text{ is on its boundary}\right\}\mathclose{}}}\right|\mathclose{}} = 2.
+{\mathopen{}\left|{{\mathopen{}\left\{t : \text{face } t \text{ has } e \text{ on its boundary}\right\}\mathclose{}}}\right|\mathclose{}} = 2.
 \tag{2}\]</span></span></p>
-<p>These notes use it without proof, as they do <a href="#/thm-jordan-curve" class="quarto-xref">Theorem&nbsp;1</a>, which it follows from.</p>
+<p>This corollary follows from <a href="#/thm-jordan-curve" class="quarto-xref">Theorem&nbsp;1</a>. These notes use both results without proof.</p>
 </div>
 </section></section><section><section id="sec-euler-formula" class="title-slide slide level1 center" data-number="2"><h1>
 <span class="header-section-number">2</span> Euler’s formula</h1>

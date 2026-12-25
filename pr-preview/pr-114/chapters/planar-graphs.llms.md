@@ -16,7 +16,7 @@ Drawings without crossings, Euler’s formula, and coloring planar graphs
 
 Published
 
-Last modified: 2026-12-24 22:58:33 (PST)
+Last modified: 2026-12-24 23:15:24 (PST)
 
 > **NOTE:**
 >
@@ -75,7 +75,7 @@ Last modified: 2026-12-24 22:58:33 (PST)
 
 > **NOTE:**
 >
-> **Theorem 1 (The Jordan curve theorem: a drawn cycle has two faces)** A [plane drawing](#def-planar-graph) of a [cycle](../chapters/walks.llms.md#def-graph-cycle) has exactly two [faces](#def-face), one bounded and one unbounded, and the drawing is the boundary of both [\[1, Theorem 17.1.1\]](#ref-koltun2008cs103x). With $f$ for the number of faces,
+> **Theorem 1 (The Jordan curve theorem: a drawn cycle has two faces)** A [plane drawing](#def-planar-graph) of a [cycle](../chapters/walks.llms.md#def-graph-cycle) has exactly two [faces](#def-face), one bounded and one unbounded, and the drawing is the boundary of both [\[1, Theorem 17.1.1\]](#ref-koltun2008cs103x). Let $f$ denote the number of faces. Then
 >
 > $$f = 2.
 > \tag{1}$$
@@ -88,10 +88,10 @@ Last modified: 2026-12-24 22:58:33 (PST)
 >
 > **Corollary 1 (An edge on a cycle is on the boundary of two faces)** In a [plane drawing](#def-planar-graph) of a [graph](../chapters/graphs.llms.md#def-graph-vertices-edges), an [edge](../chapters/graphs.llms.md#def-graph-vertices-edges) $e$ that lies on a [cycle](../chapters/walks.llms.md#def-graph-cycle) is on the boundary of exactly two different [faces](#def-face) [\[1, Corollary 17.1.2\]](#ref-koltun2008cs103x):
 >
-> $${\mathopen{}\left|{{\mathopen{}\left\{\text{face } t : e \text{ is on its boundary}\right\}\mathclose{}}}\right|\mathclose{}} = 2.
+> $${\mathopen{}\left|{{\mathopen{}\left\{t : \text{face } t \text{ has } e \text{ on its boundary}\right\}\mathclose{}}}\right|\mathclose{}} = 2.
 > \tag{2}$$
 >
-> These notes use it without proof, as they do [Theorem 1](#thm-jordan-curve), which it follows from.
+> This corollary follows from [Theorem 1](#thm-jordan-curve). These notes use both results without proof.
 
 # 2 Euler’s formula
 
