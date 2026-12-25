@@ -16,7 +16,7 @@ Drawings without crossings, Euler’s formula, and coloring planar graphs
 
 Published
 
-Last modified: 2026-12-24 21:22:24 (PST)
+Last modified: 2026-12-24 22:58:33 (PST)
 
 > **NOTE:**
 >
@@ -88,7 +88,7 @@ Last modified: 2026-12-24 21:22:24 (PST)
 >
 > **Corollary 1 (An edge on a cycle is on the boundary of two faces)** In a [plane drawing](#def-planar-graph) of a [graph](../chapters/graphs.llms.md#def-graph-vertices-edges), an [edge](../chapters/graphs.llms.md#def-graph-vertices-edges) $e$ that lies on a [cycle](../chapters/walks.llms.md#def-graph-cycle) is on the boundary of exactly two different [faces](#def-face) [\[1, Corollary 17.1.2\]](#ref-koltun2008cs103x):
 >
-> $${\mathopen{}\left|{{\mathopen{}\left\{t : t \text{ is a face with } e \text{ on its boundary}\right\}\mathclose{}}}\right|\mathclose{}} = 2.
+> $${\mathopen{}\left|{{\mathopen{}\left\{\text{face } t : e \text{ is on its boundary}\right\}\mathclose{}}}\right|\mathclose{}} = 2.
 > \tag{2}$$
 >
 > These notes use it without proof, as they do [Theorem 1](#thm-jordan-curve), which it follows from.
