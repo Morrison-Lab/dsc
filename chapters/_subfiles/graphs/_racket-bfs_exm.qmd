@@ -40,7 +40,8 @@ It uses `neighbors` from @exm-racket-neighbors.
 - `(append L M)` is the list of the elements of `L` followed by those of `M`,
   so `(append (rest queue) new)` removes the front of the queue and adds the new vertices at the back.
 
-Each call of `bfs-loop` with a nonempty queue removes one vertex from the queue, as each repetition in @def-bfs does.
+Each call of `bfs-loop` with a nonempty queue removes one vertex from the queue,
+as each repetition in @def-bfs does.
 The last call has an empty queue, and returns the labels.
 From $a$, `bfs` returns the marks and labels of @exm-bfs-trace:
 

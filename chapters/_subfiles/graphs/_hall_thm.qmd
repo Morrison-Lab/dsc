@@ -12,7 +12,7 @@ $$
 \paren{\forall S \subseteq X : \card{N(S)} \ge \card{S}}.
 $$ {#eq-hall}
 
-The version for [perfect matchings](#def-perfect-matching) is [@koltun2008cs103x, {Theorem 15.3.4}].
+The source proves the version for [perfect matchings](#def-perfect-matching) [@koltun2008cs103x, {Theorem 15.3.4}].
 
 :::
 
