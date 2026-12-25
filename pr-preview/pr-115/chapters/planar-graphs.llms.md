@@ -16,7 +16,7 @@ Drawings without crossings, Euler’s formula, and coloring planar graphs
 
 Published
 
-Last modified: 2026-12-24 21:00:59 (PST)
+Last modified: 2026-12-24 22:14:15 (PST)
 
 > **NOTE:**
 >
@@ -55,7 +55,15 @@ Last modified: 2026-12-24 21:00:59 (PST)
 
 > **NOTE:**
 >
-> **Definition 1 (Planar graph)** A *drawing* of a [graph](../chapters/graphs.llms.md#def-graph-vertices-edges) puts each vertex at a different point of the plane and draws each [edge](../chapters/graphs.llms.md#def-graph-vertices-edges) as a curve between the points of its endpoints [\[1, Sec. 17.1\]](#ref-koltun2008cs103x). A **[planar graph](https://en.wiktionary.org/wiki/planar_graph)** is a graph that has a drawing in which no curve passes through a vertex other than its endpoints, and any two curves meet only at an endpoint they share. Such a drawing is called a *plane drawing*.
+> **Definition 1 (Planar graph)**  
+>
+> A *drawing* of a [graph](../chapters/graphs.llms.md#def-graph-vertices-edges) puts each vertex at a different point of the plane and draws each [edge](../chapters/graphs.llms.md#def-graph-vertices-edges) as a curve between the points of its endpoints [\[1, Sec. 17.1\]](#ref-koltun2008cs103x). A **planar graph** is a graph that has a drawing with these three properties [\[2\]](#ref-wiktionary_planar_graph):
+>
+> - no curve crosses or touches itself, except that the curve of a [loop](../chapters/graphs.llms.md#def-graph-loop) starts and ends at the same point;
+> - no curve passes through a vertex other than its endpoints;
+> - any two curves meet only at an endpoint they share.
+>
+> Such a drawing is called a *plane drawing*.
 
 > **NOTE:**
 >
@@ -120,7 +128,7 @@ Last modified: 2026-12-24 21:00:59 (PST)
 > **Example 2 (Checking Euler’s formula on** $K_4$ and on a tree)  
 >
 > - The drawing of $K_4$ in [Figure 1](#fig-k4-plane) has $n = 4$ vertices, $m = 6$ edges and $f = 4$ faces ([Example 1](#exm-k4-faces)), and $4 - 6 + 4 = 2$.
-> - A [tree](../chapters/trees.llms.md#def-tree) with $n$ vertices has $m = n - 1$ edges ([Theorem: A tree with](../chapters/rooted-trees.llms.md#thm-tree-edges) $n$ vertices has $n - 1$ edges), and each of its drawings has $f = 1$ face, so $n - \mathopen{}\left(n - 1\right)\mathclose{} + 1 = 2$.
+> - A [tree](../chapters/trees.llms.md#def-tree) with $n$ vertices has $m = n - 1$ edges ([Theorem: A tree with](../chapters/rooted-trees.llms.md#thm-tree-edges) $n$ vertices has $n - 1$ edges), and each of its [plane drawings](#def-planar-graph) has $f = 1$ face, so $n - \mathopen{}\left(n - 1\right)\mathclose{} + 1 = 2$.
 >
 > Two plane drawings of the same connected graph can have different faces, but by [Euler’s formula](#thm-euler-formula) they always have the same number of faces, $f = 2 - n + m$.
 
@@ -307,5 +315,9 @@ Last modified: 2026-12-24 21:00:59 (PST)
 \[1\]
 
 V. Koltun, “Discrete structures lecture notes.” Stanford University, CS 103X, 2008. Available: <https://web.stanford.edu/class/cs103x/cs103x-notes.pdf>
+
+\[2\]
+
+Wiktionary contributors, “Planar graph — Wiktionary, the free dictionary.” 2026. Available: <https://en.wiktionary.org/wiki/planar_graph>
 
 Back to top

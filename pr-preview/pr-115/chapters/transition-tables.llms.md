@@ -6,13 +6,13 @@ State-transition tables, and running automata in Racket
 
 Published
 
-Last modified: 2026-12-24 21:00:59 (PST)
+Last modified: 2026-12-24 22:14:15 (PST)
 
 > **NOTE:**
 >
 > State-transition tables are added here, beyond Kameron Decker Harris’s Fall 2026 lecture notes and the course’s handout on graph extensions. The examples, the exercises and the Racket functions are new.
 
-# 1 State-transition tables
+# 1 Describing a DFA with a table
 
 > **NOTE:**
 >
@@ -65,16 +65,18 @@ Last modified: 2026-12-24 21:00:59 (PST)
 >
 > It has $3 \cdot 4 = 12$ entries, one for each pair in $S \times \Sigma$, the same 12 values of $\delta$ as in [Example: The door as a state machine](../chapters/automata.llms.md#exm-door-machine).
 
+# 2 Reading a table as a graph
+
 > **NOTE:**
 >
-> **Example 3 (What the table’s DFA accepts)** [Figure 1](#fig-110) draws the DFA $W$ of [Exercise 1](#exr-table-trace). Its language ([Definition: Language of an automaton](../chapters/dfa.llms.md#def-automaton-language)) is the set of strings over ${\mathopen{}\left\{\mathtt{0}, \mathtt{1}\right\}\mathclose{}}$ that contain $\mathtt{110}$ as three symbols in a row. Each state records how much of $\mathtt{110}$ the last symbols read have matched:
+> **Example 3 (What the table’s DFA accepts)** [Figure 1](#fig-110) draws the DFA $W$ of [Exercise 1](#exr-table-trace). Its language ([Definition: Language of an automaton](../chapters/dfa.llms.md#def-automaton-language)) is the set of strings over ${\mathopen{}\left\{\mathtt{0}, \mathtt{1}\right\}\mathclose{}}$ that contain $\mathtt{110}$ as three symbols in a row. Until $\mathtt{110}$ appears, each state records how much of it the last symbols read have matched:
 >
 > - $p_0$: none of it;
-> - $p_1$: the last symbol read is a $\mathtt{1}$ that follows no other $\mathtt{1}$, the start of $\mathtt{110}$;
+> - $p_1$: the last symbol read is a $\mathtt{1}$ that does not come right after another $\mathtt{1}$, the start of $\mathtt{110}$;
 > - $p_2$: the last two symbols read are $\mathtt{11}$;
 > - $p_3$: $\mathtt{110}$ has appeared, and $p_3$ is accepting, with both of its arrows leading back to it.
 >
-> A $\mathtt{0}$ read at $p_1$ goes back to $p_0$, since a string ending in $\mathtt{10}$ has matched none of $\mathtt{110}$, while a $\mathtt{1}$ read at $p_2$ stays at $p_2$, since a string ending in $\mathtt{111}$ still ends in $\mathtt{11}$. So $W$ accepts $\mathtt{0101100}$, as in [Solution 1](#sol-table-trace), and rejects $\mathtt{101011}$, which does not contain $\mathtt{110}$.
+> A $\mathtt{0}$ read at $p_1$ goes back to $p_0$, since the $\mathtt{1}$ before that $\mathtt{0}$ does not come right after another $\mathtt{1}$, so the last symbols read match none of $\mathtt{110}$, while a $\mathtt{1}$ read at $p_2$ stays at $p_2$, since a string ending in $\mathtt{111}$ still ends in $\mathtt{11}$. So $W$ accepts $\mathtt{0101100}$, as in [Solution 1](#sol-table-trace), and rejects $\mathtt{101011}$, which does not contain $\mathtt{110}$.
 >
 > [![Four circles in a row labeled p0, p1, p2 and p3. An arrow from the left, starting at no circle, points to p0. A curved arrow labeled 1 goes from p0 to p1, and a curved arrow labeled 0 goes from p1 back to p0. A straight arrow labeled 1 goes from p1 to p2, and a straight arrow labeled 0 goes from p2 to p3. p0 has a loop labeled 0, p2 has a loop labeled 1, and p3, a double circle, has a loop labeled 0,1.](../images/automata-110.png)](../images/automata-110.png "Figure 1: The DFA W, which accepts the strings that contain \mathtt{110}.")
 >
@@ -86,7 +88,7 @@ Last modified: 2026-12-24 21:00:59 (PST)
 >
 > The likeness stops when two inputs lead from $s$ to the same state. Then the state diagram has parallel edges ([Definition: Parallel edges](../chapters/graphs.llms.md#def-parallel-edges)), for which [Definition: Adjacency list](../chapters/special-graphs.llms.md#def-adjacency-list) does not define an adjacency list, and the row of $s$ names that state more than once, as the row of $q_2$ in [Example 1](#exm-pairs-table) does.
 
-# 2 Automata in Racket
+# 3 Automata in Racket
 
 > **NOTE:**
 >

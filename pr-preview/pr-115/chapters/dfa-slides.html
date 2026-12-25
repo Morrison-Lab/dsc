@@ -276,7 +276,7 @@
 <div class="quarto-title-authors">
 </div>
 
-  <p class="date">Last modified: 2026-12-24 21:00:59 (PST)</p>
+  <p class="date">Last modified: 2026-12-24 22:14:15 (PST)</p>
 </section>
 <section class="slide level2">
 
@@ -296,7 +296,7 @@
 </section>
 <section>
 <section id="sec-dfa" class="title-slide slide level1 center" data-number="1">
-<h1><span class="header-section-number">1</span> Deterministic finite automata</h1>
+<h1><span class="header-section-number">1</span> Accepting and rejecting strings</h1>
 
 </section>
 <section class="slide level2">
@@ -406,6 +406,11 @@ Figure&nbsp;2: The door as a DFA whose one accepting state is open.
 </figure>
 </div>
 </div>
+</section></section>
+<section>
+<section id="sec-dfa-language" class="title-slide slide level1 center" data-number="2">
+<h1><span class="header-section-number">2</span> The language of a DFA</h1>
+
 </section>
 <section class="slide level2">
 
@@ -451,6 +456,11 @@ L(M) = {\mathopen{}\left\{w \in \Sigma^* : M \text{ accepts } w\right\}\mathclos
 L(A) = {\mathopen{}\left\{w \in {\mathopen{}\left\{\mathtt{a}, \mathtt{b}\right\}\mathclose{}}^* : \text{every } \mathtt{a} \text{ in } w \text{ is immediately followed by a } \mathtt{b}\right\}\mathclose{}}.
 \]</span></p>
 </div>
+</section></section>
+<section>
+<section id="sec-dfa-complement" class="title-slide slide level1 center" data-number="3">
+<h1><span class="header-section-number">3</span> Dead states and complements</h1>
+
 </section>
 <section class="slide level2">
 
@@ -491,8 +501,8 @@ Figure&nbsp;3: The DFA <span class="math inline">\(A'\)</span>, which accepts th
 </div>
 </section></section>
 <section>
-<section id="sec-dfa-design" class="title-slide slide level1 center" data-number="2">
-<h1><span class="header-section-number">2</span> Designing a DFA</h1>
+<section id="sec-dfa-design" class="title-slide slide level1 center" data-number="4">
+<h1><span class="header-section-number">4</span> Designing a DFA</h1>
 
 </section>
 <section class="slide level2">
@@ -505,7 +515,7 @@ Figure&nbsp;3: The DFA <span class="math inline">\(A'\)</span>, which accepts th
 <section class="slide level2">
 
 <div id="sol-decimal-numeral" class="proof solution">
-<p><span class="proof-title"><em>Solution 2</em>. </span>Read from left to right, a numeral goes through four stages, and a string that is not a numeral can go wrong at any point. Give the DFA one state for each thing it has to remember:</p>
+<p><span class="proof-title"><em>Solution 2</em>. </span>Read from left to right, a numeral goes through at most four stages, and a string that is not a numeral can go wrong along the way. Give the DFA one state for each thing it has to remember:</p>
 <ul>
 <li><span class="math inline">\(n_0\)</span>: nothing has been read yet;</li>
 <li><span class="math inline">\(n_1\)</span>: one or more <span class="math inline">\(\mathtt{d}\)</span>s and nothing else, which is a numeral, so <span class="math inline">\(n_1\)</span> is accepting;</li>
@@ -558,8 +568,8 @@ Figure&nbsp;5: The DFA <span class="math inline">\(T\)</span>, which accepts the
 </div>
 </section></section>
 <section>
-<section id="sec-fewest-states" class="title-slide slide level1 center" data-number="3">
-<h1><span class="header-section-number">3</span> Counting the states a language needs</h1>
+<section id="sec-fewest-states" class="title-slide slide level1 center" data-number="5">
+<h1><span class="header-section-number">5</span> Counting the states a language needs</h1>
 
 </section>
 <section class="slide level2">

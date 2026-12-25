@@ -141,33 +141,70 @@ z
     </g>
    </g>
    <g id="text_2">
-    <g transform="translate(156.5782 22.462604) scale(0.13 -0.13)">
+    <g transform="translate(147.7382 22.462604) scale(0.13 -0.13)">
      <defs>
-      <path id="STIXGeneral-Italic-2d8" d="M 4832 4179 
-L 3718 0 
-L 3008 0 
-L 1331 3379 
-L 1306 3379 
-L 397 0 
-L 160 0 
-L 1280 4179 
-L 1997 4179 
-L 3674 806 
-L 3686 806 
-L 4595 4179 
-L 4832 4179 
+      <path id="STIXGeneral-Italic-2df" d="M 4800 3942 
+L 1382 256 
+L 1382 237 
+L 4128 237 
+L 4070 0 
+L 45 0 
+L 45 237 
+L 3494 3930 
+L 3494 3942 
+L 909 3942 
+L 966 4179 
+L 4800 4179 
+L 4800 3942 
 z
-M 3590 448 
-L 1856 3942 
-L 1453 3942 
-L 1408 3763 
-L 3155 237 
-L 3533 237 
-L 3590 448 
+M 4467 3942 
+L 3827 3942 
+L 390 237 
+L 1050 237 
+L 4467 3942 
+z
+" transform="scale(0.015625)"/>
+      <path id="DejaVuSans-cef" d="M 678 3175 
+L 678 3725 
+L 4684 2578 
+L 4684 2047 
+L 678 897 
+L 678 1453 
+L 3681 2309 
+L 678 3175 
+z
+M 4684 531 
+L 4684 0 
+L 678 0 
+L 678 531 
+L 4684 531 
+z
+" transform="scale(0.015625)"/>
+      <path id="DejaVuSans-13" d="M 2034 4250 
+Q 1547 4250 1301 3770 
+Q 1056 3291 1056 2328 
+Q 1056 1369 1301 889 
+Q 1547 409 2034 409 
+Q 2525 409 2770 889 
+Q 3016 1369 3016 2328 
+Q 3016 3291 2770 3770 
+Q 2525 4250 2034 4250 
+z
+M 2034 4750 
+Q 2819 4750 3233 4129 
+Q 3647 3509 3647 2328 
+Q 3647 1150 3233 529 
+Q 2819 -91 2034 -91 
+Q 1250 -91 836 529 
+Q 422 1150 422 2328 
+Q 422 3509 836 4129 
+Q 1250 4750 2034 4750 
 z
 " transform="scale(0.015625)"/>
      </defs>
-     <use xlink:href="#STIXGeneral-Italic-2d8" transform="translate(0 0.703125)"/>
+     <use xlink:href="#STIXGeneral-Italic-2df" transform="translate(0 0.703125)"/>
+     <use xlink:href="#DejaVuSans-cef" transform="translate(89.037628 -14.296826) scale(0.7)"/>
+     <use xlink:href="#DejaVuSans-13" transform="translate(161.327667 -14.296826) scale(0.7)"/>
     </g>
    </g>
    <g id="text_3">

@@ -6,13 +6,13 @@ Ordered rooted trees, binary trees, and how many vertices a binary tree of a giv
 
 Published
 
-Last modified: 2026-12-24 21:00:59 (PST)
+Last modified: 2026-12-24 22:14:15 (PST)
 
 > **NOTE:**
 >
-> Ordered rooted trees, and binary trees with their left and right subtrees, come from Kameron Decker Harris’s Fall 2026 lecture notes on trees. The notes’ $m$-ary trees, full $m$-ary trees, balanced trees, and the counting theorems for them are left out. A bound on the number of vertices of a binary tree of a given height is in their place. The proofs, the examples and the exercises are new.
+> [Ordered rooted trees](#def-ordered-rooted-tree), and [binary trees](#def-binary-tree) with their left and right subtrees, come from Kameron Decker Harris’s Fall 2026 lecture notes on trees. The notes’ $m$-ary trees, [full](../chapters/rooted-trees.llms.md#def-full-m-ary-tree) $m$-ary trees, and the counting theorems for them are on the [Rooted Trees](../chapters/rooted-trees.llms.md) page. Balanced trees are left out. The [bound on the size from the height](#thm-binary-size) is added here. The proofs, the examples and the exercises are new.
 
-# 1 Binary trees
+# 1 Ordered trees and binary trees
 
 > **NOTE:**
 >
@@ -86,6 +86,8 @@ Last modified: 2026-12-24 21:00:59 (PST)
 >
 > Figure 3: Two different binary trees with the same rooted tree.
 
+# 2 Size and height
+
 > **NOTE:**
 >
 > **Definition 3 (Size of a binary tree)** The **size** ${\operatorname{size}\mathopen{}\left(T\right)\mathclose{}}$ of a [binary tree](#def-binary-tree) $T$ [\[2\]](#ref-wiktionary_binary_tree), [\[4\]](#ref-wiktionary_size) is defined recursively, following the two parts of the definition of a binary tree. The size of the [empty tree](#def-binary-tree) is
@@ -143,6 +145,8 @@ Last modified: 2026-12-24 21:00:59 (PST)
 > *Remark 3* (The size counts vertices, and the height measures the drawing). The [size of a binary tree](#def-binary-size) is its number of vertices. The [empty tree](#def-binary-tree) has none, and the vertices of ${\operatorname{node}\mathopen{}\left(x, L, R\right)\mathclose{}}$ are its root and the vertices of $L$ and of $R$.
 >
 > For a [binary tree](#def-binary-tree) that is not empty, the [height](#def-binary-height) is the [height of its drawing](../chapters/rooted-trees.llms.md#def-tree-height), the largest [level](../chapters/rooted-trees.llms.md#def-tree-level) of a vertex ([Remark 2](#rem-binary-drawing)). In the drawing of ${\operatorname{node}\mathopen{}\left(x, L, R\right)\mathclose{}}$, the [path](../chapters/walks.llms.md#def-graph-path) from the root to a vertex $v$ of $L$ is the root followed by the path from the root of $L$ to $v$ in the drawing of $L$ ([Theorem: A tree has exactly one path between two vertices](../chapters/trees.llms.md#thm-tree-paths)), so the level of $v$ is one more than its level in $L$. A vertex of $R$ also moves down one level. So the largest level is 0 when $L$ and $R$ are both empty, and otherwise 1 plus the largest height of the subtrees that are not empty. Giving the empty tree the height $-1$ makes one formula cover both cases.
+
+# 3 The most vertices a height allows
 
 > **NOTE:**
 >

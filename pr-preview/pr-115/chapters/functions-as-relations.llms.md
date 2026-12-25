@@ -6,7 +6,7 @@ A function as a relation with one output for each input, and injective, surjecti
 
 Published
 
-Last modified: 2026-12-24 21:00:59 (PST)
+Last modified: 2026-12-24 22:14:15 (PST)
 
 > **NOTE:**
 >
@@ -20,7 +20,7 @@ Last modified: 2026-12-24 21:00:59 (PST)
 >
 > The idea of giving a proof outline for each of [injective](#def-injective), [surjective](#def-surjective), and [bijective](#def-bijective) comes from Stanford CS 103’s [Guide to Proofs on Discrete Structures](https://web.stanford.edu/class/archive/cs/cs103/cs103.1272/guide_to_proofs_on_discrete_structures). The wording of our outlines and their examples are new.
 
-# 1 Functions as relations
+# 1 Telling functions from other relations
 
 > **NOTE:**
 >
@@ -126,11 +126,13 @@ Last modified: 2026-12-24 21:00:59 (PST)
 > ; #t
 > ```
 
+# 2 The image of a function
+
 > **NOTE:**
 >
 > **Example 6 (The images of two functions)**  
 >
-> - [The function](#exm-graph-length) $\operatorname{len}_K : K \to {\mathbb{Z}_{\geq 0}}$ has the [image](https://morrison-lab.github.io/mcs/chapters/functions.html#def-image) $\operatorname{len}_K(K) = {\mathopen{}\left\{2, 3, 4, 6\right\}\mathclose{}}$, the lengths that occur. Most non-negative integers, such as 1 and 5, are in its [codomain](https://morrison-lab.github.io/mcs/chapters/functions.html#def-codomain) ${\mathbb{Z}_{\geq 0}}$ but not in its image.
+> - [The function](#exm-graph-length) $\operatorname{len}_K : K \to {\mathbb{Z}_{\geq 0}}$ has the [image](https://morrison-lab.github.io/mcs/chapters/functions.html#def-image-of-subset) $\operatorname{len}_K(K) = {\mathopen{}\left\{2, 3, 4, 6\right\}\mathclose{}}$, the lengths that occur. Most non-negative integers, such as 1 and 5, are in its [codomain](https://morrison-lab.github.io/mcs/chapters/functions.html#def-codomain) ${\mathbb{Z}_{\geq 0}}$ but not in its image.
 > - The function $b : G \to G$ of [Example 3](#exm-function-or-not) has [domain](https://morrison-lab.github.io/mcs/chapters/functions.html#def-domain) and codomain $G$, and its image is all of $G$, since each element of $G$ is beaten by some element.
 
 > **NOTE:**
@@ -141,11 +143,17 @@ Last modified: 2026-12-24 21:00:59 (PST)
 
 > **NOTE:**
 >
-> *Solution 2*. No. If $s$ has $n$ symbols, then ${\operatorname{dup}\mathopen{}\left(s\right)\mathclose{}} = s s$ has $2n$ symbols, an even number. The string $010$ has 3 symbols, an odd number, so it is not ${\operatorname{dup}\mathopen{}\left(s\right)\mathclose{}}$ for any $s$. So $010$ is in the codomain ${\mathopen{}\left\{0, 1\right\}\mathclose{}}^*$ of $\operatorname{dup}$ but not in its image ([Definition 12 in Functions (Mathematics for Computational Sciences)](https://morrison-lab.github.io/mcs/chapters/functions.html#def-image)).
+> *Solution 2*. No. If $s$ has $n$ symbols, then ${\operatorname{dup}\mathopen{}\left(s\right)\mathclose{}} = s s$ has $2n$ symbols, an even number. The string $010$ has 3 symbols, an odd number, so it is not ${\operatorname{dup}\mathopen{}\left(s\right)\mathclose{}}$ for any $s$. So $010$ is in the codomain ${\mathopen{}\left\{0, 1\right\}\mathclose{}}^*$ of $\operatorname{dup}$ but not in its [image](https://morrison-lab.github.io/mcs/chapters/functions.html#def-image-of-subset).
+
+# 3 Injective functions
 
 > **NOTE:**
 >
 > **Definition 1 (Injective function (one-to-one function))** A function $f : A \to B$ ([Definition 1 in Functions (Mathematics for Computational Sciences)](https://morrison-lab.github.io/mcs/chapters/functions.html#def-function)) is **injective** [\[2\]](#ref-wikipedia_injective_function) (also called **one-to-one**) if, for all $a, a' \in A$, $f(a) = f(a')$ implies $a = a'$.
+
+> **NOTE:**
+>
+> Luvreet Sangha proves that a function is injective in [2.3.3 Proving a Function is Injective](https://www.youtube.com/watch?v=Y1Xzyo0KMMM) (10 min) [\[3\]](#ref-sangha2024discrete).
 
 > **NOTE:**
 >
@@ -192,9 +200,17 @@ Last modified: 2026-12-24 21:00:59 (PST)
 >
 > Figure 3: An [injective function](#def-injective) and a function that is not, with the collision in orange.
 
+# 4 Surjective functions
+
 > **NOTE:**
 >
-> **Definition 2 (Surjective function (onto function))** A function $f : A \to B$ ([Definition 1 in Functions (Mathematics for Computational Sciences)](https://morrison-lab.github.io/mcs/chapters/functions.html#def-function)) is **surjective** [\[3\]](#ref-wikipedia_surjective_function) (also called **onto**) if, for every $b \in B$, there is some $a \in A$ with $f(a) = b$.
+> **Definition 2 (Surjective function (onto function))** A function $f : A \to B$ ([Definition 1 in Functions (Mathematics for Computational Sciences)](https://morrison-lab.github.io/mcs/chapters/functions.html#def-function)) is **surjective** [\[4\]](#ref-wikipedia_surjective_function) (also called **onto**) if, for every $b \in B$, there is some $a \in A$ with $f(a) = b$.
+
+> **NOTE:**
+>
+> Luvreet Sangha defines injective and surjective functions in [2.3.2 What are Injective and Surjective Functions?](https://www.youtube.com/watch?v=XbAbY6qmu_A) (11 min) [\[3\]](#ref-sangha2024discrete).
+>
+> Luvreet Sangha proves that a function is surjective in [2.3.4 Proving a Function is Surjective](https://www.youtube.com/watch?v=wXdybore88E) (8 min) [\[3\]](#ref-sangha2024discrete).
 
 > **NOTE:**
 >
@@ -221,7 +237,7 @@ Last modified: 2026-12-24 21:00:59 (PST)
 
 > **NOTE:**
 >
-> **Example 11 (Surjective or not)** A function is surjective ([Definition 2](#def-surjective)) exactly when its image ([Definition 12 in Functions (Mathematics for Computational Sciences)](https://morrison-lab.github.io/mcs/chapters/functions.html#def-image)) is its whole codomain ([Definition 10 in Functions (Mathematics for Computational Sciences)](https://morrison-lab.github.io/mcs/chapters/functions.html#def-codomain)).
+> **Example 11 (Surjective or not)** A function is [surjective](#def-surjective) exactly when its [image](https://morrison-lab.github.io/mcs/chapters/functions.html#def-image-of-subset) is its whole [codomain](https://morrison-lab.github.io/mcs/chapters/functions.html#def-codomain).
 >
 > - The function $\operatorname{len}: {\mathopen{}\left\{0, 1\right\}\mathclose{}}^* \to {\mathbb{Z}_{\geq 0}}$ of [Example 8](#exm-injective-or-not) is surjective: for each $n \ge 0$, the string of $n$ zeros has length $n$.
 > - The function $\operatorname{dup}$ of [Exercise 2](#exr-dup-odd) is not surjective, since $010$ is not in its image ([Solution 2](#sol-dup-odd)).
@@ -241,9 +257,11 @@ Last modified: 2026-12-24 21:00:59 (PST)
 >
 > Figure 4: A [surjective function](#def-surjective) and a function that is not, with the missed outputs in gray italics.
 
+# 5 Bijective functions
+
 > **NOTE:**
 >
-> **Definition 3 (Bijective function (bijection))** A function $f : A \to B$ ([Definition 1 in Functions (Mathematics for Computational Sciences)](https://morrison-lab.github.io/mcs/chapters/functions.html#def-function)) is **bijective** [\[4\]](#ref-wikipedia_bijection) (also called a **bijection**) if it is injective ([Definition 1](#def-injective)) and surjective ([Definition 2](#def-surjective)).
+> **Definition 3 (Bijective function (bijection))** A function $f : A \to B$ ([Definition 1 in Functions (Mathematics for Computational Sciences)](https://morrison-lab.github.io/mcs/chapters/functions.html#def-function)) is **bijective** [\[5\]](#ref-wikipedia_bijection) (also called a **bijection**) if it is injective ([Definition 1](#def-injective)) and surjective ([Definition 2](#def-surjective)).
 
 > **NOTE:**
 >
@@ -252,17 +270,16 @@ Last modified: 2026-12-24 21:00:59 (PST)
 > 1.  a proof that it is [injective](#def-injective), following [Remark 2](#rem-injective-proof);
 > 2.  a proof that it is [surjective](#def-surjective), following [Remark 4](#rem-surjective-proof).
 >
-> To prove that a function is not bijective, show that one of the two properties fails, using one of the counterexamples those remarks describe. [Example 7](#exm-injective-proof) and [Example 10](#exm-surjective-proof) work through each half.
+> To prove that a function is not bijective, show that one of the two properties fails:
+>
+> - to show that it is not injective, follow [Remark 3](#rem-injective-disproof);
+> - to show that it is not surjective, follow [Remark 5](#rem-surjective-disproof).
+>
+> [Example 7](#exm-injective-proof) and [Example 10](#exm-surjective-proof) work through each half.
 
 > **NOTE:**
 >
-> Luvreet Sangha defines injective and surjective functions in [2.3.2 What are Injective and Surjective Functions?](https://www.youtube.com/watch?v=XbAbY6qmu_A) (11 min) [\[5\]](#ref-sangha2024discrete).
->
-> Luvreet Sangha proves that a function is injective in [2.3.3 Proving a Function is Injective](https://www.youtube.com/watch?v=Y1Xzyo0KMMM) (10 min) [\[5\]](#ref-sangha2024discrete).
->
-> Luvreet Sangha proves that a function is surjective in [2.3.4 Proving a Function is Surjective](https://www.youtube.com/watch?v=wXdybore88E) (8 min) [\[5\]](#ref-sangha2024discrete).
->
-> Luvreet Sangha defines a bijection in [2.3.5 What is a Bijection?](https://www.youtube.com/watch?v=_qdYjdyyLDM) (6 min) [\[5\]](#ref-sangha2024discrete).
+> Luvreet Sangha defines a bijection in [2.3.5 What is a Bijection?](https://www.youtube.com/watch?v=_qdYjdyyLDM) (6 min) [\[3\]](#ref-sangha2024discrete).
 
 > **NOTE:**
 >
@@ -298,7 +315,7 @@ Last modified: 2026-12-24 21:00:59 (PST)
 >
 > - The function $\operatorname{len}$ of [Example 8](#exm-injective-or-not) is not [injective](#def-injective), since ${\operatorname{len}\mathopen{}\left(01\right)\mathclose{}} = {\operatorname{len}\mathopen{}\left(10\right)\mathclose{}}$, so it is not [bijective](#def-bijective).
 > - The function $\operatorname{len}_K$ of [Example 1](#exm-graph-length) is not injective, since $\operatorname{len}_K(\text{cond}) = \operatorname{len}_K(\text{list})$, so it is not bijective.
-> - The function $\operatorname{dup}$ of [Exercise 2](#exr-dup-odd) is not [surjective](#def-surjective), since $010$ is not in its [image](https://morrison-lab.github.io/mcs/chapters/functions.html#def-image), so it is not bijective.
+> - The function $\operatorname{dup}$ of [Exercise 2](#exr-dup-odd) is not [surjective](#def-surjective), since $010$ is not in its [image](https://morrison-lab.github.io/mcs/chapters/functions.html#def-image-of-subset), so it is not bijective.
 
 # Definitions on this page
 
@@ -318,14 +335,14 @@ Wikipedia contributors, “Injective function — Wikipedia, the free encycloped
 
 \[3\]
 
-Wikipedia contributors, “Surjective function — Wikipedia, the free encyclopedia.” 2026. Available: <https://en.wikipedia.org/wiki/Surjective_function>
+L. Sangha, “Discrete math (full course), math 51, santa clara university.” YouTube playlist, 2024. Available: <https://www.youtube.com/playlist?list=PLShth7hrtLHOsT1pv0cvxP00rq1m6vETw>
 
 \[4\]
 
-Wikipedia contributors, “Bijection — Wikipedia, the free encyclopedia.” 2026. Available: <https://en.wikipedia.org/wiki/Bijection>
+Wikipedia contributors, “Surjective function — Wikipedia, the free encyclopedia.” 2026. Available: <https://en.wikipedia.org/wiki/Surjective_function>
 
 \[5\]
 
-L. Sangha, “Discrete math (full course), math 51, santa clara university.” YouTube playlist, 2024. Available: <https://www.youtube.com/playlist?list=PLShth7hrtLHOsT1pv0cvxP00rq1m6vETw>
+Wikipedia contributors, “Bijection — Wikipedia, the free encyclopedia.” 2026. Available: <https://en.wikipedia.org/wiki/Bijection>
 
 Back to top

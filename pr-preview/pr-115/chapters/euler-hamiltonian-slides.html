@@ -276,7 +276,7 @@
 <div class="quarto-title-authors">
 </div>
 
-  <p class="date">Last modified: 2026-12-24 21:00:59 (PST)</p>
+  <p class="date">Last modified: 2026-12-24 22:14:15 (PST)</p>
 </section>
 <section class="slide level2">
 
@@ -393,6 +393,26 @@ Figure&nbsp;3: An <a href="#/def-euler-trail">Euler trail</a> of the envelope <a
 <li>If the trail starts and ends at the same vertex, <span class="math inline">\(v_0 = v_n\)</span>, then the count is even.</li>
 <li>If <span class="math inline">\(v_0 \ne v_n\)</span>, then the count is odd for <span class="math inline">\(w = v_0\)</span> and for <span class="math inline">\(w = v_n\)</span>, and even for every other <span class="math inline">\(w\)</span>.</li>
 </ul>
+</div>
+</section>
+<section class="slide level2">
+
+<div class="proof">
+<p><span class="proof-title"><em>Proof</em>. </span>First take a <a href="../chapters/walks.html#def-trail">trail</a> with no <a href="../chapters/graphs.html#def-graph-vertices-edges">edges</a>. It starts and ends at the same <a href="../chapters/graphs.html#def-graph-vertices-edges">vertex</a>, and the count is 0, which is even.</p>
+<p>Now take a trail with at least one edge.</p>
+<p>The edge <span class="math inline">\(e_i\)</span> has one end at <span class="math inline">\(v_{i - 1}\)</span> and its other end at <span class="math inline">\(v_i\)</span>, both at the same vertex when <span class="math inline">\(e_i\)</span> is a loop. The edges <span class="math inline">\(e_1, \ldots, e_n\)</span> are all different, so no end is counted twice.</p>
+</div>
+</section>
+<section class="slide level2">
+
+<div class="proof">
+<p><span class="proof-title"><em>Proof</em> (continued). </span></p>
+<!-- hybrid-ok: this step names the notation that the count uses -->
+<p>Let <span class="math inline">\(k\)</span> be the number of indices <span class="math inline">\(i\)</span> with <span class="math inline">\(1 \le i \le n - 1\)</span> and <span class="math inline">\(v_i = w\)</span>, and write <span class="math inline">\([P]\)</span> for 1 if <span class="math inline">\(P\)</span> is true and 0 if <span class="math inline">\(P\)</span> is false. The ends at <span class="math inline">\(v_{i - 1}\)</span>, for <span class="math inline">\(i = 1, \ldots, n\)</span>, give <span class="math inline">\(k + [v_0 = w]\)</span> ends at <span class="math inline">\(w\)</span>, and the ends at <span class="math inline">\(v_i\)</span>, for <span class="math inline">\(i = 1, \ldots, n\)</span>, give <span class="math inline">\(k + [v_n = w]\)</span> ends at <span class="math inline">\(w\)</span>. So the count is</p>
+<p><span class="math display">\[
+2k + [v_0 = w] + [v_n = w].
+\]</span></p>
+<p>If <span class="math inline">\(v_0 = v_n\)</span>, the last two terms are equal, so the count is even. If <span class="math inline">\(v_0 \ne v_n\)</span>, the last two terms add up to 1 when <span class="math inline">\(w\)</span> is <span class="math inline">\(v_0\)</span> or <span class="math inline">\(v_n\)</span>, and to 0 otherwise.</p>
 </div>
 </section>
 <section class="slide level2">

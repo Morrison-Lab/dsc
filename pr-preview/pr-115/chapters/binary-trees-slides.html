@@ -276,7 +276,7 @@
 <div class="quarto-title-authors">
 </div>
 
-  <p class="date">Last modified: 2026-12-24 21:00:59 (PST)</p>
+  <p class="date">Last modified: 2026-12-24 22:14:15 (PST)</p>
 </section>
 <section class="slide level2">
 
@@ -289,14 +289,14 @@
 <p><strong>Source</strong></p>
 </div>
 <div class="callout-content">
-<p>Ordered rooted trees, and binary trees with their left and right subtrees, come from Kameron Decker Harris’s Fall 2026 lecture notes on trees. The notes’ <span class="math inline">\(m\)</span>-ary trees, full <span class="math inline">\(m\)</span>-ary trees, balanced trees, and the counting theorems for them are left out. A bound on the number of vertices of a binary tree of a given height is in their place. The proofs, the examples and the exercises are new.</p>
+<p><a href="#/def-ordered-rooted-tree">Ordered rooted trees</a>, and <a href="#/def-binary-tree">binary trees</a> with their left and right subtrees, come from Kameron Decker Harris’s Fall 2026 lecture notes on trees. The notes’ <a href="../chapters/rooted-trees.html#def-m-ary-tree"><span class="math inline">\(m\)</span>-ary trees</a>, <a href="../chapters/rooted-trees.html#def-full-m-ary-tree">full <span class="math inline">\(m\)</span>-ary trees</a>, and the counting theorems for them are on the <a href="../chapters/rooted-trees.html">Rooted Trees</a> page. Balanced trees are left out. The <a href="#/thm-binary-size">bound on the size from the height</a> is added here. The proofs, the examples and the exercises are new.</p>
 </div>
 </div>
 </div>
 </section>
 <section>
 <section id="sec-binary-trees" class="title-slide slide level1 center" data-number="1">
-<h1><span class="header-section-number">1</span> Binary trees</h1>
+<h1><span class="header-section-number">1</span> Ordered trees and binary trees</h1>
 
 </section>
 <section class="slide level2">
@@ -402,6 +402,11 @@ Figure&nbsp;3: Two different binary trees with the same rooted tree.
 </figure>
 </div>
 </div>
+</section></section>
+<section>
+<section id="sec-binary-size-height" class="title-slide slide level1 center" data-number="2">
+<h1><span class="header-section-number">2</span> Size and height</h1>
+
 </section>
 <section class="slide level2">
 
@@ -477,6 +482,11 @@ Figure&nbsp;5: The <a href="#/def-binary-tree">binary tree</a> <span class="math
 <p><span class="proof-title"><em>Remark 3</em> (The size counts vertices, and the height measures the drawing). </span>The <a href="#/def-binary-size">size of a binary tree</a> is its number of vertices. The <a href="#/def-binary-tree">empty tree</a> has none, and the vertices of <span class="math inline">\({\operatorname{node}\mathopen{}\left(x, L, R\right)\mathclose{}}\)</span> are its root and the vertices of <span class="math inline">\(L\)</span> and of <span class="math inline">\(R\)</span>.</p>
 <p>For a <a href="#/def-binary-tree">binary tree</a> that is not empty, the <a href="#/def-binary-height">height</a> is the <a href="../chapters/rooted-trees.html#def-tree-height">height of its drawing</a>, the largest <a href="../chapters/rooted-trees.html#def-tree-level">level</a> of a vertex (<a href="#/rem-binary-drawing" class="quarto-xref">Remark&nbsp;2</a>). In the drawing of <span class="math inline">\({\operatorname{node}\mathopen{}\left(x, L, R\right)\mathclose{}}\)</span>, the <a href="../chapters/walks.html#def-graph-path">path</a> from the root to a vertex <span class="math inline">\(v\)</span> of <span class="math inline">\(L\)</span> is the root followed by the path from the root of <span class="math inline">\(L\)</span> to <span class="math inline">\(v\)</span> in the drawing of <span class="math inline">\(L\)</span> (<a href="../chapters/trees.html#thm-tree-paths">Theorem: A tree has exactly one path between two vertices</a>), so the level of <span class="math inline">\(v\)</span> is one more than its level in <span class="math inline">\(L\)</span>. A vertex of <span class="math inline">\(R\)</span> also moves down one level. So the largest level is 0 when <span class="math inline">\(L\)</span> and <span class="math inline">\(R\)</span> are both empty, and otherwise 1 plus the largest height of the subtrees that are not empty. Giving the empty tree the height <span class="math inline">\(-1\)</span> makes one formula cover both cases.</p>
 </div>
+</section></section>
+<section>
+<section id="sec-binary-size-bound" class="title-slide slide level1 center" data-number="3">
+<h1><span class="header-section-number">3</span> The most vertices a height allows</h1>
+
 </section>
 <section class="slide level2">
 

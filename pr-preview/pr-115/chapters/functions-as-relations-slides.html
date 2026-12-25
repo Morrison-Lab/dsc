@@ -339,7 +339,7 @@
 <div class="quarto-title-authors">
 </div>
 
-  <p class="date">Last modified: 2026-12-24 21:00:59 (PST)</p>
+  <p class="date">Last modified: 2026-12-24 22:14:15 (PST)</p>
 </section><section class="slide level2"><!-- Registers the knitr engine for `racket` chunks (tools/racket-engine.R).
 Include it once, near the top of a chapter, before its first racket chunk.
 The paths are relative to chapters/, where knitr runs a chapter's chunks. --><div class="callout callout-note callout-titled callout-style-simple">
@@ -363,7 +363,7 @@ The paths are relative to chapters/, where knitr runs a chapter's chunks. --><di
 </div>
 </div>
 </section><section><section id="sec-functions-relations" class="title-slide slide level1 center" data-number="1"><h1>
-<span class="header-section-number">1</span> Functions as relations</h1>
+<span class="header-section-number">1</span> Telling functions from other relations</h1>
 
 </section><section class="slide level2"><div id="exr-beats-one" class="theorem exercise">
 <p><span class="theorem-title"><strong>Exercise 1 (How many does each one beat?)</strong></span> In the relation <span class="math inline">\(B\)</span> of <a href="../chapters/relations.html#exm-beats">Example: The relation “beats”</a>, how many elements of <span class="math inline">\(G\)</span> does each element of <span class="math inline">\(G\)</span> beat?</p>
@@ -470,11 +470,14 @@ Figure&nbsp;2: A function, and a <a href="https://morrison-lab.github.io/mcs/cha
 <span id="cb3-8"><a aria-label="8"></a><span class="co">; #t</span></span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
 </div>
 </div>
+</section></section><section><section id="sec-function-image" class="title-slide slide level1 center" data-number="2"><h1>
+<span class="header-section-number">2</span> The image of a function</h1>
+
 </section><section class="slide level2"><div id="exm-domain-image" class="theorem example">
 <p><span class="theorem-title"><strong>Example 6 (The images of two functions)</strong></span> &nbsp;</p>
 <ul>
 <li>
-<a href="#/exm-graph-length">The function <span class="math inline">\(\operatorname{len}_K : K \to {\mathbb{Z}_{\geq 0}}\)</span></a> has the <a href="https://morrison-lab.github.io/mcs/chapters/functions.html#def-image" class="cross-site-xref">image</a> <span class="math inline">\(\operatorname{len}_K(K) = {\mathopen{}\left\{2, 3, 4, 6\right\}\mathclose{}}\)</span>, the lengths that occur. Most non-negative integers, such as 1 and 5, are in its <a href="https://morrison-lab.github.io/mcs/chapters/functions.html#def-codomain" class="cross-site-xref">codomain</a> <span class="math inline">\({\mathbb{Z}_{\geq 0}}\)</span> but not in its image.</li>
+<a href="#/exm-graph-length">The function <span class="math inline">\(\operatorname{len}_K : K \to {\mathbb{Z}_{\geq 0}}\)</span></a> has the <a href="https://morrison-lab.github.io/mcs/chapters/functions.html#def-image-of-subset" class="cross-site-xref">image</a> <span class="math inline">\(\operatorname{len}_K(K) = {\mathopen{}\left\{2, 3, 4, 6\right\}\mathclose{}}\)</span>, the lengths that occur. Most non-negative integers, such as 1 and 5, are in its <a href="https://morrison-lab.github.io/mcs/chapters/functions.html#def-codomain" class="cross-site-xref">codomain</a> <span class="math inline">\({\mathbb{Z}_{\geq 0}}\)</span> but not in its image.</li>
 <li>The function <span class="math inline">\(b : G \to G\)</span> of <a href="#/exm-function-or-not" class="quarto-xref">Example&nbsp;3</a> has <a href="https://morrison-lab.github.io/mcs/chapters/functions.html#def-domain" class="cross-site-xref">domain</a> and codomain <span class="math inline">\(G\)</span>, and its image is all of <span class="math inline">\(G\)</span>, since each element of <span class="math inline">\(G\)</span> is beaten by some element.</li>
 </ul>
 <!-- no-figure: the example states two images as sets, so it has no data, model or result to plot -->
@@ -484,10 +487,16 @@ Figure&nbsp;2: A function, and a <a href="https://morrison-lab.github.io/mcs/cha
 <p>Is there a string <span class="math inline">\(s \in {\mathopen{}\left\{0, 1\right\}\mathclose{}}^*\)</span> with <span class="math inline">\({\operatorname{dup}\mathopen{}\left(s\right)\mathclose{}} = 010\)</span>?</p>
 </div>
 </section><section class="slide level2"><div id="sol-dup-odd" class="proof solution">
-<p><span class="proof-title"><em>Solution 2</em>. </span>No. If <span class="math inline">\(s\)</span> has <span class="math inline">\(n\)</span> symbols, then <span class="math inline">\({\operatorname{dup}\mathopen{}\left(s\right)\mathclose{}} = s s\)</span> has <span class="math inline">\(2n\)</span> symbols, an even number. The string <span class="math inline">\(010\)</span> has 3 symbols, an odd number, so it is not <span class="math inline">\({\operatorname{dup}\mathopen{}\left(s\right)\mathclose{}}\)</span> for any <span class="math inline">\(s\)</span>. So <span class="math inline">\(010\)</span> is in the codomain <span class="math inline">\({\mathopen{}\left\{0, 1\right\}\mathclose{}}^*\)</span> of <span class="math inline">\(\operatorname{dup}\)</span> but not in its image (<a href="https://morrison-lab.github.io/mcs/chapters/functions.html#def-image" class="cross-site-xref">Definition&nbsp;12 in Functions (Mathematics for Computational Sciences)</a>).</p>
+<p><span class="proof-title"><em>Solution 2</em>. </span>No. If <span class="math inline">\(s\)</span> has <span class="math inline">\(n\)</span> symbols, then <span class="math inline">\({\operatorname{dup}\mathopen{}\left(s\right)\mathclose{}} = s s\)</span> has <span class="math inline">\(2n\)</span> symbols, an even number. The string <span class="math inline">\(010\)</span> has 3 symbols, an odd number, so it is not <span class="math inline">\({\operatorname{dup}\mathopen{}\left(s\right)\mathclose{}}\)</span> for any <span class="math inline">\(s\)</span>. So <span class="math inline">\(010\)</span> is in the codomain <span class="math inline">\({\mathopen{}\left\{0, 1\right\}\mathclose{}}^*\)</span> of <span class="math inline">\(\operatorname{dup}\)</span> but not in its <a href="https://morrison-lab.github.io/mcs/chapters/functions.html#def-image-of-subset" class="cross-site-xref">image</a>.</p>
 </div>
+</section></section><section><section id="sec-injective-functions" class="title-slide slide level1 center" data-number="3"><h1>
+<span class="header-section-number">3</span> Injective functions</h1>
+
 </section><section class="slide level2"><div id="def-injective" class="theorem definition">
 <p><span class="theorem-title"><strong>Definition 1 (Injective function (one-to-one function))</strong></span> A function <span class="math inline">\(f : A \to B\)</span> (<a href="https://morrison-lab.github.io/mcs/chapters/functions.html#def-function" class="cross-site-xref">Definition&nbsp;1 in Functions (Mathematics for Computational Sciences)</a>) is <strong>injective</strong> <span class="citation" data-cites="wikipedia_injective_function"><a href="#/references" role="doc-biblioref" onclick="">[2]</a></span> (also called <strong>one-to-one</strong>) if, for all <span class="math inline">\(a, a' \in A\)</span>, <span class="math inline">\(f(a) = f(a')\)</span> implies <span class="math inline">\(a = a'\)</span>.</p>
+</div>
+</section><section class="slide level2"><div class="videos">
+<p>Luvreet Sangha proves that a function is injective in <a href="https://www.youtube.com/watch?v=Y1Xzyo0KMMM">2.3.3 Proving a Function is Injective</a> (10 min) <span class="citation" data-cites="sangha2024discrete"><a href="#/references" role="doc-biblioref" onclick="">[3]</a></span>.</p>
 </div>
 </section><section class="slide level2 scrollable"><div id="rem-injective-proof" class="proof remark">
 <p><span class="proof-title"><em>Remark 2</em> (Proving that a function is injective). </span>To prove that a <a href="https://morrison-lab.github.io/mcs/chapters/functions.html#def-function" class="cross-site-xref">function</a> <span class="math inline">\(f : A \to B\)</span> is <a href="#/def-injective">injective</a>, show that the implication in the definition holds for every pair of inputs:</p>
@@ -548,8 +557,15 @@ Figure&nbsp;3: An <a href="#/def-injective">injective function</a> and a functio
 </figure>
 </div>
 </div>
+</section></section><section><section id="sec-surjective-functions" class="title-slide slide level1 center" data-number="4"><h1>
+<span class="header-section-number">4</span> Surjective functions</h1>
+
 </section><section class="slide level2"><div id="def-surjective" class="theorem definition">
-<p><span class="theorem-title"><strong>Definition 2 (Surjective function (onto function))</strong></span> A function <span class="math inline">\(f : A \to B\)</span> (<a href="https://morrison-lab.github.io/mcs/chapters/functions.html#def-function" class="cross-site-xref">Definition&nbsp;1 in Functions (Mathematics for Computational Sciences)</a>) is <strong>surjective</strong> <span class="citation" data-cites="wikipedia_surjective_function"><a href="#/references" role="doc-biblioref" onclick="">[3]</a></span> (also called <strong>onto</strong>) if, for every <span class="math inline">\(b \in B\)</span>, there is some <span class="math inline">\(a \in A\)</span> with <span class="math inline">\(f(a) = b\)</span>.</p>
+<p><span class="theorem-title"><strong>Definition 2 (Surjective function (onto function))</strong></span> A function <span class="math inline">\(f : A \to B\)</span> (<a href="https://morrison-lab.github.io/mcs/chapters/functions.html#def-function" class="cross-site-xref">Definition&nbsp;1 in Functions (Mathematics for Computational Sciences)</a>) is <strong>surjective</strong> <span class="citation" data-cites="wikipedia_surjective_function"><a href="#/references" role="doc-biblioref" onclick="">[4]</a></span> (also called <strong>onto</strong>) if, for every <span class="math inline">\(b \in B\)</span>, there is some <span class="math inline">\(a \in A\)</span> with <span class="math inline">\(f(a) = b\)</span>.</p>
+</div>
+</section><section class="slide level2"><div class="videos">
+<p>Luvreet Sangha defines injective and surjective functions in <a href="https://www.youtube.com/watch?v=XbAbY6qmu_A">2.3.2 What are Injective and Surjective Functions?</a> (11 min) <span class="citation" data-cites="sangha2024discrete"><a href="#/references" role="doc-biblioref" onclick="">[3]</a></span>.</p>
+<p>Luvreet Sangha proves that a function is surjective in <a href="https://www.youtube.com/watch?v=wXdybore88E">2.3.4 Proving a Function is Surjective</a> (8 min) <span class="citation" data-cites="sangha2024discrete"><a href="#/references" role="doc-biblioref" onclick="">[3]</a></span>.</p>
 </div>
 </section><section class="slide level2 scrollable"><div id="rem-surjective-proof" class="proof remark">
 <p><span class="proof-title"><em>Remark 4</em> (Proving that a function is surjective). </span>To prove that a <a href="https://morrison-lab.github.io/mcs/chapters/functions.html#def-function" class="cross-site-xref">function</a> <span class="math inline">\(f : A \to B\)</span> is <a href="#/def-surjective">surjective</a>, start from an element of the <a href="https://morrison-lab.github.io/mcs/chapters/functions.html#def-codomain" class="cross-site-xref">codomain</a>:</p>
@@ -571,7 +587,7 @@ Figure&nbsp;3: An <a href="#/def-injective">injective function</a> and a functio
 <!-- no-figure: a short algebraic proof and one missed value; nothing to plot -->
 </div>
 </section><section class="slide level2"><div id="exm-surjective-or-not" class="theorem example">
-<p><span class="theorem-title"><strong>Example 11 (Surjective or not)</strong></span> A function is surjective (<a href="#/def-surjective" class="quarto-xref">Definition&nbsp;2</a>) exactly when its image (<a href="https://morrison-lab.github.io/mcs/chapters/functions.html#def-image" class="cross-site-xref">Definition&nbsp;12 in Functions (Mathematics for Computational Sciences)</a>) is its whole codomain (<a href="https://morrison-lab.github.io/mcs/chapters/functions.html#def-codomain" class="cross-site-xref">Definition&nbsp;10 in Functions (Mathematics for Computational Sciences)</a>).</p>
+<p><span class="theorem-title"><strong>Example 11 (Surjective or not)</strong></span> A function is <a href="#/def-surjective">surjective</a> exactly when its <a href="https://morrison-lab.github.io/mcs/chapters/functions.html#def-image-of-subset" class="cross-site-xref">image</a> is its whole <a href="https://morrison-lab.github.io/mcs/chapters/functions.html#def-codomain" class="cross-site-xref">codomain</a>.</p>
 <ul>
 <li>The function <span class="math inline">\(\operatorname{len}: {\mathopen{}\left\{0, 1\right\}\mathclose{}}^* \to {\mathbb{Z}_{\geq 0}}\)</span> of <a href="#/exm-injective-or-not" class="quarto-xref">Example&nbsp;8</a> is surjective: for each <span class="math inline">\(n \ge 0\)</span>, the string of <span class="math inline">\(n\)</span> zeros has length <span class="math inline">\(n\)</span>.</li>
 <li>The function <span class="math inline">\(\operatorname{dup}\)</span> of <a href="#/exr-dup-odd" class="quarto-xref">Exercise&nbsp;2</a> is not surjective, since <span class="math inline">\(010\)</span> is not in its image (<a href="#/sol-dup-odd" class="quarto-xref">Solution&nbsp;2</a>).</li>
@@ -611,8 +627,11 @@ Figure&nbsp;4: A <a href="#/def-surjective">surjective function</a> and a functi
 </figure>
 </div>
 </div>
+</section></section><section><section id="sec-bijective-functions" class="title-slide slide level1 center" data-number="5"><h1>
+<span class="header-section-number">5</span> Bijective functions</h1>
+
 </section><section class="slide level2"><div id="def-bijective" class="theorem definition">
-<p><span class="theorem-title"><strong>Definition 3 (Bijective function (bijection))</strong></span> A function <span class="math inline">\(f : A \to B\)</span> (<a href="https://morrison-lab.github.io/mcs/chapters/functions.html#def-function" class="cross-site-xref">Definition&nbsp;1 in Functions (Mathematics for Computational Sciences)</a>) is <strong>bijective</strong> <span class="citation" data-cites="wikipedia_bijection"><a href="#/references" role="doc-biblioref" onclick="">[4]</a></span> (also called a <strong>bijection</strong>) if it is injective (<a href="#/def-injective" class="quarto-xref">Definition&nbsp;1</a>) and surjective (<a href="#/def-surjective" class="quarto-xref">Definition&nbsp;2</a>).</p>
+<p><span class="theorem-title"><strong>Definition 3 (Bijective function (bijection))</strong></span> A function <span class="math inline">\(f : A \to B\)</span> (<a href="https://morrison-lab.github.io/mcs/chapters/functions.html#def-function" class="cross-site-xref">Definition&nbsp;1 in Functions (Mathematics for Computational Sciences)</a>) is <strong>bijective</strong> <span class="citation" data-cites="wikipedia_bijection"><a href="#/references" role="doc-biblioref" onclick="">[5]</a></span> (also called a <strong>bijection</strong>) if it is injective (<a href="#/def-injective" class="quarto-xref">Definition&nbsp;1</a>) and surjective (<a href="#/def-surjective" class="quarto-xref">Definition&nbsp;2</a>).</p>
 </div>
 </section><section class="slide level2 scrollable"><div id="rem-bijective-proof" class="proof remark">
 <p><span class="proof-title"><em>Remark 6</em> (Proving or disproving that a function is bijective). </span>A proof that a <a href="https://morrison-lab.github.io/mcs/chapters/functions.html#def-function" class="cross-site-xref">function</a> is <a href="#/def-bijective">bijective</a> has two parts, each with its own label:</p>
@@ -620,13 +639,16 @@ Figure&nbsp;4: A <a href="#/def-surjective">surjective function</a> and a functi
 <li>a proof that it is <a href="#/def-injective">injective</a>, following <a href="#/rem-injective-proof" class="quarto-xref">Remark&nbsp;2</a>;</li>
 <li>a proof that it is <a href="#/def-surjective">surjective</a>, following <a href="#/rem-surjective-proof" class="quarto-xref">Remark&nbsp;4</a>.</li>
 </ol>
-<p>To prove that a function is not bijective, show that one of the two properties fails, using one of the counterexamples those remarks describe. <a href="#/exm-injective-proof" class="quarto-xref">Example&nbsp;7</a> and <a href="#/exm-surjective-proof" class="quarto-xref">Example&nbsp;10</a> work through each half.</p>
+<p>To prove that a function is not bijective, show that one of the two properties fails:</p>
+<ul>
+<li>to show that it is not injective, follow <a href="#/rem-injective-disproof" class="quarto-xref">Remark&nbsp;3</a>;</li>
+<li>to show that it is not surjective, follow <a href="#/rem-surjective-disproof" class="quarto-xref">Remark&nbsp;5</a>.</li>
+</ul>
+<p><a href="#/exm-injective-proof" class="quarto-xref">Example&nbsp;7</a> and <a href="#/exm-surjective-proof" class="quarto-xref">Example&nbsp;10</a> work through each half.</p>
+<!-- one-point-remark-ok: one point, that a bijectivity claim splits into the two properties, for a proof and for a disproof -->
 </div>
 </section><section class="slide level2"><div class="videos">
-<p>Luvreet Sangha defines injective and surjective functions in <a href="https://www.youtube.com/watch?v=XbAbY6qmu_A">2.3.2 What are Injective and Surjective Functions?</a> (11 min) <span class="citation" data-cites="sangha2024discrete"><a href="#/references" role="doc-biblioref" onclick="">[5]</a></span>.</p>
-<p>Luvreet Sangha proves that a function is injective in <a href="https://www.youtube.com/watch?v=Y1Xzyo0KMMM">2.3.3 Proving a Function is Injective</a> (10 min) <span class="citation" data-cites="sangha2024discrete"><a href="#/references" role="doc-biblioref" onclick="">[5]</a></span>.</p>
-<p>Luvreet Sangha proves that a function is surjective in <a href="https://www.youtube.com/watch?v=wXdybore88E">2.3.4 Proving a Function is Surjective</a> (8 min) <span class="citation" data-cites="sangha2024discrete"><a href="#/references" role="doc-biblioref" onclick="">[5]</a></span>.</p>
-<p>Luvreet Sangha defines a bijection in <a href="https://www.youtube.com/watch?v=_qdYjdyyLDM">2.3.5 What is a Bijection?</a> (6 min) <span class="citation" data-cites="sangha2024discrete"><a href="#/references" role="doc-biblioref" onclick="">[5]</a></span>.</p>
+<p>Luvreet Sangha defines a bijection in <a href="https://www.youtube.com/watch?v=_qdYjdyyLDM">2.3.5 What is a Bijection?</a> (6 min) <span class="citation" data-cites="sangha2024discrete"><a href="#/references" role="doc-biblioref" onclick="">[3]</a></span>.</p>
 </div>
 </section><section class="slide level2"><div id="exm-bijective-or-not" class="theorem example">
 <p><span class="theorem-title"><strong>Example 13 (Flipping a string is bijective)</strong></span> Let <span class="math inline">\(\operatorname{flip}: {\mathopen{}\left\{0, 1\right\}\mathclose{}}^* \to {\mathopen{}\left\{0, 1\right\}\mathclose{}}^*\)</span> change every 0 of a <a href="https://morrison-lab.github.io/mcs/chapters/recursion.html#def-string" class="cross-site-xref">string</a> to 1 and every 1 to 0, so that <span class="math inline">\({\operatorname{flip}\mathopen{}\left(0010\right)\mathclose{}} = 1101\)</span>. Flipping twice changes each symbol back:</p>
@@ -678,7 +700,7 @@ Figure&nbsp;5: Two <a href="#/def-bijective">bijective functions</a>.
 <ul>
 <li>The function <span class="math inline">\(\operatorname{len}\)</span> of <a href="#/exm-injective-or-not" class="quarto-xref">Example&nbsp;8</a> is not <a href="#/def-injective">injective</a>, since <span class="math inline">\({\operatorname{len}\mathopen{}\left(01\right)\mathclose{}} = {\operatorname{len}\mathopen{}\left(10\right)\mathclose{}}\)</span>, so it is not <a href="#/def-bijective">bijective</a>.</li>
 <li>The function <span class="math inline">\(\operatorname{len}_K\)</span> of <a href="#/exm-graph-length" class="quarto-xref">Example&nbsp;1</a> is not injective, since <span class="math inline">\(\operatorname{len}_K(\text{cond}) = \operatorname{len}_K(\text{list})\)</span>, so it is not bijective.</li>
-<li>The function <span class="math inline">\(\operatorname{dup}\)</span> of <a href="#/exr-dup-odd" class="quarto-xref">Exercise&nbsp;2</a> is not <a href="#/def-surjective">surjective</a>, since <span class="math inline">\(010\)</span> is not in its <a href="https://morrison-lab.github.io/mcs/chapters/functions.html#def-image" class="cross-site-xref">image</a>, so it is not bijective.</li>
+<li>The function <span class="math inline">\(\operatorname{dup}\)</span> of <a href="#/exr-dup-odd" class="quarto-xref">Exercise&nbsp;2</a> is not <a href="#/def-surjective">surjective</a>, since <span class="math inline">\(010\)</span> is not in its <a href="https://morrison-lab.github.io/mcs/chapters/functions.html#def-image-of-subset" class="cross-site-xref">image</a>, so it is not bijective.</li>
 </ul>
 <!-- no-figure: the example only names a property that each function lacks, with nothing to plot -->
 </div>
@@ -695,19 +717,19 @@ Figure&nbsp;5: Two <a href="#/def-bijective">bijective functions</a>.
 <div class="csl-right-inline">Wikipedia contributors, <span>“Injective function — <span>Wikipedia</span><span>,</span> the free encyclopedia.”</span> 2026. Available: <a href="https://en.wikipedia.org/wiki/Injective_function">https://en.wikipedia.org/wiki/Injective_function</a>
 </div>
 </div>
-<div id="ref-wikipedia_surjective_function" class="csl-entry" role="listitem">
+<div id="ref-sangha2024discrete" class="csl-entry" role="listitem">
 <div class="csl-left-margin">[3] </div>
+<div class="csl-right-inline">L. Sangha, <span>“Discrete math (full course), math 51, santa clara university.”</span> YouTube playlist, 2024. Available: <a href="https://www.youtube.com/playlist?list=PLShth7hrtLHOsT1pv0cvxP00rq1m6vETw">https://www.youtube.com/playlist?list=PLShth7hrtLHOsT1pv0cvxP00rq1m6vETw</a>
+</div>
+</div>
+<div id="ref-wikipedia_surjective_function" class="csl-entry" role="listitem">
+<div class="csl-left-margin">[4] </div>
 <div class="csl-right-inline">Wikipedia contributors, <span>“Surjective function — <span>Wikipedia</span><span>,</span> the free encyclopedia.”</span> 2026. Available: <a href="https://en.wikipedia.org/wiki/Surjective_function">https://en.wikipedia.org/wiki/Surjective_function</a>
 </div>
 </div>
 <div id="ref-wikipedia_bijection" class="csl-entry" role="listitem">
-<div class="csl-left-margin">[4] </div>
-<div class="csl-right-inline">Wikipedia contributors, <span>“Bijection — <span>Wikipedia</span><span>,</span> the free encyclopedia.”</span> 2026. Available: <a href="https://en.wikipedia.org/wiki/Bijection">https://en.wikipedia.org/wiki/Bijection</a>
-</div>
-</div>
-<div id="ref-sangha2024discrete" class="csl-entry" role="listitem">
 <div class="csl-left-margin">[5] </div>
-<div class="csl-right-inline">L. Sangha, <span>“Discrete math (full course), math 51, santa clara university.”</span> YouTube playlist, 2024. Available: <a href="https://www.youtube.com/playlist?list=PLShth7hrtLHOsT1pv0cvxP00rq1m6vETw">https://www.youtube.com/playlist?list=PLShth7hrtLHOsT1pv0cvxP00rq1m6vETw</a>
+<div class="csl-right-inline">Wikipedia contributors, <span>“Bijection — <span>Wikipedia</span><span>,</span> the free encyclopedia.”</span> 2026. Available: <a href="https://en.wikipedia.org/wiki/Bijection">https://en.wikipedia.org/wiki/Bijection</a>
 </div>
 </div>
 </div>
