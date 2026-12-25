@@ -8,6 +8,10 @@ defaults:
   # `**`, not `*`: gha's matcher stops a single `*` at a `/`.
   paths-ignore: '_extensions/**,**/outtakes/**,latex-macros/**'
 checks:
+  # The citation style is numeric, so a locator that Pandoc does not read
+  # whole prints outside the brackets (gha#2686).
+  check-citation-locators:
+    whole-locator: true
   check-def-wiktionary: false
   check-duplicate-definitions: false
   check-exm-figures: false
