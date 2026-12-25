@@ -6,7 +6,7 @@ Graphs in Racket, breadth-first search and depth-first search
 
 Published
 
-Last modified: 2026-12-24 21:17:14 (PST)
+Last modified: 2026-12-24 21:27:47 (PST)
 
 What this page builds on in CSCI 201: arrows lead from earlier topics to this page's topics, in bold. A solid arrow joins two CSCI 201 topics in the order the notes teach them. See the [full topic map](https://morrison-lab.github.io/csci201/chapters/topic-map.html).
 
@@ -215,7 +215,7 @@ flowchart TB
 > - `(let* ([x e] ...) body)` evaluates `e`, calls its value `x` inside the rest of the `let*`, and then evaluates `body`.
 > - `(append L M)` is the list of the elements of `L` followed by those of `M`, so `(append (rest queue) new)` removes the front of the queue and adds the new vertices at the back.
 >
-> Each call of `bfs-loop` is one pass through the loop of [Definition 3](#def-bfs). From $a$, `bfs` returns the marks and labels of [Example 3](#exm-bfs-trace):
+> Each call of `bfs-loop` with a nonempty queue removes one vertex from the queue, as each repetition in [Definition 3](#def-bfs) does. The last call has an empty queue, and returns the labels. From $a$, `bfs` returns the marks and labels of [Example 3](#exm-bfs-trace):
 >
 > ``` racket
 > (bfs office 'a)

@@ -6,7 +6,7 @@ Circuits that use each edge once, and cycles that visit each vertex once
 
 Published
 
-Last modified: 2026-12-24 21:17:14 (PST)
+Last modified: 2026-12-24 21:27:47 (PST)
 
 > **NOTE:**
 >
@@ -57,7 +57,17 @@ Last modified: 2026-12-24 21:17:14 (PST)
 
 > **NOTE:**
 >
-> *Proof*. The edge $e_i$ has one end at $v_{i - 1}$ and its other end at $v_i$, both at the same vertex when $e_i$ is a loop. The edges $e_1, \ldots, e_n$ are all different, so no end is counted twice. Let $k$ be the number of indices $i$ with $1 \le i \le n - 1$ and $v_i = w$, and write $[P]$ for 1 if $P$ is true and 0 if $P$ is false. The ends at $v_{i - 1}$, for $i = 1, \ldots, n$, give $k + [v_0 = w]$ ends at $w$, and the ends at $v_i$, for $i = 1, \ldots, n$, give $k + [v_n = w]$ ends at $w$. So the count is
+> *Proof*. First take a [trail](../chapters/walks.llms.md#def-trail) with no [edges](../chapters/graphs.llms.md#def-graph-vertices-edges). It starts and ends at the same [vertex](../chapters/graphs.llms.md#def-graph-vertices-edges), and the count is 0, which is even.
+>
+> Now take a trail with at least one edge.
+>
+> The edge $e_i$ has one end at $v_{i - 1}$ and its other end at $v_i$, both at the same vertex when $e_i$ is a loop. The edges $e_1, \ldots, e_n$ are all different, so no end is counted twice.
+
+> **NOTE:**
+>
+> *Proof* (continued).
+>
+> Let $k$ be the number of indices $i$ with $1 \le i \le n - 1$ and $v_i = w$, and write $[P]$ for 1 if $P$ is true and 0 if $P$ is false. The ends at $v_{i - 1}$, for $i = 1, \ldots, n$, give $k + [v_0 = w]$ ends at $w$, and the ends at $v_i$, for $i = 1, \ldots, n$, give $k + [v_n = w]$ ends at $w$. So the count is
 >
 > $$2k + [v_0 = w] + [v_n = w].$$
 >

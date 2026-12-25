@@ -339,7 +339,7 @@
 <div class="quarto-title-authors">
 </div>
 
-  <p class="date">Last modified: 2026-12-24 21:17:14 (PST)</p>
+  <p class="date">Last modified: 2026-12-24 21:27:47 (PST)</p>
 </section><section class="slide level2"><!-- Registers the knitr engine for `racket` chunks (tools/racket-engine.R).
 Include it once, near the top of a chapter, before its first racket chunk.
 The paths are relative to chapters/, where knitr runs a chapter's chunks. --><div class="callout callout-note callout-titled callout-style-simple">
@@ -356,7 +356,7 @@ The paths are relative to chapters/, where knitr runs a chapter's chunks. --><di
 </div>
 </div>
 </section><section><section id="sec-transition-tables" class="title-slide slide level1 center" data-number="1"><h1>
-<span class="header-section-number">1</span> State-transition tables</h1>
+<span class="header-section-number">1</span> Describing a DFA with a table</h1>
 
 </section><section class="slide level2"><div id="exr-table-trace" class="theorem exercise">
 <p><span class="theorem-title"><strong>Exercise 1 (Reading a DFA from a table)</strong></span> A DFA has states <span class="math inline">\(p_0\)</span>, <span class="math inline">\(p_1\)</span>, <span class="math inline">\(p_2\)</span> and <span class="math inline">\(p_3\)</span>, inputs <span class="math inline">\(\mathtt{0}\)</span> and <span class="math inline">\(\mathtt{1}\)</span>, initial state <span class="math inline">\(p_0\)</span> and one accepting state, <span class="math inline">\(p_3\)</span>. Its transitions are given by this table, in which the entry in the row of a state and the column of an input is the state that the input leads to:</p>
@@ -499,19 +499,22 @@ The paths are relative to chapters/, where knitr runs a chapter's chunks. --><di
 </table>
 <p>It has <span class="math inline">\(3 \cdot 4 = 12\)</span> entries, one for each pair in <span class="math inline">\(S \times \Sigma\)</span>, the same 12 values of <span class="math inline">\(\delta\)</span> as in <a href="../chapters/automata.html#exm-door-machine">Example: The door as a state machine</a>.</p>
 </div>
+</section></section><section><section id="sec-table-graph" class="title-slide slide level1 center" data-number="2"><h1>
+<span class="header-section-number">2</span> Reading a table as a graph</h1>
+
 </section><section class="slide level2"><div id="exm-table-language" class="theorem example">
-<p><span class="theorem-title"><strong>Example 3 (What the table’s DFA accepts)</strong></span> <a href="#/fig-110" class="quarto-xref">Figure&nbsp;1</a> draws the DFA <span class="math inline">\(W\)</span> of <a href="#/exr-table-trace" class="quarto-xref">Exercise&nbsp;1</a>. Its language (<a href="../chapters/dfa.html#def-automaton-language">Definition: Language of an automaton</a>) is the set of strings over <span class="math inline">\({\mathopen{}\left\{\mathtt{0}, \mathtt{1}\right\}\mathclose{}}\)</span> that contain <span class="math inline">\(\mathtt{110}\)</span> as three symbols in a row. Each state records how much of <span class="math inline">\(\mathtt{110}\)</span> the last symbols read have matched:</p>
+<p><span class="theorem-title"><strong>Example 3 (What the table’s DFA accepts)</strong></span> <a href="#/fig-110" class="quarto-xref">Figure&nbsp;1</a> draws the DFA <span class="math inline">\(W\)</span> of <a href="#/exr-table-trace" class="quarto-xref">Exercise&nbsp;1</a>. Its language (<a href="../chapters/dfa.html#def-automaton-language">Definition: Language of an automaton</a>) is the set of strings over <span class="math inline">\({\mathopen{}\left\{\mathtt{0}, \mathtt{1}\right\}\mathclose{}}\)</span> that contain <span class="math inline">\(\mathtt{110}\)</span> as three symbols in a row. Until <span class="math inline">\(\mathtt{110}\)</span> appears, each state records how much of it the last symbols read have matched:</p>
 <ul>
 <li>
 <span class="math inline">\(p_0\)</span>: none of it;</li>
 <li>
-<span class="math inline">\(p_1\)</span>: the last symbol read is a <span class="math inline">\(\mathtt{1}\)</span> that follows no other <span class="math inline">\(\mathtt{1}\)</span>, the start of <span class="math inline">\(\mathtt{110}\)</span>;</li>
+<span class="math inline">\(p_1\)</span>: the last symbol read is a <span class="math inline">\(\mathtt{1}\)</span> that does not come right after another <span class="math inline">\(\mathtt{1}\)</span>, the start of <span class="math inline">\(\mathtt{110}\)</span>;</li>
 <li>
 <span class="math inline">\(p_2\)</span>: the last two symbols read are <span class="math inline">\(\mathtt{11}\)</span>;</li>
 <li>
 <span class="math inline">\(p_3\)</span>: <span class="math inline">\(\mathtt{110}\)</span> has appeared, and <span class="math inline">\(p_3\)</span> is accepting, with both of its arrows leading back to it.</li>
 </ul>
-<p>A <span class="math inline">\(\mathtt{0}\)</span> read at <span class="math inline">\(p_1\)</span> goes back to <span class="math inline">\(p_0\)</span>, since a string ending in <span class="math inline">\(\mathtt{10}\)</span> has matched none of <span class="math inline">\(\mathtt{110}\)</span>, while a <span class="math inline">\(\mathtt{1}\)</span> read at <span class="math inline">\(p_2\)</span> stays at <span class="math inline">\(p_2\)</span>, since a string ending in <span class="math inline">\(\mathtt{111}\)</span> still ends in <span class="math inline">\(\mathtt{11}\)</span>. So <span class="math inline">\(W\)</span> accepts <span class="math inline">\(\mathtt{0101100}\)</span>, as in <a href="#/sol-table-trace" class="quarto-xref">Solution&nbsp;1</a>, and rejects <span class="math inline">\(\mathtt{101011}\)</span>, which does not contain <span class="math inline">\(\mathtt{110}\)</span>.</p>
+<p>A <span class="math inline">\(\mathtt{0}\)</span> read at <span class="math inline">\(p_1\)</span> goes back to <span class="math inline">\(p_0\)</span>, since the <span class="math inline">\(\mathtt{1}\)</span> before that <span class="math inline">\(\mathtt{0}\)</span> does not come right after another <span class="math inline">\(\mathtt{1}\)</span>, so the last symbols read match none of <span class="math inline">\(\mathtt{110}\)</span>, while a <span class="math inline">\(\mathtt{1}\)</span> read at <span class="math inline">\(p_2\)</span> stays at <span class="math inline">\(p_2\)</span>, since a string ending in <span class="math inline">\(\mathtt{111}\)</span> still ends in <span class="math inline">\(\mathtt{11}\)</span>. So <span class="math inline">\(W\)</span> accepts <span class="math inline">\(\mathtt{0101100}\)</span>, as in <a href="#/sol-table-trace" class="quarto-xref">Solution&nbsp;1</a>, and rejects <span class="math inline">\(\mathtt{101011}\)</span>, which does not contain <span class="math inline">\(\mathtt{110}\)</span>.</p>
 <div id="fig-110" class="quarto-float quarto-figure quarto-figure-center" alt="Four circles in a row labeled p0, p1, p2 and p3. An arrow from the left, starting at no circle, points to p0. A curved arrow labeled 1 goes from p0 to p1, and a curved arrow labeled 0 goes from p1 back to p0. A straight arrow labeled 1 goes from p1 to p2, and a straight arrow labeled 0 goes from p2 to p3. p0 has a loop labeled 0, p2 has a loop labeled 1, and p3, a double circle, has a loop labeled 0,1.">
 <figure class="quarto-float quarto-float-fig"><figcaption class="quarto-float-caption-top quarto-float-caption quarto-float-fig" id="fig-110-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
 Figure&nbsp;1: The DFA <span class="math inline">\(W\)</span>, which accepts the strings that contain <span class="math inline">\(\mathtt{110}\)</span>.
@@ -525,8 +528,8 @@ Figure&nbsp;1: The DFA <span class="math inline">\(W\)</span>, which accepts the
 <p><span class="proof-title"><em>Remark 1</em> (A table is like a labeled adjacency list). </span>The row of a state <span class="math inline">\(s\)</span> in a state-transition table (<a href="#/def-transition-table" class="quarto-xref">Definition&nbsp;1</a>) lists the ends of the edges that start at <span class="math inline">\(s\)</span> in the state diagram (<a href="../chapters/automata.html#def-state-diagram">Definition: State diagram</a>), one for each input, like the list of <span class="math inline">\(s\)</span> in an adjacency list (<a href="../chapters/special-graphs.html#def-adjacency-list">Definition: Adjacency list</a>) of a directed graph. The table also says which edge has which label, which an adjacency list does not. Every row has exactly <span class="math inline">\({\mathopen{}\left|\Sigma\right|\mathclose{}}\)</span> entries, as <a href="../chapters/automata.html#rem-out-degree-inputs">Remark: Every state has one edge for each input</a> says.</p>
 <p>The likeness stops when two inputs lead from <span class="math inline">\(s\)</span> to the same state. Then the state diagram has parallel edges (<a href="../chapters/graphs.html#def-parallel-edges">Definition: Parallel edges</a>), for which <a href="../chapters/special-graphs.html#def-adjacency-list">Definition: Adjacency list</a> does not define an adjacency list, and the row of <span class="math inline">\(s\)</span> names that state more than once, as the row of <span class="math inline">\(q_2\)</span> in <a href="#/exm-pairs-table" class="quarto-xref">Example&nbsp;1</a> does.</p>
 </div>
-</section></section><section><section id="sec-racket-automata" class="title-slide slide level1 center" data-number="2"><h1>
-<span class="header-section-number">2</span> Automata in Racket</h1>
+</section></section><section><section id="sec-racket-automata" class="title-slide slide level1 center" data-number="3"><h1>
+<span class="header-section-number">3</span> Automata in Racket</h1>
 
 </section><section class="slide level2"><div id="exr-racket-step" class="theorem exercise">
 <p><span class="theorem-title"><strong>Exercise 2 (One step in Racket)</strong></span> In Racket, the table of the DFA <span class="math inline">\(A\)</span> (<a href="#/exm-pairs-table" class="quarto-xref">Example&nbsp;1</a>) can be stored as a list with one list for each state, which starts with the state and goes on with a list <code>(x t)</code> for each input <code>x</code>, where <code>t</code> is the state that <code>x</code> leads to:</p>

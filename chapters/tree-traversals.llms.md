@@ -6,7 +6,7 @@ Preorder, inorder, postorder and level order, and binary trees in Racket
 
 Published
 
-Last modified: 2026-12-24 21:17:14 (PST)
+Last modified: 2026-12-24 21:27:47 (PST)
 
 > **NOTE:**
 >
@@ -110,9 +110,9 @@ Last modified: 2026-12-24 21:17:14 (PST)
 >
 > $$c, j, h, f, p, r, w, t, m.$$
 >
-> Each vertex comes after all of its descendants ([Definition: Descendant](../chapters/rooted-trees.llms.md#def-descendant)). In [Figure 3](#fig-postorder), each number is larger than every number below it.
+> Each vertex comes after all of its descendants ([Definition: Descendant](../chapters/rooted-trees.llms.md#def-descendant)). In [Figure 3](#fig-postorder), each number is larger than the numbers of all the vertex’s descendants.
 >
-> [![The binary tree B, with a black numbered disc beside each vertex giving its place in postorder. c is 1, j is 2, h is 3, f is 4, p is 5, r is 6, w is 7, t is 8, and m is 9. Each vertex has a larger number than every vertex below it, and the root m has the largest, 9.](../images/trees-postorder.svg)](../images/trees-postorder.svg "Figure 3: The binary tree B, with each vertex numbered by its place in postorder.")
+> [![The binary tree B, with a black numbered disc beside each vertex giving its place in postorder. c is 1, j is 2, h is 3, f is 4, p is 5, r is 6, w is 7, t is 8, and m is 9. Each vertex has a larger number than each of its descendants, and the root m has the largest, 9.](../images/trees-postorder.svg)](../images/trees-postorder.svg "Figure 3: The binary tree B, with each vertex numbered by its place in postorder.")
 >
 > Figure 3: The [binary tree](../chapters/binary-trees.llms.md#def-binary-tree) $B$, with each vertex numbered by its place in [postorder](#def-postorder).
 
@@ -408,7 +408,7 @@ Last modified: 2026-12-24 21:17:14 (PST)
 > ; '(m f t c h r w j p)
 > ```
 >
-> Each subtree that is not empty enters the queue when its parent’s subtree is removed, just as `bfs` marks a child when it removes the parent.
+> The whole [tree](../chapters/binary-trees.llms.md#def-binary-tree) is in the queue at the start. Removing a tree that is not empty adds its left and right subtrees to the queue, as removing a [parent](../chapters/rooted-trees.llms.md#def-tree-parent) in `bfs` adds its [children](../chapters/rooted-trees.llms.md#def-tree-child).
 
 # Definitions on this page
 

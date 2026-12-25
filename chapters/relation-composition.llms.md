@@ -6,7 +6,7 @@ The inverse of a relation, composing relations, and the powers of a relation
 
 Published
 
-Last modified: 2026-12-24 21:17:14 (PST)
+Last modified: 2026-12-24 21:27:47 (PST)
 
 > **NOTE:**
 >
