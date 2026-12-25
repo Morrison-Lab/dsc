@@ -1,7 +1,31 @@
 ::: {#exm-internal-vertex}
 #### Internal vertices of the phone tree
 
+:::: {.columns}
+
+::: {.column width="60%"}
+
 The internal vertices (@def-internal-vertex) of the phone tree (@exm-phone-tree) are $a$, $b$, $d$ and $g$, the members who call someone.
 Each vertex of a rooted tree is either a leaf (@def-tree-leaf) or an internal vertex, and not both.
+
+@fig-phone-internal shades the internal vertices.
+
+:::
+
+::: {.column width="40%"}
+
+::: {#fig-phone-internal}
+
+![](../images/trees-phone-internal.svg){fig-alt="The phone tree: a at the top, joined to b, c and d below it, with e and f below b, g below d, and h below g.
+The points a, b, d and g, which each have at least one point below them, are shaded." width="100%"}
+
+The [internal vertices](#def-internal-vertex) of the phone [tree](#def-tree), shaded.
+The [vertices](#def-graph-vertices-edges) that are not shaded are its [leaves](#def-tree-leaf).
+
+:::
+
+:::
+
+::::
 
 :::

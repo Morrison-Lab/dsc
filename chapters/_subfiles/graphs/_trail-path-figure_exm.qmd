@@ -1,0 +1,18 @@
+::: {#exm-trail-path-figure}
+#### Drawing a trail and a path
+
+@fig-office-trail-path draws the [trail](#def-trail) $b, c, a, b, d$ and the [path](#def-graph-path) $a, c, e, f$ of @exm-trail-path.
+
+::: {#fig-office-trail-path}
+
+![](../images/graphs-office-trail-path.svg){fig-alt="Two copies of the office graph, with a on the left, b and d along the top, c and e along the bottom, and f on the right.
+In the left copy, labeled trail, not a path, thick numbered lines go 1 from b to c, 2 from c to a, 3 from a to b, and 4 from b to d, so they meet b twice.
+In the right copy, labeled path, they go 1 from a to c, 2 from c to e, and 3 from e to f, and meet each point at most once." width="95%"}
+
+Two [walks](#def-walk) in the office [graph](#def-graph-vertices-edges), with their [edges](#def-graph-vertices-edges) numbered in order.
+Left: $b, c, a, b, d$ is a [trail](#def-trail) that visits $b$ twice.
+Right: $a, c, e, f$ is a [path](#def-graph-path).
+
+:::
+
+:::

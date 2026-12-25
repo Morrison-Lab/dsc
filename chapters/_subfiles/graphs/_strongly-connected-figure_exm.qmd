@@ -1,0 +1,32 @@
+::: {#exm-strongly-connected-figure}
+#### Drawing a walk through every page
+
+:::: {.columns}
+
+::: {.column width="50%"}
+
+@fig-web-walk joins the [walks](#def-walk) of @exm-strongly-connected into one walk that visits every page and ends where it starts.
+To get from any page to any other,
+follow the thick [edges](#def-graph-vertices-edges) in order,
+and go from edge 5 back to edge 1.
+
+:::
+
+::: {.column width="50%"}
+
+::: {#fig-web-walk}
+
+![](../images/graphs-web-walk.svg){fig-alt="The links between four pages: home at the top left, about at the top right, blog at the bottom left and contact at the bottom right.
+Thick numbered arrows go 1 from home to about, 2 from about to contact, 3 from contact to home, 4 from home to blog, and 5 from blog to home.
+Thin arrows go from blog to itself and from blog to contact." width="80%"}
+
+A [strongly connected directed graph](#def-strongly-connected), the links between the pages of a website.
+The thick [edges](#def-graph-vertices-edges), numbered in order, form the [walk](#def-walk) home, about, contact, home, blog, home.
+
+:::
+
+:::
+
+::::
+
+:::

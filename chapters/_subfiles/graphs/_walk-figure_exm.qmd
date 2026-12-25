@@ -1,0 +1,19 @@
+::: {#exm-walk-figure}
+#### Drawing a walk
+
+@fig-office-walk draws the [walk](#def-walk) $a, b, c, a, b, d$ of @exm-walk.
+Its first and fourth [edges](#def-graph-vertices-edges) are the same edge.
+
+::: {#fig-office-walk}
+
+![](../images/graphs-office-walk.svg){fig-alt="The office graph: a on the left, b and d along the top, c and e along the bottom, and f on the right.
+Thick numbered lines mark the steps of the walk: 1 from a to b, 2 from b to c, 3 from c to a, 4 from a to b again, and 5 from b to d.
+The line from a to b carries both 1 and 4." width="55%"}
+
+The [walk](#def-walk) $a, b, c, a, b, d$ in the office [graph](#def-graph-vertices-edges).
+The number on each thick [edge](#def-graph-vertices-edges) is its place in the walk,
+and the edge $\set{a, b}$ has two numbers.
+
+:::
+
+:::

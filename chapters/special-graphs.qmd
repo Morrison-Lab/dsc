@@ -56,6 +56,10 @@ The examples and the exercises are new.
 
 {{< slidebreak >}}
 
+{{< include _subfiles/graphs/_cycle-small_exm.qmd >}}
+
+{{< slidebreak >}}
+
 {{< include _subfiles/graphs/_round-table_exm.qmd >}}
 
 {{< slidebreak >}}

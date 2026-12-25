@@ -1,0 +1,20 @@
+::: {#exm-dfs-order}
+#### The order in which the vertices are marked
+
+@fig-dfs-order draws the [depth-first search](#def-dfs) of @exm-dfs-trace.
+Each thick [edge](#def-graph-vertices-edges) joins the [vertex](#def-graph-vertices-edges) of a call to the vertex of a call that it makes:
+`dfs(T, 3)` calls `dfs(T, 1)` and later `dfs(T, 4)`,
+so thick edges join 3 to 1 and to 4.
+
+::: {#fig-dfs-order}
+
+![](../images/graphs-triangles-dfs.svg){fig-alt="Three triangles in a row, with the order in which each point is marked written beside it: 3 is 1st, 1 is 2nd, 2 is 3rd, 4 is 4th, 5 is 5th, 6 is 6th, and 7 is 7th.
+Thick lines join 3 to 1, 1 to 2, 3 to 4, 4 to 5, 5 to 6, and 6 to 7.
+The lines from 2 to 3, 3 to 5, and 5 to 7 are thin." width="60%"}
+
+The order in which [depth-first search](#def-dfs) from 3 marks the [vertices](#def-graph-vertices-edges) of the [graph](#def-graph-vertices-edges) $T$.
+The search moves to each new vertex along a thick [edge](#def-graph-vertices-edges).
+
+:::
+
+:::

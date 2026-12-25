@@ -1,4 +1,4 @@
-"""Draw the trees of chapters/trees.qmd.
+"""Draw the trees of the pages in the Trees module.
 
 Usage: python3 images/trees-figures.py images/
 """
@@ -88,11 +88,11 @@ for x, name in [(1.35, "T"), (5.35, "H"), (9.9, "F")]:
 finish(fig, ax, "trees-or-not.png", (-0.6, 12.4), (-1.8, 1.9))
 
 # The phone tree of the club, rooted at a (exr-phone-calls), and rooted at c (exm-rerooted).
+PHONE = {"a": (0, 0), "b": (-2.0, -1.3), "c": (0, -1.3), "d": (2.0, -1.3),
+         "e": (-2.8, -2.6), "f": (-1.2, -2.6), "g": (2.0, -2.6), "h": (2.0, -3.9)}
 PHONE_EDGES = [("a", "b"), ("a", "c"), ("a", "d"), ("b", "e"), ("b", "f"), ("d", "g"), ("g", "h")]
 for name, pos, height in [
-    ("trees-phone.png",
-     {"a": (0, 0), "b": (-2.0, -1.3), "c": (0, -1.3), "d": (2.0, -1.3),
-      "e": (-2.8, -2.6), "f": (-1.2, -2.6), "g": (2.0, -2.6), "h": (2.0, -3.9)}, 3),
+    ("trees-phone.png", PHONE, 3),
     ("trees-phone-c.png",
      {"c": (0, 0), "a": (0, -1.3), "b": (-1.3, -2.6), "d": (1.3, -2.6),
       "e": (-2.1, -3.9), "f": (-0.5, -3.9), "g": (1.3, -3.9), "h": (1.3, -5.2)}, 4),
@@ -313,3 +313,37 @@ ax.text(10.9, 0, "final", va="center", fontsize=10)
 ax.text(10.9, -1.3, "round 1", va="center", fontsize=10)
 ax.text(10.9, -2.6, "players", va="center", fontsize=10)
 finish(fig, ax, "trees-full-3-ary.svg", (-0.7, 12.2), (-3.0, 0.4))
+
+
+# The phone tree with some of its vertices shaded: the ancestors of h, the descendants
+# of d, the leaves, and the internal vertices (exm-ancestor, exm-descendant,
+# exm-tree-leaf, exm-internal-vertex). Each set is computed from the edges, which
+# PHONE_EDGES lists as (parent, child).
+PHONE_PARENT = {child: parent for parent, child in PHONE_EDGES}
+
+
+def ancestors(vertex):
+    """List the ancestors of a vertex of the phone tree, from its parent up to the root."""
+    above = []
+    while vertex in PHONE_PARENT:
+        vertex = PHONE_PARENT[vertex]
+        above.append(vertex)
+    return above
+
+
+def shaded_phone_tree(name, shaded, ringed=None):
+    """Draw the phone tree with the vertices in shaded filled, and a second ring around ringed."""
+    fig, ax = plt.subplots(figsize=(3.4, 3.2), dpi=200)
+    draw(ax, PHONE, PHONE_EDGES)
+    for label in shaded:
+        ax.add_patch(Circle(PHONE[label], NODE_RADIUS, fc=SHADED, ec="black", lw=1.4, zorder=2.5))
+    if ringed is not None:
+        ax.add_patch(Circle(PHONE[ringed], NODE_RADIUS + 0.12, fc="white", ec="black", lw=1.4, zorder=1.5))
+    finish(fig, ax, name, (-3.3, 2.6), (-4.5, 0.5))
+
+
+INTERNAL = [v for v in PHONE if v in PHONE_PARENT.values()]
+shaded_phone_tree("trees-phone-ancestors.svg", ancestors("h"), ringed="h")
+shaded_phone_tree("trees-phone-descendants.svg", [v for v in PHONE if "d" in ancestors(v)], ringed="d")
+shaded_phone_tree("trees-phone-leaves.svg", [v for v in PHONE if v not in INTERNAL])
+shaded_phone_tree("trees-phone-internal.svg", INTERNAL)

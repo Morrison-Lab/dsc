@@ -1,4 +1,4 @@
-"""Draw the graphs of chapters/graphs.qmd and chapters/coloring-matchings.qmd.
+"""Draw the graphs of the pages in the Graphs module.
 
 Usage: python3 images/graphs-figures.py images/
 """
@@ -27,7 +27,7 @@ def node(ax, xy, label, radius=None):
     ax.text(xy[0], xy[1], label, ha="center", va="center", fontsize=size, zorder=3)
 
 
-def edge(ax, start, end, rad=0.0, directed=False, radius=None):
+def edge(ax, start, end, rad=0.0, directed=False, radius=None, line=None):
     r = radius or NODE_RADIUS
     style = "-|>" if directed else "-"
     ax.add_patch(
@@ -40,7 +40,7 @@ def edge(ax, start, end, rad=0.0, directed=False, radius=None):
             shrinkA=r * 72 / 2.0,
             shrinkB=r * 72 / 2.0,
             zorder=1,
-            **LINE,
+            **(line or LINE),
         )
     )
 
@@ -360,3 +360,155 @@ for u, v in OFFICE_EDGES:
     if "b" not in (u, v):
         edge(ax, OFFICE[u], OFFICE[v])
 finish(fig, ax, "graphs-office-minus-b.svg", (-0.6, 5.4), (-0.6, 2.6))
+
+# Walks: each edge that a walk uses is thick and blue, with a black disc on it that gives
+# the place of that edge in the walk, counting from 1.
+WALK_LINE = dict(lw=4.0, color="#0072B2")
+STEP_RADIUS = 0.19
+TRIANGLE_EDGES = [
+    ("1", "2"), ("2", "3"), ("3", "1"), ("3", "4"), ("4", "5"), ("5", "3"), ("5", "6"), ("6", "7"), ("7", "5"),
+]
+ENVELOPE_EDGES = [
+    ("v", "w"), ("v", "x"), ("w", "y"), ("x", "y"), ("v", "y"), ("w", "x"), ("x", "z"), ("y", "z"),
+]
+
+
+def step_disc(ax, xy, number):
+    """Draw a black disc at xy that holds a step number."""
+    ax.add_patch(Circle(xy, STEP_RADIUS, fc="black", ec="white", lw=1.0, zorder=4))
+    ax.text(xy[0], xy[1], str(number), ha="center", va="center_baseline",
+            fontsize=9, color="white", fontweight="bold", zorder=5)
+
+
+def along(start, end, fraction, rad=0.0):
+    """Return the point a fraction of the way from start to end on an edge drawn with this rad."""
+    (x0, y0), (x1, y1) = start, end
+    bend_x = (x0 + x1) / 2 + rad * (y1 - y0)
+    bend_y = (y0 + y1) / 2 - rad * (x1 - x0)
+    a, b, c = (1 - fraction) ** 2, 2 * fraction * (1 - fraction), fraction**2
+    return (a * x0 + b * bend_x + c * x1, a * y0 + b * bend_y + c * y1)
+
+
+def draw_walk(ax, spots, edges, walk, places=None):
+    """Draw a simple graph with the edges of a walk thick and numbered in order.
+
+    walk lists the vertices of the walk. places maps an edge, as a frozenset of its
+    endpoints, to how far along it (from its first endpoint in edges) its number goes;
+    the numbers of any other edge are spaced evenly along it.
+    """
+    places = places or {}
+    steps = {}
+    for number, pair in enumerate(zip(walk, walk[1:]), start=1):
+        steps.setdefault(frozenset(pair), []).append(number)
+    missing = set(steps) - {frozenset(e) for e in edges}
+    if missing:
+        raise ValueError(f"the walk {walk} uses pairs that are not edges: {missing}")
+    for label, xy in spots.items():
+        node(ax, xy, label)
+    for u, v in edges:
+        numbers = steps.get(frozenset((u, v)), [])
+        edge(ax, spots[u], spots[v], line=WALK_LINE if numbers else LINE)
+        for i, number in enumerate(numbers, start=1):
+            fraction = places.get(frozenset((u, v)), i / (len(numbers) + 1))
+            step_disc(ax, along(spots[u], spots[v], fraction), number)
+
+
+def moved(spots, dx, dy=0):
+    """Return the same spots, each moved by (dx, dy)."""
+    return {label: (x + dx, y + dy) for label, (x, y) in spots.items()}
+
+
+# A walk in the office graph that uses one edge twice (exm-walk-figure).
+fig, ax = plt.subplots(figsize=(4.4, 2.4), dpi=200)
+draw_walk(ax, OFFICE, OFFICE_EDGES, "abcabd")
+finish(fig, ax, "graphs-office-walk.svg", (-0.6, 5.4), (-0.6, 2.6))
+
+# A trail that is not a path, and a path (exm-trail-path-figure).
+fig, ax = plt.subplots(figsize=(8.8, 2.8), dpi=200)
+for dx, walk, name in [(0, "bcabd", "trail, not a path"), (6.4, "acef", "path")]:
+    draw_walk(ax, moved(OFFICE, dx), OFFICE_EDGES, walk)
+    ax.text(2.4 + dx, -1.0, name, ha="center", fontsize=12)
+finish(fig, ax, "graphs-office-trail-path.svg", (-0.6, 11.8), (-1.3, 2.6))
+
+# A cycle, and a circuit that is not a cycle, in the three triangles (exm-circuit-cycle-figure).
+fig, ax = plt.subplots(figsize=(9.6, 2.4), dpi=200)
+for dx, walk, name in [(0, "1231", "cycle"), (7.0, "3456753", "circuit, not a cycle")]:
+    draw_walk(ax, moved(TRI, dx), TRIANGLE_EDGES, walk)
+    ax.text(2.6 + dx, -1.0, name, ha="center", fontsize=12)
+finish(fig, ax, "graphs-triangles-cycle-circuit.svg", (-0.6, 12.8), (-1.3, 2.0))
+
+# A closed walk through every page of the website (exm-strongly-connected-figure).
+fig, ax = plt.subplots(figsize=(4.4, 3.4), dpi=200)
+R = 0.72
+for label, xy in PAGES.items():
+    node(ax, xy, label, radius=R)
+PAGE_WALK = ["home", "about", "contact", "home", "blog", "home"]
+for number, (u, v) in enumerate(zip(PAGE_WALK, PAGE_WALK[1:]), start=1):
+    bend = 0.25 if {u, v} == {"home", "blog"} else 0.0
+    edge(ax, PAGES[u], PAGES[v], rad=bend, directed=True, radius=R, line=WALK_LINE)
+    step_disc(ax, along(PAGES[u], PAGES[v], 0.5, rad=bend), number)
+loop(ax, PAGES["blog"], 225, directed=True, radius=R)
+edge(ax, PAGES["blog"], PAGES["contact"], directed=True, radius=R)
+finish(fig, ax, "graphs-web-walk.svg", (-1.6, 4.7), (-1.6, 3.5))
+
+# An Euler circuit of the three triangles (exm-euler-circuit-figure).
+fig, ax = plt.subplots(figsize=(5.0, 2.2), dpi=200)
+draw_walk(ax, TRI, TRIANGLE_EDGES, "1234567531")
+finish(fig, ax, "graphs-triangles-euler.svg", (-0.6, 5.8), (-0.6, 2.0))
+
+# An Euler trail of the envelope (exm-euler-trail-figure). The numbers on the diagonals are
+# off center, since the diagonals cross at their midpoints.
+fig, ax = plt.subplots(figsize=(2.8, 3.4), dpi=200)
+draw_walk(
+    ax, ENV, ENVELOPE_EDGES, "vwxvyxzyw",
+    places={frozenset("vy"): 0.3, frozenset("wx"): 0.3},
+)
+finish(fig, ax, "graphs-envelope-euler.svg", (-0.6, 3.0), (-0.6, 4.4))
+
+# A Hamiltonian cycle of the office graph (exm-hamiltonian-cycle-figure).
+fig, ax = plt.subplots(figsize=(4.4, 2.4), dpi=200)
+draw_walk(ax, OFFICE, OFFICE_EDGES, "abdfeca")
+finish(fig, ax, "graphs-office-hamiltonian.svg", (-0.6, 5.4), (-0.6, 2.6))
+
+
+# Depth-first search of the three triangles from 3 (exm-dfs-order).
+def depth_first(neighbors, start):
+    """Return the vertices in the order dfs marks them, and the (caller, called) pairs."""
+    marked, calls = [], []
+
+    def visit(v):
+        marked.append(v)
+        for u in neighbors[v]:
+            if u not in marked:
+                calls.append((v, u))
+                visit(u)
+
+    visit(start)
+    return marked, calls
+
+
+TRIANGLE_NEIGHBORS = {v: sorted(w for e in TRIANGLE_EDGES if v in e for w in e if w != v) for v in TRI}
+DFS_ORDER, DFS_CALLS = depth_first(TRIANGLE_NEIGHBORS, "3")
+ORDINALS = ["1st", "2nd", "3rd", "4th", "5th", "6th", "7th"]
+CALL_EDGES = {frozenset(call) for call in DFS_CALLS}
+fig, ax = plt.subplots(figsize=(5.0, 2.8), dpi=200)
+for u, v in TRIANGLE_EDGES:
+    edge(ax, TRI[u], TRI[v], line=WALK_LINE if frozenset((u, v)) in CALL_EDGES else LINE)
+for label, (x, y) in TRI.items():
+    node(ax, (x, y), label)
+    side = -1 if label in "27" else 1
+    ax.text(x, y + 0.62 * side, ORDINALS[DFS_ORDER.index(label)], ha="center", va="center", fontsize=11)
+finish(fig, ax, "graphs-triangles-dfs.svg", (-0.6, 5.8), (-0.9, 2.3))
+
+# The cycle graphs C_3 to C_6, side by side (exm-cycle-small).
+fig, ax = plt.subplots(figsize=(8.4, 2.7), dpi=200)
+R = 0.3
+for n in range(3, 7):
+    cx = 3.0 * (n - 3)
+    angles = [2 * math.pi * k / n for k in range(n)]
+    spots = [(cx + math.sin(angle), math.cos(angle)) for angle in angles]
+    for k in range(n):
+        node(ax, spots[k], f"$v_{k + 1}$", radius=R)
+        edge(ax, spots[k], spots[(k + 1) % n], radius=R)
+    ax.text(cx, -1.75, f"$C_{n}$", ha="center", fontsize=13)
+finish(fig, ax, "graphs-cycle-small.svg", (-1.4, 10.4), (-1.95, 1.4))
