@@ -6,7 +6,7 @@ Vertices and edges, loops and parallel edges, directed graphs, and degree
 
 Published
 
-Last modified: 2026-12-24 21:14:22 (PST)
+Last modified: 2026-12-24 21:22:24 (PST)
 
 What this page builds on in CSCI 201: arrows lead from earlier topics to this page's topics, in bold. A solid arrow joins two CSCI 201 topics in the order the notes teach them. See the [full topic map](https://morrison-lab.github.io/csci201/chapters/topic-map.html).
 
@@ -168,7 +168,7 @@ flowchart TB
 
 > **NOTE:**
 >
-> *Remark 2* (Relations and directed graphs). Let $R$ be a relation on a set $A$. The drawing of [Definition: Directed graph of a relation](../chapters/relations.llms.md#def-relation-digraph) draws the directed graph ([Definition 5](#def-directed-graph)) with vertex set $A$ and edge set $R$. That directed graph has no parallel edges, since $R$ is a set and has each pair at most once. Going the other way, the edges of a directed graph with no parallel edges form a relation on its vertex set. The links of [Example 5](#exm-web-links) form the relation “links to” on the set of four pages.
+> *Remark 2* (Relations and directed graphs). Let $R$ be a [relation](../chapters/relations.llms.md#def-binary-relation) on a nonempty finite set $A$. The drawing of [Definition: Directed graph of a relation](../chapters/relations.llms.md#def-relation-digraph) draws the directed graph ([Definition 5](#def-directed-graph)) with vertex set $A$ and edge set $R$. That directed graph has no parallel edges, since $R$ is a set and has each pair at most once. Going the other way, the edges of a directed graph with no parallel edges form a relation on its vertex set. The links of [Example 5](#exm-web-links) form the relation “links to” on the set of four pages.
 
 # 2 Degree
 

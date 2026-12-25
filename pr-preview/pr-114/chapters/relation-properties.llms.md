@@ -6,13 +6,13 @@ Reflexive, symmetric, antisymmetric and transitive relations, and checking them 
 
 Published
 
-Last modified: 2026-12-24 21:14:22 (PST)
+Last modified: 2026-12-24 21:22:24 (PST)
 
 > **NOTE:**
 >
 > Reading reflexivity and symmetry from a matrix or a directed graph comes from Kameron Decker Harris’s Fall 2026 lecture notes on relations. The definition of an antisymmetric relation follows the standard one cited with it. The exercises, the other examples, the Racket functions and the proofs are new.
 
-# 1 Properties of relations
+# 1 Rules that a relation may follow
 
 > **NOTE:**
 >
@@ -20,7 +20,7 @@ Last modified: 2026-12-24 21:14:22 (PST)
 
 > **NOTE:**
 >
-> *Solution 1*. No. The pair $(\text{rock}, \text{paper})$ is not in $B$; paper beats rock, not the other way around. So for $B$, “$a$ beats $b$ and $b$ beats $c$” does not guarantee “$a$ beats $c$”. The properties in this section are rules of this kind, which a relation may or may not follow.
+> *Solution 1*. No. The pair $(\text{rock}, \text{paper})$ is not in $B$. Paper beats rock, not the other way around. So for $B$, “$a$ beats $b$ and $b$ beats $c$” does not guarantee “$a$ beats $c$”. The properties on this page are rules of this kind, which a relation may or may not follow.
 
 > **NOTE:**
 >
@@ -29,6 +29,8 @@ Last modified: 2026-12-24 21:14:22 (PST)
 > [![A directed graph with points cat, cow, dog and pig in a row, where each point has an arrow back to itself and arrows go both ways between cat and cow, between cow and dog, and between dog and pig.](../images/relations-shares-letter.png)](../images/relations-shares-letter.png "Figure 1: The directed graph of the relation “shares a letter with” on V.")
 >
 > Figure 1: The directed graph of the relation “shares a letter with” on $V$.
+
+# 2 Reflexive relations
 
 > **NOTE:**
 >
@@ -45,6 +47,8 @@ Last modified: 2026-12-24 21:14:22 (PST)
 > **NOTE:**
 >
 > **Example 3 (Reflexive and non-reflexive relations on the real numbers)** On $\mathbb{R}$, the [relation](https://morrison-lab.github.io/mcs/chapters/functions.html#def-relation) $=$ is [reflexive](#def-reflexive), since $a = a$ for every [real number](https://morrison-lab.github.io/mcs/chapters/sets.html#def-real-numbers) $a$. The relation $\le$ is also reflexive, since $a \le a$ for every real number $a$. The relation $<$ is not reflexive, since $2 < 2$ is false.
+
+# 3 Symmetric and antisymmetric relations
 
 > **NOTE:**
 >
@@ -75,15 +79,11 @@ Last modified: 2026-12-24 21:14:22 (PST)
 > - The relation $T$ of [Example 1](#exm-shares-letter) is not antisymmetric: $\text{cat} \mathrel{T} \text{cow}$ and $\text{cow} \mathrel{T} \text{cat}$, but cat and cow are different words.
 > - For a set $U$, the relation $\subseteq$ ([Definition 1 in Subsets (Mathematics for Computational Sciences)](https://morrison-lab.github.io/mcs/chapters/subsets.html#def-subset)) on the power set $\mathcal{P}(U)$ ([Definition 12 in Subsets (Mathematics for Computational Sciences)](https://morrison-lab.github.io/mcs/chapters/subsets.html#def-power-set)) is antisymmetric: if $X \subseteq Y$ and $Y \subseteq X$, then $X = Y$, by [Theorem 2 in Proofs with Sets (Mathematics for Computational Sciences)](https://morrison-lab.github.io/mcs/chapters/set-proofs.html#thm-double-inclusion).
 
-> **NOTE:**
->
-> **Definition 4 (Transitive relation)** Let $\sim$ be a [relation](https://morrison-lab.github.io/mcs/chapters/functions.html#def-relation) on a [set](https://morrison-lab.github.io/mcs/chapters/sets.html#def-set) $S$. The relation $\sim$ is **transitive** [\[4\]](#ref-wikipedia_transitive_relation) if, for all $a, b, c \in S$, $a \sim b$ and $b \sim c$ together imply $a \sim c$.
+# 4 Transitive relations
 
 > **NOTE:**
 >
-> Trefor Bazett defines reflexive, symmetric and transitive relations in [Reflexive, Symmetric, and Transitive Relations on a Set](https://www.youtube.com/watch?v=q0xN_N7l_Kw) (7 min) [\[5\]](#ref-bazettdiscrete).
->
-> Trefor Bazett explains why checking these properties means checking every pair in [You need to check EVERY spot for reflexivity, symmetry, and transitivity](https://www.youtube.com/watch?v=TctNssYMXJE) (4 min) [\[5\]](#ref-bazettdiscrete).
+> **Definition 4 (Transitive relation)** Let $\sim$ be a [relation](https://morrison-lab.github.io/mcs/chapters/functions.html#def-relation) on a [set](https://morrison-lab.github.io/mcs/chapters/sets.html#def-set) $S$. The relation $\sim$ is **transitive** [\[4\]](#ref-wikipedia_transitive_relation) if, for all $a, b, c \in S$, $a \sim b$ and $b \sim c$ together imply $a \sim c$.
 
 > **NOTE:**
 >
@@ -100,6 +100,8 @@ Last modified: 2026-12-24 21:14:22 (PST)
 > - The relation $T$ of [Example 1](#exm-shares-letter) is not transitive: $\text{cat} \mathrel{T} \text{cow}$ and $\text{cow} \mathrel{T} \text{dog}$, but $(\text{cat}, \text{dog}) \notin T$.
 > - The relation $P$ of [Example: Parents in a family](../chapters/relations.llms.md#exm-parent) is not transitive: Ada is a parent of Ben and Ben is a parent of Dev, but Ada is not a parent of Dev.
 > - For a set $U$, the relation $\subseteq$ on $\mathcal{P}(U)$ is transitive, by [Theorem 1 in Proofs with Sets (Mathematics for Computational Sciences)](https://morrison-lab.github.io/mcs/chapters/set-proofs.html#thm-subset-transitive).
+
+# 5 Comparing the properties
 
 > **NOTE:**
 >
@@ -122,7 +124,13 @@ Last modified: 2026-12-24 21:14:22 (PST)
 >
 > For example, [Figure 1](#fig-shares-letter) has an arrow back to every point, and every arrow there comes with its reverse, so it shows again that $T$ is reflexive and symmetric.
 
-# 2 Partial orders
+> **NOTE:**
+>
+> Trefor Bazett defines reflexive, symmetric and transitive relations in [Reflexive, Symmetric, and Transitive Relations on a Set](https://www.youtube.com/watch?v=q0xN_N7l_Kw) (7 min) [\[5\]](#ref-bazettdiscrete).
+>
+> Trefor Bazett explains why checking these properties means checking every pair in [You need to check EVERY spot for reflexivity, symmetry, and transitivity](https://www.youtube.com/watch?v=TctNssYMXJE) (4 min) [\[5\]](#ref-bazettdiscrete).
+
+# 6 Partial orders
 
 > **NOTE:**
 >
@@ -178,7 +186,7 @@ Last modified: 2026-12-24 21:14:22 (PST)
 >
 > Figure 2: The [Hasse diagram](#def-hasse-diagram) of “divides” on the divisors of $12$.
 
-# 3 Relations in Racket
+# 7 Relations in Racket
 
 > **NOTE:**
 >
@@ -213,7 +221,7 @@ Last modified: 2026-12-24 21:14:22 (PST)
 >   (if (member (list a b) R) #t #f))
 > ```
 >
-> `(for/and ([x L]) body)` evaluates `body` once for each element `x` of the list `L`, and returns `#f` as soon as `body` returns `#f`, and `#t` if it never does. `for*/and`, which [Remark 3 in Logical Equivalence and Negation (Mathematics for Computational Sciences)](https://morrison-lab.github.io/mcs/chapters/equivalence-negation.html#rem-racket-equivalence) uses to go through the rows of a truth table, does the same for every combination of values of its variables, here every two pairs of a relation:
+> `(for/and ([x L]) body)`, with a `body` that returns `#t` or `#f`, evaluates `body` for the elements `x` of the list `L` in order. It returns `#f` as soon as `body` returns `#f`, and `#t` if `body` never does. `for*/and`, which [Remark 3 in Logical Equivalence and Negation (Mathematics for Computational Sciences)](https://morrison-lab.github.io/mcs/chapters/equivalence-negation.html#rem-racket-equivalence) uses to go through the rows of a truth table, does the same for every combination of values of its variables, here every two pairs of a relation:
 >
 > ``` racket
 > (define (reflexive? S R)

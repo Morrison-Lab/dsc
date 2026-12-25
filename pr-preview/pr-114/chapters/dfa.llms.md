@@ -6,7 +6,7 @@ Deterministic finite automata, their languages, dead states and complements, and
 
 Published
 
-Last modified: 2026-12-24 21:14:22 (PST)
+Last modified: 2026-12-24 21:22:24 (PST)
 
 What this page builds on in CSCI 201: arrows lead from earlier topics to this page's topics, in bold. A solid arrow joins two CSCI 201 topics in the order the notes teach them. A dashed arrow is an inferred link: the later topic uses the earlier one, but no syllabus or catalog description links them. Each box's color names the notes site that teaches it: blue for Math for Computer Science and orange for Discrete Structures for Computing. See the [full topic map](https://morrison-lab.github.io/csci201/chapters/topic-map.html).
 
@@ -32,7 +32,7 @@ flowchart TB
 >
 > Accepting a string when the machine ends in an accepting state follows the course’s handout on graph extensions. The idea that [distinguishable strings need different states](#thm-distinguishable-states), and so [give a least number of states](#cor-fewest-states), comes from Kameron Decker Harris’s Fall 2026 lecture notes on automata. Languages, dead states and complements are added here. The notes do not cover nondeterministic automata or regular expressions, so these pages do not either. The examples, the exercises and the proofs are new.
 
-# 1 Deterministic finite automata
+# 1 Accepting and rejecting strings
 
 > **NOTE:**
 >
@@ -94,6 +94,8 @@ flowchart TB
 >
 > Figure 2: The door as a DFA whose one accepting state is open.
 
+# 2 The language of a DFA
+
 > **NOTE:**
 >
 > **Definition 3 (Language)** A **[language](https://en.wiktionary.org/wiki/language)** over an alphabet $\Sigma$ ([Definition 3 in Recursion (Mathematics for Computational Sciences)](https://morrison-lab.github.io/mcs/chapters/recursion.html#def-alphabet)) [\[2\]](#ref-wikipedia_formal_language) is a subset ([Definition 1 in Subsets (Mathematics for Computational Sciences)](https://morrison-lab.github.io/mcs/chapters/subsets.html#def-subset)) of $\Sigma^*$, the set of all strings over $\Sigma$ ([Definition 4 in Recursion (Mathematics for Computational Sciences)](https://morrison-lab.github.io/mcs/chapters/recursion.html#def-string)).
@@ -154,6 +156,8 @@ flowchart TB
 >
 > Now let $w$ be any string, in class $k$. By $P(w)$, $\delta^*(q_0, w) = q_k$, and $A$ accepts $w$ ([Definition 2](#def-accept)) exactly when $q_k \in F = {\mathopen{}\left\{q_0\right\}\mathclose{}}$, that is, when $k = 0$. So $A$ accepts exactly the strings of class 0, which are the strings with every $\mathtt{a}$ immediately followed by a $\mathtt{b}$.
 
+# 3 Dead states and complements
+
 > **NOTE:**
 >
 > **Definition 5 (Dead state)** A **[dead](https://en.wiktionary.org/wiki/dead) [state](https://en.wiktionary.org/wiki/state)** of a DFA $M = (S, \Sigma, \delta, s_0, F)$ ([Definition 1](#def-dfa)) is a state $d \notin F$ with $\delta(d, x) = d$ for every input $x \in \Sigma$.
@@ -200,7 +204,7 @@ flowchart TB
 >
 > Figure 3: The DFA $A'$, which accepts the strings that $A$ rejects.
 
-# 2 Designing a DFA
+# 4 Designing a DFA
 
 > **NOTE:**
 >
@@ -210,7 +214,7 @@ flowchart TB
 
 > **NOTE:**
 >
-> *Solution 2*. Read from left to right, a numeral goes through four stages, and a string that is not a numeral can go wrong at any point. Give the DFA one state for each thing it has to remember:
+> *Solution 2*. Read from left to right, a numeral goes through at most four stages, and a string that is not a numeral can go wrong along the way. Give the DFA one state for each thing it has to remember:
 >
 > - $n_0$: nothing has been read yet;
 > - $n_1$: one or more $\mathtt{d}$s and nothing else, which is a numeral, so $n_1$ is accepting;
@@ -246,7 +250,7 @@ flowchart TB
 >
 > Figure 5: The DFA $T$, which accepts the strings whose number of $\mathtt{0}$s leaves remainder 2 when divided by 3.
 
-# 3 Counting the states a language needs
+# 5 Counting the states a language needs
 
 > **NOTE:**
 >

@@ -339,7 +339,7 @@
 <div class="quarto-title-authors">
 </div>
 
-  <p class="date">Last modified: 2026-12-24 21:14:22 (PST)</p>
+  <p class="date">Last modified: 2026-12-24 21:22:24 (PST)</p>
 </section><section class="slide level2"><!-- Registers the knitr engine for `racket` chunks (tools/racket-engine.R).
 Include it once, near the top of a chapter, before its first racket chunk.
 The paths are relative to chapters/, where knitr runs a chapter's chunks. --><div class="callout callout-note callout-titled callout-style-simple">
@@ -468,13 +468,13 @@ Figure&nbsp;2: The <a href="../chapters/binary-trees.html#def-binary-tree">binar
 <p><span class="math display">\[
 c, j, h, f, p, r, w, t, m.
 \]</span></p>
-<p>Each vertex comes after all of its descendants (<a href="../chapters/rooted-trees.html#def-descendant">Definition: Descendant</a>). In <a href="#/fig-postorder" class="quarto-xref">Figure&nbsp;3</a>, each number is larger than every number below it.</p>
+<p>Each vertex comes after all of its descendants (<a href="../chapters/rooted-trees.html#def-descendant">Definition: Descendant</a>). In <a href="#/fig-postorder" class="quarto-xref">Figure&nbsp;3</a>, each number is larger than the numbers of all the vertex’s descendants.</p>
 </div><div class="column" style="width:40%;">
-<div id="fig-postorder" class="quarto-float quarto-figure quarto-figure-center" alt="The binary tree B, with a black numbered disc beside each vertex giving its place in postorder. c is 1, j is 2, h is 3, f is 4, p is 5, r is 6, w is 7, t is 8, and m is 9. Each vertex has a larger number than every vertex below it, and the root m has the largest, 9.">
+<div id="fig-postorder" class="quarto-float quarto-figure quarto-figure-center" alt="The binary tree B, with a black numbered disc beside each vertex giving its place in postorder. c is 1, j is 2, h is 3, f is 4, p is 5, r is 6, w is 7, t is 8, and m is 9. Each vertex has a larger number than each of its descendants, and the root m has the largest, 9.">
 <figure class="quarto-float quarto-float-fig"><figcaption class="quarto-float-caption-top quarto-float-caption quarto-float-fig" id="fig-postorder-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
 Figure&nbsp;3: The <a href="../chapters/binary-trees.html#def-binary-tree">binary tree</a> <span class="math inline">\(B\)</span>, with each vertex numbered by its place in <a href="#/def-postorder">postorder</a>.
 </figcaption><div aria-describedby="fig-postorder-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
-<a href="../images/trees-postorder.svg" class="lightbox" data-gallery="quarto-lightbox-gallery-3" title="Figure&nbsp;3: The binary tree B, with each vertex numbered by its place in postorder."><img data-src="../images/trees-postorder.svg" style="width:100.0%" alt="The binary tree B, with a black numbered disc beside each vertex giving its place in postorder. c is 1, j is 2, h is 3, f is 4, p is 5, r is 6, w is 7, t is 8, and m is 9. Each vertex has a larger number than every vertex below it, and the root m has the largest, 9."></a>
+<a href="../images/trees-postorder.svg" class="lightbox" data-gallery="quarto-lightbox-gallery-3" title="Figure&nbsp;3: The binary tree B, with each vertex numbered by its place in postorder."><img data-src="../images/trees-postorder.svg" style="width:100.0%" alt="The binary tree B, with a black numbered disc beside each vertex giving its place in postorder. c is 1, j is 2, h is 3, f is 4, p is 5, r is 6, w is 7, t is 8, and m is 9. Each vertex has a larger number than each of its descendants, and the root m has the largest, 9."></a>
 </div>
 </figure>
 </div>
@@ -793,7 +793,8 @@ Figure&nbsp;4: The <a href="../chapters/binary-trees.html#def-binary-tree">binar
 <div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb8"><pre class="sourceCode numberSource racket number-lines code-with-copy"><code class="sourceCode racket"><span id="cb8-1"><a aria-label="1"></a><span class="op">(</span>level-order B<span class="op">)</span></span>
 <span id="cb8-2"><a aria-label="2"></a><span class="co">; '(m f t c h r w j p)</span></span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
 </div>
-<p>Each subtree that is not empty enters the queue when its parent’s subtree is removed, just as <code>bfs</code> marks a child when it removes the parent.</p>
+<p>The whole <a href="../chapters/binary-trees.html#def-binary-tree">tree</a> is in the queue at the start. Removing a tree that is not empty adds its left and right subtrees to the queue, as removing a <a href="../chapters/rooted-trees.html#def-tree-parent">parent</a> in <code>bfs</code> adds its <a href="../chapters/rooted-trees.html#def-tree-child">children</a>.</p>
+<!-- no-figure: this shows two Racket functions and the list they return, so there is nothing to plot -->
 </div>
 </section></section><section><section id="references" class="title-slide slide level1 unnumbered center"><h1>References</h1>
 

@@ -339,7 +339,7 @@
 <div class="quarto-title-authors">
 </div>
 
-  <p class="date">Last modified: 2026-12-24 21:14:22 (PST)</p>
+  <p class="date">Last modified: 2026-12-24 21:22:24 (PST)</p>
 </section><section class="slide level2"><!-- Registers the knitr engine for `racket` chunks (tools/racket-engine.R).
 Include it once, near the top of a chapter, before its first racket chunk.
 The paths are relative to chapters/, where knitr runs a chapter's chunks. --><div class="callout callout-note callout-titled callout-style-simple">
@@ -541,11 +541,12 @@ Figure&nbsp;1: The office graph, with its vertices in columns by their distance 
 <li>
 <code>(append L M)</code> is the list of the elements of <code>L</code> followed by those of <code>M</code>, so <code>(append (rest queue) new)</code> removes the front of the queue and adds the new vertices at the back.</li>
 </ul>
-<p>Each call of <code>bfs-loop</code> is one pass through the loop of <a href="#/def-bfs" class="quarto-xref">Definition&nbsp;3</a>. From <span class="math inline">\(a\)</span>, <code>bfs</code> returns the marks and labels of <a href="#/exm-bfs-trace" class="quarto-xref">Example&nbsp;3</a>:</p>
+<p>Each call of <code>bfs-loop</code> with a nonempty queue removes one vertex from the queue, as each repetition in <a href="#/def-bfs" class="quarto-xref">Definition&nbsp;3</a> does. The last call has an empty queue, and returns the labels. From <span class="math inline">\(a\)</span>, <code>bfs</code> returns the marks and labels of <a href="#/exm-bfs-trace" class="quarto-xref">Example&nbsp;3</a>:</p>
 <div class="cell">
 <div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb8"><pre class="sourceCode numberSource racket number-lines code-with-copy"><code class="sourceCode racket"><span id="cb8-1"><a aria-label="1"></a><span class="op">(</span>bfs office 'a<span class="op">)</span></span>
 <span id="cb8-2"><a aria-label="2"></a><span class="co">; '((a 0) (b 1) (c 1) (d 2) (e 2) (f 3))</span></span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
 </div>
+<!-- no-figure: this shows Racket functions and the list of labels they return, so there is nothing to plot -->
 </div>
 </section></section><section><section id="sec-dfs" class="title-slide slide level1 center" data-number="3"><h1>
 <span class="header-section-number">3</span> Depth-first search</h1>

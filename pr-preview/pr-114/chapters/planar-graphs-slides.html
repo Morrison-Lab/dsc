@@ -339,7 +339,7 @@
 <div class="quarto-title-authors">
 </div>
 
-  <p class="date">Last modified: 2026-12-24 21:14:22 (PST)</p>
+  <p class="date">Last modified: 2026-12-24 21:22:24 (PST)</p>
 </section><section class="slide level2"><div class="callout callout-note callout-titled callout-style-simple">
 <div class="callout-body">
 <div class="callout-title">
@@ -387,7 +387,15 @@ Figure&nbsp;1: A drawing of <span class="math inline">\(K_4\)</span> in which no
 </div>
 </div>
 </section><section class="slide level2"><div id="def-planar-graph" class="theorem definition">
-<p><span class="theorem-title"><strong>Definition 1 (Planar graph)</strong></span> A <em>drawing</em> of a <a href="../chapters/graphs.html#def-graph-vertices-edges">graph</a> puts each vertex at a different point of the plane and draws each <a href="../chapters/graphs.html#def-graph-vertices-edges">edge</a> as a curve between the points of its endpoints <span class="citation" data-cites="koltun2008cs103x"><a href="#/references" role="doc-biblioref" onclick="">[1, Sec. 17.1]</a></span>. A <strong><a href="https://en.wiktionary.org/wiki/planar_graph">planar graph</a></strong> is a graph that has a drawing in which no curve passes through a vertex other than its endpoints, and any two curves meet only at an endpoint they share. Such a drawing is called a <em>plane drawing</em>.</p>
+<p><span class="theorem-title"><strong>Definition 1 (Planar graph)</strong></span> &nbsp;</p>
+<!-- def-prose-ok: the definition describes a drawing by curves in the plane, which has no symbol in these notes -->
+<p>A <em>drawing</em> of a <a href="../chapters/graphs.html#def-graph-vertices-edges">graph</a> puts each vertex at a different point of the plane and draws each <a href="../chapters/graphs.html#def-graph-vertices-edges">edge</a> as a curve between the points of its endpoints <span class="citation" data-cites="koltun2008cs103x"><a href="#/references" role="doc-biblioref" onclick="">[1, Sec. 17.1]</a></span>. A <strong>planar graph</strong> is a graph that has a drawing with these three properties <span class="citation" data-cites="wiktionary_planar_graph"><a href="#/references" role="doc-biblioref" onclick="">[2]</a></span>:</p>
+<ul>
+<li>no curve crosses or touches itself, except that the curve of a <a href="../chapters/graphs.html#def-graph-loop">loop</a> starts and ends at the same point;</li>
+<li>no curve passes through a vertex other than its endpoints;</li>
+<li>any two curves meet only at an endpoint they share.</li>
+</ul>
+<p>Such a drawing is called a <em>plane drawing</em>.</p>
 </div>
 </section><section class="slide level2"><div id="def-face" class="theorem definition">
 <p><span class="theorem-title"><strong>Definition 2 (Face)</strong></span> Fix a <a href="#/def-planar-graph">plane drawing</a> of a <a href="../chapters/graphs.html#def-graph-vertices-edges">graph</a>. Call two points of the plane that are not on the drawing <em>equivalent</em> if some curve joins them without meeting the drawing. This is an <a href="../chapters/equivalence-relations.html#def-equivalence-relation">equivalence relation</a>, and its <a href="../chapters/equivalence-relations.html#def-equivalence-class">equivalence classes</a> are the <strong><a href="https://en.wiktionary.org/wiki/face">faces</a></strong> of the drawing <span class="citation" data-cites="koltun2008cs103x"><a href="#/references" role="doc-biblioref" onclick="">[1, Sec. 17.1]</a></span>. The face that contains every point far enough from the drawing is the <em>outer face</em>.</p>
@@ -415,7 +423,7 @@ f = 2.
 <span class="header-section-number">2</span> Euler’s formula</h1>
 
 </section><section class="slide level2"><div id="thm-euler-formula" class="theorem">
-<p><span class="theorem-title"><strong>Theorem 2 (Euler’s formula: vertices minus edges plus faces is 2<!-- check-exercise-before-result: allow -->)</strong></span> &nbsp;</p>
+<p><span class="theorem-title"><strong>Theorem 2 (Euler’s formula: in a plane drawing of a connected graph, vertices minus edges plus faces is 2<!-- check-exercise-before-result: allow -->)</strong></span> &nbsp;</p>
 <!-- local-definition-ok: mds uses this id for Euler's formula for complex exponentials, a different result -->
 <p>Let <span class="math inline">\(G\)</span> be a <a href="../chapters/walks.html#def-connected">connected graph</a> with <span class="math inline">\(n\)</span> vertices and <span class="math inline">\(m\)</span> <a href="../chapters/graphs.html#def-graph-vertices-edges">edges</a>, and take a <a href="#/def-planar-graph">plane drawing</a> of <span class="math inline">\(G\)</span> with <span class="math inline">\(f\)</span> <a href="#/def-face">faces</a>. Then the number of vertices, minus the number of edges, plus the number of faces, is 2 <span class="citation" data-cites="koltun2008cs103x"><a href="#/references" role="doc-biblioref" onclick="">[1, Theorem 17.2.1]</a></span>:</p>
 <p><span id="eq-euler-formula"><span class="math display">\[
@@ -448,11 +456,11 @@ n - \mathopen{}\left(k + 1\right)\mathclose{} + f = \mathopen{}\left(k + 2\right
 \tag{5}\]</span></span></p>
 <p>In both cases <a href="#/eq-euler-formula" class="quarto-xref">Equation&nbsp;3</a> holds for <span class="math inline">\(G\)</span>.</p>
 </div>
-</section><section class="slide level2"><div id="exm-euler-formula" class="theorem example">
+</section><section class="slide level2"><div id="exm-euler-formula-faces" class="theorem example">
 <p><span class="theorem-title"><strong>Example 2 (Checking Euler’s formula on <span class="math inline">\(K_4\)</span> and on a tree)</strong></span> &nbsp;</p>
 <ul>
 <li>The drawing of <span class="math inline">\(K_4\)</span> in <a href="#/fig-k4-plane" class="quarto-xref">Figure&nbsp;1</a> has <span class="math inline">\(n = 4\)</span> vertices, <span class="math inline">\(m = 6\)</span> edges and <span class="math inline">\(f = 4\)</span> faces (<a href="#/exm-k4-faces" class="quarto-xref">Example&nbsp;1</a>), and <span class="math inline">\(4 - 6 + 4 = 2\)</span>.</li>
-<li>A <a href="../chapters/trees.html#def-tree">tree</a> with <span class="math inline">\(n\)</span> vertices has <span class="math inline">\(m = n - 1\)</span> edges (<a href="../chapters/rooted-trees.html#thm-tree-edges">Theorem: A tree with <span class="math inline">\(n\)</span> vertices has <span class="math inline">\(n - 1\)</span> edges</a>), and each of its drawings has <span class="math inline">\(f = 1\)</span> face, so <span class="math inline">\(n - \mathopen{}\left(n - 1\right)\mathclose{} + 1 = 2\)</span>.</li>
+<li>A <a href="../chapters/trees.html#def-tree">tree</a> with <span class="math inline">\(n\)</span> vertices has <span class="math inline">\(m = n - 1\)</span> edges (<a href="../chapters/rooted-trees.html#thm-tree-edges">Theorem: A tree with <span class="math inline">\(n\)</span> vertices has <span class="math inline">\(n - 1\)</span> edges</a>), and each of its <a href="#/def-planar-graph">plane drawings</a> has <span class="math inline">\(f = 1\)</span> face, so <span class="math inline">\(n - \mathopen{}\left(n - 1\right)\mathclose{} + 1 = 2\)</span>.</li>
 </ul>
 <p>Two plane drawings of the same connected graph can have different faces, but by <a href="#/thm-euler-formula">Euler’s formula</a> they always have the same number of faces, <span class="math inline">\(f = 2 - n + m\)</span>.</p>
 </div>
@@ -620,6 +628,11 @@ m \le 2n - 4.
 <div id="ref-koltun2008cs103x" class="csl-entry" role="listitem">
 <div class="csl-left-margin">[1] </div>
 <div class="csl-right-inline">V. Koltun, <span>“Discrete structures lecture notes.”</span> Stanford University, CS 103X, 2008. Available: <a href="https://web.stanford.edu/class/cs103x/cs103x-notes.pdf">https://web.stanford.edu/class/cs103x/cs103x-notes.pdf</a>
+</div>
+</div>
+<div id="ref-wiktionary_planar_graph" class="csl-entry" role="listitem">
+<div class="csl-left-margin">[2] </div>
+<div class="csl-right-inline">Wiktionary contributors, <span>“Planar graph — <span>Wiktionary</span><span>,</span> the free dictionary.”</span> 2026. Available: <a href="https://en.wiktionary.org/wiki/planar_graph">https://en.wiktionary.org/wiki/planar_graph</a>
 </div>
 </div>
 </div>
