@@ -1,7 +1,7 @@
 ::: {#thm-six-color}
-#### Every simple planar graph is 6-colorable
+#### Every simple planar graph is 6-colorable<!-- check-exercise-before-result: allow -->
 
-Every [simple](#def-simple-graph) [planar graph](#def-planar-graph) $G$ is [6-colorable](#def-coloring) [@koltun2008cs103x, Theorem 17.3.1],
+Every [simple](#def-simple-graph) [planar graph](#def-planar-graph) $G$ is [6-colorable](#def-coloring) [@koltun2008cs103x, {Theorem 17.3.1}],
 so its [chromatic number](#def-chromatic-number) satisfies
 
 $$
@@ -9,8 +9,6 @@ $$
 $$ {#eq-six-color}
 
 :::
-
-::: {.content-hidden when-format="revealjs"}
 
 {{< slidebreak >}}
 
@@ -33,6 +31,12 @@ and it is planar,
 since erasing $v$ and its edges from a plane drawing of $G$ leaves a plane drawing of $G'$.
 So the induction hypothesis gives a 6-coloring $c'$ of $G'$.
 
+:::
+
+{{< slidebreak >}}
+
+::: {.proof name="continued"}
+
 Give each vertex other than $v$ its color in $c'$.
 $v$ has at most 5 [neighbors](#def-adjacent),
 which use at most 5 of the 6 colors,
@@ -43,7 +47,5 @@ where $c'$ colors its ends differently,
 or joins $v$ to a neighbor,
 whose color differs from the color of $v$.
 So this is a 6-coloring of $G$.
-
-:::
 
 :::

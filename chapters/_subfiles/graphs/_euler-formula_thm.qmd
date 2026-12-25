@@ -1,17 +1,17 @@
 ::: {#thm-euler-formula}
-#### Euler's formula: vertices minus edges plus faces is 2
+#### Euler's formula: in a plane drawing of a connected graph, vertices minus edges plus faces is 2<!-- check-exercise-before-result: allow -->
+
+<!-- local-definition-ok: mds uses this id for Euler's formula for complex exponentials, a different result -->
 
 Let $G$ be a [connected graph](#def-connected) with $n$ vertices and $m$ [edges](#def-graph-vertices-edges),
 and take a [plane drawing](#def-planar-graph) of $G$ with $f$ [faces](#def-face).
-Then [@koltun2008cs103x, Theorem 17.2.1]
+Then the number of vertices, minus the number of edges, plus the number of faces, is 2 [@koltun2008cs103x, {Theorem 17.2.1}]:
 
 $$
 n - m + f = 2.
 $$ {#eq-euler-formula}
 
 :::
-
-::: {.content-hidden when-format="revealjs"}
 
 {{< slidebreak >}}
 
@@ -33,16 +33,28 @@ Let $G$ be a connected graph with $n$ vertices and $k + 1$ edges,
 drawn in the plane with $f$ faces.
 There are two cases.
 
+:::
+
+{{< slidebreak >}}
+
+::: {.proof name="continued"}
+
 *Case 1: $G$ is a [tree](#def-tree).*
 By @thm-tree-edges, $G$ has $n - 1$ edges,
 so $n = k + 2$.
 A tree has no cycle to enclose a region,
-so its drawing has one face [@koltun2008cs103x, proof of Theorem 17.2.1].
+so its drawing has one [face](#def-face) [@koltun2008cs103x, {proof of Theorem 17.2.1}].
 Then
 
 $$
 n - \paren{k + 1} + f = \paren{k + 2} - \paren{k + 1} + 1 = 2.
 $$ {#eq-euler-formula-tree}
+
+:::
+
+{{< slidebreak >}}
+
+::: {.proof name="continued"}
 
 *Case 2: $G$ is not a tree.*
 $G$ is connected,
@@ -55,6 +67,12 @@ $G'$ is connected.
 A walk in $G$ that uses $e$
 can go around the rest of $C$ from $u$ to $v$ instead,
 so every two vertices of $G'$ are still joined by a walk.
+
+:::
+
+{{< slidebreak >}}
+
+::: {.proof name="continued"}
 
 By @cor-cycle-edge-faces, $e$ is on the boundary of two different faces of $G$.
 Removing the curve of $e$ joins those two faces into one
@@ -72,7 +90,5 @@ $$
 $$ {#eq-euler-formula-cycle}
 
 In both cases @eq-euler-formula holds for $G$.
-
-:::
 
 :::

@@ -1,11 +1,12 @@
 ::: {#cor-k5-nonplanar}
-#### $K_5$ is not planar
+#### $K_5$ is not planar<!-- check-exercise-before-result: allow -->
 
-The [complete graph](#def-complete-graph) $K_5$ is not [planar](#def-planar-graph) [@koltun2008cs103x, Section 17.2].
+<!-- check-result-titles: allow-statement: the statement is that no plane drawing exists, which has no symbol in these notes -->
+
+The [complete graph](#def-complete-graph) $K_5$ is not [planar](#def-planar-graph) [@koltun2008cs103x, {Section 17.2}].
+This result follows from @thm-planar-edge-bound.
 
 :::
-
-::: {.content-hidden when-format="revealjs"}
 
 {{< slidebreak >}}
 
@@ -17,7 +18,5 @@ so it has $m = 10$ edges.
 If it were planar,
 @thm-planar-edge-bound would give $10 \le 3 \cdot 5 - 6 = 9$,
 which is false.
-
-:::
 
 :::

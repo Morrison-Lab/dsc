@@ -1,18 +1,22 @@
 ::: {#cor-planar-degree-five}
-#### A simple planar graph has a vertex of degree at most 5
+#### A simple planar graph has a vertex of degree at most 5<!-- check-exercise-before-result: allow -->
 
-Every [simple](#def-simple-graph) [planar graph](#def-planar-graph) has a vertex
-whose [degree](#def-degree) is at most 5 [@koltun2008cs103x, Theorem 17.2.2(b)].
+Every [simple](#def-simple-graph) [planar graph](#def-planar-graph) $G = (V, E)$ has a [vertex](#def-graph-vertices-edges)
+whose [degree](#def-degree) is at most 5 [@koltun2008cs103x, {Theorem 17.2.2(b)}]:
+
+$$
+\exists v \in V : \deg(v) \le 5.
+$$ {#eq-planar-degree-five}
+
+This result follows from @thm-planar-edge-bound.
 
 :::
-
-::: {.content-hidden when-format="revealjs"}
 
 {{< slidebreak >}}
 
 ::: proof
 
-Let $G = (V, E)$ have $n$ vertices and $m$ edges.
+Let $G$ have $n$ [vertices](#def-graph-vertices-edges) and $m$ [edges](#def-graph-vertices-edges).
 If $n \le 2$,
 every vertex has degree at most 1,
 since $G$ has no loops and no parallel edges.
@@ -32,7 +36,5 @@ If every vertex had degree at least 6,
 the sum would be at least $6n$,
 and $6n \le 6n - 12$ is false.
 So some vertex has degree at most 5.
-
-:::
 
 :::

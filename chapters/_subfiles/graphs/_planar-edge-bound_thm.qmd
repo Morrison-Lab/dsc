@@ -1,17 +1,16 @@
 ::: {#thm-planar-edge-bound}
-#### A simple planar graph with $n \ge 3$ vertices has at most $3n - 6$ edges
+#### A simple planar graph with $n \ge 3$ vertices has at most $3n - 6$ edges<!-- check-exercise-before-result: allow -->
 
 Let $G$ be a [simple](#def-simple-graph) [planar graph](#def-planar-graph)
-with $n \ge 3$ vertices and $m$ [edges](#def-graph-vertices-edges).
-Then [@koltun2008cs103x, Theorem 17.2.2(a)]
+with $m$ [edges](#def-graph-vertices-edges) and $n$ [vertices](#def-graph-vertices-edges),
+where $n$ is at least 3.
+Then the number of edges is at most 6 less than three times the number of vertices [@koltun2008cs103x, {Theorem 17.2.2(a)}]:
 
 $$
 m \le 3n - 6.
 $$ {#eq-planar-edge-bound}
 
 :::
-
-::: {.content-hidden when-format="revealjs"}
 
 {{< slidebreak >}}
 
@@ -35,7 +34,13 @@ $$
 \sum_t \alpha(t) \le 2m.
 $$ {#eq-face-edge-count-upper}
 
-The boundary of each face contains a cycle of $G$ [@koltun2008cs103x, proof of Proposition 17.2.3].
+:::
+
+{{< slidebreak >}}
+
+::: {.proof name="continued"}
+
+The boundary of each [face](#def-face) contains a [cycle](#def-graph-cycle) of $G$ [@koltun2008cs103x, {proof of Proposition 17.2.3}].
 $G$ is simple,
 so it has no [loops](#def-graph-loop) and no [parallel edges](#def-parallel-edges),
 and each of its cycles has at least three edges.
@@ -45,6 +50,12 @@ and
 $$
 3f \le \sum_t \alpha(t) \le 2m.
 $$ {#eq-face-edge-count}
+
+:::
+
+{{< slidebreak >}}
+
+::: {.proof name="continued"}
 
 By [Euler's formula](#thm-euler-formula), $f = 2 - n + m$.
 Putting this into @eq-face-edge-count gives
@@ -57,15 +68,19 @@ $$
 \ea
 $$ {#eq-planar-edge-bound-steps}
 
+:::
+
+{{< slidebreak >}}
+
+::: {.proof name="continued"}
+
 If $G$ is not connected,
 adding an edge between two of its [connected components](#def-connected-component)
-keeps it simple and can be drawn without crossings [@koltun2008cs103x, proof of Theorem 17.2.2].
+keeps it [simple](#def-simple-graph) and can be drawn without crossings [@koltun2008cs103x, {proof of Theorem 17.2.2}].
 Adding such edges until the graph is connected gives a connected simple planar graph
 with the same $n$ vertices and at least $m$ edges.
 That graph has at most $3n - 6$ edges,
 by the connected case,
 so $m \le 3n - 6$.
-
-:::
 
 :::
