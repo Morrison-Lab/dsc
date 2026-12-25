@@ -75,6 +75,9 @@ Authoritative style guides:
 - `svg-to-pdf.lua` --- PDF only: converts each SVG figure to PDF with `rsvg-convert` before Quarto does,
   because Quarto 1.11's own conversion names a subfile's `../images/<name>.svg` figure `<page>_files/mediabag/../images/<name>.pdf`, which LaTeX cannot open ([dsc#38](https://github.com/Morrison-Lab/dsc/issues/38))
 - `tabset-code-in-tabs.html` --- puts each folded code cell inside the language tab it belongs to
+- `fit-slide-math.html` --- revealjs include (`include-after-body`), vendored from qwt by `.github/workflows/sync-site-scaffolding.yml` (do not edit it here),
+  that shrinks a displayed formula wider than its slide,
+  because [a slide cuts off whatever runs past its right edge](https://github.com/Morrison-Lab/qwt/issues/273)
 - `R/`, `man/`, `DESCRIPTION`, `NAMESPACE` --- the project is also a small R package
 - `references.bib` --- BibTeX bibliography
 - `offwhite.scss`, `theme-picker.html` --- the website's Light / Off-white / Parchment / Dark theme dropdown (`theme-picker.html` builds it, `offwhite.scss` styles the two tinted palettes);
