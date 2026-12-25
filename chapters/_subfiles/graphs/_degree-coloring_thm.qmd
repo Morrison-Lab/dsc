@@ -26,12 +26,6 @@ with no [loops](#def-graph-loop),
 no [edges](#def-graph-vertices-edges),
 so giving that vertex color 1 is a $(k + 1)$-coloring.
 
-:::
-
-{{< slidebreak >}}
-
-::: {.proof name="continued"}
-
 Suppose $n \ge 1$,
 and that every [graph](#def-graph-vertices-edges) with $n$ vertices, no loops, and every [degree](#def-degree) at most $k$ is $(k + 1)$-colorable.
 Let $G$ have $n + 1$ vertices, no loops, and every degree at most $k$.

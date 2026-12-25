@@ -21,12 +21,6 @@ then $G$ has no edges,
 since it has no loops,
 and giving its vertex color 1 is a 6-coloring.
 
-:::
-
-{{< slidebreak >}}
-
-::: {.proof name="continued"}
-
 Suppose $n \ge 1$,
 and that every simple planar graph with $n$ vertices is 6-colorable.
 Let $G$ be a simple planar graph with $n + 1$ vertices.

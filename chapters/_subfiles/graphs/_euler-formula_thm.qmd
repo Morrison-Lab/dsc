@@ -26,12 +26,6 @@ The drawing is one point,
 which leaves the whole rest of the plane as one face.
 So $n - m + f = 1 - 0 + 1 = 2$.
 
-:::
-
-{{< slidebreak >}}
-
-::: {.proof name="continued"}
-
 Suppose $k \ge 0$,
 and that @eq-euler-formula holds for every connected graph with $k$ edges
 and every plane drawing of it.

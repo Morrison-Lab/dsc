@@ -16,12 +16,6 @@ $K_{3,3}$ has $n = 6$ vertices and $m = 3 \cdot 3 = 9$ edges,
 and $9 \le 3 \cdot 6 - 6 = 12$,
 so @thm-planar-edge-bound does not settle the question.
 
-:::
-
-{{< slidebreak >}}
-
-::: {.proof name="continued"}
-
 $K_{3,3}$ has no [cycle](#def-graph-cycle) of three edges.
 Any three of its vertices include two on the same side,
 and two vertices on the same side are not joined by an edge.

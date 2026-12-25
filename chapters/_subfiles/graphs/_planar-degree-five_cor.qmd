@@ -32,12 +32,6 @@ $$
 \ea
 $$ {#eq-planar-degree-sum}
 
-:::
-
-{{< slidebreak >}}
-
-::: {.proof name="continued"}
-
 If every vertex had degree at least 6,
 the sum would be at least $6n$,
 and $6n \le 6n - 12$ is false.

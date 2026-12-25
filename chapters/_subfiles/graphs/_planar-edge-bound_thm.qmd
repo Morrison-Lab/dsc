@@ -24,12 +24,6 @@ and $3n - 6 - \paren{n - 1} = 2n - 5 \ge 1$
 since $n \ge 3$,
 so $m \le 3n - 6$.
 
-:::
-
-{{< slidebreak >}}
-
-::: {.proof name="continued"}
-
 Otherwise $G$ has a [cycle](#def-graph-cycle).
 Take a [plane drawing](#def-planar-graph) of $G$ with $f$ [faces](#def-face),
 and for each face $t$ let $\alpha(t)$ be the number of edges on its boundary.
