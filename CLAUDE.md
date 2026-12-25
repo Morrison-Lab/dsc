@@ -142,6 +142,11 @@ This declaration came from the qwt template.
 
 - Keep PRs scoped --- bug fixes shouldn't smuggle in refactors.
 - Write commit messages and PR descriptions explaining the *why*, not just the *what*.
+- A PR that edits a published page says whether it corrects an error readers may have seen, which `check-errata-label.yml` checks.
+  A correction takes the `errata` label and one line in the PR description for each page,
+  `Errata: [Page title](https://morrison-lab.github.io/dsc/chapters/<page>.html): what changed.`,
+  from which csci201 builds its [Corrections page](https://morrison-lab.github.io/csci201/chapters/errata.html).
+  Any other edit takes `Errata: none: <reason>`.
 - Don't bypass CI failures (spell check, link check, lint, bibliography DOIs, non-standard chars) --- fix the underlying issue.
 - Don't commit `_site/` or `_freeze/` changes unless that is genuinely the intent of the PR.
 
