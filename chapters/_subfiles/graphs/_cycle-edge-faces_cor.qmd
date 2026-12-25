@@ -6,7 +6,7 @@ an [edge](#def-graph-vertices-edges) $e$ that lies on a [cycle](#def-graph-cycle
 is on the boundary of exactly two different [faces](#def-face) [@koltun2008cs103x, {Corollary 17.1.2}]:
 
 $$
-\card{\setbuild{t}{t \text{ is a face with } e \text{ on its boundary}}} = 2.
+\card{\setbuild{\text{face } t}{e \text{ is on its boundary}}} = 2.
 $$ {#eq-cycle-edge-faces}
 
 These notes use it without proof,
