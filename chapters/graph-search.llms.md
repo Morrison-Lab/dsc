@@ -6,7 +6,7 @@ Graphs in Racket, breadth-first search and depth-first search
 
 Published
 
-Last modified: 2026-12-24 22:21:09 (PST)
+Last modified: 2026-12-25 10:42:49 (PST)
 
 What this page builds on in CSCI 201: arrows lead from earlier topics to this page's topics, in bold. A solid arrow joins two CSCI 201 topics in the order the notes teach them. See the [full topic map](https://morrison-lab.github.io/csci201/chapters/topic-map.html).
 
@@ -271,6 +271,14 @@ flowchart TB
 
 > **NOTE:**
 >
+> **Example 6 (The order in which the vertices are marked)** [Figure 2](#fig-dfs-order) draws the [depth-first search](#def-dfs) of [Example 5](#exm-dfs-trace). Each thick [edge](../chapters/graphs.llms.md#def-graph-vertices-edges) joins the [vertex](../chapters/graphs.llms.md#def-graph-vertices-edges) of a call to the vertex of a call that it makes: `dfs(T, 3)` calls `dfs(T, 1)` and later `dfs(T, 4)`, so thick edges join 3 to 1 and to 4.
+>
+> [![Three triangles in a row, with the order in which each point is marked written beside it: 3 is 1st, 1 is 2nd, 2 is 3rd, 4 is 4th, 5 is 5th, 6 is 6th, and 7 is 7th. Thick lines join 3 to 1, 1 to 2, 3 to 4, 4 to 5, 5 to 6, and 6 to 7. The lines from 2 to 3, 3 to 5, and 5 to 7 are thin.](../images/graphs-triangles-dfs.svg)](../images/graphs-triangles-dfs.svg "Figure 2: The order in which depth-first search from 3 marks the vertices of the graph T of three triangles in a row. The search moves to each new vertex along a thick edge.")
+>
+> Figure 2: The order in which [depth-first search](#def-dfs) from 3 marks the [vertices](../chapters/graphs.llms.md#def-graph-vertices-edges) of the [graph](../chapters/graphs.llms.md#def-graph-vertices-edges) $T$ of three triangles in a row. The search moves to each new vertex along a thick [edge](../chapters/graphs.llms.md#def-graph-vertices-edges).
+
+> **NOTE:**
+>
 > **Theorem 2 (Depth-first search finds what can be reached)** Let $G$ and $s$ be as in [Definition 4](#def-dfs). Then `dfs(G, s)` stops, and it marks exactly the vertices $v$ for which there is a walk ([Definition: Walk](../chapters/walks.llms.md#def-walk)) from $s$ to $v$.
 
 > **NOTE:**
@@ -293,11 +301,11 @@ flowchart TB
 
 > **NOTE:**
 >
-> **Example 6 (Is the office still connected?)** `dfs` ([Definition 4](#def-dfs)) from $a$ marks all six vertices of the office graph ([Solution 3](#sol-follow-first)), so the office graph is connected, by [Corollary 1](#cor-dfs-connected). In the graph $H$ of [Exercise: Two cut cables](../chapters/walks.llms.md#exr-cut-cables), `dfs` from $a$ marks only $a$, $b$ and $c$, so $H$ is not connected, as [Solution](../chapters/walks.llms.md#sol-cut-cables) found by hand. [Theorem 1](#thm-bfs-distance) shows that `bfs` ([Definition 3](#def-bfs)) marks the same vertices as `dfs`, so `bfs` can test connectedness too.
+> **Example 7 (Is the office still connected?)** `dfs` ([Definition 4](#def-dfs)) from $a$ marks all six vertices of the office graph ([Solution 3](#sol-follow-first)), so the office graph is connected, by [Corollary 1](#cor-dfs-connected). In the graph $H$ of [Exercise: Two cut cables](../chapters/walks.llms.md#exr-cut-cables), `dfs` from $a$ marks only $a$, $b$ and $c$, so $H$ is not connected, as [Solution](../chapters/walks.llms.md#sol-cut-cables) found by hand. [Theorem 1](#thm-bfs-distance) shows that `bfs` ([Definition 3](#def-bfs)) marks the same vertices as `dfs`, so `bfs` can test connectedness too.
 
 > **NOTE:**
 >
-> **Example 7 (Depth-first search in Racket)** In Racket, `dfs` ([Definition 4](#def-dfs)) can return the list of marked vertices, in the order in which they were marked. Two functions call each other: `dfs-from` marks `v` and goes through its neighbors, and `dfs-each` goes through a list `vs` of vertices, calling `dfs-from` on each one that is not marked yet. It uses `neighbors` from [Example 1](#exm-racket-neighbors).
+> **Example 8 (Depth-first search in Racket)** In Racket, `dfs` ([Definition 4](#def-dfs)) can return the list of marked vertices, in the order in which they were marked. Two functions call each other: `dfs-from` marks `v` and goes through its neighbors, and `dfs-each` goes through a list `vs` of vertices, calling `dfs-from` on each one that is not marked yet. It uses `neighbors` from [Example 1](#exm-racket-neighbors).
 >
 > ``` racket
 > (define (dfs-from G v marked)

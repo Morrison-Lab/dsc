@@ -6,7 +6,7 @@ Circuits that use each edge once, and cycles that visit each vertex once
 
 Published
 
-Last modified: 2026-12-24 22:21:09 (PST)
+Last modified: 2026-12-25 10:42:49 (PST)
 
 > **NOTE:**
 >
@@ -47,6 +47,24 @@ Last modified: 2026-12-24 22:21:09 (PST)
 > is an Euler circuit ([Definition 1](#def-euler-circuit)): it is a circuit that goes from 1 to 5 along two edges of the left triangle and two edges of the middle triangle, around the whole right triangle back to 5, and back to 1 along the third edge of the middle triangle and the third edge of the left triangle, so it uses each of the nine edges once.
 >
 > The walk $v, w, x, v, y, x, z, y, w$ of [Solution 1](#sol-envelope) is an Euler trail ([Definition 2](#def-euler-trail)) from $v$ to $w$ of the envelope graph.
+
+> **NOTE:**
+>
+> **Example 2 (Drawing an Euler circuit)** [Figure 2](#fig-triangles-euler) draws the [Euler circuit](#def-euler-circuit) of [Example 1](#exm-euler-examples). Every [edge](../chapters/graphs.llms.md#def-graph-vertices-edges) has exactly one number.
+>
+> [![Three triangles in a row, with every line thick and numbered. The numbers go 1 from 1 to 2, 2 from 2 to 3, 3 from 3 to 4, 4 from 4 to 5, 5 from 5 to 6, 6 from 6 to 7, 7 from 7 to 5, 8 from 5 to 3, and 9 from 3 back to 1.](../images/graphs-triangles-euler.svg)](../images/graphs-triangles-euler.svg "Figure 2: An Euler circuit of the graph T of three triangles in a row. The numbers on the edges give their order, and the circuit starts and ends at the vertex labeled 1.")
+>
+> Figure 2: An [Euler circuit](#def-euler-circuit) of the [graph](../chapters/graphs.llms.md#def-graph-vertices-edges) $T$ of three triangles in a row. The numbers on the [edges](../chapters/graphs.llms.md#def-graph-vertices-edges) give their order, and the [circuit](../chapters/walks.llms.md#def-circuit) starts and ends at the [vertex](../chapters/graphs.llms.md#def-graph-vertices-edges) labeled $1$.
+
+> **NOTE:**
+>
+> **Example 3 (Drawing an Euler trail)**  
+>
+> [Figure 3](#fig-envelope-euler) draws the [Euler trail](#def-euler-trail) of [Example 1](#exm-euler-examples). Every [edge](../chapters/graphs.llms.md#def-graph-vertices-edges) has exactly one number, and the [trail](../chapters/walks.llms.md#def-trail) ends at a different [vertex](../chapters/graphs.llms.md#def-graph-vertices-edges) from the one where it starts.
+>
+> [![The envelope: a square with v and w at the bottom and x and y at the top, both diagonals, and a roof point z. Every line is thick and numbered: 1 from v to w, 2 from w to x, 3 from x to v, 4 from v to y, 5 from y to x, 6 from x to z, 7 from z to y, and 8 from y to w.](../images/graphs-envelope-euler.svg)](../images/graphs-envelope-euler.svg "Figure 3: An Euler trail of the envelope graph. Following the edges from 1 to 8 starts at v and ends at w.")
+>
+> Figure 3: An [Euler trail](#def-euler-trail) of the envelope [graph](../chapters/graphs.llms.md#def-graph-vertices-edges). Following the [edges](../chapters/graphs.llms.md#def-graph-vertices-edges) from 1 to 8 starts at $v$ and ends at $w$.
 
 > **NOTE:**
 >
@@ -103,7 +121,7 @@ Last modified: 2026-12-24 22:21:09 (PST)
 
 > **NOTE:**
 >
-> **Example 2 (No walk over each bridge once)** The people of Königsberg asked whether they could walk through the city, cross each bridge exactly once, and come back to where they started. In 1736, Leonhard Euler showed that they could not [\[3\]](#ref-wikipedia_seven_bridges_of_konigsberg). In the graph of [Example: The bridges of Königsberg](../chapters/graphs.llms.md#exm-konigsberg), such a walk is an Euler circuit ([Definition 1](#def-euler-circuit)). The graph is connected ([Definition: Connected graph](../chapters/walks.llms.md#def-connected)), since $D$ is adjacent ([Definition: Adjacent vertices (neighbors)](../chapters/graphs.llms.md#def-adjacent)) to $A$, $B$ and $C$. The degrees are
+> **Example 4 (No walk over each bridge once)** The people of Königsberg asked whether they could walk through the city, cross each bridge exactly once, and come back to where they started. In 1736, Leonhard Euler showed that they could not [\[3\]](#ref-wikipedia_seven_bridges_of_konigsberg). In the graph of [Example: The bridges of Königsberg](../chapters/graphs.llms.md#exm-konigsberg), such a walk is an Euler circuit ([Definition 1](#def-euler-circuit)). The graph is connected ([Definition: Connected graph](../chapters/walks.llms.md#def-connected)), since $D$ is adjacent ([Definition: Adjacent vertices (neighbors)](../chapters/graphs.llms.md#def-adjacent)) to $A$, $B$ and $C$. The degrees are
 >
 > $$\deg(A) = 5, \quad \deg(B) = 3, \quad \deg(C) = 3, \quad \deg(D) = 3,$$
 >
@@ -123,11 +141,11 @@ Last modified: 2026-12-24 22:21:09 (PST)
 
 > **NOTE:**
 >
-> **Example 3 (Where an Euler trail can start)**  
+> **Example 5 (Where an Euler trail can start)**  
 >
 > - The envelope graph ([Figure 1](#fig-envelope)) is connected ([Definition: Connected graph](../chapters/walks.llms.md#def-connected)), since $x$ is adjacent ([Definition: Adjacent vertices (neighbors)](../chapters/graphs.llms.md#def-adjacent)) to $v$, $w$, $y$ and $z$. In it, $\deg(v) = \deg(w) = 3$, $\deg(x) = \deg(y) = 4$ and $\deg(z) = 2$. By [Theorem 2](#thm-euler-trail), every Euler trail goes from $v$ to $w$ or from $w$ to $v$. A drawing of the envelope that starts at $x$ without lifting the pencil cannot draw every line once.
 > - The office graph ([Figure](../chapters/graphs.llms.md#fig-office)) is connected ([Example: Connected or not](../chapters/walks.llms.md#exm-connected)) and has four vertices of odd degree, $b$, $c$, $d$ and $e$ ([Solution](../chapters/graphs.llms.md#sol-degree-sum)), so it has neither an Euler trail nor an Euler circuit.
-> - The bridge graph ([Example: The bridges of Königsberg](../chapters/graphs.llms.md#exm-konigsberg)) is connected ([Example 2](#exm-konigsberg-euler)) and has four vertices of odd degree, so there is no walk that crosses each bridge once, even one that ends away from where it started.
+> - The bridge graph ([Example: The bridges of Königsberg](../chapters/graphs.llms.md#exm-konigsberg)) is connected ([Example 4](#exm-konigsberg-euler)) and has four vertices of odd degree, so there is no walk that crosses each bridge once, even one that ends away from where it started.
 
 # 2 Hamiltonian cycles
 
@@ -145,9 +163,17 @@ Last modified: 2026-12-24 22:21:09 (PST)
 
 > **NOTE:**
 >
-> **Example 4 (Euler without Hamilton, and Hamilton without Euler)**  
+> **Example 6 (A Hamiltonian cycle of the office graph)** [Figure 4](#fig-office-hamiltonian) draws the [Hamiltonian cycle](#def-hamiltonian-cycle) that [Solution 2](#sol-office-tour) found.
 >
-> - The office graph has a Hamiltonian cycle ([Definition 3](#def-hamiltonian-cycle)), by [Solution 2](#sol-office-tour), and no Euler circuit ([Definition 1](#def-euler-circuit)), by [Example 3](#exm-euler-trail).
+> [![The office graph: a on the left, b and d along the top, c and e along the bottom, and f on the right. Thick numbered lines go around the outside: 1 from a to b, 2 from b to d, 3 from d to f, 4 from f to e, 5 from e to c, and 6 from c back to a. The lines from b to c and from d to e are thin.](../images/graphs-office-hamiltonian.svg)](../images/graphs-office-hamiltonian.svg "Figure 4: The Hamiltonian cycle a, b, d, f, e, c, a of the office graph, with its edges numbered in order. It visits every vertex and does not use the two thin edges.")
+>
+> Figure 4: The [Hamiltonian cycle](#def-hamiltonian-cycle) $a, b, d, f, e, c, a$ of the office [graph](../chapters/graphs.llms.md#def-graph-vertices-edges), with its [edges](../chapters/graphs.llms.md#def-graph-vertices-edges) numbered in order. It visits every [vertex](../chapters/graphs.llms.md#def-graph-vertices-edges) and does not use the two thin edges.
+
+> **NOTE:**
+>
+> **Example 7 (Euler without Hamilton, and Hamilton without Euler)**  
+>
+> - The office graph has a Hamiltonian cycle ([Definition 3](#def-hamiltonian-cycle)), by [Solution 2](#sol-office-tour), and no Euler circuit ([Definition 1](#def-euler-circuit)), by [Example 5](#exm-euler-trail).
 > - The graph $T$ of [Figure](../chapters/walks.llms.md#fig-triangles) has an Euler circuit, by [Example 1](#exm-euler-examples), and no Hamiltonian cycle. Suppose, for contradiction, that $T$ had a Hamiltonian cycle. Start it at 3, which a cycle visits only once before it comes back. Leaving out 3 at both ends leaves a walk through the other six vertices that never visits 3. Somewhere along that walk, a vertex of ${\mathopen{}\left\{1, 2\right\}\mathclose{}}$ and a vertex of ${\mathopen{}\left\{4, 5, 6, 7\right\}\mathclose{}}$ come next to each other, so an edge joins them. But every edge with an endpoint in ${\mathopen{}\left\{1, 2\right\}\mathclose{}}$ has its other endpoint in ${\mathopen{}\left\{1, 2, 3\right\}\mathclose{}}$.
 
 > **NOTE:**

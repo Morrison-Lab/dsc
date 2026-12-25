@@ -6,7 +6,7 @@ Walks, trails, paths, circuits and cycles, counting walks, and connected graphs
 
 Published
 
-Last modified: 2026-12-24 22:21:09 (PST)
+Last modified: 2026-12-25 10:42:49 (PST)
 
 > **NOTE:**
 >
@@ -45,6 +45,14 @@ Last modified: 2026-12-24 22:21:09 (PST)
 
 > **NOTE:**
 >
+> **Example 2 (Drawing a walk)** [Figure 1](#fig-office-walk) draws the [walk](#def-walk) $a, b, c, a, b, d$ of [Example 1](#exm-walk). Its first and fourth [edges](../chapters/graphs.llms.md#def-graph-vertices-edges) are the same edge.
+>
+> [![The office graph: a on the left, b and d along the top, c and e along the bottom, and f on the right. Thick numbered lines mark the steps of the walk: 1 from a to b, 2 from b to c, 3 from c to a, 4 from a to b again, and 5 from b to d. The line from a to b carries both 1 and 4.](../images/graphs-office-walk.svg)](../images/graphs-office-walk.svg "Figure 1: The walk a, b, c, a, b, d in the office graph. The number on each thick edge is its place in the walk, and the edge {\mathopen{}\left\{a, b\right\}\mathclose{}} has two numbers.")
+>
+> Figure 1: The [walk](#def-walk) $a, b, c, a, b, d$ in the office [graph](../chapters/graphs.llms.md#def-graph-vertices-edges). The number on each thick [edge](../chapters/graphs.llms.md#def-graph-vertices-edges) is its place in the walk, and the edge ${\mathopen{}\left\{a, b\right\}\mathclose{}}$ has two numbers.
+
+> **NOTE:**
+>
 > **Definition 2 (Trail)** A **[trail](https://en.wiktionary.org/wiki/trail)** [\[1\]](#ref-wikipedia_path_graph_theory) is a walk ([Definition 1](#def-walk)) whose edges $e_1, \ldots, e_n$ are all different.
 
 > **NOTE:**
@@ -53,13 +61,21 @@ Last modified: 2026-12-24 22:21:09 (PST)
 
 > **NOTE:**
 >
-> **Example 2 (Walks, trails and paths)** In the office graph ([Figure](../chapters/graphs.llms.md#fig-office)):
+> **Example 3 (Walks, trails and paths)** In the office graph ([Figure](../chapters/graphs.llms.md#fig-office)):
 >
 > - $a, b, c, a, b, d$ ([Example 1](#exm-walk)) is not a trail ([Definition 2](#def-trail)), since it uses the edge ${\mathopen{}\left\{a, b\right\}\mathclose{}}$ twice.
 > - $b, c, a, b, d$ is a trail, since its four edges ${\mathopen{}\left\{b, c\right\}\mathclose{}}$, ${\mathopen{}\left\{c, a\right\}\mathclose{}}$, ${\mathopen{}\left\{a, b\right\}\mathclose{}}$, ${\mathopen{}\left\{b, d\right\}\mathclose{}}$ are all different. It is not a path ([Definition 3](#def-graph-path)), since it visits $b$ twice.
 > - $a, c, e, f$ is a path of length 3 from $a$ to $f$.
 >
 > A path is always a trail: if two of its edges were the same edge, they would have the same endpoints, and a vertex would repeat.
+
+> **NOTE:**
+>
+> **Example 4 (Drawing a trail and a path)** [Figure 2](#fig-office-trail-path) draws the [trail](#def-trail) $b, c, a, b, d$ and the [path](#def-graph-path) $a, c, e, f$ of [Example 3](#exm-trail-path).
+>
+> [![Two copies of the office graph, with a on the left, b and d along the top, c and e along the bottom, and f on the right. In the left copy, labeled trail, not a path, thick numbered lines go 1 from b to c, 2 from c to a, 3 from a to b, and 4 from b to d, so they meet b twice. In the right copy, labeled path, they go 1 from a to c, 2 from c to e, and 3 from e to f, and meet each point at most once.](../images/graphs-office-trail-path.svg)](../images/graphs-office-trail-path.svg "Figure 2: Two walks in the office graph, with their edges numbered in order. Left: b, c, a, b, d is a trail that visits b twice. Right: a, c, e, f is a path.")
+>
+> Figure 2: Two [walks](#def-walk) in the office [graph](../chapters/graphs.llms.md#def-graph-vertices-edges), with their [edges](../chapters/graphs.llms.md#def-graph-vertices-edges) numbered in order. Left: $b, c, a, b, d$ is a [trail](#def-trail) that visits $b$ twice. Right: $a, c, e, f$ is a [path](#def-graph-path).
 
 > **NOTE:**
 >
@@ -81,16 +97,24 @@ Last modified: 2026-12-24 22:21:09 (PST)
 
 > **NOTE:**
 >
-> **Example 3 (Circuits and cycles in three triangles)** [Figure 1](#fig-triangles) draws a simple graph ([Definition: Simple graph](../chapters/graphs.llms.md#def-simple-graph)) $T$ made of three triangles in a row. In $T$:
+> **Example 5 (Circuits and cycles in three triangles)** [Figure 3](#fig-triangles) draws a simple graph ([Definition: Simple graph](../chapters/graphs.llms.md#def-simple-graph)) $T$ made of three triangles in a row. In $T$:
 >
 > - $1, 2, 3, 1$ is a cycle ([Definition 5](#def-graph-cycle)) of length 3;
 > - $3, 4, 5, 6, 7, 5, 3$ is a circuit ([Definition 4](#def-circuit)) of length 6, since its six edges are all different. It is not a cycle, since it visits $5$ twice before it comes back to $3$.
 >
 > In the office graph ([Figure](../chapters/graphs.llms.md#fig-office)), $b, d, f, e, c, b$ is a cycle of length 5.
 >
-> [![Seven points numbered 1 to 7 forming three triangles in a row: triangle 1, 2, 3 on the left, triangle 3, 4, 5 in the middle and triangle 5, 6, 7 on the right. The middle triangle shares the point 3 with the left triangle and the point 5 with the right triangle.](../images/graphs-triangles.png)](../images/graphs-triangles.png "Figure 1: The graph T: three triangles in a row.")
+> [![Seven points numbered 1 to 7 forming three triangles in a row: triangle 1, 2, 3 on the left, triangle 3, 4, 5 in the middle and triangle 5, 6, 7 on the right. The middle triangle shares the point 3 with the left triangle and the point 5 with the right triangle.](../images/graphs-triangles.png)](../images/graphs-triangles.png "Figure 3: The graph T: three triangles in a row.")
 >
-> Figure 1: The graph $T$: three triangles in a row.
+> Figure 3: The graph $T$: three triangles in a row.
+
+> **NOTE:**
+>
+> **Example 6 (Drawing a cycle and a circuit)** [Figure 4](#fig-circuit-cycle) draws the [cycle](#def-graph-cycle) and the [circuit](#def-circuit) of [Example 5](#exm-triangles). Following the numbers in the right drawing, the circuit comes to $5$ after its second [edge](../chapters/graphs.llms.md#def-graph-vertices-edges) and again after its fifth, so it is not a cycle.
+>
+> [![Two copies of the graph of three triangles in a row, 1, 2, 3 on the left, 3, 4, 5 in the middle and 5, 6, 7 on the right. In the left copy, labeled cycle, thick numbered lines go 1 from 1 to 2, 2 from 2 to 3, and 3 from 3 back to 1. In the right copy, labeled circuit, not a cycle, they go 1 from 3 to 4, 2 from 4 to 5, 3 from 5 to 6, 4 from 6 to 7, 5 from 7 back to 5, and 6 from 5 back to 3.](../images/graphs-triangles-cycle-circuit.svg)](../images/graphs-triangles-cycle-circuit.svg "Figure 4: Two circuits in the graph T of three triangles in a row, with their edges numbered in order. Left: 1, 2, 3, 1 is a cycle. Right: 3, 4, 5, 6, 7, 5, 3 is not a cycle, since it visits 5 twice.")
+>
+> Figure 4: Two [circuits](#def-circuit) in the [graph](../chapters/graphs.llms.md#def-graph-vertices-edges) $T$ of three triangles in a row, with their [edges](../chapters/graphs.llms.md#def-graph-vertices-edges) numbered in order. Left: $1, 2, 3, 1$ is a [cycle](#def-graph-cycle). Right: $3, 4, 5, 6, 7, 5, 3$ is not a cycle, since it visits $5$ twice.
 
 > **NOTE:**
 >
@@ -136,7 +160,7 @@ Last modified: 2026-12-24 22:21:09 (PST)
 
 > **NOTE:**
 >
-> **Example 4 (Walks in the office graph)** With the adjacency matrix $A_G$ of [Example: The adjacency matrix of the office graph](../chapters/special-graphs.llms.md#exm-adjacency-matrix), in the order $a, b, c, d, e, f$,
+> **Example 7 (Walks in the office graph)** With the adjacency matrix $A_G$ of [Example: The adjacency matrix of the office graph](../chapters/special-graphs.llms.md#exm-adjacency-matrix), in the order $a, b, c, d, e, f$,
 >
 > $$A_G^2 =
 > \begin{bmatrix}
@@ -161,11 +185,11 @@ Last modified: 2026-12-24 22:21:09 (PST)
 
 > **NOTE:**
 >
-> **Exercise 2 (Two cut cables)** The cables ${\mathopen{}\left\{b, d\right\}\mathclose{}}$ and ${\mathopen{}\left\{c, e\right\}\mathclose{}}$ of the office ([Exercise: Computers and cables](../chapters/graphs.llms.md#exr-office-cables)) are cut. [Figure 2](#fig-office-cut) draws the graph $H$ of the cables that are left. Is there still a walk ([Definition 1](#def-walk)) from $a$ to $f$ in $H$?
+> **Exercise 2 (Two cut cables)** The cables ${\mathopen{}\left\{b, d\right\}\mathclose{}}$ and ${\mathopen{}\left\{c, e\right\}\mathclose{}}$ of the office ([Exercise: Computers and cables](../chapters/graphs.llms.md#exr-office-cables)) are cut. [Figure 5](#fig-office-cut) draws the graph $H$ of the cables that are left. Is there still a walk ([Definition 1](#def-walk)) from $a$ to $f$ in $H$?
 >
-> [![The six points a to f of the office graph with only six lines left: a to b, a to c and b to c form a triangle on the left, and d to e, d to f and e to f form a triangle on the right. No line joins the two triangles.](../images/graphs-office-cut.png)](../images/graphs-office-cut.png "Figure 2: The graph H: the office graph without the edges {\mathopen{}\left\{b, d\right\}\mathclose{}} and {\mathopen{}\left\{c, e\right\}\mathclose{}}.")
+> [![The six points a to f of the office graph with only six lines left: a to b, a to c and b to c form a triangle on the left, and d to e, d to f and e to f form a triangle on the right. No line joins the two triangles.](../images/graphs-office-cut.png)](../images/graphs-office-cut.png "Figure 5: The graph H: the office graph without the edges {\mathopen{}\left\{b, d\right\}\mathclose{}} and {\mathopen{}\left\{c, e\right\}\mathclose{}}.")
 >
-> Figure 2: The graph $H$: the office graph without the edges ${\mathopen{}\left\{b, d\right\}\mathclose{}}$ and ${\mathopen{}\left\{c, e\right\}\mathclose{}}$.
+> Figure 5: The graph $H$: the office graph without the edges ${\mathopen{}\left\{b, d\right\}\mathclose{}}$ and ${\mathopen{}\left\{c, e\right\}\mathclose{}}$.
 
 > **NOTE:**
 >
@@ -181,7 +205,7 @@ Last modified: 2026-12-24 22:21:09 (PST)
 
 > **NOTE:**
 >
-> **Example 5 (Connected or not)** The office graph ([Example: The office graph](../chapters/graphs.llms.md#exm-office-graph)) is connected ([Definition 6](#def-connected)). The walks
+> **Example 8 (Connected or not)** The office graph ([Example: The office graph](../chapters/graphs.llms.md#exm-office-graph)) is connected ([Definition 6](#def-connected)). The walks
 >
 > $$a, b \qquad a, c \qquad a, b, d \qquad a, c, e \qquad a, b, d, f$$
 >
@@ -197,7 +221,7 @@ Last modified: 2026-12-24 22:21:09 (PST)
 
 > **NOTE:**
 >
-> **Example 6 (The components of the cut office)** The [graph](../chapters/graphs.llms.md#def-graph-vertices-edges) $H$ of [Exercise 2](#exr-cut-cables), drawn in [Figure 2](#fig-office-cut), has two [connected components](#def-connected-component): the subgraph with vertices $a, b, c$ and the three edges among them, and the subgraph with vertices $d, e, f$ and the three edges among them. Each of them is connected, and each already has every edge of $H$ between its vertices. A connected subgraph of $H$ that contained $a$ and one of $d$, $e$, $f$ would have a walk from $a$ to that vertex, and [Solution 2](#sol-cut-cables) showed that a walk from $a$ in $H$ stays in ${\mathopen{}\left\{a, b, c\right\}\mathclose{}}$. The same argument from $d$ shows that no connected subgraph contains $d$ and one of $a$, $b$, $c$.
+> **Example 9 (The components of the cut office)** The [graph](../chapters/graphs.llms.md#def-graph-vertices-edges) $H$ of [Exercise 2](#exr-cut-cables), drawn in [Figure 5](#fig-office-cut), has two [connected components](#def-connected-component): the subgraph with vertices $a, b, c$ and the three edges among them, and the subgraph with vertices $d, e, f$ and the three edges among them. Each of them is connected, and each already has every edge of $H$ between its vertices. A connected subgraph of $H$ that contained $a$ and one of $d$, $e$, $f$ would have a walk from $a$ to that vertex, and [Solution 2](#sol-cut-cables) showed that a walk from $a$ in $H$ stays in ${\mathopen{}\left\{a, b, c\right\}\mathclose{}}$. The same argument from $d$ shows that no connected subgraph contains $d$ and one of $a$, $b$, $c$.
 >
 > A connected graph, such as the office graph, has one connected component: the whole graph.
 
@@ -207,9 +231,19 @@ Last modified: 2026-12-24 22:21:09 (PST)
 
 > **NOTE:**
 >
-> **Example 7 (Following the links)** The directed graph of [Example: Links between web pages](../chapters/graphs.llms.md#exm-web-links) is strongly connected ([Definition 8](#def-strongly-connected)). The walk home, about, contact, home goes from home to about and to contact and back, and the edges $(\text{home}, \text{blog})$ and $(\text{blog}, \text{home})$ join home and blog both ways. So there is a walk from every page to home, and from home to every page, and following one walk after the other goes from any page to any other.
+> **Example 10 (Following the links)** The directed graph of [Example: Links between web pages](../chapters/graphs.llms.md#exm-web-links) is strongly connected ([Definition 8](#def-strongly-connected)). The walk home, about, contact, home goes from home to about and to contact and back, and the edges $(\text{home}, \text{blog})$ and $(\text{blog}, \text{home})$ join home and blog both ways. So there is a walk from every page to home, and from home to every page, and following one walk after the other goes from any page to any other.
 >
 > If the contact page lost its link to home, the graph would not be strongly connected: no edge would start at contact, so there would be no walk from contact to any other page.
+
+> **NOTE:**
+>
+> **Example 11 (Drawing a walk through every page)**  
+>
+> [Figure 6](#fig-web-walk) joins the [walks](#def-walk) of [Example 10](#exm-strongly-connected) into one walk that visits every page and ends where it starts. To get from any page to any other, follow the thick [edges](../chapters/graphs.llms.md#def-graph-vertices-edges) in order, and go from edge 5 back to edge 1.
+>
+> [![The links between four pages: home at the top left, about at the top right, blog at the bottom left and contact at the bottom right. Thick numbered arrows go 1 from home to about, 2 from about to contact, 3 from contact to home, 4 from home to blog, and 5 from blog to home. Thin arrows go from blog to itself and from blog to contact.](../images/graphs-web-walk.svg)](../images/graphs-web-walk.svg "Figure 6: A strongly connected directed graph, the links between the pages of a website. The thick edges, numbered in order, form the walk home, about, contact, home, blog, home.")
+>
+> Figure 6: A [strongly connected directed graph](#def-strongly-connected), the links between the pages of a website. The thick [edges](../chapters/graphs.llms.md#def-graph-vertices-edges), numbered in order, form the [walk](#def-walk) home, about, contact, home, blog, home.
 
 > **NOTE:**
 >
@@ -217,7 +251,7 @@ Last modified: 2026-12-24 22:21:09 (PST)
 
 > **NOTE:**
 >
-> **Example 8 (The steps of a software project)** A project moves between four steps: plan, code, test and ship. The directed graph with these steps as vertices has the four edges
+> **Example 12 (The steps of a software project)** A project moves between four steps: plan, code, test and ship. The directed graph with these steps as vertices has the four edges
 >
 > $$(\text{plan}, \text{code}), \quad (\text{code}, \text{test}), \quad (\text{test}, \text{code}), \quad (\text{test}, \text{ship}),$$
 >
@@ -225,11 +259,11 @@ Last modified: 2026-12-24 22:21:09 (PST)
 
 > **NOTE:**
 >
-> **Example 9 (Drawing the steps of a software project)** [Figure 3](#fig-project-steps) draws the [directed graph](../chapters/graphs.llms.md#def-directed-graph) of [Example 8](#exm-weakly-connected). Arrows go both ways between code and test, but no arrow leads back from ship.
+> **Example 13 (Drawing the steps of a software project)** [Figure 7](#fig-project-steps) draws the [directed graph](../chapters/graphs.llms.md#def-directed-graph) of [Example 12](#exm-weakly-connected). Arrows go both ways between code and test, but no arrow leads back from ship.
 >
-> [![Four vertices in a row: plan, code, test, and ship. One arrow goes from plan to code, one from code to test, one back from test to code, and one from test to ship.](../images/graphs-project-steps.svg)](../images/graphs-project-steps.svg "Figure 3: A directed graph that is weakly connected but not strongly connected.")
+> [![Four vertices in a row: plan, code, test, and ship. One arrow goes from plan to code, one from code to test, one back from test to code, and one from test to ship.](../images/graphs-project-steps.svg)](../images/graphs-project-steps.svg "Figure 7: A directed graph that is weakly connected but not strongly connected.")
 >
-> Figure 3: A [directed graph](../chapters/graphs.llms.md#def-directed-graph) that is [weakly connected](#def-weakly-connected) but not [strongly connected](#def-strongly-connected).
+> Figure 7: A [directed graph](../chapters/graphs.llms.md#def-directed-graph) that is [weakly connected](#def-weakly-connected) but not [strongly connected](#def-strongly-connected).
 
 # Definitions on this page
 

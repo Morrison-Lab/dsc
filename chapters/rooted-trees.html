@@ -211,65 +211,15 @@ div.csl-indent {
 <meta name="rainbow-parens" data-math="true" data-code="*">
 <script type="application/json" id="xref-previews-config">{"kinds":["def","thm","lem","cor","prp","cnj","exm","exr","sol","rem","alg","fig","tbl","lst","eq","sec"],"sites":["https://morrison-lab.github.io/"]}</script>
 <style>
-div.callout-remark.callout {
-  border-left-color: #AD1457;
+div.callout-proof.callout {
+  border-left-color: #37474F;
 }
-div.callout-remark.callout-style-default .callout-header {
-  background-color: rgba(173, 20, 87, 0.13);
+div.callout-proof.callout-style-default .callout-header {
+  background-color: rgba(55, 71, 79, 0.13);
 }
-div.callout-remark .callout-toggle::before {  background-image: url('data:image/svg+xml,<svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="rgb(33, 37, 41)" class="bi bi-chevron-down" viewBox="0 0 16 16"><path fill-rule="evenodd" d="M1.646 4.646a.5.5 0 0 1 .708 0L8 10.293l5.646-5.647a.5.5 0 0 1 .708.708l-6 6a.5.5 0 0 1-.708 0l-6-6a.5.5 0 0 1 0-.708z"/></svg>');}
-div.callout-remark.callout-style-default .callout-icon::before, div.callout-remark.callout-titled .callout-icon::before {
-  background-image: url('data:image/svg+xml,<svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="%23AD1457" class="bi bi-exclamation-triangle" viewBox="0 0 16 16"><path d="M7.938 2.016A.13.13 0 0 1 8.002 2a.13.13 0 0 1 .063.016.146.146 0 0 1 .054.057l6.857 11.667c.036.06.035.124.002.183a.163.163 0 0 1-.054.06.116.116 0 0 1-.066.017H1.146a.115.115 0 0 1-.066-.017.163.163 0 0 1-.054-.06.176.176 0 0 1 .002-.183L7.884 2.073a.147.147 0 0 1 .054-.057zm1.044-.45a1.13 1.13 0 0 0-1.96 0L.165 13.233c-.457.778.091 1.767.98 1.767h13.713c.889 0 1.438-.99.98-1.767L8.982 1.566z"/></svg>');
-}
-div.callout-exr.callout {
-  border-left-color: #FFA500;
-}
-div.callout-exr.callout-style-default .callout-header {
-  background-color: rgba(255, 165, 0, 0.13);
-}
-div.callout-exr .callout-toggle::before {  background-image: url('data:image/svg+xml,<svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="rgb(33, 37, 41)" class="bi bi-chevron-down" viewBox="0 0 16 16"><path fill-rule="evenodd" d="M1.646 4.646a.5.5 0 0 1 .708 0L8 10.293l5.646-5.647a.5.5 0 0 1 .708.708l-6 6a.5.5 0 0 1-.708 0l-6-6a.5.5 0 0 1 0-.708z"/></svg>');}
-div.callout-exr.callout-style-default .callout-icon::before, div.callout-exr.callout-titled .callout-icon::before {
-  background-image: url('data:image/svg+xml,<svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="%23FFA500" class="bi bi-exclamation-triangle" viewBox="0 0 16 16"><path d="M7.938 2.016A.13.13 0 0 1 8.002 2a.13.13 0 0 1 .063.016.146.146 0 0 1 .054.057l6.857 11.667c.036.06.035.124.002.183a.163.163 0 0 1-.054.06.116.116 0 0 1-.066.017H1.146a.115.115 0 0 1-.066-.017.163.163 0 0 1-.054-.06.176.176 0 0 1 .002-.183L7.884 2.073a.147.147 0 0 1 .054-.057zm1.044-.45a1.13 1.13 0 0 0-1.96 0L.165 13.233c-.457.778.091 1.767.98 1.767h13.713c.889 0 1.438-.99.98-1.767L8.982 1.566z"/></svg>');
-}
-div.callout-def.callout {
-  border-left-color: #1B5E20;
-}
-div.callout-def.callout-style-default .callout-header {
-  background-color: rgba(27, 94, 32, 0.13);
-}
-div.callout-def .callout-toggle::before {  background-image: url('data:image/svg+xml,<svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="rgb(33, 37, 41)" class="bi bi-chevron-down" viewBox="0 0 16 16"><path fill-rule="evenodd" d="M1.646 4.646a.5.5 0 0 1 .708 0L8 10.293l5.646-5.647a.5.5 0 0 1 .708.708l-6 6a.5.5 0 0 1-.708 0l-6-6a.5.5 0 0 1 0-.708z"/></svg>');}
-div.callout-def.callout-style-default .callout-icon::before, div.callout-def.callout-titled .callout-icon::before {
-  background-image: url('data:image/svg+xml,<svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="%231B5E20" class="bi bi-exclamation-triangle" viewBox="0 0 16 16"><path d="M7.938 2.016A.13.13 0 0 1 8.002 2a.13.13 0 0 1 .063.016.146.146 0 0 1 .054.057l6.857 11.667c.036.06.035.124.002.183a.163.163 0 0 1-.054.06.116.116 0 0 1-.066.017H1.146a.115.115 0 0 1-.066-.017.163.163 0 0 1-.054-.06.176.176 0 0 1 .002-.183L7.884 2.073a.147.147 0 0 1 .054-.057zm1.044-.45a1.13 1.13 0 0 0-1.96 0L.165 13.233c-.457.778.091 1.767.98 1.767h13.713c.889 0 1.438-.99.98-1.767L8.982 1.566z"/></svg>');
-}
-div.callout-prp.callout {
-  border-left-color: #827717;
-}
-div.callout-prp.callout-style-default .callout-header {
-  background-color: rgba(130, 119, 23, 0.13);
-}
-div.callout-prp .callout-toggle::before {  background-image: url('data:image/svg+xml,<svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="rgb(33, 37, 41)" class="bi bi-chevron-down" viewBox="0 0 16 16"><path fill-rule="evenodd" d="M1.646 4.646a.5.5 0 0 1 .708 0L8 10.293l5.646-5.647a.5.5 0 0 1 .708.708l-6 6a.5.5 0 0 1-.708 0l-6-6a.5.5 0 0 1 0-.708z"/></svg>');}
-div.callout-prp.callout-style-default .callout-icon::before, div.callout-prp.callout-titled .callout-icon::before {
-  background-image: url('data:image/svg+xml,<svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="%23827717" class="bi bi-exclamation-triangle" viewBox="0 0 16 16"><path d="M7.938 2.016A.13.13 0 0 1 8.002 2a.13.13 0 0 1 .063.016.146.146 0 0 1 .054.057l6.857 11.667c.036.06.035.124.002.183a.163.163 0 0 1-.054.06.116.116 0 0 1-.066.017H1.146a.115.115 0 0 1-.066-.017.163.163 0 0 1-.054-.06.176.176 0 0 1 .002-.183L7.884 2.073a.147.147 0 0 1 .054-.057zm1.044-.45a1.13 1.13 0 0 0-1.96 0L.165 13.233c-.457.778.091 1.767.98 1.767h13.713c.889 0 1.438-.99.98-1.767L8.982 1.566z"/></svg>');
-}
-div.callout-lem.callout {
-  border-left-color: #1565C0;
-}
-div.callout-lem.callout-style-default .callout-header {
-  background-color: rgba(21, 101, 192, 0.13);
-}
-div.callout-lem .callout-toggle::before {  background-image: url('data:image/svg+xml,<svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="rgb(33, 37, 41)" class="bi bi-chevron-down" viewBox="0 0 16 16"><path fill-rule="evenodd" d="M1.646 4.646a.5.5 0 0 1 .708 0L8 10.293l5.646-5.647a.5.5 0 0 1 .708.708l-6 6a.5.5 0 0 1-.708 0l-6-6a.5.5 0 0 1 0-.708z"/></svg>');}
-div.callout-lem.callout-style-default .callout-icon::before, div.callout-lem.callout-titled .callout-icon::before {
-  background-image: url('data:image/svg+xml,<svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="%231565C0" class="bi bi-exclamation-triangle" viewBox="0 0 16 16"><path d="M7.938 2.016A.13.13 0 0 1 8.002 2a.13.13 0 0 1 .063.016.146.146 0 0 1 .054.057l6.857 11.667c.036.06.035.124.002.183a.163.163 0 0 1-.054.06.116.116 0 0 1-.066.017H1.146a.115.115 0 0 1-.066-.017.163.163 0 0 1-.054-.06.176.176 0 0 1 .002-.183L7.884 2.073a.147.147 0 0 1 .054-.057zm1.044-.45a1.13 1.13 0 0 0-1.96 0L.165 13.233c-.457.778.091 1.767.98 1.767h13.713c.889 0 1.438-.99.98-1.767L8.982 1.566z"/></svg>');
-}
-div.callout-cor.callout {
-  border-left-color: #00838F;
-}
-div.callout-cor.callout-style-default .callout-header {
-  background-color: rgba(0, 131, 143, 0.13);
-}
-div.callout-cor .callout-toggle::before {  background-image: url('data:image/svg+xml,<svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="rgb(33, 37, 41)" class="bi bi-chevron-down" viewBox="0 0 16 16"><path fill-rule="evenodd" d="M1.646 4.646a.5.5 0 0 1 .708 0L8 10.293l5.646-5.647a.5.5 0 0 1 .708.708l-6 6a.5.5 0 0 1-.708 0l-6-6a.5.5 0 0 1 0-.708z"/></svg>');}
-div.callout-cor.callout-style-default .callout-icon::before, div.callout-cor.callout-titled .callout-icon::before {
-  background-image: url('data:image/svg+xml,<svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="%2300838F" class="bi bi-exclamation-triangle" viewBox="0 0 16 16"><path d="M7.938 2.016A.13.13 0 0 1 8.002 2a.13.13 0 0 1 .063.016.146.146 0 0 1 .054.057l6.857 11.667c.036.06.035.124.002.183a.163.163 0 0 1-.054.06.116.116 0 0 1-.066.017H1.146a.115.115 0 0 1-.066-.017.163.163 0 0 1-.054-.06.176.176 0 0 1 .002-.183L7.884 2.073a.147.147 0 0 1 .054-.057zm1.044-.45a1.13 1.13 0 0 0-1.96 0L.165 13.233c-.457.778.091 1.767.98 1.767h13.713c.889 0 1.438-.99.98-1.767L8.982 1.566z"/></svg>');
+div.callout-proof .callout-toggle::before {  background-image: url('data:image/svg+xml,<svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="rgb(33, 37, 41)" class="bi bi-chevron-down" viewBox="0 0 16 16"><path fill-rule="evenodd" d="M1.646 4.646a.5.5 0 0 1 .708 0L8 10.293l5.646-5.647a.5.5 0 0 1 .708.708l-6 6a.5.5 0 0 1-.708 0l-6-6a.5.5 0 0 1 0-.708z"/></svg>');}
+div.callout-proof.callout-style-default .callout-icon::before, div.callout-proof.callout-titled .callout-icon::before {
+  background-image: url('data:image/svg+xml,<svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="%2337474F" class="bi bi-exclamation-triangle" viewBox="0 0 16 16"><path d="M7.938 2.016A.13.13 0 0 1 8.002 2a.13.13 0 0 1 .063.016.146.146 0 0 1 .054.057l6.857 11.667c.036.06.035.124.002.183a.163.163 0 0 1-.054.06.116.116 0 0 1-.066.017H1.146a.115.115 0 0 1-.066-.017.163.163 0 0 1-.054-.06.176.176 0 0 1 .002-.183L7.884 2.073a.147.147 0 0 1 .054-.057zm1.044-.45a1.13 1.13 0 0 0-1.96 0L.165 13.233c-.457.778.091 1.767.98 1.767h13.713c.889 0 1.438-.99.98-1.767L8.982 1.566z"/></svg>');
 }
 div.callout-solution.callout {
   border-left-color: #4E342E;
@@ -295,6 +245,26 @@ div.callout-reading.callout-style-default .callout-icon::before, div.callout-rea
   content: '\f518' !important;
   background-image: none;
 }
+div.callout-def.callout {
+  border-left-color: #1B5E20;
+}
+div.callout-def.callout-style-default .callout-header {
+  background-color: rgba(27, 94, 32, 0.13);
+}
+div.callout-def .callout-toggle::before {  background-image: url('data:image/svg+xml,<svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="rgb(33, 37, 41)" class="bi bi-chevron-down" viewBox="0 0 16 16"><path fill-rule="evenodd" d="M1.646 4.646a.5.5 0 0 1 .708 0L8 10.293l5.646-5.647a.5.5 0 0 1 .708.708l-6 6a.5.5 0 0 1-.708 0l-6-6a.5.5 0 0 1 0-.708z"/></svg>');}
+div.callout-def.callout-style-default .callout-icon::before, div.callout-def.callout-titled .callout-icon::before {
+  background-image: url('data:image/svg+xml,<svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="%231B5E20" class="bi bi-exclamation-triangle" viewBox="0 0 16 16"><path d="M7.938 2.016A.13.13 0 0 1 8.002 2a.13.13 0 0 1 .063.016.146.146 0 0 1 .054.057l6.857 11.667c.036.06.035.124.002.183a.163.163 0 0 1-.054.06.116.116 0 0 1-.066.017H1.146a.115.115 0 0 1-.066-.017.163.163 0 0 1-.054-.06.176.176 0 0 1 .002-.183L7.884 2.073a.147.147 0 0 1 .054-.057zm1.044-.45a1.13 1.13 0 0 0-1.96 0L.165 13.233c-.457.778.091 1.767.98 1.767h13.713c.889 0 1.438-.99.98-1.767L8.982 1.566z"/></svg>');
+}
+div.callout-exr.callout {
+  border-left-color: #FFA500;
+}
+div.callout-exr.callout-style-default .callout-header {
+  background-color: rgba(255, 165, 0, 0.13);
+}
+div.callout-exr .callout-toggle::before {  background-image: url('data:image/svg+xml,<svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="rgb(33, 37, 41)" class="bi bi-chevron-down" viewBox="0 0 16 16"><path fill-rule="evenodd" d="M1.646 4.646a.5.5 0 0 1 .708 0L8 10.293l5.646-5.647a.5.5 0 0 1 .708.708l-6 6a.5.5 0 0 1-.708 0l-6-6a.5.5 0 0 1 0-.708z"/></svg>');}
+div.callout-exr.callout-style-default .callout-icon::before, div.callout-exr.callout-titled .callout-icon::before {
+  background-image: url('data:image/svg+xml,<svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="%23FFA500" class="bi bi-exclamation-triangle" viewBox="0 0 16 16"><path d="M7.938 2.016A.13.13 0 0 1 8.002 2a.13.13 0 0 1 .063.016.146.146 0 0 1 .054.057l6.857 11.667c.036.06.035.124.002.183a.163.163 0 0 1-.054.06.116.116 0 0 1-.066.017H1.146a.115.115 0 0 1-.066-.017.163.163 0 0 1-.054-.06.176.176 0 0 1 .002-.183L7.884 2.073a.147.147 0 0 1 .054-.057zm1.044-.45a1.13 1.13 0 0 0-1.96 0L.165 13.233c-.457.778.091 1.767.98 1.767h13.713c.889 0 1.438-.99.98-1.767L8.982 1.566z"/></svg>');
+}
 div.callout-exm.callout {
   border-left-color: #6A1B9A;
 }
@@ -315,15 +285,35 @@ div.callout-cnj .callout-toggle::before {  background-image: url('data:image/svg
 div.callout-cnj.callout-style-default .callout-icon::before, div.callout-cnj.callout-titled .callout-icon::before {
   background-image: url('data:image/svg+xml,<svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="%23558B2F" class="bi bi-exclamation-triangle" viewBox="0 0 16 16"><path d="M7.938 2.016A.13.13 0 0 1 8.002 2a.13.13 0 0 1 .063.016.146.146 0 0 1 .054.057l6.857 11.667c.036.06.035.124.002.183a.163.163 0 0 1-.054.06.116.116 0 0 1-.066.017H1.146a.115.115 0 0 1-.066-.017.163.163 0 0 1-.054-.06.176.176 0 0 1 .002-.183L7.884 2.073a.147.147 0 0 1 .054-.057zm1.044-.45a1.13 1.13 0 0 0-1.96 0L.165 13.233c-.457.778.091 1.767.98 1.767h13.713c.889 0 1.438-.99.98-1.767L8.982 1.566z"/></svg>');
 }
-div.callout-proof.callout {
-  border-left-color: #37474F;
+div.callout-prp.callout {
+  border-left-color: #827717;
 }
-div.callout-proof.callout-style-default .callout-header {
-  background-color: rgba(55, 71, 79, 0.13);
+div.callout-prp.callout-style-default .callout-header {
+  background-color: rgba(130, 119, 23, 0.13);
 }
-div.callout-proof .callout-toggle::before {  background-image: url('data:image/svg+xml,<svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="rgb(33, 37, 41)" class="bi bi-chevron-down" viewBox="0 0 16 16"><path fill-rule="evenodd" d="M1.646 4.646a.5.5 0 0 1 .708 0L8 10.293l5.646-5.647a.5.5 0 0 1 .708.708l-6 6a.5.5 0 0 1-.708 0l-6-6a.5.5 0 0 1 0-.708z"/></svg>');}
-div.callout-proof.callout-style-default .callout-icon::before, div.callout-proof.callout-titled .callout-icon::before {
-  background-image: url('data:image/svg+xml,<svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="%2337474F" class="bi bi-exclamation-triangle" viewBox="0 0 16 16"><path d="M7.938 2.016A.13.13 0 0 1 8.002 2a.13.13 0 0 1 .063.016.146.146 0 0 1 .054.057l6.857 11.667c.036.06.035.124.002.183a.163.163 0 0 1-.054.06.116.116 0 0 1-.066.017H1.146a.115.115 0 0 1-.066-.017.163.163 0 0 1-.054-.06.176.176 0 0 1 .002-.183L7.884 2.073a.147.147 0 0 1 .054-.057zm1.044-.45a1.13 1.13 0 0 0-1.96 0L.165 13.233c-.457.778.091 1.767.98 1.767h13.713c.889 0 1.438-.99.98-1.767L8.982 1.566z"/></svg>');
+div.callout-prp .callout-toggle::before {  background-image: url('data:image/svg+xml,<svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="rgb(33, 37, 41)" class="bi bi-chevron-down" viewBox="0 0 16 16"><path fill-rule="evenodd" d="M1.646 4.646a.5.5 0 0 1 .708 0L8 10.293l5.646-5.647a.5.5 0 0 1 .708.708l-6 6a.5.5 0 0 1-.708 0l-6-6a.5.5 0 0 1 0-.708z"/></svg>');}
+div.callout-prp.callout-style-default .callout-icon::before, div.callout-prp.callout-titled .callout-icon::before {
+  background-image: url('data:image/svg+xml,<svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="%23827717" class="bi bi-exclamation-triangle" viewBox="0 0 16 16"><path d="M7.938 2.016A.13.13 0 0 1 8.002 2a.13.13 0 0 1 .063.016.146.146 0 0 1 .054.057l6.857 11.667c.036.06.035.124.002.183a.163.163 0 0 1-.054.06.116.116 0 0 1-.066.017H1.146a.115.115 0 0 1-.066-.017.163.163 0 0 1-.054-.06.176.176 0 0 1 .002-.183L7.884 2.073a.147.147 0 0 1 .054-.057zm1.044-.45a1.13 1.13 0 0 0-1.96 0L.165 13.233c-.457.778.091 1.767.98 1.767h13.713c.889 0 1.438-.99.98-1.767L8.982 1.566z"/></svg>');
+}
+div.callout-remark.callout {
+  border-left-color: #AD1457;
+}
+div.callout-remark.callout-style-default .callout-header {
+  background-color: rgba(173, 20, 87, 0.13);
+}
+div.callout-remark .callout-toggle::before {  background-image: url('data:image/svg+xml,<svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="rgb(33, 37, 41)" class="bi bi-chevron-down" viewBox="0 0 16 16"><path fill-rule="evenodd" d="M1.646 4.646a.5.5 0 0 1 .708 0L8 10.293l5.646-5.647a.5.5 0 0 1 .708.708l-6 6a.5.5 0 0 1-.708 0l-6-6a.5.5 0 0 1 0-.708z"/></svg>');}
+div.callout-remark.callout-style-default .callout-icon::before, div.callout-remark.callout-titled .callout-icon::before {
+  background-image: url('data:image/svg+xml,<svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="%23AD1457" class="bi bi-exclamation-triangle" viewBox="0 0 16 16"><path d="M7.938 2.016A.13.13 0 0 1 8.002 2a.13.13 0 0 1 .063.016.146.146 0 0 1 .054.057l6.857 11.667c.036.06.035.124.002.183a.163.163 0 0 1-.054.06.116.116 0 0 1-.066.017H1.146a.115.115 0 0 1-.066-.017.163.163 0 0 1-.054-.06.176.176 0 0 1 .002-.183L7.884 2.073a.147.147 0 0 1 .054-.057zm1.044-.45a1.13 1.13 0 0 0-1.96 0L.165 13.233c-.457.778.091 1.767.98 1.767h13.713c.889 0 1.438-.99.98-1.767L8.982 1.566z"/></svg>');
+}
+div.callout-cor.callout {
+  border-left-color: #00838F;
+}
+div.callout-cor.callout-style-default .callout-header {
+  background-color: rgba(0, 131, 143, 0.13);
+}
+div.callout-cor .callout-toggle::before {  background-image: url('data:image/svg+xml,<svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="rgb(33, 37, 41)" class="bi bi-chevron-down" viewBox="0 0 16 16"><path fill-rule="evenodd" d="M1.646 4.646a.5.5 0 0 1 .708 0L8 10.293l5.646-5.647a.5.5 0 0 1 .708.708l-6 6a.5.5 0 0 1-.708 0l-6-6a.5.5 0 0 1 0-.708z"/></svg>');}
+div.callout-cor.callout-style-default .callout-icon::before, div.callout-cor.callout-titled .callout-icon::before {
+  background-image: url('data:image/svg+xml,<svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="%2300838F" class="bi bi-exclamation-triangle" viewBox="0 0 16 16"><path d="M7.938 2.016A.13.13 0 0 1 8.002 2a.13.13 0 0 1 .063.016.146.146 0 0 1 .054.057l6.857 11.667c.036.06.035.124.002.183a.163.163 0 0 1-.054.06.116.116 0 0 1-.066.017H1.146a.115.115 0 0 1-.066-.017.163.163 0 0 1-.054-.06.176.176 0 0 1 .002-.183L7.884 2.073a.147.147 0 0 1 .054-.057zm1.044-.45a1.13 1.13 0 0 0-1.96 0L.165 13.233c-.457.778.091 1.767.98 1.767h13.713c.889 0 1.438-.99.98-1.767L8.982 1.566z"/></svg>');
 }
 div.callout-videos.callout {
   border-left-color: #283593;
@@ -338,6 +328,16 @@ div.callout-videos.callout-style-default .callout-icon::before, div.callout-vide
   font-style: normal;
   content: '\f144' !important;
   background-image: none;
+}
+div.callout-lem.callout {
+  border-left-color: #1565C0;
+}
+div.callout-lem.callout-style-default .callout-header {
+  background-color: rgba(21, 101, 192, 0.13);
+}
+div.callout-lem .callout-toggle::before {  background-image: url('data:image/svg+xml,<svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="rgb(33, 37, 41)" class="bi bi-chevron-down" viewBox="0 0 16 16"><path fill-rule="evenodd" d="M1.646 4.646a.5.5 0 0 1 .708 0L8 10.293l5.646-5.647a.5.5 0 0 1 .708.708l-6 6a.5.5 0 0 1-.708 0l-6-6a.5.5 0 0 1 0-.708z"/></svg>');}
+div.callout-lem.callout-style-default .callout-icon::before, div.callout-lem.callout-titled .callout-icon::before {
+  background-image: url('data:image/svg+xml,<svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="%231565C0" class="bi bi-exclamation-triangle" viewBox="0 0 16 16"><path d="M7.938 2.016A.13.13 0 0 1 8.002 2a.13.13 0 0 1 .063.016.146.146 0 0 1 .054.057l6.857 11.667c.036.06.035.124.002.183a.163.163 0 0 1-.054.06.116.116 0 0 1-.066.017H1.146a.115.115 0 0 1-.066-.017.163.163 0 0 1-.054-.06.176.176 0 0 1 .002-.183L7.884 2.073a.147.147 0 0 1 .054-.057zm1.044-.45a1.13 1.13 0 0 0-1.96 0L.165 13.233c-.457.778.091 1.767.98 1.767h13.713c.889 0 1.438-.99.98-1.767L8.982 1.566z"/></svg>');
 }
 </style>
 
@@ -948,7 +948,7 @@ window.Quarto = {
     <div>
     <div class="quarto-title-meta-heading">Published</div>
     <div class="quarto-title-meta-contents">
-      <p class="date">Last modified: 2026-12-24 22:21:09 (PST)</p>
+      <p class="date">Last modified: 2026-12-25 10:42:49 (PST)</p>
     </div>
   </div>
   
@@ -1168,7 +1168,24 @@ Figure&nbsp;1: The calls of <a href="#exr-phone-calls" class="quarto-xref">Exerc
 </div>
 <div class="callout-body-container">
 <div id="exm-ancestor" class="theorem example">
-<p><span class="theorem-title"><strong>Example 4 (Ancestors in the phone tree)</strong></span> In the phone tree (<a href="#exm-phone-tree" class="quarto-xref">Example&nbsp;1</a>), the path from <span class="math inline">\(a\)</span> to <span class="math inline">\(h\)</span> is <span class="math inline">\(a, d, g, h\)</span>, so the ancestors (<a href="#def-ancestor" class="quarto-xref">Definition&nbsp;4</a>) of <span class="math inline">\(h\)</span> are <span class="math inline">\(a\)</span>, <span class="math inline">\(d\)</span> and <span class="math inline">\(g\)</span>. The root <span class="math inline">\(a\)</span> is an ancestor of every other vertex, and has no ancestors itself. The parent of a vertex is always one of its ancestors.</p>
+<p><span class="theorem-title"><strong>Example 4 (Ancestors in the phone tree)</strong></span> &nbsp;</p>
+<div class="columns">
+<div class="column" style="width:60%;">
+<p>In the phone tree (<a href="#exm-phone-tree" class="quarto-xref">Example&nbsp;1</a>), the path from <span class="math inline">\(a\)</span> to <span class="math inline">\(h\)</span> is <span class="math inline">\(a, d, g, h\)</span>, so the ancestors (<a href="#def-ancestor" class="quarto-xref">Definition&nbsp;4</a>) of <span class="math inline">\(h\)</span> are <span class="math inline">\(a\)</span>, <span class="math inline">\(d\)</span> and <span class="math inline">\(g\)</span>. The root <span class="math inline">\(a\)</span> is an ancestor of every other vertex, and has no ancestors itself. The parent of a vertex is always one of its ancestors.</p>
+<p><a href="#fig-phone-ancestors" class="quarto-xref">Figure&nbsp;2</a> shades the ancestors of <span class="math inline">\(h\)</span>.</p>
+</div><div class="column" style="width:40%;">
+<div id="fig-phone-ancestors" class="quarto-float quarto-figure quarto-figure-center anchored" alt="The phone tree: a at the top, joined to b, c and d below it, with e and f below b, g below d, and h below g. The points a, d and g are shaded, and h has a second ring around it.">
+<figure class="quarto-float quarto-float-fig figure">
+<figcaption class="quarto-float-caption-top quarto-float-caption quarto-float-fig" id="fig-phone-ancestors-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+Figure&nbsp;2: The <a href="#def-ancestor">ancestors</a> of <span class="math inline">\(h\)</span> in the phone <a href="../chapters/trees.html#def-tree">tree</a>, shaded. The <a href="../chapters/graphs.html#def-graph-vertices-edges">vertex</a> <span class="math inline">\(h\)</span> has a double ring.
+</figcaption>
+<div aria-describedby="fig-phone-ancestors-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+<a href="../images/trees-phone-ancestors.svg" class="lightbox" data-gallery="quarto-lightbox-gallery-2" title="Figure&nbsp;2: The ancestors of h in the phone tree, shaded. The vertex h has a double ring."><img src="../images/trees-phone-ancestors.svg" class="img-fluid figure-img" style="width:100.0%" alt="The phone tree: a at the top, joined to b, c and d below it, with e and f below b, g below d, and h below g. The points a, d and g are shaded, and h has a second ring around it."></a>
+</div>
+</figure>
+</div>
+</div>
+</div>
 </div>
 </div>
 </div>
@@ -1192,12 +1209,28 @@ Figure&nbsp;1: The calls of <a href="#exr-phone-calls" class="quarto-xref">Exerc
 </div>
 <div class="callout-body-container">
 <div id="exm-descendant" class="theorem example">
-<p><span class="theorem-title"><strong>Example 5 (Descendants in the phone tree)</strong></span> In the phone tree (<a href="#exm-phone-tree" class="quarto-xref">Example&nbsp;1</a>),</p>
+<p><span class="theorem-title"><strong>Example 5 (Descendants in the phone tree)</strong></span> &nbsp;</p>
+<div class="columns">
+<div class="column" style="width:60%;">
+<p>In the phone tree (<a href="#exm-phone-tree" class="quarto-xref">Example&nbsp;1</a>),</p>
 <ul>
-<li>the descendants (<a href="#def-descendant" class="quarto-xref">Definition&nbsp;5</a>) of <span class="math inline">\(d\)</span> are <span class="math inline">\(g\)</span> and <span class="math inline">\(h\)</span>, the members who hear the news through <span class="math inline">\(d\)</span>;</li>
+<li>the <a href="#def-descendant">descendants</a> of <span class="math inline">\(d\)</span>, shaded in <a href="#fig-phone-descendants" class="quarto-xref">Figure&nbsp;3</a>, are <span class="math inline">\(g\)</span> and <span class="math inline">\(h\)</span>, the members who hear the news through <span class="math inline">\(d\)</span>;</li>
 <li>the descendants of <span class="math inline">\(a\)</span> are the seven other members;</li>
 <li><span class="math inline">\(c\)</span> has no descendants.</li>
 </ul>
+</div><div class="column" style="width:40%;">
+<div id="fig-phone-descendants" class="quarto-float quarto-figure quarto-figure-center anchored" alt="The phone tree: a at the top, joined to b, c and d below it, with e and f below b, g below d, and h below g. The points g and h are shaded, and d has a second ring around it.">
+<figure class="quarto-float quarto-float-fig figure">
+<figcaption class="quarto-float-caption-top quarto-float-caption quarto-float-fig" id="fig-phone-descendants-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+Figure&nbsp;3: The <a href="#def-descendant">descendants</a> of <span class="math inline">\(d\)</span> in the phone <a href="../chapters/trees.html#def-tree">tree</a>, shaded. The <a href="../chapters/graphs.html#def-graph-vertices-edges">vertex</a> <span class="math inline">\(d\)</span> has a double ring.
+</figcaption>
+<div aria-describedby="fig-phone-descendants-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+<a href="../images/trees-phone-descendants.svg" class="lightbox" data-gallery="quarto-lightbox-gallery-3" title="Figure&nbsp;3: The descendants of d in the phone tree, shaded. The vertex d has a double ring."><img src="../images/trees-phone-descendants.svg" class="img-fluid figure-img" style="width:100.0%" alt="The phone tree: a at the top, joined to b, c and d below it, with e and f below b, g below d, and h below g. The points g and h are shaded, and d has a second ring around it."></a>
+</div>
+</figure>
+</div>
+</div>
+</div>
 </div>
 </div>
 </div>
@@ -1221,7 +1254,24 @@ Figure&nbsp;1: The calls of <a href="#exr-phone-calls" class="quarto-xref">Exerc
 </div>
 <div class="callout-body-container">
 <div id="exm-tree-leaf" class="theorem example">
-<p><span class="theorem-title"><strong>Example 6 (Leaves of the phone tree)</strong></span> The leaves (<a href="#def-tree-leaf" class="quarto-xref">Definition&nbsp;6</a>) of the phone tree (<a href="#exm-phone-tree" class="quarto-xref">Example&nbsp;1</a>) are <span class="math inline">\(c\)</span>, <span class="math inline">\(e\)</span>, <span class="math inline">\(f\)</span> and <span class="math inline">\(h\)</span>, the members who call no one. In a rooted tree with only one vertex, the root is a leaf.</p>
+<p><span class="theorem-title"><strong>Example 6 (Leaves of the phone tree)</strong></span> &nbsp;</p>
+<div class="columns">
+<div class="column" style="width:60%;">
+<p>The leaves (<a href="#def-tree-leaf" class="quarto-xref">Definition&nbsp;6</a>) of the phone tree (<a href="#exm-phone-tree" class="quarto-xref">Example&nbsp;1</a>) are <span class="math inline">\(c\)</span>, <span class="math inline">\(e\)</span>, <span class="math inline">\(f\)</span> and <span class="math inline">\(h\)</span>, the members who call no one. In a rooted tree with only one vertex, the root is a leaf.</p>
+<p><a href="#fig-phone-leaves" class="quarto-xref">Figure&nbsp;4</a> shades the leaves of the phone tree.</p>
+</div><div class="column" style="width:40%;">
+<div id="fig-phone-leaves" class="quarto-float quarto-figure quarto-figure-center anchored" alt="The phone tree: a at the top, joined to b, c and d below it, with e and f below b, g below d, and h below g. The points c, e, f and h, which have no points below them, are shaded.">
+<figure class="quarto-float quarto-float-fig figure">
+<figcaption class="quarto-float-caption-top quarto-float-caption quarto-float-fig" id="fig-phone-leaves-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+Figure&nbsp;4: The <a href="#def-tree-leaf">leaves</a> of the phone <a href="../chapters/trees.html#def-tree">tree</a>, shaded.
+</figcaption>
+<div aria-describedby="fig-phone-leaves-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+<a href="../images/trees-phone-leaves.svg" class="lightbox" data-gallery="quarto-lightbox-gallery-4" title="Figure&nbsp;4: The leaves of the phone tree, shaded."><img src="../images/trees-phone-leaves.svg" class="img-fluid figure-img" style="width:100.0%" alt="The phone tree: a at the top, joined to b, c and d below it, with e and f below b, g below d, and h below g. The points c, e, f and h, which have no points below them, are shaded."></a>
+</div>
+</figure>
+</div>
+</div>
+</div>
 </div>
 </div>
 </div>
@@ -1245,7 +1295,24 @@ Figure&nbsp;1: The calls of <a href="#exr-phone-calls" class="quarto-xref">Exerc
 </div>
 <div class="callout-body-container">
 <div id="exm-internal-vertex" class="theorem example">
-<p><span class="theorem-title"><strong>Example 7 (Internal vertices of the phone tree)</strong></span> The internal vertices (<a href="#def-internal-vertex" class="quarto-xref">Definition&nbsp;7</a>) of the phone tree (<a href="#exm-phone-tree" class="quarto-xref">Example&nbsp;1</a>) are <span class="math inline">\(a\)</span>, <span class="math inline">\(b\)</span>, <span class="math inline">\(d\)</span> and <span class="math inline">\(g\)</span>, the members who call someone. Each vertex of a rooted tree is either a leaf (<a href="#def-tree-leaf" class="quarto-xref">Definition&nbsp;6</a>) or an internal vertex, and not both.</p>
+<p><span class="theorem-title"><strong>Example 7 (Internal vertices of the phone tree)</strong></span> &nbsp;</p>
+<div class="columns">
+<div class="column" style="width:60%;">
+<p>The internal vertices (<a href="#def-internal-vertex" class="quarto-xref">Definition&nbsp;7</a>) of the phone tree (<a href="#exm-phone-tree" class="quarto-xref">Example&nbsp;1</a>) are <span class="math inline">\(a\)</span>, <span class="math inline">\(b\)</span>, <span class="math inline">\(d\)</span> and <span class="math inline">\(g\)</span>, the members who call someone. Each vertex of a rooted tree is either a leaf (<a href="#def-tree-leaf" class="quarto-xref">Definition&nbsp;6</a>) or an internal vertex, and not both.</p>
+<p><a href="#fig-phone-internal" class="quarto-xref">Figure&nbsp;5</a> shades the internal vertices.</p>
+</div><div class="column" style="width:40%;">
+<div id="fig-phone-internal" class="quarto-float quarto-figure quarto-figure-center anchored" alt="The phone tree: a at the top, joined to b, c and d below it, with e and f below b, g below d, and h below g. The points a, b, d and g, which each have at least one point below them, are shaded.">
+<figure class="quarto-float quarto-float-fig figure">
+<figcaption class="quarto-float-caption-top quarto-float-caption quarto-float-fig" id="fig-phone-internal-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+Figure&nbsp;5: The <a href="#def-internal-vertex">internal vertices</a> of the phone <a href="../chapters/trees.html#def-tree">tree</a>, shaded. The <a href="../chapters/graphs.html#def-graph-vertices-edges">vertices</a> that are not shaded are its <a href="#def-tree-leaf">leaves</a>.
+</figcaption>
+<div aria-describedby="fig-phone-internal-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+<a href="../images/trees-phone-internal.svg" class="lightbox" data-gallery="quarto-lightbox-gallery-5" title="Figure&nbsp;5: The internal vertices of the phone tree, shaded. The vertices that are not shaded are its leaves."><img src="../images/trees-phone-internal.svg" class="img-fluid figure-img" style="width:100.0%" alt="The phone tree: a at the top, joined to b, c and d below it, with e and f below b, g below d, and h below g. The points a, b, d and g, which each have at least one point below them, are shaded."></a>
+</div>
+</figure>
+</div>
+</div>
+</div>
 </div>
 </div>
 </div>
@@ -1402,7 +1469,7 @@ Figure&nbsp;1: The calls of <a href="#exr-phone-calls" class="quarto-xref">Exerc
 </div>
 <div class="callout-body-container">
 <div id="exm-rerooted" class="theorem example">
-<p><span class="theorem-title"><strong>Example 11 (Another root)</strong></span> Suppose that <span class="math inline">\(c\)</span> hears the news first, and it travels along the same seven edges of the tree <span class="math inline">\(C\)</span> of <a href="#exm-phone-tree" class="quarto-xref">Example&nbsp;1</a>. Then <span class="math inline">\(C\)</span> with root <span class="math inline">\(c\)</span> is a different rooted tree (<a href="#def-rooted-tree" class="quarto-xref">Definition&nbsp;1</a>), drawn in <a href="#fig-phone-c" class="quarto-xref">Figure&nbsp;2</a>.</p>
+<p><span class="theorem-title"><strong>Example 11 (Another root)</strong></span> Suppose that <span class="math inline">\(c\)</span> hears the news first, and it travels along the same seven edges of the tree <span class="math inline">\(C\)</span> of <a href="#exm-phone-tree" class="quarto-xref">Example&nbsp;1</a>. Then <span class="math inline">\(C\)</span> with root <span class="math inline">\(c\)</span> is a different rooted tree (<a href="#def-rooted-tree" class="quarto-xref">Definition&nbsp;1</a>), drawn in <a href="#fig-phone-c" class="quarto-xref">Figure&nbsp;6</a>.</p>
 <ul>
 <li>The parent (<a href="#def-tree-parent" class="quarto-xref">Definition&nbsp;2</a>) of <span class="math inline">\(a\)</span> is now <span class="math inline">\(c\)</span>, and <span class="math inline">\(a\)</span> has two children, <span class="math inline">\(b\)</span> and <span class="math inline">\(d\)</span>.</li>
 <li>The path from <span class="math inline">\(c\)</span> to <span class="math inline">\(h\)</span> is <span class="math inline">\(c, a, d, g, h\)</span>, so <span class="math inline">\(h\)</span> is at level (<a href="#def-tree-level" class="quarto-xref">Definition&nbsp;9</a>) 4, and the height (<a href="#def-tree-height" class="quarto-xref">Definition&nbsp;10</a>) is 4.</li>
@@ -1411,10 +1478,10 @@ Figure&nbsp;1: The calls of <a href="#exr-phone-calls" class="quarto-xref">Exerc
 <div id="fig-phone-c" class="quarto-float quarto-figure quarto-figure-center anchored" alt="The same eight points and seven edges as the phone tree, drawn with c at the top, marked level 0 to level 4 on the right. Level 0 holds c. Level 1 holds a, joined to c. Level 2 holds b and d, each joined to a. Level 3 holds e and f, each joined to b, and g, joined to d. Level 4 holds h, joined to g.">
 <figure class="quarto-float quarto-float-fig figure">
 <figcaption class="quarto-float-caption-top quarto-float-caption quarto-float-fig" id="fig-phone-c-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
-Figure&nbsp;2: The tree <span class="math inline">\(C\)</span> with root <span class="math inline">\(c\)</span>.
+Figure&nbsp;6: The tree <span class="math inline">\(C\)</span> with root <span class="math inline">\(c\)</span>.
 </figcaption>
 <div aria-describedby="fig-phone-c-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
-<a href="../images/trees-phone-c.png" class="lightbox" data-gallery="quarto-lightbox-gallery-2" title="Figure&nbsp;2: The tree C with root c."><img src="../images/trees-phone-c.png" class="img-fluid figure-img" style="width:55.0%" alt="The same eight points and seven edges as the phone tree, drawn with c at the top, marked level 0 to level 4 on the right. Level 0 holds c. Level 1 holds a, joined to c. Level 2 holds b and d, each joined to a. Level 3 holds e and f, each joined to b, and g, joined to d. Level 4 holds h, joined to g."></a>
+<a href="../images/trees-phone-c.png" class="lightbox" data-gallery="quarto-lightbox-gallery-6" title="Figure&nbsp;6: The tree C with root c."><img src="../images/trees-phone-c.png" class="img-fluid figure-img" style="width:55.0%" alt="The same eight points and seven edges as the phone tree, drawn with c at the top, marked level 0 to level 4 on the right. Level 0 holds c. Level 1 holds a, joined to c. Level 2 holds b and d, each joined to a. Level 3 holds e and f, each joined to b, and g, joined to d. Level 4 holds h, joined to g."></a>
 </div>
 </figure>
 </div>
@@ -1606,14 +1673,14 @@ n = 1 + n_1 + \cdots + n_j.
 </div>
 <div class="callout-body-container">
 <div id="exm-root-and-subtrees" class="theorem example">
-<p><span class="theorem-title"><strong>Example 13 (The three subtrees of the phone tree)</strong></span> The root <span class="math inline">\(a\)</span> of the phone <a href="../chapters/trees.html#def-tree">tree</a> of <a href="#exm-phone-tree" class="quarto-xref">Example&nbsp;1</a> has three <a href="#def-tree-child">children</a>: <span class="math inline">\(b\)</span>, <span class="math inline">\(c\)</span>, and <span class="math inline">\(d\)</span>. <a href="#fig-root-and-subtrees" class="quarto-xref">Figure&nbsp;3</a> draws the <a href="#def-subtree">subtrees</a> rooted at them, which have 3, 1, and 3 <a href="../chapters/graphs.html#def-graph-vertices-edges">vertices</a>. So the tree has <span class="math inline">\(1 + 3 + 1 + 3 = 8\)</span> vertices, by <a href="#thm-root-and-subtrees" class="quarto-xref">Theorem&nbsp;2</a>.</p>
+<p><span class="theorem-title"><strong>Example 13 (The three subtrees of the phone tree)</strong></span> The root <span class="math inline">\(a\)</span> of the phone <a href="../chapters/trees.html#def-tree">tree</a> of <a href="#exm-phone-tree" class="quarto-xref">Example&nbsp;1</a> has three <a href="#def-tree-child">children</a>: <span class="math inline">\(b\)</span>, <span class="math inline">\(c\)</span>, and <span class="math inline">\(d\)</span>. <a href="#fig-root-and-subtrees" class="quarto-xref">Figure&nbsp;7</a> draws the <a href="#def-subtree">subtrees</a> rooted at them, which have 3, 1, and 3 <a href="../chapters/graphs.html#def-graph-vertices-edges">vertices</a>. So the tree has <span class="math inline">\(1 + 3 + 1 + 3 = 8\)</span> vertices, by <a href="#thm-root-and-subtrees" class="quarto-xref">Theorem&nbsp;2</a>.</p>
 <div id="fig-root-and-subtrees" class="quarto-float quarto-figure quarto-figure-center anchored" alt="The phone tree with root a at the top. A box surrounds each of the three subtrees below it: b with its children e and f, c alone, and d with its child g and grandchild h. Three edges join a to b, c, and d.">
 <figure class="quarto-float quarto-float-fig figure">
 <figcaption class="quarto-float-caption-top quarto-float-caption quarto-float-fig" id="fig-root-and-subtrees-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
-Figure&nbsp;3: The phone <a href="../chapters/trees.html#def-tree">tree</a>, with a box around the <a href="#def-subtree">subtree</a> of each <a href="#def-tree-child">child</a> of the root.
+Figure&nbsp;7: The phone <a href="../chapters/trees.html#def-tree">tree</a>, with a box around the <a href="#def-subtree">subtree</a> of each <a href="#def-tree-child">child</a> of the root.
 </figcaption>
 <div aria-describedby="fig-root-and-subtrees-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
-<a href="../images/trees-root-subtrees.svg" class="lightbox" data-gallery="quarto-lightbox-gallery-3" title="Figure&nbsp;3: The phone tree, with a box around the subtree of each child of the root."><img src="../images/trees-root-subtrees.svg" alt="The phone tree with root a at the top. A box surrounds each of the three subtrees below it: b with its children e and f, c alone, and d with its child g and grandchild h. Three edges join a to b, c, and d." height="260" class="figure-img"></a>
+<a href="../images/trees-root-subtrees.svg" class="lightbox" data-gallery="quarto-lightbox-gallery-7" title="Figure&nbsp;7: The phone tree, with a box around the subtree of each child of the root."><img src="../images/trees-root-subtrees.svg" alt="The phone tree with root a at the top. A box surrounds each of the three subtrees below it: b with its children e and f, c alone, and d with its child g and grandchild h. Three edges join a to b, c, and d." height="260" class="figure-img"></a>
 </div>
 </figure>
 </div>
@@ -1750,14 +1817,14 @@ Figure&nbsp;3: The phone <a href="../chapters/trees.html#def-tree">tree</a>, wit
 <div id="exm-full-m-ary-tree" class="theorem example">
 <p><span class="theorem-title"><strong>Example 15 (Which trees are full)</strong></span> <strong>Not full:</strong> the internal vertices of the phone tree of <a href="#exm-m-ary-tree" class="quarto-xref">Example&nbsp;14</a> have 3, 2, 1 and 1 children. They have different numbers of children, so it is not a full <span class="math inline">\(m\)</span>-ary tree (<a href="#def-full-m-ary-tree" class="quarto-xref">Definition&nbsp;12</a>) for any <span class="math inline">\(m\)</span>.</p>
 <p><strong>Full:</strong> the games of <a href="#exr-three-player-games" class="quarto-xref">Exercise&nbsp;4</a> form a rooted tree, with the final game as the root. The children of a game in round 2 or later are the three games of the round before whose winners play in it. The children of a game in round 1 are its three players, which are the leaves (<a href="#def-tree-leaf" class="quarto-xref">Definition&nbsp;6</a>). Every internal vertex is a game with exactly 3 children, so the tree is a full 3-ary tree.</p>
-<p>For a smaller case, <a href="#fig-full-3-ary" class="quarto-xref">Figure&nbsp;4</a> draws the same kind of tree for a smaller tournament of 9 players.</p>
+<p>For a smaller case, <a href="#fig-full-3-ary" class="quarto-xref">Figure&nbsp;8</a> draws the same kind of tree for a smaller tournament of 9 players.</p>
 <div id="fig-full-3-ary" class="quarto-float quarto-figure quarto-figure-center anchored" alt="A rooted tree in three rows, labeled final, round 1 and players. The root, a black dot in the final row, has three black children in the round 1 row. Each of them has three white children in the players row, nine white dots in all.">
 <figure class="quarto-float quarto-float-fig figure">
 <figcaption class="quarto-float-caption-top quarto-float-caption quarto-float-fig" id="fig-full-3-ary-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
-Figure&nbsp;4: A knockout tournament of 9 players in three-player games, as a <a href="#def-full-m-ary-tree">full 3-ary tree</a>. Black dots are games and white dots are players.
+Figure&nbsp;8: A knockout tournament of 9 players in three-player games, as a <a href="#def-full-m-ary-tree">full 3-ary tree</a>. Black dots are games and white dots are players.
 </figcaption>
 <div aria-describedby="fig-full-3-ary-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
-<a href="../images/trees-full-3-ary.svg" class="lightbox" data-gallery="quarto-lightbox-gallery-4" title="Figure&nbsp;4: A knockout tournament of 9 players in three-player games, as a full 3-ary tree. Black dots are games and white dots are players."><img src="../images/trees-full-3-ary.svg" class="img-fluid figure-img" style="width:70.0%" alt="A rooted tree in three rows, labeled final, round 1 and players. The root, a black dot in the final row, has three black children in the round 1 row. Each of them has three white children in the players row, nine white dots in all."></a>
+<a href="../images/trees-full-3-ary.svg" class="lightbox" data-gallery="quarto-lightbox-gallery-8" title="Figure&nbsp;8: A knockout tournament of 9 players in three-player games, as a full 3-ary tree. Black dots are games and white dots are players."><img src="../images/trees-full-3-ary.svg" class="img-fluid figure-img" style="width:70.0%" alt="A rooted tree in three rows, labeled final, round 1 and players. The root, a black dot in the final row, has three black children in the round 1 row. Each of them has three white children in the players row, nine white dots in all."></a>
 </div>
 </figure>
 </div>

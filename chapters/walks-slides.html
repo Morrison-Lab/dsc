@@ -276,7 +276,7 @@
 <div class="quarto-title-authors">
 </div>
 
-  <p class="date">Last modified: 2026-12-24 22:21:09 (PST)</p>
+  <p class="date">Last modified: 2026-12-25 10:42:49 (PST)</p>
 </section>
 <section class="slide level2">
 
@@ -338,6 +338,22 @@ a, b, c, a, b, d
 </section>
 <section class="slide level2">
 
+<div id="exm-walk-figure" class="theorem example">
+<p><span class="theorem-title"><strong>Example 2 (Drawing a walk)</strong></span> <a href="#/fig-office-walk" class="quarto-xref">Figure&nbsp;1</a> draws the <a href="#/def-walk">walk</a> <span class="math inline">\(a, b, c, a, b, d\)</span> of <a href="#/exm-walk" class="quarto-xref">Example&nbsp;1</a>. Its first and fourth <a href="../chapters/graphs.html#def-graph-vertices-edges">edges</a> are the same edge.</p>
+<div id="fig-office-walk" class="quarto-float quarto-figure quarto-figure-center" alt="The office graph: a on the left, b and d along the top, c and e along the bottom, and f on the right. Thick numbered lines mark the steps of the walk: 1 from a to b, 2 from b to c, 3 from c to a, 4 from a to b again, and 5 from b to d. The line from a to b carries both 1 and 4.">
+<figure class="quarto-float quarto-float-fig">
+<figcaption class="quarto-float-caption-top quarto-float-caption quarto-float-fig" id="fig-office-walk-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+Figure&nbsp;1: The <a href="#/def-walk">walk</a> <span class="math inline">\(a, b, c, a, b, d\)</span> in the office <a href="../chapters/graphs.html#def-graph-vertices-edges">graph</a>. The number on each thick <a href="../chapters/graphs.html#def-graph-vertices-edges">edge</a> is its place in the walk, and the edge <span class="math inline">\({\mathopen{}\left\{a, b\right\}\mathclose{}}\)</span> has two numbers.
+</figcaption>
+<div aria-describedby="fig-office-walk-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+<a href="../images/graphs-office-walk.svg" class="lightbox" data-gallery="quarto-lightbox-gallery-1" title="Figure&nbsp;1: The walk a, b, c, a, b, d in the office graph. The number on each thick edge is its place in the walk, and the edge {\mathopen{}\left\{a, b\right\}\mathclose{}} has two numbers."><img data-src="../images/graphs-office-walk.svg" style="width:55.0%" alt="The office graph: a on the left, b and d along the top, c and e along the bottom, and f on the right. Thick numbered lines mark the steps of the walk: 1 from a to b, 2 from b to c, 3 from c to a, 4 from a to b again, and 5 from b to d. The line from a to b carries both 1 and 4."></a>
+</div>
+</figure>
+</div>
+</div>
+</section>
+<section class="slide level2">
+
 <div id="def-trail" class="theorem definition">
 <p><span class="theorem-title"><strong>Definition 2 (Trail)</strong></span> A <strong><a href="https://en.wiktionary.org/wiki/trail">trail</a></strong> <span class="citation" data-cites="wikipedia_path_graph_theory"><a href="#/references" role="doc-biblioref" onclick="">[1]</a></span> is a walk (<a href="#/def-walk" class="quarto-xref">Definition&nbsp;1</a>) whose edges <span class="math inline">\(e_1, \ldots, e_n\)</span> are all different.</p>
 </div>
@@ -351,13 +367,29 @@ a, b, c, a, b, d
 <section class="slide level2">
 
 <div id="exm-trail-path" class="theorem example">
-<p><span class="theorem-title"><strong>Example 2 (Walks, trails and paths)</strong></span> In the office graph (<a href="../chapters/graphs.html#fig-office">Figure</a>):</p>
+<p><span class="theorem-title"><strong>Example 3 (Walks, trails and paths)</strong></span> In the office graph (<a href="../chapters/graphs.html#fig-office">Figure</a>):</p>
 <ul>
 <li><span class="math inline">\(a, b, c, a, b, d\)</span> (<a href="#/exm-walk" class="quarto-xref">Example&nbsp;1</a>) is not a trail (<a href="#/def-trail" class="quarto-xref">Definition&nbsp;2</a>), since it uses the edge <span class="math inline">\({\mathopen{}\left\{a, b\right\}\mathclose{}}\)</span> twice.</li>
 <li><span class="math inline">\(b, c, a, b, d\)</span> is a trail, since its four edges <span class="math inline">\({\mathopen{}\left\{b, c\right\}\mathclose{}}\)</span>, <span class="math inline">\({\mathopen{}\left\{c, a\right\}\mathclose{}}\)</span>, <span class="math inline">\({\mathopen{}\left\{a, b\right\}\mathclose{}}\)</span>, <span class="math inline">\({\mathopen{}\left\{b, d\right\}\mathclose{}}\)</span> are all different. It is not a path (<a href="#/def-graph-path" class="quarto-xref">Definition&nbsp;3</a>), since it visits <span class="math inline">\(b\)</span> twice.</li>
 <li><span class="math inline">\(a, c, e, f\)</span> is a path of length 3 from <span class="math inline">\(a\)</span> to <span class="math inline">\(f\)</span>.</li>
 </ul>
 <p>A path is always a trail: if two of its edges were the same edge, they would have the same endpoints, and a vertex would repeat.</p>
+</div>
+</section>
+<section class="slide level2">
+
+<div id="exm-trail-path-figure" class="theorem example">
+<p><span class="theorem-title"><strong>Example 4 (Drawing a trail and a path)</strong></span> <a href="#/fig-office-trail-path" class="quarto-xref">Figure&nbsp;2</a> draws the <a href="#/def-trail">trail</a> <span class="math inline">\(b, c, a, b, d\)</span> and the <a href="#/def-graph-path">path</a> <span class="math inline">\(a, c, e, f\)</span> of <a href="#/exm-trail-path" class="quarto-xref">Example&nbsp;3</a>.</p>
+<div id="fig-office-trail-path" class="quarto-float quarto-figure quarto-figure-center" alt="Two copies of the office graph, with a on the left, b and d along the top, c and e along the bottom, and f on the right. In the left copy, labeled trail, not a path, thick numbered lines go 1 from b to c, 2 from c to a, 3 from a to b, and 4 from b to d, so they meet b twice. In the right copy, labeled path, they go 1 from a to c, 2 from c to e, and 3 from e to f, and meet each point at most once.">
+<figure class="quarto-float quarto-float-fig">
+<figcaption class="quarto-float-caption-top quarto-float-caption quarto-float-fig" id="fig-office-trail-path-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+Figure&nbsp;2: Two <a href="#/def-walk">walks</a> in the office <a href="../chapters/graphs.html#def-graph-vertices-edges">graph</a>, with their <a href="../chapters/graphs.html#def-graph-vertices-edges">edges</a> numbered in order. Left: <span class="math inline">\(b, c, a, b, d\)</span> is a <a href="#/def-trail">trail</a> that visits <span class="math inline">\(b\)</span> twice. Right: <span class="math inline">\(a, c, e, f\)</span> is a <a href="#/def-graph-path">path</a>.
+</figcaption>
+<div aria-describedby="fig-office-trail-path-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+<a href="../images/graphs-office-trail-path.svg" class="lightbox" data-gallery="quarto-lightbox-gallery-2" title="Figure&nbsp;2: Two walks in the office graph, with their edges numbered in order. Left: b, c, a, b, d is a trail that visits b twice. Right: a, c, e, f is a path."><img data-src="../images/graphs-office-trail-path.svg" style="width:95.0%" alt="Two copies of the office graph, with a on the left, b and d along the top, c and e along the bottom, and f on the right. In the left copy, labeled trail, not a path, thick numbered lines go 1 from b to c, 2 from c to a, 3 from a to b, and 4 from b to d, so they meet b twice. In the right copy, labeled path, they go 1 from a to c, 2 from c to e, and 3 from e to f, and meet each point at most once."></a>
+</div>
+</figure>
+</div>
 </div>
 </section>
 <section class="slide level2">
@@ -388,7 +420,7 @@ a, b, c, a, b, d
 <section class="slide level2">
 
 <div id="exm-triangles" class="theorem example">
-<p><span class="theorem-title"><strong>Example 3 (Circuits and cycles in three triangles)</strong></span> <a href="#/fig-triangles" class="quarto-xref">Figure&nbsp;1</a> draws a simple graph (<a href="../chapters/graphs.html#def-simple-graph">Definition: Simple graph</a>) <span class="math inline">\(T\)</span> made of three triangles in a row. In <span class="math inline">\(T\)</span>:</p>
+<p><span class="theorem-title"><strong>Example 5 (Circuits and cycles in three triangles)</strong></span> <a href="#/fig-triangles" class="quarto-xref">Figure&nbsp;3</a> draws a simple graph (<a href="../chapters/graphs.html#def-simple-graph">Definition: Simple graph</a>) <span class="math inline">\(T\)</span> made of three triangles in a row. In <span class="math inline">\(T\)</span>:</p>
 <ul>
 <li><span class="math inline">\(1, 2, 3, 1\)</span> is a cycle (<a href="#/def-graph-cycle" class="quarto-xref">Definition&nbsp;5</a>) of length 3;</li>
 <li><span class="math inline">\(3, 4, 5, 6, 7, 5, 3\)</span> is a circuit (<a href="#/def-circuit" class="quarto-xref">Definition&nbsp;4</a>) of length 6, since its six edges are all different. It is not a cycle, since it visits <span class="math inline">\(5\)</span> twice before it comes back to <span class="math inline">\(3\)</span>.</li>
@@ -397,10 +429,26 @@ a, b, c, a, b, d
 <div id="fig-triangles" class="quarto-float quarto-figure quarto-figure-center" alt="Seven points numbered 1 to 7 forming three triangles in a row: triangle 1, 2, 3 on the left, triangle 3, 4, 5 in the middle and triangle 5, 6, 7 on the right. The middle triangle shares the point 3 with the left triangle and the point 5 with the right triangle.">
 <figure class="quarto-float quarto-float-fig">
 <figcaption class="quarto-float-caption-top quarto-float-caption quarto-float-fig" id="fig-triangles-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
-Figure&nbsp;1: The graph <span class="math inline">\(T\)</span>: three triangles in a row.
+Figure&nbsp;3: The graph <span class="math inline">\(T\)</span>: three triangles in a row.
 </figcaption>
 <div aria-describedby="fig-triangles-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
-<a href="../images/graphs-triangles.png" class="lightbox" data-gallery="quarto-lightbox-gallery-1" title="Figure&nbsp;1: The graph T: three triangles in a row."><img data-src="../images/graphs-triangles.png" style="width:60.0%" alt="Seven points numbered 1 to 7 forming three triangles in a row: triangle 1, 2, 3 on the left, triangle 3, 4, 5 in the middle and triangle 5, 6, 7 on the right. The middle triangle shares the point 3 with the left triangle and the point 5 with the right triangle."></a>
+<a href="../images/graphs-triangles.png" class="lightbox" data-gallery="quarto-lightbox-gallery-3" title="Figure&nbsp;3: The graph T: three triangles in a row."><img data-src="../images/graphs-triangles.png" style="width:60.0%" alt="Seven points numbered 1 to 7 forming three triangles in a row: triangle 1, 2, 3 on the left, triangle 3, 4, 5 in the middle and triangle 5, 6, 7 on the right. The middle triangle shares the point 3 with the left triangle and the point 5 with the right triangle."></a>
+</div>
+</figure>
+</div>
+</div>
+</section>
+<section class="slide level2">
+
+<div id="exm-circuit-cycle-figure" class="theorem example">
+<p><span class="theorem-title"><strong>Example 6 (Drawing a cycle and a circuit)</strong></span> <a href="#/fig-circuit-cycle" class="quarto-xref">Figure&nbsp;4</a> draws the <a href="#/def-graph-cycle">cycle</a> and the <a href="#/def-circuit">circuit</a> of <a href="#/exm-triangles" class="quarto-xref">Example&nbsp;5</a>. Following the numbers in the right drawing, the circuit comes to <span class="math inline">\(5\)</span> after its second <a href="../chapters/graphs.html#def-graph-vertices-edges">edge</a> and again after its fifth, so it is not a cycle.</p>
+<div id="fig-circuit-cycle" class="quarto-float quarto-figure quarto-figure-center" alt="Two copies of the graph of three triangles in a row, 1, 2, 3 on the left, 3, 4, 5 in the middle and 5, 6, 7 on the right. In the left copy, labeled cycle, thick numbered lines go 1 from 1 to 2, 2 from 2 to 3, and 3 from 3 back to 1. In the right copy, labeled circuit, not a cycle, they go 1 from 3 to 4, 2 from 4 to 5, 3 from 5 to 6, 4 from 6 to 7, 5 from 7 back to 5, and 6 from 5 back to 3.">
+<figure class="quarto-float quarto-float-fig">
+<figcaption class="quarto-float-caption-top quarto-float-caption quarto-float-fig" id="fig-circuit-cycle-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+Figure&nbsp;4: Two <a href="#/def-circuit">circuits</a> in the <a href="../chapters/graphs.html#def-graph-vertices-edges">graph</a> <span class="math inline">\(T\)</span> of three triangles in a row, with their <a href="../chapters/graphs.html#def-graph-vertices-edges">edges</a> numbered in order. Left: <span class="math inline">\(1, 2, 3, 1\)</span> is a <a href="#/def-graph-cycle">cycle</a>. Right: <span class="math inline">\(3, 4, 5, 6, 7, 5, 3\)</span> is not a cycle, since it visits <span class="math inline">\(5\)</span> twice.
+</figcaption>
+<div aria-describedby="fig-circuit-cycle-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+<a href="../images/graphs-triangles-cycle-circuit.svg" class="lightbox" data-gallery="quarto-lightbox-gallery-4" title="Figure&nbsp;4: Two circuits in the graph T of three triangles in a row, with their edges numbered in order. Left: 1, 2, 3, 1 is a cycle. Right: 3, 4, 5, 6, 7, 5, 3 is not a cycle, since it visits 5 twice."><img data-src="../images/graphs-triangles-cycle-circuit.svg" style="width:90.0%" alt="Two copies of the graph of three triangles in a row, 1, 2, 3 on the left, 3, 4, 5 in the middle and 5, 6, 7 on the right. In the left copy, labeled cycle, thick numbered lines go 1 from 1 to 2, 2 from 2 to 3, and 3 from 3 back to 1. In the right copy, labeled circuit, not a cycle, they go 1 from 3 to 4, 2 from 4 to 5, 3 from 5 to 6, 4 from 6 to 7, 5 from 7 back to 5, and 6 from 5 back to 3."></a>
 </div>
 </figure>
 </div>
@@ -452,7 +500,7 @@ Figure&nbsp;1: The graph <span class="math inline">\(T\)</span>: three triangles
 <section class="slide level2">
 
 <div id="exm-count-walks" class="theorem example">
-<p><span class="theorem-title"><strong>Example 4 (Walks in the office graph)</strong></span> With the adjacency matrix <span class="math inline">\(A_G\)</span> of <a href="../chapters/special-graphs.html#exm-adjacency-matrix">Example: The adjacency matrix of the office graph</a>, in the order <span class="math inline">\(a, b, c, d, e, f\)</span>,</p>
+<p><span class="theorem-title"><strong>Example 7 (Walks in the office graph)</strong></span> With the adjacency matrix <span class="math inline">\(A_G\)</span> of <a href="../chapters/special-graphs.html#exm-adjacency-matrix">Example: The adjacency matrix of the office graph</a>, in the order <span class="math inline">\(a, b, c, d, e, f\)</span>,</p>
 <p><span class="math display">\[
 A_G^2 =
 \begin{bmatrix}
@@ -481,14 +529,14 @@ A_G^2 =
 <section class="slide level2">
 
 <div id="exr-cut-cables" class="theorem exercise">
-<p><span class="theorem-title"><strong>Exercise 2 (Two cut cables)</strong></span> The cables <span class="math inline">\({\mathopen{}\left\{b, d\right\}\mathclose{}}\)</span> and <span class="math inline">\({\mathopen{}\left\{c, e\right\}\mathclose{}}\)</span> of the office (<a href="../chapters/graphs.html#exr-office-cables">Exercise: Computers and cables</a>) are cut. <a href="#/fig-office-cut" class="quarto-xref">Figure&nbsp;2</a> draws the graph <span class="math inline">\(H\)</span> of the cables that are left. Is there still a walk (<a href="#/def-walk" class="quarto-xref">Definition&nbsp;1</a>) from <span class="math inline">\(a\)</span> to <span class="math inline">\(f\)</span> in <span class="math inline">\(H\)</span>?</p>
+<p><span class="theorem-title"><strong>Exercise 2 (Two cut cables)</strong></span> The cables <span class="math inline">\({\mathopen{}\left\{b, d\right\}\mathclose{}}\)</span> and <span class="math inline">\({\mathopen{}\left\{c, e\right\}\mathclose{}}\)</span> of the office (<a href="../chapters/graphs.html#exr-office-cables">Exercise: Computers and cables</a>) are cut. <a href="#/fig-office-cut" class="quarto-xref">Figure&nbsp;5</a> draws the graph <span class="math inline">\(H\)</span> of the cables that are left. Is there still a walk (<a href="#/def-walk" class="quarto-xref">Definition&nbsp;1</a>) from <span class="math inline">\(a\)</span> to <span class="math inline">\(f\)</span> in <span class="math inline">\(H\)</span>?</p>
 <div id="fig-office-cut" class="quarto-float quarto-figure quarto-figure-center" alt="The six points a to f of the office graph with only six lines left: a to b, a to c and b to c form a triangle on the left, and d to e, d to f and e to f form a triangle on the right. No line joins the two triangles.">
 <figure class="quarto-float quarto-float-fig">
 <figcaption class="quarto-float-caption-top quarto-float-caption quarto-float-fig" id="fig-office-cut-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
-Figure&nbsp;2: The graph <span class="math inline">\(H\)</span>: the office graph without the edges <span class="math inline">\({\mathopen{}\left\{b, d\right\}\mathclose{}}\)</span> and <span class="math inline">\({\mathopen{}\left\{c, e\right\}\mathclose{}}\)</span>.
+Figure&nbsp;5: The graph <span class="math inline">\(H\)</span>: the office graph without the edges <span class="math inline">\({\mathopen{}\left\{b, d\right\}\mathclose{}}\)</span> and <span class="math inline">\({\mathopen{}\left\{c, e\right\}\mathclose{}}\)</span>.
 </figcaption>
 <div aria-describedby="fig-office-cut-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
-<a href="../images/graphs-office-cut.png" class="lightbox" data-gallery="quarto-lightbox-gallery-2" title="Figure&nbsp;2: The graph H: the office graph without the edges {\mathopen{}\left\{b, d\right\}\mathclose{}} and {\mathopen{}\left\{c, e\right\}\mathclose{}}."><img data-src="../images/graphs-office-cut.png" style="width:60.0%" alt="The six points a to f of the office graph with only six lines left: a to b, a to c and b to c form a triangle on the left, and d to e, d to f and e to f form a triangle on the right. No line joins the two triangles."></a>
+<a href="../images/graphs-office-cut.png" class="lightbox" data-gallery="quarto-lightbox-gallery-5" title="Figure&nbsp;5: The graph H: the office graph without the edges {\mathopen{}\left\{b, d\right\}\mathclose{}} and {\mathopen{}\left\{c, e\right\}\mathclose{}}."><img data-src="../images/graphs-office-cut.png" style="width:60.0%" alt="The six points a to f of the office graph with only six lines left: a to b, a to c and b to c form a triangle on the left, and d to e, d to f and e to f form a triangle on the right. No line joins the two triangles."></a>
 </div>
 </figure>
 </div>
@@ -515,7 +563,7 @@ Figure&nbsp;2: The graph <span class="math inline">\(H\)</span>: the office grap
 <section class="slide level2">
 
 <div id="exm-connected" class="theorem example">
-<p><span class="theorem-title"><strong>Example 5 (Connected or not)</strong></span> The office graph (<a href="../chapters/graphs.html#exm-office-graph">Example: The office graph</a>) is connected (<a href="#/def-connected" class="quarto-xref">Definition&nbsp;6</a>). The walks</p>
+<p><span class="theorem-title"><strong>Example 8 (Connected or not)</strong></span> The office graph (<a href="../chapters/graphs.html#exm-office-graph">Example: The office graph</a>) is connected (<a href="#/def-connected" class="quarto-xref">Definition&nbsp;6</a>). The walks</p>
 <p><span class="math display">\[
 a, b \qquad a, c \qquad a, b, d \qquad a, c, e \qquad a, b, d, f
 \]</span></p>
@@ -533,7 +581,7 @@ a, b \qquad a, c \qquad a, b, d \qquad a, c, e \qquad a, b, d, f
 <section class="slide level2">
 
 <div id="exm-connected-component" class="theorem example">
-<p><span class="theorem-title"><strong>Example 6 (The components of the cut office)</strong></span> The <a href="../chapters/graphs.html#def-graph-vertices-edges">graph</a> <span class="math inline">\(H\)</span> of <a href="#/exr-cut-cables" class="quarto-xref">Exercise&nbsp;2</a>, drawn in <a href="#/fig-office-cut" class="quarto-xref">Figure&nbsp;2</a>, has two <a href="#/def-connected-component">connected components</a>: the subgraph with vertices <span class="math inline">\(a, b, c\)</span> and the three edges among them, and the subgraph with vertices <span class="math inline">\(d, e, f\)</span> and the three edges among them. Each of them is connected, and each already has every edge of <span class="math inline">\(H\)</span> between its vertices. A connected subgraph of <span class="math inline">\(H\)</span> that contained <span class="math inline">\(a\)</span> and one of <span class="math inline">\(d\)</span>, <span class="math inline">\(e\)</span>, <span class="math inline">\(f\)</span> would have a walk from <span class="math inline">\(a\)</span> to that vertex, and <a href="#/sol-cut-cables" class="quarto-xref">Solution&nbsp;2</a> showed that a walk from <span class="math inline">\(a\)</span> in <span class="math inline">\(H\)</span> stays in <span class="math inline">\({\mathopen{}\left\{a, b, c\right\}\mathclose{}}\)</span>. The same argument from <span class="math inline">\(d\)</span> shows that no connected subgraph contains <span class="math inline">\(d\)</span> and one of <span class="math inline">\(a\)</span>, <span class="math inline">\(b\)</span>, <span class="math inline">\(c\)</span>.</p>
+<p><span class="theorem-title"><strong>Example 9 (The components of the cut office)</strong></span> The <a href="../chapters/graphs.html#def-graph-vertices-edges">graph</a> <span class="math inline">\(H\)</span> of <a href="#/exr-cut-cables" class="quarto-xref">Exercise&nbsp;2</a>, drawn in <a href="#/fig-office-cut" class="quarto-xref">Figure&nbsp;5</a>, has two <a href="#/def-connected-component">connected components</a>: the subgraph with vertices <span class="math inline">\(a, b, c\)</span> and the three edges among them, and the subgraph with vertices <span class="math inline">\(d, e, f\)</span> and the three edges among them. Each of them is connected, and each already has every edge of <span class="math inline">\(H\)</span> between its vertices. A connected subgraph of <span class="math inline">\(H\)</span> that contained <span class="math inline">\(a\)</span> and one of <span class="math inline">\(d\)</span>, <span class="math inline">\(e\)</span>, <span class="math inline">\(f\)</span> would have a walk from <span class="math inline">\(a\)</span> to that vertex, and <a href="#/sol-cut-cables" class="quarto-xref">Solution&nbsp;2</a> showed that a walk from <span class="math inline">\(a\)</span> in <span class="math inline">\(H\)</span> stays in <span class="math inline">\({\mathopen{}\left\{a, b, c\right\}\mathclose{}}\)</span>. The same argument from <span class="math inline">\(d\)</span> shows that no connected subgraph contains <span class="math inline">\(d\)</span> and one of <span class="math inline">\(a\)</span>, <span class="math inline">\(b\)</span>, <span class="math inline">\(c\)</span>.</p>
 <p>A connected graph, such as the office graph, has one connected component: the whole graph.</p>
 </div>
 </section>
@@ -546,8 +594,29 @@ a, b \qquad a, c \qquad a, b, d \qquad a, c, e \qquad a, b, d, f
 <section class="slide level2">
 
 <div id="exm-strongly-connected" class="theorem example">
-<p><span class="theorem-title"><strong>Example 7 (Following the links)</strong></span> The directed graph of <a href="../chapters/graphs.html#exm-web-links">Example: Links between web pages</a> is strongly connected (<a href="#/def-strongly-connected" class="quarto-xref">Definition&nbsp;8</a>). The walk home, about, contact, home goes from home to about and to contact and back, and the edges <span class="math inline">\((\text{home}, \text{blog})\)</span> and <span class="math inline">\((\text{blog}, \text{home})\)</span> join home and blog both ways. So there is a walk from every page to home, and from home to every page, and following one walk after the other goes from any page to any other.</p>
+<p><span class="theorem-title"><strong>Example 10 (Following the links)</strong></span> The directed graph of <a href="../chapters/graphs.html#exm-web-links">Example: Links between web pages</a> is strongly connected (<a href="#/def-strongly-connected" class="quarto-xref">Definition&nbsp;8</a>). The walk home, about, contact, home goes from home to about and to contact and back, and the edges <span class="math inline">\((\text{home}, \text{blog})\)</span> and <span class="math inline">\((\text{blog}, \text{home})\)</span> join home and blog both ways. So there is a walk from every page to home, and from home to every page, and following one walk after the other goes from any page to any other.</p>
 <p>If the contact page lost its link to home, the graph would not be strongly connected: no edge would start at contact, so there would be no walk from contact to any other page.</p>
+</div>
+</section>
+<section class="slide level2">
+
+<div id="exm-strongly-connected-figure" class="theorem example">
+<p><span class="theorem-title"><strong>Example 11 (Drawing a walk through every page)</strong></span> &nbsp;</p>
+<div class="columns">
+<div class="column" style="width:50%;">
+<p><a href="#/fig-web-walk" class="quarto-xref">Figure&nbsp;6</a> joins the <a href="#/def-walk">walks</a> of <a href="#/exm-strongly-connected" class="quarto-xref">Example&nbsp;10</a> into one walk that visits every page and ends where it starts. To get from any page to any other, follow the thick <a href="../chapters/graphs.html#def-graph-vertices-edges">edges</a> in order, and go from edge 5 back to edge 1.</p>
+</div><div class="column" style="width:50%;">
+<div id="fig-web-walk" class="quarto-float quarto-figure quarto-figure-center" alt="The links between four pages: home at the top left, about at the top right, blog at the bottom left and contact at the bottom right. Thick numbered arrows go 1 from home to about, 2 from about to contact, 3 from contact to home, 4 from home to blog, and 5 from blog to home. Thin arrows go from blog to itself and from blog to contact.">
+<figure class="quarto-float quarto-float-fig">
+<figcaption class="quarto-float-caption-top quarto-float-caption quarto-float-fig" id="fig-web-walk-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+Figure&nbsp;6: A <a href="#/def-strongly-connected">strongly connected directed graph</a>, the links between the pages of a website. The thick <a href="../chapters/graphs.html#def-graph-vertices-edges">edges</a>, numbered in order, form the <a href="#/def-walk">walk</a> home, about, contact, home, blog, home.
+</figcaption>
+<div aria-describedby="fig-web-walk-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+<a href="../images/graphs-web-walk.svg" class="lightbox" data-gallery="quarto-lightbox-gallery-6" title="Figure&nbsp;6: A strongly connected directed graph, the links between the pages of a website. The thick edges, numbered in order, form the walk home, about, contact, home, blog, home."><img data-src="../images/graphs-web-walk.svg" style="width:80.0%" alt="The links between four pages: home at the top left, about at the top right, blog at the bottom left and contact at the bottom right. Thick numbered arrows go 1 from home to about, 2 from about to contact, 3 from contact to home, 4 from home to blog, and 5 from blog to home. Thin arrows go from blog to itself and from blog to contact."></a>
+</div>
+</figure>
+</div>
+</div></div>
 </div>
 </section>
 <section class="slide level2">
@@ -559,7 +628,7 @@ a, b \qquad a, c \qquad a, b, d \qquad a, c, e \qquad a, b, d, f
 <section class="slide level2">
 
 <div id="exm-weakly-connected" class="theorem example">
-<p><span class="theorem-title"><strong>Example 8 (The steps of a software project)</strong></span> A project moves between four steps: plan, code, test and ship. The directed graph with these steps as vertices has the four edges</p>
+<p><span class="theorem-title"><strong>Example 12 (The steps of a software project)</strong></span> A project moves between four steps: plan, code, test and ship. The directed graph with these steps as vertices has the four edges</p>
 <p><span class="math display">\[
 (\text{plan}, \text{code}), \quad (\text{code}, \text{test}), \quad (\text{test}, \text{code}), \quad (\text{test}, \text{ship}),
 \]</span></p>
@@ -569,14 +638,14 @@ a, b \qquad a, c \qquad a, b, d \qquad a, c, e \qquad a, b, d, f
 <section class="slide level2">
 
 <div id="exm-weakly-connected-figure" class="theorem example">
-<p><span class="theorem-title"><strong>Example 9 (Drawing the steps of a software project)</strong></span> <a href="#/fig-project-steps" class="quarto-xref">Figure&nbsp;3</a> draws the <a href="../chapters/graphs.html#def-directed-graph">directed graph</a> of <a href="#/exm-weakly-connected" class="quarto-xref">Example&nbsp;8</a>. Arrows go both ways between code and test, but no arrow leads back from ship.</p>
+<p><span class="theorem-title"><strong>Example 13 (Drawing the steps of a software project)</strong></span> <a href="#/fig-project-steps" class="quarto-xref">Figure&nbsp;7</a> draws the <a href="../chapters/graphs.html#def-directed-graph">directed graph</a> of <a href="#/exm-weakly-connected" class="quarto-xref">Example&nbsp;12</a>. Arrows go both ways between code and test, but no arrow leads back from ship.</p>
 <div id="fig-project-steps" class="quarto-float quarto-figure quarto-figure-center" alt="Four vertices in a row: plan, code, test, and ship. One arrow goes from plan to code, one from code to test, one back from test to code, and one from test to ship.">
 <figure class="quarto-float quarto-float-fig">
 <figcaption class="quarto-float-caption-top quarto-float-caption quarto-float-fig" id="fig-project-steps-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
-Figure&nbsp;3: A <a href="../chapters/graphs.html#def-directed-graph">directed graph</a> that is <a href="#/def-weakly-connected">weakly connected</a> but not <a href="#/def-strongly-connected">strongly connected</a>.
+Figure&nbsp;7: A <a href="../chapters/graphs.html#def-directed-graph">directed graph</a> that is <a href="#/def-weakly-connected">weakly connected</a> but not <a href="#/def-strongly-connected">strongly connected</a>.
 </figcaption>
 <div aria-describedby="fig-project-steps-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
-<a href="../images/graphs-project-steps.svg" class="lightbox" data-gallery="quarto-lightbox-gallery-3" title="Figure&nbsp;3: A directed graph that is weakly connected but not strongly connected."><img data-src="../images/graphs-project-steps.svg" style="width:75.0%" alt="Four vertices in a row: plan, code, test, and ship. One arrow goes from plan to code, one from code to test, one back from test to code, and one from test to ship."></a>
+<a href="../images/graphs-project-steps.svg" class="lightbox" data-gallery="quarto-lightbox-gallery-7" title="Figure&nbsp;7: A directed graph that is weakly connected but not strongly connected."><img data-src="../images/graphs-project-steps.svg" style="width:75.0%" alt="Four vertices in a row: plan, code, test, and ship. One arrow goes from plan to code, one from code to test, one back from test to code, and one from test to ship."></a>
 </div>
 </figure>
 </div>
