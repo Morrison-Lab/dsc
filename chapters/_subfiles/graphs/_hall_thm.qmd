@@ -106,7 +106,7 @@ $$
 \\&\le \card{N(S \cup S_0)}
 && \text{(Hall's condition)}
 \\&\le \card{T} + \card{N(S_0)}
-&& \text{(shown above)}
+&& \text{(in } T \text{ or } N(S_0) \text{)}
 \\&= \card{T} + \card{S_0},
 && \text{(choice of } S_0 \text{)}
 \ea
