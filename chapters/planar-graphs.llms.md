@@ -16,7 +16,7 @@ Drawings without crossings, Euler’s formula, and coloring planar graphs
 
 Published
 
-Last modified: 2026-12-25 10:42:49 (PST)
+Last modified: 2026-12-25 10:53:12 (PST)
 
 > **NOTE:**
 >
@@ -75,7 +75,10 @@ Last modified: 2026-12-25 10:42:49 (PST)
 
 > **NOTE:**
 >
-> **Theorem 1 (The Jordan curve theorem: a drawn cycle has two faces)** A [plane drawing](#def-planar-graph) of a [cycle](../chapters/walks.llms.md#def-graph-cycle) has exactly two [faces](#def-face), one bounded and one unbounded, and the drawing is the boundary of both [\[1\]](#ref-koltun2008cs103x), Theorem 17.1.1.
+> **Theorem 1 (The Jordan curve theorem: a drawn cycle has two faces)** A [plane drawing](#def-planar-graph) of a [cycle](../chapters/walks.llms.md#def-graph-cycle) has exactly two [faces](#def-face), one bounded and one unbounded, and the drawing is the boundary of both [\[1, Theorem 17.1.1\]](#ref-koltun2008cs103x). Let $f$ denote the number of faces. Then
+>
+> $$f = 2.
+> \tag{1}$$
 
 > **NOTE:**
 >
@@ -83,16 +86,23 @@ Last modified: 2026-12-25 10:42:49 (PST)
 
 > **NOTE:**
 >
-> **Corollary 1 (An edge on a cycle borders two faces)** In a [plane drawing](#def-planar-graph) of a [graph](../chapters/graphs.llms.md#def-graph-vertices-edges), an [edge](../chapters/graphs.llms.md#def-graph-vertices-edges) that lies on a [cycle](../chapters/walks.llms.md#def-graph-cycle) is on the boundary of exactly two different [faces](#def-face) [\[1\]](#ref-koltun2008cs103x), Corollary 17.1.2. These notes use it without proof, as they do [Theorem 1](#thm-jordan-curve), which it follows from.
+> **Corollary 1 (An edge on a cycle is on the boundary of two faces)** In a [plane drawing](#def-planar-graph) of a [graph](../chapters/graphs.llms.md#def-graph-vertices-edges), an [edge](../chapters/graphs.llms.md#def-graph-vertices-edges) $e$ that lies on a [cycle](../chapters/walks.llms.md#def-graph-cycle) is on the boundary of exactly two different [faces](#def-face) [\[1, Corollary 17.1.2\]](#ref-koltun2008cs103x):
+>
+> $${\mathopen{}\left|{{\mathopen{}\left\{t : \text{face } t \text{ has } e \text{ on its boundary}\right\}\mathclose{}}}\right|\mathclose{}} = 2.
+> \tag{2}$$
+>
+> This corollary follows from [Theorem 1](#thm-jordan-curve). These notes use both results without proof.
 
 # 2 Euler’s formula
 
 > **NOTE:**
 >
-> **Theorem 2 (Euler’s formula: vertices minus edges plus faces is 2)** Let $G$ be a [connected graph](../chapters/walks.llms.md#def-connected) with $n$ vertices and $m$ [edges](../chapters/graphs.llms.md#def-graph-vertices-edges), and take a [plane drawing](#def-planar-graph) of $G$ with $f$ [faces](#def-face). Then [\[1\]](#ref-koltun2008cs103x), Theorem 17.2.1
+> **Theorem 2 (Euler’s formula: in a plane drawing of a connected graph, vertices minus edges plus faces is 2)**  
+>
+> Let $G$ be a [connected graph](../chapters/walks.llms.md#def-connected) with $n$ vertices and $m$ [edges](../chapters/graphs.llms.md#def-graph-vertices-edges), and take a [plane drawing](#def-planar-graph) of $G$ with $f$ [faces](#def-face). Then the number of vertices, minus the number of edges, plus the number of faces, is 2 [\[1, Theorem 17.2.1\]](#ref-koltun2008cs103x):
 >
 > $$n - m + f = 2.
-> \tag{1}$$
+> \tag{3}$$
 
 > **NOTE:**
 >
@@ -100,18 +110,24 @@ Last modified: 2026-12-25 10:42:49 (PST)
 >
 > If $m = 0$, then $G$ has one vertex, since a walk between two different vertices would need an edge. The drawing is one point, which leaves the whole rest of the plane as one face. So $n - m + f = 1 - 0 + 1 = 2$.
 >
-> Suppose $k \ge 0$, and that [Equation 1](#eq-euler-formula) holds for every connected graph with $k$ edges and every plane drawing of it. Let $G$ be a connected graph with $n$ vertices and $k + 1$ edges, drawn in the plane with $f$ faces. There are two cases.
+> Suppose $k \ge 0$, and that [Equation 3](#eq-euler-formula) holds for every connected graph with $k$ edges and every plane drawing of it. Let $G$ be a connected graph with $n$ vertices and $k + 1$ edges, drawn in the plane with $f$ faces. There are two cases.
+
+> **NOTE:**
 >
-> *Case 1:* $G$ is a [tree](../chapters/trees.llms.md#def-tree). By [Theorem: A tree with](../chapters/rooted-trees.llms.md#thm-tree-edges) $n$ vertices has $n - 1$ edges, $G$ has $n - 1$ edges, so $n = k + 2$. A tree has no cycle to enclose a region, so its drawing has one face [\[1\]](#ref-koltun2008cs103x), proof of Theorem 17.2.1. Then
+> *Proof* (continued). *Case 1:* $G$ is a [tree](../chapters/trees.llms.md#def-tree). By [Theorem: A tree with](../chapters/rooted-trees.llms.md#thm-tree-edges) $n$ vertices has $n - 1$ edges, $G$ has $n - 1$ edges, so $n = k + 2$. A tree has no cycle to enclose a region, so its drawing has one [face](#def-face) [\[1, proof of Theorem 17.2.1\]](#ref-koltun2008cs103x). Then
 >
 > $$n - \mathopen{}\left(k + 1\right)\mathclose{} + f = \mathopen{}\left(k + 2\right)\mathclose{} - \mathopen{}\left(k + 1\right)\mathclose{} + 1 = 2.
-> \tag{2}$$
+> \tag{4}$$
+
+> **NOTE:**
 >
-> *Case 2:* $G$ is not a tree. $G$ is connected, so by the definition of a [tree](../chapters/trees.llms.md#def-tree) it has a [cycle](../chapters/walks.llms.md#def-graph-cycle) $C$. Let $e$ be an edge of $C$, with endpoints $u$ and $v$, and let $G'$ be $G$ with $e$ removed, drawn as in $G$ without the curve of $e$.
+> *Proof* (continued). *Case 2:* $G$ is not a tree. $G$ is connected, so by the definition of a [tree](../chapters/trees.llms.md#def-tree) it has a [cycle](../chapters/walks.llms.md#def-graph-cycle) $C$. Let $e$ be an edge of $C$, with endpoints $u$ and $v$, and let $G'$ be $G$ with $e$ removed, drawn as in $G$ without the curve of $e$.
 >
 > $G'$ is connected. A walk in $G$ that uses $e$ can go around the rest of $C$ from $u$ to $v$ instead, so every two vertices of $G'$ are still joined by a walk.
+
+> **NOTE:**
 >
-> By [Corollary 1](#cor-cycle-edge-faces), $e$ is on the boundary of two different faces of $G$. Removing the curve of $e$ joins those two faces into one and leaves the other faces as they were, so the drawing of $G'$ has $f - 1$ faces.
+> *Proof* (continued). By [Corollary 1](#cor-cycle-edge-faces), $e$ is on the boundary of two different faces of $G$. Removing the curve of $e$ joins those two faces into one and leaves the other faces as they were, so the drawing of $G'$ has $f - 1$ faces.
 >
 > $G'$ is connected, with $n$ vertices and $k$ edges, so the induction hypothesis gives
 >
@@ -119,9 +135,9 @@ Last modified: 2026-12-25 10:42:49 (PST)
 > 2 &= n - k + \mathopen{}\left(f - 1\right)\mathclose{}
 > \\&= n - \mathopen{}\left(k + 1\right)\mathclose{} + f.
 > \end{aligned}
-> \tag{3}$$
+> \tag{5}$$
 >
-> In both cases [Equation 1](#eq-euler-formula) holds for $G$.
+> In both cases [Equation 3](#eq-euler-formula) holds for $G$.
 
 > **NOTE:**
 >
@@ -146,10 +162,10 @@ Last modified: 2026-12-25 10:42:49 (PST)
 
 > **NOTE:**
 >
-> **Theorem 3 (A simple planar graph with** $n \ge 3$ vertices has at most $3n - 6$ edges) Let $G$ be a [simple](../chapters/graphs.llms.md#def-simple-graph) [planar graph](#def-planar-graph) with $n \ge 3$ vertices and $m$ [edges](../chapters/graphs.llms.md#def-graph-vertices-edges). Then [\[1\]](#ref-koltun2008cs103x), Theorem 17.2.2(a)
+> **Theorem 3 (A simple planar graph with** $n \ge 3$ vertices has at most $3n - 6$ edges) Let $G$ be a [simple](../chapters/graphs.llms.md#def-simple-graph) [planar graph](#def-planar-graph) with $m$ [edges](../chapters/graphs.llms.md#def-graph-vertices-edges) and $n$ [vertices](../chapters/graphs.llms.md#def-graph-vertices-edges), where $n$ is at least 3. Then the number of edges is at most 6 less than three times the number of vertices [\[1, Theorem 17.2.2(a)\]](#ref-koltun2008cs103x):
 >
 > $$m \le 3n - 6.
-> \tag{4}$$
+> \tag{6}$$
 
 > **NOTE:**
 >
@@ -160,27 +176,35 @@ Last modified: 2026-12-25 10:42:49 (PST)
 > Otherwise $G$ has a [cycle](../chapters/walks.llms.md#def-graph-cycle). Take a [plane drawing](#def-planar-graph) of $G$ with $f$ [faces](#def-face), and for each face $t$ let $\alpha(t)$ be the number of edges on its boundary. Each edge is on the boundary of at most two faces, so
 >
 > $$\sum_t \alpha(t) \le 2m.
-> \tag{5}$$
+> \tag{7}$$
+
+> **NOTE:**
 >
-> The boundary of each face contains a cycle of $G$ [\[1\]](#ref-koltun2008cs103x), proof of Proposition 17.2.3. $G$ is simple, so it has no [loops](../chapters/graphs.llms.md#def-graph-loop) and no [parallel edges](../chapters/graphs.llms.md#def-parallel-edges), and each of its cycles has at least three edges. So $\alpha(t) \ge 3$ for every face $t$, and
+> *Proof* (continued). The boundary of each [face](#def-face) contains a [cycle](../chapters/walks.llms.md#def-graph-cycle) of $G$ [\[1, proof of Proposition 17.2.3\]](#ref-koltun2008cs103x). $G$ is simple, so it has no [loops](../chapters/graphs.llms.md#def-graph-loop) and no [parallel edges](../chapters/graphs.llms.md#def-parallel-edges), and each of its cycles has at least three edges. So $\alpha(t) \ge 3$ for every face $t$, and
 >
 > $$3f \le \sum_t \alpha(t) \le 2m.
-> \tag{6}$$
+> \tag{8}$$
+
+> **NOTE:**
 >
-> By [Euler’s formula](#thm-euler-formula), $f = 2 - n + m$. Putting this into [Equation 6](#eq-face-edge-count) gives
+> *Proof* (continued). By [Euler’s formula](#thm-euler-formula), $f = 2 - n + m$. Putting this into [Equation 8](#eq-face-edge-count) gives
 >
 > $$\begin{aligned}
 > 3\mathopen{}\left(2 - n + m\right)\mathclose{} &\le 2m
 > \\6 - 3n + 3m &\le 2m
 > \\m &\le 3n - 6.
 > \end{aligned}
-> \tag{7}$$
->
-> If $G$ is not connected, adding an edge between two of its [connected components](../chapters/walks.llms.md#def-connected-component) keeps it simple and can be drawn without crossings [\[1\]](#ref-koltun2008cs103x), proof of Theorem 17.2.2. Adding such edges until the graph is connected gives a connected simple planar graph with the same $n$ vertices and at least $m$ edges. That graph has at most $3n - 6$ edges, by the connected case, so $m \le 3n - 6$.
+> \tag{9}$$
 
 > **NOTE:**
 >
-> **Corollary 2 (**$K_5$ is not planar) The [complete graph](../chapters/special-graphs.llms.md#def-complete-graph) $K_5$ is not [planar](#def-planar-graph) [\[1, Sec. 17.2\]](#ref-koltun2008cs103x).
+> *Proof* (continued). If $G$ is not connected, adding an edge between two of its [connected components](../chapters/walks.llms.md#def-connected-component) keeps it [simple](../chapters/graphs.llms.md#def-simple-graph) and can be drawn without crossings [\[1, proof of Theorem 17.2.2\]](#ref-koltun2008cs103x). Adding such edges until the graph is connected gives a connected simple planar graph with the same $n$ vertices and at least $m$ edges. That graph has at most $3n - 6$ edges, by the connected case, so $m \le 3n - 6$.
+
+> **NOTE:**
+>
+> **Corollary 2 (**$K_5$ is not planar)  
+>
+> The [complete graph](../chapters/special-graphs.llms.md#def-complete-graph) $K_5$ is not [planar](#def-planar-graph) [\[1, Sec. 17.2\]](#ref-koltun2008cs103x). This result follows from [Theorem 3](#thm-planar-edge-bound).
 
 > **NOTE:**
 >
@@ -200,23 +224,27 @@ Last modified: 2026-12-25 10:42:49 (PST)
 
 > **NOTE:**
 >
-> **Theorem 4 (A simple planar graph with no 3-cycle has at most** $2n - 4$ edges) Let $G$ be a [simple](../chapters/graphs.llms.md#def-simple-graph) [planar graph](#def-planar-graph) with $n \ge 3$ vertices and $m$ [edges](../chapters/graphs.llms.md#def-graph-vertices-edges), and no [cycle](../chapters/walks.llms.md#def-graph-cycle) of three edges. Then [\[1\]](#ref-koltun2008cs103x), Proposition 17.2.3
+> **Theorem 4 (A simple planar graph with** $n \ge 3$ vertices and no 3-cycle has at most $2n - 4$ edges) Let $G$ be a [simple](../chapters/graphs.llms.md#def-simple-graph) [planar graph](#def-planar-graph) with $m$ [edges](../chapters/graphs.llms.md#def-graph-vertices-edges) and $n$ [vertices](../chapters/graphs.llms.md#def-graph-vertices-edges), where $n$ is at least 3, and with no [cycle](../chapters/walks.llms.md#def-graph-cycle) of three edges. Then the number of edges is at most 4 less than twice the number of vertices [\[1, Proposition 17.2.3\]](#ref-koltun2008cs103x):
 >
 > $$m \le 2n - 4.
-> \tag{8}$$
+> \tag{10}$$
 
 > **NOTE:**
 >
 > *Proof*. The proof follows the proof of [Theorem 3](#thm-planar-edge-bound), with 4 in place of 3. As there, adding edges between [connected components](../chapters/walks.llms.md#def-connected-component) reduces the claim to a [connected](../chapters/walks.llms.md#def-connected) $G$. Such an edge joins two vertices with no walk between them, so it lies on no cycle and makes no 3-cycle.
 >
 > If $G$ is a [tree](../chapters/trees.llms.md#def-tree), then $m = n - 1$ by [Theorem: A tree with](../chapters/rooted-trees.llms.md#thm-tree-edges) $n$ vertices has $n - 1$ edges, and $2n - 4 - \mathopen{}\left(n - 1\right)\mathclose{} = n - 3 \ge 0$, so $m \le 2n - 4$.
+
+> **NOTE:**
 >
-> Otherwise, take a [plane drawing](#def-planar-graph) of $G$ with $f$ [faces](#def-face), and let $\alpha(t)$ be the number of edges on the boundary of face $t$. The boundary of each face contains a cycle of $G$. $G$ is simple and has no cycle of three edges, so each of its cycles has at least four edges, and $\alpha(t) \ge 4$. Each edge is on the boundary of at most two faces, so
+> *Proof* (continued). Otherwise, take a [plane drawing](#def-planar-graph) of $G$ with $f$ [faces](#def-face), and let $\alpha(t)$ be the number of edges on the boundary of face $t$. The boundary of each face contains a cycle of $G$. $G$ is simple and has no cycle of three edges, so each of its cycles has at least four edges, and $\alpha(t) \ge 4$. Each edge is on the boundary of at most two faces, so
 >
 > $$4f \le \sum_t \alpha(t) \le 2m.
-> \tag{9}$$
+> \tag{11}$$
+
+> **NOTE:**
 >
-> By [Euler’s formula](#thm-euler-formula), $f = 2 - n + m$, so
+> *Proof* (continued). By [Euler’s formula](#thm-euler-formula), $f = 2 - n + m$, so
 >
 > $$\begin{aligned}
 > 4\mathopen{}\left(2 - n + m\right)\mathclose{} &\le 2m
@@ -224,11 +252,13 @@ Last modified: 2026-12-25 10:42:49 (PST)
 > \\2m &\le 4n - 8
 > \\m &\le 2n - 4.
 > \end{aligned}
-> \tag{10}$$
+> \tag{12}$$
 
 > **NOTE:**
 >
-> **Corollary 3 (**$K_{3,3}$ is not planar) The [complete bipartite graph](#def-complete-bipartite) $K_{3,3}$ is not [planar](#def-planar-graph) [\[1\]](#ref-koltun2008cs103x), Theorem 17.2.4.
+> **Corollary 3 (**$K_{3,3}$ is not planar)  
+>
+> The [complete bipartite graph](#def-complete-bipartite) $K_{3,3}$ is not [planar](#def-planar-graph) [\[1, Theorem 17.2.4\]](#ref-koltun2008cs103x). This result follows from [Theorem 4](#thm-triangle-free-edge-bound).
 
 > **NOTE:**
 >
@@ -238,7 +268,7 @@ Last modified: 2026-12-25 10:42:49 (PST)
 
 > **NOTE:**
 >
-> *Remark 2* (Every nonplanar graph contains $K_5$ or $K_{3,3}$ in a stretched form). Replacing an edge by a path of two edges through a new vertex is called *subdividing* it. Kuratowski’s theorem says that a graph is [planar](#def-planar-graph) exactly when it has no [subgraph](../chapters/special-graphs.llms.md#def-subgraph) that can be made from $K_5$ or $K_{3,3}$ by subdividing edges [\[1\]](#ref-koltun2008cs103x), Theorem 17.2.6. So [Corollary 2](#cor-k5-nonplanar) and [Corollary 3](#cor-k33-nonplanar) find the only two obstacles to planarity. These notes do not prove the theorem.
+> *Remark 2* (Every nonplanar graph contains $K_5$ or $K_{3,3}$ in a stretched form). Replacing an edge by a path of two edges through a new vertex is called *subdividing* it. Kuratowski’s theorem says that a graph is [planar](#def-planar-graph) exactly when it has no [subgraph](../chapters/special-graphs.llms.md#def-subgraph) that can be made from $K_5$ or $K_{3,3}$ by subdividing edges [\[1, Theorem 17.2.6\]](#ref-koltun2008cs103x). So [Corollary 2](#cor-k5-nonplanar) and [Corollary 3](#cor-k33-nonplanar) find the only two obstacles to planarity. These notes do not prove the theorem.
 
 > **NOTE:**
 >
@@ -266,11 +296,16 @@ Last modified: 2026-12-25 10:42:49 (PST)
 
 > **NOTE:**
 >
-> **Corollary 4 (A simple planar graph has a vertex of degree at most 5)** Every [simple](../chapters/graphs.llms.md#def-simple-graph) [planar graph](#def-planar-graph) has a vertex whose [degree](../chapters/graphs.llms.md#def-degree) is at most 5 [\[1\]](#ref-koltun2008cs103x), Theorem 17.2.2(b).
+> **Corollary 4 (A simple planar graph has a vertex of degree at most 5)** Every [simple](../chapters/graphs.llms.md#def-simple-graph) [planar graph](#def-planar-graph) $G = (V, E)$ has a [vertex](../chapters/graphs.llms.md#def-graph-vertices-edges) whose [degree](../chapters/graphs.llms.md#def-degree) is at most 5 [\[1, Theorem 17.2.2(b)\]](#ref-koltun2008cs103x):
+>
+> $$\exists v \in V : \deg(v) \le 5.
+> \tag{13}$$
+>
+> This result follows from [Theorem 3](#thm-planar-edge-bound).
 
 > **NOTE:**
 >
-> *Proof*. Let $G = (V, E)$ have $n$ vertices and $m$ edges. If $n \le 2$, every vertex has degree at most 1, since $G$ has no loops and no parallel edges.
+> *Proof*. Let $G$ have $n$ [vertices](../chapters/graphs.llms.md#def-graph-vertices-edges) and $m$ [edges](../chapters/graphs.llms.md#def-graph-vertices-edges). If $n \le 2$, every vertex has degree at most 1, since $G$ has no loops and no parallel edges.
 >
 > Suppose $n \ge 3$. By the [handshake theorem](../chapters/graphs.llms.md#thm-handshake) and [Theorem 3](#thm-planar-edge-bound),
 >
@@ -279,16 +314,16 @@ Last modified: 2026-12-25 10:42:49 (PST)
 > \\&\le 2\mathopen{}\left(3n - 6\right)\mathclose{}
 > \\&= 6n - 12.
 > \end{aligned}
-> \tag{11}$$
+> \tag{14}$$
 >
 > If every vertex had degree at least 6, the sum would be at least $6n$, and $6n \le 6n - 12$ is false. So some vertex has degree at most 5.
 
 > **NOTE:**
 >
-> **Theorem 5 (Every simple planar graph is 6-colorable)** Every [simple](../chapters/graphs.llms.md#def-simple-graph) [planar graph](#def-planar-graph) $G$ is [6-colorable](../chapters/coloring-matchings.llms.md#def-coloring) [\[1\]](#ref-koltun2008cs103x), Theorem 17.3.1, so its [chromatic number](../chapters/coloring-matchings.llms.md#def-chromatic-number) satisfies
+> **Theorem 5 (Every simple planar graph is 6-colorable)** Every [simple](../chapters/graphs.llms.md#def-simple-graph) [planar graph](#def-planar-graph) $G$ is [6-colorable](../chapters/coloring-matchings.llms.md#def-coloring) [\[1, Theorem 17.3.1\]](#ref-koltun2008cs103x), so its [chromatic number](../chapters/coloring-matchings.llms.md#def-chromatic-number) satisfies
 >
 > $$\chi(G) \le 6.
-> \tag{12}$$
+> \tag{15}$$
 
 > **NOTE:**
 >
@@ -297,8 +332,10 @@ Last modified: 2026-12-25 10:42:49 (PST)
 > If $n = 1$, then $G$ has no edges, since it has no loops, and giving its vertex color 1 is a 6-coloring.
 >
 > Suppose $n \ge 1$, and that every simple planar graph with $n$ vertices is 6-colorable. Let $G$ be a simple planar graph with $n + 1$ vertices. By [Corollary 4](#cor-planar-degree-five), $G$ has a vertex $v$ with $\deg(v) \le 5$. Let $G'$ be the [subgraph](../chapters/special-graphs.llms.md#def-subgraph) left after removing $v$ and the edges that have $v$ as an endpoint. $G'$ is simple, and it is planar, since erasing $v$ and its edges from a plane drawing of $G$ leaves a plane drawing of $G'$. So the induction hypothesis gives a 6-coloring $c'$ of $G'$.
+
+> **NOTE:**
 >
-> Give each vertex other than $v$ its color in $c'$. $v$ has at most 5 [neighbors](../chapters/graphs.llms.md#def-adjacent), which use at most 5 of the 6 colors, so some color is used by none of them, and $v$ gets that color. Every edge of $G$ either lies in $G'$, where $c'$ colors its ends differently, or joins $v$ to a neighbor, whose color differs from the color of $v$. So this is a 6-coloring of $G$.
+> *Proof* (continued). Give each vertex other than $v$ its color in $c'$. $v$ has at most 5 [neighbors](../chapters/graphs.llms.md#def-adjacent), which use at most 5 of the 6 colors, so some color is used by none of them, and $v$ gets that color. Every edge of $G$ either lies in $G'$, where $c'$ colors its ends differently, or joins $v$ to a neighbor, whose color differs from the color of $v$. So this is a 6-coloring of $G$.
 
 > **NOTE:**
 >

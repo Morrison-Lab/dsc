@@ -339,7 +339,7 @@
 <div class="quarto-title-authors">
 </div>
 
-  <p class="date">Last modified: 2026-12-25 10:42:49 (PST)</p>
+  <p class="date">Last modified: 2026-12-25 10:53:12 (PST)</p>
 </section><section class="slide level2"><div class="callout callout-note callout-titled callout-style-simple">
 <div class="callout-body">
 <div class="callout-title">
@@ -404,22 +404,57 @@ Figure&nbsp;1: A drawing of <span class="math inline">\(K_4\)</span> in which no
 <p><span class="theorem-title"><strong>Example 1 (The faces of a drawing of <span class="math inline">\(K_4\)</span>)</strong></span> The drawing of <span class="math inline">\(K_4\)</span> in <a href="#/fig-k4-plane" class="quarto-xref">Figure&nbsp;1</a> has four <a href="#/def-face">faces</a>: the three triangles <span class="math inline">\(abd\)</span>, <span class="math inline">\(bcd\)</span> and <span class="math inline">\(acd\)</span> inside the outer triangle, and the outer face, outside the triangle <span class="math inline">\(abc\)</span>. A point inside one of the small triangles cannot reach any other face without crossing one of the segments.</p>
 </div>
 </section><section class="slide level2"><div id="thm-jordan-curve" class="theorem">
-<p><span class="theorem-title"><strong>Theorem 1 (The Jordan curve theorem: a drawn cycle has two faces)</strong></span> A <a href="#/def-planar-graph">plane drawing</a> of a <a href="../chapters/walks.html#def-graph-cycle">cycle</a> has exactly two <a href="#/def-face">faces</a>, one bounded and one unbounded, and the drawing is the boundary of both <span class="citation" data-cites="koltun2008cs103x"><a href="#/references" role="doc-biblioref" onclick="">[1]</a>, Theorem 17.1.1</span>.</p>
+<p><span class="theorem-title"><strong>Theorem 1 (The Jordan curve theorem: a drawn cycle has two faces<!-- check-exercise-before-result: allow -->)</strong></span> A <a href="#/def-planar-graph">plane drawing</a> of a <a href="../chapters/walks.html#def-graph-cycle">cycle</a> has exactly two <a href="#/def-face">faces</a>, one bounded and one unbounded, and the drawing is the boundary of both <span class="citation" data-cites="koltun2008cs103x"><a href="#/references" role="doc-biblioref" onclick="">[1, Theorem 17.1.1]</a></span>. Let <span class="math inline">\(f\)</span> denote the number of faces. Then</p>
+<p><span id="eq-jordan-curve"><span class="math display">\[
+f = 2.
+\tag{1}\]</span></span></p>
 </div>
 </section><section class="slide level2"><div id="rem-jordan-curve-proof" class="proof remark">
 <p><span class="proof-title"><em>Remark 1</em> (Why the Jordan curve theorem is stated without proof). </span>The theorem looks obvious, but a curve can wind and wiggle a great deal, and a proof that covers every curve is hard <span class="citation" data-cites="koltun2008cs103x"><a href="#/references" role="doc-biblioref" onclick="">[1, Sec. 17.1]</a></span>. These notes use the theorem without proving it.</p>
 </div>
 </section><section class="slide level2"><div id="cor-cycle-edge-faces" class="theorem corollary">
-<p><span class="theorem-title"><strong>Corollary 1 (An edge on a cycle borders two faces)</strong></span> In a <a href="#/def-planar-graph">plane drawing</a> of a <a href="../chapters/graphs.html#def-graph-vertices-edges">graph</a>, an <a href="../chapters/graphs.html#def-graph-vertices-edges">edge</a> that lies on a <a href="../chapters/walks.html#def-graph-cycle">cycle</a> is on the boundary of exactly two different <a href="#/def-face">faces</a> <span class="citation" data-cites="koltun2008cs103x"><a href="#/references" role="doc-biblioref" onclick="">[1]</a>, Corollary 17.1.2</span>. These notes use it without proof, as they do <a href="#/thm-jordan-curve" class="quarto-xref">Theorem&nbsp;1</a>, which it follows from.</p>
+<p><span class="theorem-title"><strong>Corollary 1 (An edge on a cycle is on the boundary of two faces<!-- check-exercise-before-result: allow -->)</strong></span> In a <a href="#/def-planar-graph">plane drawing</a> of a <a href="../chapters/graphs.html#def-graph-vertices-edges">graph</a>, an <a href="../chapters/graphs.html#def-graph-vertices-edges">edge</a> <span class="math inline">\(e\)</span> that lies on a <a href="../chapters/walks.html#def-graph-cycle">cycle</a> is on the boundary of exactly two different <a href="#/def-face">faces</a> <span class="citation" data-cites="koltun2008cs103x"><a href="#/references" role="doc-biblioref" onclick="">[1, Corollary 17.1.2]</a></span>:</p>
+<p><span id="eq-cycle-edge-faces"><span class="math display">\[
+{\mathopen{}\left|{{\mathopen{}\left\{t : \text{face } t \text{ has } e \text{ on its boundary}\right\}\mathclose{}}}\right|\mathclose{}} = 2.
+\tag{2}\]</span></span></p>
+<p>This corollary follows from <a href="#/thm-jordan-curve" class="quarto-xref">Theorem&nbsp;1</a>. These notes use both results without proof.</p>
 </div>
 </section></section><section><section id="sec-euler-formula" class="title-slide slide level1 center" data-number="2"><h1>
 <span class="header-section-number">2</span> Euler’s formula</h1>
 
 </section><section class="slide level2"><div id="thm-euler-formula" class="theorem">
-<p><span class="theorem-title"><strong>Theorem 2 (Euler’s formula: vertices minus edges plus faces is 2)</strong></span> Let <span class="math inline">\(G\)</span> be a <a href="../chapters/walks.html#def-connected">connected graph</a> with <span class="math inline">\(n\)</span> vertices and <span class="math inline">\(m\)</span> <a href="../chapters/graphs.html#def-graph-vertices-edges">edges</a>, and take a <a href="#/def-planar-graph">plane drawing</a> of <span class="math inline">\(G\)</span> with <span class="math inline">\(f\)</span> <a href="#/def-face">faces</a>. Then <span class="citation" data-cites="koltun2008cs103x"><a href="#/references" role="doc-biblioref" onclick="">[1]</a>, Theorem 17.2.1</span></p>
+<p><span class="theorem-title"><strong>Theorem 2 (Euler’s formula: in a plane drawing of a connected graph, vertices minus edges plus faces is 2<!-- check-exercise-before-result: allow -->)</strong></span> &nbsp;</p>
+<!-- local-definition-ok: mds uses this id for Euler's formula for complex exponentials, a different result -->
+<p>Let <span class="math inline">\(G\)</span> be a <a href="../chapters/walks.html#def-connected">connected graph</a> with <span class="math inline">\(n\)</span> vertices and <span class="math inline">\(m\)</span> <a href="../chapters/graphs.html#def-graph-vertices-edges">edges</a>, and take a <a href="#/def-planar-graph">plane drawing</a> of <span class="math inline">\(G\)</span> with <span class="math inline">\(f\)</span> <a href="#/def-face">faces</a>. Then the number of vertices, minus the number of edges, plus the number of faces, is 2 <span class="citation" data-cites="koltun2008cs103x"><a href="#/references" role="doc-biblioref" onclick="">[1, Theorem 17.2.1]</a></span>:</p>
 <p><span id="eq-euler-formula"><span class="math display">\[
 n - m + f = 2.
-\tag{1}\]</span></span></p>
+\tag{3}\]</span></span></p>
+</div>
+</section><section class="slide level2"><div class="proof">
+<p><span class="proof-title"><em>Proof</em>. </span>The proof is by <a href="https://morrison-lab.github.io/mcs/chapters/induction.html#def-proof-by-induction" class="cross-site-xref">induction</a> on the number <span class="math inline">\(m\)</span> of edges.</p>
+<p>If <span class="math inline">\(m = 0\)</span>, then <span class="math inline">\(G\)</span> has one vertex, since a walk between two different vertices would need an edge. The drawing is one point, which leaves the whole rest of the plane as one face. So <span class="math inline">\(n - m + f = 1 - 0 + 1 = 2\)</span>.</p>
+<p>Suppose <span class="math inline">\(k \ge 0\)</span>, and that <a href="#/eq-euler-formula" class="quarto-xref">Equation&nbsp;3</a> holds for every connected graph with <span class="math inline">\(k\)</span> edges and every plane drawing of it. Let <span class="math inline">\(G\)</span> be a connected graph with <span class="math inline">\(n\)</span> vertices and <span class="math inline">\(k + 1\)</span> edges, drawn in the plane with <span class="math inline">\(f\)</span> faces. There are two cases.</p>
+</div>
+</section><section class="slide level2"><div class="proof">
+<p><span class="proof-title"><em>Proof</em> (continued). </span><em>Case 1: <span class="math inline">\(G\)</span> is a <a href="../chapters/trees.html#def-tree">tree</a>.</em> By <a href="../chapters/rooted-trees.html#thm-tree-edges">Theorem: A tree with <span class="math inline">\(n\)</span> vertices has <span class="math inline">\(n - 1\)</span> edges</a>, <span class="math inline">\(G\)</span> has <span class="math inline">\(n - 1\)</span> edges, so <span class="math inline">\(n = k + 2\)</span>. A tree has no cycle to enclose a region, so its drawing has one <a href="#/def-face">face</a> <span class="citation" data-cites="koltun2008cs103x"><a href="#/references" role="doc-biblioref" onclick="">[1, proof of Theorem 17.2.1]</a></span>. Then</p>
+<p><span id="eq-euler-formula-tree"><span class="math display">\[
+n - \mathopen{}\left(k + 1\right)\mathclose{} + f = \mathopen{}\left(k + 2\right)\mathclose{} - \mathopen{}\left(k + 1\right)\mathclose{} + 1 = 2.
+\tag{4}\]</span></span></p>
+</div>
+</section><section class="slide level2"><div class="proof">
+<p><span class="proof-title"><em>Proof</em> (continued). </span><em>Case 2: <span class="math inline">\(G\)</span> is not a tree.</em> <span class="math inline">\(G\)</span> is connected, so by the definition of a <a href="../chapters/trees.html#def-tree">tree</a> it has a <a href="../chapters/walks.html#def-graph-cycle">cycle</a> <span class="math inline">\(C\)</span>. Let <span class="math inline">\(e\)</span> be an edge of <span class="math inline">\(C\)</span>, with endpoints <span class="math inline">\(u\)</span> and <span class="math inline">\(v\)</span>, and let <span class="math inline">\(G'\)</span> be <span class="math inline">\(G\)</span> with <span class="math inline">\(e\)</span> removed, drawn as in <span class="math inline">\(G\)</span> without the curve of <span class="math inline">\(e\)</span>.</p>
+<p><span class="math inline">\(G'\)</span> is connected. A walk in <span class="math inline">\(G\)</span> that uses <span class="math inline">\(e\)</span> can go around the rest of <span class="math inline">\(C\)</span> from <span class="math inline">\(u\)</span> to <span class="math inline">\(v\)</span> instead, so every two vertices of <span class="math inline">\(G'\)</span> are still joined by a walk.</p>
+</div>
+</section><section class="slide level2"><div class="proof">
+<p><span class="proof-title"><em>Proof</em> (continued). </span>By <a href="#/cor-cycle-edge-faces" class="quarto-xref">Corollary&nbsp;1</a>, <span class="math inline">\(e\)</span> is on the boundary of two different faces of <span class="math inline">\(G\)</span>. Removing the curve of <span class="math inline">\(e\)</span> joins those two faces into one and leaves the other faces as they were, so the drawing of <span class="math inline">\(G'\)</span> has <span class="math inline">\(f - 1\)</span> faces.</p>
+<p><span class="math inline">\(G'\)</span> is connected, with <span class="math inline">\(n\)</span> vertices and <span class="math inline">\(k\)</span> edges, so the induction hypothesis gives</p>
+<p><span id="eq-euler-formula-cycle"><span class="math display">\[
+\begin{aligned}
+2 &amp;= n - k + \mathopen{}\left(f - 1\right)\mathclose{}
+\\&amp;= n - \mathopen{}\left(k + 1\right)\mathclose{} + f.
+\end{aligned}
+\tag{5}\]</span></span></p>
+<p>In both cases <a href="#/eq-euler-formula" class="quarto-xref">Equation&nbsp;3</a> holds for <span class="math inline">\(G\)</span>.</p>
 </div>
 </section><section class="slide level2"><div id="exm-euler-formula-faces" class="theorem example">
 <p><span class="theorem-title"><strong>Example 2 (Checking Euler’s formula on <span class="math inline">\(K_4\)</span> and on a tree)</strong></span> &nbsp;</p>
@@ -440,13 +475,45 @@ n - m + f = 2.
 <span class="header-section-number">3</span> Graphs that are not planar</h1>
 
 </section><section class="slide level2"><div id="thm-planar-edge-bound" class="theorem">
-<p><span class="theorem-title"><strong>Theorem 3 (A simple planar graph with <span class="math inline">\(n \ge 3\)</span> vertices has at most <span class="math inline">\(3n - 6\)</span> edges)</strong></span> Let <span class="math inline">\(G\)</span> be a <a href="../chapters/graphs.html#def-simple-graph">simple</a> <a href="#/def-planar-graph">planar graph</a> with <span class="math inline">\(n \ge 3\)</span> vertices and <span class="math inline">\(m\)</span> <a href="../chapters/graphs.html#def-graph-vertices-edges">edges</a>. Then <span class="citation" data-cites="koltun2008cs103x"><a href="#/references" role="doc-biblioref" onclick="">[1]</a>, Theorem 17.2.2(a)</span></p>
+<p><span class="theorem-title"><strong>Theorem 3 (A simple planar graph with <span class="math inline">\(n \ge 3\)</span> vertices has at most <span class="math inline">\(3n - 6\)</span> edges<!-- check-exercise-before-result: allow -->)</strong></span> Let <span class="math inline">\(G\)</span> be a <a href="../chapters/graphs.html#def-simple-graph">simple</a> <a href="#/def-planar-graph">planar graph</a> with <span class="math inline">\(m\)</span> <a href="../chapters/graphs.html#def-graph-vertices-edges">edges</a> and <span class="math inline">\(n\)</span> <a href="../chapters/graphs.html#def-graph-vertices-edges">vertices</a>, where <span class="math inline">\(n\)</span> is at least 3. Then the number of edges is at most 6 less than three times the number of vertices <span class="citation" data-cites="koltun2008cs103x"><a href="#/references" role="doc-biblioref" onclick="">[1, Theorem 17.2.2(a)]</a></span>:</p>
 <p><span id="eq-planar-edge-bound"><span class="math display">\[
 m \le 3n - 6.
-\tag{2}\]</span></span></p>
+\tag{6}\]</span></span></p>
+</div>
+</section><section class="slide level2"><div class="proof">
+<p><span class="proof-title"><em>Proof</em>. </span>Suppose first that <span class="math inline">\(G\)</span> is <a href="../chapters/walks.html#def-connected">connected</a>.</p>
+<p>If <span class="math inline">\(G\)</span> is a <a href="../chapters/trees.html#def-tree">tree</a>, then <span class="math inline">\(m = n - 1\)</span> by <a href="../chapters/rooted-trees.html#thm-tree-edges">Theorem: A tree with <span class="math inline">\(n\)</span> vertices has <span class="math inline">\(n - 1\)</span> edges</a>, and <span class="math inline">\(3n - 6 - \mathopen{}\left(n - 1\right)\mathclose{} = 2n - 5 \ge 1\)</span> since <span class="math inline">\(n \ge 3\)</span>, so <span class="math inline">\(m \le 3n - 6\)</span>.</p>
+<p>Otherwise <span class="math inline">\(G\)</span> has a <a href="../chapters/walks.html#def-graph-cycle">cycle</a>. Take a <a href="#/def-planar-graph">plane drawing</a> of <span class="math inline">\(G\)</span> with <span class="math inline">\(f\)</span> <a href="#/def-face">faces</a>, and for each face <span class="math inline">\(t\)</span> let <span class="math inline">\(\alpha(t)\)</span> be the number of edges on its boundary. Each edge is on the boundary of at most two faces, so</p>
+<p><span id="eq-face-edge-count-upper"><span class="math display">\[
+\sum_t \alpha(t) \le 2m.
+\tag{7}\]</span></span></p>
+</div>
+</section><section class="slide level2"><div class="proof">
+<p><span class="proof-title"><em>Proof</em> (continued). </span>The boundary of each <a href="#/def-face">face</a> contains a <a href="../chapters/walks.html#def-graph-cycle">cycle</a> of <span class="math inline">\(G\)</span> <span class="citation" data-cites="koltun2008cs103x"><a href="#/references" role="doc-biblioref" onclick="">[1, proof of Proposition 17.2.3]</a></span>. <span class="math inline">\(G\)</span> is simple, so it has no <a href="../chapters/graphs.html#def-graph-loop">loops</a> and no <a href="../chapters/graphs.html#def-parallel-edges">parallel edges</a>, and each of its cycles has at least three edges. So <span class="math inline">\(\alpha(t) \ge 3\)</span> for every face <span class="math inline">\(t\)</span>, and</p>
+<p><span id="eq-face-edge-count"><span class="math display">\[
+3f \le \sum_t \alpha(t) \le 2m.
+\tag{8}\]</span></span></p>
+</div>
+</section><section class="slide level2"><div class="proof">
+<p><span class="proof-title"><em>Proof</em> (continued). </span>By <a href="#/thm-euler-formula">Euler’s formula</a>, <span class="math inline">\(f = 2 - n + m\)</span>. Putting this into <a href="#/eq-face-edge-count" class="quarto-xref">Equation&nbsp;8</a> gives</p>
+<p><span id="eq-planar-edge-bound-steps"><span class="math display">\[
+\begin{aligned}
+3\mathopen{}\left(2 - n + m\right)\mathclose{} &amp;\le 2m
+\\6 - 3n + 3m &amp;\le 2m
+\\m &amp;\le 3n - 6.
+\end{aligned}
+\tag{9}\]</span></span></p>
+</div>
+</section><section class="slide level2"><div class="proof">
+<p><span class="proof-title"><em>Proof</em> (continued). </span>If <span class="math inline">\(G\)</span> is not connected, adding an edge between two of its <a href="../chapters/walks.html#def-connected-component">connected components</a> keeps it <a href="../chapters/graphs.html#def-simple-graph">simple</a> and can be drawn without crossings <span class="citation" data-cites="koltun2008cs103x"><a href="#/references" role="doc-biblioref" onclick="">[1, proof of Theorem 17.2.2]</a></span>. Adding such edges until the graph is connected gives a connected simple planar graph with the same <span class="math inline">\(n\)</span> vertices and at least <span class="math inline">\(m\)</span> edges. That graph has at most <span class="math inline">\(3n - 6\)</span> edges, by the connected case, so <span class="math inline">\(m \le 3n - 6\)</span>.</p>
 </div>
 </section><section class="slide level2"><div id="cor-k5-nonplanar" class="theorem corollary">
-<p><span class="theorem-title"><strong>Corollary 2 (<span class="math inline">\(K_5\)</span> is not planar)</strong></span> The <a href="../chapters/special-graphs.html#def-complete-graph">complete graph</a> <span class="math inline">\(K_5\)</span> is not <a href="#/def-planar-graph">planar</a> <span class="citation" data-cites="koltun2008cs103x"><a href="#/references" role="doc-biblioref" onclick="">[1, Sec. 17.2]</a></span>.</p>
+<p><span class="theorem-title"><strong>Corollary 2 (<span class="math inline">\(K_5\)</span> is not planar<!-- check-exercise-before-result: allow -->)</strong></span> &nbsp;</p>
+<!-- check-result-titles: allow-statement: the statement is that no plane drawing exists, which has no symbol in these notes -->
+<p>The <a href="../chapters/special-graphs.html#def-complete-graph">complete graph</a> <span class="math inline">\(K_5\)</span> is not <a href="#/def-planar-graph">planar</a> <span class="citation" data-cites="koltun2008cs103x"><a href="#/references" role="doc-biblioref" onclick="">[1, Sec. 17.2]</a></span>. This result follows from <a href="#/thm-planar-edge-bound" class="quarto-xref">Theorem&nbsp;3</a>.</p>
+</div>
+</section><section class="slide level2"><div class="proof">
+<p><span class="proof-title"><em>Proof</em>. </span><span class="math inline">\(K_5\)</span> is <a href="../chapters/graphs.html#def-simple-graph">simple</a> and has <span class="math inline">\(n = 5\)</span> vertices. Each of its <span class="math inline">\({\binom{5}{2}} = 10\)</span> pairs of vertices is joined by one edge, so it has <span class="math inline">\(m = 10\)</span> edges. If it were planar, <a href="#/thm-planar-edge-bound" class="quarto-xref">Theorem&nbsp;3</a> would give <span class="math inline">\(10 \le 3 \cdot 5 - 6 = 9\)</span>, which is false.</p>
 </div>
 </section><section class="slide level2"><div id="def-complete-bipartite" class="theorem definition">
 <p><span class="theorem-title"><strong>Definition 3 (Complete bipartite graph)</strong></span> For <a href="https://morrison-lab.github.io/mcs/chapters/divisibility.html#def-positive-integer" class="cross-site-xref">positive integers</a> <span class="math inline">\(i\)</span> and <span class="math inline">\(j\)</span>, the <strong><a href="https://en.wiktionary.org/wiki/complete_bipartite_graph">complete bipartite graph</a></strong> <span class="math inline">\(K_{i,j}\)</span> <span class="citation" data-cites="koltun2008cs103x"><a href="#/references" role="doc-biblioref" onclick="">[1, Sec. 15.3]</a></span> is the <a href="../chapters/graphs.html#def-simple-graph">simple graph</a> whose vertices are split into a set <span class="math inline">\(V_1\)</span> of <span class="math inline">\(i\)</span> vertices and a set <span class="math inline">\(V_2\)</span> of <span class="math inline">\(j\)</span> vertices, with an <a href="../chapters/graphs.html#def-graph-vertices-edges">edge</a> joining each vertex of <span class="math inline">\(V_1\)</span> to each vertex of <span class="math inline">\(V_2\)</span> and no other edges. It is <a href="../chapters/special-graphs.html#def-bipartite">bipartite</a>, and it has <span class="math inline">\(ij\)</span> edges.</p>
@@ -463,16 +530,43 @@ Figure&nbsp;2: The <a href="#/def-complete-bipartite">complete bipartite graph</
 </div>
 </div>
 </section><section class="slide level2"><div id="thm-triangle-free-edge-bound" class="theorem">
-<p><span class="theorem-title"><strong>Theorem 4 (A simple planar graph with no 3-cycle has at most <span class="math inline">\(2n - 4\)</span> edges)</strong></span> Let <span class="math inline">\(G\)</span> be a <a href="../chapters/graphs.html#def-simple-graph">simple</a> <a href="#/def-planar-graph">planar graph</a> with <span class="math inline">\(n \ge 3\)</span> vertices and <span class="math inline">\(m\)</span> <a href="../chapters/graphs.html#def-graph-vertices-edges">edges</a>, and no <a href="../chapters/walks.html#def-graph-cycle">cycle</a> of three edges. Then <span class="citation" data-cites="koltun2008cs103x"><a href="#/references" role="doc-biblioref" onclick="">[1]</a>, Proposition 17.2.3</span></p>
+<p><span class="theorem-title"><strong>Theorem 4 (A simple planar graph with <span class="math inline">\(n \ge 3\)</span> vertices and no 3-cycle has at most <span class="math inline">\(2n - 4\)</span> edges<!-- check-exercise-before-result: allow -->)</strong></span> Let <span class="math inline">\(G\)</span> be a <a href="../chapters/graphs.html#def-simple-graph">simple</a> <a href="#/def-planar-graph">planar graph</a> with <span class="math inline">\(m\)</span> <a href="../chapters/graphs.html#def-graph-vertices-edges">edges</a> and <span class="math inline">\(n\)</span> <a href="../chapters/graphs.html#def-graph-vertices-edges">vertices</a>, where <span class="math inline">\(n\)</span> is at least 3, and with no <a href="../chapters/walks.html#def-graph-cycle">cycle</a> of three edges. Then the number of edges is at most 4 less than twice the number of vertices <span class="citation" data-cites="koltun2008cs103x"><a href="#/references" role="doc-biblioref" onclick="">[1, Proposition 17.2.3]</a></span>:</p>
 <p><span id="eq-triangle-free-edge-bound"><span class="math display">\[
 m \le 2n - 4.
-\tag{3}\]</span></span></p>
+\tag{10}\]</span></span></p>
+</div>
+</section><section class="slide level2"><div class="proof">
+<p><span class="proof-title"><em>Proof</em>. </span>The proof follows the proof of <a href="#/thm-planar-edge-bound" class="quarto-xref">Theorem&nbsp;3</a>, with 4 in place of 3. As there, adding edges between <a href="../chapters/walks.html#def-connected-component">connected components</a> reduces the claim to a <a href="../chapters/walks.html#def-connected">connected</a> <span class="math inline">\(G\)</span>. Such an edge joins two vertices with no walk between them, so it lies on no cycle and makes no 3-cycle.</p>
+<p>If <span class="math inline">\(G\)</span> is a <a href="../chapters/trees.html#def-tree">tree</a>, then <span class="math inline">\(m = n - 1\)</span> by <a href="../chapters/rooted-trees.html#thm-tree-edges">Theorem: A tree with <span class="math inline">\(n\)</span> vertices has <span class="math inline">\(n - 1\)</span> edges</a>, and <span class="math inline">\(2n - 4 - \mathopen{}\left(n - 1\right)\mathclose{} = n - 3 \ge 0\)</span>, so <span class="math inline">\(m \le 2n - 4\)</span>.</p>
+</div>
+</section><section class="slide level2"><div class="proof">
+<p><span class="proof-title"><em>Proof</em> (continued). </span>Otherwise, take a <a href="#/def-planar-graph">plane drawing</a> of <span class="math inline">\(G\)</span> with <span class="math inline">\(f\)</span> <a href="#/def-face">faces</a>, and let <span class="math inline">\(\alpha(t)\)</span> be the number of edges on the boundary of face <span class="math inline">\(t\)</span>. The boundary of each face contains a cycle of <span class="math inline">\(G\)</span>. <span class="math inline">\(G\)</span> is simple and has no cycle of three edges, so each of its cycles has at least four edges, and <span class="math inline">\(\alpha(t) \ge 4\)</span>. Each edge is on the boundary of at most two faces, so</p>
+<p><span id="eq-triangle-free-face-count"><span class="math display">\[
+4f \le \sum_t \alpha(t) \le 2m.
+\tag{11}\]</span></span></p>
+</div>
+</section><section class="slide level2"><div class="proof">
+<p><span class="proof-title"><em>Proof</em> (continued). </span>By <a href="#/thm-euler-formula">Euler’s formula</a>, <span class="math inline">\(f = 2 - n + m\)</span>, so</p>
+<p><span id="eq-triangle-free-edge-bound-steps"><span class="math display">\[
+\begin{aligned}
+4\mathopen{}\left(2 - n + m\right)\mathclose{} &amp;\le 2m
+\\8 - 4n + 4m &amp;\le 2m
+\\2m &amp;\le 4n - 8
+\\m &amp;\le 2n - 4.
+\end{aligned}
+\tag{12}\]</span></span></p>
 </div>
 </section><section class="slide level2"><div id="cor-k33-nonplanar" class="theorem corollary">
-<p><span class="theorem-title"><strong>Corollary 3 (<span class="math inline">\(K_{3,3}\)</span> is not planar)</strong></span> The <a href="#/def-complete-bipartite">complete bipartite graph</a> <span class="math inline">\(K_{3,3}\)</span> is not <a href="#/def-planar-graph">planar</a> <span class="citation" data-cites="koltun2008cs103x"><a href="#/references" role="doc-biblioref" onclick="">[1]</a>, Theorem 17.2.4</span>.</p>
+<p><span class="theorem-title"><strong>Corollary 3 (<span class="math inline">\(K_{3,3}\)</span> is not planar<!-- check-exercise-before-result: allow -->)</strong></span> &nbsp;</p>
+<!-- check-result-titles: allow-statement: the statement is that no plane drawing exists, which has no symbol in these notes -->
+<p>The <a href="#/def-complete-bipartite">complete bipartite graph</a> <span class="math inline">\(K_{3,3}\)</span> is not <a href="#/def-planar-graph">planar</a> <span class="citation" data-cites="koltun2008cs103x"><a href="#/references" role="doc-biblioref" onclick="">[1, Theorem 17.2.4]</a></span>. This result follows from <a href="#/thm-triangle-free-edge-bound" class="quarto-xref">Theorem&nbsp;4</a>.</p>
+</div>
+</section><section class="slide level2"><div class="proof">
+<p><span class="proof-title"><em>Proof</em>. </span><span class="math inline">\(K_{3,3}\)</span> has <span class="math inline">\(n = 6\)</span> vertices and <span class="math inline">\(m = 3 \cdot 3 = 9\)</span> edges, and <span class="math inline">\(9 \le 3 \cdot 6 - 6 = 12\)</span>, so <a href="#/thm-planar-edge-bound" class="quarto-xref">Theorem&nbsp;3</a> does not settle the question.</p>
+<p><span class="math inline">\(K_{3,3}\)</span> has no <a href="../chapters/walks.html#def-graph-cycle">cycle</a> of three edges. Any three of its vertices include two on the same side, and two vertices on the same side are not joined by an edge. If <span class="math inline">\(K_{3,3}\)</span> were planar, <a href="#/thm-triangle-free-edge-bound" class="quarto-xref">Theorem&nbsp;4</a> would give <span class="math inline">\(9 \le 2 \cdot 6 - 4 = 8\)</span>, which is false.</p>
 </div>
 </section><section class="slide level2"><div id="rem-kuratowski" class="proof remark">
-<p><span class="proof-title"><em>Remark 2</em> (Every nonplanar graph contains <span class="math inline">\(K_5\)</span> or <span class="math inline">\(K_{3,3}\)</span> in a stretched form). </span>Replacing an edge by a path of two edges through a new vertex is called <em>subdividing</em> it. Kuratowski’s theorem says that a graph is <a href="#/def-planar-graph">planar</a> exactly when it has no <a href="../chapters/special-graphs.html#def-subgraph">subgraph</a> that can be made from <span class="math inline">\(K_5\)</span> or <span class="math inline">\(K_{3,3}\)</span> by subdividing edges <span class="citation" data-cites="koltun2008cs103x"><a href="#/references" role="doc-biblioref" onclick="">[1]</a>, Theorem 17.2.6</span>. So <a href="#/cor-k5-nonplanar" class="quarto-xref">Corollary&nbsp;2</a> and <a href="#/cor-k33-nonplanar" class="quarto-xref">Corollary&nbsp;3</a> find the only two obstacles to planarity. These notes do not prove the theorem.</p>
+<p><span class="proof-title"><em>Remark 2</em> (Every nonplanar graph contains <span class="math inline">\(K_5\)</span> or <span class="math inline">\(K_{3,3}\)</span> in a stretched form). </span>Replacing an edge by a path of two edges through a new vertex is called <em>subdividing</em> it. Kuratowski’s theorem says that a graph is <a href="#/def-planar-graph">planar</a> exactly when it has no <a href="../chapters/special-graphs.html#def-subgraph">subgraph</a> that can be made from <span class="math inline">\(K_5\)</span> or <span class="math inline">\(K_{3,3}\)</span> by subdividing edges <span class="citation" data-cites="koltun2008cs103x"><a href="#/references" role="doc-biblioref" onclick="">[1, Theorem 17.2.6]</a></span>. So <a href="#/cor-k5-nonplanar" class="quarto-xref">Corollary&nbsp;2</a> and <a href="#/cor-k33-nonplanar" class="quarto-xref">Corollary&nbsp;3</a> find the only two obstacles to planarity. These notes do not prove the theorem.</p>
 </div>
 </section><section class="slide level2"><div id="exr-k34-nonplanar" class="theorem exercise">
 <p><span class="theorem-title"><strong>Exercise 3 (Three printers and four computers)</strong></span> An office wants a separate cable from each of its 3 printers to each of its 4 computers.</p>
@@ -493,13 +587,37 @@ m \le 2n - 4.
 <span class="header-section-number">4</span> Coloring planar graphs</h1>
 
 </section><section class="slide level2"><div id="cor-planar-degree-five" class="theorem corollary">
-<p><span class="theorem-title"><strong>Corollary 4 (A simple planar graph has a vertex of degree at most 5)</strong></span> Every <a href="../chapters/graphs.html#def-simple-graph">simple</a> <a href="#/def-planar-graph">planar graph</a> has a vertex whose <a href="../chapters/graphs.html#def-degree">degree</a> is at most 5 <span class="citation" data-cites="koltun2008cs103x"><a href="#/references" role="doc-biblioref" onclick="">[1]</a>, Theorem 17.2.2(b)</span>.</p>
+<p><span class="theorem-title"><strong>Corollary 4 (A simple planar graph has a vertex of degree at most 5<!-- check-exercise-before-result: allow -->)</strong></span> Every <a href="../chapters/graphs.html#def-simple-graph">simple</a> <a href="#/def-planar-graph">planar graph</a> <span class="math inline">\(G = (V, E)\)</span> has a <a href="../chapters/graphs.html#def-graph-vertices-edges">vertex</a> whose <a href="../chapters/graphs.html#def-degree">degree</a> is at most 5 <span class="citation" data-cites="koltun2008cs103x"><a href="#/references" role="doc-biblioref" onclick="">[1, Theorem 17.2.2(b)]</a></span>:</p>
+<p><span id="eq-planar-degree-five"><span class="math display">\[
+\exists v \in V : \deg(v) \le 5.
+\tag{13}\]</span></span></p>
+<p>This result follows from <a href="#/thm-planar-edge-bound" class="quarto-xref">Theorem&nbsp;3</a>.</p>
+</div>
+</section><section class="slide level2"><div class="proof">
+<p><span class="proof-title"><em>Proof</em>. </span>Let <span class="math inline">\(G\)</span> have <span class="math inline">\(n\)</span> <a href="../chapters/graphs.html#def-graph-vertices-edges">vertices</a> and <span class="math inline">\(m\)</span> <a href="../chapters/graphs.html#def-graph-vertices-edges">edges</a>. If <span class="math inline">\(n \le 2\)</span>, every vertex has degree at most 1, since <span class="math inline">\(G\)</span> has no loops and no parallel edges.</p>
+<p>Suppose <span class="math inline">\(n \ge 3\)</span>. By the <a href="../chapters/graphs.html#thm-handshake">handshake theorem</a> and <a href="#/thm-planar-edge-bound" class="quarto-xref">Theorem&nbsp;3</a>,</p>
+<p><span id="eq-planar-degree-sum"><span class="math display">\[
+\begin{aligned}
+\sum_{v \in V} \deg(v) &amp;= 2m
+\\&amp;\le 2\mathopen{}\left(3n - 6\right)\mathclose{}
+\\&amp;= 6n - 12.
+\end{aligned}
+\tag{14}\]</span></span></p>
+<p>If every vertex had degree at least 6, the sum would be at least <span class="math inline">\(6n\)</span>, and <span class="math inline">\(6n \le 6n - 12\)</span> is false. So some vertex has degree at most 5.</p>
 </div>
 </section><section class="slide level2"><div id="thm-six-color" class="theorem">
-<p><span class="theorem-title"><strong>Theorem 5 (Every simple planar graph is 6-colorable)</strong></span> Every <a href="../chapters/graphs.html#def-simple-graph">simple</a> <a href="#/def-planar-graph">planar graph</a> <span class="math inline">\(G\)</span> is <a href="../chapters/coloring-matchings.html#def-coloring">6-colorable</a> <span class="citation" data-cites="koltun2008cs103x"><a href="#/references" role="doc-biblioref" onclick="">[1]</a>, Theorem 17.3.1</span>, so its <a href="../chapters/coloring-matchings.html#def-chromatic-number">chromatic number</a> satisfies</p>
+<p><span class="theorem-title"><strong>Theorem 5 (Every simple planar graph is 6-colorable<!-- check-exercise-before-result: allow -->)</strong></span> Every <a href="../chapters/graphs.html#def-simple-graph">simple</a> <a href="#/def-planar-graph">planar graph</a> <span class="math inline">\(G\)</span> is <a href="../chapters/coloring-matchings.html#def-coloring">6-colorable</a> <span class="citation" data-cites="koltun2008cs103x"><a href="#/references" role="doc-biblioref" onclick="">[1, Theorem 17.3.1]</a></span>, so its <a href="../chapters/coloring-matchings.html#def-chromatic-number">chromatic number</a> satisfies</p>
 <p><span id="eq-six-color"><span class="math display">\[
 \chi(G) \le 6.
-\tag{4}\]</span></span></p>
+\tag{15}\]</span></span></p>
+</div>
+</section><section class="slide level2"><div class="proof">
+<p><span class="proof-title"><em>Proof</em>. </span>The proof is by <a href="https://morrison-lab.github.io/mcs/chapters/induction.html#def-proof-by-induction" class="cross-site-xref">induction</a> on the number <span class="math inline">\(n\)</span> of vertices of <span class="math inline">\(G\)</span>.</p>
+<p>If <span class="math inline">\(n = 1\)</span>, then <span class="math inline">\(G\)</span> has no edges, since it has no loops, and giving its vertex color 1 is a 6-coloring.</p>
+<p>Suppose <span class="math inline">\(n \ge 1\)</span>, and that every simple planar graph with <span class="math inline">\(n\)</span> vertices is 6-colorable. Let <span class="math inline">\(G\)</span> be a simple planar graph with <span class="math inline">\(n + 1\)</span> vertices. By <a href="#/cor-planar-degree-five" class="quarto-xref">Corollary&nbsp;4</a>, <span class="math inline">\(G\)</span> has a vertex <span class="math inline">\(v\)</span> with <span class="math inline">\(\deg(v) \le 5\)</span>. Let <span class="math inline">\(G'\)</span> be the <a href="../chapters/special-graphs.html#def-subgraph">subgraph</a> left after removing <span class="math inline">\(v\)</span> and the edges that have <span class="math inline">\(v\)</span> as an endpoint. <span class="math inline">\(G'\)</span> is simple, and it is planar, since erasing <span class="math inline">\(v\)</span> and its edges from a plane drawing of <span class="math inline">\(G\)</span> leaves a plane drawing of <span class="math inline">\(G'\)</span>. So the induction hypothesis gives a 6-coloring <span class="math inline">\(c'\)</span> of <span class="math inline">\(G'\)</span>.</p>
+</div>
+</section><section class="slide level2"><div class="proof">
+<p><span class="proof-title"><em>Proof</em> (continued). </span>Give each vertex other than <span class="math inline">\(v\)</span> its color in <span class="math inline">\(c'\)</span>. <span class="math inline">\(v\)</span> has at most 5 <a href="../chapters/graphs.html#def-adjacent">neighbors</a>, which use at most 5 of the 6 colors, so some color is used by none of them, and <span class="math inline">\(v\)</span> gets that color. Every edge of <span class="math inline">\(G\)</span> either lies in <span class="math inline">\(G'\)</span>, where <span class="math inline">\(c'\)</span> colors its ends differently, or joins <span class="math inline">\(v\)</span> to a neighbor, whose color differs from the color of <span class="math inline">\(v\)</span>. So this is a 6-coloring of <span class="math inline">\(G\)</span>.</p>
 </div>
 </section><section class="slide level2"><div id="rem-four-color" class="proof remark">
 <p><span class="proof-title"><em>Remark 3</em> (Four colors are enough). </span><a href="#/thm-six-color" class="quarto-xref">Theorem&nbsp;5</a> is not the best bound. Heawood proved in 1890 that 5 colors are enough for every simple planar graph, and Appel and Haken proved that 4 colors are enough, with a proof that used a computer to check a long list of cases <span class="citation" data-cites="koltun2008cs103x"><a href="#/references" role="doc-biblioref" onclick="">[1, Sec. 17.3]</a></span>. No proof of the four color theorem is known that does without a computer <span class="citation" data-cites="koltun2008cs103x"><a href="#/references" role="doc-biblioref" onclick="">[1, Sec. 17.3]</a></span>. Four colors are sometimes needed: <span class="math inline">\(K_4\)</span> is planar (<a href="#/fig-k4-plane" class="quarto-xref">Figure&nbsp;1</a>), and its <a href="../chapters/coloring-matchings.html#def-chromatic-number">chromatic number</a> is 4 (<a href="../chapters/coloring-matchings.html#exm-chromatic-number">Example: Chromatic numbers of <span class="math inline">\(K_4\)</span> and <span class="math inline">\(C_5\)</span></a>).</p>

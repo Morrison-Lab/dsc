@@ -276,7 +276,7 @@
 <div class="quarto-title-authors">
 </div>
 
-  <p class="date">Last modified: 2026-12-25 10:42:49 (PST)</p>
+  <p class="date">Last modified: 2026-12-25 10:53:12 (PST)</p>
 </section>
 <section class="slide level2">
 
@@ -358,10 +358,24 @@ Figure&nbsp;1: <a href="#/def-coloring">Colorings</a> of <span class="math inlin
 <section class="slide level2">
 
 <div id="thm-degree-coloring" class="theorem">
-<p><span class="theorem-title"><strong>Theorem 1 (A graph whose degrees are at most <span class="math inline">\(k\)</span> is <span class="math inline">\((k + 1)\)</span>-colorable)</strong></span> Let <span class="math inline">\(k\)</span> be a <a href="https://morrison-lab.github.io/mcs/chapters/sets.html#def-nonnegative-integers" class="cross-site-xref">nonnegative integer</a>, and let <span class="math inline">\(G\)</span> be a <a href="../chapters/graphs.html#def-graph-vertices-edges">graph</a> with no <a href="../chapters/graphs.html#def-graph-loop">loops</a> in which every vertex has <a href="../chapters/graphs.html#def-degree">degree</a> at most <span class="math inline">\(k\)</span>. Then <span class="math inline">\(G\)</span> is <a href="#/def-coloring"><span class="math inline">\((k + 1)\)</span>-colorable</a> <span class="citation" data-cites="koltun2008cs103x"><a href="#/references" role="doc-biblioref" onclick="">[1]</a>, Proposition 15.2.1</span>, so its <a href="#/def-chromatic-number">chromatic number</a> satisfies</p>
+<p><span class="theorem-title"><strong>Theorem 1 (Every graph with no loops and degrees at most <span class="math inline">\(k\)</span> is <span class="math inline">\((k + 1)\)</span>-colorable<!-- check-exercise-before-result: allow -->)</strong></span> Let <span class="math inline">\(k\)</span> be a <a href="https://morrison-lab.github.io/mcs/chapters/sets.html#def-nonnegative-integers" class="cross-site-xref">nonnegative integer</a>, and let <span class="math inline">\(G\)</span> be a <a href="../chapters/graphs.html#def-graph-vertices-edges">graph</a> with no <a href="../chapters/graphs.html#def-graph-loop">loops</a> in which every vertex has <a href="../chapters/graphs.html#def-degree">degree</a> at most <span class="math inline">\(k\)</span>. Then <span class="math inline">\(G\)</span> is <a href="#/def-coloring"><span class="math inline">\((k + 1)\)</span>-colorable</a> <span class="citation" data-cites="koltun2008cs103x"><a href="#/references" role="doc-biblioref" onclick="">[1, Proposition 15.2.1]</a></span>, so its <a href="#/def-chromatic-number">chromatic number</a> satisfies</p>
 <p><span id="eq-degree-coloring"><span class="math display">\[
 \chi(G) \le k + 1.
 \tag{1}\]</span></span></p>
+</div>
+</section>
+<section class="slide level2">
+
+<div class="proof">
+<p><span class="proof-title"><em>Proof</em>. </span>The proof is by <a href="https://morrison-lab.github.io/mcs/chapters/induction.html#def-proof-by-induction" class="cross-site-xref">induction</a> on the number <span class="math inline">\(n\)</span> of vertices of <span class="math inline">\(G\)</span>, with <span class="math inline">\(k\)</span> fixed.</p>
+<p>If <span class="math inline">\(n = 1\)</span>, <span class="math inline">\(G\)</span> has one vertex and, with no <a href="../chapters/graphs.html#def-graph-loop">loops</a>, no <a href="../chapters/graphs.html#def-graph-vertices-edges">edges</a>, so giving that vertex color 1 is a <span class="math inline">\((k + 1)\)</span>-coloring.</p>
+<p>Suppose <span class="math inline">\(n \ge 1\)</span>, and that every <a href="../chapters/graphs.html#def-graph-vertices-edges">graph</a> with <span class="math inline">\(n\)</span> vertices, no loops, and every <a href="../chapters/graphs.html#def-degree">degree</a> at most <span class="math inline">\(k\)</span> is <span class="math inline">\((k + 1)\)</span>-colorable. Let <span class="math inline">\(G\)</span> have <span class="math inline">\(n + 1\)</span> vertices, no loops, and every degree at most <span class="math inline">\(k\)</span>. Pick a vertex <span class="math inline">\(v\)</span>, and let <span class="math inline">\(G'\)</span> be the <a href="../chapters/special-graphs.html#def-subgraph">subgraph</a> left after removing <span class="math inline">\(v\)</span> and the edges that have <span class="math inline">\(v\)</span> as an endpoint. <span class="math inline">\(G'\)</span> has <span class="math inline">\(n\)</span> vertices and no loops, and removing edges does not raise any degree, so the induction hypothesis gives a <span class="math inline">\((k + 1)\)</span>-coloring <span class="math inline">\(c'\)</span> of <span class="math inline">\(G'\)</span>.</p>
+</div>
+</section>
+<section class="slide level2">
+
+<div class="proof">
+<p><span class="proof-title"><em>Proof</em> (continued). </span>Give each vertex other than <span class="math inline">\(v\)</span> its color in <span class="math inline">\(c'\)</span>. Since <span class="math inline">\(\deg(v) \le k\)</span>, <span class="math inline">\(v\)</span> has at most <span class="math inline">\(k\)</span> <a href="../chapters/graphs.html#def-adjacent">neighbors</a>, which use at most <span class="math inline">\(k\)</span> of the <span class="math inline">\(k + 1\)</span> colors, so some color is used by none of them, and <span class="math inline">\(v\)</span> gets that color. Every edge of <span class="math inline">\(G\)</span> either lies in <span class="math inline">\(G'\)</span>, where <span class="math inline">\(c'\)</span> colors its ends differently, or joins <span class="math inline">\(v\)</span> to a neighbor, whose color differs from <span class="math inline">\(v\)</span>’s. So this is a <span class="math inline">\((k + 1)\)</span>-coloring of <span class="math inline">\(G\)</span>.</p>
 </div>
 </section>
 <section class="slide level2">

@@ -6,7 +6,7 @@ Graph coloring, the chromatic number, and Hall’s theorem
 
 Published
 
-Last modified: 2026-12-25 10:42:49 (PST)
+Last modified: 2026-12-25 10:53:12 (PST)
 
 > **NOTE:**
 >
@@ -51,7 +51,7 @@ Last modified: 2026-12-25 10:42:49 (PST)
 
 > **NOTE:**
 >
-> **Theorem 1 (A graph whose degrees are at most** $k$ is $(k + 1)$-colorable) Let $k$ be a [nonnegative integer](https://morrison-lab.github.io/mcs/chapters/sets.html#def-nonnegative-integers), and let $G$ be a [graph](../chapters/graphs.llms.md#def-graph-vertices-edges) with no [loops](../chapters/graphs.llms.md#def-graph-loop) in which every vertex has [degree](../chapters/graphs.llms.md#def-degree) at most $k$. Then $G$ is $(k + 1)$-colorable [\[1\]](#ref-koltun2008cs103x), Proposition 15.2.1, so its [chromatic number](#def-chromatic-number) satisfies
+> **Theorem 1 (Every graph with no loops and degrees at most** $k$ is $(k + 1)$-colorable) Let $k$ be a [nonnegative integer](https://morrison-lab.github.io/mcs/chapters/sets.html#def-nonnegative-integers), and let $G$ be a [graph](../chapters/graphs.llms.md#def-graph-vertices-edges) with no [loops](../chapters/graphs.llms.md#def-graph-loop) in which every vertex has [degree](../chapters/graphs.llms.md#def-degree) at most $k$. Then $G$ is $(k + 1)$-colorable [\[1, Proposition 15.2.1\]](#ref-koltun2008cs103x), so its [chromatic number](#def-chromatic-number) satisfies
 >
 > $$\chi(G) \le k + 1.
 > \tag{1}$$
@@ -63,8 +63,10 @@ Last modified: 2026-12-25 10:42:49 (PST)
 > If $n = 1$, $G$ has one vertex and, with no [loops](../chapters/graphs.llms.md#def-graph-loop), no [edges](../chapters/graphs.llms.md#def-graph-vertices-edges), so giving that vertex color 1 is a $(k + 1)$-coloring.
 >
 > Suppose $n \ge 1$, and that every [graph](../chapters/graphs.llms.md#def-graph-vertices-edges) with $n$ vertices, no loops, and every [degree](../chapters/graphs.llms.md#def-degree) at most $k$ is $(k + 1)$-colorable. Let $G$ have $n + 1$ vertices, no loops, and every degree at most $k$. Pick a vertex $v$, and let $G'$ be the [subgraph](../chapters/special-graphs.llms.md#def-subgraph) left after removing $v$ and the edges that have $v$ as an endpoint. $G'$ has $n$ vertices and no loops, and removing edges does not raise any degree, so the induction hypothesis gives a $(k + 1)$-coloring $c'$ of $G'$.
+
+> **NOTE:**
 >
-> Give each vertex other than $v$ its color in $c'$. Since $\deg(v) \le k$, $v$ has at most $k$ [neighbors](../chapters/graphs.llms.md#def-adjacent), which use at most $k$ of the $k + 1$ colors, so some color is used by none of them, and $v$ gets that color. Every edge of $G$ either lies in $G'$, where $c'$ colors its ends differently, or joins $v$ to a neighbor, whose color differs from $v$’s. So this is a $(k + 1)$-coloring of $G$.
+> *Proof* (continued). Give each vertex other than $v$ its color in $c'$. Since $\deg(v) \le k$, $v$ has at most $k$ [neighbors](../chapters/graphs.llms.md#def-adjacent), which use at most $k$ of the $k + 1$ colors, so some color is used by none of them, and $v$ gets that color. Every edge of $G$ either lies in $G'$, where $c'$ colors its ends differently, or joins $v$ to a neighbor, whose color differs from $v$’s. So this is a $(k + 1)$-coloring of $G$.
 
 > **NOTE:**
 >
