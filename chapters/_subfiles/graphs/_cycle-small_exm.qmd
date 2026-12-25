@@ -1,0 +1,17 @@
+::: {#exm-cycle-small}
+#### The first four cycle graphs
+
+@fig-cycle-small draws the [cycle graphs](#def-cycle-graph) $C_3$ to $C_6$.
+Each has as many [edges](#def-graph-vertices-edges) as [vertices](#def-graph-vertices-edges),
+and every vertex has [degree](#def-degree) 2.
+
+::: {#fig-cycle-small}
+
+![](../images/graphs-cycle-small.svg){fig-alt="Four drawings side by side, labeled C 3 to C 6: a triangle, a square standing on a corner, a pentagon and a hexagon.
+In each one the points are named v 1, v 2 and so on, clockwise from the top, and each point is joined only to the points before and after it, with the last joined to v 1." width="95%"}
+
+The [cycle graphs](#def-cycle-graph) from $C_3$ to $C_6$.
+
+:::
+
+:::

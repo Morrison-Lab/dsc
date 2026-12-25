@@ -1,0 +1,17 @@
+::: {#exm-hamiltonian-cycle-figure}
+#### A Hamiltonian cycle of the office graph
+
+@fig-office-hamiltonian draws the [Hamiltonian cycle](#def-hamiltonian-cycle) that @sol-office-tour found.
+
+::: {#fig-office-hamiltonian}
+
+![](../images/graphs-office-hamiltonian.svg){fig-alt="The office graph: a on the left, b and d along the top, c and e along the bottom, and f on the right.
+Thick numbered lines go around the outside: 1 from a to b, 2 from b to d, 3 from d to f, 4 from f to e, 5 from e to c, and 6 from c back to a.
+The lines from b to c and from d to e are thin." width="55%"}
+
+The [Hamiltonian cycle](#def-hamiltonian-cycle) $a, b, d, f, e, c, a$ of the office [graph](#def-graph-vertices-edges), with its [edges](#def-graph-vertices-edges) numbered in order.
+It visits every [vertex](#def-graph-vertices-edges) and does not use the two thin edges.
+
+:::
+
+:::

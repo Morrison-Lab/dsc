@@ -43,6 +43,14 @@ The examples, the exercises and the proofs are new.
 
 {{< slidebreak >}}
 
+{{< include _subfiles/graphs/_euler-circuit-figure_exm.qmd >}}
+
+{{< slidebreak >}}
+
+{{< include _subfiles/graphs/_euler-trail-figure_exm.qmd >}}
+
+{{< slidebreak >}}
+
 {{< include _subfiles/graphs/_trail-ends_lem.qmd >}}
 
 {{< slidebreak >}}
@@ -80,6 +88,10 @@ The examples, the exercises and the proofs are new.
 {{< slidebreak >}}
 
 {{< include _subfiles/graphs/_hamiltonian-cycle_def.qmd >}}
+
+{{< slidebreak >}}
+
+{{< include _subfiles/graphs/_hamiltonian-cycle-figure_exm.qmd >}}
 
 {{< slidebreak >}}
 

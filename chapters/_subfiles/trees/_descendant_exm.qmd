@@ -1,10 +1,32 @@
 ::: {#exm-descendant}
 #### Descendants in the phone tree
 
+:::: {.columns}
+
+::: {.column width="60%"}
+
 In the phone tree (@exm-phone-tree),
 
-- the descendants (@def-descendant) of $d$ are $g$ and $h$, the members who hear the news through $d$;
+- the [descendants](#def-descendant) of $d$, shaded in @fig-phone-descendants, are $g$ and $h$, the members who hear the news through $d$;
 - the descendants of $a$ are the seven other members;
 - $c$ has no descendants.
+
+:::
+
+::: {.column width="40%"}
+
+::: {#fig-phone-descendants}
+
+![](../images/trees-phone-descendants.svg){fig-alt="The phone tree: a at the top, joined to b, c and d below it, with e and f below b, g below d, and h below g.
+The points g and h are shaded, and d has a second ring around it." width="100%"}
+
+The [descendants](#def-descendant) of $d$ in the phone [tree](#def-tree), shaded.
+The [vertex](#def-graph-vertices-edges) $d$ has a double ring.
+
+:::
+
+:::
+
+::::
 
 :::

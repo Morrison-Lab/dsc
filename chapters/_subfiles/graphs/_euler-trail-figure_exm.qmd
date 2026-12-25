@@ -1,0 +1,30 @@
+::: {#exm-euler-trail-figure}
+#### Drawing an Euler trail
+
+:::: {.columns}
+
+::: {.column width="60%"}
+
+@fig-envelope-euler draws the [Euler trail](#def-euler-trail) of @exm-euler-examples.
+Every [edge](#def-graph-vertices-edges) has exactly one number,
+and the [trail](#def-trail) ends at a different [vertex](#def-graph-vertices-edges) from the one where it starts.
+
+:::
+
+::: {.column width="40%"}
+
+::: {#fig-envelope-euler}
+
+![](../images/graphs-envelope-euler.svg){fig-alt="The envelope: a square with v and w at the bottom and x and y at the top, both diagonals, and a roof point z.
+Every line is thick and numbered: 1 from v to w, 2 from w to x, 3 from x to v, 4 from v to y, 5 from y to x, 6 from x to z, 7 from z to y, and 8 from y to w." width="65%"}
+
+An [Euler trail](#def-euler-trail) of the envelope [graph](#def-graph-vertices-edges).
+Following the [edges](#def-graph-vertices-edges) from 1 to 8 starts at $v$ and ends at $w$.
+
+:::
+
+:::
+
+::::
+
+:::

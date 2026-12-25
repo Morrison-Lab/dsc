@@ -1,0 +1,21 @@
+::: {#exm-circuit-cycle-figure}
+#### Drawing a cycle and a circuit
+
+@fig-circuit-cycle draws the [cycle](#def-graph-cycle) and the [circuit](#def-circuit) of @exm-triangles.
+Following the numbers in the right drawing,
+the circuit comes to $5$ after its second [edge](#def-graph-vertices-edges) and again after its fifth,
+so it is not a cycle.
+
+::: {#fig-circuit-cycle}
+
+![](../images/graphs-triangles-cycle-circuit.svg){fig-alt="Two copies of the graph of three triangles in a row, 1, 2, 3 on the left, 3, 4, 5 in the middle and 5, 6, 7 on the right.
+In the left copy, labeled cycle, thick numbered lines go 1 from 1 to 2, 2 from 2 to 3, and 3 from 3 back to 1.
+In the right copy, labeled circuit, not a cycle, they go 1 from 3 to 4, 2 from 4 to 5, 3 from 5 to 6, 4 from 6 to 7, 5 from 7 back to 5, and 6 from 5 back to 3." width="90%"}
+
+Two [circuits](#def-circuit) in the [graph](#def-graph-vertices-edges) $T$ of three triangles in a row, with their [edges](#def-graph-vertices-edges) numbered in order.
+Left: $1, 2, 3, 1$ is a [cycle](#def-graph-cycle).
+Right: $3, 4, 5, 6, 7, 5, 3$ is not a cycle, since it visits $5$ twice.
+
+:::
+
+:::

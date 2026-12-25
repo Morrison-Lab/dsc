@@ -43,6 +43,10 @@ The examples, the exercises and the other proofs are new.
 
 {{< slidebreak >}}
 
+{{< include _subfiles/graphs/_walk-figure_exm.qmd >}}
+
+{{< slidebreak >}}
+
 {{< include _subfiles/graphs/_trail_def.qmd >}}
 
 {{< slidebreak >}}
@@ -52,6 +56,10 @@ The examples, the exercises and the other proofs are new.
 {{< slidebreak >}}
 
 {{< include _subfiles/graphs/_trail-path_exm.qmd >}}
+
+{{< slidebreak >}}
+
+{{< include _subfiles/graphs/_trail-path-figure_exm.qmd >}}
 
 {{< slidebreak >}}
 
@@ -72,6 +80,10 @@ The examples, the exercises and the other proofs are new.
 {{< slidebreak >}}
 
 {{< include _subfiles/graphs/_triangles_exm.qmd >}}
+
+{{< slidebreak >}}
+
+{{< include _subfiles/graphs/_circuit-cycle-figure_exm.qmd >}}
 
 {{< slidebreak >}}
 
@@ -124,6 +136,10 @@ The examples, the exercises and the other proofs are new.
 {{< slidebreak >}}
 
 {{< include _subfiles/graphs/_strongly-connected_exm.qmd >}}
+
+{{< slidebreak >}}
+
+{{< include _subfiles/graphs/_strongly-connected-figure_exm.qmd >}}
 
 {{< slidebreak >}}
 

@@ -1,7 +1,30 @@
 ::: {#exm-tree-leaf}
 #### Leaves of the phone tree
 
+:::: {.columns}
+
+::: {.column width="60%"}
+
 The leaves (@def-tree-leaf) of the phone tree (@exm-phone-tree) are $c$, $e$, $f$ and $h$, the members who call no one.
 In a rooted tree with only one vertex, the root is a leaf.
+
+@fig-phone-leaves shades the leaves of the phone tree.
+
+:::
+
+::: {.column width="40%"}
+
+::: {#fig-phone-leaves}
+
+![](../images/trees-phone-leaves.svg){fig-alt="The phone tree: a at the top, joined to b, c and d below it, with e and f below b, g below d, and h below g.
+The points c, e, f and h, which have no points below them, are shaded." width="100%"}
+
+The [leaves](#def-tree-leaf) of the phone [tree](#def-tree), shaded.
+
+:::
+
+:::
+
+::::
 
 :::
