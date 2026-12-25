@@ -12,9 +12,11 @@ each state records how much of it the last symbols read have matched:
 - $p_2$: the last two symbols read are $\mathtt{11}$;
 - $p_3$: $\mathtt{110}$ has appeared, and $p_3$ is accepting, with both of its arrows leading back to it.
 
-A $\mathtt{0}$ read at $p_1$ goes back to $p_0$, since the $\mathtt{1}$ before that $\mathtt{0}$ does not come right after another $\mathtt{1}$,
+A $\mathtt{0}$ read at $p_1$ goes back to $p_0$,
+since the $\mathtt{1}$ before that $\mathtt{0}$ does not come right after another $\mathtt{1}$,
 so the last symbols read match none of $\mathtt{110}$,
-while a $\mathtt{1}$ read at $p_2$ stays at $p_2$, since a string ending in $\mathtt{111}$ still ends in $\mathtt{11}$.
+while a $\mathtt{1}$ read at $p_2$ stays at $p_2$,
+since a string ending in $\mathtt{111}$ still ends in $\mathtt{11}$.
 So $W$ accepts $\mathtt{0101100}$, as in @sol-table-trace, and rejects $\mathtt{101011}$, which does not contain $\mathtt{110}$.
 
 ::: {#fig-110}

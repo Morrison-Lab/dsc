@@ -23,7 +23,7 @@ The [bound on the size from the height](#thm-binary-size) is added here.
 The proofs, the examples and the exercises are new.
 :::
 
-# Left and right subtrees {#sec-binary-trees}
+# Ordered trees and binary trees {#sec-binary-trees}
 
 {{< include _subfiles/trees/_three-vertices_exr.qmd >}}
 

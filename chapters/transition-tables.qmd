@@ -22,7 +22,7 @@ State-transition tables are added here, beyond Kameron Decker Harris's Fall 2026
 The examples, the exercises and the Racket functions are new.
 :::
 
-# State-transition tables {#sec-transition-tables}
+# Describing a DFA with a table {#sec-transition-tables}
 
 {{< include _subfiles/automata/_table-trace_exr.qmd >}}
 
