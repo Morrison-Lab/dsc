@@ -1,5 +1,5 @@
 ::: {#thm-run-walk}
-#### A run is the only walk from its first state that spells its string<!-- check-exercise-before-result: allow -->
+#### Exactly one walk from a state spells a given string, and its vertices are the run<!-- check-exercise-before-result: allow -->
 
 Let $M = (S, \Sigma, \delta, s_0)$ be a [state machine](#def-state-machine), let $s \in S$,
 and let $w = x_1 \cdots x_n$ be a string over $\Sigma$.

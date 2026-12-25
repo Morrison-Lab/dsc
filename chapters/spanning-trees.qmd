@@ -109,7 +109,7 @@ The proofs, the examples and the exercises are new.
 
 {{< include _subfiles/trees/_dfs-tree-from-d_sol.qmd >}}
 
-{{< slidebreak >}}
+# Further reading {#sec-trees-further-reading}
 
 {{< include _subfiles/trees/_trees_reading.qmd >}}
 
