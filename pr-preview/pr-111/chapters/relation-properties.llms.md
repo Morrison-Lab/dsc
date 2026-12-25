@@ -6,7 +6,7 @@ Reflexive, symmetric, antisymmetric and transitive relations, and checking them 
 
 Published
 
-Last modified: 2026-12-24 20:25:26 (PST)
+Last modified: 2026-12-24 20:46:53 (PST)
 
 > **NOTE:**
 >
@@ -87,12 +87,6 @@ Last modified: 2026-12-24 20:25:26 (PST)
 
 > **NOTE:**
 >
-> Trefor Bazett defines reflexive, symmetric and transitive relations in [Reflexive, Symmetric, and Transitive Relations on a Set](https://www.youtube.com/watch?v=q0xN_N7l_Kw) (7 min) [\[5\]](#ref-bazettdiscrete).
->
-> Trefor Bazett explains why checking these properties means checking every pair in [You need to check EVERY spot for reflexivity, symmetry, and transitivity](https://www.youtube.com/watch?v=TctNssYMXJE) (4 min) [\[5\]](#ref-bazettdiscrete).
-
-> **NOTE:**
->
 > **Example 7 (A transitive relation and one that is not)**  
 >
 > - $\le$ is [transitive](#def-transitive): for example, $1 \le 2$ and $2 \le 5$, and indeed $1 \le 5$.
@@ -129,6 +123,12 @@ Last modified: 2026-12-24 20:25:26 (PST)
 > - $R$ is antisymmetric ([Definition 3](#def-antisymmetric)) exactly when $m_{ij}$ and $m_{ji}$ are never both 1 for $i \ne j$, and exactly when no two different points have arrows both ways between them.
 >
 > For example, [Figure 1](#fig-shares-letter) has an arrow back to every point, and every arrow there comes with its reverse, so it shows again that $T$ is reflexive and symmetric.
+
+> **NOTE:**
+>
+> Trefor Bazett defines reflexive, symmetric and transitive relations in [Reflexive, Symmetric, and Transitive Relations on a Set](https://www.youtube.com/watch?v=q0xN_N7l_Kw) (7 min) [\[5\]](#ref-bazettdiscrete).
+>
+> Trefor Bazett explains why checking these properties means checking every pair in [You need to check EVERY spot for reflexivity, symmetry, and transitivity](https://www.youtube.com/watch?v=TctNssYMXJE) (4 min) [\[5\]](#ref-bazettdiscrete).
 
 # 6 Partial orders
 

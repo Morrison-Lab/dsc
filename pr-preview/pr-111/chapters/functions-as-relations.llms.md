@@ -6,7 +6,7 @@ A function as a relation with one output for each input, and injective, surjecti
 
 Published
 
-Last modified: 2026-12-24 20:25:26 (PST)
+Last modified: 2026-12-24 20:46:53 (PST)
 
 > **NOTE:**
 >
@@ -126,6 +126,8 @@ Last modified: 2026-12-24 20:25:26 (PST)
 > ; #t
 > ```
 
+# 2 The image of a function
+
 > **NOTE:**
 >
 > **Example 6 (The images of two functions)**  
@@ -143,11 +145,15 @@ Last modified: 2026-12-24 20:25:26 (PST)
 >
 > *Solution 2*. No. If $s$ has $n$ symbols, then ${\operatorname{dup}\mathopen{}\left(s\right)\mathclose{}} = s s$ has $2n$ symbols, an even number. The string $010$ has 3 symbols, an odd number, so it is not ${\operatorname{dup}\mathopen{}\left(s\right)\mathclose{}}$ for any $s$. So $010$ is in the codomain ${\mathopen{}\left\{0, 1\right\}\mathclose{}}^*$ of $\operatorname{dup}$ but not in its [image](https://morrison-lab.github.io/mcs/chapters/functions.html#def-image-of-subset).
 
-# 2 Injective functions
+# 3 Injective functions
 
 > **NOTE:**
 >
 > **Definition 1 (Injective function (one-to-one function))** A function $f : A \to B$ ([Definition 1 in Functions (Mathematics for Computational Sciences)](https://morrison-lab.github.io/mcs/chapters/functions.html#def-function)) is **injective** [\[2\]](#ref-wikipedia_injective_function) (also called **one-to-one**) if, for all $a, a' \in A$, $f(a) = f(a')$ implies $a = a'$.
+
+> **NOTE:**
+>
+> Luvreet Sangha proves that a function is injective in [2.3.3 Proving a Function is Injective](https://www.youtube.com/watch?v=Y1Xzyo0KMMM) (10 min) [\[3\]](#ref-sangha2024discrete).
 
 > **NOTE:**
 >
@@ -194,11 +200,17 @@ Last modified: 2026-12-24 20:25:26 (PST)
 >
 > Figure 3: An [injective function](#def-injective) and a function that is not, with the collision in orange.
 
-# 3 Surjective functions
+# 4 Surjective functions
 
 > **NOTE:**
 >
-> **Definition 2 (Surjective function (onto function))** A function $f : A \to B$ ([Definition 1 in Functions (Mathematics for Computational Sciences)](https://morrison-lab.github.io/mcs/chapters/functions.html#def-function)) is **surjective** [\[3\]](#ref-wikipedia_surjective_function) (also called **onto**) if, for every $b \in B$, there is some $a \in A$ with $f(a) = b$.
+> **Definition 2 (Surjective function (onto function))** A function $f : A \to B$ ([Definition 1 in Functions (Mathematics for Computational Sciences)](https://morrison-lab.github.io/mcs/chapters/functions.html#def-function)) is **surjective** [\[4\]](#ref-wikipedia_surjective_function) (also called **onto**) if, for every $b \in B$, there is some $a \in A$ with $f(a) = b$.
+
+> **NOTE:**
+>
+> Luvreet Sangha defines injective and surjective functions in [2.3.2 What are Injective and Surjective Functions?](https://www.youtube.com/watch?v=XbAbY6qmu_A) (11 min) [\[3\]](#ref-sangha2024discrete).
+>
+> Luvreet Sangha proves that a function is surjective in [2.3.4 Proving a Function is Surjective](https://www.youtube.com/watch?v=wXdybore88E) (8 min) [\[3\]](#ref-sangha2024discrete).
 
 > **NOTE:**
 >
@@ -245,11 +257,11 @@ Last modified: 2026-12-24 20:25:26 (PST)
 >
 > Figure 4: A [surjective function](#def-surjective) and a function that is not, with the missed outputs in gray italics.
 
-# 4 Bijective functions
+# 5 Bijective functions
 
 > **NOTE:**
 >
-> **Definition 3 (Bijective function (bijection))** A function $f : A \to B$ ([Definition 1 in Functions (Mathematics for Computational Sciences)](https://morrison-lab.github.io/mcs/chapters/functions.html#def-function)) is **bijective** [\[4\]](#ref-wikipedia_bijection) (also called a **bijection**) if it is injective ([Definition 1](#def-injective)) and surjective ([Definition 2](#def-surjective)).
+> **Definition 3 (Bijective function (bijection))** A function $f : A \to B$ ([Definition 1 in Functions (Mathematics for Computational Sciences)](https://morrison-lab.github.io/mcs/chapters/functions.html#def-function)) is **bijective** [\[5\]](#ref-wikipedia_bijection) (also called a **bijection**) if it is injective ([Definition 1](#def-injective)) and surjective ([Definition 2](#def-surjective)).
 
 > **NOTE:**
 >
@@ -267,13 +279,7 @@ Last modified: 2026-12-24 20:25:26 (PST)
 
 > **NOTE:**
 >
-> Luvreet Sangha defines injective and surjective functions in [2.3.2 What are Injective and Surjective Functions?](https://www.youtube.com/watch?v=XbAbY6qmu_A) (11 min) [\[5\]](#ref-sangha2024discrete).
->
-> Luvreet Sangha proves that a function is injective in [2.3.3 Proving a Function is Injective](https://www.youtube.com/watch?v=Y1Xzyo0KMMM) (10 min) [\[5\]](#ref-sangha2024discrete).
->
-> Luvreet Sangha proves that a function is surjective in [2.3.4 Proving a Function is Surjective](https://www.youtube.com/watch?v=wXdybore88E) (8 min) [\[5\]](#ref-sangha2024discrete).
->
-> Luvreet Sangha defines a bijection in [2.3.5 What is a Bijection?](https://www.youtube.com/watch?v=_qdYjdyyLDM) (6 min) [\[5\]](#ref-sangha2024discrete).
+> Luvreet Sangha defines a bijection in [2.3.5 What is a Bijection?](https://www.youtube.com/watch?v=_qdYjdyyLDM) (6 min) [\[3\]](#ref-sangha2024discrete).
 
 > **NOTE:**
 >
@@ -329,14 +335,14 @@ Wikipedia contributors, “Injective function — Wikipedia, the free encycloped
 
 \[3\]
 
-Wikipedia contributors, “Surjective function — Wikipedia, the free encyclopedia.” 2026. Available: <https://en.wikipedia.org/wiki/Surjective_function>
+L. Sangha, “Discrete math (full course), math 51, santa clara university.” YouTube playlist, 2024. Available: <https://www.youtube.com/playlist?list=PLShth7hrtLHOsT1pv0cvxP00rq1m6vETw>
 
 \[4\]
 
-Wikipedia contributors, “Bijection — Wikipedia, the free encyclopedia.” 2026. Available: <https://en.wikipedia.org/wiki/Bijection>
+Wikipedia contributors, “Surjective function — Wikipedia, the free encyclopedia.” 2026. Available: <https://en.wikipedia.org/wiki/Surjective_function>
 
 \[5\]
 
-L. Sangha, “Discrete math (full course), math 51, santa clara university.” YouTube playlist, 2024. Available: <https://www.youtube.com/playlist?list=PLShth7hrtLHOsT1pv0cvxP00rq1m6vETw>
+Wikipedia contributors, “Bijection — Wikipedia, the free encyclopedia.” 2026. Available: <https://en.wikipedia.org/wiki/Bijection>
 
 Back to top
