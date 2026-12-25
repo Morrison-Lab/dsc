@@ -6,7 +6,7 @@ Equivalence relations, equivalence classes, and the partitions they make
 
 Published
 
-Last modified: 2026-12-24 20:41:23 (PST)
+Last modified: 2026-12-24 21:17:14 (PST)
 
 > **NOTE:**
 >
@@ -212,10 +212,10 @@ Last modified: 2026-12-24 20:41:23 (PST)
 >
 > **Example 7 (Partitions and collections that are not partitions)**  
 >
-> - The four groups of [Solution 3](#sol-first-letter) are a partition ([Definition 3](#def-set-partition)) of $K$.
+> - The four groups of [Solution 3](#sol-first-letter) are a [partition](#def-set-partition) of $K$.
 > - The collection ${\mathopen{}\left\{{\mathopen{}\left\{\text{if}, \text{let}\right\}\mathclose{}}, {\mathopen{}\left\{\text{let}, \text{list}, \text{cond}, \text{cons}, \text{define}\right\}\mathclose{}}\right\}\mathclose{}}$ is not a partition of $K$, since let is in both of its sets.
 > - The collection ${\mathopen{}\left\{{\mathopen{}\left\{\text{if}\right\}\mathclose{}}, {\mathopen{}\left\{\text{let}, \text{list}\right\}\mathclose{}}, {\mathopen{}\left\{\text{cond}, \text{cons}\right\}\mathclose{}}\right\}\mathclose{}}$ is not a partition of $K$, since define is in none of its sets.
-> - The set of even integers and the set of odd integers ([Definition 5 in Divisibility (Mathematics for Computational Sciences)](https://morrison-lab.github.io/mcs/chapters/divisibility.html#def-even-odd)) form a partition of $\mathbb{Z}$, since every integer is even or odd, and none is both.
+> - The set of [even integers](https://morrison-lab.github.io/mcs/chapters/divisibility.html#def-even-odd) and the set of [odd integers](https://morrison-lab.github.io/mcs/chapters/divisibility.html#def-odd) form a partition of $\mathbb{Z}$, since every integer is even or odd, and none is both.
 
 > **NOTE:**
 >
