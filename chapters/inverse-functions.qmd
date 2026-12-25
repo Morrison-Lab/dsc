@@ -21,7 +21,7 @@ come from Kameron Decker Harris's Fall 2026 lecture notes on relations.
 The exercises, the other examples and the proofs are new.
 :::
 
-# Inverse functions and composition {#sec-inverse-functions}
+# The identity function {#sec-identity-function}
 
 {{< include _subfiles/relations/_flip-twice_exr.qmd >}}
 
@@ -41,7 +41,7 @@ The exercises, the other examples and the proofs are new.
 
 {{< include _subfiles/relations/_flip-twice-figure_exm.qmd >}}
 
-{{< slidebreak >}}
+# Inverse functions {#sec-inverse-functions}
 
 {{< include _subfiles/relations/_inverse-function_exm.qmd >}}
 
@@ -69,7 +69,7 @@ The exercises, the other examples and the proofs are new.
 
 {{< include _subfiles/relations/_inverse-bijective_thm.qmd >}}
 
-{{< slidebreak >}}
+# Composition {#sec-function-composition}
 
 {{< include _subfiles/relations/_composition-graph_thm.qmd >}}
 

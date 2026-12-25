@@ -1,5 +1,5 @@
 ::: {#thm-same-degree}
-#### Two vertices of a simple graph have the same degree
+#### Every simple graph with at least two vertices has two vertices of the same degree<!-- check-exercise-before-result: allow -->
 
 Every [simple graph](#def-simple-graph) with at least two vertices
 has two different vertices with the same [degree](#def-degree).

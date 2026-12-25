@@ -34,7 +34,7 @@ The transition function, runs and the extended transition function are added her
 The examples, the exercises and the proofs are new.
 :::
 
-# State machines {#sec-state-machines}
+# States, inputs, and transitions {#sec-state-machines}
 
 {{< include _subfiles/automata/_door-presses_exr.qmd >}}
 
@@ -54,7 +54,7 @@ The examples, the exercises and the proofs are new.
 
 {{< include _subfiles/automata/_door-machine_exm.qmd >}}
 
-{{< slidebreak >}}
+# State diagrams {#sec-state-diagrams}
 
 {{< include _subfiles/automata/_state-diagram_def.qmd >}}
 

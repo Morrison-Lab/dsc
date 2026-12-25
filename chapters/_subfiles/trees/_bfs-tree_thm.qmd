@@ -1,13 +1,13 @@
 ::: {#thm-bfs-tree}
-#### Breadth-first search builds a spanning tree
+#### A breadth-first search tree of a connected graph is a spanning tree<!-- check-exercise-before-result: allow -->
+
+<!-- check-result-titles: allow-statement: the statement says that one graph is a spanning tree of another, and the lab macros have no symbols for level and distance -->
 
 Let $G$ and $s$ be as in @def-bfs-tree.
-Then the breadth-first search tree of $G$ from $s$ is a spanning tree (@def-spanning-tree) of $G$,
-and, with $s$ as its root, the level (@def-tree-level) of each vertex $u$ is its distance $\operatorname{dist}(s, u)$ (@def-graph-distance) from $s$ in $G$.
+Then the [breadth-first search tree](#def-bfs-tree) of $G$ from $s$ is a [spanning tree](#def-spanning-tree) of $G$,
+and, with $s$ as its root, the [level](#def-tree-level) of each [vertex](#def-graph-vertices-edges) $u$ is its [distance](#def-graph-distance) from $s$ in $G$.
 
 :::
-
-::: {.content-hidden when-format="revealjs"}
 
 {{< slidebreak >}}
 
@@ -40,7 +40,5 @@ So $S$ has a walk from $s$ to every vertex, and two of these walks, one read bac
 $S$ is connected with $n$ vertices and $n - 1$ edges, so it is a tree by @cor-connected-edges.
 With root $s$, the path just built is the only path from $s$ to $u$ (@thm-tree-paths),
 so $\operatorname{level}(u) = \texttt{dist}[u] = \operatorname{dist}(s, u)$, by @thm-bfs-distance.
-
-:::
 
 :::

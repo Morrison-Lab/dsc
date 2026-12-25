@@ -56,6 +56,10 @@ The examples, the exercises and the other proofs are new.
 
 {{< slidebreak >}}
 
+{{< include _subfiles/graphs/_graph-of-function_rem.qmd >}}
+
+{{< slidebreak >}}
+
 {{< include _subfiles/graphs/_graph-loop_def.qmd >}}
 
 {{< slidebreak >}}

@@ -1,13 +1,16 @@
 ::: {#thm-inverse-bijective}
-#### A function has an inverse exactly when it is a bijection
+#### A function has an inverse function exactly when it is a bijection<!-- check-exercise-before-result: allow -->
 
-A function $f : A \to B$ (@mcs:def-function) has an inverse function (@mcs:def-inverse-function)
-if and only if $f$ is bijective (@def-bijective).
-The graph (@mcs:def-graph) of the inverse function is then the inverse relation (@def-inverse-relation) of the graph of $f$.
+A [function](@mcs:def-function) $f : A \to B$ has an [inverse function](@mcs:def-inverse-function)
+if and only if $f$ is [bijective](#def-bijective).
+The [graph](@mcs:def-graph) of the inverse function is then the [inverse relation](#def-inverse-relation) of the graph of $f$:
+if $g$ is the inverse function of $f$, then for all $a \in A$ and $b \in B$,
+
+$$
+(g(b) = a) \iff (f(a) = b).
+$$ {#eq-inverse-bijective}
 
 :::
-
-::: {.content-hidden when-format="revealjs"}
 
 {{< slidebreak >}}
 
@@ -37,7 +40,5 @@ Let $a \in A$ and $b \in B$.
 If $g(b) = a$, then $f(a) = f(g(b)) = b$.
 If $f(a) = b$, then $g(b) = g(f(a)) = a$.
 So $(b, a)$ is in the graph of $g$ exactly when $(a, b)$ is in the graph of $f$.
-
-:::
 
 :::

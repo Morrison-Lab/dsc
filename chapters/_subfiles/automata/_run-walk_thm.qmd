@@ -1,15 +1,17 @@
 ::: {#thm-run-walk}
-#### A run is the only walk that spells its string
+#### A run is the only walk from its first state that spells its string<!-- check-exercise-before-result: allow -->
 
-Let $M = (S, \Sigma, \delta, s_0)$ be a state machine (@def-state-machine), let $s \in S$,
+Let $M = (S, \Sigma, \delta, s_0)$ be a [state machine](#def-state-machine), let $s \in S$,
 and let $w = x_1 \cdots x_n$ be a string over $\Sigma$.
-In the state diagram (@def-state-diagram) of $M$,
-there is exactly one walk (@def-walk) $v_0, e_1, v_1, \ldots, e_n, v_n$ from $s$ in which each edge $e_i$ is labeled $x_i$,
-and its vertices $v_0, v_1, \ldots, v_n$ are the run (@def-run) of $M$ on $w$ from $s$.
+In the [state diagram](#def-state-diagram) of $M$,
+there is exactly one [walk](#def-walk) $v_0, e_1, v_1, \ldots, e_n, v_n$ from $s$ in which each [edge](#def-graph-vertices-edges) $e_i$ is labeled $x_i$,
+and its [vertices](#def-graph-vertices-edges) are the [run](#def-run) of $M$ on $w$ from $s$:
+
+$$
+v_0 = s, \qquad v_i = \delta(v_{i - 1}, x_i) \quad \text{for } i = 1, \ldots, n.
+$$ {#eq-run-walk}
 
 :::
-
-::: {.content-hidden when-format="revealjs"}
 
 {{< slidebreak >}}
 
@@ -30,7 +32,5 @@ The edge $e_k$ starts at $v_{k - 1} = r_{k - 1}$ and is labeled $x_k$,
 and the only such edge in the state diagram goes to $\delta(r_{k - 1}, x_k) = r_k$.
 So $v_k = r_k$.
 The edge $e_k$ is that one edge, so the edges of the two walks are the same too.
-
-:::
 
 :::

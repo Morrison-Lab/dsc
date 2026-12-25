@@ -25,7 +25,7 @@ Back edges and spanning forests of directed graphs are left out.
 The proofs, the examples and the exercises are new.
 :::
 
-# Spanning trees {#sec-spanning-trees}
+# Trees inside a connected graph {#sec-spanning-trees}
 
 {{< include _subfiles/trees/_fewest-roads_exr.qmd >}}
 
@@ -65,7 +65,7 @@ The proofs, the examples and the exercises are new.
 
 {{< include _subfiles/trees/_ten-computers_sol.qmd >}}
 
-{{< slidebreak >}}
+# Breadth-first search trees {#sec-bfs-trees}
 
 {{< include _subfiles/trees/_bfs-tree_def.qmd >}}
 
@@ -85,7 +85,7 @@ The proofs, the examples and the exercises are new.
 
 {{< include _subfiles/trees/_bfs-tree-from-d_sol.qmd >}}
 
-{{< slidebreak >}}
+# Depth-first search trees {#sec-dfs-trees}
 
 {{< include _subfiles/trees/_dfs-one-call_lem.qmd >}}
 

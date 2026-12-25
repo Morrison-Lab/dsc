@@ -1,5 +1,5 @@
 ::: {#exm-length-no-inverse}
-#### A function with no inverse
+#### A function with no inverse function
 
 The [function](@mcs:def-function) $\len_K$ of @exm-graph-length has no [inverse function](@mcs:def-inverse-function).
 An inverse $g$ would need $g(4)$ to be cond, list, and cons at once.
