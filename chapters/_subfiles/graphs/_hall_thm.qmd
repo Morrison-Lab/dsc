@@ -1,16 +1,18 @@
 ::: {#thm-hall}
-#### Hall's theorem: a matching can cover one side exactly when every set of its vertices has enough neighbors <!-- check-exercise-before-result: allow -->
+#### Hall's theorem: a matching can cover one side exactly when every set of its vertices has enough neighbors<!-- check-exercise-before-result: allow -->
 
 Let $G$ be a [bipartite graph](#def-bipartite) with sides $X$ and $Y$ and neighbor sets $N(S)$,
 as in @def-hall-condition.
 Then $G$ has a [matching](#def-matching) that [covers](#def-matching-cover) every vertex of $X$
-exactly when $G$ meets [Hall's condition](#def-hall-condition) [adapted from @koltun2008cs103x, {Theorem 15.3.4}]:
+exactly when $G$ meets [Hall's condition](#def-hall-condition):
 
 $$
 \paren{\text{some matching covers } X}
 \iff
 \paren{\forall S \subseteq X : \card{N(S)} \ge \card{S}}.
 $$ {#eq-hall}
+
+The version for [perfect matchings](#def-perfect-matching) is [@koltun2008cs103x, {Theorem 15.3.4}].
 
 :::
 
@@ -100,11 +102,11 @@ $$
 \ba
 \card{S} + \card{S_0}
 &= \card{S \cup S_0}
-&& \text{(} S \text{ and } S_0 \text{ are disjoint)}
+&& \text{(disjoint sets)}
 \\&\le \card{N(S \cup S_0)}
 && \text{(Hall's condition)}
 \\&\le \card{T} + \card{N(S_0)}
-&& \text{(} N(S \cup S_0) \subseteq T \cup N(S_0) \text{)}
+&& \text{(shown above)}
 \\&= \card{T} + \card{S_0},
 && \text{(choice of } S_0 \text{)}
 \ea
