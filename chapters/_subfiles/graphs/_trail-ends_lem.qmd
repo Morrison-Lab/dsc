@@ -21,6 +21,14 @@ Now take a trail with at least one edge.
 The edge $e_i$ has one end at $v_{i - 1}$ and its other end at $v_i$,
 both at the same vertex when $e_i$ is a loop.
 The edges $e_1, \ldots, e_n$ are all different, so no end is counted twice.
+
+:::
+
+{{< slidebreak >}}
+
+::: {.proof name="continued"}
+
+<!-- hybrid-ok: this step names the notation that the count uses -->
 Let $k$ be the number of indices $i$ with $1 \le i \le n - 1$ and $v_i = w$,
 and write $[P]$ for 1 if $P$ is true and 0 if $P$ is false.
 The ends at $v_{i - 1}$, for $i = 1, \ldots, n$, give $k + [v_0 = w]$ ends at $w$,
