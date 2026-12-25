@@ -10,7 +10,8 @@ The predicate `related?` turns the answer of `member` into `#t` or `#f`:
 ```
 
 `(for/and ([x L]) body)`, with a `body` that returns `#t` or `#f`, evaluates `body` for the elements `x` of the list `L` in order.
-It returns `#f` as soon as `body` returns `#f`, and `#t` if `body` never does.
+It returns `#f` as soon as `body` returns `#f`,
+and `#t` if `body` never does.
 `for*/and`, which @mcs:rem-racket-equivalence uses to go through the rows of a truth table,
 does the same for every combination of values of its variables,
 here every two pairs of a relation:

@@ -23,7 +23,7 @@ The definition of an antisymmetric relation follows the standard one cited with 
 The exercises, the other examples, the Racket functions and the proofs are new.
 :::
 
-# Properties of relations {#sec-relation-properties}
+# Rules that a relation may follow {#sec-relation-properties}
 
 {{< include _subfiles/relations/_beats-transitive_exr.qmd >}}
 
@@ -83,7 +83,7 @@ The exercises, the other examples, the Racket functions and the proofs are new.
 
 {{< include _subfiles/relations/_transitive_exm.qmd >}}
 
-{{< slidebreak >}}
+# Comparing the properties {#sec-comparing-properties}
 
 {{< include _subfiles/relations/_symmetric-antisymmetric_rem.qmd >}}
 
