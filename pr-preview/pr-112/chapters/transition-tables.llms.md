@@ -6,13 +6,13 @@ State-transition tables, and running automata in Racket
 
 Published
 
-Last modified: 2026-12-24 20:26:14 (PST)
+Last modified: 2026-12-24 20:45:50 (PST)
 
 > **NOTE:**
 >
 > State-transition tables are added here, beyond Kameron Decker Harris’s Fall 2026 lecture notes and the course’s handout on graph extensions. The examples, the exercises and the Racket functions are new.
 
-# 1 State-transition tables
+# 1 Describing a DFA with a table
 
 > **NOTE:**
 >

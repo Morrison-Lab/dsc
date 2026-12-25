@@ -6,13 +6,13 @@ Ordered rooted trees, binary trees, and how many vertices a binary tree of a giv
 
 Published
 
-Last modified: 2026-12-24 20:26:14 (PST)
+Last modified: 2026-12-24 20:45:50 (PST)
 
 > **NOTE:**
 >
 > [Ordered rooted trees](#def-ordered-rooted-tree), and [binary trees](#def-binary-tree) with their left and right subtrees, come from Kameron Decker Harris’s Fall 2026 lecture notes on trees. The notes’ $m$-ary trees, [full](../chapters/rooted-trees.llms.md#def-full-m-ary-tree) $m$-ary trees, and the counting theorems for them are on the [Rooted Trees](../chapters/rooted-trees.llms.md) page. Balanced trees are left out. The [bound on the size from the height](#thm-binary-size) is added here. The proofs, the examples and the exercises are new.
 
-# 1 Left and right subtrees
+# 1 Ordered trees and binary trees
 
 > **NOTE:**
 >
