@@ -6,13 +6,13 @@ The identity function, inverse functions, and composing functions
 
 Published
 
-Last modified: 2026-12-25 10:53:12 (PST)
+Last modified: 2026-12-25 11:04:02 (PST)
 
 > **NOTE:**
 >
 > The identity function, and the fact that a function has an inverse function exactly when it is bijective, come from Kameron Decker Harris’s Fall 2026 lecture notes on relations. The exercises, the other examples and the proofs are new.
 
-# 1 Inverse functions and composition
+# 1 The identity function
 
 > **NOTE:**
 >
@@ -40,6 +40,8 @@ Last modified: 2026-12-25 10:53:12 (PST)
 > [![Three columns, each listing 00, 01, 10, and 11. Arrows go from each string to its flip in the next column: 00 to 11, 01 to 10, 10 to 01, and 11 to 00. So each string on the left reaches the same string on the right.](../images/functions-flip-twice.svg)](../images/functions-flip-twice.svg "Figure 1: \operatorname{flip} followed by \operatorname{flip}.")
 >
 > Figure 1: $\operatorname{flip}$ followed by $\operatorname{flip}$.
+
+# 2 Inverse functions
 
 > **NOTE:**
 >
@@ -95,11 +97,14 @@ Last modified: 2026-12-25 10:53:12 (PST)
 
 > **NOTE:**
 >
-> **Example 6 (A function with no inverse)** The [function](https://morrison-lab.github.io/mcs/chapters/functions.html#def-function) $\operatorname{len}_K$ of [Example: The graph of a length function](../chapters/functions-as-relations.llms.md#exm-graph-length) has no [inverse function](https://morrison-lab.github.io/mcs/chapters/functions.html#def-inverse-function). An inverse $g$ would need $g(4)$ to be cond, list, and cons at once.
+> **Example 6 (A function with no inverse function)** The [function](https://morrison-lab.github.io/mcs/chapters/functions.html#def-function) $\operatorname{len}_K$ of [Example: The graph of a length function](../chapters/functions-as-relations.llms.md#exm-graph-length) has no [inverse function](https://morrison-lab.github.io/mcs/chapters/functions.html#def-inverse-function). An inverse $g$ would need $g(4)$ to be cond, list, and cons at once.
 
 > **NOTE:**
 >
-> **Theorem 1 (A function has an inverse exactly when it is a bijection)** A function $f : A \to B$ ([Definition 1 in Functions (Mathematics for Computational Sciences)](https://morrison-lab.github.io/mcs/chapters/functions.html#def-function)) has an inverse function ([Definition 16 in Functions (Mathematics for Computational Sciences)](https://morrison-lab.github.io/mcs/chapters/functions.html#def-inverse-function)) if and only if $f$ is bijective ([Definition: Bijective function (bijection)](../chapters/functions-as-relations.llms.md#def-bijective)). The graph ([Definition 11 in Functions (Mathematics for Computational Sciences)](https://morrison-lab.github.io/mcs/chapters/functions.html#def-graph)) of the inverse function is then the inverse relation ([Definition: Inverse relation (converse relation)](../chapters/relation-composition.llms.md#def-inverse-relation)) of the graph of $f$.
+> **Theorem 1 (A function has an inverse function exactly when it is a bijection)** A [function](https://morrison-lab.github.io/mcs/chapters/functions.html#def-function) $f : A \to B$ has an [inverse function](https://morrison-lab.github.io/mcs/chapters/functions.html#def-inverse-function) if and only if $f$ is [bijective](../chapters/functions-as-relations.llms.md#def-bijective). The [graph](https://morrison-lab.github.io/mcs/chapters/functions.html#def-graph) of the inverse function is then the [inverse relation](../chapters/relation-composition.llms.md#def-inverse-relation) of the graph of $f$: if $g$ is the inverse function of $f$, then for all $a \in A$ and $b \in B$,
+>
+> $$(g(b) = a) \iff (f(a) = b).
+> \tag{4}$$
 
 > **NOTE:**
 >
@@ -112,6 +117,8 @@ Last modified: 2026-12-25 10:53:12 (PST)
 > ($\Leftarrow$) Suppose $f$ is bijective, and let $b \in B$. Since $f$ is surjective, some $a \in A$ has $f(a) = b$, and since $f$ is injective, only one $a$ does. Let $g(b)$ be that $a$. Then $g : B \to A$ is a function with $f(g(b)) = b$ for every $b \in B$. For $a \in A$, $g(f(a))$ is the one element $a'$ with $f(a') = f(a)$, which is $a$ itself. So $g$ is an inverse function of $f$.
 >
 > **The graph of the inverse.** In both cases, $f(g(b)) = b$ for every $b \in B$ and $g(f(a)) = a$ for every $a \in A$. Let $a \in A$ and $b \in B$. If $g(b) = a$, then $f(a) = f(g(b)) = b$. If $f(a) = b$, then $g(b) = g(f(a)) = a$. So $(b, a)$ is in the graph of $g$ exactly when $(a, b)$ is in the graph of $f$.
+
+# 3 Composition
 
 > **NOTE:**
 >
@@ -131,7 +138,7 @@ Last modified: 2026-12-25 10:53:12 (PST)
 > (\operatorname{flip}\circ \operatorname{pad})(1) &= {\operatorname{flip}\mathopen{}\left(10\right)\mathclose{}} = 01
 > \\ (\operatorname{pad}\circ \operatorname{flip})(1) &= {\operatorname{pad}\mathopen{}\left(0\right)\mathclose{}} = 00
 > \end{aligned}
-> \tag{4}$$
+> \tag{5}$$
 
 > **NOTE:**
 >
@@ -162,7 +169,7 @@ Last modified: 2026-12-25 10:53:12 (PST)
 > \\ &= {\operatorname{dup}\mathopen{}\left(100\right)\mathclose{}}
 > \\ &= 100100.
 > \end{aligned}
-> \tag{5}$$
+> \tag{6}$$
 >
 > In the other order, the result is ${\operatorname{pad}\mathopen{}\left({\operatorname{dup}\mathopen{}\left(10\right)\mathclose{}}\right)\mathclose{}} = 10100$.
 
@@ -171,7 +178,7 @@ Last modified: 2026-12-25 10:53:12 (PST)
 > **Example 9 (The length of a string written twice)** Take the length function $\operatorname{len}$ of [Example: Injective or not](../chapters/functions-as-relations.llms.md#exm-injective-or-not) and the function $\operatorname{dup}$ of [Exercise: Writing a string twice](../chapters/functions-as-relations.llms.md#exr-dup-odd), which writes a [string](https://morrison-lab.github.io/mcs/chapters/recursion.html#def-string) twice. For every string $s \in {\mathopen{}\left\{0, 1\right\}\mathclose{}}^*$,
 >
 > $$(\operatorname{len}\circ \operatorname{dup})(s) = {\operatorname{len}\mathopen{}\left({\operatorname{dup}\mathopen{}\left(s\right)\mathclose{}}\right)\mathclose{}} = 2 {\operatorname{len}\mathopen{}\left(s\right)\mathclose{}}.
-> \tag{6}$$
+> \tag{7}$$
 >
 > So the [composition](https://morrison-lab.github.io/mcs/chapters/functions.html#def-composition) $\operatorname{len}\circ \operatorname{dup}$ doubles the length of a string.
 
@@ -180,7 +187,7 @@ Last modified: 2026-12-25 10:53:12 (PST)
 > **Example 10 (Beating the element that beats you)** Let $b$ be the [function](https://morrison-lab.github.io/mcs/chapters/functions.html#def-function) of [Example: Relations that are functions and relations that are not](../chapters/functions-as-relations.llms.md#exm-function-or-not), whose [graph](https://morrison-lab.github.io/mcs/chapters/functions.html#def-graph) is $B$. By [Theorem 2](#thm-composition-graph) and [Example: Powers of “beats”](../chapters/relation-composition.llms.md#exm-relation-power), the graph of $b \circ b$ is $B^2 = {B^{-1}}$. By [Theorem 1](#thm-inverse-bijective), ${B^{-1}}$ is also the graph of the [inverse function](https://morrison-lab.github.io/mcs/chapters/functions.html#def-inverse-function) ${b^{-1}}$ of [Example 4](#exm-inverse-game). By [Theorem: Functions are relations with one output per input](../chapters/functions-as-relations.llms.md#thm-function-relation), only one function has that graph, so
 >
 > $$b \circ b = {b^{-1}}.
-> \tag{7}$$
+> \tag{8}$$
 >
 > So for each $a \in G$, $a$’s victim beats the element that beats $a$.
 

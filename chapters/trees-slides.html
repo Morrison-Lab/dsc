@@ -276,7 +276,7 @@
 <div class="quarto-title-authors">
 </div>
 
-  <p class="date">Last modified: 2026-12-25 10:53:12 (PST)</p>
+  <p class="date">Last modified: 2026-12-25 11:04:02 (PST)</p>
 </section>
 <section class="slide level2">
 
@@ -292,7 +292,7 @@
 <p>The topics of the Trees pages follow the course calendar, and their order follows Kameron Decker Harris’s Fall 2026 lecture notes on trees. These on this page come from those notes:</p>
 <ul>
 <li>a <a href="#/def-tree">tree</a> as a <a href="../chapters/walks.html#def-connected">connected graph</a> with no <a href="../chapters/walks.html#def-graph-cycle">cycles</a>, and a <a href="#/def-forest">forest</a> as a <a href="../chapters/graphs.html#def-graph-vertices-edges">graph</a> with no cycles;</li>
-<li>the theorem that a <a href="../chapters/graphs.html#def-graph-vertices-edges">graph</a> is a tree if and only if there is exactly one <a href="../chapters/walks.html#def-graph-path">path</a> between every two of its vertices;</li>
+<li>the theorem that a <a href="../chapters/graphs.html#def-graph-vertices-edges">graph</a> with no <a href="../chapters/graphs.html#def-graph-loop">loops</a> is a tree if and only if there is exactly one <a href="../chapters/walks.html#def-graph-path">path</a> between every two of its vertices;</li>
 <li>the <a href="#/thm-degree-one-two">theorem on vertices of degree 1</a>, with its proof.</li>
 </ul>
 <p>The other proofs, the examples, and the exercises are new.</p>
@@ -302,7 +302,7 @@
 </section>
 <section>
 <section id="sec-trees" class="title-slide slide level1 center" data-number="1">
-<h1><span class="header-section-number">1</span> Trees and forests</h1>
+<h1><span class="header-section-number">1</span> Trees</h1>
 
 </section>
 <section class="slide level2">
@@ -386,11 +386,48 @@ Figure&nbsp;2: A tree <span class="math inline">\(T\)</span> and two graphs, <sp
 <div id="rem-tree-simple" class="proof remark">
 <p><span class="proof-title"><em>Remark 1</em> (A tree is a simple graph). </span>A loop (<a href="../chapters/graphs.html#def-graph-loop">Definition: Loop</a>) <span class="math inline">\(e\)</span> at a vertex <span class="math inline">\(v\)</span> gives the circuit (<a href="../chapters/walks.html#def-circuit">Definition: Circuit</a>) <span class="math inline">\(v, e, v\)</span> of length 1, which is a cycle (<a href="../chapters/walks.html#def-graph-cycle">Definition: Cycle</a>). Two parallel edges (<a href="../chapters/graphs.html#def-parallel-edges">Definition: Parallel edges</a>) <span class="math inline">\(e_1\)</span> and <span class="math inline">\(e_2\)</span> that join <span class="math inline">\(u\)</span> and <span class="math inline">\(v\)</span> give the circuit <span class="math inline">\(u, e_1, v, e_2, u\)</span> of length 2, which is a cycle, since <span class="math inline">\(u \ne v\)</span>. So a graph with no cycles, and a tree (<a href="#/def-tree" class="quarto-xref">Definition&nbsp;1</a>) in particular, is simple (<a href="../chapters/graphs.html#def-simple-graph">Definition: Simple graph</a>). Each edge of a tree is the only edge with its two endpoints, so, as in <a href="../chapters/graphs.html#exm-simple-graph">Example: Simple or not</a>, we write it as the set of its endpoints, and we write a walk (<a href="../chapters/walks.html#def-walk">Definition: Walk</a>) in a tree by its vertices alone, as in <a href="#/sol-pipes" class="quarto-xref">Solution&nbsp;1</a>.</p>
 </div>
+</section></section>
+<section>
+<section id="sec-tree-paths" class="title-slide slide level1 center" data-number="2">
+<h1><span class="header-section-number">2</span> Paths in a tree</h1>
+
 </section>
 <section class="slide level2">
 
 <div id="thm-tree-paths" class="theorem">
 <p><span class="theorem-title"><strong>Theorem 1 (A tree has exactly one path between two vertices)</strong></span> Let <span class="math inline">\(G\)</span> be a graph (<a href="../chapters/graphs.html#def-graph-vertices-edges">Definition: Graph</a>) with no loops (<a href="../chapters/graphs.html#def-graph-loop">Definition: Loop</a>). Then <span class="math inline">\(G\)</span> is a tree (<a href="#/def-tree" class="quarto-xref">Definition&nbsp;1</a>) if and only if, for every two vertices <span class="math inline">\(u\)</span> and <span class="math inline">\(v\)</span> of <span class="math inline">\(G\)</span>, there is exactly one path (<a href="../chapters/walks.html#def-graph-path">Definition: Path</a>) from <span class="math inline">\(u\)</span> to <span class="math inline">\(v\)</span>.</p>
+</div>
+</section>
+<section class="slide level2">
+
+<div class="proof">
+<p><span class="proof-title"><em>Proof</em>. </span><strong>A tree has exactly one path between two vertices.</strong> Let <span class="math inline">\(G\)</span> be a tree, and let <span class="math inline">\(u\)</span> and <span class="math inline">\(v\)</span> be vertices of <span class="math inline">\(G\)</span>. Since <span class="math inline">\(G\)</span> is connected (<a href="../chapters/walks.html#def-connected">Definition: Connected graph</a>), there is a walk from <span class="math inline">\(u\)</span> to <span class="math inline">\(v\)</span>, so there is a path from <span class="math inline">\(u\)</span> to <span class="math inline">\(v\)</span>, by <a href="../chapters/walks.html#thm-walk-path">Theorem: A shortest walk is a path</a>.</p>
+<p>Suppose, for contradiction (<a href="https://morrison-lab.github.io/mcs/chapters/contrapositive-contradiction.html#def-proof-by-contradiction" class="cross-site-xref">Definition&nbsp;3 in Contrapositive and Contradiction (Mathematics for Computational Sciences)</a>), that there are two different paths from <span class="math inline">\(u\)</span> to <span class="math inline">\(v\)</span>, written by their vertices (<a href="#/rem-tree-simple" class="quarto-xref">Remark&nbsp;1</a>) as</p>
+<p><span class="math display">\[
+\begin{aligned}
+u &amp;= p_0, p_1, \ldots, p_m = v,
+\\ u &amp;= q_0, q_1, \ldots, q_k = v.
+\end{aligned}
+\]</span></p>
+<p>If <span class="math inline">\(p_j = q_j\)</span> for every <span class="math inline">\(j \le \min(m, k)\)</span>, the paths are the same: if <span class="math inline">\(m &lt; k\)</span>, then <span class="math inline">\(q_m = p_m = v = q_k\)</span> would repeat a vertex of the second path, and <span class="math inline">\(k &lt; m\)</span> is ruled out in the same way. So there is a smallest <span class="math inline">\(j \ge 1\)</span> with <span class="math inline">\(p_j \ne q_j\)</span>. Let <span class="math inline">\(i = j - 1\)</span>, so that <span class="math inline">\(p_i = q_i\)</span> and <span class="math inline">\(p_{i + 1} \ne q_{i + 1}\)</span>.</p>
+<p>The vertex <span class="math inline">\(p_m = v = q_k\)</span> of the first path is one of <span class="math inline">\(q_{i + 1}, \ldots, q_k\)</span>. Let <span class="math inline">\(a &gt; i\)</span> be the smallest index for which <span class="math inline">\(p_a\)</span> is one of <span class="math inline">\(q_{i + 1}, \ldots, q_k\)</span>, say <span class="math inline">\(p_a = q_b\)</span> with <span class="math inline">\(b &gt; i\)</span>. Then</p>
+<p><span class="math display">\[
+p_i, p_{i + 1}, \ldots, p_a = q_b, q_{b - 1}, \ldots, q_{i + 1}, q_i = p_i
+\]</span></p>
+<p>is a closed walk from <span class="math inline">\(p_i\)</span> to itself. Its vertices before the last one are all different: <span class="math inline">\(p_i, \ldots, p_a\)</span> are vertices of a path, and so are <span class="math inline">\(q_{b - 1}, \ldots, q_{i + 1}, q_i\)</span>; by the choice of <span class="math inline">\(a\)</span>, none of <span class="math inline">\(p_{i + 1}, \ldots, p_{a - 1}\)</span> is one of <span class="math inline">\(q_{i + 1}, \ldots, q_{b - 1}\)</span>; <span class="math inline">\(p_a = q_b\)</span> is not one of <span class="math inline">\(q_{i + 1}, \ldots, q_{b - 1}\)</span>; and <span class="math inline">\(p_i = q_i\)</span> is not one of <span class="math inline">\(q_{i + 1}, \ldots, q_{b - 1}\)</span>. Its length is <span class="math inline">\((a - i) + (b - i) \ge 3\)</span>, since both terms are at least 1, and <span class="math inline">\(a = b = i + 1\)</span> would give <span class="math inline">\(p_{i + 1} = q_{i + 1}\)</span>. Each edge of the closed walk joins two consecutive vertices, and since there are at least three vertices before the last one, all different, no two of these pairs of consecutive vertices are the same set. So the edges are all different, and the closed walk is a cycle (<a href="../chapters/walks.html#def-graph-cycle">Definition: Cycle</a>), which contradicts that <span class="math inline">\(G\)</span> is a tree. So there is exactly one path from <span class="math inline">\(u\)</span> to <span class="math inline">\(v\)</span>.</p>
+</div>
+</section>
+<section class="slide level2">
+
+<div class="proof">
+<p><span class="proof-title"><em>Proof</em> (continued). </span><strong>A <a href="../chapters/graphs.html#def-graph-vertices-edges">graph</a> with no <a href="../chapters/graphs.html#def-graph-loop">loops</a> and exactly one <a href="../chapters/walks.html#def-graph-path">path</a> between every two <a href="../chapters/graphs.html#def-graph-vertices-edges">vertices</a> is a <a href="#/def-tree">tree</a>.</strong> Suppose that <span class="math inline">\(G\)</span> has no loops and exactly one path between every two vertices. A path is a walk, so <span class="math inline">\(G\)</span> is connected. Suppose, for contradiction, that <span class="math inline">\(G\)</span> has a cycle <span class="math inline">\(v_0, e_1, v_1, \ldots, e_n, v_n\)</span>, with <span class="math inline">\(v_n = v_0\)</span>. Then <span class="math inline">\(n \ge 2\)</span>, since a cycle of length 1 is a loop. Both</p>
+<p><span class="math display">\[
+\begin{aligned}
+&amp; v_0, e_1, v_1,
+\\ &amp; v_0, e_n, v_{n - 1}, e_{n - 1}, \ldots, e_2, v_1
+\end{aligned}
+\]</span></p>
+<p>are paths from <span class="math inline">\(v_0\)</span> to <span class="math inline">\(v_1\)</span>, since the vertices <span class="math inline">\(v_0, \ldots, v_{n - 1}\)</span> of the cycle are all different. They are different paths: if <span class="math inline">\(n \ge 3\)</span>, the first has length 1 and the second has length <span class="math inline">\(n - 1 \ge 2\)</span>, and if <span class="math inline">\(n = 2\)</span>, they use the edges <span class="math inline">\(e_1\)</span> and <span class="math inline">\(e_2\)</span>, which are different since a cycle is a trail (<a href="../chapters/walks.html#def-trail">Definition: Trail</a>). This contradicts that there is exactly one path from <span class="math inline">\(v_0\)</span> to <span class="math inline">\(v_1\)</span>. So <span class="math inline">\(G\)</span> has no cycles, and <span class="math inline">\(G\)</span> is a tree.</p>
 </div>
 </section>
 <section class="slide level2">
@@ -411,6 +448,11 @@ Figure&nbsp;2: A tree <span class="math inline">\(T\)</span> and two graphs, <sp
 <div id="sol-extra-pipe" class="proof solution">
 <p><span class="proof-title"><em>Solution 2</em>. </span>The new <a href="../chapters/graphs.html#def-graph-vertices-edges">graph</a> has the <a href="../chapters/walks.html#def-graph-cycle">cycle</a> <span class="math inline">\(p, q, s, t, p\)</span>. By <a href="#/thm-tree-paths" class="quarto-xref">Theorem&nbsp;1</a>, <span class="math inline">\(p, q, s, t\)</span> is the only <a href="../chapters/walks.html#def-graph-path">path</a> from <span class="math inline">\(p\)</span> to <span class="math inline">\(t\)</span> in <span class="math inline">\(P\)</span>, and the new pipe leads from <span class="math inline">\(t\)</span> back to <span class="math inline">\(p\)</span>.</p>
 </div>
+</section></section>
+<section>
+<section id="sec-degree-one" class="title-slide slide level1 center" data-number="3">
+<h1><span class="header-section-number">3</span> Vertices of degree 1</h1>
+
 </section>
 <section class="slide level2">
 
@@ -468,6 +510,11 @@ Figure&nbsp;3: Two <a href="#/def-tree">trees</a> with five vertices, with the v
 </figure>
 </div>
 </div>
+</section></section>
+<section>
+<section id="sec-forests" class="title-slide slide level1 center" data-number="4">
+<h1><span class="header-section-number">4</span> Forests</h1>
+
 </section>
 <section class="slide level2">
 

@@ -6,7 +6,7 @@ State machines and their state diagrams, and runs
 
 Published
 
-Last modified: 2026-12-25 10:53:12 (PST)
+Last modified: 2026-12-25 11:04:02 (PST)
 
 > **NOTE:**
 >
@@ -23,7 +23,7 @@ Last modified: 2026-12-25 10:53:12 (PST)
 >
 > The transition function, runs and the extended transition function are added here. The examples, the exercises and the proofs are new.
 
-# 1 State machines
+# 1 States, inputs, and transitions
 
 > **NOTE:**
 >
@@ -102,6 +102,8 @@ Last modified: 2026-12-25 10:53:12 (PST)
 >
 > The set $S \times \Sigma$ has $3 \cdot 4 = 12$ pairs, and $\delta$ gives one state for each of them, including the pairs where the action does nothing, such as $\delta(\text{locked}, \mathtt{o}) = \text{locked}$.
 
+# 2 State diagrams
+
 > **NOTE:**
 >
 > **Definition 2 (State diagram)** The **[state diagram](https://en.wiktionary.org/wiki/state_diagram)** [\[6\]](#ref-wikipedia_state_diagram) of a state machine $M = (S, \Sigma, \delta, s_0)$ ([Definition 1](#def-state-machine)) is the directed graph ([Definition: Directed graph (digraph)](../chapters/graphs.llms.md#def-directed-graph)) with
@@ -123,7 +125,7 @@ Last modified: 2026-12-25 10:53:12 (PST)
 >
 > *Remark 2* (Every state has one edge for each input). In the state diagram ([Definition 2](#def-state-diagram)) of a state machine with inputs $\Sigma$, each state $s$ is the start of exactly one edge labeled $x$ for each input $x$, because $\delta(s, x)$ is one state. So every state has out-degree ([Definition: Out-degree](../chapters/graphs.llms.md#def-out-degree)) ${\mathopen{}\left|\Sigma\right|\mathclose{}}$, counting each label of a drawn arrow as its own edge. In [Figure 1](#fig-door) every state has out-degree 4. The in-degrees ([Definition: In-degree](../chapters/graphs.llms.md#def-in-degree)) add up to the same total, $3 \cdot 4 = 12$, as [Theorem: Degrees in a directed graph](../chapters/graphs.llms.md#thm-directed-degrees) says.
 
-# 2 Runs
+# 3 Runs
 
 > **NOTE:**
 >
@@ -230,7 +232,10 @@ Last modified: 2026-12-25 10:53:12 (PST)
 
 > **NOTE:**
 >
-> **Theorem 2 (A run is the only walk that spells its string)** Let $M = (S, \Sigma, \delta, s_0)$ be a state machine ([Definition 1](#def-state-machine)), let $s \in S$, and let $w = x_1 \cdots x_n$ be a string over $\Sigma$. In the state diagram ([Definition 2](#def-state-diagram)) of $M$, there is exactly one walk ([Definition: Walk](../chapters/walks.llms.md#def-walk)) $v_0, e_1, v_1, \ldots, e_n, v_n$ from $s$ in which each edge $e_i$ is labeled $x_i$, and its vertices $v_0, v_1, \ldots, v_n$ are the run ([Definition 3](#def-run)) of $M$ on $w$ from $s$.
+> **Theorem 2 (Exactly one walk from a state spells a given string, and its vertices are the run)** Let $M = (S, \Sigma, \delta, s_0)$ be a [state machine](#def-state-machine), let $s \in S$, and let $w = x_1 \cdots x_n$ be a string over $\Sigma$. In the [state diagram](#def-state-diagram) of $M$, there is exactly one [walk](../chapters/walks.llms.md#def-walk) $v_0, e_1, v_1, \ldots, e_n, v_n$ from $s$ in which each [edge](../chapters/graphs.llms.md#def-graph-vertices-edges) $e_i$ is labeled $x_i$, and its [vertices](../chapters/graphs.llms.md#def-graph-vertices-edges) are the [run](#def-run) of $M$ on $w$ from $s$:
+>
+> $$v_0 = s, \qquad v_i = \delta(v_{i - 1}, x_i) \quad \text{for } i = 1, \ldots, n.
+> \tag{1}$$
 
 > **NOTE:**
 >

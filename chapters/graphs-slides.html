@@ -276,7 +276,7 @@
 <div class="quarto-title-authors">
 </div>
 
-  <p class="date">Last modified: 2026-12-25 10:53:12 (PST)</p>
+  <p class="date">Last modified: 2026-12-25 11:04:02 (PST)</p>
 </section>
 <section class="slide level2">
 
@@ -370,8 +370,13 @@ E &amp;= {\mathopen{}\left\{{\mathopen{}\left\{a, b\right\}\mathclose{}}, {\math
 <section class="slide level2">
 
 <div id="rem-graph-drawing" class="proof remark">
-<p><span class="proof-title"><em>Remark 1</em> (A drawing is not the graph). </span>A graph (<a href="#/def-graph-vertices-edges" class="quarto-xref">Definition&nbsp;1</a>) says only which vertices are the endpoints of which edges. A drawing of it adds things that are not part of the graph: where the points are, how long and how curved the lines are, and whether two lines cross. Two drawings that put the points in different places draw the same graph, as long as they join the same pairs of points.</p>
-<p>Graphs here are different objects from graphs of functions (<a href="https://morrison-lab.github.io/mcs/chapters/functions.html#def-graph" class="cross-site-xref">Definition&nbsp;11 in Functions (Mathematics for Computational Sciences)</a>), just as directed graphs of relations were (<a href="../chapters/functions-as-relations.html#rem-graph-words">Remark: Two uses of the word “graph”</a>).</p>
+<p><span class="proof-title"><em>Remark 1</em> (A drawing is not the graph). </span>A graph (<a href="#/def-graph-vertices-edges" class="quarto-xref">Definition&nbsp;1</a>) says only which vertices are the endpoints of which edges. A drawing of it adds things that are not part of the graph: where the points are, how long and how curved the lines are, and whether two lines cross. Two drawings that put the points in different places draw the same graph, as long as they have the same points and the same lines, and each line has the same endpoints in both.</p>
+</div>
+</section>
+<section class="slide level2">
+
+<div id="rem-graph-of-function" class="proof remark">
+<p><span class="proof-title"><em>Remark 2</em> (A graph of vertices and edges is not the graph of a function). </span>Graphs here are different objects from graphs of functions (<a href="https://morrison-lab.github.io/mcs/chapters/functions.html#def-graph" class="cross-site-xref">Definition&nbsp;11 in Functions (Mathematics for Computational Sciences)</a>), just as directed graphs of relations were (<a href="../chapters/functions-as-relations.html#rem-graph-words">Remark: Two uses of the word “graph”</a>).</p>
 </div>
 </section>
 <section class="slide level2">
@@ -483,7 +488,7 @@ Figure&nbsp;4: The links between the four pages of a website.
 <section class="slide level2">
 
 <div id="rem-relation-digraph-graph" class="proof remark">
-<p><span class="proof-title"><em>Remark 2</em> (Relations and directed graphs). </span>Let <span class="math inline">\(R\)</span> be a <a href="../chapters/relations.html#def-binary-relation">relation</a> on a nonempty finite set <span class="math inline">\(A\)</span>. The drawing of <a href="../chapters/relations.html#def-relation-digraph">Definition: Directed graph of a relation</a> draws the directed graph (<a href="#/def-directed-graph" class="quarto-xref">Definition&nbsp;5</a>) with vertex set <span class="math inline">\(A\)</span> and edge set <span class="math inline">\(R\)</span>. That directed graph has no parallel edges, since <span class="math inline">\(R\)</span> is a set and has each pair at most once. Going the other way, the edges of a directed graph with no parallel edges form a relation on its vertex set. The links of <a href="#/exm-web-links" class="quarto-xref">Example&nbsp;5</a> form the relation “links to” on the set of four pages.</p>
+<p><span class="proof-title"><em>Remark 3</em> (Relations and directed graphs). </span>Let <span class="math inline">\(R\)</span> be a <a href="../chapters/relations.html#def-binary-relation">relation</a> on a nonempty finite set <span class="math inline">\(A\)</span>. The drawing of <a href="../chapters/relations.html#def-relation-digraph">Definition: Directed graph of a relation</a> draws the directed graph (<a href="#/def-directed-graph" class="quarto-xref">Definition&nbsp;5</a>) with vertex set <span class="math inline">\(A\)</span> and edge set <span class="math inline">\(R\)</span>. That directed graph has no parallel edges, since <span class="math inline">\(R\)</span> is a set and has each pair at most once. Going the other way, the edges of a directed graph with no parallel edges form a relation on its vertex set. The links of <a href="#/exm-web-links" class="quarto-xref">Example&nbsp;5</a> form the relation “links to” on the set of four pages.</p>
 </div>
 </section></section>
 <section>
@@ -635,7 +640,7 @@ N(p) = {\mathopen{}\left\{p, q\right\}\mathclose{}}, \qquad N(q) = {\mathopen{}\
 <section class="slide level2">
 
 <div id="thm-same-degree" class="theorem">
-<p><span class="theorem-title"><strong>Theorem 2 (Two vertices of a simple graph have the same degree)</strong></span> Every <a href="#/def-simple-graph">simple graph</a> with at least two vertices has two different vertices with the same <a href="#/def-degree">degree</a>. If <span class="math inline">\(G = (V, E)\)</span> is a simple graph with at least two vertices, then</p>
+<p><span class="theorem-title"><strong>Theorem 2 (Every simple graph with at least two vertices has two vertices of the same degree)</strong></span> Every <a href="#/def-simple-graph">simple graph</a> with at least two vertices has two different vertices with the same <a href="#/def-degree">degree</a>. If <span class="math inline">\(G = (V, E)\)</span> is a simple graph with at least two vertices, then</p>
 <p><span id="eq-same-degree"><span class="math display">\[
 \exists u, v \in V : (u \ne v) \land (\deg(u) = \deg(v)).
 \tag{1}\]</span></span></p>

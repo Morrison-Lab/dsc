@@ -6,7 +6,7 @@ Vertices and edges, loops and parallel edges, directed graphs, and degree
 
 Published
 
-Last modified: 2026-12-25 10:53:12 (PST)
+Last modified: 2026-12-25 11:04:02 (PST)
 
 What this page builds on in CSCI 201: arrows lead from earlier topics to this page's topics, in bold. A solid arrow joins two CSCI 201 topics in the order the notes teach them. See the [full topic map](https://morrison-lab.github.io/csci201/chapters/topic-map.html).
 
@@ -89,9 +89,11 @@ flowchart TB
 
 > **NOTE:**
 >
-> *Remark 1* (A drawing is not the graph). A graph ([Definition 1](#def-graph-vertices-edges)) says only which vertices are the endpoints of which edges. A drawing of it adds things that are not part of the graph: where the points are, how long and how curved the lines are, and whether two lines cross. Two drawings that put the points in different places draw the same graph, as long as they join the same pairs of points.
+> *Remark 1* (A drawing is not the graph). A graph ([Definition 1](#def-graph-vertices-edges)) says only which vertices are the endpoints of which edges. A drawing of it adds things that are not part of the graph: where the points are, how long and how curved the lines are, and whether two lines cross. Two drawings that put the points in different places draw the same graph, as long as they have the same points and the same lines, and each line has the same endpoints in both.
+
+> **NOTE:**
 >
-> Graphs here are different objects from graphs of functions ([Definition 11 in Functions (Mathematics for Computational Sciences)](https://morrison-lab.github.io/mcs/chapters/functions.html#def-graph)), just as directed graphs of relations were ([Remark: Two uses of the word “graph”](../chapters/functions-as-relations.llms.md#rem-graph-words)).
+> *Remark 2* (A graph of vertices and edges is not the graph of a function). Graphs here are different objects from graphs of functions ([Definition 11 in Functions (Mathematics for Computational Sciences)](https://morrison-lab.github.io/mcs/chapters/functions.html#def-graph)), just as directed graphs of relations were ([Remark: Two uses of the word “graph”](../chapters/functions-as-relations.llms.md#rem-graph-words)).
 
 > **NOTE:**
 >
@@ -168,7 +170,7 @@ flowchart TB
 
 > **NOTE:**
 >
-> *Remark 2* (Relations and directed graphs). Let $R$ be a [relation](../chapters/relations.llms.md#def-binary-relation) on a nonempty finite set $A$. The drawing of [Definition: Directed graph of a relation](../chapters/relations.llms.md#def-relation-digraph) draws the directed graph ([Definition 5](#def-directed-graph)) with vertex set $A$ and edge set $R$. That directed graph has no parallel edges, since $R$ is a set and has each pair at most once. Going the other way, the edges of a directed graph with no parallel edges form a relation on its vertex set. The links of [Example 5](#exm-web-links) form the relation “links to” on the set of four pages.
+> *Remark 3* (Relations and directed graphs). Let $R$ be a [relation](../chapters/relations.llms.md#def-binary-relation) on a nonempty finite set $A$. The drawing of [Definition: Directed graph of a relation](../chapters/relations.llms.md#def-relation-digraph) draws the directed graph ([Definition 5](#def-directed-graph)) with vertex set $A$ and edge set $R$. That directed graph has no parallel edges, since $R$ is a set and has each pair at most once. Going the other way, the edges of a directed graph with no parallel edges form a relation on its vertex set. The links of [Example 5](#exm-web-links) form the relation “links to” on the set of four pages.
 
 # 2 Degree
 
@@ -282,7 +284,7 @@ flowchart TB
 
 > **NOTE:**
 >
-> **Theorem 2 (Two vertices of a simple graph have the same degree)** Every [simple graph](#def-simple-graph) with at least two vertices has two different vertices with the same [degree](#def-degree). If $G = (V, E)$ is a simple graph with at least two vertices, then
+> **Theorem 2 (Every simple graph with at least two vertices has two vertices of the same degree)** Every [simple graph](#def-simple-graph) with at least two vertices has two different vertices with the same [degree](#def-degree). If $G = (V, E)$ is a simple graph with at least two vertices, then
 >
 > $$\exists u, v \in V : (u \ne v) \land (\deg(u) = \deg(v)).
 > \tag{1}$$

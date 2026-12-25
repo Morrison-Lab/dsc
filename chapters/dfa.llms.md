@@ -6,7 +6,7 @@ Deterministic finite automata, their languages, dead states and complements, and
 
 Published
 
-Last modified: 2026-12-25 10:53:12 (PST)
+Last modified: 2026-12-25 11:04:02 (PST)
 
 What this page builds on in CSCI 201: arrows lead from earlier topics to this page's topics, in bold. A solid arrow joins two CSCI 201 topics in the order the notes teach them. A dashed arrow is an inferred link: the later topic uses the earlier one, but no syllabus or catalog description links them. Each box's color names the notes site that teaches it: blue for Math for Computer Science and orange for Discrete Structures for Computing. See the [full topic map](https://morrison-lab.github.io/csci201/chapters/topic-map.html).
 
@@ -296,7 +296,7 @@ flowchart TB
 
 > **NOTE:**
 >
-> **Theorem 3 (Two distinguishable strings have different end states)** Let $M = (S, \Sigma, \delta, s_0, F)$ be a [DFA](#def-dfa), and let $u$ and $v$ be two strings that are [distinguishable](#def-distinguishable) by the [language of](#def-automaton-language) $M$. Then the states that $M$ reaches on $u$ and $v$ are different:
+> **Theorem 3 (If a DFA’s language distinguishes two strings, their end states are different)** Let $M = (S, \Sigma, \delta, s_0, F)$ be a [DFA](#def-dfa), and let $u$ and $v$ be two strings that are [distinguishable](#def-distinguishable) by the [language of](#def-automaton-language) $M$. Then the states that $M$ reaches on $u$ and $v$ are different:
 >
 > $$\delta^*(s_0, u) \ne \delta^*(s_0, v).
 > \tag{1}$$
@@ -323,7 +323,7 @@ flowchart TB
 
 > **NOTE:**
 >
-> **Corollary 1 (A DFA has at least as many states as strings that are distinguishable in pairs)** Let $M$ be a [DFA](#def-dfa) with set of states $S$, and suppose that every two of $n$ given strings are [distinguishable](#def-distinguishable) by the [language of](#def-automaton-language) $M$. Then by [Theorem 3](#thm-distinguishable-states), $M$ has at least $n$ states:
+> **Corollary 1 (A DFA has at least as many states as strings that its language distinguishes in pairs)** Let $M$ be a [DFA](#def-dfa) with set of states $S$, and suppose that every two of $n$ given strings are [distinguishable](#def-distinguishable) by the [language of](#def-automaton-language) $M$. Then by [Theorem 3](#thm-distinguishable-states), $M$ has at least $n$ states:
 >
 > $${\mathopen{}\left|S\right|\mathclose{}} \ge n.
 > \tag{2}$$

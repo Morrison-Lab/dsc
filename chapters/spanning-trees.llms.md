@@ -6,7 +6,7 @@ Spanning trees, and the spanning trees that breadth-first and depth-first search
 
 Published
 
-Last modified: 2026-12-25 10:53:12 (PST)
+Last modified: 2026-12-25 11:04:02 (PST)
 
 What this page builds on in CSCI 201: arrows lead from earlier topics to this page's topics, in bold. A solid arrow joins two CSCI 201 topics in the order the notes teach them. See the [full topic map](https://morrison-lab.github.io/csci201/chapters/topic-map.html).
 
@@ -30,7 +30,7 @@ flowchart TB
 >
 > Back edges and spanning forests of directed graphs are left out. The proofs, the examples and the exercises are new.
 
-# 1 Spanning trees
+# 1 Trees inside a connected graph
 
 > **NOTE:**
 >
@@ -106,13 +106,17 @@ flowchart TB
 >
 > *Solution 2*. No, 8 cables are too few. Let the computers be the [vertices](../chapters/graphs.llms.md#def-graph-vertices-edges) of a [graph](../chapters/graphs.llms.md#def-graph-vertices-edges) and the cables its [edges](../chapters/graphs.llms.md#def-graph-vertices-edges). If every computer could reach every other one, the graph would be [connected](../chapters/walks.llms.md#def-connected). By [Corollary 1](#cor-connected-edges), a [connected graph](../chapters/walks.llms.md#def-connected) with 10 vertices has at least $10 - 1 = 9$ edges, and there are only 8 cables.
 
+# 2 Breadth-first search trees
+
 > **NOTE:**
 >
 > **Definition 2 (Breadth-first search tree)** Let $G$ be a connected ([Definition: Connected graph](../chapters/walks.llms.md#def-connected)) graph with no parallel edges ([Definition: Parallel edges](../chapters/graphs.llms.md#def-parallel-edges)), given by an adjacency list ([Definition: Adjacency list](../chapters/special-graphs.llms.md#def-adjacency-list)), and let $s$ be a vertex of $G$. By [Theorem: Breadth-first search finds distances](../chapters/graph-search.llms.md#thm-bfs-distance), `bfs(G, s)` ([Definition: Breadth-first search](../chapters/graph-search.llms.md#def-bfs)) marks every vertex, and it marks each vertex $u \ne s$ in the pass through its loop that removes some vertex $v$ from its queue. The **[breadth-first search](https://en.wiktionary.org/wiki/breadth-first_search) [tree](https://en.wiktionary.org/wiki/tree)** of $G$ from $s$ [\[3\]](#ref-wikipedia_breadth_first_search) is the subgraph ([Definition: Subgraph](../chapters/special-graphs.llms.md#def-subgraph)) of $G$ with every vertex of $G$ and, for each vertex $u \ne s$, the edge ${\mathopen{}\left\{v, u\right\}\mathclose{}}$.
 
 > **NOTE:**
 >
-> **Theorem 2 (Breadth-first search builds a spanning tree)** Let $G$ and $s$ be as in [Definition 2](#def-bfs-tree). Then the breadth-first search tree of $G$ from $s$ is a spanning tree ([Definition 1](#def-spanning-tree)) of $G$, and, with $s$ as its root, the level ([Definition: Level](../chapters/rooted-trees.llms.md#def-tree-level)) of each vertex $u$ is its distance $\operatorname{dist}(s, u)$ ([Definition: Distance](../chapters/graph-search.llms.md#def-graph-distance)) from $s$ in $G$.
+> **Theorem 2 (A breadth-first search tree of a connected graph is a spanning tree)** Let $G$ and $s$ be as in [Definition 2](#def-bfs-tree). Then the [breadth-first search tree](#def-bfs-tree) of $G$ from $s$ is a [spanning tree](#def-spanning-tree) of $G$, and, with $s$ as its root, the [level](../chapters/rooted-trees.llms.md#def-tree-level) of each [vertex](../chapters/graphs.llms.md#def-graph-vertices-edges) $u$ is its [distance](../chapters/graph-search.llms.md#def-graph-distance) from $s$ in $G$:
+>
+> $$\operatorname{level}(u) = \operatorname{dist}(s, u). \tag{1}$$
 
 > **NOTE:**
 >
@@ -177,9 +181,13 @@ flowchart TB
 >
 > So the [breadth-first search tree](#def-bfs-tree) from $d$ has the [edges](../chapters/graphs.llms.md#def-graph-vertices-edges) ${\mathopen{}\left\{d, c\right\}\mathclose{}}$, ${\mathopen{}\left\{d, e\right\}\mathclose{}}$, ${\mathopen{}\left\{c, b\right\}\mathclose{}}$, ${\mathopen{}\left\{c, g\right\}\mathclose{}}$, ${\mathopen{}\left\{e, f\right\}\mathclose{}}$, and ${\mathopen{}\left\{b, a\right\}\mathclose{}}$.
 
+# 3 Depth-first search trees
+
 > **NOTE:**
 >
-> **Lemma 1 (Depth-first search calls itself once on each vertex)** Let $G$ be a connected ([Definition: Connected graph](../chapters/walks.llms.md#def-connected)) graph with no parallel edges ([Definition: Parallel edges](../chapters/graphs.llms.md#def-parallel-edges)), given by an adjacency list ([Definition: Adjacency list](../chapters/special-graphs.llms.md#def-adjacency-list)), and let $s$ be a vertex of $G$. Then `dfs(G, s)` ([Definition: Depth-first search](../chapters/graph-search.llms.md#def-dfs)) makes exactly one call `dfs(G, u)` on each vertex $u$ of $G$, and for $u \ne s$ that call is made by a call `dfs(G, v)` with $v$ adjacent ([Definition: Adjacent vertices (neighbors)](../chapters/graphs.llms.md#def-adjacent)) to $u$.
+> **Lemma 1 (In a connected graph, depth-first search makes one call on each vertex)**  
+>
+> Let $G$ be a connected ([Definition: Connected graph](../chapters/walks.llms.md#def-connected)) graph with no parallel edges ([Definition: Parallel edges](../chapters/graphs.llms.md#def-parallel-edges)), given by an adjacency list ([Definition: Adjacency list](../chapters/special-graphs.llms.md#def-adjacency-list)), and let $s$ be a vertex of $G$. Then `dfs(G, s)` ([Definition: Depth-first search](../chapters/graph-search.llms.md#def-dfs)) makes exactly one call `dfs(G, u)` on each vertex $u$ of $G$, and for $u \ne s$ that call is made by a call `dfs(G, v)` with $v$ adjacent ([Definition: Adjacent vertices (neighbors)](../chapters/graphs.llms.md#def-adjacent)) to $u$.
 
 > **NOTE:**
 >
@@ -195,7 +203,9 @@ flowchart TB
 
 > **NOTE:**
 >
-> **Theorem 3 (Depth-first search builds a spanning tree)** Let $G$ and $s$ be as in [Definition 3](#def-dfs-tree). Then the depth-first search tree of $G$ from $s$ is a spanning tree ([Definition 1](#def-spanning-tree)) of $G$.
+> **Theorem 3 (A depth-first search tree of a connected graph is a spanning tree)**  
+>
+> Let $G$ and $s$ be as in [Definition 3](#def-dfs-tree). Then the depth-first search tree of $G$ from $s$ is a spanning tree ([Definition 1](#def-spanning-tree)) of $G$.
 
 > **NOTE:**
 >
@@ -242,6 +252,8 @@ flowchart TB
 > *Solution 4*. Each call goes to the first [vertex](../chapters/graphs.llms.md#def-graph-vertices-edges) on its list that is not marked yet. So $d$ calls $c$, which calls $b$, which calls $a$, which calls $f$, which calls $e$, which calls $g$. Then every vertex is marked, so no later call is made.
 >
 > The [depth-first search tree](#def-dfs-tree) from $d$ has the [edges](../chapters/graphs.llms.md#def-graph-vertices-edges) ${\mathopen{}\left\{d, c\right\}\mathclose{}}$, ${\mathopen{}\left\{c, b\right\}\mathclose{}}$, ${\mathopen{}\left\{b, a\right\}\mathclose{}}$, ${\mathopen{}\left\{a, f\right\}\mathclose{}}$, ${\mathopen{}\left\{f, e\right\}\mathclose{}}$, and ${\mathopen{}\left\{e, g\right\}\mathclose{}}$.
+
+# 4 Further reading
 
 > **NOTE:**
 >

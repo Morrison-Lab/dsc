@@ -6,7 +6,7 @@ Trees as connected graphs with no cycles, the unique path between two vertices, 
 
 Published
 
-Last modified: 2026-12-25 10:53:12 (PST)
+Last modified: 2026-12-25 11:04:02 (PST)
 
 What this page builds on in CSCI 201: arrows lead from earlier topics to this page's topics, in bold. A solid arrow joins two CSCI 201 topics in the order the notes teach them. A dashed arrow is an inferred link: the later topic uses the earlier one, but no syllabus or catalog description links them. Each box's color names the notes site that teaches it: blue for Math for Computer Science, green for Introduction to Functional Programming, and orange for Discrete Structures for Computing. See the [full topic map](https://morrison-lab.github.io/csci201/chapters/topic-map.html).
 
@@ -38,12 +38,12 @@ flowchart TB
 > The topics of the Trees pages follow the course calendar, and their order follows Kameron Decker Harris’s Fall 2026 lecture notes on trees. These on this page come from those notes:
 >
 > - a [tree](#def-tree) as a [connected graph](../chapters/walks.llms.md#def-connected) with no [cycles](../chapters/walks.llms.md#def-graph-cycle), and a [forest](#def-forest) as a [graph](../chapters/graphs.llms.md#def-graph-vertices-edges) with no cycles;
-> - the theorem that a [graph](../chapters/graphs.llms.md#def-graph-vertices-edges) is a tree if and only if there is exactly one [path](../chapters/walks.llms.md#def-graph-path) between every two of its vertices;
+> - the theorem that a [graph](../chapters/graphs.llms.md#def-graph-vertices-edges) with no [loops](../chapters/graphs.llms.md#def-graph-loop) is a tree if and only if there is exactly one [path](../chapters/walks.llms.md#def-graph-path) between every two of its vertices;
 > - the [theorem on vertices of degree 1](#thm-degree-one-two), with its proof.
 >
 > The other proofs, the examples, and the exercises are new.
 
-# 1 Trees and forests
+# 1 Trees
 
 > **NOTE:**
 >
@@ -104,6 +104,8 @@ flowchart TB
 >
 > *Remark 1* (A tree is a simple graph). A loop ([Definition: Loop](../chapters/graphs.llms.md#def-graph-loop)) $e$ at a vertex $v$ gives the circuit ([Definition: Circuit](../chapters/walks.llms.md#def-circuit)) $v, e, v$ of length 1, which is a cycle ([Definition: Cycle](../chapters/walks.llms.md#def-graph-cycle)). Two parallel edges ([Definition: Parallel edges](../chapters/graphs.llms.md#def-parallel-edges)) $e_1$ and $e_2$ that join $u$ and $v$ give the circuit $u, e_1, v, e_2, u$ of length 2, which is a cycle, since $u \ne v$. So a graph with no cycles, and a tree ([Definition 1](#def-tree)) in particular, is simple ([Definition: Simple graph](../chapters/graphs.llms.md#def-simple-graph)). Each edge of a tree is the only edge with its two endpoints, so, as in [Example: Simple or not](../chapters/graphs.llms.md#exm-simple-graph), we write it as the set of its endpoints, and we write a walk ([Definition: Walk](../chapters/walks.llms.md#def-walk)) in a tree by its vertices alone, as in [Solution 1](#sol-pipes).
 
+# 2 Paths in a tree
+
 > **NOTE:**
 >
 > **Theorem 1 (A tree has exactly one path between two vertices)** Let $G$ be a graph ([Definition: Graph](../chapters/graphs.llms.md#def-graph-vertices-edges)) with no loops ([Definition: Loop](../chapters/graphs.llms.md#def-graph-loop)). Then $G$ is a tree ([Definition 1](#def-tree)) if and only if, for every two vertices $u$ and $v$ of $G$, there is exactly one path ([Definition: Path](../chapters/walks.llms.md#def-graph-path)) from $u$ to $v$.
@@ -126,8 +128,10 @@ flowchart TB
 > $$p_i, p_{i + 1}, \ldots, p_a = q_b, q_{b - 1}, \ldots, q_{i + 1}, q_i = p_i$$
 >
 > is a closed walk from $p_i$ to itself. Its vertices before the last one are all different: $p_i, \ldots, p_a$ are vertices of a path, and so are $q_{b - 1}, \ldots, q_{i + 1}, q_i$; by the choice of $a$, none of $p_{i + 1}, \ldots, p_{a - 1}$ is one of $q_{i + 1}, \ldots, q_{b - 1}$; $p_a = q_b$ is not one of $q_{i + 1}, \ldots, q_{b - 1}$; and $p_i = q_i$ is not one of $q_{i + 1}, \ldots, q_{b - 1}$. Its length is $(a - i) + (b - i) \ge 3$, since both terms are at least 1, and $a = b = i + 1$ would give $p_{i + 1} = q_{i + 1}$. Each edge of the closed walk joins two consecutive vertices, and since there are at least three vertices before the last one, all different, no two of these pairs of consecutive vertices are the same set. So the edges are all different, and the closed walk is a cycle ([Definition: Cycle](../chapters/walks.llms.md#def-graph-cycle)), which contradicts that $G$ is a tree. So there is exactly one path from $u$ to $v$.
+
+> **NOTE:**
 >
-> **A graph with exactly one path between every two vertices is a tree.** Suppose that $G$ has no loops and exactly one path between every two vertices. A path is a walk, so $G$ is connected. Suppose, for contradiction, that $G$ has a cycle $v_0, e_1, v_1, \ldots, e_n, v_n$, with $v_n = v_0$. Then $n \ge 2$, since a cycle of length 1 is a loop. Both
+> *Proof* (continued). **A [graph](../chapters/graphs.llms.md#def-graph-vertices-edges) with no [loops](../chapters/graphs.llms.md#def-graph-loop) and exactly one [path](../chapters/walks.llms.md#def-graph-path) between every two [vertices](../chapters/graphs.llms.md#def-graph-vertices-edges) is a [tree](#def-tree).** Suppose that $G$ has no loops and exactly one path between every two vertices. A path is a walk, so $G$ is connected. Suppose, for contradiction, that $G$ has a cycle $v_0, e_1, v_1, \ldots, e_n, v_n$, with $v_n = v_0$. Then $n \ge 2$, since a cycle of length 1 is a loop. Both
 >
 > $$\begin{aligned}
 > & v_0, e_1, v_1,
@@ -149,6 +153,8 @@ flowchart TB
 > **NOTE:**
 >
 > *Solution 2*. The new [graph](../chapters/graphs.llms.md#def-graph-vertices-edges) has the [cycle](../chapters/walks.llms.md#def-graph-cycle) $p, q, s, t, p$. By [Theorem 1](#thm-tree-paths), $p, q, s, t$ is the only [path](../chapters/walks.llms.md#def-graph-path) from $p$ to $t$ in $P$, and the new pipe leads from $t$ back to $p$.
+
+# 3 Vertices of degree 1
 
 > **NOTE:**
 >
@@ -191,6 +197,8 @@ flowchart TB
 > [![Two trees with five vertices each. On the left, the vertices form a row, and the two vertices at its ends are shaded. On the right, one vertex in the center is joined to the four others, and those four are shaded.](../images/trees-path-star.svg)](../images/trees-path-star.svg "Figure 3: Two trees with five vertices, with the vertices of degree 1 shaded.")
 >
 > Figure 3: Two [trees](#def-tree) with five vertices, with the vertices of [degree](../chapters/graphs.llms.md#def-degree) $1$ shaded.
+
+# 4 Forests
 
 > **NOTE:**
 >

@@ -276,7 +276,7 @@
 <div class="quarto-title-authors">
 </div>
 
-  <p class="date">Last modified: 2026-12-25 10:53:12 (PST)</p>
+  <p class="date">Last modified: 2026-12-25 11:04:02 (PST)</p>
 </section>
 <section class="slide level2">
 
@@ -672,7 +672,7 @@ Table&nbsp;1: Distinguishing extensions.
 <section class="slide level2">
 
 <div id="thm-distinguishable-states" class="theorem">
-<p><span class="theorem-title"><strong>Theorem 3 (Two distinguishable strings have different end states)</strong></span> Let <span class="math inline">\(M = (S, \Sigma, \delta, s_0, F)\)</span> be a <a href="#/def-dfa">DFA</a>, and let <span class="math inline">\(u\)</span> and <span class="math inline">\(v\)</span> be two strings that are <a href="#/def-distinguishable">distinguishable</a> by the <a href="#/def-automaton-language">language of <span class="math inline">\(M\)</span></a>. Then the states that <span class="math inline">\(M\)</span> reaches on <span class="math inline">\(u\)</span> and <span class="math inline">\(v\)</span> are different:</p>
+<p><span class="theorem-title"><strong>Theorem 3 (If a DFA’s language distinguishes two strings, their end states are different)</strong></span> Let <span class="math inline">\(M = (S, \Sigma, \delta, s_0, F)\)</span> be a <a href="#/def-dfa">DFA</a>, and let <span class="math inline">\(u\)</span> and <span class="math inline">\(v\)</span> be two strings that are <a href="#/def-distinguishable">distinguishable</a> by the <a href="#/def-automaton-language">language of <span class="math inline">\(M\)</span></a>. Then the states that <span class="math inline">\(M\)</span> reaches on <span class="math inline">\(u\)</span> and <span class="math inline">\(v\)</span> are different:</p>
 <p><span id="eq-distinguishable-states"><span class="math display">\[
 \delta^*(s_0, u) \ne \delta^*(s_0, v).
 \tag{1}\]</span></span></p>
@@ -707,7 +707,7 @@ Table&nbsp;1: Distinguishing extensions.
 <section class="slide level2">
 
 <div id="cor-fewest-states" class="theorem corollary">
-<p><span class="theorem-title"><strong>Corollary 1 (A DFA has at least as many states as strings that are distinguishable in pairs)</strong></span> Let <span class="math inline">\(M\)</span> be a <a href="#/def-dfa">DFA</a> with set of states <span class="math inline">\(S\)</span>, and suppose that every two of <span class="math inline">\(n\)</span> given strings are <a href="#/def-distinguishable">distinguishable</a> by the <a href="#/def-automaton-language">language of <span class="math inline">\(M\)</span></a>. Then by <a href="#/thm-distinguishable-states" class="quarto-xref">Theorem&nbsp;3</a>, <span class="math inline">\(M\)</span> has at least <span class="math inline">\(n\)</span> states:</p>
+<p><span class="theorem-title"><strong>Corollary 1 (A DFA has at least as many states as strings that its language distinguishes in pairs)</strong></span> Let <span class="math inline">\(M\)</span> be a <a href="#/def-dfa">DFA</a> with set of states <span class="math inline">\(S\)</span>, and suppose that every two of <span class="math inline">\(n\)</span> given strings are <a href="#/def-distinguishable">distinguishable</a> by the <a href="#/def-automaton-language">language of <span class="math inline">\(M\)</span></a>. Then by <a href="#/thm-distinguishable-states" class="quarto-xref">Theorem&nbsp;3</a>, <span class="math inline">\(M\)</span> has at least <span class="math inline">\(n\)</span> states:</p>
 <p><span id="eq-fewest-states"><span class="math display">\[
 {\mathopen{}\left|S\right|\mathclose{}} \ge n.
 \tag{2}\]</span></span></p>

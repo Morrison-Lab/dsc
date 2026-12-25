@@ -276,7 +276,7 @@
 <div class="quarto-title-authors">
 </div>
 
-  <p class="date">Last modified: 2026-12-25 10:53:12 (PST)</p>
+  <p class="date">Last modified: 2026-12-25 11:04:02 (PST)</p>
 </section>
 <section class="slide level2">
 
@@ -296,7 +296,7 @@
 </section>
 <section>
 <section id="sec-inverse-functions" class="title-slide slide level1 center" data-number="1">
-<h1><span class="header-section-number">1</span> Inverse functions and composition</h1>
+<h1><span class="header-section-number">1</span> The identity function</h1>
 
 </section>
 <section class="slide level2">
@@ -343,6 +343,11 @@ Figure&nbsp;1: <span class="math inline">\(\operatorname{flip}\)</span> followed
 </figure>
 </div>
 </div>
+</section></section>
+<section>
+<section id="sec-inverses" class="title-slide slide level1 center" data-number="2">
+<h1><span class="header-section-number">2</span> Inverse functions</h1>
+
 </section>
 <section class="slide level2">
 
@@ -434,15 +439,33 @@ Figure&nbsp;2: A function and its <a href="https://morrison-lab.github.io/mcs/ch
 <section class="slide level2">
 
 <div id="exm-length-no-inverse" class="theorem example">
-<p><span class="theorem-title"><strong>Example 6 (A function with no inverse)</strong></span> The <a href="https://morrison-lab.github.io/mcs/chapters/functions.html#def-function" class="cross-site-xref">function</a> <span class="math inline">\(\operatorname{len}_K\)</span> of <a href="../chapters/functions-as-relations.html#exm-graph-length">Example: The graph of a length function</a> has no <a href="https://morrison-lab.github.io/mcs/chapters/functions.html#def-inverse-function" class="cross-site-xref">inverse function</a>. An inverse <span class="math inline">\(g\)</span> would need <span class="math inline">\(g(4)\)</span> to be cond, list, and cons at once.</p>
+<p><span class="theorem-title"><strong>Example 6 (A function with no inverse function)</strong></span> The <a href="https://morrison-lab.github.io/mcs/chapters/functions.html#def-function" class="cross-site-xref">function</a> <span class="math inline">\(\operatorname{len}_K\)</span> of <a href="../chapters/functions-as-relations.html#exm-graph-length">Example: The graph of a length function</a> has no <a href="https://morrison-lab.github.io/mcs/chapters/functions.html#def-inverse-function" class="cross-site-xref">inverse function</a>. An inverse <span class="math inline">\(g\)</span> would need <span class="math inline">\(g(4)\)</span> to be cond, list, and cons at once.</p>
 <!-- no-figure: a one-sentence reason, with nothing to plot -->
 </div>
 </section>
 <section class="slide level2">
 
 <div id="thm-inverse-bijective" class="theorem">
-<p><span class="theorem-title"><strong>Theorem 1 (A function has an inverse exactly when it is a bijection)</strong></span> A function <span class="math inline">\(f : A \to B\)</span> (<a href="https://morrison-lab.github.io/mcs/chapters/functions.html#def-function" class="cross-site-xref">Definition&nbsp;1 in Functions (Mathematics for Computational Sciences)</a>) has an inverse function (<a href="https://morrison-lab.github.io/mcs/chapters/functions.html#def-inverse-function" class="cross-site-xref">Definition&nbsp;16 in Functions (Mathematics for Computational Sciences)</a>) if and only if <span class="math inline">\(f\)</span> is bijective (<a href="../chapters/functions-as-relations.html#def-bijective">Definition: Bijective function (bijection)</a>). The graph (<a href="https://morrison-lab.github.io/mcs/chapters/functions.html#def-graph" class="cross-site-xref">Definition&nbsp;11 in Functions (Mathematics for Computational Sciences)</a>) of the inverse function is then the inverse relation (<a href="../chapters/relation-composition.html#def-inverse-relation">Definition: Inverse relation (converse relation)</a>) of the graph of <span class="math inline">\(f\)</span>.</p>
+<p><span class="theorem-title"><strong>Theorem 1 (A function has an inverse function exactly when it is a bijection<!-- check-exercise-before-result: allow -->)</strong></span> A <a href="https://morrison-lab.github.io/mcs/chapters/functions.html#def-function" class="cross-site-xref">function</a> <span class="math inline">\(f : A \to B\)</span> has an <a href="https://morrison-lab.github.io/mcs/chapters/functions.html#def-inverse-function" class="cross-site-xref">inverse function</a> if and only if <span class="math inline">\(f\)</span> is <a href="../chapters/functions-as-relations.html#def-bijective">bijective</a>. The <a href="https://morrison-lab.github.io/mcs/chapters/functions.html#def-graph" class="cross-site-xref">graph</a> of the inverse function is then the <a href="../chapters/relation-composition.html#def-inverse-relation">inverse relation</a> of the graph of <span class="math inline">\(f\)</span>: if <span class="math inline">\(g\)</span> is the inverse function of <span class="math inline">\(f\)</span>, then for all <span class="math inline">\(a \in A\)</span> and <span class="math inline">\(b \in B\)</span>,</p>
+<p><span id="eq-inverse-bijective"><span class="math display">\[
+(g(b) = a) \iff (f(a) = b).
+\tag{4}\]</span></span></p>
 </div>
+</section>
+<section class="slide level2">
+
+<div class="proof">
+<p><span class="proof-title"><em>Proof</em>. </span>(<span class="math inline">\(\Rightarrow\)</span>) Suppose <span class="math inline">\(g : B \to A\)</span> is an inverse function of <span class="math inline">\(f\)</span>.</p>
+<p><strong>Injective.</strong> If <span class="math inline">\(f(a) = f(a')\)</span>, then <span class="math inline">\(a = g(f(a)) = g(f(a')) = a'\)</span>.</p>
+<p><strong>Surjective.</strong> Each <span class="math inline">\(b \in B\)</span> has <span class="math inline">\(b = f(g(b))\)</span>, so <span class="math inline">\(b\)</span> is the value of <span class="math inline">\(f\)</span> at <span class="math inline">\(g(b) \in A\)</span>.</p>
+<p>(<span class="math inline">\(\Leftarrow\)</span>) Suppose <span class="math inline">\(f\)</span> is bijective, and let <span class="math inline">\(b \in B\)</span>. Since <span class="math inline">\(f\)</span> is surjective, some <span class="math inline">\(a \in A\)</span> has <span class="math inline">\(f(a) = b\)</span>, and since <span class="math inline">\(f\)</span> is injective, only one <span class="math inline">\(a\)</span> does. Let <span class="math inline">\(g(b)\)</span> be that <span class="math inline">\(a\)</span>. Then <span class="math inline">\(g : B \to A\)</span> is a function with <span class="math inline">\(f(g(b)) = b\)</span> for every <span class="math inline">\(b \in B\)</span>. For <span class="math inline">\(a \in A\)</span>, <span class="math inline">\(g(f(a))\)</span> is the one element <span class="math inline">\(a'\)</span> with <span class="math inline">\(f(a') = f(a)\)</span>, which is <span class="math inline">\(a\)</span> itself. So <span class="math inline">\(g\)</span> is an inverse function of <span class="math inline">\(f\)</span>.</p>
+<p><strong>The graph of the inverse.</strong> In both cases, <span class="math inline">\(f(g(b)) = b\)</span> for every <span class="math inline">\(b \in B\)</span> and <span class="math inline">\(g(f(a)) = a\)</span> for every <span class="math inline">\(a \in A\)</span>. Let <span class="math inline">\(a \in A\)</span> and <span class="math inline">\(b \in B\)</span>. If <span class="math inline">\(g(b) = a\)</span>, then <span class="math inline">\(f(a) = f(g(b)) = b\)</span>. If <span class="math inline">\(f(a) = b\)</span>, then <span class="math inline">\(g(b) = g(f(a)) = a\)</span>. So <span class="math inline">\((b, a)\)</span> is in the graph of <span class="math inline">\(g\)</span> exactly when <span class="math inline">\((a, b)\)</span> is in the graph of <span class="math inline">\(f\)</span>.</p>
+</div>
+</section></section>
+<section>
+<section id="sec-function-composition" class="title-slide slide level1 center" data-number="3">
+<h1><span class="header-section-number">3</span> Composition</h1>
+
 </section>
 <section class="slide level2">
 
@@ -462,7 +485,7 @@ Figure&nbsp;2: A function and its <a href="https://morrison-lab.github.io/mcs/ch
 (\operatorname{flip}\circ \operatorname{pad})(1) &amp;= {\operatorname{flip}\mathopen{}\left(10\right)\mathclose{}} = 01
 \\ (\operatorname{pad}\circ \operatorname{flip})(1) &amp;= {\operatorname{pad}\mathopen{}\left(0\right)\mathclose{}} = 00
 \end{aligned}
-\tag{4}\]</span></span></p>
+\tag{5}\]</span></span></p>
 <!-- no-figure: two short computations on one string, with nothing to plot -->
 </div>
 </section>
@@ -524,7 +547,7 @@ Figure&nbsp;3: Two compositions of the same functions.
 \\ &amp;= {\operatorname{dup}\mathopen{}\left(100\right)\mathclose{}}
 \\ &amp;= 100100.
 \end{aligned}
-\tag{5}\]</span></span></p>
+\tag{6}\]</span></span></p>
 <p>In the other order, the result is <span class="math inline">\({\operatorname{pad}\mathopen{}\left({\operatorname{dup}\mathopen{}\left(10\right)\mathclose{}}\right)\mathclose{}} = 10100\)</span>.</p>
 <!-- restated-ok: one worked string, not a general result -->
 </div>
@@ -535,7 +558,7 @@ Figure&nbsp;3: Two compositions of the same functions.
 <p><span class="theorem-title"><strong>Example 9 (The length of a string written twice)</strong></span> Take the length function <span class="math inline">\(\operatorname{len}\)</span> of <a href="../chapters/functions-as-relations.html#exm-injective-or-not">Example: Injective or not</a> and the function <span class="math inline">\(\operatorname{dup}\)</span> of <a href="../chapters/functions-as-relations.html#exr-dup-odd">Exercise: Writing a string twice</a>, which writes a <a href="https://morrison-lab.github.io/mcs/chapters/recursion.html#def-string" class="cross-site-xref">string</a> twice. For every string <span class="math inline">\(s \in {\mathopen{}\left\{0, 1\right\}\mathclose{}}^*\)</span>,</p>
 <p><span id="eq-length-of-double"><span class="math display">\[
 (\operatorname{len}\circ \operatorname{dup})(s) = {\operatorname{len}\mathopen{}\left({\operatorname{dup}\mathopen{}\left(s\right)\mathclose{}}\right)\mathclose{}} = 2 {\operatorname{len}\mathopen{}\left(s\right)\mathclose{}}.
-\tag{6}\]</span></span></p>
+\tag{7}\]</span></span></p>
 <p>So the <a href="https://morrison-lab.github.io/mcs/chapters/functions.html#def-composition" class="cross-site-xref">composition</a> <span class="math inline">\(\operatorname{len}\circ \operatorname{dup}\)</span> doubles the length of a string.</p>
 <!-- no-figure: a one-line identity, with nothing further to plot -->
 </div>
@@ -546,7 +569,7 @@ Figure&nbsp;3: Two compositions of the same functions.
 <p><span class="theorem-title"><strong>Example 10 (Beating the element that beats you)</strong></span> Let <span class="math inline">\(b\)</span> be the <a href="https://morrison-lab.github.io/mcs/chapters/functions.html#def-function" class="cross-site-xref">function</a> of <a href="../chapters/functions-as-relations.html#exm-function-or-not">Example: Relations that are functions and relations that are not</a>, whose <a href="https://morrison-lab.github.io/mcs/chapters/functions.html#def-graph" class="cross-site-xref">graph</a> is <span class="math inline">\(B\)</span>. By <a href="#/thm-composition-graph" class="quarto-xref">Theorem&nbsp;2</a> and <a href="../chapters/relation-composition.html#exm-relation-power">Example: Powers of “beats”</a>, the graph of <span class="math inline">\(b \circ b\)</span> is <span class="math inline">\(B^2 = {B^{-1}}\)</span>. By <a href="#/thm-inverse-bijective" class="quarto-xref">Theorem&nbsp;1</a>, <span class="math inline">\({B^{-1}}\)</span> is also the graph of the <a href="https://morrison-lab.github.io/mcs/chapters/functions.html#def-inverse-function" class="cross-site-xref">inverse function</a> <span class="math inline">\({b^{-1}}\)</span> of <a href="#/exm-inverse-game" class="quarto-xref">Example&nbsp;4</a>. By <a href="../chapters/functions-as-relations.html#thm-function-relation">Theorem: Functions are relations with one output per input</a>, only one function has that graph, so</p>
 <p><span id="eq-beats-twice"><span class="math display">\[
 b \circ b = {b^{-1}}.
-\tag{7}\]</span></span></p>
+\tag{8}\]</span></span></p>
 <p>So for each <span class="math inline">\(a \in G\)</span>, <span class="math inline">\(a\)</span>’s victim beats the element that beats <span class="math inline">\(a\)</span>.</p>
 <!-- no-figure: an equation derived from three theorems, with nothing to plot -->
 </div>

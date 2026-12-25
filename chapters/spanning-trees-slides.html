@@ -342,7 +342,7 @@
 <div class="quarto-title-authors">
 </div>
 
-  <p class="date">Last modified: 2026-12-25 10:53:12 (PST)</p>
+  <p class="date">Last modified: 2026-12-25 11:04:02 (PST)</p>
 </section>
 <section class="slide level2">
 
@@ -367,7 +367,7 @@
 </section>
 <section>
 <section id="sec-spanning-trees" class="title-slide slide level1 center" data-number="1">
-<h1><span class="header-section-number">1</span> Spanning trees</h1>
+<h1><span class="header-section-number">1</span> Trees inside a connected graph</h1>
 
 </section>
 <section class="slide level2">
@@ -454,6 +454,11 @@ Figure&nbsp;2: A spanning tree <span class="math inline">\(S\)</span> of the tow
 <div id="sol-ten-computers" class="proof solution">
 <p><span class="proof-title"><em>Solution 2</em>. </span>No, 8 cables are too few. Let the computers be the <a href="../chapters/graphs.html#def-graph-vertices-edges">vertices</a> of a <a href="../chapters/graphs.html#def-graph-vertices-edges">graph</a> and the cables its <a href="../chapters/graphs.html#def-graph-vertices-edges">edges</a>. If every computer could reach every other one, the graph would be <a href="../chapters/walks.html#def-connected">connected</a>. By <a href="#/cor-connected-edges" class="quarto-xref">Corollary&nbsp;1</a>, a <a href="../chapters/walks.html#def-connected">connected graph</a> with 10 vertices has at least <span class="math inline">\(10 - 1 = 9\)</span> edges, and there are only 8 cables.</p>
 </div>
+</section></section>
+<section>
+<section id="sec-bfs-trees" class="title-slide slide level1 center" data-number="2">
+<h1><span class="header-section-number">2</span> Breadth-first search trees</h1>
+
 </section>
 <section class="slide level2">
 
@@ -464,7 +469,17 @@ Figure&nbsp;2: A spanning tree <span class="math inline">\(S\)</span> of the tow
 <section class="slide level2">
 
 <div id="thm-bfs-tree" class="theorem">
-<p><span class="theorem-title"><strong>Theorem 2 (Breadth-first search builds a spanning tree)</strong></span> Let <span class="math inline">\(G\)</span> and <span class="math inline">\(s\)</span> be as in <a href="#/def-bfs-tree" class="quarto-xref">Definition&nbsp;2</a>. Then the breadth-first search tree of <span class="math inline">\(G\)</span> from <span class="math inline">\(s\)</span> is a spanning tree (<a href="#/def-spanning-tree" class="quarto-xref">Definition&nbsp;1</a>) of <span class="math inline">\(G\)</span>, and, with <span class="math inline">\(s\)</span> as its root, the level (<a href="../chapters/rooted-trees.html#def-tree-level">Definition: Level</a>) of each vertex <span class="math inline">\(u\)</span> is its distance <span class="math inline">\(\operatorname{dist}(s, u)\)</span> (<a href="../chapters/graph-search.html#def-graph-distance">Definition: Distance</a>) from <span class="math inline">\(s\)</span> in <span class="math inline">\(G\)</span>.</p>
+<p><span class="theorem-title"><strong>Theorem 2 (A breadth-first search tree of a connected graph is a spanning tree<!-- check-exercise-before-result: allow -->)</strong></span> Let <span class="math inline">\(G\)</span> and <span class="math inline">\(s\)</span> be as in <a href="#/def-bfs-tree" class="quarto-xref">Definition&nbsp;2</a>. Then the <a href="#/def-bfs-tree">breadth-first search tree</a> of <span class="math inline">\(G\)</span> from <span class="math inline">\(s\)</span> is a <a href="#/def-spanning-tree">spanning tree</a> of <span class="math inline">\(G\)</span>, and, with <span class="math inline">\(s\)</span> as its root, the <a href="../chapters/rooted-trees.html#def-tree-level">level</a> of each <a href="../chapters/graphs.html#def-graph-vertices-edges">vertex</a> <span class="math inline">\(u\)</span> is its <a href="../chapters/graph-search.html#def-graph-distance">distance</a> from <span class="math inline">\(s\)</span> in <span class="math inline">\(G\)</span>:</p>
+<p><span id="eq-bfs-tree-level"><span class="math display">\[\operatorname{level}(u) = \operatorname{dist}(s, u). \tag{1}\]</span></span><!-- check-raw-operatorname: allow: the shared macros have no level or distance operator --></p>
+</div>
+</section>
+<section class="slide level2">
+
+<div class="proof">
+<p><span class="proof-title"><em>Proof</em>. </span>Let <span class="math inline">\(S\)</span> be the breadth-first search tree, let <span class="math inline">\(n\)</span> be the number of vertices of <span class="math inline">\(G\)</span>, and for each vertex <span class="math inline">\(u \ne s\)</span> let <span class="math inline">\(v(u)\)</span> be the vertex whose removal marks <span class="math inline">\(u\)</span>, so that <span class="math inline">\({\mathopen{}\left\{v(u), u\right\}\mathclose{}}\)</span> is the edge of <span class="math inline">\(S\)</span> for <span class="math inline">\(u\)</span>. Since <span class="math inline">\(v(u)\)</span> was marked before <span class="math inline">\(u\)</span>, <span class="math inline">\(v(u) \ne u\)</span>.</p>
+<p><strong><span class="math inline">\(S\)</span> has <span class="math inline">\(n - 1\)</span> edges.</strong> There is one edge for each of the <span class="math inline">\(n - 1\)</span> vertices <span class="math inline">\(u \ne s\)</span>. Suppose, for contradiction (<a href="https://morrison-lab.github.io/mcs/chapters/contrapositive-contradiction.html#def-proof-by-contradiction" class="cross-site-xref">Definition&nbsp;3 in Contrapositive and Contradiction (Mathematics for Computational Sciences)</a>), that two vertices <span class="math inline">\(u \ne w\)</span> give the same edge. Then <span class="math inline">\(w = v(u)\)</span> and <span class="math inline">\(u = v(w)\)</span>, so <span class="math inline">\(w\)</span> was marked before <span class="math inline">\(u\)</span> and <span class="math inline">\(u\)</span> was marked before <span class="math inline">\(w\)</span>, which is impossible. So these <span class="math inline">\(n - 1\)</span> edges are all different.</p>
+<p><strong><span class="math inline">\(S\)</span> is connected, and each level is the distance.</strong> We show, by strong induction (<a href="https://morrison-lab.github.io/mcs/chapters/induction.html#def-strong-induction" class="cross-site-xref">Definition&nbsp;2 in Mathematical Induction (Mathematics for Computational Sciences)</a>) on the order in which the vertices are marked, that for each vertex <span class="math inline">\(u\)</span> there is a path (<a href="../chapters/walks.html#def-graph-path">Definition: Path</a>) in <span class="math inline">\(S\)</span> from <span class="math inline">\(s\)</span> to <span class="math inline">\(u\)</span> of length <span class="math inline">\(\texttt{dist}[u]\)</span>, whose vertices were marked in the order of the path. For <span class="math inline">\(s\)</span>, the path <span class="math inline">\(s\)</span> has length <span class="math inline">\(0 = \texttt{dist}[s]\)</span>. For <span class="math inline">\(u \ne s\)</span>, the vertex <span class="math inline">\(v(u)\)</span> was marked earlier, so there is such a path from <span class="math inline">\(s\)</span> to <span class="math inline">\(v(u)\)</span> of length <span class="math inline">\(\texttt{dist}[v(u)]\)</span>. All its vertices were marked no later than <span class="math inline">\(v(u)\)</span>, so before <span class="math inline">\(u\)</span>, and following it with the edge <span class="math inline">\({\mathopen{}\left\{v(u), u\right\}\mathclose{}}\)</span> gives a path from <span class="math inline">\(s\)</span> to <span class="math inline">\(u\)</span>, of length <span class="math inline">\(\texttt{dist}[v(u)] + 1 = \texttt{dist}[u]\)</span> (<a href="../chapters/graph-search.html#def-bfs">Definition: Breadth-first search</a>).</p>
+<p>So <span class="math inline">\(S\)</span> has a walk from <span class="math inline">\(s\)</span> to every vertex, and two of these walks, one read backward, join any two vertices. <span class="math inline">\(S\)</span> is connected with <span class="math inline">\(n\)</span> vertices and <span class="math inline">\(n - 1\)</span> edges, so it is a tree by <a href="#/cor-connected-edges" class="quarto-xref">Corollary&nbsp;1</a>. With root <span class="math inline">\(s\)</span>, the path just built is the only path from <span class="math inline">\(s\)</span> to <span class="math inline">\(u\)</span> (<a href="../chapters/trees.html#thm-tree-paths">Theorem: A tree has exactly one path between two vertices</a>), so <span class="math inline">\(\operatorname{level}(u) = \texttt{dist}[u] = \operatorname{dist}(s, u)\)</span>, by <a href="../chapters/graph-search.html#thm-bfs-distance">Theorem: Breadth-first search finds distances</a>.</p>
 </div>
 </section>
 <section class="slide level2">
@@ -565,11 +580,26 @@ Figure&nbsp;3: The breadth-first search tree of the town graph from <span class=
 </ul>
 <p>So the <a href="#/def-bfs-tree">breadth-first search tree</a> from <span class="math inline">\(d\)</span> has the <a href="../chapters/graphs.html#def-graph-vertices-edges">edges</a> <span class="math inline">\({\mathopen{}\left\{d, c\right\}\mathclose{}}\)</span>, <span class="math inline">\({\mathopen{}\left\{d, e\right\}\mathclose{}}\)</span>, <span class="math inline">\({\mathopen{}\left\{c, b\right\}\mathclose{}}\)</span>, <span class="math inline">\({\mathopen{}\left\{c, g\right\}\mathclose{}}\)</span>, <span class="math inline">\({\mathopen{}\left\{e, f\right\}\mathclose{}}\)</span>, and <span class="math inline">\({\mathopen{}\left\{b, a\right\}\mathclose{}}\)</span>.</p>
 </div>
+</section></section>
+<section>
+<section id="sec-dfs-trees" class="title-slide slide level1 center" data-number="3">
+<h1><span class="header-section-number">3</span> Depth-first search trees</h1>
+
 </section>
 <section class="slide level2">
 
 <div id="lem-dfs-one-call" class="theorem lemma">
-<p><span class="theorem-title"><strong>Lemma 1 (Depth-first search calls itself once on each vertex)</strong></span> Let <span class="math inline">\(G\)</span> be a connected (<a href="../chapters/walks.html#def-connected">Definition: Connected graph</a>) graph with no parallel edges (<a href="../chapters/graphs.html#def-parallel-edges">Definition: Parallel edges</a>), given by an adjacency list (<a href="../chapters/special-graphs.html#def-adjacency-list">Definition: Adjacency list</a>), and let <span class="math inline">\(s\)</span> be a vertex of <span class="math inline">\(G\)</span>. Then <code>dfs(G, s)</code> (<a href="../chapters/graph-search.html#def-dfs">Definition: Depth-first search</a>) makes exactly one call <code>dfs(G, u)</code> on each vertex <span class="math inline">\(u\)</span> of <span class="math inline">\(G\)</span>, and for <span class="math inline">\(u \ne s\)</span> that call is made by a call <code>dfs(G, v)</code> with <span class="math inline">\(v\)</span> adjacent (<a href="../chapters/graphs.html#def-adjacent">Definition: Adjacent vertices (neighbors)</a>) to <span class="math inline">\(u\)</span>.</p>
+<p><span class="theorem-title"><strong>Lemma 1 (In a connected graph, depth-first search makes one call on each vertex<!-- check-exercise-before-result: allow -->)</strong></span> &nbsp;</p>
+<!-- check-result-titles: allow-statement: the statement is about the calls a program makes, which the notes have no symbols for -->
+<p>Let <span class="math inline">\(G\)</span> be a connected (<a href="../chapters/walks.html#def-connected">Definition: Connected graph</a>) graph with no parallel edges (<a href="../chapters/graphs.html#def-parallel-edges">Definition: Parallel edges</a>), given by an adjacency list (<a href="../chapters/special-graphs.html#def-adjacency-list">Definition: Adjacency list</a>), and let <span class="math inline">\(s\)</span> be a vertex of <span class="math inline">\(G\)</span>. Then <code>dfs(G, s)</code> (<a href="../chapters/graph-search.html#def-dfs">Definition: Depth-first search</a>) makes exactly one call <code>dfs(G, u)</code> on each vertex <span class="math inline">\(u\)</span> of <span class="math inline">\(G\)</span>, and for <span class="math inline">\(u \ne s\)</span> that call is made by a call <code>dfs(G, v)</code> with <span class="math inline">\(v\)</span> adjacent (<a href="../chapters/graphs.html#def-adjacent">Definition: Adjacent vertices (neighbors)</a>) to <span class="math inline">\(u\)</span>.</p>
+</div>
+</section>
+<section class="slide level2">
+
+<div class="proof">
+<p><span class="proof-title"><em>Proof</em>. </span><strong>At most one call.</strong> Apart from the first call, a call <code>dfs(G, u)</code> is made only when <span class="math inline">\(u\)</span> is not marked, and every call <code>dfs(G, u)</code> marks <span class="math inline">\(u\)</span> before it makes any other call. Marks are never removed, so after the first call on <span class="math inline">\(u\)</span>, <span class="math inline">\(u\)</span> stays marked, and no later call on <span class="math inline">\(u\)</span> is made.</p>
+<p><strong>At least one call.</strong> Since <span class="math inline">\(G\)</span> is connected, there is a walk (<a href="../chapters/walks.html#def-walk">Definition: Walk</a>) from <span class="math inline">\(s\)</span> to every vertex, so <a href="../chapters/graph-search.html#thm-dfs-reachable">Theorem: Depth-first search finds what can be reached</a> says that <code>dfs(G, s)</code> marks every vertex. A vertex is marked only by a call on it, so there is a call on every vertex.</p>
+<p><strong>Who makes the call.</strong> For <span class="math inline">\(u \ne s\)</span>, the call on <span class="math inline">\(u\)</span> is not the first call, so it is made by a call <code>dfs(G, v)</code> while it goes through the list of <span class="math inline">\(v\)</span>, and <span class="math inline">\(u\)</span> is in that list, so <span class="math inline">\(u\)</span> is adjacent to <span class="math inline">\(v\)</span>.</p>
 </div>
 </section>
 <section class="slide level2">
@@ -581,7 +611,18 @@ Figure&nbsp;3: The breadth-first search tree of the town graph from <span class=
 <section class="slide level2">
 
 <div id="thm-dfs-tree" class="theorem">
-<p><span class="theorem-title"><strong>Theorem 3 (Depth-first search builds a spanning tree)</strong></span> Let <span class="math inline">\(G\)</span> and <span class="math inline">\(s\)</span> be as in <a href="#/def-dfs-tree" class="quarto-xref">Definition&nbsp;3</a>. Then the depth-first search tree of <span class="math inline">\(G\)</span> from <span class="math inline">\(s\)</span> is a spanning tree (<a href="#/def-spanning-tree" class="quarto-xref">Definition&nbsp;1</a>) of <span class="math inline">\(G\)</span>.</p>
+<p><span class="theorem-title"><strong>Theorem 3 (A depth-first search tree of a connected graph is a spanning tree<!-- check-exercise-before-result: allow -->)</strong></span> &nbsp;</p>
+<!-- check-result-titles: allow-statement: the statement says that one graph is a spanning tree of another, which no formula says more plainly -->
+<p>Let <span class="math inline">\(G\)</span> and <span class="math inline">\(s\)</span> be as in <a href="#/def-dfs-tree" class="quarto-xref">Definition&nbsp;3</a>. Then the depth-first search tree of <span class="math inline">\(G\)</span> from <span class="math inline">\(s\)</span> is a spanning tree (<a href="#/def-spanning-tree" class="quarto-xref">Definition&nbsp;1</a>) of <span class="math inline">\(G\)</span>.</p>
+</div>
+</section>
+<section class="slide level2">
+
+<div class="proof">
+<p><span class="proof-title"><em>Proof</em>. </span>Let <span class="math inline">\(S\)</span> be the depth-first search tree, let <span class="math inline">\(n\)</span> be the number of vertices of <span class="math inline">\(G\)</span>, and for each vertex <span class="math inline">\(u \ne s\)</span> let <span class="math inline">\(v(u)\)</span> be the vertex whose call makes the call <code>dfs(G, u)</code>. The call on <span class="math inline">\(v(u)\)</span> starts before the call on <span class="math inline">\(u\)</span>, so <span class="math inline">\(v(u) \ne u\)</span>.</p>
+<p><strong><span class="math inline">\(S\)</span> has <span class="math inline">\(n - 1\)</span> edges.</strong> There is one edge <span class="math inline">\({\mathopen{}\left\{v(u), u\right\}\mathclose{}}\)</span> for each of the <span class="math inline">\(n - 1\)</span> vertices <span class="math inline">\(u \ne s\)</span>. If two vertices <span class="math inline">\(u \ne w\)</span> gave the same edge, then <span class="math inline">\(w = v(u)\)</span> and <span class="math inline">\(u = v(w)\)</span>, so the call on <span class="math inline">\(w\)</span> started before the call on <span class="math inline">\(u\)</span>, and the call on <span class="math inline">\(u\)</span> started before the call on <span class="math inline">\(w\)</span>, which is impossible.</p>
+<p><strong><span class="math inline">\(S\)</span> is connected.</strong> By strong induction (<a href="https://morrison-lab.github.io/mcs/chapters/induction.html#def-strong-induction" class="cross-site-xref">Definition&nbsp;2 in Mathematical Induction (Mathematics for Computational Sciences)</a>) on the order in which the calls start, there is a walk in <span class="math inline">\(S\)</span> from <span class="math inline">\(s\)</span> to each vertex <span class="math inline">\(u\)</span>: for <span class="math inline">\(u = s\)</span> the walk <span class="math inline">\(s\)</span>, and for <span class="math inline">\(u \ne s\)</span> a walk from <span class="math inline">\(s\)</span> to <span class="math inline">\(v(u)\)</span>, whose call started earlier, followed by the edge <span class="math inline">\({\mathopen{}\left\{v(u), u\right\}\mathclose{}}\)</span>. Two of these walks, one read backward, join any two vertices.</p>
+<p><span class="math inline">\(S\)</span> is connected with <span class="math inline">\(n\)</span> vertices and <span class="math inline">\(n - 1\)</span> edges, so it is a tree by <a href="#/cor-connected-edges" class="quarto-xref">Corollary&nbsp;1</a>, and it has every vertex of <span class="math inline">\(G\)</span>.</p>
 </div>
 </section>
 <section class="slide level2">
@@ -625,6 +666,11 @@ Figure&nbsp;4: The depth-first search tree of the town graph from <span class="m
 <p><span class="proof-title"><em>Solution 4</em>. </span>Each call goes to the first <a href="../chapters/graphs.html#def-graph-vertices-edges">vertex</a> on its list that is not marked yet. So <span class="math inline">\(d\)</span> calls <span class="math inline">\(c\)</span>, which calls <span class="math inline">\(b\)</span>, which calls <span class="math inline">\(a\)</span>, which calls <span class="math inline">\(f\)</span>, which calls <span class="math inline">\(e\)</span>, which calls <span class="math inline">\(g\)</span>. Then every vertex is marked, so no later call is made.</p>
 <p>The <a href="#/def-dfs-tree">depth-first search tree</a> from <span class="math inline">\(d\)</span> has the <a href="../chapters/graphs.html#def-graph-vertices-edges">edges</a> <span class="math inline">\({\mathopen{}\left\{d, c\right\}\mathclose{}}\)</span>, <span class="math inline">\({\mathopen{}\left\{c, b\right\}\mathclose{}}\)</span>, <span class="math inline">\({\mathopen{}\left\{b, a\right\}\mathclose{}}\)</span>, <span class="math inline">\({\mathopen{}\left\{a, f\right\}\mathclose{}}\)</span>, <span class="math inline">\({\mathopen{}\left\{f, e\right\}\mathclose{}}\)</span>, and <span class="math inline">\({\mathopen{}\left\{e, g\right\}\mathclose{}}\)</span>.</p>
 </div>
+</section></section>
+<section>
+<section id="sec-trees-further-reading" class="title-slide slide level1 center" data-number="4">
+<h1><span class="header-section-number">4</span> Further reading</h1>
+
 </section>
 <section class="slide level2">
 
