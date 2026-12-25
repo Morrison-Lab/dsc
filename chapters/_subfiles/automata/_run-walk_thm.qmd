@@ -1,10 +1,12 @@
 ::: {#thm-run-walk}
 #### Exactly one walk from a state spells a given string, and its vertices are the run<!-- check-exercise-before-result: allow -->
 
-Let $M = (S, \Sigma, \delta, s_0)$ be a [state machine](#def-state-machine), let $s \in S$,
+Let $M = (S, \Sigma, \delta, s_0)$ be a [state machine](#def-state-machine),
+let $s \in S$,
 and let $w = x_1 \cdots x_n$ be a string over $\Sigma$.
 In the [state diagram](#def-state-diagram) of $M$,
-there is exactly one [walk](#def-walk) $v_0, e_1, v_1, \ldots, e_n, v_n$ from $s$ in which each [edge](#def-graph-vertices-edges) $e_i$ is labeled $x_i$,
+there is exactly one [walk](#def-walk) $v_0, e_1, v_1, \ldots, e_n, v_n$ from $s$
+in which each [edge](#def-graph-vertices-edges) $e_i$ is labeled $x_i$,
 and its [vertices](#def-graph-vertices-edges) are the [run](#def-run) of $M$ on $w$ from $s$:
 
 $$

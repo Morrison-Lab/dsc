@@ -4,7 +4,8 @@
 A [function](@mcs:def-function) $f : A \to B$ has an [inverse function](@mcs:def-inverse-function)
 if and only if $f$ is [bijective](#def-bijective).
 The [graph](@mcs:def-graph) of the inverse function is then the [inverse relation](#def-inverse-relation) of the graph of $f$:
-if $g$ is the inverse function of $f$, then for all $a \in A$ and $b \in B$,
+if $g$ is the inverse function of $f$,
+then for all $a \in A$ and $b \in B$,
 
 $$
 (g(b) = a) \iff (f(a) = b).

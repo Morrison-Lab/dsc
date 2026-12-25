@@ -1,5 +1,5 @@
 ::: {#rem-graph-of-function}
-#### A graph with vertices is not the graph of a function
+#### A graph of vertices and edges is not the graph of a function
 
 Graphs here are different objects from graphs of functions (@mcs:def-graph),
 just as directed graphs of relations were (@rem-graph-words).
