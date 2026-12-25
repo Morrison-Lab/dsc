@@ -9,8 +9,9 @@ Every [edge](#def-graph-vertices-edges) has exactly one number.
 ![](../images/graphs-triangles-euler.svg){fig-alt="Three triangles in a row, with every line thick and numbered.
 The numbers go 1 from 1 to 2, 2 from 2 to 3, 3 from 3 to 4, 4 from 4 to 5, 5 from 5 to 6, 6 from 6 to 7, 7 from 7 to 5, 8 from 5 to 3, and 9 from 3 back to 1." width="55%"}
 
-An [Euler circuit](#def-euler-circuit) of the [graph](#def-graph-vertices-edges) $T$.
-Following the [edges](#def-graph-vertices-edges) from 1 to 9 starts and ends at $1$.
+An [Euler circuit](#def-euler-circuit) of the [graph](#def-graph-vertices-edges) $T$ of three triangles in a row.
+The numbers on the [edges](#def-graph-vertices-edges) give their order,
+and the [circuit](#def-circuit) starts and ends at the [vertex](#def-graph-vertices-edges) labeled $1$.
 
 :::
 

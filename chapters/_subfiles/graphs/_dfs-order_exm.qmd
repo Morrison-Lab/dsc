@@ -12,7 +12,7 @@ so thick edges join 3 to 1 and to 4.
 Thick lines join 3 to 1, 1 to 2, 3 to 4, 4 to 5, 5 to 6, and 6 to 7.
 The lines from 2 to 3, 3 to 5, and 5 to 7 are thin." width="60%"}
 
-The order in which [depth-first search](#def-dfs) from 3 marks the [vertices](#def-graph-vertices-edges) of the [graph](#def-graph-vertices-edges) $T$.
+The order in which [depth-first search](#def-dfs) from 3 marks the [vertices](#def-graph-vertices-edges) of the [graph](#def-graph-vertices-edges) $T$ of three triangles in a row.
 The search moves to each new vertex along a thick [edge](#def-graph-vertices-edges).
 
 :::
