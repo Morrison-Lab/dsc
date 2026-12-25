@@ -1,0 +1,4 @@
+::: {.videos}
+Luvreet Sangha proves that a function is surjective
+in [2.3.4 Proving a Function is Surjective](https://www.youtube.com/watch?v=wXdybore88E) (8 min) [-@sangha2024discrete].
+:::

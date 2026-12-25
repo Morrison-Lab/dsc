@@ -71,7 +71,7 @@ The wording of our outlines and their examples are new.
 
 {{< include _subfiles/relations/_racket-function_exm.qmd >}}
 
-{{< slidebreak >}}
+# The image of a function {#sec-function-image}
 
 {{< include _subfiles/relations/_domain-image_exm.qmd >}}
 
@@ -86,6 +86,10 @@ The wording of our outlines and their examples are new.
 # Injective functions {#sec-injective-functions}
 
 {{< include _subfiles/relations/_injective_def.qmd >}}
+
+{{< slidebreak >}}
+
+{{< include _subfiles/relations/_injective_videos.qmd >}}
 
 {{< slidebreak >}}
 
@@ -110,6 +114,10 @@ The wording of our outlines and their examples are new.
 # Surjective functions {#sec-surjective-functions}
 
 {{< include _subfiles/relations/_surjective_def.qmd >}}
+
+{{< slidebreak >}}
+
+{{< include _subfiles/relations/_surjective_videos.qmd >}}
 
 {{< slidebreak >}}
 
@@ -141,7 +149,7 @@ The wording of our outlines and their examples are new.
 
 {{< slidebreak >}}
 
-{{< include _subfiles/relations/_injective-surjective_videos.qmd >}}
+{{< include _subfiles/relations/_bijective_videos.qmd >}}
 
 {{< slidebreak >}}
 
