@@ -40,6 +40,10 @@ filters:
   # into a link before Quarto's cross-reference filter marks it unresolved.
   # Its other filters add accessibility fixes (HTML), keep a wide equation on
   # the page (PDF), and print the apostrophe after a link or math correctly.
+  # Since 0.11.2 it also numbers and links citations inside formulas
+  # (math-xrefs.lua), adds a button that folds or opens every box
+  # (collapse-all.lua), and opens a selected display equation in a larger
+  # view (zoom-equations.lua).
   - Morrison-Lab/qwx
   # Puts a "how this page connects" diagram, from the CSCI 201 topic map,
   # at the top of each page that teaches a CSCI 201 topic (HTML only).
