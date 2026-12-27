@@ -1,5 +1,6 @@
 ::: {#exm-function-or-not}
-#### Relations that are functions and relations that are not
+#### A function and two relations that are not functions
+<!-- no-figure: the next example, exm-function-or-not-figure, draws these relations as arrow diagrams -->
 
 - The relation $B$ of @exm-beats relates each element of $G$ to exactly one element, as @sol-beats-one found.
   By @thm-function-relation, it is the graph of a function $b : G \to G$, with
