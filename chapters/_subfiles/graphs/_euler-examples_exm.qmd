@@ -1,5 +1,6 @@
 ::: {#exm-euler-examples}
 #### An Euler circuit
+<!-- check-example-placement: allow: it now follows def-euler-circuit, the definition it applies; def-euler-trail, which it used to follow, it never used -->
 
 In the graph $T$ of @fig-triangles,
 
