@@ -339,7 +339,7 @@
 <div class="quarto-title-authors">
 </div>
 
-  <p class="date">Last modified: 2026-12-26 05:02:44 (PST)</p>
+  <p class="date">Last modified: 2026-12-26 21:27:40 (PST)</p>
 </section><section class="slide level2"><!-- Registers the knitr engine for `racket` chunks (tools/racket-engine.R).
 Include it once, near the top of a chapter, before its first racket chunk.
 The paths are relative to chapters/, where knitr runs a chapter's chunks. --><div class="callout callout-note callout-titled callout-style-simple">
@@ -428,7 +428,7 @@ Figure&nbsp;1: The directed graph of the relation “shares a letter with” on 
 <p><span class="theorem-title"><strong>Definition 4 (Transitive relation)</strong></span> Let <span class="math inline">\(\sim\)</span> be a <a href="https://morrison-lab.github.io/mcs/chapters/functions.html#def-relation" class="cross-site-xref">relation</a> on a <a href="https://morrison-lab.github.io/mcs/chapters/sets.html#def-set" class="cross-site-xref">set</a> <span class="math inline">\(S\)</span>. The relation <span class="math inline">\(\sim\)</span> is <strong>transitive</strong> <span class="citation" data-cites="wikipedia_transitive_relation"><a href="#/references" role="doc-biblioref" onclick="">[4]</a></span> if, for all <span class="math inline">\(a, b, c \in S\)</span>, <span class="math inline">\(a \sim b\)</span> and <span class="math inline">\(b \sim c\)</span> together imply <span class="math inline">\(a \sim c\)</span>.</p>
 </div>
 </section><section class="slide level2"><div id="exm-transitive" class="theorem example">
-<p><span class="theorem-title"><strong>Example 7 (A transitive relation and one that is not)</strong></span> &nbsp;</p>
+<p><span class="theorem-title"><strong>Example 7 (A transitive relation and a relation that is not transitive)</strong></span> &nbsp;</p>
 <ul>
 <li>
 <span class="math inline">\(\le\)</span> is <a href="#/def-transitive">transitive</a>: for example, <span class="math inline">\(1 \le 2\)</span> and <span class="math inline">\(2 \le 5\)</span>, and indeed <span class="math inline">\(1 \le 5\)</span>.</li>
@@ -485,7 +485,7 @@ Figure&nbsp;1: The directed graph of the relation “shares a letter with” on 
 <p>MIT’s 6.042J turns to relations and partial orders, with scheduling as the application in <a href="https://www.youtube.com/watch?v=1nScXLQAQ9A">Lecture 11: Relations, Partial Orders, and Scheduling</a> (64 min) <span class="citation" data-cites="leighton2010mcs"><a href="#/references" role="doc-biblioref" onclick="">[7]</a></span>.</p>
 </div>
 </section><section class="slide level2"><div id="exm-partial-orders" class="theorem example">
-<p><span class="theorem-title"><strong>Example 9 (Partial orders and relations that are not)</strong></span> &nbsp;</p>
+<p><span class="theorem-title"><strong>Example 9 (Partial orders and relations that are not partial orders)</strong></span> &nbsp;</p>
 <ul>
 <li>The <a href="https://morrison-lab.github.io/mcs/chapters/functions.html#def-relation" class="cross-site-xref">relation</a> <span class="math inline">\(\le\)</span> on <span class="math inline">\(\mathbb{R}\)</span> is a <a href="#/def-partial-order">partial order</a>. It is <a href="#/def-reflexive">reflexive</a> by <a href="#/exm-reflexive" class="quarto-xref">Example&nbsp;3</a> and <a href="#/def-transitive">transitive</a> by <a href="#/exm-transitive" class="quarto-xref">Example&nbsp;7</a>. It is <a href="#/def-antisymmetric">antisymmetric</a>, since <span class="math inline">\(a \le b\)</span> and <span class="math inline">\(b \le a\)</span> together give <span class="math inline">\(a = b\)</span>.</li>
 <li>For a set <span class="math inline">\(U\)</span>, the relation <span class="math inline">\(\subseteq\)</span> (<a href="https://morrison-lab.github.io/mcs/chapters/subsets.html#def-subset" class="cross-site-xref">Definition&nbsp;1 in Subsets (Mathematics for Computational Sciences)</a>) on the power set <span class="math inline">\({\mathcal{P}\mathopen{}\left(U\right)\mathclose{}}\)</span> (<a href="https://morrison-lab.github.io/mcs/chapters/subsets.html#def-power-set" class="cross-site-xref">Definition&nbsp;12 in Subsets (Mathematics for Computational Sciences)</a>) is a partial order. It is reflexive by <a href="https://morrison-lab.github.io/mcs/chapters/subsets.html#thm-subset-reflexive" class="cross-site-xref">Theorem&nbsp;3 in Subsets (Mathematics for Computational Sciences)</a>, transitive by <a href="https://morrison-lab.github.io/mcs/chapters/set-proofs.html#thm-subset-transitive" class="cross-site-xref">Theorem&nbsp;1 in Proofs with Sets (Mathematics for Computational Sciences)</a>, and antisymmetric by <a href="#/exm-antisymmetric-or-not" class="quarto-xref">Example&nbsp;6</a>.</li>
@@ -499,7 +499,7 @@ Figure&nbsp;1: The directed graph of the relation “shares a letter with” on 
 <p><span class="theorem-title"><strong>Definition 6 (Total order)</strong></span> Let <span class="math inline">\(R\)</span> be a <a href="#/def-partial-order">partial order</a> on a set <span class="math inline">\(S\)</span>. The partial order <span class="math inline">\(R\)</span> is a <strong>total order</strong> on <span class="math inline">\(S\)</span> if every two elements <span class="math inline">\(a\)</span> and <span class="math inline">\(b\)</span> of <span class="math inline">\(S\)</span> satisfy <span class="math inline">\({a} \mathrel{R} {b}\)</span> or <span class="math inline">\({b} \mathrel{R} {a}\)</span> <span class="citation" data-cites="wiktionary_total_order"><a href="#/references" role="doc-biblioref" onclick="">[8]</a></span>.</p>
 </div>
 </section><section class="slide level2"><div id="exm-total-orders" class="theorem example">
-<p><span class="theorem-title"><strong>Example 10 (Total orders and partial orders that are not)</strong></span> &nbsp;</p>
+<p><span class="theorem-title"><strong>Example 10 (Total orders and partial orders that are not total orders)</strong></span> &nbsp;</p>
 <ul>
 <li>The <a href="#/def-partial-order">partial order</a> <span class="math inline">\(\le\)</span> on <span class="math inline">\(\mathbb{R}\)</span> is a <a href="#/def-total-order">total order</a>, since every two real numbers <span class="math inline">\(a\)</span> and <span class="math inline">\(b\)</span> satisfy <span class="math inline">\(a \le b\)</span> or <span class="math inline">\(b \le a\)</span>.</li>
 <li>The partial order “divides” on <span class="math inline">\({\mathbb{Z}_{&gt; 0}}\)</span> is not a total order: <span class="math inline">\(2\)</span> does not divide <span class="math inline">\(3\)</span>, and <span class="math inline">\(3\)</span> does not divide <span class="math inline">\(2\)</span>.</li>

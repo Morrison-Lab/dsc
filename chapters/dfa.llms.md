@@ -6,7 +6,7 @@ Deterministic finite automata, their languages, dead states and complements, and
 
 Published
 
-Last modified: 2026-12-26 05:02:44 (PST)
+Last modified: 2026-12-26 21:27:40 (PST)
 
 What this page builds on in CSCI 201: arrows lead from earlier topics to this page's topics, in bold. A solid arrow joins two CSCI 201 topics in the order the notes teach them. A dashed arrow is an inferred link: the later topic uses the earlier one, but no syllabus or catalog description links them. Each box's color names the notes site that teaches it: blue for Math for Computer Science and orange for Discrete Structures for Computing. See the [full topic map](https://morrison-lab.github.io/csci201/chapters/topic-map.html).
 
@@ -335,12 +335,6 @@ flowchart TB
 > **NOTE:**
 >
 > **Example 11 (Three states are the fewest for counting modulo 3)** By [Example 9](#exm-distinguishable), every two of the strings $\lambda$, $\mathtt{0}$, and $\mathtt{00}$ are [distinguishable](#def-distinguishable) by the [language of](#def-automaton-language) $T$. So by [Corollary 1](#cor-fewest-states), every [DFA](#def-dfa) with this [language](#def-formal-language) has at least three states. The DFA $T$ has exactly three, so no DFA with the same language has fewer states than $T$.
-
-> **NOTE:**
->
-> - **After this:** [CSCI 401](https://web4u.banner.wwu.edu/pls/wwis/bwckctlg.p_disp_course_detail?cat_term_in=202710&subj_code_in=CSCI&crse_numb_in=401), [CSCI 510](https://web4u.banner.wwu.edu/pls/wwis/bwckctlg.p_disp_course_detail?cat_term_in=202710&subj_code_in=CSCI&crse_numb_in=510), [CSCI 450](https://web4u.banner.wwu.edu/pls/wwis/bwckctlg.p_disp_course_detail?cat_term_in=202710&subj_code_in=CSCI&crse_numb_in=450)
->
-> Each link opens the course's catalog entry. The topic-by-topic links are on [Where CSCI 201 Fits](https://morrison-lab.github.io/csci201/chapters/course-connections.html).
 
 # Definitions on this page
 

@@ -6,7 +6,7 @@ A function as a relation with one output for each input, and injective, surjecti
 
 Published
 
-Last modified: 2026-12-26 05:02:44 (PST)
+Last modified: 2026-12-26 21:27:40 (PST)
 
 > **NOTE:**
 >
@@ -78,7 +78,7 @@ Last modified: 2026-12-26 05:02:44 (PST)
 
 > **NOTE:**
 >
-> **Example 4 (Drawing a function and a relation that is not one)** [Figure 2](#fig-function-or-not) draws two [relations](https://morrison-lab.github.io/mcs/chapters/functions.html#def-relation) of [Example 3](#exm-function-or-not) as [arrow diagrams](../chapters/relations.llms.md#def-arrow-diagram). In [Figure 2 (a)](#fig-function-or-not-b), one arrow leaves each element of $G$. In [Figure 2 (b)](#fig-function-or-not-p), two arrows leave Ada, and none leave Dev or Eva.
+> **Example 4 (Drawing a function and a relation that is not a function)** [Figure 2](#fig-function-or-not) draws two [relations](https://morrison-lab.github.io/mcs/chapters/functions.html#def-relation) of [Example 3](#exm-function-or-not) as [arrow diagrams](../chapters/relations.llms.md#def-arrow-diagram). In [Figure 2 (a)](#fig-function-or-not-b), one arrow leaves each element of $G$. In [Figure 2 (b)](#fig-function-or-not-p), two arrows leave Ada, and none leave Dev or Eva.
 >
 > [![Arrow diagram from G to G, both columns listing rock, paper, and scissors. One arrow leaves each element on the left: rock to scissors, paper to rock, and scissors to paper.](../images/functions-b.svg)](../images/functions-b.svg "Figure 2 (a): The function b, from “beats”.")
 >
@@ -188,7 +188,7 @@ Last modified: 2026-12-26 05:02:44 (PST)
 
 > **NOTE:**
 >
-> **Example 9 (Drawing an injective function and one that is not)** [Figure 3](#fig-injective) draws $\operatorname{dup}$ on four strings and $\operatorname{len}_K$ from [Example 8](#exm-injective-or-not) as [arrow diagrams](../chapters/relations.llms.md#def-arrow-diagram). In [Figure 3 (a)](#fig-injective-dup), no two arrows end at the same output. In [Figure 3 (b)](#fig-injective-len), three arrows end at 4.
+> **Example 9 (Drawing an injective function and a function that is not injective)** [Figure 3](#fig-injective) draws $\operatorname{dup}$ on four strings and $\operatorname{len}_K$ from [Example 8](#exm-injective-or-not) as [arrow diagrams](../chapters/relations.llms.md#def-arrow-diagram). In [Figure 3 (a)](#fig-injective-dup), no two arrows end at the same output. In [Figure 3 (b)](#fig-injective-len), three arrows end at 4.
 >
 > [![Arrow diagram from four inputs, 0, 1, 01, and 10, to four outputs, 00, 11, 0101, and 1010. Each input has one arrow, straight across, and each output receives one arrow.](../images/functions-dup.svg)](../images/functions-dup.svg "Figure 3 (a): \operatorname{dup} on four strings.")
 >
@@ -245,7 +245,7 @@ Last modified: 2026-12-26 05:02:44 (PST)
 
 > **NOTE:**
 >
-> **Example 12 (Drawing a surjective function and one that is not)** [Figure 4](#fig-surjective) draws $b$ from [Example 3](#exm-function-or-not) and $\operatorname{len}_K$ from [Example 11](#exm-surjective-or-not) as [arrow diagrams](../chapters/relations.llms.md#def-arrow-diagram). In [Figure 4 (a)](#fig-surjective-b), every element of $G$ on the right receives an arrow, so $b$ is [surjective](#def-surjective). In [Figure 4 (b)](#fig-surjective-len), no arrow reaches 0, 1, or 5.
+> **Example 12 (Drawing a surjective function and a function that is not surjective)** [Figure 4](#fig-surjective) draws $b$ from [Example 3](#exm-function-or-not) and $\operatorname{len}_K$ from [Example 11](#exm-surjective-or-not) as [arrow diagrams](../chapters/relations.llms.md#def-arrow-diagram). In [Figure 4 (a)](#fig-surjective-b), every element of $G$ on the right receives an arrow, so $b$ is [surjective](#def-surjective). In [Figure 4 (b)](#fig-surjective-len), no arrow reaches 0, 1, or 5.
 >
 > [![Arrow diagram from G to G, both columns listing rock, paper, and scissors. rock goes to scissors, paper to rock, and scissors to paper, so each element on the right receives one arrow.](../images/functions-b.svg)](../images/functions-b.svg "Figure 4 (a): The function b.")
 >

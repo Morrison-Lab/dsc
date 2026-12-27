@@ -6,7 +6,7 @@ Reflexive, symmetric, antisymmetric and transitive relations, and checking them 
 
 Published
 
-Last modified: 2026-12-26 05:02:44 (PST)
+Last modified: 2026-12-26 21:27:40 (PST)
 
 > **NOTE:**
 >
@@ -87,7 +87,7 @@ Last modified: 2026-12-26 05:02:44 (PST)
 
 > **NOTE:**
 >
-> **Example 7 (A transitive relation and one that is not)**  
+> **Example 7 (A transitive relation and a relation that is not transitive)**  
 >
 > - $\le$ is [transitive](#def-transitive): for example, $1 \le 2$ and $2 \le 5$, and indeed $1 \le 5$.
 > - $\ne$ is not transitive: $1 \ne 2$ and $2 \ne 1$, but $1 \ne 1$ is false.
@@ -142,7 +142,7 @@ Last modified: 2026-12-26 05:02:44 (PST)
 
 > **NOTE:**
 >
-> **Example 9 (Partial orders and relations that are not)**  
+> **Example 9 (Partial orders and relations that are not partial orders)**  
 >
 > - The [relation](https://morrison-lab.github.io/mcs/chapters/functions.html#def-relation) $\le$ on $\mathbb{R}$ is a [partial order](#def-partial-order). It is [reflexive](#def-reflexive) by [Example 3](#exm-reflexive) and [transitive](#def-transitive) by [Example 7](#exm-transitive). It is [antisymmetric](#def-antisymmetric), since $a \le b$ and $b \le a$ together give $a = b$.
 > - For a set $U$, the relation $\subseteq$ ([Definition 1 in Subsets (Mathematics for Computational Sciences)](https://morrison-lab.github.io/mcs/chapters/subsets.html#def-subset)) on the power set ${\mathcal{P}\mathopen{}\left(U\right)\mathclose{}}$ ([Definition 12 in Subsets (Mathematics for Computational Sciences)](https://morrison-lab.github.io/mcs/chapters/subsets.html#def-power-set)) is a partial order. It is reflexive by [Theorem 3 in Subsets (Mathematics for Computational Sciences)](https://morrison-lab.github.io/mcs/chapters/subsets.html#thm-subset-reflexive), transitive by [Theorem 1 in Proofs with Sets (Mathematics for Computational Sciences)](https://morrison-lab.github.io/mcs/chapters/set-proofs.html#thm-subset-transitive), and antisymmetric by [Example 6](#exm-antisymmetric-or-not).
@@ -156,7 +156,7 @@ Last modified: 2026-12-26 05:02:44 (PST)
 
 > **NOTE:**
 >
-> **Example 10 (Total orders and partial orders that are not)**  
+> **Example 10 (Total orders and partial orders that are not total orders)**  
 >
 > - The [partial order](#def-partial-order) $\le$ on $\mathbb{R}$ is a [total order](#def-total-order), since every two real numbers $a$ and $b$ satisfy $a \le b$ or $b \le a$.
 > - The partial order “divides” on ${\mathbb{Z}_{> 0}}$ is not a total order: $2$ does not divide $3$, and $3$ does not divide $2$.
