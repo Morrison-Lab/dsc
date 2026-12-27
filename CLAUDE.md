@@ -23,7 +23,8 @@ Authoritative style guides:
   render (`!references.qmd` in `_quarto-website.yml`), so it isn't part of the
   normal site build
 - `_quarto.yml`, `_quarto-website.yml` --- Quarto project + website config
-- `_extensions/` --- vendored Quarto extensions (including `code-language-labels`, which labels each code block with its language in HTML and revealjs output; vendored from [`d-morrison/code-language-labels`](https://github.com/d-morrison/code-language-labels))
+- `_extensions/` --- vendored Quarto extensions (including `code-language-labels`, which labels each code block with its language in every output format;
+  vendored from [`d-morrison/code-language-labels`](https://github.com/d-morrison/code-language-labels))
 - `latex-macros/` --- git submodule for shortcode/macro definitions (see `.gitmodules`)
 - The pages link to content on other lab sites with `@mcs:`, `@mds:`, and `@lads:` references, which `cross-site-xrefs.lua` resolves from that site's published `anchor-index.json`, so no other lab site is a submodule;
   `cross-page-refs: fallbacks:` in `_quarto.yml` is empty
