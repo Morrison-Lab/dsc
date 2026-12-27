@@ -47,6 +47,10 @@ The examples, the exercises and the proofs are new.
 
 {{< slidebreak >}}
 
+{{< include _subfiles/graphs/_euler-trail-example_exm.qmd >}}
+
+{{< slidebreak >}}
+
 {{< include _subfiles/graphs/_euler-trail-figure_exm.qmd >}}
 
 {{< slidebreak >}}
