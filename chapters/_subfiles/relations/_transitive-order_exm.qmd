@@ -1,5 +1,5 @@
 :::{#exm-transitive}
-#### A transitive relation and one that is not
+#### A transitive relation and a relation that is not transitive
 
 - $\le$ is [transitive](#def-transitive): for example, $1 \le 2$ and $2 \le 5$, and indeed $1 \le 5$.
 - $\ne$ is not transitive:

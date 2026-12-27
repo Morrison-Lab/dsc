@@ -1,5 +1,5 @@
 ::: {#exm-surjective-figure}
-#### Drawing a surjective function and one that is not
+#### Drawing a surjective function and a function that is not surjective
 
 @fig-surjective draws $b$ from @exm-function-or-not and $\len_K$ from @exm-surjective-or-not as [arrow diagrams](#def-arrow-diagram).
 In @fig-surjective-b, every element of $G$ on the right receives an arrow,

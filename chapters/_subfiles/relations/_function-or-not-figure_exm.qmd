@@ -1,5 +1,5 @@
 ::: {#exm-function-or-not-figure}
-#### Drawing a function and a relation that is not one
+#### Drawing a function and a relation that is not a function
 
 @fig-function-or-not draws two [relations](@mcs:def-relation) of @exm-function-or-not as [arrow diagrams](#def-arrow-diagram).
 In @fig-function-or-not-b, one arrow leaves each element of $G$. <!-- check-term-links: allow: the verb "leave", not leaves of a tree -->

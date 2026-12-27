@@ -1,5 +1,5 @@
 ::: {#exm-injective-figure}
-#### Drawing an injective function and one that is not
+#### Drawing an injective function and a function that is not injective
 
 @fig-injective draws $\strdup$ on four strings and $\len_K$ from @exm-injective-or-not as [arrow diagrams](#def-arrow-diagram).
 In @fig-injective-dup, no two arrows end at the same output.

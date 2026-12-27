@@ -1,5 +1,5 @@
 ::: {#exm-partial-orders}
-#### Partial orders and relations that are not
+#### Partial orders and relations that are not partial orders
 
 - The [relation](@mcs:def-relation) $\le$ on $\reals$ is a [partial order](#def-partial-order).
   It is [reflexive](#def-reflexive) by @exm-reflexive and [transitive](#def-transitive) by @exm-transitive.
