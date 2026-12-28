@@ -6,7 +6,7 @@ Deterministic finite automata, their languages, dead states and complements, and
 
 Published
 
-Last modified: 2026-12-28 07:17:57 (PST)
+Last modified: 2026-12-28 10:11:34 (PST)
 
 What this page builds on in CSCI 201: arrows lead from earlier topics to this page's topics, in bold. A solid arrow joins two CSCI 201 topics in the order the notes teach them. A dashed arrow is an inferred link: the later topic uses the earlier one, but no syllabus or catalog description links them. Each box's color names the notes site that teaches it: blue for Math for Computer Science and orange for Discrete Structures for Computing. See the [full topic map](https://morrison-lab.github.io/csci201/chapters/topic-map.html).
 
@@ -319,7 +319,7 @@ flowchart TB
 
 > **NOTE:**
 >
-> *Solution 5*. Suppose, for [contradiction](https://morrison-lab.github.io/mcs/chapters/contrapositive-contradiction.html#def-proof-by-contradiction), that a [DFA](#def-dfa) with two states has the same [language](#def-automaton-language) as $T$. By the pigeonhole principle ([Theorem 8 in Counting (Mathematics for Computational Sciences)](https://morrison-lab.github.io/mcs/chapters/counting.html#thm-pigeonhole)), the DFA reaches the same state on two of the three strings. By [Example 9](#exm-distinguishable), those two strings are [distinguishable](#def-distinguishable) by its language. So by [Theorem 3](#thm-distinguishable-states), the DFA reaches different states on them, which is a contradiction.
+> *Solution 5*. Suppose, for [contradiction](https://morrison-lab.github.io/mcs/chapters/contrapositive-contradiction.html#def-proof-by-contradiction), that a [DFA](#def-dfa) with two states has the same [language](#def-automaton-language) as $T$. By the pigeonhole principle ([Theorem 9 in Counting (Mathematics for Computational Sciences)](https://morrison-lab.github.io/mcs/chapters/counting.html#thm-pigeonhole)), the DFA reaches the same state on two of the three strings. By [Example 9](#exm-distinguishable), those two strings are [distinguishable](#def-distinguishable) by its language. So by [Theorem 3](#thm-distinguishable-states), the DFA reaches different states on them, which is a contradiction.
 
 > **NOTE:**
 >

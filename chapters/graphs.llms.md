@@ -6,7 +6,7 @@ Vertices and edges, loops and parallel edges, directed graphs, and degree
 
 Published
 
-Last modified: 2026-12-28 07:17:57 (PST)
+Last modified: 2026-12-28 10:11:34 (PST)
 
 What this page builds on in CSCI 201: arrows lead from earlier topics to this page's topics, in bold. A solid arrow joins two CSCI 201 topics in the order the notes teach them. See the [full topic map](https://morrison-lab.github.io/csci201/chapters/topic-map.html).
 
@@ -295,7 +295,7 @@ flowchart TB
 >
 > A vertex of degree $n - 1$ is a neighbor of every other vertex, so no other vertex has degree $0$. So $0$ and $n - 1$ are not both degrees of vertices. They are different numbers, because $n \ge 2$.
 >
-> So the degrees of the $n$ vertices take at most $n - 1$ different values. By [Theorem 8 in Counting (Mathematics for Computational Sciences)](https://morrison-lab.github.io/mcs/chapters/counting.html#thm-pigeonhole), two different vertices have the same degree.
+> So the degrees of the $n$ vertices take at most $n - 1$ different values. By [Theorem 9 in Counting (Mathematics for Computational Sciences)](https://morrison-lab.github.io/mcs/chapters/counting.html#thm-pigeonhole), two different vertices have the same degree.
 
 > **NOTE:**
 >
