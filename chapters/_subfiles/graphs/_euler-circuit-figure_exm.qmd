@@ -1,5 +1,6 @@
 ::: {#exm-euler-circuit-figure}
 #### Drawing an Euler circuit
+<!-- check-example-placement: allow: it now follows def-euler-circuit, the definition it applies; def-euler-trail, which it used to follow, it never used -->
 
 @fig-triangles-euler draws the [Euler circuit](#def-euler-circuit) of @exm-euler-examples.
 Every [edge](#def-graph-vertices-edges) has exactly one number.

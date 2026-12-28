@@ -5,7 +5,7 @@
 
 ::: {.column width="60%"}
 
-@fig-envelope-euler draws the [Euler trail](#def-euler-trail) of @exm-euler-examples.
+@fig-envelope-euler draws the [Euler trail](#def-euler-trail) of @exm-euler-trail-example.
 Every [edge](#def-graph-vertices-edges) has exactly one number,
 and the [trail](#def-trail) ends at a different [vertex](#def-graph-vertices-edges) from the one where it starts.
 

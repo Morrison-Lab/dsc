@@ -1,5 +1,6 @@
 ::: {#exm-euler-examples}
-#### An Euler circuit and an Euler trail
+#### An Euler circuit
+<!-- check-example-placement: allow: it now follows def-euler-circuit, the definition it applies; def-euler-trail, which it used to follow, it never used -->
 
 In the graph $T$ of @fig-triangles,
 
@@ -12,7 +13,5 @@ it is a circuit that goes from 1 to 5 along two edges of the left triangle and t
 around the whole right triangle back to 5,
 and back to 1 along the third edge of the middle triangle and the third edge of the left triangle,
 so it uses each of the nine edges once.
-
-The walk $v, w, x, v, y, x, z, y, w$ of @sol-envelope is an Euler trail (@def-euler-trail) from $v$ to $w$ of the envelope graph.
 
 :::

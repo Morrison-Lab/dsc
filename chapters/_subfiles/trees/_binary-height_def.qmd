@@ -1,6 +1,6 @@
 ::: {#def-binary-height}
 #### Height of a binary tree
-<!-- local-definition-ok: this height is defined by recursion on a binary tree and gives the empty tree -1, which has no level; rem-size-height shows that it matches def-tree-height on the other binary trees -->
+<!-- local-definition-ok: this height is defined by recursion on a binary tree and gives the empty tree -1, which has no level; rem-height-drawing shows that it matches def-tree-height on the other binary trees -->
 
 The **height** $\treeheightf{T}$ of a [binary tree](#def-binary-tree) $T$
 [@wiktionary_height;

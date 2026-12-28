@@ -79,6 +79,10 @@ The proofs, the examples and the exercises are new.
 
 {{< include _subfiles/trees/_size-height_rem.qmd >}}
 
+{{< slidebreak >}}
+
+{{< include _subfiles/trees/_height-drawing_rem.qmd >}}
+
 # The most vertices a height allows {#sec-binary-size-bound}
 
 {{< include _subfiles/trees/_largest-size_exr.qmd >}}

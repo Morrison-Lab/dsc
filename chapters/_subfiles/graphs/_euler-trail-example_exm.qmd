@@ -1,0 +1,6 @@
+::: {#exm-euler-trail-example}
+#### An Euler trail
+
+The [walk](#def-walk) $v, w, x, v, y, x, z, y, w$ of @sol-envelope is an [Euler trail](#def-euler-trail) from $v$ to $w$ of the envelope [graph](#def-graph-vertices-edges) of @fig-envelope.
+
+:::
