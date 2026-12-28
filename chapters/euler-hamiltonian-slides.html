@@ -277,7 +277,7 @@
 <div class="quarto-title-authors">
 </div>
 
-  <p class="date">Last modified: 2026-12-27 16:29:18 (PST)</p>
+  <p class="date">Last modified: 2026-12-27 16:38:59 (PST)</p>
 </section>
 <section class="slide level2">
 
@@ -334,25 +334,22 @@ v, w, x, v, y, x, z, y, w.
 </section>
 <section class="slide level2">
 
-<div id="def-euler-trail" class="theorem definition">
-<p><span class="theorem-title"><strong>Definition 2 (Euler trail)</strong></span> An <strong><a href="https://en.wikipedia.org/wiki/Euler_trail">Euler trail</a></strong> of a graph (<a href="../chapters/graphs.html#def-graph-vertices-edges">Definition: Graph</a>) <span class="citation" data-cites="wikipedia_eulerian_path"><a href="#/references" role="doc-biblioref" onclick="">[1]</a></span> is a trail (<a href="../chapters/walks.html#def-trail">Definition: Trail</a>) from a vertex <span class="math inline">\(u\)</span> to a different vertex <span class="math inline">\(v\)</span> that contains every edge of the graph.</p>
-</div>
-</section>
-<section class="slide level2">
-
 <div id="exm-euler-examples" class="theorem example">
-<p><span class="theorem-title"><strong>Example 1 (An Euler circuit and an Euler trail)</strong></span> In the graph <span class="math inline">\(T\)</span> of <a href="../chapters/walks.html#fig-triangles">Figure</a>,</p>
+<p><span class="theorem-title"><strong>Example 1 (An Euler circuit)</strong></span> &nbsp;</p>
+<!-- check-example-placement: allow: it now follows def-euler-circuit, the definition it applies; def-euler-trail, which it used to follow, it never used -->
+<p>In the graph <span class="math inline">\(T\)</span> of <a href="../chapters/walks.html#fig-triangles">Figure</a>,</p>
 <p><span class="math display">\[
 1, 2, 3, 4, 5, 6, 7, 5, 3, 1
 \]</span></p>
 <p>is an Euler circuit (<a href="#/def-euler-circuit" class="quarto-xref">Definition&nbsp;1</a>): it is a circuit that goes from 1 to 5 along two edges of the left triangle and two edges of the middle triangle, around the whole right triangle back to 5, and back to 1 along the third edge of the middle triangle and the third edge of the left triangle, so it uses each of the nine edges once.</p>
-<p>The walk <span class="math inline">\(v, w, x, v, y, x, z, y, w\)</span> of <a href="#/sol-envelope" class="quarto-xref">Solution&nbsp;1</a> is an Euler trail (<a href="#/def-euler-trail" class="quarto-xref">Definition&nbsp;2</a>) from <span class="math inline">\(v\)</span> to <span class="math inline">\(w\)</span> of the envelope graph.</p>
 </div>
 </section>
 <section class="slide level2">
 
 <div id="exm-euler-circuit-figure" class="theorem example">
-<p><span class="theorem-title"><strong>Example 2 (Drawing an Euler circuit)</strong></span> <a href="#/fig-triangles-euler" class="quarto-xref">Figure&nbsp;2</a> draws the <a href="#/def-euler-circuit">Euler circuit</a> of <a href="#/exm-euler-examples" class="quarto-xref">Example&nbsp;1</a>. Every <a href="../chapters/graphs.html#def-graph-vertices-edges">edge</a> has exactly one number.</p>
+<p><span class="theorem-title"><strong>Example 2 (Drawing an Euler circuit)</strong></span> &nbsp;</p>
+<!-- check-example-placement: allow: it now follows def-euler-circuit, the definition it applies; def-euler-trail, which it used to follow, it never used -->
+<p><a href="#/fig-triangles-euler" class="quarto-xref">Figure&nbsp;2</a> draws the <a href="#/def-euler-circuit">Euler circuit</a> of <a href="#/exm-euler-examples" class="quarto-xref">Example&nbsp;1</a>. Every <a href="../chapters/graphs.html#def-graph-vertices-edges">edge</a> has exactly one number.</p>
 <div id="fig-triangles-euler" class="quarto-float quarto-figure quarto-figure-center" alt="Three triangles in a row, with every line thick and numbered. The numbers go 1 from 1 to 2, 2 from 2 to 3, 3 from 3 to 4, 4 from 4 to 5, 5 from 5 to 6, 6 from 6 to 7, 7 from 7 to 5, 8 from 5 to 3, and 9 from 3 back to 1.">
 <figure class="quarto-float quarto-float-fig">
 <figcaption class="quarto-float-caption-top quarto-float-caption quarto-float-fig" id="fig-triangles-euler-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
@@ -367,11 +364,23 @@ Figure&nbsp;2: An <a href="#/def-euler-circuit">Euler circuit</a> of the <a href
 </section>
 <section class="slide level2">
 
+<div id="def-euler-trail" class="theorem definition">
+<p><span class="theorem-title"><strong>Definition 2 (Euler trail)</strong></span> An <strong><a href="https://en.wikipedia.org/wiki/Euler_trail">Euler trail</a></strong> of a graph (<a href="../chapters/graphs.html#def-graph-vertices-edges">Definition: Graph</a>) <span class="citation" data-cites="wikipedia_eulerian_path"><a href="#/references" role="doc-biblioref" onclick="">[1]</a></span> is a trail (<a href="../chapters/walks.html#def-trail">Definition: Trail</a>) from a vertex <span class="math inline">\(u\)</span> to a different vertex <span class="math inline">\(v\)</span> that contains every edge of the graph.</p>
+</div>
+</section>
+<section class="slide level2">
+
+<div id="exm-euler-trail-example" class="theorem example">
+<p><span class="theorem-title"><strong>Example 3 (An Euler trail)</strong></span> The <a href="../chapters/walks.html#def-walk">walk</a> <span class="math inline">\(v, w, x, v, y, x, z, y, w\)</span> of <a href="#/sol-envelope" class="quarto-xref">Solution&nbsp;1</a> is an <a href="#/def-euler-trail">Euler trail</a> from <span class="math inline">\(v\)</span> to <span class="math inline">\(w\)</span> of the envelope <a href="../chapters/graphs.html#def-graph-vertices-edges">graph</a> of <a href="#/fig-envelope" class="quarto-xref">Figure&nbsp;1</a>.</p>
+</div>
+</section>
+<section class="slide level2">
+
 <div id="exm-euler-trail-figure" class="theorem example">
-<p><span class="theorem-title"><strong>Example 3 (Drawing an Euler trail)</strong></span> &nbsp;</p>
+<p><span class="theorem-title"><strong>Example 4 (Drawing an Euler trail)</strong></span> &nbsp;</p>
 <div class="columns">
 <div class="column" style="width:60%;">
-<p><a href="#/fig-envelope-euler" class="quarto-xref">Figure&nbsp;3</a> draws the <a href="#/def-euler-trail">Euler trail</a> of <a href="#/exm-euler-examples" class="quarto-xref">Example&nbsp;1</a>. Every <a href="../chapters/graphs.html#def-graph-vertices-edges">edge</a> has exactly one number, and the <a href="../chapters/walks.html#def-trail">trail</a> ends at a different <a href="../chapters/graphs.html#def-graph-vertices-edges">vertex</a> from the one where it starts.</p>
+<p><a href="#/fig-envelope-euler" class="quarto-xref">Figure&nbsp;3</a> draws the <a href="#/def-euler-trail">Euler trail</a> of <a href="#/exm-euler-trail-example" class="quarto-xref">Example&nbsp;3</a>. Every <a href="../chapters/graphs.html#def-graph-vertices-edges">edge</a> has exactly one number, and the <a href="../chapters/walks.html#def-trail">trail</a> ends at a different <a href="../chapters/graphs.html#def-graph-vertices-edges">vertex</a> from the one where it starts.</p>
 </div><div class="column" style="width:40%;">
 <div id="fig-envelope-euler" class="quarto-float quarto-figure quarto-figure-center" alt="The envelope: a square with v and w at the bottom and x and y at the top, both diagonals, and a roof point z. Every line is thick and numbered: 1 from v to w, 2 from w to x, 3 from x to v, 4 from v to y, 5 from y to x, 6 from x to z, 7 from z to y, and 8 from y to w.">
 <figure class="quarto-float quarto-float-fig">
@@ -437,7 +446,7 @@ Figure&nbsp;3: An <a href="#/def-euler-trail">Euler trail</a> of the envelope <a
 <section class="slide level2">
 
 <div id="exm-konigsberg-euler" class="theorem example">
-<p><span class="theorem-title"><strong>Example 4 (No walk over each bridge once)</strong></span> The people of Königsberg asked whether they could walk through the city, cross each bridge exactly once, and come back to where they started. In 1736, Leonhard Euler showed that they could not <span class="citation" data-cites="wikipedia_seven_bridges_of_konigsberg"><a href="#/references" role="doc-biblioref" onclick="">[3]</a></span>. In the graph of <a href="../chapters/graphs.html#exm-konigsberg">Example: The bridges of Königsberg</a>, such a walk is an Euler circuit (<a href="#/def-euler-circuit" class="quarto-xref">Definition&nbsp;1</a>). The graph is connected (<a href="../chapters/walks.html#def-connected">Definition: Connected graph</a>), since <span class="math inline">\(D\)</span> is adjacent (<a href="../chapters/graphs.html#def-adjacent">Definition: Adjacent vertices (neighbors)</a>) to <span class="math inline">\(A\)</span>, <span class="math inline">\(B\)</span> and <span class="math inline">\(C\)</span>. The degrees are</p>
+<p><span class="theorem-title"><strong>Example 5 (No walk over each bridge once)</strong></span> The people of Königsberg asked whether they could walk through the city, cross each bridge exactly once, and come back to where they started. In 1736, Leonhard Euler showed that they could not <span class="citation" data-cites="wikipedia_seven_bridges_of_konigsberg"><a href="#/references" role="doc-biblioref" onclick="">[3]</a></span>. In the graph of <a href="../chapters/graphs.html#exm-konigsberg">Example: The bridges of Königsberg</a>, such a walk is an Euler circuit (<a href="#/def-euler-circuit" class="quarto-xref">Definition&nbsp;1</a>). The graph is connected (<a href="../chapters/walks.html#def-connected">Definition: Connected graph</a>), since <span class="math inline">\(D\)</span> is adjacent (<a href="../chapters/graphs.html#def-adjacent">Definition: Adjacent vertices (neighbors)</a>) to <span class="math inline">\(A\)</span>, <span class="math inline">\(B\)</span> and <span class="math inline">\(C\)</span>. The degrees are</p>
 <p><span class="math display">\[
 \deg(A) = 5, \quad \deg(B) = 3, \quad \deg(C) = 3, \quad \deg(D) = 3,
 \]</span></p>
@@ -453,11 +462,11 @@ Figure&nbsp;3: An <a href="#/def-euler-trail">Euler trail</a> of the envelope <a
 <section class="slide level2">
 
 <div id="exm-euler-trail" class="theorem example">
-<p><span class="theorem-title"><strong>Example 5 (Where an Euler trail can start)</strong></span> &nbsp;</p>
+<p><span class="theorem-title"><strong>Example 6 (Where an Euler trail can start)</strong></span> &nbsp;</p>
 <ul>
 <li>The envelope graph (<a href="#/fig-envelope" class="quarto-xref">Figure&nbsp;1</a>) is connected (<a href="../chapters/walks.html#def-connected">Definition: Connected graph</a>), since <span class="math inline">\(x\)</span> is adjacent (<a href="../chapters/graphs.html#def-adjacent">Definition: Adjacent vertices (neighbors)</a>) to <span class="math inline">\(v\)</span>, <span class="math inline">\(w\)</span>, <span class="math inline">\(y\)</span> and <span class="math inline">\(z\)</span>. In it, <span class="math inline">\(\deg(v) = \deg(w) = 3\)</span>, <span class="math inline">\(\deg(x) = \deg(y) = 4\)</span> and <span class="math inline">\(\deg(z) = 2\)</span>. By <a href="#/thm-euler-trail" class="quarto-xref">Theorem&nbsp;2</a>, every Euler trail goes from <span class="math inline">\(v\)</span> to <span class="math inline">\(w\)</span> or from <span class="math inline">\(w\)</span> to <span class="math inline">\(v\)</span>. A drawing of the envelope that starts at <span class="math inline">\(x\)</span> without lifting the pencil cannot draw every line once.</li>
 <li>The office graph (<a href="../chapters/graphs.html#fig-office">Figure</a>) is connected (<a href="../chapters/walks.html#exm-connected">Example: Connected or not</a>) and has four vertices of odd degree, <span class="math inline">\(b\)</span>, <span class="math inline">\(c\)</span>, <span class="math inline">\(d\)</span> and <span class="math inline">\(e\)</span> (<a href="../chapters/graphs.html#sol-degree-sum">Solution</a>), so it has neither an Euler trail nor an Euler circuit.</li>
-<li>The bridge graph (<a href="../chapters/graphs.html#exm-konigsberg">Example: The bridges of Königsberg</a>) is connected (<a href="#/exm-konigsberg-euler" class="quarto-xref">Example&nbsp;4</a>) and has four vertices of odd degree, so there is no walk that crosses each bridge once, even one that ends away from where it started.</li>
+<li>The bridge graph (<a href="../chapters/graphs.html#exm-konigsberg">Example: The bridges of Königsberg</a>) is connected (<a href="#/exm-konigsberg-euler" class="quarto-xref">Example&nbsp;5</a>) and has four vertices of odd degree, so there is no walk that crosses each bridge once, even one that ends away from where it started.</li>
 </ul>
 </div>
 </section></section>
@@ -487,7 +496,7 @@ Figure&nbsp;3: An <a href="#/def-euler-trail">Euler trail</a> of the envelope <a
 <section class="slide level2">
 
 <div id="exm-hamiltonian-cycle-figure" class="theorem example">
-<p><span class="theorem-title"><strong>Example 6 (A Hamiltonian cycle of the office graph)</strong></span> <a href="#/fig-office-hamiltonian" class="quarto-xref">Figure&nbsp;4</a> draws the <a href="#/def-hamiltonian-cycle">Hamiltonian cycle</a> that <a href="#/sol-office-tour" class="quarto-xref">Solution&nbsp;2</a> found.</p>
+<p><span class="theorem-title"><strong>Example 7 (A Hamiltonian cycle of the office graph)</strong></span> <a href="#/fig-office-hamiltonian" class="quarto-xref">Figure&nbsp;4</a> draws the <a href="#/def-hamiltonian-cycle">Hamiltonian cycle</a> that <a href="#/sol-office-tour" class="quarto-xref">Solution&nbsp;2</a> found.</p>
 <div id="fig-office-hamiltonian" class="quarto-float quarto-figure quarto-figure-center" alt="The office graph: a on the left, b and d along the top, c and e along the bottom, and f on the right. Thick numbered lines go around the outside: 1 from a to b, 2 from b to d, 3 from d to f, 4 from f to e, 5 from e to c, and 6 from c back to a. The lines from b to c and from d to e are thin.">
 <figure class="quarto-float quarto-float-fig">
 <figcaption class="quarto-float-caption-top quarto-float-caption quarto-float-fig" id="fig-office-hamiltonian-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
@@ -503,9 +512,9 @@ Figure&nbsp;4: The <a href="#/def-hamiltonian-cycle">Hamiltonian cycle</a> <span
 <section class="slide level2">
 
 <div id="exm-euler-hamilton" class="theorem example">
-<p><span class="theorem-title"><strong>Example 7 (Euler without Hamilton, and Hamilton without Euler)</strong></span> &nbsp;</p>
+<p><span class="theorem-title"><strong>Example 8 (Euler without Hamilton, and Hamilton without Euler)</strong></span> &nbsp;</p>
 <ul>
-<li>The office graph has a Hamiltonian cycle (<a href="#/def-hamiltonian-cycle" class="quarto-xref">Definition&nbsp;3</a>), by <a href="#/sol-office-tour" class="quarto-xref">Solution&nbsp;2</a>, and no Euler circuit (<a href="#/def-euler-circuit" class="quarto-xref">Definition&nbsp;1</a>), by <a href="#/exm-euler-trail" class="quarto-xref">Example&nbsp;5</a>.</li>
+<li>The office graph has a Hamiltonian cycle (<a href="#/def-hamiltonian-cycle" class="quarto-xref">Definition&nbsp;3</a>), by <a href="#/sol-office-tour" class="quarto-xref">Solution&nbsp;2</a>, and no Euler circuit (<a href="#/def-euler-circuit" class="quarto-xref">Definition&nbsp;1</a>), by <a href="#/exm-euler-trail" class="quarto-xref">Example&nbsp;6</a>.</li>
 <li>The graph <span class="math inline">\(T\)</span> of <a href="../chapters/walks.html#fig-triangles">Figure</a> has an Euler circuit, by <a href="#/exm-euler-examples" class="quarto-xref">Example&nbsp;1</a>, and no Hamiltonian cycle. Suppose, for contradiction, that <span class="math inline">\(T\)</span> had a Hamiltonian cycle. Start it at 3, which a cycle visits only once before it comes back. Leaving out 3 at both ends leaves a walk through the other six vertices that never visits 3. Somewhere along that walk, a vertex of <span class="math inline">\({\mathopen{}\left\{1, 2\right\}\mathclose{}}\)</span> and a vertex of <span class="math inline">\({\mathopen{}\left\{4, 5, 6, 7\right\}\mathclose{}}\)</span> come next to each other, so an edge joins them. But every edge with an endpoint in <span class="math inline">\({\mathopen{}\left\{1, 2\right\}\mathclose{}}\)</span> has its other endpoint in <span class="math inline">\({\mathopen{}\left\{1, 2, 3\right\}\mathclose{}}\)</span>.</li>
 </ul>
 </div>

@@ -6,7 +6,7 @@ The identity function, inverse functions, and composing functions
 
 Published
 
-Last modified: 2026-12-27 16:29:18 (PST)
+Last modified: 2026-12-27 16:38:59 (PST)
 
 > **NOTE:**
 >
@@ -52,7 +52,7 @@ Last modified: 2026-12-27 16:29:18 (PST)
 
 > **NOTE:**
 >
-> **Example 4 (The element that beats a given one)** The [function](https://morrison-lab.github.io/mcs/chapters/functions.html#def-function) $b : G \to G$ of [Example: Relations that are functions and relations that are not](../chapters/functions-as-relations.llms.md#exm-function-or-not) has an [inverse function](https://morrison-lab.github.io/mcs/chapters/functions.html#def-inverse-function), which takes each $a \in G$ to the element that beats $a$:
+> **Example 4 (The element that beats a given one)** The [function](https://morrison-lab.github.io/mcs/chapters/functions.html#def-function) $b : G \to G$ of [Example: A function and two relations that are not functions](../chapters/functions-as-relations.llms.md#exm-function-or-not) has an [inverse function](https://morrison-lab.github.io/mcs/chapters/functions.html#def-inverse-function), which takes each $a \in G$ to the element that beats $a$:
 >
 > $$\begin{aligned}
 > {b^{-1}}(\text{scissors}) &= \text{rock}
@@ -184,7 +184,7 @@ Last modified: 2026-12-27 16:29:18 (PST)
 
 > **NOTE:**
 >
-> **Example 10 (Beating the element that beats you)** Let $b$ be the [function](https://morrison-lab.github.io/mcs/chapters/functions.html#def-function) of [Example: Relations that are functions and relations that are not](../chapters/functions-as-relations.llms.md#exm-function-or-not), whose [graph](https://morrison-lab.github.io/mcs/chapters/functions.html#def-graph) is $B$. By [Theorem 2](#thm-composition-graph) and [Example: Powers of “beats”](../chapters/relation-composition.llms.md#exm-relation-power), the graph of $b \circ b$ is $B^2 = {B^{-1}}$. By [Theorem 1](#thm-inverse-bijective), ${B^{-1}}$ is also the graph of the [inverse function](https://morrison-lab.github.io/mcs/chapters/functions.html#def-inverse-function) ${b^{-1}}$ of [Example 4](#exm-inverse-game). By [Theorem: Functions are relations with one output per input](../chapters/functions-as-relations.llms.md#thm-function-relation), only one function has that graph, so
+> **Example 10 (Beating the element that beats you)** Let $b$ be the [function](https://morrison-lab.github.io/mcs/chapters/functions.html#def-function) of [Example: A function and two relations that are not functions](../chapters/functions-as-relations.llms.md#exm-function-or-not), whose [graph](https://morrison-lab.github.io/mcs/chapters/functions.html#def-graph) is $B$. By [Theorem 2](#thm-composition-graph) and [Example: Powers of “beats”](../chapters/relation-composition.llms.md#exm-relation-power), the graph of $b \circ b$ is $B^2 = {B^{-1}}$. By [Theorem 1](#thm-inverse-bijective), ${B^{-1}}$ is also the graph of the [inverse function](https://morrison-lab.github.io/mcs/chapters/functions.html#def-inverse-function) ${b^{-1}}$ of [Example 4](#exm-inverse-game). By [Theorem: Functions are relations with one output per input](../chapters/functions-as-relations.llms.md#thm-function-relation), only one function has that graph, so
 >
 > $$b \circ b = {b^{-1}}.
 > \tag{8}$$

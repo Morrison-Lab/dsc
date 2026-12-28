@@ -6,7 +6,7 @@ Ordered rooted trees, binary trees, and how many vertices a binary tree of a giv
 
 Published
 
-Last modified: 2026-12-27 16:29:18 (PST)
+Last modified: 2026-12-27 16:38:59 (PST)
 
 > **NOTE:**
 >
@@ -142,9 +142,11 @@ Last modified: 2026-12-27 16:29:18 (PST)
 
 > **NOTE:**
 >
-> *Remark 3* (The size counts vertices, and the height measures the drawing). The [size of a binary tree](#def-binary-size) is its number of vertices. The [empty tree](#def-binary-tree) has none, and the vertices of ${\operatorname{node}\mathopen{}\left(x, L, R\right)\mathclose{}}$ are its root and the vertices of $L$ and of $R$.
+> *Remark 3* (The size counts vertices). The [size of a binary tree](#def-binary-size) is its number of vertices. The [empty tree](#def-binary-tree) has none, and the vertices of ${\operatorname{node}\mathopen{}\left(x, L, R\right)\mathclose{}}$ are its root and the vertices of $L$ and of $R$.
+
+> **NOTE:**
 >
-> For a [binary tree](#def-binary-tree) that is not empty, the [height](#def-binary-height) is the [height of its drawing](../chapters/rooted-trees.llms.md#def-tree-height), the largest [level](../chapters/rooted-trees.llms.md#def-tree-level) of a vertex ([Remark 2](#rem-binary-drawing)). In the drawing of ${\operatorname{node}\mathopen{}\left(x, L, R\right)\mathclose{}}$, the [path](../chapters/walks.llms.md#def-graph-path) from the root to a vertex $v$ of $L$ is the root followed by the path from the root of $L$ to $v$ in the drawing of $L$ ([Theorem: A tree has exactly one path between two vertices](../chapters/trees.llms.md#thm-tree-paths)), so the level of $v$ is one more than its level in $L$. A vertex of $R$ also moves down one level. So the largest level is 0 when $L$ and $R$ are both empty, and otherwise 1 plus the largest height of the subtrees that are not empty. Giving the empty tree the height $-1$ makes one formula cover both cases.
+> *Remark 4* (The height measures the drawing). For a [binary tree](#def-binary-tree) that is not empty, the [height](#def-binary-height) is the [height of its drawing](../chapters/rooted-trees.llms.md#def-tree-height), the largest [level](../chapters/rooted-trees.llms.md#def-tree-level) of a vertex ([Remark 2](#rem-binary-drawing)). In the drawing of ${\operatorname{node}\mathopen{}\left(x, L, R\right)\mathclose{}}$, the [path](../chapters/walks.llms.md#def-graph-path) from the root to a vertex $v$ of $L$ is the root followed by the path from the root of $L$ to $v$ in the drawing of $L$ ([Theorem: A tree has exactly one path between two vertices](../chapters/trees.llms.md#thm-tree-paths)), so the level of $v$ is one more than its level in $L$. A vertex of $R$ also moves down one level. So the largest level is 0 when $L$ and $R$ are both empty, and otherwise 1 plus the largest height of the subtrees that are not empty. Giving the [empty tree](#def-binary-tree) the height $-1$ makes one formula cover both cases.
 
 # 3 The most vertices a height allows
 

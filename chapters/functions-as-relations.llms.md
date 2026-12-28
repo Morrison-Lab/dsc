@@ -6,7 +6,7 @@ A function as a relation with one output for each input, and injective, surjecti
 
 Published
 
-Last modified: 2026-12-27 16:29:18 (PST)
+Last modified: 2026-12-27 16:38:59 (PST)
 
 > **NOTE:**
 >
@@ -70,7 +70,7 @@ Last modified: 2026-12-27 16:29:18 (PST)
 
 > **NOTE:**
 >
-> **Example 3 (Relations that are functions and relations that are not)**  
+> **Example 3 (A function and two relations that are not functions)**  
 >
 > - The relation $B$ of [Example: The relation “beats”](../chapters/relations.llms.md#exm-beats) relates each element of $G$ to exactly one element, as [Solution 1](#sol-beats-one) found. By [Theorem 1](#thm-function-relation), it is the graph of a function $b : G \to G$, with $b(\text{rock}) = \text{scissors}$, $b(\text{scissors}) = \text{paper}$ and $b(\text{paper}) = \text{rock}$.
 > - The relation $H$ of [Example: Words and their letters](../chapters/relations.llms.md#exm-word-letters) is not the graph of a function from $W$ to $L$, since cat is related to two letters, c and t.
