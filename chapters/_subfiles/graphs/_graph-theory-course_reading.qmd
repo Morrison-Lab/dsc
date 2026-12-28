@@ -1,0 +1,8 @@
+::: {.reading #read-graph-theory-course title="Going further"}
+- [MATH 564, Graph Theory](https://catalog.wwu.edu/preview_course_nopop.php?catoid=23&coid=164404)
+  at Western Washington University
+  is a graduate course on [graphs](#def-graph-vertices-edges), [trees](#def-tree),
+  [Eulerian circuits](#def-euler-circuit), [Hamiltonian circuits](#def-hamiltonian-cycle),
+  and the genus of a graph,
+  which measures how far the graph is from being [planar](#def-planar-graph).
+:::

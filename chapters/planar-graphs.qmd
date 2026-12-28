@@ -129,6 +129,10 @@ The examples and the exercises are new.
 
 {{< include _subfiles/graphs/_four-color_rem.qmd >}}
 
+{{< slidebreak >}}
+
+{{< include _subfiles/graphs/_graph-theory-course_reading.qmd >}}
+
 # References {.unnumbered}
 
 ::: {#refs}
