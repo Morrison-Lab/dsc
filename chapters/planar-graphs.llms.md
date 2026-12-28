@@ -16,7 +16,7 @@ Drawings without crossings, Euler’s formula, and coloring planar graphs
 
 Published
 
-Last modified: 2026-12-27 16:38:59 (PST)
+Last modified: 2026-12-28 07:17:57 (PST)
 
 > **NOTE:**
 >
@@ -340,6 +340,10 @@ Last modified: 2026-12-27 16:38:59 (PST)
 > **NOTE:**
 >
 > *Remark 3* (Four colors are enough). [Theorem 5](#thm-six-color) is not the best bound. Heawood proved in 1890 that 5 colors are enough for every simple planar graph, and Appel and Haken proved that 4 colors are enough, with a proof that used a computer to check a long list of cases [\[1, Sec. 17.3\]](#ref-koltun2008cs103x). No proof of the four color theorem is known that does without a computer [\[1, Sec. 17.3\]](#ref-koltun2008cs103x). Four colors are sometimes needed: $K_4$ is planar ([Figure 1](#fig-k4-plane)), and its [chromatic number](../chapters/coloring-matchings.llms.md#def-chromatic-number) is 4 ([Example: Chromatic numbers of](../chapters/coloring-matchings.llms.md#exm-chromatic-number) $K_4$ and $C_5$).
+
+> **NOTE:**
+>
+> - [MATH 564, Graph Theory](https://catalog.wwu.edu/preview_course_nopop.php?catoid=23&coid=164404) at Western Washington University is a graduate course on [graphs](../chapters/graphs.llms.md#def-graph-vertices-edges), [trees](../chapters/trees.llms.md#def-tree), [Eulerian circuits](../chapters/euler-hamiltonian.llms.md#def-euler-circuit), [Hamiltonian cycles](../chapters/euler-hamiltonian.llms.md#def-hamiltonian-cycle), and the genus of a graph, which measures how far the graph is from being [planar](#def-planar-graph).
 
 # Definitions on this page
 
