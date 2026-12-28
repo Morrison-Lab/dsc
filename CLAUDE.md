@@ -129,6 +129,9 @@ Mirrors [`.github/copilot-instructions.md`](.github/copilot-instructions.md). Ke
   Write Racket code that a page shows as a `{racket}` chunk, not a plain `racket` fence,
   and show what it returns through the chunk's output rather than typing the value in the prose.
 - **Spell check**: words go in `inst/WORDLIST` (see `.github/workflows/check-spelling.yaml`). Update the wordlist instead of disabling the check.
+- **PDF characters**: the PDF build stops at a character that its fonts lack, instead of leaving a blank.
+  Quarto then names a `.log` file next to the page, whose "Missing character" line gives the character.
+  Use math for a Greek letter or other symbol, or map the character in the `newunicodechar` block in `_quarto.yml`.
 - **Link check**: tuned in `lychee.toml`; prefer fixing broken links over adding exceptions.
 - **Other CI checks**: `check-quarto-website.yml` runs gha's standard suite, which also verifies bibliography DOIs and flags non-standard characters.
   Fix the flagged source rather than relaxing the check.
