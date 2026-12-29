@@ -18,7 +18,7 @@ format:
 ::: {.callout-note appearance='simple' collapse=true}
 ## Source
 
-Expression trees, and the infix, prefix (Polish) and postfix (reverse Polish) forms of an expression,
+[Expression trees](#def-expression-tree), and the infix, prefix (Polish) and postfix (reverse Polish) forms of an expression,
 with parentheses needed only in the infix form, come from Kameron Decker Harris's Fall 2026 lecture notes on trees.
 The examples, the exercises and the Racket functions are new.
 :::
@@ -33,13 +33,17 @@ The examples, the exercises and the Racket functions are new.
 
 {{< slidebreak >}}
 
+{{< include _subfiles/trees/_expression-tree_def.qmd >}}
+
+{{< slidebreak >}}
+
 {{< include _subfiles/trees/_expression-tree_exm.qmd >}}
 
 {{< slidebreak >}}
 
 {{< include _subfiles/trees/_expression-tree-name_rem.qmd >}}
 
-{{< slidebreak >}}
+# Prefix and postfix forms {#sec-prefix-postfix}
 
 {{< include _subfiles/trees/_prefix-form_def.qmd >}}
 
@@ -59,7 +63,7 @@ The examples, the exercises and the Racket functions are new.
 
 {{< include _subfiles/trees/_infix-parentheses_rem.qmd >}}
 
-{{< slidebreak >}}
+# Evaluating an expression {#sec-evaluating-expression}
 
 {{< include _subfiles/trees/_stack_def.qmd >}}
 

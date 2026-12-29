@@ -1,0 +1,29 @@
+::: {#exm-petersen-nonplanar}
+#### The Petersen graph is not planar
+
+@fig-petersen-k33 takes the [edges](#def-graph-vertices-edges) $\set{c, d}$ and $\set{g, j}$ out of the [Petersen graph](#def-petersen-graph).
+The [subgraph](#def-subgraph) that is left has six [vertices](#def-graph-vertices-edges) of [degree](#def-degree) 3:
+$a$, $h$, and $i$, drawn dark, and $b$, $e$, and $f$, drawn light.
+Each dark vertex is joined to each light vertex, by an edge or through one white vertex:
+
+- $a$ is joined to $b$, to $e$, and to $f$ by edges;
+- $h$ is joined to $f$ by an edge, to $b$ through $c$, and to $e$ through $j$;
+- $i$ is joined to $f$ by an edge, to $b$ through $g$, and to $e$ through $d$.
+
+So the subgraph can be made from $K_{3,3}$ by four [edge subdivisions](#def-edge-subdivision),
+with the new vertices $c$, $j$, $g$, and $d$.
+It is a [subdivision](#def-subdivision) of $K_{3,3}$,
+and by @thm-kuratowski the Petersen graph is not [planar](#def-planar-graph).
+
+::: {#fig-petersen-k33}
+
+![](../images/graphs-petersen-k33.svg){fig-alt="The drawing of the Petersen graph, with the edge from c to d and the edge from g to j dashed and pale.
+Vertices a, h, and i are filled dark blue, and vertices b, e, and f are filled light orange.
+Vertices c, d, g, and j are white, and each lies between one dark vertex and one light vertex." width="42%"}
+
+A [subdivision](#def-subdivision) of $K_{3,3}$ in the [Petersen graph](#def-petersen-graph).
+The two dashed [edges](#def-graph-vertices-edges) are left out.
+
+:::
+
+:::

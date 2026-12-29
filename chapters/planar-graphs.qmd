@@ -20,6 +20,7 @@ The definitions of a [planar graph](#def-planar-graph) and of the [faces](#def-f
 Euler's formula and its proof,
 the two bounds on the number of edges and their proofs,
 the proofs that $K_5$ and $K_{3,3}$ are not planar,
+the statement of Kuratowski's theorem,
 and the proof that six colors are enough
 follow Chapter 17 of @koltun2008cs103x.
 The examples and the exercises are new.
@@ -99,10 +100,6 @@ The examples and the exercises are new.
 
 {{< slidebreak >}}
 
-{{< include _subfiles/graphs/_kuratowski_rem.qmd >}}
-
-{{< slidebreak >}}
-
 {{< include _subfiles/graphs/_k34-nonplanar_exr.qmd >}}
 
 {{< slidebreak >}}
@@ -116,6 +113,50 @@ The examples and the exercises are new.
 {{< slidebreak >}}
 
 {{< include _subfiles/graphs/_too-many-edges_sol.qmd >}}
+
+# Kuratowski's theorem {#sec-kuratowski}
+
+{{< include _subfiles/graphs/_edge-subdivision_def.qmd >}}
+
+{{< slidebreak >}}
+
+{{< include _subfiles/graphs/_edge-subdivision_exm.qmd >}}
+
+{{< slidebreak >}}
+
+{{< include _subfiles/graphs/_subdivision_def.qmd >}}
+
+{{< slidebreak >}}
+
+{{< include _subfiles/graphs/_subdivision_exm.qmd >}}
+
+{{< slidebreak >}}
+
+{{< include _subfiles/graphs/_petersen-graph_def.qmd >}}
+
+{{< slidebreak >}}
+
+{{< include _subfiles/graphs/_petersen-graph_exm.qmd >}}
+
+{{< slidebreak >}}
+
+{{< include _subfiles/graphs/_petersen-bounds_exr.qmd >}}
+
+{{< slidebreak >}}
+
+{{< include _subfiles/graphs/_petersen-bounds_sol.qmd >}}
+
+{{< slidebreak >}}
+
+{{< include _subfiles/graphs/_kuratowski_thm.qmd >}}
+
+{{< slidebreak >}}
+
+{{< include _subfiles/graphs/_petersen-nonplanar_exm.qmd >}}
+
+{{< slidebreak >}}
+
+{{< include _subfiles/graphs/_kuratowski_rem.qmd >}}
 
 # Coloring planar graphs {#sec-planar-coloring}
 

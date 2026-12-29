@@ -1,0 +1,13 @@
+::: {#exm-subdivision}
+#### A cycle graph as a subdivision of a triangle
+
+<!-- no-figure: cycle graphs, drawn where they are defined -->
+
+Each [edge subdivision](#def-edge-subdivision) of a [cycle graph](#def-cycle-graph) puts one more [vertex](#def-graph-vertices-edges) on the [cycle](#def-graph-cycle),
+so it changes $C_n$ to $C_{n+1}$.
+Starting from $C_3$, three edge subdivisions make $C_4$, then $C_5$, then $C_6$.
+So $C_6$ is a [subdivision](#def-subdivision) of $C_3$.
+$C_3$ is also a subdivision of itself,
+made by zero edge subdivisions.
+
+:::

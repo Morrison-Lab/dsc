@@ -1,0 +1,11 @@
+::: {#def-expression-tree}
+#### Expression tree, binary expression tree
+
+<!-- def-prose-ok: a parse tree is a drawing, with no symbol in these notes -->
+
+An **expression tree** (also called a **binary expression tree**) is a [parse tree](@mcs:def-parse-tree)
+in which every operation has two operands [@wikipedia_binary_expression_tree].
+
+<!-- wiktionary-link: no-entry: expression tree -->
+
+:::

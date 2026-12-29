@@ -1,0 +1,9 @@
+::: {#def-subdivision}
+#### Subdivision of a graph
+
+<!-- def-prose-ok: the definition repeats an operation that has its own display -->
+
+A **subdivision** of a [simple graph](#def-simple-graph) $G$ is a [graph](#def-graph-vertices-edges) that can be made from $G$ by zero or more [edge subdivisions](#def-edge-subdivision),
+one after another [@koltun2008cs103x, {Definition 17.2.5}].
+
+:::

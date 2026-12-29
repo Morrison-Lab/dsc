@@ -1,0 +1,15 @@
+::: {#def-edge-subdivision}
+#### Edge subdivision
+
+Let $G = (V, E)$ be a [simple graph](#def-simple-graph) with an [edge](#def-graph-vertices-edges) $\set{u, v}$,
+and let $x$ be a new [vertex](#def-graph-vertices-edges), not in $V$.
+The **edge subdivision** of $\set{u, v}$ changes $G$ to the [graph](#def-graph-vertices-edges)
+that has the edges $\set{u, x}$ and $\set{x, v}$ in place of that edge [@koltun2008cs103x, {Definition 17.2.5}]:
+
+$$
+H = \paren{V \cup \set{x}, \; \paren{E \setminus \set{\set{u, v}}} \cup \set{\set{u, x}, \set{x, v}}}
+$$ {#eq-edge-subdivision}
+
+<!-- wiktionary-link: no-entry: edge subdivision -->
+
+:::

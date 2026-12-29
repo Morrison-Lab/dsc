@@ -1,0 +1,6 @@
+::: {#exr-petersen-bounds}
+#### Counting the edges of the Petersen graph
+
+Show that the bounds of @thm-planar-edge-bound and @thm-triangle-free-edge-bound both hold for the numbers of [vertices](#def-graph-vertices-edges) and [edges](#def-graph-vertices-edges) of the [Petersen graph](#def-petersen-graph).
+
+:::

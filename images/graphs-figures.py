@@ -20,11 +20,11 @@ NODE_RADIUS = 0.36
 LINE = dict(lw=1.6, color="black")
 
 
-def node(ax, xy, label, radius=None):
+def node(ax, xy, label, radius=None, fill="white", ink="black"):
     r = radius or NODE_RADIUS
-    ax.add_patch(Circle(xy, r, fill=True, fc="white", ec="black", lw=1.4, zorder=2))
+    ax.add_patch(Circle(xy, r, fill=True, fc=fill, ec="black", lw=1.4, zorder=2))
     size = 13 if len(label) < 6 else 11
-    ax.text(xy[0], xy[1], label, ha="center", va="center", fontsize=size, zorder=3)
+    ax.text(xy[0], xy[1], label, ha="center", va="center", fontsize=size, color=ink, zorder=3)
 
 
 def edge(ax, start, end, rad=0.0, directed=False, radius=None, line=None):
@@ -512,3 +512,26 @@ for n in range(3, 7):
         edge(ax, spots[k], spots[(k + 1) % n], radius=R)
     ax.text(cx, -1.75, f"$C_{n}$", ha="center", fontsize=13)
 finish(fig, ax, "graphs-cycle-small.svg", (-1.4, 10.4), (-1.95, 1.4))
+
+# The Petersen graph, whole and with a subdivision of K_{3,3} marked
+# (exm-petersen-figure, exm-petersen-nonplanar).
+PETERSEN = {}
+for k, (outer, inner) in enumerate(zip("abcde", "fghij")):
+    angle = 2 * math.pi * k / 5
+    PETERSEN[outer] = (3 * math.sin(angle), 3 * math.cos(angle))
+    PETERSEN[inner] = (1.6 * math.sin(angle), 1.6 * math.cos(angle))
+PETERSEN_EDGES = "ab bc cd de ea af bg ch di ej fh hj jg gi if".split()
+DARK = dict(fill="#1f4e79", ink="white")
+LIGHT = dict(fill="#f9c784")
+MARKS = {**dict.fromkeys("ahi", DARK), **dict.fromkeys("bef", LIGHT)}
+LEFT_OUT = dict(lw=1.2, color="0.6", linestyle="--")
+for name, marks, gone in [
+    ("graphs-petersen.svg", {}, []),
+    ("graphs-petersen-k33.svg", MARKS, ["cd", "jg"]),
+]:
+    fig, ax = plt.subplots(figsize=(4.4, 4.2), dpi=200)
+    for u, v in PETERSEN_EDGES:
+        edge(ax, PETERSEN[u], PETERSEN[v], line=LEFT_OUT if u + v in gone else LINE)
+    for label, xy in PETERSEN.items():
+        node(ax, xy, label, **marks.get(label, {}))
+    finish(fig, ax, name, (-3.5, 3.5), (-3.0, 3.6))
