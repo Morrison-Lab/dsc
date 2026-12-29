@@ -3,7 +3,7 @@
 
 <!-- no-figure: a cycle graph and two triangles, named rather than drawn -->
 
-Two graphs can share some invariants and still not be isomorphic.
+Two [graphs](#def-graph-vertices-edges) can share some [graph invariants](#def-graph-invariant) and still not be [isomorphic](#def-isomorphism).
 The cycle graph $C_6$ (@def-cycle-graph) and a graph made of two triangles with no edge between them
 each have six vertices, six edges, and every degree equal to 2.
 But $C_6$ is connected (@def-connected),
