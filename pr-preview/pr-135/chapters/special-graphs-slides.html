@@ -277,7 +277,7 @@
 <div class="quarto-title-authors">
 </div>
 
-  <p class="date">Last modified: 2026-12-28 22:27:17 (PST)</p>
+  <p class="date">Last modified: 2026-12-28 22:49:33 (PST)</p>
 </section>
 <section class="slide level2">
 
@@ -603,7 +603,7 @@ Figure&nbsp;6: Two <a href="#/def-isomorphism">isomorphic</a> <a href="../chapte
 <li>the <a href="https://morrison-lab.github.io/mcs/chapters/recursion.html#def-list" class="cross-site-xref">list</a> of <a href="../chapters/graphs.html#def-degree">degrees</a>, in decreasing order;</li>
 <li>whether the <a href="../chapters/graphs.html#def-graph-vertices-edges">graph</a> is <a href="../chapters/walks.html#def-connected">connected</a>. <!-- check-forward-crossrefs: allow: this list repeats the cases of @thm-isomorphism-invariants, just above, which already cites def-connected --></li>
 </ul>
-<p>The <a href="https://morrison-lab.github.io/mcs/chapters/sets.html#def-set" class="cross-site-xref">set</a> of vertices is not a graph invariant. The two networks of <a href="#/exr-same-network" class="quarto-xref">Exercise&nbsp;3</a> are <a href="#/def-isomorphism">isomorphic</a> graphs (<a href="#/sol-same-network" class="quarto-xref">Solution&nbsp;3</a>), but the first has the vertices <span class="math inline">\(1\)</span>, <span class="math inline">\(2\)</span>, <span class="math inline">\(3\)</span>, <span class="math inline">\(4\)</span>, and <span class="math inline">\(5\)</span>, and the second has the vertices <span class="math inline">\(p\)</span>, <span class="math inline">\(q\)</span>, <span class="math inline">\(r\)</span>, <span class="math inline">\(s\)</span>, and <span class="math inline">\(t\)</span>.</p>
+<p>The <a href="https://morrison-lab.github.io/mcs/chapters/sets.html#def-set" class="cross-site-xref">set</a> of vertices is not a graph invariant. The two networks of <a href="#/exr-same-network" class="quarto-xref">Exercise&nbsp;3</a> are <a href="#/def-isomorphism">isomorphic</a> graphs (<a href="#/sol-same-network" class="quarto-xref">Solution&nbsp;3</a>), but the first has a vertex <span class="math inline">\(1\)</span>, and the second does not.</p>
 </div>
 </section>
 <section class="slide level2">
@@ -612,7 +612,7 @@ Figure&nbsp;6: Two <a href="#/def-isomorphism">isomorphic</a> <a href="../chapte
 <p><span class="theorem-title"><strong>Example 11 (A path and a star with four vertices are not isomorphic)</strong></span> &nbsp;</p>
 <!-- no-figure: two graphs of three edges each, given by their edge lists -->
 <p>Let <span class="math inline">\(P\)</span> have the vertices <span class="math inline">\(a\)</span>, <span class="math inline">\(b\)</span>, <span class="math inline">\(c\)</span> and <span class="math inline">\(d\)</span> and the edges <span class="math inline">\({\mathopen{}\left\{a, b\right\}\mathclose{}}\)</span>, <span class="math inline">\({\mathopen{}\left\{b, c\right\}\mathclose{}}\)</span> and <span class="math inline">\({\mathopen{}\left\{c, d\right\}\mathclose{}}\)</span>. Let <span class="math inline">\(S\)</span> have the vertices <span class="math inline">\(w\)</span>, <span class="math inline">\(x\)</span>, <span class="math inline">\(y\)</span> and <span class="math inline">\(z\)</span> and the edges <span class="math inline">\({\mathopen{}\left\{w, x\right\}\mathclose{}}\)</span>, <span class="math inline">\({\mathopen{}\left\{w, y\right\}\mathclose{}}\)</span> and <span class="math inline">\({\mathopen{}\left\{w, z\right\}\mathclose{}}\)</span>. Both have four vertices and three edges. But <span class="math inline">\(w\)</span> has degree 3 in <span class="math inline">\(S\)</span> (<a href="../chapters/graphs.html#def-degree">Definition: Degree</a>). No vertex of <span class="math inline">\(P\)</span> has degree 3: the degrees in <span class="math inline">\(P\)</span> are <span class="math inline">\(2\)</span>, <span class="math inline">\(2\)</span>, <span class="math inline">\(1\)</span> and <span class="math inline">\(1\)</span>. An isomorphism <span class="math inline">\(f\)</span> from <span class="math inline">\(P\)</span> to <span class="math inline">\(S\)</span> would need a vertex <span class="math inline">\(v\)</span> of <span class="math inline">\(P\)</span> with <span class="math inline">\(f(v) = w\)</span>, and then <span class="math inline">\(\deg(v) = \deg(w) = 3\)</span> by <a href="#/thm-isomorphism-invariants" class="quarto-xref">Theorem&nbsp;1</a>. So <span class="math inline">\(P\)</span> and <span class="math inline">\(S\)</span> are not isomorphic.</p>
-<p>To show that two graphs are isomorphic, give an isomorphism and check it. To show that they are not, find a <a href="#/def-graph-invariant">graph invariant</a> on which they differ, as here. Trying every bijection takes too long: four vertices already have <span class="math inline">\(4! = 24\)</span> of them.</p>
+<p>To show that two graphs are isomorphic, give an isomorphism and check it. To show that they are not, find a <a href="#/def-graph-invariant">graph invariant</a> on which they differ. Trying every bijection takes too long: four vertices already have <span class="math inline">\(4! = 24\)</span> of them.</p>
 </div>
 </section>
 <section class="slide level2">

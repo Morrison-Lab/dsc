@@ -6,7 +6,7 @@ Complete, cycle and bipartite graphs, subgraphs and induced subgraphs, isomorphi
 
 Published
 
-Last modified: 2026-12-28 22:27:17 (PST)
+Last modified: 2026-12-28 22:49:33 (PST)
 
 > **NOTE:**
 >
@@ -245,7 +245,7 @@ Last modified: 2026-12-28 22:27:17 (PST)
 > - the [list](https://morrison-lab.github.io/mcs/chapters/recursion.html#def-list) of [degrees](../chapters/graphs.llms.md#def-degree), in decreasing order;
 > - whether the [graph](../chapters/graphs.llms.md#def-graph-vertices-edges) is [connected](../chapters/walks.llms.md#def-connected).
 >
-> The [set](https://morrison-lab.github.io/mcs/chapters/sets.html#def-set) of vertices is not a graph invariant. The two networks of [Exercise 3](#exr-same-network) are [isomorphic](#def-isomorphism) graphs ([Solution 3](#sol-same-network)), but the first has the vertices $1$, $2$, $3$, $4$, and $5$, and the second has the vertices $p$, $q$, $r$, $s$, and $t$.
+> The [set](https://morrison-lab.github.io/mcs/chapters/sets.html#def-set) of vertices is not a graph invariant. The two networks of [Exercise 3](#exr-same-network) are [isomorphic](#def-isomorphism) graphs ([Solution 3](#sol-same-network)), but the first has a vertex $1$, and the second does not.
 
 > **NOTE:**
 >
@@ -253,7 +253,7 @@ Last modified: 2026-12-28 22:27:17 (PST)
 >
 > Let $P$ have the vertices $a$, $b$, $c$ and $d$ and the edges ${\mathopen{}\left\{a, b\right\}\mathclose{}}$, ${\mathopen{}\left\{b, c\right\}\mathclose{}}$ and ${\mathopen{}\left\{c, d\right\}\mathclose{}}$. Let $S$ have the vertices $w$, $x$, $y$ and $z$ and the edges ${\mathopen{}\left\{w, x\right\}\mathclose{}}$, ${\mathopen{}\left\{w, y\right\}\mathclose{}}$ and ${\mathopen{}\left\{w, z\right\}\mathclose{}}$. Both have four vertices and three edges. But $w$ has degree 3 in $S$ ([Definition: Degree](../chapters/graphs.llms.md#def-degree)). No vertex of $P$ has degree 3: the degrees in $P$ are $2$, $2$, $1$ and $1$. An isomorphism $f$ from $P$ to $S$ would need a vertex $v$ of $P$ with $f(v) = w$, and then $\deg(v) = \deg(w) = 3$ by [Theorem 1](#thm-isomorphism-invariants). So $P$ and $S$ are not isomorphic.
 >
-> To show that two graphs are isomorphic, give an isomorphism and check it. To show that they are not, find a [graph invariant](#def-graph-invariant) on which they differ, as here. Trying every bijection takes too long: four vertices already have $4! = 24$ of them.
+> To show that two graphs are isomorphic, give an isomorphism and check it. To show that they are not, find a [graph invariant](#def-graph-invariant) on which they differ. Trying every bijection takes too long: four vertices already have $4! = 24$ of them.
 
 > **NOTE:**
 >
