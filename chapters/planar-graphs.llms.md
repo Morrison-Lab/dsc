@@ -16,11 +16,11 @@ Drawings without crossings, Euler’s formula, and coloring planar graphs
 
 Published
 
-Last modified: 2026-12-29 03:20:04 (PST)
+Last modified: 2026-12-29 04:16:04 (PST)
 
 > **NOTE:**
 >
-> The definitions of a [planar graph](#def-planar-graph) and of the [faces](#def-face) of a drawing, Euler’s formula and its proof, the two bounds on the number of edges and their proofs, the proofs that $K_5$ and $K_{3,3}$ are not planar, and the proof that six colors are enough follow Chapter 17 of Koltun [\[1\]](#ref-koltun2008cs103x). The examples and the exercises are new.
+> The definitions of a [planar graph](#def-planar-graph) and of the [faces](#def-face) of a drawing, Euler’s formula and its proof, the two bounds on the number of edges and their proofs, the proofs that $K_5$ and $K_{3,3}$ are not planar, the statement of Kuratowski’s theorem, and the proof that six colors are enough follow Chapter 17 of Koltun [\[1\]](#ref-koltun2008cs103x). The examples and the exercises are new.
 
 # 1 Drawing graphs without crossings
 
@@ -268,10 +268,6 @@ Last modified: 2026-12-29 03:20:04 (PST)
 
 > **NOTE:**
 >
-> *Remark 2* (Every nonplanar graph contains $K_5$ or $K_{3,3}$ in a stretched form). Replacing an edge by a path of two edges through a new vertex is called *subdividing* it. Kuratowski’s theorem says that a graph is [planar](#def-planar-graph) exactly when it has no [subgraph](../chapters/special-graphs.llms.md#def-subgraph) that can be made from $K_5$ or $K_{3,3}$ by subdividing edges [\[1, Theorem 17.2.6\]](#ref-koltun2008cs103x). So [Corollary 2](#cor-k5-nonplanar) and [Corollary 3](#cor-k33-nonplanar) find the only two obstacles to planarity. These notes do not prove the theorem.
-
-> **NOTE:**
->
 > **Exercise 3 (Three printers and four computers)** An office wants a separate cable from each of its 3 printers to each of its 4 computers.
 >
 > Explain why no drawing of this network in the plane keeps every two cables from crossing.
@@ -292,14 +288,101 @@ Last modified: 2026-12-29 03:20:04 (PST)
 >
 > *Solution 4*. No. The routers and cables form a [simple graph](../chapters/graphs.llms.md#def-simple-graph) with $n = 8$ vertices and $m = 19$ edges. A layout with no crossings would be a [plane drawing](#def-planar-graph), and then [Theorem 3](#thm-planar-edge-bound) would give $19 \le 3 \cdot 8 - 6 = 18$, which is false.
 
-# 4 Coloring planar graphs
+# 4 Kuratowski’s theorem
+
+> **NOTE:**
+>
+> **Definition 4 (Edge subdivision)** Let $G = (V, E)$ be a [simple graph](../chapters/graphs.llms.md#def-simple-graph) with an [edge](../chapters/graphs.llms.md#def-graph-vertices-edges) ${\mathopen{}\left\{u, v\right\}\mathclose{}}$, and let $x$ be a new [vertex](../chapters/graphs.llms.md#def-graph-vertices-edges), not in $V$. The **edge subdivision** of ${\mathopen{}\left\{u, v\right\}\mathclose{}}$ changes $G$ to the [graph](../chapters/graphs.llms.md#def-graph-vertices-edges) that has the edges ${\mathopen{}\left\{u, x\right\}\mathclose{}}$ and ${\mathopen{}\left\{x, v\right\}\mathclose{}}$ in place of that edge [\[1, Definition 17.2.5\]](#ref-koltun2008cs103x):
+>
+> $$H = \mathopen{}\left(V \cup {\mathopen{}\left\{x\right\}\mathclose{}}, \; \mathopen{}\left(E \setminus {\mathopen{}\left\{{\mathopen{}\left\{u, v\right\}\mathclose{}}\right\}\mathclose{}}\right)\mathclose{} \cup {\mathopen{}\left\{{\mathopen{}\left\{u, x\right\}\mathclose{}}, {\mathopen{}\left\{x, v\right\}\mathclose{}}\right\}\mathclose{}}\right)\mathclose{}
+> \tag{13}$$
+
+> **NOTE:**
+>
+> **Example 4 (Subdividing an edge of a triangle)**  
+>
+> The [cycle graph](../chapters/special-graphs.llms.md#def-cycle-graph) $C_3$ with [vertices](../chapters/graphs.llms.md#def-graph-vertices-edges) $r$, $s$, and $t$ has the [edges](../chapters/graphs.llms.md#def-graph-vertices-edges) ${\mathopen{}\left\{r, s\right\}\mathclose{}}$, ${\mathopen{}\left\{s, t\right\}\mathclose{}}$, and ${\mathopen{}\left\{t, r\right\}\mathclose{}}$. The [edge subdivision](#def-edge-subdivision) of ${\mathopen{}\left\{t, r\right\}\mathclose{}}$ with the new vertex $x$ removes that edge and adds ${\mathopen{}\left\{t, x\right\}\mathclose{}}$ and ${\mathopen{}\left\{x, r\right\}\mathclose{}}$. The result has the edges ${\mathopen{}\left\{r, s\right\}\mathclose{}}$, ${\mathopen{}\left\{s, t\right\}\mathclose{}}$, ${\mathopen{}\left\{t, x\right\}\mathclose{}}$, and ${\mathopen{}\left\{x, r\right\}\mathclose{}}$, which make a cycle graph $C_4$.
+
+> **NOTE:**
+>
+> **Definition 5 (Subdivision of a graph)**  
+>
+> A **subdivision** of a [simple graph](../chapters/graphs.llms.md#def-simple-graph) $G$ is a [graph](../chapters/graphs.llms.md#def-graph-vertices-edges) that can be made from $G$ by zero or more [edge subdivisions](#def-edge-subdivision), one after another [\[1, Definition 17.2.5\]](#ref-koltun2008cs103x).
+
+> **NOTE:**
+>
+> **Example 5 (A cycle graph as a subdivision of a triangle)**  
+>
+> Each [edge subdivision](#def-edge-subdivision) of a [cycle graph](../chapters/special-graphs.llms.md#def-cycle-graph) puts one more [vertex](../chapters/graphs.llms.md#def-graph-vertices-edges) on the [cycle](../chapters/walks.llms.md#def-graph-cycle), so it changes $C_n$ to $C_{n+1}$. Starting from $C_3$, three edge subdivisions make $C_4$, then $C_5$, then $C_6$. So $C_6$ is a [subdivision](#def-subdivision) of $C_3$. $C_3$ is also a subdivision of itself, made by zero edge subdivisions.
+
+> **NOTE:**
+>
+> **Definition 6 (Petersen graph)** The **Petersen graph** is the [simple graph](../chapters/graphs.llms.md#def-simple-graph) with the ten [vertices](../chapters/graphs.llms.md#def-graph-vertices-edges) $a, b, c, d, e, f, g, h, i, j$ and these fifteen [edges](../chapters/graphs.llms.md#def-graph-vertices-edges) [\[3\]](#ref-wiktionary_petersen_graph), [\[4\]](#ref-wikipedia_petersen_graph):
+>
+> $$\begin{aligned}
+> &{\mathopen{}\left\{a, b\right\}\mathclose{}}, {\mathopen{}\left\{b, c\right\}\mathclose{}}, {\mathopen{}\left\{c, d\right\}\mathclose{}}, {\mathopen{}\left\{d, e\right\}\mathclose{}}, {\mathopen{}\left\{e, a\right\}\mathclose{}}
+> \\&{\mathopen{}\left\{a, f\right\}\mathclose{}}, {\mathopen{}\left\{b, g\right\}\mathclose{}}, {\mathopen{}\left\{c, h\right\}\mathclose{}}, {\mathopen{}\left\{d, i\right\}\mathclose{}}, {\mathopen{}\left\{e, j\right\}\mathclose{}}
+> \\&{\mathopen{}\left\{f, h\right\}\mathclose{}}, {\mathopen{}\left\{h, j\right\}\mathclose{}}, {\mathopen{}\left\{j, g\right\}\mathclose{}}, {\mathopen{}\left\{g, i\right\}\mathclose{}}, {\mathopen{}\left\{i, f\right\}\mathclose{}}
+> \end{aligned}
+> \tag{14}$$
+
+> **NOTE:**
+>
+> **Example 6 (Drawing the Petersen graph)** [Figure 3](#fig-petersen) draws the [Petersen graph](#def-petersen-graph). The first row of [Equation 14](#eq-petersen-edges) is the outer pentagon, the last row is the five-pointed star inside it, and the middle row joins each corner of the pentagon to a point of the star. The star’s [edges](../chapters/graphs.llms.md#def-graph-vertices-edges) cross in this drawing. The [graph](../chapters/graphs.llms.md#def-graph-vertices-edges) is [planar](#def-planar-graph) only if some other drawing has no crossings.
+>
+> [![Ten vertices. Vertices a, b, c, d, and e are the corners of a large pentagon. Vertices f, g, h, i, and j are the points of a five-pointed star inside it, whose five edges cross each other. Five short edges join a to f, b to g, c to h, d to i, and e to j.](../images/graphs-petersen.svg)](../images/graphs-petersen.svg "Figure 3: The Petersen graph.")
+>
+> Figure 3: The [Petersen graph](#def-petersen-graph).
+
+> **NOTE:**
+>
+> **Exercise 5 (Counting the edges of the Petersen graph)** Show that the bounds of [Theorem 3](#thm-planar-edge-bound) and [Theorem 4](#thm-triangle-free-edge-bound) both hold for the numbers of [vertices](../chapters/graphs.llms.md#def-graph-vertices-edges) and [edges](../chapters/graphs.llms.md#def-graph-vertices-edges) of the [Petersen graph](#def-petersen-graph).
+
+> **NOTE:**
+>
+> *Solution 5*.
+>
+> The [Petersen graph](#def-petersen-graph) has $n = 10$ [vertices](../chapters/graphs.llms.md#def-graph-vertices-edges) and $m = 15$ [edges](../chapters/graphs.llms.md#def-graph-vertices-edges).
+>
+> - The bound of [Theorem 3](#thm-planar-edge-bound) is $3 \cdot 10 - 6 = 24$, and $15 \le 24$.
+> - The bound of [Theorem 4](#thm-triangle-free-edge-bound) is $2 \cdot 10 - 4 = 16$, and $15 \le 16$.
+>
+> Every [planar graph](#def-planar-graph) that the theorems cover satisfies the bounds. A [graph](../chapters/graphs.llms.md#def-graph-vertices-edges) that satisfies them may still not be [planar](#def-planar-graph). So counting edges does not settle whether the Petersen graph is planar.
+
+> **NOTE:**
+>
+> **Theorem 5 (A graph is planar exactly when it contains no subdivision of** $K_5$ or $K_{3,3}$)  
+>
+> Let $G$ be a [simple graph](../chapters/graphs.llms.md#def-simple-graph). Then $G$ is [planar](#def-planar-graph) if and only if no [subgraph](../chapters/special-graphs.llms.md#def-subgraph) of $G$ is [isomorphic](../chapters/special-graphs.llms.md#def-isomorphism) to a [subdivision](#def-subdivision) of $K_5$ or of $K_{3,3}$. This result is called Kuratowski’s theorem [\[1, Theorem 17.2.6\]](#ref-koltun2008cs103x), [\[5\]](#ref-wikipedia_kuratowski_s_theorem).
+>
+> These notes use the theorem without proof.
+
+> **NOTE:**
+>
+> **Example 7 (The Petersen graph is not planar)** [Figure 4](#fig-petersen-k33) takes the [edges](../chapters/graphs.llms.md#def-graph-vertices-edges) ${\mathopen{}\left\{c, d\right\}\mathclose{}}$ and ${\mathopen{}\left\{g, j\right\}\mathclose{}}$ out of the [Petersen graph](#def-petersen-graph). The [subgraph](../chapters/special-graphs.llms.md#def-subgraph) that is left has six [vertices](../chapters/graphs.llms.md#def-graph-vertices-edges) of [degree](../chapters/graphs.llms.md#def-degree) 3: $a$, $h$, and $i$, drawn dark, and $b$, $e$, and $f$, drawn light. Each dark vertex is joined to each light vertex, by an edge or through one white vertex:
+>
+> - $a$ is joined to $b$, to $e$, and to $f$ by edges;
+> - $h$ is joined to $f$ by an edge, to $b$ through $c$, and to $e$ through $j$;
+> - $i$ is joined to $f$ by an edge, to $b$ through $g$, and to $e$ through $d$.
+>
+> So the subgraph can be made from $K_{3,3}$ by four [edge subdivisions](#def-edge-subdivision), with the new vertices $c$, $j$, $g$, and $d$. It is a [subdivision](#def-subdivision) of $K_{3,3}$, and by [Theorem 5](#thm-kuratowski) the Petersen graph is not [planar](#def-planar-graph).
+>
+> [![The drawing of the Petersen graph, with the edge from c to d and the edge from g to j dashed and pale. Vertices a, h, and i are filled dark blue, and vertices b, e, and f are filled light orange. Vertices c, d, g, and j are white, and each lies between one dark vertex and one light vertex.](../images/graphs-petersen-k33.svg)](../images/graphs-petersen-k33.svg "Figure 4: A subdivision of K_{3,3} in the Petersen graph. The two dashed edges are left out.")
+>
+> Figure 4: A [subdivision](#def-subdivision) of $K_{3,3}$ in the [Petersen graph](#def-petersen-graph). The two dashed [edges](../chapters/graphs.llms.md#def-graph-vertices-edges) are left out.
+
+> **NOTE:**
+>
+> *Remark 2* (Every nonplanar graph contains $K_5$ or $K_{3,3}$ in a stretched form). [Corollary 2](#cor-k5-nonplanar) and [Corollary 3](#cor-k33-nonplanar) say that $K_5$ and $K_{3,3}$ are not [planar](#def-planar-graph). [Theorem 5](#thm-kuratowski) says that these two [graphs](../chapters/graphs.llms.md#def-graph-vertices-edges) are the only obstacles: every other [simple graph](../chapters/graphs.llms.md#def-simple-graph) that is not planar contains a [subdivision](#def-subdivision) of one of them.
+
+# 5 Coloring planar graphs
 
 > **NOTE:**
 >
 > **Corollary 4 (A simple planar graph has a vertex of degree at most 5)** Every [simple](../chapters/graphs.llms.md#def-simple-graph) [planar graph](#def-planar-graph) $G = (V, E)$ has a [vertex](../chapters/graphs.llms.md#def-graph-vertices-edges) whose [degree](../chapters/graphs.llms.md#def-degree) is at most 5 [\[1, Theorem 17.2.2(b)\]](#ref-koltun2008cs103x):
 >
 > $$\exists v \in V : \deg(v) \le 5.
-> \tag{13}$$
+> \tag{15}$$
 >
 > This result follows from [Theorem 3](#thm-planar-edge-bound).
 
@@ -314,16 +397,16 @@ Last modified: 2026-12-29 03:20:04 (PST)
 > \\&\le 2\mathopen{}\left(3n - 6\right)\mathclose{}
 > \\&= 6n - 12.
 > \end{aligned}
-> \tag{14}$$
+> \tag{16}$$
 >
 > If every vertex had degree at least 6, the sum would be at least $6n$, and $6n \le 6n - 12$ is false. So some vertex has degree at most 5.
 
 > **NOTE:**
 >
-> **Theorem 5 (Every simple planar graph is 6-colorable)** Every [simple](../chapters/graphs.llms.md#def-simple-graph) [planar graph](#def-planar-graph) $G$ is [6-colorable](../chapters/coloring-matchings.llms.md#def-coloring) [\[1, Theorem 17.3.1\]](#ref-koltun2008cs103x), so its [chromatic number](../chapters/coloring-matchings.llms.md#def-chromatic-number) satisfies
+> **Theorem 6 (Every simple planar graph is 6-colorable)** Every [simple](../chapters/graphs.llms.md#def-simple-graph) [planar graph](#def-planar-graph) $G$ is [6-colorable](../chapters/coloring-matchings.llms.md#def-coloring) [\[1, Theorem 17.3.1\]](#ref-koltun2008cs103x), so its [chromatic number](../chapters/coloring-matchings.llms.md#def-chromatic-number) satisfies
 >
 > $$\chi(G) \le 6.
-> \tag{15}$$
+> \tag{17}$$
 
 > **NOTE:**
 >
@@ -339,7 +422,7 @@ Last modified: 2026-12-29 03:20:04 (PST)
 
 > **NOTE:**
 >
-> *Remark 3* (Four colors are enough). [Theorem 5](#thm-six-color) is not the best bound. Heawood proved in 1890 that 5 colors are enough for every simple planar graph, and Appel and Haken proved that 4 colors are enough, with a proof that used a computer to check a long list of cases [\[1, Sec. 17.3\]](#ref-koltun2008cs103x). No proof of the four color theorem is known that does without a computer [\[1, Sec. 17.3\]](#ref-koltun2008cs103x). Four colors are sometimes needed: $K_4$ is planar ([Figure 1](#fig-k4-plane)), and its [chromatic number](../chapters/coloring-matchings.llms.md#def-chromatic-number) is 4 ([Example: Chromatic numbers of](../chapters/coloring-matchings.llms.md#exm-chromatic-number) $K_4$ and $C_5$).
+> *Remark 3* (Four colors are enough). [Theorem 6](#thm-six-color) is not the best bound. Heawood proved in 1890 that 5 colors are enough for every simple planar graph, and Appel and Haken proved that 4 colors are enough, with a proof that used a computer to check a long list of cases [\[1, Sec. 17.3\]](#ref-koltun2008cs103x). No proof of the four color theorem is known that does without a computer [\[1, Sec. 17.3\]](#ref-koltun2008cs103x). Four colors are sometimes needed: $K_4$ is planar ([Figure 1](#fig-k4-plane)), and its [chromatic number](../chapters/coloring-matchings.llms.md#def-chromatic-number) is 4 ([Example: Chromatic numbers of](../chapters/coloring-matchings.llms.md#exm-chromatic-number) $K_4$ and $C_5$).
 
 > **NOTE:**
 >
@@ -350,6 +433,9 @@ Last modified: 2026-12-29 03:20:04 (PST)
 - [Definition 1 (Planar graph)](#def-planar-graph)
 - [Definition 2 (Face)](#def-face)
 - [Definition 3 (Complete bipartite graph)](#def-complete-bipartite)
+- [Definition 4 (Edge subdivision)](#def-edge-subdivision)
+- [Definition 5 (Subdivision of a graph)](#def-subdivision)
+- [Definition 6 (Petersen graph)](#def-petersen-graph)
 
 # References
 
@@ -360,5 +446,17 @@ V. Koltun, “Discrete structures lecture notes.” Stanford University, CS 103X
 \[2\]
 
 Wiktionary contributors, “Planar graph — Wiktionary, the free dictionary.” 2026. Available: <https://en.wiktionary.org/wiki/planar_graph>
+
+\[3\]
+
+Wiktionary contributors, “Petersen graph — Wiktionary, the free dictionary.” 2026. Available: <https://en.wiktionary.org/wiki/Petersen_graph>
+
+\[4\]
+
+Wikipedia contributors, “Petersen graph — Wikipedia, the free encyclopedia.” 2026. Available: <https://en.wikipedia.org/wiki/Petersen_graph>
+
+\[5\]
+
+Wikipedia contributors, “Kuratowski’s theorem — Wikipedia, the free encyclopedia.” 2026. Available: <https://en.wikipedia.org/wiki/Kuratowski%27s_theorem>
 
 Back to top

@@ -6,11 +6,11 @@ Expression trees, and the infix, prefix and postfix forms of an expression
 
 Published
 
-Last modified: 2026-12-29 03:20:04 (PST)
+Last modified: 2026-12-29 04:16:04 (PST)
 
 > **NOTE:**
 >
-> Expression trees, and the infix, prefix (Polish) and postfix (reverse Polish) forms of an expression, with parentheses needed only in the infix form, come from Kameron Decker Harris’s Fall 2026 lecture notes on trees. The examples, the exercises and the Racket functions are new.
+> [Expression trees](#def-expression-tree), and the infix, prefix (Polish) and postfix (reverse Polish) forms of an expression, with parentheses needed only in the infix form, come from Kameron Decker Harris’s Fall 2026 lecture notes on trees. The examples, the exercises and the Racket functions are new.
 
 # 1 Expression trees
 
@@ -24,27 +24,35 @@ Last modified: 2026-12-29 03:20:04 (PST)
 
 > **NOTE:**
 >
-> **Example 1 (The parse tree of** $(7 - 2) \times (3 + 4 \times 2)$) The parse tree ([Definition 3 in Expressions and Algorithms (Mathematics for Computational Sciences)](https://morrison-lab.github.io/mcs/chapters/expressions-algorithms.html#def-parse-tree)) of $(7 - 2) \times (3 + 4 \times 2)$ is the binary tree ([Definition: Binary tree](../chapters/binary-trees.llms.md#def-binary-tree))
+> **Definition 1 (Expression tree, binary expression tree)**  
+>
+> An **expression tree** (also called a **binary expression tree**) is a [parse tree](https://morrison-lab.github.io/mcs/chapters/expressions-algorithms.html#def-parse-tree) in which every operation has two operands [\[1\]](#ref-wikipedia_binary_expression_tree).
+
+> **NOTE:**
+>
+> **Example 1 (The expression tree of** $(7 - 2) \times (3 + 4 \times 2)$) The [expression tree](#def-expression-tree) of $(7 - 2) \times (3 + 4 \times 2)$ is the [binary tree](../chapters/binary-trees.llms.md#def-binary-tree)
 >
 > $$\operatorname{node}\mathopen{}\left(\times, \operatorname{node}\mathopen{}\left(-, \operatorname{single}(7), \operatorname{single}(2)\right)\mathclose{}, \operatorname{node}\mathopen{}\left(+, \operatorname{single}(3), \operatorname{node}\mathopen{}\left(\times, \operatorname{single}(4), \operatorname{single}(2)\right)\mathclose{}\right)\mathclose{}\right)\mathclose{},$$
 >
 > with $\operatorname{single}$ as in [Remark: Writing a binary tree with one vertex](../chapters/binary-trees.llms.md#rem-single), drawn in [Figure 1](#fig-expression). Its root is the last operation, found in [Solution 1](#sol-last-operation), its leaves ([Definition: Leaf](../chapters/rooted-trees.llms.md#def-tree-leaf)) are the numbers, and each internal vertex ([Definition: Internal vertex](../chapters/rooted-trees.llms.md#def-internal-vertex)) is an operation with its two operands as its subtrees. Two vertices have the label 2, and two have the label $\times$.
 >
-> [![A binary tree with root labeled times. Below the root to the left is minus, whose left and right children are 7 and 2. Below the root to the right is plus, whose left child is 3 and whose right child is times, whose children are 4 and 2.](../images/trees-expression.png)](../images/trees-expression.png "Figure 1: The parse tree of (7 - 2) \times (3 + 4 \times 2).")
+> [![A binary tree with root labeled times. Below the root to the left is minus, whose left and right children are 7 and 2. Below the root to the right is plus, whose left child is 3 and whose right child is times, whose children are 4 and 2.](../images/trees-expression.png)](../images/trees-expression.png "Figure 1: The expression tree of (7 - 2) \times (3 + 4 \times 2).")
 >
-> Figure 1: The parse tree of $(7 - 2) \times (3 + 4 \times 2)$.
+> Figure 1: The [expression tree](#def-expression-tree) of $(7 - 2) \times (3 + 4 \times 2)$.
 
 > **NOTE:**
 >
-> *Remark 1* (Expression trees). A parse tree ([Definition 3 in Expressions and Algorithms (Mathematics for Computational Sciences)](https://morrison-lab.github.io/mcs/chapters/expressions-algorithms.html#def-parse-tree)) in which every operation has two operands is a binary tree ([Definition: Binary tree](../chapters/binary-trees.llms.md#def-binary-tree)) whose leaves ([Definition: Leaf](../chapters/rooted-trees.llms.md#def-tree-leaf)) are the constants and variables and whose internal vertices ([Definition: Internal vertex](../chapters/rooted-trees.llms.md#def-internal-vertex)) are the operations, each with two children. The *internal nodes* of [Definition 3 in Expressions and Algorithms (Mathematics for Computational Sciences)](https://morrison-lab.github.io/mcs/chapters/expressions-algorithms.html#def-parse-tree) are these internal vertices: the two names mean the same. It is also called an *expression tree*. The [traversals](../chapters/tree-traversals.llms.md#sec-traversals) turn it back into a string of symbols, in three different ways.
+> *Remark 1* (Expression trees are binary trees). An [expression tree](#def-expression-tree) is a [binary tree](../chapters/binary-trees.llms.md#def-binary-tree) whose [leaves](../chapters/rooted-trees.llms.md#def-tree-leaf) are the constants and variables and whose [internal vertices](../chapters/rooted-trees.llms.md#def-internal-vertex) are the operations, each with two [children](../chapters/rooted-trees.llms.md#def-tree-child). The *internal nodes* of [Definition 3 in Expressions and Algorithms (Mathematics for Computational Sciences)](https://morrison-lab.github.io/mcs/chapters/expressions-algorithms.html#def-parse-tree) are these internal vertices: the two names mean the same. The [traversals](../chapters/tree-traversals.llms.md#sec-traversals) turn an expression tree back into a [string](https://morrison-lab.github.io/mcs/chapters/recursion.html#def-string) of symbols, in three different ways.
+
+# 2 Prefix and postfix forms
 
 > **NOTE:**
 >
-> **Definition 1 (Prefix form (Polish notation))** The **prefix form**, or **Polish notation** [\[1\]](#ref-wikipedia_polish_notation), of an expression whose operations each have two operands is the preorder ([Definition: Preorder](../chapters/tree-traversals.llms.md#def-preorder)) of its parse tree ([Definition 3 in Expressions and Algorithms (Mathematics for Computational Sciences)](https://morrison-lab.github.io/mcs/chapters/expressions-algorithms.html#def-parse-tree)). Each operation comes before its two operands.
+> **Definition 2 (Prefix form (Polish notation))** The **prefix form**, or **Polish notation** [\[2\]](#ref-wikipedia_polish_notation), of an expression whose operations each have two operands is the preorder ([Definition: Preorder](../chapters/tree-traversals.llms.md#def-preorder)) of its parse tree ([Definition 3 in Expressions and Algorithms (Mathematics for Computational Sciences)](https://morrison-lab.github.io/mcs/chapters/expressions-algorithms.html#def-parse-tree)). Each operation comes before its two operands.
 
 > **NOTE:**
 >
-> **Example 2 (A prefix form)** The prefix form ([Definition 1](#def-prefix-form)) of $(7 - 2) \times (3 + 4 \times 2)$, the preorder of the tree of [Figure 1](#fig-expression), is
+> **Example 2 (A prefix form)** The prefix form ([Definition 2](#def-prefix-form)) of $(7 - 2) \times (3 + 4 \times 2)$, the preorder of the tree of [Figure 1](#fig-expression), is
 >
 > $$\times \; - \; 7 \; 2 \; + \; 3 \; \times \; 4 \; 2.$$
 >
@@ -52,11 +60,11 @@ Last modified: 2026-12-29 03:20:04 (PST)
 
 > **NOTE:**
 >
-> **Definition 2 (Postfix form (reverse Polish notation))** The **postfix form**, or **reverse Polish notation** [\[2\]](#ref-wikipedia_reverse_polish_notation), of an expression whose operations each have two operands is the postorder ([Definition: Postorder](../chapters/tree-traversals.llms.md#def-postorder)) of its parse tree ([Definition 3 in Expressions and Algorithms (Mathematics for Computational Sciences)](https://morrison-lab.github.io/mcs/chapters/expressions-algorithms.html#def-parse-tree)). Each operation comes after its two operands.
+> **Definition 3 (Postfix form (reverse Polish notation))** The **postfix form**, or **reverse Polish notation** [\[3\]](#ref-wikipedia_reverse_polish_notation), of an expression whose operations each have two operands is the postorder ([Definition: Postorder](../chapters/tree-traversals.llms.md#def-postorder)) of its parse tree ([Definition 3 in Expressions and Algorithms (Mathematics for Computational Sciences)](https://morrison-lab.github.io/mcs/chapters/expressions-algorithms.html#def-parse-tree)). Each operation comes after its two operands.
 
 > **NOTE:**
 >
-> **Example 3 (A postfix form)** The postfix form ([Definition 2](#def-postfix-form)) of $(7 - 2) \times (3 + 4 \times 2)$, the postorder of the tree of [Figure 1](#fig-expression), is
+> **Example 3 (A postfix form)** The postfix form ([Definition 3](#def-postfix-form)) of $(7 - 2) \times (3 + 4 \times 2)$, the postorder of the tree of [Figure 1](#fig-expression), is
 >
 > $$7 \; 2 \; - \; 3 \; 4 \; 2 \; \times \; + \; \times.$$
 
@@ -66,15 +74,17 @@ Last modified: 2026-12-29 03:20:04 (PST)
 >
 > $$7 - 2 \times 3 + 4 \times 2,$$
 >
-> the symbols of the expression in their order, without the parentheses. With the usual precedence ([Remark 1 in Expressions and Algorithms (Mathematics for Computational Sciences)](https://morrison-lab.github.io/mcs/chapters/expressions-algorithms.html#rem-expression-parse-tree)), this string groups as $(7 - (2 \times 3)) + (4 \times 2)$, whose parse tree has $+$ at its root and whose value is 9, not 55. So the inorder needs parentheses to give back the expression, for example a pair around each operation: $((7 - 2) \times (3 + (4 \times 2)))$. The prefix form ([Definition 1](#def-prefix-form)) and the postfix form ([Definition 2](#def-postfix-form)) need no parentheses, since each operation has exactly two operands.
+> the symbols of the expression in their order, without the parentheses. With the usual precedence ([Remark 1 in Expressions and Algorithms (Mathematics for Computational Sciences)](https://morrison-lab.github.io/mcs/chapters/expressions-algorithms.html#rem-expression-parse-tree)), this string groups as $(7 - (2 \times 3)) + (4 \times 2)$, whose parse tree has $+$ at its root and whose value is 9, not 55. So the inorder needs parentheses to give back the expression, for example a pair around each operation: $((7 - 2) \times (3 + (4 \times 2)))$. The prefix form ([Definition 2](#def-prefix-form)) and the postfix form ([Definition 3](#def-postfix-form)) need no parentheses, since each operation has exactly two operands.
+
+# 3 Evaluating an expression
 
 > **NOTE:**
 >
-> **Definition 3 (Stack)** A **[stack](https://en.wiktionary.org/wiki/stack)** [\[3\]](#ref-wikipedia_stack_abstract_data_type) is a list that a program changes in only two ways: it adds an element at the front of the list, which is called *pushing* the element, and it removes the element at the front, which is called *popping* it. So the last element pushed is the first one popped, as with a stack of plates. A queue ([Definition: Queue](../chapters/graph-search.llms.md#def-queue)), in contrast, adds at the back.
+> **Definition 4 (Stack)** A **[stack](https://en.wiktionary.org/wiki/stack)** [\[4\]](#ref-wikipedia_stack_abstract_data_type) is a list that a program changes in only two ways: it adds an element at the front of the list, which is called *pushing* the element, and it removes the element at the front, which is called *popping* it. So the last element pushed is the first one popped, as with a stack of plates. A queue ([Definition: Queue](../chapters/graph-search.llms.md#def-queue)), in contrast, adds at the back.
 
 > **NOTE:**
 >
-> **Example 4 (Computing a postfix form with a stack)** To compute the value of a postfix form ([Definition 2](#def-postfix-form)), read it from left to right with a stack ([Definition 3](#def-stack)) that starts empty:
+> **Example 4 (Computing a postfix form with a stack)** To compute the value of a postfix form ([Definition 3](#def-postfix-form)), read it from left to right with a stack ([Definition 4](#def-stack)) that starts empty:
 >
 > - push each number;
 > - for each operation, pop a number $b$, then pop a number $a$, and push the result of $a$ and $b$ under that operation.
@@ -127,7 +137,7 @@ Last modified: 2026-12-29 03:20:04 (PST)
 
 > **NOTE:**
 >
-> **Example 6 (A postfix calculator in Racket)** The method of [Example 4](#exm-postfix-stack) uses a list as the stack ([Definition 3](#def-stack)): `cons` pushes, and `first` and `rest` pop. With `apply-op` from [Example 5](#exm-racket-evaluate),
+> **Example 6 (A postfix calculator in Racket)** The method of [Example 4](#exm-postfix-stack) uses a list as the stack ([Definition 4](#def-stack)): `cons` pushes, and `first` and `rest` pop. With `apply-op` from [Example 5](#exm-racket-evaluate),
 >
 > ``` racket
 > (define (postfix-loop symbols stack)
@@ -154,21 +164,26 @@ Last modified: 2026-12-29 03:20:04 (PST)
 
 # Definitions on this page
 
-- [Definition 1 (Prefix form (Polish notation))](#def-prefix-form)
-- [Definition 2 (Postfix form (reverse Polish notation))](#def-postfix-form)
-- [Definition 3 (Stack)](#def-stack)
+- [Definition 1 (Expression tree, binary expression tree)](#def-expression-tree)
+- [Definition 2 (Prefix form (Polish notation))](#def-prefix-form)
+- [Definition 3 (Postfix form (reverse Polish notation))](#def-postfix-form)
+- [Definition 4 (Stack)](#def-stack)
 
 # References
 
 \[1\]
 
-Wikipedia contributors, “Polish notation — Wikipedia, the free encyclopedia.” 2026. Available: <https://en.wikipedia.org/wiki/Polish_notation>
+Wikipedia contributors, “Binary expression tree — Wikipedia, the free encyclopedia.” 2026. Available: <https://en.wikipedia.org/wiki/Binary_expression_tree>
 
 \[2\]
 
-Wikipedia contributors, “Reverse Polish notation — Wikipedia, the free encyclopedia.” 2026. Available: <https://en.wikipedia.org/wiki/Reverse_Polish_notation>
+Wikipedia contributors, “Polish notation — Wikipedia, the free encyclopedia.” 2026. Available: <https://en.wikipedia.org/wiki/Polish_notation>
 
 \[3\]
+
+Wikipedia contributors, “Reverse Polish notation — Wikipedia, the free encyclopedia.” 2026. Available: <https://en.wikipedia.org/wiki/Reverse_Polish_notation>
+
+\[4\]
 
 Wikipedia contributors, “Stack (abstract data type) — Wikipedia, the free encyclopedia.” 2026. Available: <https://en.wikipedia.org/wiki/Stack_(abstract_data_type)>
 

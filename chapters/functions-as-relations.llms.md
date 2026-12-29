@@ -6,7 +6,7 @@ A function as a relation with one output for each input, and injective, surjecti
 
 Published
 
-Last modified: 2026-12-29 03:20:04 (PST)
+Last modified: 2026-12-29 04:16:04 (PST)
 
 > **NOTE:**
 >
@@ -237,10 +237,10 @@ Last modified: 2026-12-29 03:20:04 (PST)
 
 > **NOTE:**
 >
-> **Example 11 (Surjective or not)** A function is [surjective](#def-surjective) exactly when its [image](https://morrison-lab.github.io/mcs/chapters/functions.html#def-image-of-subset) is its whole [codomain](https://morrison-lab.github.io/mcs/chapters/functions.html#def-codomain).
+> **Example 11 (Surjective or not)**  
 >
-> - The function $\operatorname{len}: {\mathopen{}\left\{0, 1\right\}\mathclose{}}^* \to {\mathbb{Z}_{\geq 0}}$ of [Example 8](#exm-injective-or-not) is surjective: for each $n \ge 0$, the string of $n$ zeros has length $n$.
-> - The function $\operatorname{dup}$ of [Exercise 2](#exr-dup-odd) is not surjective, since $010$ is not in its image ([Solution 2](#sol-dup-odd)).
+> - The function $\operatorname{len}: {\mathopen{}\left\{0, 1\right\}\mathclose{}}^* \to {\mathbb{Z}_{\geq 0}}$ of [Example 8](#exm-injective-or-not) is [surjective](#def-surjective): for each $n \ge 0$, the string of $n$ zeros has length $n$.
+> - The function $\operatorname{dup}$ of [Exercise 2](#exr-dup-odd) is not surjective, since $010$ is not in its [image](https://morrison-lab.github.io/mcs/chapters/functions.html#def-image-of-subset) ([Solution 2](#sol-dup-odd)).
 > - The function $\operatorname{len}_K$ of [Example 1](#exm-graph-length) is not surjective, since no word of $K$ has length 5.
 
 > **NOTE:**

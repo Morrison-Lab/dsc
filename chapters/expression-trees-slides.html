@@ -340,7 +340,7 @@
 <div class="quarto-title-authors">
 </div>
 
-  <p class="date">Last modified: 2026-12-29 03:20:04 (PST)</p>
+  <p class="date">Last modified: 2026-12-29 04:16:04 (PST)</p>
 </section><section class="slide level2"><!-- Registers the knitr engine for `racket` chunks (tools/racket-engine.R).
 Include it once, near the top of a chapter, before its first racket chunk.
 The paths are relative to chapters/, where knitr runs a chapter's chunks. --><div class="callout callout-note callout-titled callout-style-simple">
@@ -352,7 +352,7 @@ The paths are relative to chapters/, where knitr runs a chapter's chunks. --><di
 <p><strong>Source</strong></p>
 </div>
 <div class="callout-content">
-<p>Expression trees, and the infix, prefix (Polish) and postfix (reverse Polish) forms of an expression, with parentheses needed only in the infix form, come from Kameron Decker Harris’s Fall 2026 lecture notes on trees. The examples, the exercises and the Racket functions are new.</p>
+<p><a href="#/def-expression-tree">Expression trees</a>, and the infix, prefix (Polish) and postfix (reverse Polish) forms of an expression, with parentheses needed only in the infix form, come from Kameron Decker Harris’s Fall 2026 lecture notes on trees. The examples, the exercises and the Racket functions are new.</p>
 </div>
 </div>
 </div>
@@ -365,39 +365,48 @@ The paths are relative to chapters/, where knitr runs a chapter's chunks. --><di
 </section><section class="slide level2"><div id="sol-last-operation" class="proof solution">
 <p><span class="proof-title"><em>Solution 1</em>. </span>The multiplication between the two parenthesized parts. Both parts have to be computed before it: <span class="math inline">\(7 - 2 = 5\)</span>, and, since multiplication comes before addition, <span class="math inline">\(3 + 4 \times 2 = 3 + 8 = 11\)</span>. Then <span class="math inline">\(5 \times 11 = 55\)</span>.</p>
 </div>
+</section><section class="slide level2"><div id="def-expression-tree" class="theorem definition">
+<p><span class="theorem-title"><strong>Definition 1 (Expression tree, binary expression tree)</strong></span> &nbsp;</p>
+<!-- def-prose-ok: a parse tree is a drawing, with no symbol in these notes -->
+<p>An <strong>expression tree</strong> (also called a <strong>binary expression tree</strong>) is a <a href="https://morrison-lab.github.io/mcs/chapters/expressions-algorithms.html#def-parse-tree" class="cross-site-xref">parse tree</a> in which every operation has two operands <span class="citation" data-cites="wikipedia_binary_expression_tree"><a href="#/references" role="doc-biblioref" onclick="">[1]</a></span>.</p>
+<!-- wiktionary-link: no-entry: expression tree -->
+</div>
 </section><section class="slide level2"><div id="exm-expression-tree" class="theorem example">
-<p><span class="theorem-title"><strong>Example 1 (The parse tree of <span class="math inline">\((7 - 2) \times (3 + 4 \times 2)\)</span>)</strong></span> The parse tree (<a href="https://morrison-lab.github.io/mcs/chapters/expressions-algorithms.html#def-parse-tree" class="cross-site-xref">Definition&nbsp;3 in Expressions and Algorithms (Mathematics for Computational Sciences)</a>) of <span class="math inline">\((7 - 2) \times (3 + 4 \times 2)\)</span> is the binary tree (<a href="../chapters/binary-trees.html#def-binary-tree">Definition: Binary tree</a>)</p>
+<p><span class="theorem-title"><strong>Example 1 (The expression tree of <span class="math inline">\((7 - 2) \times (3 + 4 \times 2)\)</span>)</strong></span> The <a href="#/def-expression-tree">expression tree</a> of <span class="math inline">\((7 - 2) \times (3 + 4 \times 2)\)</span> is the <a href="../chapters/binary-trees.html#def-binary-tree">binary tree</a></p>
 <p><span class="math display">\[
 \operatorname{node}\mathopen{}\left(\times, \operatorname{node}\mathopen{}\left(-, \operatorname{single}(7), \operatorname{single}(2)\right)\mathclose{}, \operatorname{node}\mathopen{}\left(+, \operatorname{single}(3), \operatorname{node}\mathopen{}\left(\times, \operatorname{single}(4), \operatorname{single}(2)\right)\mathclose{}\right)\mathclose{}\right)\mathclose{},
 \]</span></p>
 <p>with <span class="math inline">\(\operatorname{single}\)</span> as in <a href="../chapters/binary-trees.html#rem-single">Remark: Writing a binary tree with one vertex</a>, drawn in <a href="#/fig-expression" class="quarto-xref">Figure&nbsp;1</a>. Its root is the last operation, found in <a href="#/sol-last-operation" class="quarto-xref">Solution&nbsp;1</a>, its leaves (<a href="../chapters/rooted-trees.html#def-tree-leaf">Definition: Leaf</a>) are the numbers, and each internal vertex (<a href="../chapters/rooted-trees.html#def-internal-vertex">Definition: Internal vertex</a>) is an operation with its two operands as its subtrees. Two vertices have the label 2, and two have the label <span class="math inline">\(\times\)</span>.</p>
 <div id="fig-expression" class="quarto-float quarto-figure quarto-figure-center" alt="A binary tree with root labeled times. Below the root to the left is minus, whose left and right children are 7 and 2. Below the root to the right is plus, whose left child is 3 and whose right child is times, whose children are 4 and 2.">
 <figure class="quarto-float quarto-float-fig"><figcaption class="quarto-float-caption-top quarto-float-caption quarto-float-fig" id="fig-expression-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
-Figure&nbsp;1: The parse tree of <span class="math inline">\((7 - 2) \times (3 + 4 \times 2)\)</span>.
+Figure&nbsp;1: The <a href="#/def-expression-tree">expression tree</a> of <span class="math inline">\((7 - 2) \times (3 + 4 \times 2)\)</span>.
 </figcaption><div aria-describedby="fig-expression-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
-<a href="../images/trees-expression.png" class="lightbox" data-gallery="quarto-lightbox-gallery-1" title="Figure&nbsp;1: The parse tree of (7 - 2) \times (3 + 4 \times 2)."><img data-src="../images/trees-expression.png" style="width:55.0%" alt="A binary tree with root labeled times. Below the root to the left is minus, whose left and right children are 7 and 2. Below the root to the right is plus, whose left child is 3 and whose right child is times, whose children are 4 and 2."></a>
+<a href="../images/trees-expression.png" class="lightbox" data-gallery="quarto-lightbox-gallery-1" title="Figure&nbsp;1: The expression tree of (7 - 2) \times (3 + 4 \times 2)."><img data-src="../images/trees-expression.png" style="width:55.0%" alt="A binary tree with root labeled times. Below the root to the left is minus, whose left and right children are 7 and 2. Below the root to the right is plus, whose left child is 3 and whose right child is times, whose children are 4 and 2."></a>
 </div>
 </figure>
 </div>
 </div>
 </section><section class="slide level2"><div id="rem-expression-tree-name" class="proof remark">
-<p><span class="proof-title"><em>Remark 1</em> (Expression trees). </span>A parse tree (<a href="https://morrison-lab.github.io/mcs/chapters/expressions-algorithms.html#def-parse-tree" class="cross-site-xref">Definition&nbsp;3 in Expressions and Algorithms (Mathematics for Computational Sciences)</a>) in which every operation has two operands is a binary tree (<a href="../chapters/binary-trees.html#def-binary-tree">Definition: Binary tree</a>) whose leaves (<a href="../chapters/rooted-trees.html#def-tree-leaf">Definition: Leaf</a>) are the constants and variables and whose internal vertices (<a href="../chapters/rooted-trees.html#def-internal-vertex">Definition: Internal vertex</a>) are the operations, each with two children. The <em>internal nodes</em> of <a href="https://morrison-lab.github.io/mcs/chapters/expressions-algorithms.html#def-parse-tree" class="cross-site-xref">Definition&nbsp;3 in Expressions and Algorithms (Mathematics for Computational Sciences)</a> are these internal vertices: the two names mean the same. It is also called an <em>expression tree</em>. The <a href="../chapters/tree-traversals.html#sec-traversals">traversals</a> turn it back into a string of symbols, in three different ways.</p>
+<p><span class="proof-title"><em>Remark 1</em> (Expression trees are binary trees). </span>An <a href="#/def-expression-tree">expression tree</a> is a <a href="../chapters/binary-trees.html#def-binary-tree">binary tree</a> whose <a href="../chapters/rooted-trees.html#def-tree-leaf">leaves</a> are the constants and variables and whose <a href="../chapters/rooted-trees.html#def-internal-vertex">internal vertices</a> are the operations, each with two <a href="../chapters/rooted-trees.html#def-tree-child">children</a>. The <em>internal nodes</em> of <a href="https://morrison-lab.github.io/mcs/chapters/expressions-algorithms.html#def-parse-tree" class="cross-site-xref">Definition&nbsp;3 in Expressions and Algorithms (Mathematics for Computational Sciences)</a> are these internal vertices: the two names mean the same. The <a href="../chapters/tree-traversals.html#sec-traversals">traversals</a> turn an expression tree back into a <a href="https://morrison-lab.github.io/mcs/chapters/recursion.html#def-string" class="cross-site-xref">string</a> of symbols, in three different ways.</p>
 </div>
+</section></section><section><section id="sec-prefix-postfix" class="title-slide slide level1 center" data-number="2"><h1>
+<span class="header-section-number">2</span> Prefix and postfix forms</h1>
+
 </section><section class="slide level2"><div id="def-prefix-form" class="theorem definition">
-<p><span class="theorem-title"><strong>Definition 1 (Prefix form (Polish notation))</strong></span> The <strong>prefix form</strong>, or <strong>Polish notation</strong> <span class="citation" data-cites="wikipedia_polish_notation"><a href="#/references" role="doc-biblioref" onclick="">[1]</a></span>, of an expression whose operations each have two operands is the preorder (<a href="../chapters/tree-traversals.html#def-preorder">Definition: Preorder</a>) of its parse tree (<a href="https://morrison-lab.github.io/mcs/chapters/expressions-algorithms.html#def-parse-tree" class="cross-site-xref">Definition&nbsp;3 in Expressions and Algorithms (Mathematics for Computational Sciences)</a>). Each operation comes before its two operands.</p>
+<p><span class="theorem-title"><strong>Definition 2 (Prefix form (Polish notation))</strong></span> The <strong>prefix form</strong>, or <strong>Polish notation</strong> <span class="citation" data-cites="wikipedia_polish_notation"><a href="#/references" role="doc-biblioref" onclick="">[2]</a></span>, of an expression whose operations each have two operands is the preorder (<a href="../chapters/tree-traversals.html#def-preorder">Definition: Preorder</a>) of its parse tree (<a href="https://morrison-lab.github.io/mcs/chapters/expressions-algorithms.html#def-parse-tree" class="cross-site-xref">Definition&nbsp;3 in Expressions and Algorithms (Mathematics for Computational Sciences)</a>). Each operation comes before its two operands.</p>
 </div>
 </section><section class="slide level2"><div id="exm-prefix-form" class="theorem example">
-<p><span class="theorem-title"><strong>Example 2 (A prefix form)</strong></span> The prefix form (<a href="#/def-prefix-form" class="quarto-xref">Definition&nbsp;1</a>) of <span class="math inline">\((7 - 2) \times (3 + 4 \times 2)\)</span>, the preorder of the tree of <a href="#/fig-expression" class="quarto-xref">Figure&nbsp;1</a>, is</p>
+<p><span class="theorem-title"><strong>Example 2 (A prefix form)</strong></span> The prefix form (<a href="#/def-prefix-form" class="quarto-xref">Definition&nbsp;2</a>) of <span class="math inline">\((7 - 2) \times (3 + 4 \times 2)\)</span>, the preorder of the tree of <a href="#/fig-expression" class="quarto-xref">Figure&nbsp;1</a>, is</p>
 <p><span class="math display">\[
 \times \; - \; 7 \; 2 \; + \; 3 \; \times \; 4 \; 2.
 \]</span></p>
 <p>The first <span class="math inline">\(\times\)</span> applies to the two operands that follow it, <span class="math inline">\(- \; 7 \; 2\)</span> and <span class="math inline">\(+ \; 3 \; \times \; 4 \; 2\)</span>, and the <span class="math inline">\(+\)</span> applies to <span class="math inline">\(3\)</span> and <span class="math inline">\(\times \; 4 \; 2\)</span>.</p>
 </div>
 </section><section class="slide level2"><div id="def-postfix-form" class="theorem definition">
-<p><span class="theorem-title"><strong>Definition 2 (Postfix form (reverse Polish notation))</strong></span> The <strong>postfix form</strong>, or <strong>reverse Polish notation</strong> <span class="citation" data-cites="wikipedia_reverse_polish_notation"><a href="#/references" role="doc-biblioref" onclick="">[2]</a></span>, of an expression whose operations each have two operands is the postorder (<a href="../chapters/tree-traversals.html#def-postorder">Definition: Postorder</a>) of its parse tree (<a href="https://morrison-lab.github.io/mcs/chapters/expressions-algorithms.html#def-parse-tree" class="cross-site-xref">Definition&nbsp;3 in Expressions and Algorithms (Mathematics for Computational Sciences)</a>). Each operation comes after its two operands.</p>
+<p><span class="theorem-title"><strong>Definition 3 (Postfix form (reverse Polish notation))</strong></span> The <strong>postfix form</strong>, or <strong>reverse Polish notation</strong> <span class="citation" data-cites="wikipedia_reverse_polish_notation"><a href="#/references" role="doc-biblioref" onclick="">[3]</a></span>, of an expression whose operations each have two operands is the postorder (<a href="../chapters/tree-traversals.html#def-postorder">Definition: Postorder</a>) of its parse tree (<a href="https://morrison-lab.github.io/mcs/chapters/expressions-algorithms.html#def-parse-tree" class="cross-site-xref">Definition&nbsp;3 in Expressions and Algorithms (Mathematics for Computational Sciences)</a>). Each operation comes after its two operands.</p>
 </div>
 </section><section class="slide level2"><div id="exm-postfix-form" class="theorem example">
-<p><span class="theorem-title"><strong>Example 3 (A postfix form)</strong></span> The postfix form (<a href="#/def-postfix-form" class="quarto-xref">Definition&nbsp;2</a>) of <span class="math inline">\((7 - 2) \times (3 + 4 \times 2)\)</span>, the postorder of the tree of <a href="#/fig-expression" class="quarto-xref">Figure&nbsp;1</a>, is</p>
+<p><span class="theorem-title"><strong>Example 3 (A postfix form)</strong></span> The postfix form (<a href="#/def-postfix-form" class="quarto-xref">Definition&nbsp;3</a>) of <span class="math inline">\((7 - 2) \times (3 + 4 \times 2)\)</span>, the postorder of the tree of <a href="#/fig-expression" class="quarto-xref">Figure&nbsp;1</a>, is</p>
 <p><span class="math display">\[
 7 \; 2 \; - \; 3 \; 4 \; 2 \; \times \; + \; \times.
 \]</span></p>
@@ -407,13 +416,16 @@ Figure&nbsp;1: The parse tree of <span class="math inline">\((7 - 2) \times (3 +
 <p><span class="math display">\[
 7 - 2 \times 3 + 4 \times 2,
 \]</span></p>
-<p>the symbols of the expression in their order, without the parentheses. With the usual precedence (<a href="https://morrison-lab.github.io/mcs/chapters/expressions-algorithms.html#rem-expression-parse-tree" class="cross-site-xref">Remark&nbsp;1 in Expressions and Algorithms (Mathematics for Computational Sciences)</a>), this string groups as <span class="math inline">\((7 - (2 \times 3)) + (4 \times 2)\)</span>, whose parse tree has <span class="math inline">\(+\)</span> at its root and whose value is 9, not 55. So the inorder needs parentheses to give back the expression, for example a pair around each operation: <span class="math inline">\(((7 - 2) \times (3 + (4 \times 2)))\)</span>. The prefix form (<a href="#/def-prefix-form" class="quarto-xref">Definition&nbsp;1</a>) and the postfix form (<a href="#/def-postfix-form" class="quarto-xref">Definition&nbsp;2</a>) need no parentheses, since each operation has exactly two operands.</p>
+<p>the symbols of the expression in their order, without the parentheses. With the usual precedence (<a href="https://morrison-lab.github.io/mcs/chapters/expressions-algorithms.html#rem-expression-parse-tree" class="cross-site-xref">Remark&nbsp;1 in Expressions and Algorithms (Mathematics for Computational Sciences)</a>), this string groups as <span class="math inline">\((7 - (2 \times 3)) + (4 \times 2)\)</span>, whose parse tree has <span class="math inline">\(+\)</span> at its root and whose value is 9, not 55. So the inorder needs parentheses to give back the expression, for example a pair around each operation: <span class="math inline">\(((7 - 2) \times (3 + (4 \times 2)))\)</span>. The prefix form (<a href="#/def-prefix-form" class="quarto-xref">Definition&nbsp;2</a>) and the postfix form (<a href="#/def-postfix-form" class="quarto-xref">Definition&nbsp;3</a>) need no parentheses, since each operation has exactly two operands.</p>
 </div>
+</section></section><section><section id="sec-evaluating-expression" class="title-slide slide level1 center" data-number="3"><h1>
+<span class="header-section-number">3</span> Evaluating an expression</h1>
+
 </section><section class="slide level2"><div id="def-stack" class="theorem definition">
-<p><span class="theorem-title"><strong>Definition 3 (Stack)</strong></span> A <strong><a href="https://en.wiktionary.org/wiki/stack">stack</a></strong> <span class="citation" data-cites="wikipedia_stack_abstract_data_type"><a href="#/references" role="doc-biblioref" onclick="">[3]</a></span> is a list that a program changes in only two ways: it adds an element at the front of the list, which is called <em>pushing</em> the element, and it removes the element at the front, which is called <em>popping</em> it. So the last element pushed is the first one popped, as with a stack of plates. A queue (<a href="../chapters/graph-search.html#def-queue">Definition: Queue</a>), in contrast, adds at the back.</p>
+<p><span class="theorem-title"><strong>Definition 4 (Stack)</strong></span> A <strong><a href="https://en.wiktionary.org/wiki/stack">stack</a></strong> <span class="citation" data-cites="wikipedia_stack_abstract_data_type"><a href="#/references" role="doc-biblioref" onclick="">[4]</a></span> is a list that a program changes in only two ways: it adds an element at the front of the list, which is called <em>pushing</em> the element, and it removes the element at the front, which is called <em>popping</em> it. So the last element pushed is the first one popped, as with a stack of plates. A queue (<a href="../chapters/graph-search.html#def-queue">Definition: Queue</a>), in contrast, adds at the back.</p>
 </div>
 </section><section class="slide level2"><div id="exm-postfix-stack" class="theorem example">
-<p><span class="theorem-title"><strong>Example 4 (Computing a postfix form with a stack)</strong></span> To compute the value of a postfix form (<a href="#/def-postfix-form" class="quarto-xref">Definition&nbsp;2</a>), read it from left to right with a stack (<a href="#/def-stack" class="quarto-xref">Definition&nbsp;3</a>) that starts empty:</p>
+<p><span class="theorem-title"><strong>Example 4 (Computing a postfix form with a stack)</strong></span> To compute the value of a postfix form (<a href="#/def-postfix-form" class="quarto-xref">Definition&nbsp;3</a>), read it from left to right with a stack (<a href="#/def-stack" class="quarto-xref">Definition&nbsp;4</a>) that starts empty:</p>
 <ul>
 <li>push each number;</li>
 <li>for each operation, pop a number <span class="math inline">\(b\)</span>, then pop a number <span class="math inline">\(a\)</span>, and push the result of <span class="math inline">\(a\)</span> and <span class="math inline">\(b\)</span> under that operation.</li>
@@ -504,7 +516,7 @@ Figure&nbsp;1: The parse tree of <span class="math inline">\((7 - 2) \times (3 +
 </div>
 </div>
 </section><section class="slide level2"><div id="exm-racket-postfix" class="theorem example">
-<p><span class="theorem-title"><strong>Example 6 (A postfix calculator in Racket)</strong></span> The method of <a href="#/exm-postfix-stack" class="quarto-xref">Example&nbsp;4</a> uses a list as the stack (<a href="#/def-stack" class="quarto-xref">Definition&nbsp;3</a>): <code>cons</code> pushes, and <code>first</code> and <code>rest</code> pop. With <code>apply-op</code> from <a href="#/exm-racket-evaluate" class="quarto-xref">Example&nbsp;5</a>,</p>
+<p><span class="theorem-title"><strong>Example 6 (A postfix calculator in Racket)</strong></span> The method of <a href="#/exm-postfix-stack" class="quarto-xref">Example&nbsp;4</a> uses a list as the stack (<a href="#/def-stack" class="quarto-xref">Definition&nbsp;4</a>): <code>cons</code> pushes, and <code>first</code> and <code>rest</code> pop. With <code>apply-op</code> from <a href="#/exm-racket-evaluate" class="quarto-xref">Example&nbsp;5</a>,</p>
 <div class="cell">
 <div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb3"><pre class="sourceCode numberSource racket number-lines code-with-copy"><code class="sourceCode racket"><span id="cb3-1"><a aria-label="1"></a><span class="op">(</span><span class="ex">define</span><span class="fu"> </span><span class="op">(</span>postfix-loop symbols stack<span class="op">)</span></span>
 <span id="cb3-2"><a aria-label="2"></a>  <span class="op">(</span><span class="kw">cond</span> <span class="op">[(</span>empty? symbols<span class="op">)</span> <span class="op">(</span>first stack<span class="op">)]</span></span>
@@ -529,18 +541,23 @@ Figure&nbsp;1: The parse tree of <span class="math inline">\((7 - 2) \times (3 +
 </section></section><section><section id="references" class="title-slide slide level1 unnumbered center"><h1>References</h1>
 
 </section><section class="slide level2 smaller scrollable" id="references"><div id="refs" class="references csl-bib-body" data-entry-spacing="0" role="list">
-<div id="ref-wikipedia_polish_notation" class="csl-entry" role="listitem">
+<div id="ref-wikipedia_binary_expression_tree" class="csl-entry" role="listitem">
 <div class="csl-left-margin">[1] </div>
+<div class="csl-right-inline">Wikipedia contributors, <span>“Binary expression tree — <span>Wikipedia</span><span>,</span> the free encyclopedia.”</span> 2026. Available: <a href="https://en.wikipedia.org/wiki/Binary_expression_tree">https://en.wikipedia.org/wiki/Binary_expression_tree</a>
+</div>
+</div>
+<div id="ref-wikipedia_polish_notation" class="csl-entry" role="listitem">
+<div class="csl-left-margin">[2] </div>
 <div class="csl-right-inline">Wikipedia contributors, <span>“Polish notation — <span>Wikipedia</span><span>,</span> the free encyclopedia.”</span> 2026. Available: <a href="https://en.wikipedia.org/wiki/Polish_notation">https://en.wikipedia.org/wiki/Polish_notation</a>
 </div>
 </div>
 <div id="ref-wikipedia_reverse_polish_notation" class="csl-entry" role="listitem">
-<div class="csl-left-margin">[2] </div>
+<div class="csl-left-margin">[3] </div>
 <div class="csl-right-inline">Wikipedia contributors, <span>“Reverse <span>Polish</span> notation — <span>Wikipedia</span><span>,</span> the free encyclopedia.”</span> 2026. Available: <a href="https://en.wikipedia.org/wiki/Reverse_Polish_notation">https://en.wikipedia.org/wiki/Reverse_Polish_notation</a>
 </div>
 </div>
 <div id="ref-wikipedia_stack_abstract_data_type" class="csl-entry" role="listitem">
-<div class="csl-left-margin">[3] </div>
+<div class="csl-left-margin">[4] </div>
 <div class="csl-right-inline">Wikipedia contributors, <span>“Stack (abstract data type) — <span>Wikipedia</span><span>,</span> the free encyclopedia.”</span> 2026. Available: <a href="https://en.wikipedia.org/wiki/Stack_(abstract_data_type)">https://en.wikipedia.org/wiki/Stack_(abstract_data_type)</a>
 </div>
 </div>
