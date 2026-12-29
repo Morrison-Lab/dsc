@@ -10,8 +10,6 @@ Then
   so $G$ and $H$ have the same list of degrees, in decreasing order;
 - $G$ is connected (@def-connected) if and only if $H$ is connected.
 
-A property that every two isomorphic graphs share, such as these four, is called an *invariant* [@wikipedia_graph_isomorphism].
-
 :::
 
 ::: {.content-hidden when-format="revealjs"}

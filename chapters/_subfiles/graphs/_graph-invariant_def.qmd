@@ -1,0 +1,13 @@
+::: {#def-graph-invariant}
+#### Graph invariant
+
+A **graph invariant** assigns a value $I(G)$ to each [simple graph](#def-simple-graph) $G$,
+and gives every two [isomorphic](#def-isomorphism) [graphs](#def-graph-vertices-edges) the same value [@wikipedia_graph_property]:
+
+$$
+\text{if } G \cong H, \text{ then } I(G) = I(H).
+$$ {#eq-graph-invariant}
+
+The value can be a number, a [list](@mcs:def-list), or the answer to a yes-or-no question.
+
+:::

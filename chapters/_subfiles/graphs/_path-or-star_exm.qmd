@@ -14,7 +14,7 @@ and then $\deg(v) = \deg(w) = 3$ by @thm-isomorphism-invariants.
 So $P$ and $S$ are not isomorphic.
 
 To show that two graphs are isomorphic, give an isomorphism and check it.
-To show that they are not, find an invariant on which they differ, as here.
+To show that they are not, find a [graph invariant](#def-graph-invariant) on which they differ, as here.
 Trying every bijection takes too long:
 four vertices already have $4! = 24$ of them.
 
