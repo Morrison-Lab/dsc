@@ -1,0 +1,13 @@
+::: {#exm-edge-subdivision}
+#### Subdividing an edge of a triangle
+
+<!-- no-figure: a triangle becomes a square, given by their edge lists -->
+
+The [cycle graph](#def-cycle-graph) $C_3$ with [vertices](#def-graph-vertices-edges) $r$, $s$, and $t$
+has the [edges](#def-graph-vertices-edges) $\set{r, s}$, $\set{s, t}$, and $\set{t, r}$.
+The [edge subdivision](#def-edge-subdivision) of $\set{t, r}$ with the new vertex $x$ removes that edge
+and adds $\set{t, x}$ and $\set{x, r}$.
+The result has the edges $\set{r, s}$, $\set{s, t}$, $\set{t, x}$, and $\set{x, r}$,
+which make a cycle graph $C_4$.
+
+:::

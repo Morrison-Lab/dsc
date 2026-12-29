@@ -1,0 +1,14 @@
+::: {#thm-kuratowski}
+#### A graph is planar exactly when it contains no subdivision of $K_5$ or $K_{3,3}$
+
+<!-- check-result-titles: allow-statement: the statement is about drawings and subgraphs, which have no symbols in these notes -->
+
+Let $G$ be a [simple graph](#def-simple-graph).
+Then $G$ is [planar](#def-planar-graph) if and only if no [subgraph](#def-subgraph) of $G$ is [isomorphic](#def-isomorphism) to a [subdivision](#def-subdivision) of $K_5$ or of $K_{3,3}$.
+This result is called Kuratowski's theorem
+[@koltun2008cs103x, {Theorem 17.2.6};
+@wikipedia_kuratowski_s_theorem].
+
+These notes use the theorem without proof.
+
+:::

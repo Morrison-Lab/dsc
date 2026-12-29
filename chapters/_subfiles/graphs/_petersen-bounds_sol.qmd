@@ -1,0 +1,16 @@
+::: {#sol-petersen-bounds}
+
+<!-- no-figure: two inequalities between numbers -->
+
+The [Petersen graph](#def-petersen-graph) has $n = 10$ [vertices](#def-graph-vertices-edges) and $m = 15$ [edges](#def-graph-vertices-edges).
+
+- The bound of @thm-planar-edge-bound is $3 \cdot 10 - 6 = 24$,
+  and $15 \le 24$.
+- The bound of @thm-triangle-free-edge-bound is $2 \cdot 10 - 4 = 16$,
+  and $15 \le 16$.
+
+Every [planar graph](#def-planar-graph) that the theorems cover satisfies the bounds.
+A [graph](#def-graph-vertices-edges) that satisfies them may still not be [planar](#def-planar-graph).
+So counting edges does not settle whether the Petersen graph is planar.
+
+:::

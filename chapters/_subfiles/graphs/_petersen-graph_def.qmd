@@ -1,0 +1,19 @@
+::: {#def-petersen-graph}
+#### Petersen graph
+
+The **Petersen graph** is the [simple graph](#def-simple-graph) with the ten [vertices](#def-graph-vertices-edges) $a, b, c, d, e, f, g, h, i, j$
+and these fifteen [edges](#def-graph-vertices-edges)
+[@wiktionary_petersen_graph;
+@wikipedia_petersen_graph]:
+
+$$
+\ba
+&\set{a, b}, \set{b, c}, \set{c, d}, \set{d, e}, \set{e, a}
+\\&\set{a, f}, \set{b, g}, \set{c, h}, \set{d, i}, \set{e, j}
+\\&\set{f, h}, \set{h, j}, \set{j, g}, \set{g, i}, \set{i, f}
+\ea
+$$ {#eq-petersen-edges}
+
+<!-- def-lhs-ok: the display lists the fifteen edges of the graph -->
+
+:::
