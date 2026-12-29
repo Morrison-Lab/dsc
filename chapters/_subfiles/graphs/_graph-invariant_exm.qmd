@@ -8,7 +8,7 @@
 - the number of [vertices](#def-graph-vertices-edges);
 - the number of [edges](#def-graph-vertices-edges);
 - the [list](@mcs:def-list) of [degrees](#def-degree), in decreasing order;
-- whether the [graph](#def-graph-vertices-edges) is [connected](#def-connected). <!-- check-forward-crossrefs: allow: the theorem this example restates already cites this definition -->
+- whether the [graph](#def-graph-vertices-edges) is [connected](#def-connected). <!-- check-forward-crossrefs: allow: this list repeats the cases of @thm-isomorphism-invariants, just above, which already cites def-connected -->
 
 The [set](@mcs:def-set) of vertices is not a graph invariant.
 The two networks of @exr-same-network are [isomorphic](#def-isomorphism) graphs (@sol-same-network),
