@@ -277,7 +277,7 @@
 <div class="quarto-title-authors">
 </div>
 
-  <p class="date">Last modified: 2026-12-28 22:34:00 (PST)</p>
+  <p class="date">Last modified: 2026-12-29 03:59:30 (PST)</p>
 </section>
 <section class="slide level2">
 
@@ -571,68 +571,39 @@ Figure&nbsp;6: Two <a href="#/def-isomorphism">isomorphic</a> <a href="../chapte
 </section>
 <section class="slide level2">
 
+<div id="thm-isomorphism-invariants" class="theorem">
+<p><span class="theorem-title"><strong>Theorem 1 (What an isomorphism keeps)</strong></span> Let <span class="math inline">\(f\)</span> be an isomorphism (<a href="#/def-isomorphism" class="quarto-xref">Definition&nbsp;6</a>) from a simple graph <span class="math inline">\(G = (V_G, E_G)\)</span> to a simple graph <span class="math inline">\(H = (V_H, E_H)\)</span>. Then</p>
+<ul>
+<li><span class="math inline">\(G\)</span> and <span class="math inline">\(H\)</span> have the same number of vertices;</li>
+<li><span class="math inline">\(G\)</span> and <span class="math inline">\(H\)</span> have the same number of edges;</li>
+<li><span class="math inline">\(\deg(f(v)) = \deg(v)\)</span> for every vertex <span class="math inline">\(v\)</span> of <span class="math inline">\(G\)</span> (<a href="../chapters/graphs.html#def-degree">Definition: Degree</a>), so <span class="math inline">\(G\)</span> and <span class="math inline">\(H\)</span> have the same list of degrees, in decreasing order;</li>
+<li><span class="math inline">\(G\)</span> is connected (<a href="../chapters/walks.html#def-connected">Definition: Connected graph</a>) if and only if <span class="math inline">\(H\)</span> is connected.</li>
+</ul>
+</div>
+</section>
+<section class="slide level2">
+
 <div id="def-graph-invariant" class="theorem definition">
-<p><span class="theorem-title"><strong>Definition 7 (Graph invariant)</strong></span> Let <span class="math inline">\(\varphi\)</span> be a <a href="https://morrison-lab.github.io/mcs/chapters/functions.html#def-function" class="cross-site-xref">function</a> that gives each <a href="../chapters/graphs.html#def-simple-graph">simple graph</a> <span class="math inline">\(G\)</span> a value <span class="math inline">\(\varphi(G)\)</span>, such as a number, a <a href="https://morrison-lab.github.io/mcs/chapters/recursion.html#def-list" class="cross-site-xref">list</a>, or “true” or “false”. <span class="math inline">\(\varphi\)</span> is a <strong>graph invariant</strong> if, for every two simple graphs <span class="math inline">\(G\)</span> and <span class="math inline">\(H\)</span> that are <a href="#/def-isomorphism">isomorphic</a> <span class="citation" data-cites="wikipedia_graph_property"><a href="#/references" role="doc-biblioref" onclick="">[10]</a></span>,</p>
+<p><span class="theorem-title"><strong>Definition 7 (Graph invariant)</strong></span> A <strong>graph invariant</strong> assigns a value <span class="math inline">\(I(G)\)</span> to each <a href="../chapters/graphs.html#def-simple-graph">simple graph</a> <span class="math inline">\(G\)</span>, and gives every two <a href="#/def-isomorphism">isomorphic</a> <a href="../chapters/graphs.html#def-graph-vertices-edges">graphs</a> the same value <span class="citation" data-cites="wikipedia_graph_property"><a href="#/references" role="doc-biblioref" onclick="">[10]</a></span>:</p>
 <p><span id="eq-graph-invariant"><span class="math display">\[
-\varphi(G) = \varphi(H).
+\text{if } G \cong H, \text{ then } I(G) = I(H).
 \tag{2}\]</span></span></p>
-<!-- wiktionary-link: no-entry: graph invariant -->
+<p>The value can be a number, a <a href="https://morrison-lab.github.io/mcs/chapters/recursion.html#def-list" class="cross-site-xref">list</a>, or the answer to a yes-or-no question.</p>
 </div>
 </section>
 <section class="slide level2">
 
 <div id="exm-graph-invariant" class="theorem example">
-<p><span class="theorem-title"><strong>Example 10 (The number of vertices is an invariant, and the set of vertices is not)</strong></span> &nbsp;</p>
-<!-- no-figure: a number and a set of vertex names; nothing to plot -->
+<p><span class="theorem-title"><strong>Example 10 (Four graph invariants, and a label that is not one)</strong></span> &nbsp;</p>
+<!-- no-figure: a list of properties; nothing to plot -->
+<p><a href="#/thm-isomorphism-invariants" class="quarto-xref">Theorem&nbsp;1</a> gives four <a href="#/def-graph-invariant">graph invariants</a>:</p>
 <ul>
-<li><strong>Number of <a href="../chapters/graphs.html#def-graph-vertices-edges">vertices</a>:</strong> let <span class="math inline">\(\varphi(G)\)</span> be the number of vertices of <span class="math inline">\(G\)</span>. An <a href="#/def-isomorphism">isomorphism</a> from <span class="math inline">\(G\)</span> to <span class="math inline">\(H\)</span> is a <a href="../chapters/functions-as-relations.html#def-bijective">bijective function</a> from the vertices of <span class="math inline">\(G\)</span> to the vertices of <span class="math inline">\(H\)</span>. So <span class="math inline">\(G\)</span> and <span class="math inline">\(H\)</span> have equally many vertices, and <span class="math inline">\(\varphi\)</span> is a <a href="#/def-graph-invariant">graph invariant</a>.</li>
-<li><strong>Set of vertices:</strong> let <span class="math inline">\(\varphi(G)\)</span> be the set of vertices of <span class="math inline">\(G\)</span>. The two networks of <a href="#/exm-same-network" class="quarto-xref">Example&nbsp;8</a> are <a href="#/def-isomorphism">isomorphic</a>. The vertices of one are <span class="math inline">\(1, \ldots, 5\)</span>, and the vertices of the other are <span class="math inline">\(p, q, r, s, t\)</span>. These two sets differ, so this <span class="math inline">\(\varphi\)</span> is not a graph invariant.</li>
+<li>the number of <a href="../chapters/graphs.html#def-graph-vertices-edges">vertices</a>;</li>
+<li>the number of <a href="../chapters/graphs.html#def-graph-vertices-edges">edges</a>;</li>
+<li>the <a href="https://morrison-lab.github.io/mcs/chapters/recursion.html#def-list" class="cross-site-xref">list</a> of <a href="../chapters/graphs.html#def-degree">degrees</a>, in decreasing order;</li>
+<li>whether the <a href="../chapters/graphs.html#def-graph-vertices-edges">graph</a> is <a href="../chapters/walks.html#def-connected">connected</a>. <!-- check-forward-crossrefs: allow: this list repeats the cases of @thm-isomorphism-invariants, just above, which already cites def-connected --></li>
 </ul>
-</div>
-</section>
-<section class="slide level2">
-
-<div id="thm-isomorphism-invariants" class="theorem">
-<p><span class="theorem-title"><strong>Theorem 1 (Isomorphic graphs have four invariants in common<!-- check-exercise-before-result: allow -->)</strong></span> Let <span class="math inline">\(f\)</span> be an <a href="#/def-isomorphism">isomorphism</a> from a <a href="../chapters/graphs.html#def-simple-graph">simple graph</a> <span class="math inline">\(G = (V_G, E_G)\)</span> to a simple graph <span class="math inline">\(H = (V_H, E_H)\)</span>. Then</p>
-<ul>
-<li><span class="math inline">\(G\)</span> and <span class="math inline">\(H\)</span> have the same number of <a href="../chapters/graphs.html#def-graph-vertices-edges">vertices</a>;</li>
-<li><span class="math inline">\(G\)</span> and <span class="math inline">\(H\)</span> have the same number of <a href="../chapters/graphs.html#def-graph-vertices-edges">edges</a>;</li>
-<li>each vertex <span class="math inline">\(v\)</span> of <span class="math inline">\(G\)</span> has the same <a href="../chapters/graphs.html#def-degree">degree</a> as the vertex <span class="math inline">\(f(v)\)</span> of <span class="math inline">\(H\)</span>, and <span class="math inline">\(G\)</span> and <span class="math inline">\(H\)</span> have the same <a href="https://morrison-lab.github.io/mcs/chapters/recursion.html#def-list" class="cross-site-xref">list</a> of degrees, in decreasing order;</li>
-<li><span class="math inline">\(G\)</span> is <a href="../chapters/walks.html#def-connected">connected</a> if and only if <span class="math inline">\(H\)</span> is connected. <!-- check-forward-crossrefs: allow: the theorem lists every invariant in one place, and the next page defines this one --></li>
-</ul>
-<p><span id="eq-isomorphism-invariants"><span class="math display">\[
-\begin{aligned}
-{\mathopen{}\left|V_G\right|\mathclose{}} &amp;= {\mathopen{}\left|V_H\right|\mathclose{}}
-\\{\mathopen{}\left|E_G\right|\mathclose{}} &amp;= {\mathopen{}\left|E_H\right|\mathclose{}}
-\\\deg(v) &amp;= \deg(f(v)) \quad \text{for every } v \in V_G
-\end{aligned}
-\tag{3}\]</span></span></p>
-<p>The number of vertices, the number of edges, the list of degrees, and whether the <a href="../chapters/graphs.html#def-graph-vertices-edges">graph</a> is connected are <a href="#/def-graph-invariant">graph invariants</a>.</p>
-</div>
-</section>
-<section class="slide level2">
-
-<div class="proof">
-<p><span class="proof-title"><em>Proof</em>. </span><strong>Vertices.</strong> <span class="math inline">\(f\)</span> is a bijection from <span class="math inline">\(V_G\)</span> to <span class="math inline">\(V_H\)</span>, so <span class="math inline">\({\mathopen{}\left|V_G\right|\mathclose{}} = {\mathopen{}\left|V_H\right|\mathclose{}}\)</span> (<a href="https://morrison-lab.github.io/mcs/chapters/cardinality.html#def-cardinality" class="cross-site-xref">Definition&nbsp;2 in Cardinality (Mathematics for Computational Sciences)</a>).</p>
-<p><strong>Edges.</strong> In a simple graph, each edge is the only edge with its two endpoints, so we name an edge by the set <span class="math inline">\({\mathopen{}\left\{u, v\right\}\mathclose{}}\)</span> of its endpoints. Let <span class="math inline">\(g\)</span> send the edge <span class="math inline">\({\mathopen{}\left\{u, v\right\}\mathclose{}}\)</span> of <span class="math inline">\(G\)</span> to <span class="math inline">\({\mathopen{}\left\{f(u), f(v)\right\}\mathclose{}}\)</span>, which is an edge of <span class="math inline">\(H\)</span> by <a href="#/def-isomorphism" class="quarto-xref">Definition&nbsp;6</a>.</p>
-<ul>
-<li><span class="math inline">\(g\)</span> is injective (<a href="../chapters/functions-as-relations.html#def-injective">Definition: Injective function (one-to-one function)</a>). Suppose <span class="math inline">\({\mathopen{}\left\{f(u), f(v)\right\}\mathclose{}} = {\mathopen{}\left\{f(x), f(y)\right\}\mathclose{}}\)</span>. Since <span class="math inline">\(f\)</span> is injective, <span class="math inline">\({\mathopen{}\left\{u, v\right\}\mathclose{}} = {\mathopen{}\left\{x, y\right\}\mathclose{}}\)</span>.</li>
-<li><span class="math inline">\(g\)</span> is surjective (<a href="../chapters/functions-as-relations.html#def-surjective">Definition: Surjective function (onto function)</a>). Let <span class="math inline">\({\mathopen{}\left\{a, b\right\}\mathclose{}}\)</span> be an edge of <span class="math inline">\(H\)</span>. Since <span class="math inline">\(f\)</span> is surjective, <span class="math inline">\(a = f(u)\)</span> and <span class="math inline">\(b = f(v)\)</span> for some vertices <span class="math inline">\(u\)</span> and <span class="math inline">\(v\)</span> of <span class="math inline">\(G\)</span>. By <a href="#/def-isomorphism" class="quarto-xref">Definition&nbsp;6</a>, <span class="math inline">\(u\)</span> and <span class="math inline">\(v\)</span> are adjacent in <span class="math inline">\(G\)</span>, so <span class="math inline">\({\mathopen{}\left\{a, b\right\}\mathclose{}} = g({\mathopen{}\left\{u, v\right\}\mathclose{}})\)</span>.</li>
-</ul>
-<p>So <span class="math inline">\(g\)</span> is a bijection from <span class="math inline">\(E_G\)</span> to <span class="math inline">\(E_H\)</span>, and <span class="math inline">\({\mathopen{}\left|E_G\right|\mathclose{}} = {\mathopen{}\left|E_H\right|\mathclose{}}\)</span>.</p>
-</div>
-</section>
-<section class="slide level2">
-
-<div class="proof">
-<p><span class="proof-title"><em>Proof</em> (continued). </span><strong>Degrees.</strong> A simple graph has no loops. It also has no two edges with the same endpoints. So <span class="math inline">\(\deg(v)\)</span> is the number of vertices adjacent to <span class="math inline">\(v\)</span>. By <a href="#/def-isomorphism" class="quarto-xref">Definition&nbsp;6</a>, <span class="math inline">\(f\)</span> sends the vertices adjacent to <span class="math inline">\(v\)</span> in <span class="math inline">\(G\)</span> to vertices adjacent to <span class="math inline">\(f(v)\)</span> in <span class="math inline">\(H\)</span>, and every vertex adjacent to <span class="math inline">\(f(v)\)</span> is <span class="math inline">\(f(u)\)</span> for some <span class="math inline">\(u\)</span> adjacent to <span class="math inline">\(v\)</span>. Since <span class="math inline">\(f\)</span> is injective, it is a bijection between the two sets of adjacent vertices. So <span class="math inline">\(\deg(f(v)) = \deg(v)\)</span>.</p>
-</div>
-</section>
-<section class="slide level2">
-
-<div class="proof">
-<p><span class="proof-title"><em>Proof</em> (continued). </span><strong>Connected.</strong> Suppose <span class="math inline">\(G\)</span> is connected, and let <span class="math inline">\(a\)</span> and <span class="math inline">\(b\)</span> be vertices of <span class="math inline">\(H\)</span>. Let <span class="math inline">\(u\)</span> and <span class="math inline">\(v\)</span> be the vertices of <span class="math inline">\(G\)</span> with <span class="math inline">\(f(u) = a\)</span> and <span class="math inline">\(f(v) = b\)</span>. There is a walk (<a href="../chapters/walks.html#def-walk">Definition: Walk</a>) from <span class="math inline">\(u\)</span> to <span class="math inline">\(v\)</span> in <span class="math inline">\(G\)</span>. Let its vertices be <span class="math inline">\(u = v_0, v_1, \ldots, v_k = v\)</span>. Each two consecutive vertices <span class="math inline">\(v_{j - 1}\)</span> and <span class="math inline">\(v_j\)</span> are adjacent in <span class="math inline">\(G\)</span>. So <span class="math inline">\(f(v_{j - 1})\)</span> and <span class="math inline">\(f(v_j)\)</span> are adjacent in <span class="math inline">\(H\)</span>. Then <span class="math inline">\(f(v_0), f(v_1), \ldots, f(v_k)\)</span>, with the edges joining them, is a walk from <span class="math inline">\(a\)</span> to <span class="math inline">\(b\)</span> in <span class="math inline">\(H\)</span>. So <span class="math inline">\(H\)</span> is connected.</p>
-<p>The condition in <a href="#/def-isomorphism" class="quarto-xref">Definition&nbsp;6</a> is an “if and only if”. So the inverse of <span class="math inline">\(f\)</span> is an isomorphism from <span class="math inline">\(H\)</span> to <span class="math inline">\(G\)</span>, and the same argument shows that if <span class="math inline">\(H\)</span> is connected, then <span class="math inline">\(G\)</span> is connected.</p>
+<p>The <a href="https://morrison-lab.github.io/mcs/chapters/sets.html#def-set" class="cross-site-xref">set</a> of vertices is not a graph invariant. The two networks of <a href="#/exr-same-network" class="quarto-xref">Exercise&nbsp;3</a> are <a href="#/def-isomorphism">isomorphic</a> graphs (<a href="#/sol-same-network" class="quarto-xref">Solution&nbsp;3</a>), but the first has a vertex <span class="math inline">\(1\)</span>, and the second does not.</p>
 </div>
 </section>
 <section class="slide level2">
@@ -641,7 +612,7 @@ Figure&nbsp;6: Two <a href="#/def-isomorphism">isomorphic</a> <a href="../chapte
 <p><span class="theorem-title"><strong>Example 11 (A path and a star with four vertices are not isomorphic)</strong></span> &nbsp;</p>
 <!-- no-figure: two graphs of three edges each, given by their edge lists -->
 <p>Let <span class="math inline">\(P\)</span> have the vertices <span class="math inline">\(a\)</span>, <span class="math inline">\(b\)</span>, <span class="math inline">\(c\)</span> and <span class="math inline">\(d\)</span> and the edges <span class="math inline">\({\mathopen{}\left\{a, b\right\}\mathclose{}}\)</span>, <span class="math inline">\({\mathopen{}\left\{b, c\right\}\mathclose{}}\)</span> and <span class="math inline">\({\mathopen{}\left\{c, d\right\}\mathclose{}}\)</span>. Let <span class="math inline">\(S\)</span> have the vertices <span class="math inline">\(w\)</span>, <span class="math inline">\(x\)</span>, <span class="math inline">\(y\)</span> and <span class="math inline">\(z\)</span> and the edges <span class="math inline">\({\mathopen{}\left\{w, x\right\}\mathclose{}}\)</span>, <span class="math inline">\({\mathopen{}\left\{w, y\right\}\mathclose{}}\)</span> and <span class="math inline">\({\mathopen{}\left\{w, z\right\}\mathclose{}}\)</span>. Both have four vertices and three edges. But <span class="math inline">\(w\)</span> has degree 3 in <span class="math inline">\(S\)</span> (<a href="../chapters/graphs.html#def-degree">Definition: Degree</a>). No vertex of <span class="math inline">\(P\)</span> has degree 3: the degrees in <span class="math inline">\(P\)</span> are <span class="math inline">\(2\)</span>, <span class="math inline">\(2\)</span>, <span class="math inline">\(1\)</span> and <span class="math inline">\(1\)</span>. An isomorphism <span class="math inline">\(f\)</span> from <span class="math inline">\(P\)</span> to <span class="math inline">\(S\)</span> would need a vertex <span class="math inline">\(v\)</span> of <span class="math inline">\(P\)</span> with <span class="math inline">\(f(v) = w\)</span>, and then <span class="math inline">\(\deg(v) = \deg(w) = 3\)</span> by <a href="#/thm-isomorphism-invariants" class="quarto-xref">Theorem&nbsp;1</a>. So <span class="math inline">\(P\)</span> and <span class="math inline">\(S\)</span> are not isomorphic.</p>
-<p>To show that two graphs are isomorphic, give an isomorphism and check it. To show that they are not, find an <a href="#/def-graph-invariant">invariant</a> on which they differ. Here the two graphs differ in their <a href="https://morrison-lab.github.io/mcs/chapters/recursion.html#def-list" class="cross-site-xref">lists</a> of degrees. Trying every bijection takes too long: four vertices already have <span class="math inline">\(4! = 24\)</span> of them.</p>
+<p>To show that two graphs are isomorphic, give an isomorphism and check it. To show that they are not, find a <a href="#/def-graph-invariant">graph invariant</a> on which they differ. Trying every bijection takes too long: four vertices already have <span class="math inline">\(4! = 24\)</span> of them.</p>
 </div>
 </section>
 <section class="slide level2">
@@ -649,7 +620,7 @@ Figure&nbsp;6: Two <a href="#/def-isomorphism">isomorphic</a> <a href="../chapte
 <div id="rem-invariants-not-enough" class="proof remark">
 <p><span class="proof-title"><em>Remark 1</em> (Equal invariants do not make graphs isomorphic). </span></p>
 <!-- no-figure: a cycle graph and two triangles, named rather than drawn -->
-<p>Two graphs can share some <a href="#/def-graph-invariant">invariants</a> and still not be isomorphic. The cycle graph <span class="math inline">\(C_6\)</span> (<a href="#/def-cycle-graph" class="quarto-xref">Definition&nbsp;2</a>) and a graph made of two triangles with no edge between them each have six vertices, six edges, and every degree equal to 2. But <span class="math inline">\(C_6\)</span> is connected (<a href="../chapters/walks.html#def-connected">Definition: Connected graph</a>), and the two triangles are not, so by <a href="#/thm-isomorphism-invariants" class="quarto-xref">Theorem&nbsp;1</a> they are not isomorphic. When the invariants we check all agree, the graphs may or may not be isomorphic, and only an isomorphism shows that they are.</p>
+<p>Two <a href="../chapters/graphs.html#def-graph-vertices-edges">graphs</a> can share some <a href="#/def-graph-invariant">graph invariants</a> and still not be <a href="#/def-isomorphism">isomorphic</a>. The cycle graph <span class="math inline">\(C_6\)</span> (<a href="#/def-cycle-graph" class="quarto-xref">Definition&nbsp;2</a>) and a graph made of two triangles with no edge between them each have six vertices, six edges, and every degree equal to 2. But <span class="math inline">\(C_6\)</span> is connected (<a href="../chapters/walks.html#def-connected">Definition: Connected graph</a>), and the two triangles are not, so by <a href="#/thm-isomorphism-invariants" class="quarto-xref">Theorem&nbsp;1</a> they are not isomorphic. When the invariants we check all agree, the graphs may or may not be isomorphic, and only an isomorphism shows that they are.</p>
 </div>
 </section></section>
 <section>

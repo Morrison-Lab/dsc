@@ -6,7 +6,7 @@ Complete, cycle and bipartite graphs, subgraphs and induced subgraphs, isomorphi
 
 Published
 
-Last modified: 2026-12-28 22:34:00 (PST)
+Last modified: 2026-12-29 03:59:30 (PST)
 
 > **NOTE:**
 >
@@ -201,35 +201,12 @@ Last modified: 2026-12-28 22:34:00 (PST)
 
 > **NOTE:**
 >
-> **Definition 7 (Graph invariant)** Let $\varphi$ be a [function](https://morrison-lab.github.io/mcs/chapters/functions.html#def-function) that gives each [simple graph](../chapters/graphs.llms.md#def-simple-graph) $G$ a value $\varphi(G)$, such as a number, a [list](https://morrison-lab.github.io/mcs/chapters/recursion.html#def-list), or “true” or “false”. $\varphi$ is a **graph invariant** if, for every two simple graphs $G$ and $H$ that are [isomorphic](#def-isomorphism) [\[10\]](#ref-wikipedia_graph_property),
+> **Theorem 1 (What an isomorphism keeps)** Let $f$ be an isomorphism ([Definition 6](#def-isomorphism)) from a simple graph $G = (V_G, E_G)$ to a simple graph $H = (V_H, E_H)$. Then
 >
-> $$\varphi(G) = \varphi(H).
-> \tag{2}$$
-
-> **NOTE:**
->
-> **Example 10 (The number of vertices is an invariant, and the set of vertices is not)**  
->
-> - **Number of [vertices](../chapters/graphs.llms.md#def-graph-vertices-edges):** let $\varphi(G)$ be the number of vertices of $G$. An [isomorphism](#def-isomorphism) from $G$ to $H$ is a [bijective function](../chapters/functions-as-relations.llms.md#def-bijective) from the vertices of $G$ to the vertices of $H$. So $G$ and $H$ have equally many vertices, and $\varphi$ is a [graph invariant](#def-graph-invariant).
-> - **Set of vertices:** let $\varphi(G)$ be the set of vertices of $G$. The two networks of [Example 8](#exm-same-network) are [isomorphic](#def-isomorphism). The vertices of one are $1, \ldots, 5$, and the vertices of the other are $p, q, r, s, t$. These two sets differ, so this $\varphi$ is not a graph invariant.
-
-> **NOTE:**
->
-> **Theorem 1 (Isomorphic graphs have four invariants in common)** Let $f$ be an [isomorphism](#def-isomorphism) from a [simple graph](../chapters/graphs.llms.md#def-simple-graph) $G = (V_G, E_G)$ to a simple graph $H = (V_H, E_H)$. Then
->
-> - $G$ and $H$ have the same number of [vertices](../chapters/graphs.llms.md#def-graph-vertices-edges);
-> - $G$ and $H$ have the same number of [edges](../chapters/graphs.llms.md#def-graph-vertices-edges);
-> - each vertex $v$ of $G$ has the same [degree](../chapters/graphs.llms.md#def-degree) as the vertex $f(v)$ of $H$, and $G$ and $H$ have the same [list](https://morrison-lab.github.io/mcs/chapters/recursion.html#def-list) of degrees, in decreasing order;
-> - $G$ is [connected](../chapters/walks.llms.md#def-connected) if and only if $H$ is connected.
->
-> $$\begin{aligned}
-> {\mathopen{}\left|V_G\right|\mathclose{}} &= {\mathopen{}\left|V_H\right|\mathclose{}}
-> \\{\mathopen{}\left|E_G\right|\mathclose{}} &= {\mathopen{}\left|E_H\right|\mathclose{}}
-> \\\deg(v) &= \deg(f(v)) \quad \text{for every } v \in V_G
-> \end{aligned}
-> \tag{3}$$
->
-> The number of vertices, the number of edges, the list of degrees, and whether the [graph](../chapters/graphs.llms.md#def-graph-vertices-edges) is connected are [graph invariants](#def-graph-invariant).
+> - $G$ and $H$ have the same number of vertices;
+> - $G$ and $H$ have the same number of edges;
+> - $\deg(f(v)) = \deg(v)$ for every vertex $v$ of $G$ ([Definition: Degree](../chapters/graphs.llms.md#def-degree)), so $G$ and $H$ have the same list of degrees, in decreasing order;
+> - $G$ is connected ([Definition: Connected graph](../chapters/walks.llms.md#def-connected)) if and only if $H$ is connected.
 
 > **NOTE:**
 >
@@ -241,16 +218,34 @@ Last modified: 2026-12-28 22:34:00 (PST)
 > - $g$ is surjective ([Definition: Surjective function (onto function)](../chapters/functions-as-relations.llms.md#def-surjective)). Let ${\mathopen{}\left\{a, b\right\}\mathclose{}}$ be an edge of $H$. Since $f$ is surjective, $a = f(u)$ and $b = f(v)$ for some vertices $u$ and $v$ of $G$. By [Definition 6](#def-isomorphism), $u$ and $v$ are adjacent in $G$, so ${\mathopen{}\left\{a, b\right\}\mathclose{}} = g({\mathopen{}\left\{u, v\right\}\mathclose{}})$.
 >
 > So $g$ is a bijection from $E_G$ to $E_H$, and ${\mathopen{}\left|E_G\right|\mathclose{}} = {\mathopen{}\left|E_H\right|\mathclose{}}$.
-
-> **NOTE:**
 >
-> *Proof* (continued). **Degrees.** A simple graph has no loops. It also has no two edges with the same endpoints. So $\deg(v)$ is the number of vertices adjacent to $v$. By [Definition 6](#def-isomorphism), $f$ sends the vertices adjacent to $v$ in $G$ to vertices adjacent to $f(v)$ in $H$, and every vertex adjacent to $f(v)$ is $f(u)$ for some $u$ adjacent to $v$. Since $f$ is injective, it is a bijection between the two sets of adjacent vertices. So $\deg(f(v)) = \deg(v)$.
-
-> **NOTE:**
+> **Degrees.** A simple graph has no loops. It also has no two edges with the same endpoints. So $\deg(v)$ is the number of vertices adjacent to $v$. By [Definition 6](#def-isomorphism), $f$ sends the vertices adjacent to $v$ in $G$ to vertices adjacent to $f(v)$ in $H$, and every vertex adjacent to $f(v)$ is $f(u)$ for some $u$ adjacent to $v$. Since $f$ is injective, it is a bijection between the two sets of adjacent vertices. So $\deg(f(v)) = \deg(v)$.
 >
-> *Proof* (continued). **Connected.** Suppose $G$ is connected, and let $a$ and $b$ be vertices of $H$. Let $u$ and $v$ be the vertices of $G$ with $f(u) = a$ and $f(v) = b$. There is a walk ([Definition: Walk](../chapters/walks.llms.md#def-walk)) from $u$ to $v$ in $G$. Let its vertices be $u = v_0, v_1, \ldots, v_k = v$. Each two consecutive vertices $v_{j - 1}$ and $v_j$ are adjacent in $G$. So $f(v_{j - 1})$ and $f(v_j)$ are adjacent in $H$. Then $f(v_0), f(v_1), \ldots, f(v_k)$, with the edges joining them, is a walk from $a$ to $b$ in $H$. So $H$ is connected.
+> **Connected.** Suppose $G$ is connected, and let $a$ and $b$ be vertices of $H$. Let $u$ and $v$ be the vertices of $G$ with $f(u) = a$ and $f(v) = b$. There is a walk ([Definition: Walk](../chapters/walks.llms.md#def-walk)) from $u$ to $v$ in $G$. Let its vertices be $u = v_0, v_1, \ldots, v_k = v$. Each two consecutive vertices $v_{j - 1}$ and $v_j$ are adjacent in $G$. So $f(v_{j - 1})$ and $f(v_j)$ are adjacent in $H$. Then $f(v_0), f(v_1), \ldots, f(v_k)$, with the edges joining them, is a walk from $a$ to $b$ in $H$. So $H$ is connected.
 >
 > The condition in [Definition 6](#def-isomorphism) is an “if and only if”. So the inverse of $f$ is an isomorphism from $H$ to $G$, and the same argument shows that if $H$ is connected, then $G$ is connected.
+
+> **NOTE:**
+>
+> **Definition 7 (Graph invariant)** A **graph invariant** assigns a value $I(G)$ to each [simple graph](../chapters/graphs.llms.md#def-simple-graph) $G$, and gives every two [isomorphic](#def-isomorphism) [graphs](../chapters/graphs.llms.md#def-graph-vertices-edges) the same value [\[10\]](#ref-wikipedia_graph_property):
+>
+> $$\text{if } G \cong H, \text{ then } I(G) = I(H).
+> \tag{2}$$
+>
+> The value can be a number, a [list](https://morrison-lab.github.io/mcs/chapters/recursion.html#def-list), or the answer to a yes-or-no question.
+
+> **NOTE:**
+>
+> **Example 10 (Four graph invariants, and a label that is not one)**  
+>
+> [Theorem 1](#thm-isomorphism-invariants) gives four [graph invariants](#def-graph-invariant):
+>
+> - the number of [vertices](../chapters/graphs.llms.md#def-graph-vertices-edges);
+> - the number of [edges](../chapters/graphs.llms.md#def-graph-vertices-edges);
+> - the [list](https://morrison-lab.github.io/mcs/chapters/recursion.html#def-list) of [degrees](../chapters/graphs.llms.md#def-degree), in decreasing order;
+> - whether the [graph](../chapters/graphs.llms.md#def-graph-vertices-edges) is [connected](../chapters/walks.llms.md#def-connected).
+>
+> The [set](https://morrison-lab.github.io/mcs/chapters/sets.html#def-set) of vertices is not a graph invariant. The two networks of [Exercise 3](#exr-same-network) are [isomorphic](#def-isomorphism) graphs ([Solution 3](#sol-same-network)), but the first has a vertex $1$, and the second does not.
 
 > **NOTE:**
 >
@@ -258,13 +253,13 @@ Last modified: 2026-12-28 22:34:00 (PST)
 >
 > Let $P$ have the vertices $a$, $b$, $c$ and $d$ and the edges ${\mathopen{}\left\{a, b\right\}\mathclose{}}$, ${\mathopen{}\left\{b, c\right\}\mathclose{}}$ and ${\mathopen{}\left\{c, d\right\}\mathclose{}}$. Let $S$ have the vertices $w$, $x$, $y$ and $z$ and the edges ${\mathopen{}\left\{w, x\right\}\mathclose{}}$, ${\mathopen{}\left\{w, y\right\}\mathclose{}}$ and ${\mathopen{}\left\{w, z\right\}\mathclose{}}$. Both have four vertices and three edges. But $w$ has degree 3 in $S$ ([Definition: Degree](../chapters/graphs.llms.md#def-degree)). No vertex of $P$ has degree 3: the degrees in $P$ are $2$, $2$, $1$ and $1$. An isomorphism $f$ from $P$ to $S$ would need a vertex $v$ of $P$ with $f(v) = w$, and then $\deg(v) = \deg(w) = 3$ by [Theorem 1](#thm-isomorphism-invariants). So $P$ and $S$ are not isomorphic.
 >
-> To show that two graphs are isomorphic, give an isomorphism and check it. To show that they are not, find an [invariant](#def-graph-invariant) on which they differ. Here the two graphs differ in their [lists](https://morrison-lab.github.io/mcs/chapters/recursion.html#def-list) of degrees. Trying every bijection takes too long: four vertices already have $4! = 24$ of them.
+> To show that two graphs are isomorphic, give an isomorphism and check it. To show that they are not, find a [graph invariant](#def-graph-invariant) on which they differ. Trying every bijection takes too long: four vertices already have $4! = 24$ of them.
 
 > **NOTE:**
 >
 > *Remark 1* (Equal invariants do not make graphs isomorphic).
 >
-> Two graphs can share some [invariants](#def-graph-invariant) and still not be isomorphic. The cycle graph $C_6$ ([Definition 2](#def-cycle-graph)) and a graph made of two triangles with no edge between them each have six vertices, six edges, and every degree equal to 2. But $C_6$ is connected ([Definition: Connected graph](../chapters/walks.llms.md#def-connected)), and the two triangles are not, so by [Theorem 1](#thm-isomorphism-invariants) they are not isomorphic. When the invariants we check all agree, the graphs may or may not be isomorphic, and only an isomorphism shows that they are.
+> Two [graphs](../chapters/graphs.llms.md#def-graph-vertices-edges) can share some [graph invariants](#def-graph-invariant) and still not be [isomorphic](#def-isomorphism). The cycle graph $C_6$ ([Definition 2](#def-cycle-graph)) and a graph made of two triangles with no edge between them each have six vertices, six edges, and every degree equal to 2. But $C_6$ is connected ([Definition: Connected graph](../chapters/walks.llms.md#def-connected)), and the two triangles are not, so by [Theorem 1](#thm-isomorphism-invariants) they are not isomorphic. When the invariants we check all agree, the graphs may or may not be isomorphic, and only an isomorphism shows that they are.
 
 # 3 Representing graphs
 
