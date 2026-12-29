@@ -6,7 +6,7 @@ Complete, cycle and bipartite graphs, subgraphs and induced subgraphs, isomorphi
 
 Published
 
-Last modified: 2026-12-28 22:24:06 (PST)
+Last modified: 2026-12-28 22:34:00 (PST)
 
 > **NOTE:**
 >
@@ -201,21 +201,21 @@ Last modified: 2026-12-28 22:24:06 (PST)
 
 > **NOTE:**
 >
-> **Definition 7 (Graph invariant)** Let $q$ be a [function](https://morrison-lab.github.io/mcs/chapters/functions.html#def-function) that gives each [simple graph](../chapters/graphs.llms.md#def-simple-graph) $G$ a value $q(G)$, such as a number, a [list](https://morrison-lab.github.io/mcs/chapters/recursion.html#def-list), or “true” or “false”. $q$ is a **graph invariant** if, for every two simple graphs $G$ and $H$ that are [isomorphic](#def-isomorphism) [\[10\]](#ref-wikipedia_graph_property),
+> **Definition 7 (Graph invariant)** Let $\varphi$ be a [function](https://morrison-lab.github.io/mcs/chapters/functions.html#def-function) that gives each [simple graph](../chapters/graphs.llms.md#def-simple-graph) $G$ a value $\varphi(G)$, such as a number, a [list](https://morrison-lab.github.io/mcs/chapters/recursion.html#def-list), or “true” or “false”. $\varphi$ is a **graph invariant** if, for every two simple graphs $G$ and $H$ that are [isomorphic](#def-isomorphism) [\[10\]](#ref-wikipedia_graph_property),
 >
-> $$q(G) = q(H).
+> $$\varphi(G) = \varphi(H).
 > \tag{2}$$
 
 > **NOTE:**
 >
 > **Example 10 (The number of vertices is an invariant, and the set of vertices is not)**  
 >
-> - **Number of [vertices](../chapters/graphs.llms.md#def-graph-vertices-edges):** let $q(G)$ be the number of vertices of $G$. An [isomorphism](#def-isomorphism) from $G$ to $H$ is a [bijective function](../chapters/functions-as-relations.llms.md#def-bijective) from the vertices of $G$ to the vertices of $H$. So $G$ and $H$ have equally many vertices, and $q$ is a [graph invariant](#def-graph-invariant).
-> - **Set of vertices:** let $q(G)$ be the set of vertices of $G$. The two networks of [Example 8](#exm-same-network) are [isomorphic](#def-isomorphism). The vertices of one are $1, \ldots, 5$, and the vertices of the other are $p, q, r, s, t$. These two sets differ, so this $q$ is not a graph invariant.
+> - **Number of [vertices](../chapters/graphs.llms.md#def-graph-vertices-edges):** let $\varphi(G)$ be the number of vertices of $G$. An [isomorphism](#def-isomorphism) from $G$ to $H$ is a [bijective function](../chapters/functions-as-relations.llms.md#def-bijective) from the vertices of $G$ to the vertices of $H$. So $G$ and $H$ have equally many vertices, and $\varphi$ is a [graph invariant](#def-graph-invariant).
+> - **Set of vertices:** let $\varphi(G)$ be the set of vertices of $G$. The two networks of [Example 8](#exm-same-network) are [isomorphic](#def-isomorphism). The vertices of one are $1, \ldots, 5$, and the vertices of the other are $p, q, r, s, t$. These two sets differ, so this $\varphi$ is not a graph invariant.
 
 > **NOTE:**
 >
-> **Theorem 1 (Isomorphic graphs have the same numbers of vertices and edges, the same degrees, and the same connectedness)** Let $f$ be an [isomorphism](#def-isomorphism) from a [simple graph](../chapters/graphs.llms.md#def-simple-graph) $G = (V_G, E_G)$ to a simple graph $H = (V_H, E_H)$. Then
+> **Theorem 1 (Isomorphic graphs have four invariants in common)** Let $f$ be an [isomorphism](#def-isomorphism) from a [simple graph](../chapters/graphs.llms.md#def-simple-graph) $G = (V_G, E_G)$ to a simple graph $H = (V_H, E_H)$. Then
 >
 > - $G$ and $H$ have the same number of [vertices](../chapters/graphs.llms.md#def-graph-vertices-edges);
 > - $G$ and $H$ have the same number of [edges](../chapters/graphs.llms.md#def-graph-vertices-edges);

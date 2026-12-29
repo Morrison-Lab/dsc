@@ -277,7 +277,7 @@
 <div class="quarto-title-authors">
 </div>
 
-  <p class="date">Last modified: 2026-12-28 22:24:06 (PST)</p>
+  <p class="date">Last modified: 2026-12-28 22:34:00 (PST)</p>
 </section>
 <section class="slide level2">
 
@@ -572,9 +572,9 @@ Figure&nbsp;6: Two <a href="#/def-isomorphism">isomorphic</a> <a href="../chapte
 <section class="slide level2">
 
 <div id="def-graph-invariant" class="theorem definition">
-<p><span class="theorem-title"><strong>Definition 7 (Graph invariant)</strong></span> Let <span class="math inline">\(q\)</span> be a <a href="https://morrison-lab.github.io/mcs/chapters/functions.html#def-function" class="cross-site-xref">function</a> that gives each <a href="../chapters/graphs.html#def-simple-graph">simple graph</a> <span class="math inline">\(G\)</span> a value <span class="math inline">\(q(G)\)</span>, such as a number, a <a href="https://morrison-lab.github.io/mcs/chapters/recursion.html#def-list" class="cross-site-xref">list</a>, or “true” or “false”. <span class="math inline">\(q\)</span> is a <strong>graph invariant</strong> if, for every two simple graphs <span class="math inline">\(G\)</span> and <span class="math inline">\(H\)</span> that are <a href="#/def-isomorphism">isomorphic</a> <span class="citation" data-cites="wikipedia_graph_property"><a href="#/references" role="doc-biblioref" onclick="">[10]</a></span>,</p>
+<p><span class="theorem-title"><strong>Definition 7 (Graph invariant)</strong></span> Let <span class="math inline">\(\varphi\)</span> be a <a href="https://morrison-lab.github.io/mcs/chapters/functions.html#def-function" class="cross-site-xref">function</a> that gives each <a href="../chapters/graphs.html#def-simple-graph">simple graph</a> <span class="math inline">\(G\)</span> a value <span class="math inline">\(\varphi(G)\)</span>, such as a number, a <a href="https://morrison-lab.github.io/mcs/chapters/recursion.html#def-list" class="cross-site-xref">list</a>, or “true” or “false”. <span class="math inline">\(\varphi\)</span> is a <strong>graph invariant</strong> if, for every two simple graphs <span class="math inline">\(G\)</span> and <span class="math inline">\(H\)</span> that are <a href="#/def-isomorphism">isomorphic</a> <span class="citation" data-cites="wikipedia_graph_property"><a href="#/references" role="doc-biblioref" onclick="">[10]</a></span>,</p>
 <p><span id="eq-graph-invariant"><span class="math display">\[
-q(G) = q(H).
+\varphi(G) = \varphi(H).
 \tag{2}\]</span></span></p>
 <!-- wiktionary-link: no-entry: graph invariant -->
 </div>
@@ -585,15 +585,15 @@ q(G) = q(H).
 <p><span class="theorem-title"><strong>Example 10 (The number of vertices is an invariant, and the set of vertices is not)</strong></span> &nbsp;</p>
 <!-- no-figure: a number and a set of vertex names; nothing to plot -->
 <ul>
-<li><strong>Number of <a href="../chapters/graphs.html#def-graph-vertices-edges">vertices</a>:</strong> let <span class="math inline">\(q(G)\)</span> be the number of vertices of <span class="math inline">\(G\)</span>. An <a href="#/def-isomorphism">isomorphism</a> from <span class="math inline">\(G\)</span> to <span class="math inline">\(H\)</span> is a <a href="../chapters/functions-as-relations.html#def-bijective">bijective function</a> from the vertices of <span class="math inline">\(G\)</span> to the vertices of <span class="math inline">\(H\)</span>. So <span class="math inline">\(G\)</span> and <span class="math inline">\(H\)</span> have equally many vertices, and <span class="math inline">\(q\)</span> is a <a href="#/def-graph-invariant">graph invariant</a>.</li>
-<li><strong>Set of vertices:</strong> let <span class="math inline">\(q(G)\)</span> be the set of vertices of <span class="math inline">\(G\)</span>. The two networks of <a href="#/exm-same-network" class="quarto-xref">Example&nbsp;8</a> are <a href="#/def-isomorphism">isomorphic</a>. The vertices of one are <span class="math inline">\(1, \ldots, 5\)</span>, and the vertices of the other are <span class="math inline">\(p, q, r, s, t\)</span>. These two sets differ, so this <span class="math inline">\(q\)</span> is not a graph invariant.</li>
+<li><strong>Number of <a href="../chapters/graphs.html#def-graph-vertices-edges">vertices</a>:</strong> let <span class="math inline">\(\varphi(G)\)</span> be the number of vertices of <span class="math inline">\(G\)</span>. An <a href="#/def-isomorphism">isomorphism</a> from <span class="math inline">\(G\)</span> to <span class="math inline">\(H\)</span> is a <a href="../chapters/functions-as-relations.html#def-bijective">bijective function</a> from the vertices of <span class="math inline">\(G\)</span> to the vertices of <span class="math inline">\(H\)</span>. So <span class="math inline">\(G\)</span> and <span class="math inline">\(H\)</span> have equally many vertices, and <span class="math inline">\(\varphi\)</span> is a <a href="#/def-graph-invariant">graph invariant</a>.</li>
+<li><strong>Set of vertices:</strong> let <span class="math inline">\(\varphi(G)\)</span> be the set of vertices of <span class="math inline">\(G\)</span>. The two networks of <a href="#/exm-same-network" class="quarto-xref">Example&nbsp;8</a> are <a href="#/def-isomorphism">isomorphic</a>. The vertices of one are <span class="math inline">\(1, \ldots, 5\)</span>, and the vertices of the other are <span class="math inline">\(p, q, r, s, t\)</span>. These two sets differ, so this <span class="math inline">\(\varphi\)</span> is not a graph invariant.</li>
 </ul>
 </div>
 </section>
 <section class="slide level2">
 
 <div id="thm-isomorphism-invariants" class="theorem">
-<p><span class="theorem-title"><strong>Theorem 1 (Isomorphic graphs have the same numbers of vertices and edges, the same degrees, and the same connectedness<!-- check-exercise-before-result: allow -->)</strong></span> Let <span class="math inline">\(f\)</span> be an <a href="#/def-isomorphism">isomorphism</a> from a <a href="../chapters/graphs.html#def-simple-graph">simple graph</a> <span class="math inline">\(G = (V_G, E_G)\)</span> to a simple graph <span class="math inline">\(H = (V_H, E_H)\)</span>. Then</p>
+<p><span class="theorem-title"><strong>Theorem 1 (Isomorphic graphs have four invariants in common<!-- check-exercise-before-result: allow -->)</strong></span> Let <span class="math inline">\(f\)</span> be an <a href="#/def-isomorphism">isomorphism</a> from a <a href="../chapters/graphs.html#def-simple-graph">simple graph</a> <span class="math inline">\(G = (V_G, E_G)\)</span> to a simple graph <span class="math inline">\(H = (V_H, E_H)\)</span>. Then</p>
 <ul>
 <li><span class="math inline">\(G\)</span> and <span class="math inline">\(H\)</span> have the same number of <a href="../chapters/graphs.html#def-graph-vertices-edges">vertices</a>;</li>
 <li><span class="math inline">\(G\)</span> and <span class="math inline">\(H\)</span> have the same number of <a href="../chapters/graphs.html#def-graph-vertices-edges">edges</a>;</li>
