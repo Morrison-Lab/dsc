@@ -12,6 +12,7 @@
 
 The [set](@mcs:def-set) of vertices is not a graph invariant.
 The two networks of @exr-same-network are [isomorphic](#def-isomorphism) graphs (@sol-same-network),
-but the first has a vertex $1$, and the second does not.
+but the first has a vertex $1$,
+and the second does not.
 
 :::
