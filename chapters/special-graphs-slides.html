@@ -277,7 +277,7 @@
 <div class="quarto-title-authors">
 </div>
 
-  <p class="date">Last modified: 2026-12-28 16:10:54 (PST)</p>
+  <p class="date">Last modified: 2026-12-29 03:20:04 (PST)</p>
 </section>
 <section class="slide level2">
 
@@ -579,16 +579,40 @@ Figure&nbsp;6: Two <a href="#/def-isomorphism">isomorphic</a> <a href="../chapte
 <li><span class="math inline">\(\deg(f(v)) = \deg(v)\)</span> for every vertex <span class="math inline">\(v\)</span> of <span class="math inline">\(G\)</span> (<a href="../chapters/graphs.html#def-degree">Definition: Degree</a>), so <span class="math inline">\(G\)</span> and <span class="math inline">\(H\)</span> have the same list of degrees, in decreasing order;</li>
 <li><span class="math inline">\(G\)</span> is connected (<a href="../chapters/walks.html#def-connected">Definition: Connected graph</a>) if and only if <span class="math inline">\(H\)</span> is connected.</li>
 </ul>
-<p>A property that every two isomorphic graphs share, such as these four, is called an <em>invariant</em> <span class="citation" data-cites="wikipedia_graph_isomorphism"><a href="#/references" role="doc-biblioref" onclick="">[9]</a></span>.</p>
+</div>
+</section>
+<section class="slide level2">
+
+<div id="def-graph-invariant" class="theorem definition">
+<p><span class="theorem-title"><strong>Definition 7 (Graph invariant)</strong></span> A <strong>graph invariant</strong> assigns a value <span class="math inline">\(I(G)\)</span> to each <a href="../chapters/graphs.html#def-simple-graph">simple graph</a> <span class="math inline">\(G\)</span>, and gives every two <a href="#/def-isomorphism">isomorphic</a> <a href="../chapters/graphs.html#def-graph-vertices-edges">graphs</a> the same value <span class="citation" data-cites="wikipedia_graph_property"><a href="#/references" role="doc-biblioref" onclick="">[10]</a></span>:</p>
+<p><span id="eq-graph-invariant"><span class="math display">\[
+\text{if } G \cong H, \text{ then } I(G) = I(H).
+\tag{2}\]</span></span></p>
+<p>The value can be a number, a <a href="https://morrison-lab.github.io/mcs/chapters/recursion.html#def-list" class="cross-site-xref">list</a>, or the answer to a yes-or-no question.</p>
+</div>
+</section>
+<section class="slide level2">
+
+<div id="exm-graph-invariant" class="theorem example">
+<p><span class="theorem-title"><strong>Example 10 (Four graph invariants, and a label that is not one)</strong></span> &nbsp;</p>
+<!-- no-figure: a list of properties; nothing to plot -->
+<p><a href="#/thm-isomorphism-invariants" class="quarto-xref">Theorem&nbsp;1</a> gives four <a href="#/def-graph-invariant">graph invariants</a>:</p>
+<ul>
+<li>the number of <a href="../chapters/graphs.html#def-graph-vertices-edges">vertices</a>;</li>
+<li>the number of <a href="../chapters/graphs.html#def-graph-vertices-edges">edges</a>;</li>
+<li>the <a href="https://morrison-lab.github.io/mcs/chapters/recursion.html#def-list" class="cross-site-xref">list</a> of <a href="../chapters/graphs.html#def-degree">degrees</a>, in decreasing order;</li>
+<li>whether the <a href="../chapters/graphs.html#def-graph-vertices-edges">graph</a> is <a href="../chapters/walks.html#def-connected">connected</a>. <!-- check-forward-crossrefs: allow: this list repeats the cases of @thm-isomorphism-invariants, just above, which already cites def-connected --></li>
+</ul>
+<p>The <a href="https://morrison-lab.github.io/mcs/chapters/sets.html#def-set" class="cross-site-xref">set</a> of vertices is not a graph invariant. The two networks of <a href="#/exr-same-network" class="quarto-xref">Exercise&nbsp;3</a> are <a href="#/def-isomorphism">isomorphic</a> graphs (<a href="#/sol-same-network" class="quarto-xref">Solution&nbsp;3</a>), but the first has a vertex <span class="math inline">\(1\)</span>, and the second does not.</p>
 </div>
 </section>
 <section class="slide level2">
 
 <div id="exm-path-or-star" class="theorem example">
-<p><span class="theorem-title"><strong>Example 10 (A path and a star with four vertices are not isomorphic)</strong></span> &nbsp;</p>
+<p><span class="theorem-title"><strong>Example 11 (A path and a star with four vertices are not isomorphic)</strong></span> &nbsp;</p>
 <!-- no-figure: two graphs of three edges each, given by their edge lists -->
 <p>Let <span class="math inline">\(P\)</span> have the vertices <span class="math inline">\(a\)</span>, <span class="math inline">\(b\)</span>, <span class="math inline">\(c\)</span> and <span class="math inline">\(d\)</span> and the edges <span class="math inline">\({\mathopen{}\left\{a, b\right\}\mathclose{}}\)</span>, <span class="math inline">\({\mathopen{}\left\{b, c\right\}\mathclose{}}\)</span> and <span class="math inline">\({\mathopen{}\left\{c, d\right\}\mathclose{}}\)</span>. Let <span class="math inline">\(S\)</span> have the vertices <span class="math inline">\(w\)</span>, <span class="math inline">\(x\)</span>, <span class="math inline">\(y\)</span> and <span class="math inline">\(z\)</span> and the edges <span class="math inline">\({\mathopen{}\left\{w, x\right\}\mathclose{}}\)</span>, <span class="math inline">\({\mathopen{}\left\{w, y\right\}\mathclose{}}\)</span> and <span class="math inline">\({\mathopen{}\left\{w, z\right\}\mathclose{}}\)</span>. Both have four vertices and three edges. But <span class="math inline">\(w\)</span> has degree 3 in <span class="math inline">\(S\)</span> (<a href="../chapters/graphs.html#def-degree">Definition: Degree</a>). No vertex of <span class="math inline">\(P\)</span> has degree 3: the degrees in <span class="math inline">\(P\)</span> are <span class="math inline">\(2\)</span>, <span class="math inline">\(2\)</span>, <span class="math inline">\(1\)</span> and <span class="math inline">\(1\)</span>. An isomorphism <span class="math inline">\(f\)</span> from <span class="math inline">\(P\)</span> to <span class="math inline">\(S\)</span> would need a vertex <span class="math inline">\(v\)</span> of <span class="math inline">\(P\)</span> with <span class="math inline">\(f(v) = w\)</span>, and then <span class="math inline">\(\deg(v) = \deg(w) = 3\)</span> by <a href="#/thm-isomorphism-invariants" class="quarto-xref">Theorem&nbsp;1</a>. So <span class="math inline">\(P\)</span> and <span class="math inline">\(S\)</span> are not isomorphic.</p>
-<p>To show that two graphs are isomorphic, give an isomorphism and check it. To show that they are not, find an invariant on which they differ, as here. Trying every bijection takes too long: four vertices already have <span class="math inline">\(4! = 24\)</span> of them.</p>
+<p>To show that two graphs are isomorphic, give an isomorphism and check it. To show that they are not, find a <a href="#/def-graph-invariant">graph invariant</a> on which they differ. Trying every bijection takes too long: four vertices already have <span class="math inline">\(4! = 24\)</span> of them.</p>
 </div>
 </section>
 <section class="slide level2">
@@ -596,7 +620,7 @@ Figure&nbsp;6: Two <a href="#/def-isomorphism">isomorphic</a> <a href="../chapte
 <div id="rem-invariants-not-enough" class="proof remark">
 <p><span class="proof-title"><em>Remark 1</em> (Equal invariants do not make graphs isomorphic). </span></p>
 <!-- no-figure: a cycle graph and two triangles, named rather than drawn -->
-<p>Two graphs can share some invariants and still not be isomorphic. The cycle graph <span class="math inline">\(C_6\)</span> (<a href="#/def-cycle-graph" class="quarto-xref">Definition&nbsp;2</a>) and a graph made of two triangles with no edge between them each have six vertices, six edges, and every degree equal to 2. But <span class="math inline">\(C_6\)</span> is connected (<a href="../chapters/walks.html#def-connected">Definition: Connected graph</a>), and the two triangles are not, so by <a href="#/thm-isomorphism-invariants" class="quarto-xref">Theorem&nbsp;1</a> they are not isomorphic. When the invariants we check all agree, the graphs may or may not be isomorphic, and only an isomorphism shows that they are.</p>
+<p>Two <a href="../chapters/graphs.html#def-graph-vertices-edges">graphs</a> can share some <a href="#/def-graph-invariant">graph invariants</a> and still not be <a href="#/def-isomorphism">isomorphic</a>. The cycle graph <span class="math inline">\(C_6\)</span> (<a href="#/def-cycle-graph" class="quarto-xref">Definition&nbsp;2</a>) and a graph made of two triangles with no edge between them each have six vertices, six edges, and every degree equal to 2. But <span class="math inline">\(C_6\)</span> is connected (<a href="../chapters/walks.html#def-connected">Definition: Connected graph</a>), and the two triangles are not, so by <a href="#/thm-isomorphism-invariants" class="quarto-xref">Theorem&nbsp;1</a> they are not isomorphic. When the invariants we check all agree, the graphs may or may not be isomorphic, and only an isomorphism shows that they are.</p>
 </div>
 </section></section>
 <section>
@@ -624,7 +648,7 @@ Figure&nbsp;6: Two <a href="#/def-isomorphism">isomorphic</a> <a href="../chapte
 <section class="slide level2">
 
 <div id="def-adjacency-list" class="theorem definition">
-<p><span class="theorem-title"><strong>Definition 7 (Adjacency list)</strong></span> Let <span class="math inline">\(G\)</span> be a graph (<a href="../chapters/graphs.html#def-graph-vertices-edges">Definition: Graph</a>) or a directed graph (<a href="../chapters/graphs.html#def-directed-graph">Definition: Directed graph (digraph)</a>) with no parallel edges (<a href="../chapters/graphs.html#def-parallel-edges">Definition: Parallel edges</a>). An <strong><a href="https://en.wiktionary.org/wiki/adjacency_list">adjacency list</a></strong> of <span class="math inline">\(G\)</span> <span class="citation" data-cites="wikipedia_adjacency_list"><a href="#/references" role="doc-biblioref" onclick="">[10]</a></span> lists, for each vertex <span class="math inline">\(v\)</span>,</p>
+<p><span class="theorem-title"><strong>Definition 8 (Adjacency list)</strong></span> Let <span class="math inline">\(G\)</span> be a graph (<a href="../chapters/graphs.html#def-graph-vertices-edges">Definition: Graph</a>) or a directed graph (<a href="../chapters/graphs.html#def-directed-graph">Definition: Directed graph (digraph)</a>) with no parallel edges (<a href="../chapters/graphs.html#def-parallel-edges">Definition: Parallel edges</a>). An <strong><a href="https://en.wiktionary.org/wiki/adjacency_list">adjacency list</a></strong> of <span class="math inline">\(G\)</span> <span class="citation" data-cites="wikipedia_adjacency_list"><a href="#/references" role="doc-biblioref" onclick="">[11]</a></span> lists, for each vertex <span class="math inline">\(v\)</span>,</p>
 <ul>
 <li>if <span class="math inline">\(G\)</span> is a graph, the neighbors of <span class="math inline">\(v\)</span> (<a href="../chapters/graphs.html#def-adjacent">Definition: Adjacent vertices (neighbors)</a>);</li>
 <li>if <span class="math inline">\(G\)</span> is a directed graph, the vertices <span class="math inline">\(u\)</span> with an edge <span class="math inline">\((v, u)\)</span> from <span class="math inline">\(v\)</span> to <span class="math inline">\(u\)</span>.</li>
@@ -634,7 +658,7 @@ Figure&nbsp;6: Two <a href="#/def-isomorphism">isomorphic</a> <a href="../chapte
 <section class="slide level2">
 
 <div id="exm-adjacency-list" class="theorem example">
-<p><span class="theorem-title"><strong>Example 11 (Two adjacency lists)</strong></span> The adjacency list (<a href="#/def-adjacency-list" class="quarto-xref">Definition&nbsp;7</a>) of the office graph (<a href="../chapters/graphs.html#exm-office-graph">Example: The office graph</a>), on the left, and of the web pages (<a href="../chapters/graphs.html#exm-web-links">Example: Links between web pages</a>), on the right, are</p>
+<p><span class="theorem-title"><strong>Example 12 (Two adjacency lists)</strong></span> The adjacency list (<a href="#/def-adjacency-list" class="quarto-xref">Definition&nbsp;8</a>) of the office graph (<a href="../chapters/graphs.html#exm-office-graph">Example: The office graph</a>), on the left, and of the web pages (<a href="../chapters/graphs.html#exm-web-links">Example: Links between web pages</a>), on the right, are</p>
 <div class="columns">
 <div class="column" style="width:50%;">
 <table class="caption-top">
@@ -705,7 +729,7 @@ Figure&nbsp;6: Two <a href="#/def-isomorphism">isomorphic</a> <a href="../chapte
 <section class="slide level2">
 
 <div id="def-adjacency-matrix" class="theorem definition">
-<p><span class="theorem-title"><strong>Definition 8 (Adjacency matrix)</strong></span> Let <span class="math inline">\(G\)</span> be a graph (<a href="../chapters/graphs.html#def-graph-vertices-edges">Definition: Graph</a>) or a directed graph (<a href="../chapters/graphs.html#def-directed-graph">Definition: Directed graph (digraph)</a>), and list its vertices in a chosen order as <span class="math inline">\(v_1, \ldots, v_n\)</span>. The <strong>adjacency matrix</strong> of <span class="math inline">\(G\)</span> is the <span class="math inline">\(n \times n\)</span> <a href="https://morrison-lab.github.io/lads/linear-algebra-matrices.html#def-matrix" class="cross-site-xref">matrix</a> <span class="math inline">\(A_G\)</span> whose entry <span class="math inline">\(a_{ij}\)</span> in row <span class="math inline">\(i\)</span> and column <span class="math inline">\(j\)</span> is <span class="citation" data-cites="wiktionary_adjacency_matrix wikipedia_adjacency_matrix"><a href="#/references" role="doc-biblioref" onclick="">[11]</a>, <a href="#/references" role="doc-biblioref" onclick="">[12]</a></span>:</p>
+<p><span class="theorem-title"><strong>Definition 9 (Adjacency matrix)</strong></span> Let <span class="math inline">\(G\)</span> be a graph (<a href="../chapters/graphs.html#def-graph-vertices-edges">Definition: Graph</a>) or a directed graph (<a href="../chapters/graphs.html#def-directed-graph">Definition: Directed graph (digraph)</a>), and list its vertices in a chosen order as <span class="math inline">\(v_1, \ldots, v_n\)</span>. The <strong>adjacency matrix</strong> of <span class="math inline">\(G\)</span> is the <span class="math inline">\(n \times n\)</span> <a href="https://morrison-lab.github.io/lads/linear-algebra-matrices.html#def-matrix" class="cross-site-xref">matrix</a> <span class="math inline">\(A_G\)</span> whose entry <span class="math inline">\(a_{ij}\)</span> in row <span class="math inline">\(i\)</span> and column <span class="math inline">\(j\)</span> is <span class="citation" data-cites="wiktionary_adjacency_matrix wikipedia_adjacency_matrix"><a href="#/references" role="doc-biblioref" onclick="">[12]</a>, <a href="#/references" role="doc-biblioref" onclick="">[13]</a></span>:</p>
 <ul>
 <li>if <span class="math inline">\(G\)</span> is a graph, the number of edges with endpoints <span class="math inline">\(v_i\)</span> and <span class="math inline">\(v_j\)</span>;</li>
 <li>if <span class="math inline">\(G\)</span> is a directed graph, the number of edges from <span class="math inline">\(v_i\)</span> to <span class="math inline">\(v_j\)</span>.</li>
@@ -716,7 +740,7 @@ Figure&nbsp;6: Two <a href="#/def-isomorphism">isomorphic</a> <a href="../chapte
 <section class="slide level2">
 
 <div id="exm-adjacency-matrix" class="theorem example">
-<p><span class="theorem-title"><strong>Example 12 (The adjacency matrix of the office graph)</strong></span> With its vertices in the order <span class="math inline">\(a, b, c, d, e, f\)</span>, the office graph (<a href="../chapters/graphs.html#exm-office-graph">Example: The office graph</a>) has the adjacency matrix (<a href="#/def-adjacency-matrix" class="quarto-xref">Definition&nbsp;8</a>)</p>
+<p><span class="theorem-title"><strong>Example 13 (The adjacency matrix of the office graph)</strong></span> With its vertices in the order <span class="math inline">\(a, b, c, d, e, f\)</span>, the office graph (<a href="../chapters/graphs.html#exm-office-graph">Example: The office graph</a>) has the adjacency matrix (<a href="#/def-adjacency-matrix" class="quarto-xref">Definition&nbsp;9</a>)</p>
 <p><span class="math display">\[
 A_G =
 \begin{bmatrix}
@@ -739,7 +763,7 @@ A_G =
 <section class="slide level2">
 
 <div id="exm-konigsberg-matrix" class="theorem example">
-<p><span class="theorem-title"><strong>Example 13 (Counting parallel edges)</strong></span> With its vertices in the order <span class="math inline">\(A, B, C, D\)</span>, the bridge graph of <a href="../chapters/graphs.html#exm-konigsberg">Example: The bridges of Königsberg</a> has the adjacency matrix (<a href="#/def-adjacency-matrix" class="quarto-xref">Definition&nbsp;8</a>)</p>
+<p><span class="theorem-title"><strong>Example 14 (Counting parallel edges)</strong></span> With its vertices in the order <span class="math inline">\(A, B, C, D\)</span>, the bridge graph of <a href="../chapters/graphs.html#exm-konigsberg">Example: The bridges of Königsberg</a> has the adjacency matrix (<a href="#/def-adjacency-matrix" class="quarto-xref">Definition&nbsp;9</a>)</p>
 <p><span class="math display">\[
 \begin{bmatrix}
 0 &amp; 2 &amp; 2 &amp; 1
@@ -757,7 +781,7 @@ A_G =
 <section class="slide level2">
 
 <div id="exm-web-matrix" class="theorem example">
-<p><span class="theorem-title"><strong>Example 14 (The adjacency matrix of a directed graph)</strong></span> With its vertices in the order home, about, blog, contact, the directed graph of <a href="../chapters/graphs.html#exm-web-links">Example: Links between web pages</a> has the adjacency matrix (<a href="#/def-adjacency-matrix" class="quarto-xref">Definition&nbsp;8</a>)</p>
+<p><span class="theorem-title"><strong>Example 15 (The adjacency matrix of a directed graph)</strong></span> With its vertices in the order home, about, blog, contact, the directed graph of <a href="../chapters/graphs.html#exm-web-links">Example: Links between web pages</a> has the adjacency matrix (<a href="#/def-adjacency-matrix" class="quarto-xref">Definition&nbsp;9</a>)</p>
 <p><span class="math display">\[
 \begin{bmatrix}
 0 &amp; 1 &amp; 1 &amp; 0
@@ -775,13 +799,13 @@ A_G =
 <section class="slide level2">
 
 <div id="rem-matrix-reading" class="proof remark">
-<p><span class="proof-title"><em>Remark 2</em> (What the adjacency matrix shows). </span>Let <span class="math inline">\(A_G = (a_{ij})\)</span> be the adjacency matrix (<a href="#/def-adjacency-matrix" class="quarto-xref">Definition&nbsp;8</a>) of <span class="math inline">\(G\)</span>.</p>
+<p><span class="proof-title"><em>Remark 2</em> (What the adjacency matrix shows). </span>Let <span class="math inline">\(A_G = (a_{ij})\)</span> be the adjacency matrix (<a href="#/def-adjacency-matrix" class="quarto-xref">Definition&nbsp;9</a>) of <span class="math inline">\(G\)</span>.</p>
 <ul>
 <li>If <span class="math inline">\(G\)</span> is a graph, then <span class="math inline">\(a_{ij} = a_{ji}\)</span> for all <span class="math inline">\(i\)</span> and <span class="math inline">\(j\)</span>, since an edge with endpoints <span class="math inline">\(v_i\)</span> and <span class="math inline">\(v_j\)</span> has endpoints <span class="math inline">\(v_j\)</span> and <span class="math inline">\(v_i\)</span>.</li>
-<li>If <span class="math inline">\(G\)</span> is a graph with no loops (<a href="../chapters/graphs.html#def-graph-loop">Definition: Loop</a>), then row <span class="math inline">\(i\)</span> adds up to <span class="math inline">\(\deg(v_i)\)</span> (<a href="../chapters/graphs.html#def-degree">Definition: Degree</a>). Some books put 2 on the diagonal for each loop <span class="citation" data-cites="wikipedia_adjacency_matrix"><a href="#/references" role="doc-biblioref" onclick="">[12]</a></span>, which makes the rows add up to the degrees even with loops.</li>
+<li>If <span class="math inline">\(G\)</span> is a graph with no loops (<a href="../chapters/graphs.html#def-graph-loop">Definition: Loop</a>), then row <span class="math inline">\(i\)</span> adds up to <span class="math inline">\(\deg(v_i)\)</span> (<a href="../chapters/graphs.html#def-degree">Definition: Degree</a>). Some books put 2 on the diagonal for each loop <span class="citation" data-cites="wikipedia_adjacency_matrix"><a href="#/references" role="doc-biblioref" onclick="">[13]</a></span>, which makes the rows add up to the degrees even with loops.</li>
 <li>If <span class="math inline">\(G\)</span> is a directed graph, then row <span class="math inline">\(i\)</span> adds up to the out-degree <span class="math inline">\(\deg^+(v_i)\)</span> (<a href="../chapters/graphs.html#def-out-degree">Definition: Out-degree</a>), and column <span class="math inline">\(i\)</span> adds up to the in-degree <span class="math inline">\(\deg^-(v_i)\)</span> (<a href="../chapters/graphs.html#def-in-degree">Definition: In-degree</a>).</li>
 </ul>
-<p>An adjacency list (<a href="#/def-adjacency-list" class="quarto-xref">Definition&nbsp;7</a>) of a graph with no loops has <span class="math inline">\(2 {\mathopen{}\left|E\right|\mathclose{}}\)</span> entries, by <a href="../chapters/graphs.html#thm-handshake">Theorem: The handshake theorem</a>, and an adjacency matrix has <span class="math inline">\(n^2\)</span> entries. When there are few edges, as in <a href="#/exr-list-or-table" class="quarto-xref">Exercise&nbsp;4</a>, the list is shorter. When most pairs of vertices are adjacent, the matrix is about as long, and it answers “are <span class="math inline">\(v_i\)</span> and <span class="math inline">\(v_j\)</span> adjacent?” with a single entry.</p>
+<p>An adjacency list (<a href="#/def-adjacency-list" class="quarto-xref">Definition&nbsp;8</a>) of a graph with no loops has <span class="math inline">\(2 {\mathopen{}\left|E\right|\mathclose{}}\)</span> entries, by <a href="../chapters/graphs.html#thm-handshake">Theorem: The handshake theorem</a>, and an adjacency matrix has <span class="math inline">\(n^2\)</span> entries. When there are few edges, as in <a href="#/exr-list-or-table" class="quarto-xref">Exercise&nbsp;4</a>, the list is shorter. When most pairs of vertices are adjacent, the matrix is about as long, and it answers “are <span class="math inline">\(v_i\)</span> and <span class="math inline">\(v_j\)</span> adjacent?” with a single entry.</p>
 </div>
 </section></section>
 <section>
@@ -819,14 +843,17 @@ A_G =
 <div id="ref-wikipedia_graph_isomorphism" class="csl-entry" role="listitem">
 <div class="csl-left-margin">[9] </div><div class="csl-right-inline">Wikipedia contributors, <span>“Graph isomorphism — <span>Wikipedia</span><span>,</span> the free encyclopedia.”</span> 2026. Available: <a href="https://en.wikipedia.org/wiki/Graph_isomorphism">https://en.wikipedia.org/wiki/Graph_isomorphism</a></div>
 </div>
+<div id="ref-wikipedia_graph_property" class="csl-entry" role="listitem">
+<div class="csl-left-margin">[10] </div><div class="csl-right-inline">Wikipedia contributors, <span>“Graph property — <span>Wikipedia</span><span>,</span> the free encyclopedia.”</span> 2026. Available: <a href="https://en.wikipedia.org/wiki/Graph_property">https://en.wikipedia.org/wiki/Graph_property</a></div>
+</div>
 <div id="ref-wikipedia_adjacency_list" class="csl-entry" role="listitem">
-<div class="csl-left-margin">[10] </div><div class="csl-right-inline">Wikipedia contributors, <span>“Adjacency list — <span>Wikipedia</span><span>,</span> the free encyclopedia.”</span> 2026. Available: <a href="https://en.wikipedia.org/wiki/Adjacency_list">https://en.wikipedia.org/wiki/Adjacency_list</a></div>
+<div class="csl-left-margin">[11] </div><div class="csl-right-inline">Wikipedia contributors, <span>“Adjacency list — <span>Wikipedia</span><span>,</span> the free encyclopedia.”</span> 2026. Available: <a href="https://en.wikipedia.org/wiki/Adjacency_list">https://en.wikipedia.org/wiki/Adjacency_list</a></div>
 </div>
 <div id="ref-wiktionary_adjacency_matrix" class="csl-entry" role="listitem">
-<div class="csl-left-margin">[11] </div><div class="csl-right-inline">Wiktionary contributors, <span>“Adjacency matrix — <span>Wiktionary</span><span>,</span> the free dictionary.”</span> 2026. Available: <a href="https://en.wiktionary.org/wiki/adjacency_matrix">https://en.wiktionary.org/wiki/adjacency_matrix</a></div>
+<div class="csl-left-margin">[12] </div><div class="csl-right-inline">Wiktionary contributors, <span>“Adjacency matrix — <span>Wiktionary</span><span>,</span> the free dictionary.”</span> 2026. Available: <a href="https://en.wiktionary.org/wiki/adjacency_matrix">https://en.wiktionary.org/wiki/adjacency_matrix</a></div>
 </div>
 <div id="ref-wikipedia_adjacency_matrix" class="csl-entry" role="listitem">
-<div class="csl-left-margin">[12] </div><div class="csl-right-inline">Wikipedia contributors, <span>“Adjacency matrix — <span>Wikipedia</span><span>,</span> the free encyclopedia.”</span> 2026. Available: <a href="https://en.wikipedia.org/wiki/Adjacency_matrix">https://en.wikipedia.org/wiki/Adjacency_matrix</a></div>
+<div class="csl-left-margin">[13] </div><div class="csl-right-inline">Wikipedia contributors, <span>“Adjacency matrix — <span>Wikipedia</span><span>,</span> the free encyclopedia.”</span> 2026. Available: <a href="https://en.wikipedia.org/wiki/Adjacency_matrix">https://en.wikipedia.org/wiki/Adjacency_matrix</a></div>
 </div>
 </div>
 

@@ -6,7 +6,7 @@ Complete, cycle and bipartite graphs, subgraphs and induced subgraphs, isomorphi
 
 Published
 
-Last modified: 2026-12-28 16:10:54 (PST)
+Last modified: 2026-12-29 03:20:04 (PST)
 
 > **NOTE:**
 >
@@ -207,8 +207,6 @@ Last modified: 2026-12-28 16:10:54 (PST)
 > - $G$ and $H$ have the same number of edges;
 > - $\deg(f(v)) = \deg(v)$ for every vertex $v$ of $G$ ([Definition: Degree](../chapters/graphs.llms.md#def-degree)), so $G$ and $H$ have the same list of degrees, in decreasing order;
 > - $G$ is connected ([Definition: Connected graph](../chapters/walks.llms.md#def-connected)) if and only if $H$ is connected.
->
-> A property that every two isomorphic graphs share, such as these four, is called an *invariant* [\[9\]](#ref-wikipedia_graph_isomorphism).
 
 > **NOTE:**
 >
@@ -229,17 +227,39 @@ Last modified: 2026-12-28 16:10:54 (PST)
 
 > **NOTE:**
 >
-> **Example 10 (A path and a star with four vertices are not isomorphic)**  
+> **Definition 7 (Graph invariant)** A **graph invariant** assigns a value $I(G)$ to each [simple graph](../chapters/graphs.llms.md#def-simple-graph) $G$, and gives every two [isomorphic](#def-isomorphism) [graphs](../chapters/graphs.llms.md#def-graph-vertices-edges) the same value [\[10\]](#ref-wikipedia_graph_property):
+>
+> $$\text{if } G \cong H, \text{ then } I(G) = I(H).
+> \tag{2}$$
+>
+> The value can be a number, a [list](https://morrison-lab.github.io/mcs/chapters/recursion.html#def-list), or the answer to a yes-or-no question.
+
+> **NOTE:**
+>
+> **Example 10 (Four graph invariants, and a label that is not one)**  
+>
+> [Theorem 1](#thm-isomorphism-invariants) gives four [graph invariants](#def-graph-invariant):
+>
+> - the number of [vertices](../chapters/graphs.llms.md#def-graph-vertices-edges);
+> - the number of [edges](../chapters/graphs.llms.md#def-graph-vertices-edges);
+> - the [list](https://morrison-lab.github.io/mcs/chapters/recursion.html#def-list) of [degrees](../chapters/graphs.llms.md#def-degree), in decreasing order;
+> - whether the [graph](../chapters/graphs.llms.md#def-graph-vertices-edges) is [connected](../chapters/walks.llms.md#def-connected).
+>
+> The [set](https://morrison-lab.github.io/mcs/chapters/sets.html#def-set) of vertices is not a graph invariant. The two networks of [Exercise 3](#exr-same-network) are [isomorphic](#def-isomorphism) graphs ([Solution 3](#sol-same-network)), but the first has a vertex $1$, and the second does not.
+
+> **NOTE:**
+>
+> **Example 11 (A path and a star with four vertices are not isomorphic)**  
 >
 > Let $P$ have the vertices $a$, $b$, $c$ and $d$ and the edges ${\mathopen{}\left\{a, b\right\}\mathclose{}}$, ${\mathopen{}\left\{b, c\right\}\mathclose{}}$ and ${\mathopen{}\left\{c, d\right\}\mathclose{}}$. Let $S$ have the vertices $w$, $x$, $y$ and $z$ and the edges ${\mathopen{}\left\{w, x\right\}\mathclose{}}$, ${\mathopen{}\left\{w, y\right\}\mathclose{}}$ and ${\mathopen{}\left\{w, z\right\}\mathclose{}}$. Both have four vertices and three edges. But $w$ has degree 3 in $S$ ([Definition: Degree](../chapters/graphs.llms.md#def-degree)). No vertex of $P$ has degree 3: the degrees in $P$ are $2$, $2$, $1$ and $1$. An isomorphism $f$ from $P$ to $S$ would need a vertex $v$ of $P$ with $f(v) = w$, and then $\deg(v) = \deg(w) = 3$ by [Theorem 1](#thm-isomorphism-invariants). So $P$ and $S$ are not isomorphic.
 >
-> To show that two graphs are isomorphic, give an isomorphism and check it. To show that they are not, find an invariant on which they differ, as here. Trying every bijection takes too long: four vertices already have $4! = 24$ of them.
+> To show that two graphs are isomorphic, give an isomorphism and check it. To show that they are not, find a [graph invariant](#def-graph-invariant) on which they differ. Trying every bijection takes too long: four vertices already have $4! = 24$ of them.
 
 > **NOTE:**
 >
 > *Remark 1* (Equal invariants do not make graphs isomorphic).
 >
-> Two graphs can share some invariants and still not be isomorphic. The cycle graph $C_6$ ([Definition 2](#def-cycle-graph)) and a graph made of two triangles with no edge between them each have six vertices, six edges, and every degree equal to 2. But $C_6$ is connected ([Definition: Connected graph](../chapters/walks.llms.md#def-connected)), and the two triangles are not, so by [Theorem 1](#thm-isomorphism-invariants) they are not isomorphic. When the invariants we check all agree, the graphs may or may not be isomorphic, and only an isomorphism shows that they are.
+> Two [graphs](../chapters/graphs.llms.md#def-graph-vertices-edges) can share some [graph invariants](#def-graph-invariant) and still not be [isomorphic](#def-isomorphism). The cycle graph $C_6$ ([Definition 2](#def-cycle-graph)) and a graph made of two triangles with no edge between them each have six vertices, six edges, and every degree equal to 2. But $C_6$ is connected ([Definition: Connected graph](../chapters/walks.llms.md#def-connected)), and the two triangles are not, so by [Theorem 1](#thm-isomorphism-invariants) they are not isomorphic. When the invariants we check all agree, the graphs may or may not be isomorphic, and only an isomorphism shows that they are.
 
 # 3 Representing graphs
 
@@ -258,14 +278,14 @@ Last modified: 2026-12-28 16:10:54 (PST)
 
 > **NOTE:**
 >
-> **Definition 7 (Adjacency list)** Let $G$ be a graph ([Definition: Graph](../chapters/graphs.llms.md#def-graph-vertices-edges)) or a directed graph ([Definition: Directed graph (digraph)](../chapters/graphs.llms.md#def-directed-graph)) with no parallel edges ([Definition: Parallel edges](../chapters/graphs.llms.md#def-parallel-edges)). An **[adjacency list](https://en.wiktionary.org/wiki/adjacency_list)** of $G$ [\[10\]](#ref-wikipedia_adjacency_list) lists, for each vertex $v$,
+> **Definition 8 (Adjacency list)** Let $G$ be a graph ([Definition: Graph](../chapters/graphs.llms.md#def-graph-vertices-edges)) or a directed graph ([Definition: Directed graph (digraph)](../chapters/graphs.llms.md#def-directed-graph)) with no parallel edges ([Definition: Parallel edges](../chapters/graphs.llms.md#def-parallel-edges)). An **[adjacency list](https://en.wiktionary.org/wiki/adjacency_list)** of $G$ [\[11\]](#ref-wikipedia_adjacency_list) lists, for each vertex $v$,
 >
 > - if $G$ is a graph, the neighbors of $v$ ([Definition: Adjacent vertices (neighbors)](../chapters/graphs.llms.md#def-adjacent));
 > - if $G$ is a directed graph, the vertices $u$ with an edge $(v, u)$ from $v$ to $u$.
 
 > **NOTE:**
 >
-> **Example 11 (Two adjacency lists)** The adjacency list ([Definition 7](#def-adjacency-list)) of the office graph ([Example: The office graph](../chapters/graphs.llms.md#exm-office-graph)), on the left, and of the web pages ([Example: Links between web pages](../chapters/graphs.llms.md#exm-web-links)), on the right, are
+> **Example 12 (Two adjacency lists)** The adjacency list ([Definition 8](#def-adjacency-list)) of the office graph ([Example: The office graph](../chapters/graphs.llms.md#exm-office-graph)), on the left, and of the web pages ([Example: Links between web pages](../chapters/graphs.llms.md#exm-web-links)), on the right, are
 >
 > | Vertex | Neighbors |
 > |:------:|:---------:|
@@ -287,7 +307,7 @@ Last modified: 2026-12-28 16:10:54 (PST)
 
 > **NOTE:**
 >
-> **Definition 8 (Adjacency matrix)** Let $G$ be a graph ([Definition: Graph](../chapters/graphs.llms.md#def-graph-vertices-edges)) or a directed graph ([Definition: Directed graph (digraph)](../chapters/graphs.llms.md#def-directed-graph)), and list its vertices in a chosen order as $v_1, \ldots, v_n$. The **adjacency matrix** of $G$ is the $n \times n$ [matrix](https://morrison-lab.github.io/lads/linear-algebra-matrices.html#def-matrix) $A_G$ whose entry $a_{ij}$ in row $i$ and column $j$ is [\[11\]](#ref-wiktionary_adjacency_matrix), [\[12\]](#ref-wikipedia_adjacency_matrix):
+> **Definition 9 (Adjacency matrix)** Let $G$ be a graph ([Definition: Graph](../chapters/graphs.llms.md#def-graph-vertices-edges)) or a directed graph ([Definition: Directed graph (digraph)](../chapters/graphs.llms.md#def-directed-graph)), and list its vertices in a chosen order as $v_1, \ldots, v_n$. The **adjacency matrix** of $G$ is the $n \times n$ [matrix](https://morrison-lab.github.io/lads/linear-algebra-matrices.html#def-matrix) $A_G$ whose entry $a_{ij}$ in row $i$ and column $j$ is [\[12\]](#ref-wiktionary_adjacency_matrix), [\[13\]](#ref-wikipedia_adjacency_matrix):
 >
 > - if $G$ is a graph, the number of edges with endpoints $v_i$ and $v_j$;
 > - if $G$ is a directed graph, the number of edges from $v_i$ to $v_j$.
@@ -296,7 +316,7 @@ Last modified: 2026-12-28 16:10:54 (PST)
 
 > **NOTE:**
 >
-> **Example 12 (The adjacency matrix of the office graph)** With its vertices in the order $a, b, c, d, e, f$, the office graph ([Example: The office graph](../chapters/graphs.llms.md#exm-office-graph)) has the adjacency matrix ([Definition 8](#def-adjacency-matrix))
+> **Example 13 (The adjacency matrix of the office graph)** With its vertices in the order $a, b, c, d, e, f$, the office graph ([Example: The office graph](../chapters/graphs.llms.md#exm-office-graph)) has the adjacency matrix ([Definition 9](#def-adjacency-matrix))
 >
 > $$A_G =
 > \begin{bmatrix}
@@ -317,7 +337,7 @@ Last modified: 2026-12-28 16:10:54 (PST)
 
 > **NOTE:**
 >
-> **Example 13 (Counting parallel edges)** With its vertices in the order $A, B, C, D$, the bridge graph of [Example: The bridges of Königsberg](../chapters/graphs.llms.md#exm-konigsberg) has the adjacency matrix ([Definition 8](#def-adjacency-matrix))
+> **Example 14 (Counting parallel edges)** With its vertices in the order $A, B, C, D$, the bridge graph of [Example: The bridges of Königsberg](../chapters/graphs.llms.md#exm-konigsberg) has the adjacency matrix ([Definition 9](#def-adjacency-matrix))
 >
 > $$\begin{bmatrix}
 > 0 & 2 & 2 & 1
@@ -333,7 +353,7 @@ Last modified: 2026-12-28 16:10:54 (PST)
 
 > **NOTE:**
 >
-> **Example 14 (The adjacency matrix of a directed graph)** With its vertices in the order home, about, blog, contact, the directed graph of [Example: Links between web pages](../chapters/graphs.llms.md#exm-web-links) has the adjacency matrix ([Definition 8](#def-adjacency-matrix))
+> **Example 15 (The adjacency matrix of a directed graph)** With its vertices in the order home, about, blog, contact, the directed graph of [Example: Links between web pages](../chapters/graphs.llms.md#exm-web-links) has the adjacency matrix ([Definition 9](#def-adjacency-matrix))
 >
 > $$\begin{bmatrix}
 > 0 & 1 & 1 & 0
@@ -349,13 +369,13 @@ Last modified: 2026-12-28 16:10:54 (PST)
 
 > **NOTE:**
 >
-> *Remark 2* (What the adjacency matrix shows). Let $A_G = (a_{ij})$ be the adjacency matrix ([Definition 8](#def-adjacency-matrix)) of $G$.
+> *Remark 2* (What the adjacency matrix shows). Let $A_G = (a_{ij})$ be the adjacency matrix ([Definition 9](#def-adjacency-matrix)) of $G$.
 >
 > - If $G$ is a graph, then $a_{ij} = a_{ji}$ for all $i$ and $j$, since an edge with endpoints $v_i$ and $v_j$ has endpoints $v_j$ and $v_i$.
-> - If $G$ is a graph with no loops ([Definition: Loop](../chapters/graphs.llms.md#def-graph-loop)), then row $i$ adds up to $\deg(v_i)$ ([Definition: Degree](../chapters/graphs.llms.md#def-degree)). Some books put 2 on the diagonal for each loop [\[12\]](#ref-wikipedia_adjacency_matrix), which makes the rows add up to the degrees even with loops.
+> - If $G$ is a graph with no loops ([Definition: Loop](../chapters/graphs.llms.md#def-graph-loop)), then row $i$ adds up to $\deg(v_i)$ ([Definition: Degree](../chapters/graphs.llms.md#def-degree)). Some books put 2 on the diagonal for each loop [\[13\]](#ref-wikipedia_adjacency_matrix), which makes the rows add up to the degrees even with loops.
 > - If $G$ is a directed graph, then row $i$ adds up to the out-degree $\deg^+(v_i)$ ([Definition: Out-degree](../chapters/graphs.llms.md#def-out-degree)), and column $i$ adds up to the in-degree $\deg^-(v_i)$ ([Definition: In-degree](../chapters/graphs.llms.md#def-in-degree)).
 >
-> An adjacency list ([Definition 7](#def-adjacency-list)) of a graph with no loops has $2 {\mathopen{}\left|E\right|\mathclose{}}$ entries, by [Theorem: The handshake theorem](../chapters/graphs.llms.md#thm-handshake), and an adjacency matrix has $n^2$ entries. When there are few edges, as in [Exercise 4](#exr-list-or-table), the list is shorter. When most pairs of vertices are adjacent, the matrix is about as long, and it answers “are $v_i$ and $v_j$ adjacent?” with a single entry.
+> An adjacency list ([Definition 8](#def-adjacency-list)) of a graph with no loops has $2 {\mathopen{}\left|E\right|\mathclose{}}$ entries, by [Theorem: The handshake theorem](../chapters/graphs.llms.md#thm-handshake), and an adjacency matrix has $n^2$ entries. When there are few edges, as in [Exercise 4](#exr-list-or-table), the list is shorter. When most pairs of vertices are adjacent, the matrix is about as long, and it answers “are $v_i$ and $v_j$ adjacent?” with a single entry.
 
 # Definitions on this page
 
@@ -365,8 +385,9 @@ Last modified: 2026-12-28 16:10:54 (PST)
 - [Definition 4 (Subgraph)](#def-subgraph)
 - [Definition 5 (Induced subgraph)](#def-induced-subgraph)
 - [Definition 6 (Graph isomorphism)](#def-isomorphism)
-- [Definition 7 (Adjacency list)](#def-adjacency-list)
-- [Definition 8 (Adjacency matrix)](#def-adjacency-matrix)
+- [Definition 7 (Graph invariant)](#def-graph-invariant)
+- [Definition 8 (Adjacency list)](#def-adjacency-list)
+- [Definition 9 (Adjacency matrix)](#def-adjacency-matrix)
 
 # References
 
@@ -408,13 +429,17 @@ Wikipedia contributors, “Graph isomorphism — Wikipedia, the free encyclopedi
 
 \[10\]
 
-Wikipedia contributors, “Adjacency list — Wikipedia, the free encyclopedia.” 2026. Available: <https://en.wikipedia.org/wiki/Adjacency_list>
+Wikipedia contributors, “Graph property — Wikipedia, the free encyclopedia.” 2026. Available: <https://en.wikipedia.org/wiki/Graph_property>
 
 \[11\]
 
-Wiktionary contributors, “Adjacency matrix — Wiktionary, the free dictionary.” 2026. Available: <https://en.wiktionary.org/wiki/adjacency_matrix>
+Wikipedia contributors, “Adjacency list — Wikipedia, the free encyclopedia.” 2026. Available: <https://en.wikipedia.org/wiki/Adjacency_list>
 
 \[12\]
+
+Wiktionary contributors, “Adjacency matrix — Wiktionary, the free dictionary.” 2026. Available: <https://en.wiktionary.org/wiki/adjacency_matrix>
+
+\[13\]
 
 Wikipedia contributors, “Adjacency matrix — Wikipedia, the free encyclopedia.” 2026. Available: <https://en.wikipedia.org/wiki/Adjacency_matrix>
 
