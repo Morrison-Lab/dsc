@@ -6,7 +6,7 @@ Roots, parents and children, leaves, subtrees, levels and height, counting edges
 
 Published
 
-Last modified: 2026-12-29 20:01:18 (PST)
+Last modified: 2026-12-30 14:14:08 (PST)
 
 > **NOTE:**
 >
@@ -392,7 +392,7 @@ Last modified: 2026-12-29 20:01:18 (PST)
 
 > **NOTE:**
 >
-> **Theorem 4 (An** $m$-ary tree of height $h$ has at most $m^h$ leaves) Let $m$ be a [positive integer](https://morrison-lab.github.io/mcs/chapters/divisibility.html#def-positive-integer), and let $T$ be an $m$-ary tree of [height](#def-tree-height) $h$. The number of [leaves](#def-tree-leaf) of $T$ is at most $m$ to the power of its height. If $T$ has $l$ leaves, then
+> **Theorem 4 (An** $m$-ary tree of height $h$ has at most $m^h$ leaves) Let $m$ be a [positive integer](https://morrison-lab.github.io/mcs/chapters/sets.html#def-positive-integer), and let $T$ be an $m$-ary tree of [height](#def-tree-height) $h$. The number of [leaves](#def-tree-leaf) of $T$ is at most $m$ to the power of its height. If $T$ has $l$ leaves, then
 >
 > $$l \le m^h.
 > \tag{3}$$

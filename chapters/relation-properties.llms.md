@@ -6,7 +6,7 @@ Reflexive, symmetric, antisymmetric and transitive relations, and checking them 
 
 Published
 
-Last modified: 2026-12-29 20:01:18 (PST)
+Last modified: 2026-12-30 14:14:08 (PST)
 
 > **NOTE:**
 >
@@ -146,7 +146,7 @@ Last modified: 2026-12-29 20:01:18 (PST)
 >
 > - The [relation](https://morrison-lab.github.io/mcs/chapters/functions.html#def-relation) $\le$ on $\mathbb{R}$ is a [partial order](#def-partial-order). It is [reflexive](#def-reflexive) by [Example 3](#exm-reflexive) and [transitive](#def-transitive) by [Example 7](#exm-transitive). It is [antisymmetric](#def-antisymmetric), since $a \le b$ and $b \le a$ together give $a = b$.
 > - For a set $U$, the relation $\subseteq$ ([Definition 1 in Subsets (Mathematics for Computational Sciences)](https://morrison-lab.github.io/mcs/chapters/subsets.html#def-subset)) on the power set ${\mathcal{P}\mathopen{}\left(U\right)\mathclose{}}$ ([Definition 12 in Subsets (Mathematics for Computational Sciences)](https://morrison-lab.github.io/mcs/chapters/subsets.html#def-power-set)) is a partial order. It is reflexive by [Theorem 3 in Subsets (Mathematics for Computational Sciences)](https://morrison-lab.github.io/mcs/chapters/subsets.html#thm-subset-reflexive), transitive by [Theorem 1 in Proofs with Sets (Mathematics for Computational Sciences)](https://morrison-lab.github.io/mcs/chapters/set-proofs.html#thm-subset-transitive), and antisymmetric by [Example 6](#exm-antisymmetric-or-not).
-> - The relation “divides” ([Definition 7 in Divisibility (Mathematics for Computational Sciences)](https://morrison-lab.github.io/mcs/chapters/divisibility.html#def-divides)) on ${\mathbb{Z}_{> 0}}$ is a partial order. Every positive integer $a$ divides itself, since $a = 1 \cdot a$. If $a \mid b$ for positive integers $a$ and $b$, then $b = k a$ for some positive integer $k$, so $a \le k a = b$. So if $a \mid b$ and $b \mid a$, then $a \le b$ and $b \le a$, which give $a = b$. If $a \mid b$ and $b \mid c$, let $j$ and $k$ be integers with $b = j a$ and $c = k b$. Then $c = (k j) a$, so $a \mid c$.
+> - The relation “divides” ([Definition 2 in Divisibility (Mathematics for Computational Sciences)](https://morrison-lab.github.io/mcs/chapters/divisibility.html#def-divides)) on ${\mathbb{Z}_{> 0}}$ is a partial order. Every positive integer $a$ divides itself, since $a = 1 \cdot a$. If $a \mid b$ for positive integers $a$ and $b$, then $b = k a$ for some positive integer $k$, so $a \le k a = b$. So if $a \mid b$ and $b \mid a$, then $a \le b$ and $b \le a$, which give $a = b$. If $a \mid b$ and $b \mid c$, let $j$ and $k$ be integers with $b = j a$ and $c = k b$. Then $c = (k j) a$, so $a \mid c$.
 > - The relation $<$ on $\mathbb{R}$ is not a partial order, since it is not reflexive ([Example 3](#exm-reflexive)).
 > - The relation $B$ of [Example: The relation “beats”](../chapters/relations.llms.md#exm-beats) is not a partial order, since it is not reflexive ([Example 2](#exm-reflexive-or-not)).
 
