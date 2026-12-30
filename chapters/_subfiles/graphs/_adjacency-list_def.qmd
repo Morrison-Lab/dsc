@@ -2,7 +2,7 @@
 #### Adjacency list
 
 Let $G$ be a [graph](#def-graph-vertices-edges) or a [directed graph](#def-directed-graph) with no [parallel edges](#def-parallel-edges).
-An **[adjacency list](https://en.wiktionary.org/wiki/adjacency_list)** of $G$ [@wikipedia_adjacency_list] is a [list](@mcs:def-list) that gives,
+An **[adjacency list](https://en.wiktionary.org/wiki/adjacency_list)** of $G$ is a [list](@mcs:def-list) [@wikipedia_adjacency_list] that gives,
 for each [vertex](#def-graph-vertices-edges) $v$,
 
 - if $G$ is a graph, the [neighbors](#def-adjacent) of $v$;
