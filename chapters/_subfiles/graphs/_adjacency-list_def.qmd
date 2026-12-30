@@ -2,10 +2,12 @@
 #### Adjacency list
 
 Let $G$ be a [graph](#def-graph-vertices-edges) or a [directed graph](#def-directed-graph) with no [parallel edges](#def-parallel-edges).
-An **[adjacency list](https://en.wiktionary.org/wiki/adjacency_list)** of $G$ is a [list](@mcs:def-list) [@wikipedia_adjacency_list] that gives,
+An **adjacency list** of $G$ is a [list](@mcs:def-list) that gives,
 for each [vertex](#def-graph-vertices-edges) $v$,
 
 - if $G$ is a graph, the [neighbors](#def-adjacent) of $v$;
-- if $G$ is a directed graph, the vertices $u$ with an [edge](#def-graph-vertices-edges) $(v, u)$ from $v$ to $u$.
+- if $G$ is a directed graph, the vertices $u$ with an [edge](#def-graph-vertices-edges) $(v, u)$ from $v$ to $u$
+  [@wiktionary_adjacency_list;
+  @wikipedia_adjacency_list].
 
 :::

@@ -2,11 +2,13 @@
 #### Extended transition function
 
 Let $M = (S, \Sigma, \delta, s_0)$ be a [state machine](#def-state-machine).
-Its **[extended transition function](https://en.wikipedia.org/wiki/Extended_transition_function)** $\delta^* : S \times \Sigma^* \to S$ [@wikipedia_deterministic_finite_automaton]
-is the [function](@mcs:def-function) that gives the state that $M$ reaches from a state $s$ by reading a [string](@mcs:def-string) $w \in \Sigma^*$.
+Its **extended transition function** $\delta^* : S \times \Sigma^* \to S$
+is the [function](@mcs:def-function) that gives the state that $M$ reaches from a state $s$ by reading a [string](@mcs:def-string) $w \in \Sigma^*$
+[@wikipedia_extended_transition_function;
+@wikipedia_deterministic_finite_automaton].
 It is defined recursively, following the [recursive definition](@mcs:def-recursive-definition) of $\Sigma^*$:
 
-- [base case](@mcs:def-proof-by-induction): $\delta^*(s, \lambda) = s$;
+- [base case](@mcs:def-recursive-definition): $\delta^*(s, \lambda) = s$;
 - recursive rule: if $w \in \Sigma^*$ and $x \in \Sigma$, then $\delta^*(s, w x) = \delta\paren{\delta^*(s, w), x}$.
 
 :::

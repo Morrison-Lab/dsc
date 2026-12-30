@@ -2,9 +2,11 @@
 #### Directed graph of a relation
 
 Let $R$ be a [relation on a set](#rem-relation-on-set) $A$.
-The **[directed graph](https://en.wiktionary.org/wiki/directed_graph)** of $R$ [@wikipedia_directed_graph]
+<!-- local-definition-ok: the directed graph of a relation is a drawing of the relation; def-directed-graph is the structure of vertices and edges, defined later on the Graphs page -->
+The **directed graph** of $R$
 is a diagram that draws each [element](@mcs:def-element) of $A$ once, as a labeled point,
-with an arrow from $a$ to $b$ for each [pair](@mcs:def-ordered-pair) $(a, b) \in R$.
+with an arrow from $a$ to $b$ for each [pair](@mcs:def-ordered-pair) $(a, b) \in R$
+[@wikipedia_directed_graph].
 A pair $(a, a)$ is drawn as an arrow that leaves $a$ and comes back to $a$. <!-- check-term-links: allow: leaves is the verb, not the leaves of a tree -->
 
 :::
