@@ -9,7 +9,7 @@ A **state machine** $M = (S, \Sigma, \delta, s_0)$ is a [4-tuple](@mcs:def-tuple
   called the *transition function*;
 - an *initial state* $s_0 \in S$.
 
-We write
+We [denote](@mcs:def-denotes) the state machine by
 
 $$
 M = (S, \Sigma, \delta, s_0).

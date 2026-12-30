@@ -10,7 +10,7 @@ together with the endpoints of each edge
 - $E$ is a finite set, whose elements are called the *edges* of $G$; <!-- check-informal-definitions: allow: the vertex and edge sets are parts of the pair this div defines, and the pages link #def-graph-vertices-edges for them -->
 - each edge has a set of one or two vertices, called the *endpoints* of the edge.
 
-We write
+We [denote](@mcs:def-denotes) the graph by
 
 $$
 G = (V, E).
