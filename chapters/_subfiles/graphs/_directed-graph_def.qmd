@@ -1,6 +1,8 @@
 ::: {#def-directed-graph}
 #### Directed graph (digraph)
 
+<!-- def-prose-ok: the opening sentence names the pair $(V, E)$; a display of it would push the slide past one screen until the div is split (dsc#141) -->
+
 <!-- local-definition-ok: this is the structure of vertices and edges; def-relation-digraph is the drawing of a relation, defined earlier on the Relations page -->
 
 A **directed graph**, or **digraph**, $G$ is an [ordered pair](@mcs:def-ordered-pair) $(V, E)$ of [sets](@mcs:def-set),
@@ -10,15 +12,9 @@ together with where each [edge](#def-graph-vertices-edges) starts and ends [@wik
 - $E$ is a finite set of edges;
 - each edge has a vertex where it *starts* and a vertex where it *ends*.
 
-We [denote](@mcs:def-denotes) the directed graph by
-
-$$
-G = (V, E).
-$$ {#eq-digraph}
-
 An edge that starts at $u$ and ends at $v$ goes *from* $u$ *to* $v$.
 Two different edges of a directed graph are [parallel edges](#def-parallel-edges) if they start at the same vertex and end at the same vertex.
-When $G$ has no parallel edges, we denote each edge from $u$ to $v$ by the ordered pair $(u, v)$.
+When $G$ has no parallel edges, we [denote](@mcs:def-denotes) each edge from $u$ to $v$ by the ordered pair $(u, v)$.
 An edge that starts and ends at the same vertex is a [loop](#def-graph-loop).
 
 :::
