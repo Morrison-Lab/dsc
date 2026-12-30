@@ -6,7 +6,7 @@ Relations between sets, and three ways to draw them
 
 Published
 
-Last modified: 2026-12-29 20:06:40 (PST)
+Last modified: 2026-12-29 20:22:13 (PST)
 
 What this page builds on in CSCI 201: arrows lead from earlier topics to this page's topics, in bold. A solid arrow joins two CSCI 201 topics in the order the notes teach them. A dashed arrow is an inferred link: the later topic uses the earlier one, but no syllabus or catalog description links them. Each box's color names the notes site that teaches it: blue for Math for Computer Science and orange for Discrete Structures for Computing. See the [full topic map](https://morrison-lab.github.io/csci201/chapters/topic-map.html).
 
@@ -121,7 +121,9 @@ flowchart TB
 
 > **NOTE:**
 >
-> **Definition 2 (Arrow diagram)** Let $R$ be a [relation from a set](#def-binary-relation) $A$ to a set $B$. The **arrow diagram** of $R$ is a diagram that draws the [elements](https://morrison-lab.github.io/mcs/chapters/sets.html#def-element) of $A$ in one column and the elements of $B$ in another, with an arrow from $a$ to $b$ for each [pair](https://morrison-lab.github.io/mcs/chapters/cartesian-products.html#def-ordered-pair) $(a, b) \in R$ [\[3\]](#ref-wiktionary_arrow), [\[4\]](#ref-wiktionary_diagram).
+> **Definition 2 (Arrow diagram)**  
+>
+> Let $R$ be a [relation from a set](#def-binary-relation) $A$ to a set $B$. The **arrow diagram** of $R$ is a diagram that draws the [elements](https://morrison-lab.github.io/mcs/chapters/sets.html#def-element) of $A$ in one column and the elements of $B$ in another, with an arrow from $a$ to $b$ for each [pair](https://morrison-lab.github.io/mcs/chapters/cartesian-products.html#def-ordered-pair) $(a, b) \in R$ [\[3\]](#ref-wiktionary_arrow), [\[4\]](#ref-wiktionary_diagram).
 
 > **NOTE:**
 >
@@ -133,7 +135,9 @@ flowchart TB
 
 > **NOTE:**
 >
-> **Definition 3 (Directed graph of a relation)** Let $R$ be a [relation on a set](#rem-relation-on-set) $A$. The **directed graph** of $R$ is a diagram that draws each [element](https://morrison-lab.github.io/mcs/chapters/sets.html#def-element) of $A$ once, as a labeled point, with an arrow from $a$ to $b$ for each [pair](https://morrison-lab.github.io/mcs/chapters/cartesian-products.html#def-ordered-pair) $(a, b) \in R$ [\[5\]](#ref-wikipedia_directed_graph). A pair $(a, a)$ is drawn as an arrow that leaves $a$ and comes back to $a$.
+> **Definition 3 (Directed graph of a relation)**  
+>
+> Let $R$ be a [relation on a set](#rem-relation-on-set) $A$. The **directed graph** of $R$ is a diagram that draws each [element](https://morrison-lab.github.io/mcs/chapters/sets.html#def-element) of $A$ once, as a labeled point, with an arrow from $a$ to $b$ for each [pair](https://morrison-lab.github.io/mcs/chapters/cartesian-products.html#def-ordered-pair) $(a, b) \in R$ [\[5\]](#ref-wikipedia_directed_graph). A pair $(a, a)$ is drawn as an arrow that leaves $a$ and comes back to $a$.
 
 > **NOTE:**
 >

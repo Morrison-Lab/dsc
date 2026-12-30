@@ -6,7 +6,7 @@ Reflexive, symmetric, antisymmetric and transitive relations, and checking them 
 
 Published
 
-Last modified: 2026-12-29 20:06:40 (PST)
+Last modified: 2026-12-29 20:22:13 (PST)
 
 > **NOTE:**
 >
@@ -176,7 +176,9 @@ Last modified: 2026-12-29 20:06:40 (PST)
 
 > **NOTE:**
 >
-> **Definition 7 (Hasse diagram)** Let $R$ be a [partial order](#def-partial-order) on a [finite set](https://morrison-lab.github.io/mcs/chapters/cardinality.html#def-finite-set) $S$. For distinct [elements](https://morrison-lab.github.io/mcs/chapters/sets.html#def-element) $a$ and $b$ of $S$ with ${a} \mathrel{R} {b}$, say that $a$ is below $b$. The **Hasse diagram** of $R$ is a diagram that draws each element of $S$ as a point, with each element higher on the page than every element below it [\[9\]](#ref-wiktionary_hasse_diagram). It draws a line from $a$ up to $b$ [exactly when](https://morrison-lab.github.io/mcs/chapters/propositional-logic.html#def-iff) $a$ is below $b$ and no element $c$ of $S$ has $a$ below $c$ and $c$ below $b$.
+> **Definition 7 (Hasse diagram)**  
+>
+> Let $R$ be a [partial order](#def-partial-order) on a [finite set](https://morrison-lab.github.io/mcs/chapters/cardinality.html#def-finite-set) $S$. For distinct [elements](https://morrison-lab.github.io/mcs/chapters/sets.html#def-element) $a$ and $b$ of $S$ with ${a} \mathrel{R} {b}$, say that $a$ is below $b$. The **Hasse diagram** of $R$ is a diagram that draws each element of $S$ as a point, with each element higher on the page than every element below it [\[9\]](#ref-wiktionary_hasse_diagram). It draws a line from $a$ up to $b$ [exactly when](https://morrison-lab.github.io/mcs/chapters/propositional-logic.html#def-iff) $a$ is below $b$ and no element $c$ of $S$ has $a$ below $c$ and $c$ below $b$.
 
 > **NOTE:**
 >

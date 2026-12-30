@@ -6,7 +6,7 @@ Complete, cycle and bipartite graphs, subgraphs and induced subgraphs, isomorphi
 
 Published
 
-Last modified: 2026-12-29 20:06:40 (PST)
+Last modified: 2026-12-29 20:22:13 (PST)
 
 > **NOTE:**
 >
@@ -278,7 +278,9 @@ Last modified: 2026-12-29 20:06:40 (PST)
 
 > **NOTE:**
 >
-> **Definition 8 (Adjacency list)** Let $G$ be a [graph](../chapters/graphs.llms.md#def-graph-vertices-edges) or a [directed graph](../chapters/graphs.llms.md#def-directed-graph) with no [parallel edges](../chapters/graphs.llms.md#def-parallel-edges). An **adjacency list** of $G$ is a [list](https://morrison-lab.github.io/mcs/chapters/recursion.html#def-list) that gives, for each [vertex](../chapters/graphs.llms.md#def-graph-vertices-edges) $v$,
+> **Definition 8 (Adjacency list)**  
+>
+> Let $G$ be a [graph](../chapters/graphs.llms.md#def-graph-vertices-edges) or a [directed graph](../chapters/graphs.llms.md#def-directed-graph) with no [parallel edges](../chapters/graphs.llms.md#def-parallel-edges). An **adjacency list** of $G$ is a [list](https://morrison-lab.github.io/mcs/chapters/recursion.html#def-list) that gives, for each [vertex](../chapters/graphs.llms.md#def-graph-vertices-edges) $v$,
 >
 > - if $G$ is a graph, the [neighbors](../chapters/graphs.llms.md#def-adjacent) of $v$;
 > - if $G$ is a directed graph, the vertices $u$ with an [edge](../chapters/graphs.llms.md#def-graph-vertices-edges) $(v, u)$ from $v$ to $u$ [\[11\]](#ref-wiktionary_adjacency_list), [\[12\]](#ref-wikipedia_adjacency_list).

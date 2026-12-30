@@ -6,7 +6,7 @@ State machines and their state diagrams, and runs
 
 Published
 
-Last modified: 2026-12-29 20:06:40 (PST)
+Last modified: 2026-12-29 20:22:13 (PST)
 
 > **NOTE:**
 >
@@ -68,6 +68,11 @@ Last modified: 2026-12-29 20:06:40 (PST)
 > - an [alphabet](https://morrison-lab.github.io/mcs/chapters/recursion.html#def-alphabet) $\Sigma$, whose symbols are called *inputs*;
 > - a [function](https://morrison-lab.github.io/mcs/chapters/functions.html#def-function) $\delta : S \times \Sigma \to S$ on the [Cartesian product](https://morrison-lab.github.io/mcs/chapters/cartesian-products.html#def-cartesian-product) $S \times \Sigma$, called the *transition function*;
 > - an *initial state* $s_0 \in S$.
+>
+> We [denote](https://morrison-lab.github.io/mcs/chapters/expressions-algorithms.html#def-denotes) the state machine by
+>
+> $$M = (S, \Sigma, \delta, s_0).
+> \tag{1}$$
 >
 > When $M$ is in state $s$ and reads the input $x$, it moves to the state $\delta(s, x)$. Names and [tuples](https://morrison-lab.github.io/mcs/chapters/cartesian-products.html#def-tuple) for these machines vary between sources: for example, the finite-state machines of [\[6\]](#ref-wikipedia_finite_state_machine) also carry a [set](https://morrison-lab.github.io/mcs/chapters/sets.html#def-set) of final states in the tuple.
 
@@ -175,7 +180,9 @@ Last modified: 2026-12-29 20:06:40 (PST)
 
 > **NOTE:**
 >
-> **Definition 4 (Extended transition function)** Let $M = (S, \Sigma, \delta, s_0)$ be a [state machine](#def-state-machine). Its **extended transition function** $\delta^* : S \times \Sigma^* \to S$ is the [function](https://morrison-lab.github.io/mcs/chapters/functions.html#def-function) that gives the state that $M$ reaches from a state $s$ by reading a [string](https://morrison-lab.github.io/mcs/chapters/recursion.html#def-string) $w \in \Sigma^*$ [\[8\]](#ref-wikipedia_deterministic_finite_automaton), [\[9\]](#ref-wikipedia_extended_transition_function). It is defined recursively, following the [recursive definition](https://morrison-lab.github.io/mcs/chapters/recursion.html#def-recursive-definition) of $\Sigma^*$:
+> **Definition 4 (Extended transition function)**  
+>
+> Let $M = (S, \Sigma, \delta, s_0)$ be a [state machine](#def-state-machine). Its **extended transition function** $\delta^* : S \times \Sigma^* \to S$ is the [function](https://morrison-lab.github.io/mcs/chapters/functions.html#def-function) that gives the state that $M$ reaches from a state $s$ by reading a [string](https://morrison-lab.github.io/mcs/chapters/recursion.html#def-string) $w \in \Sigma^*$ [\[8\]](#ref-wikipedia_deterministic_finite_automaton), [\[9\]](#ref-wikipedia_extended_transition_function). It is defined recursively, following the [recursive definition](https://morrison-lab.github.io/mcs/chapters/recursion.html#def-recursive-definition) of $\Sigma^*$:
 >
 > - [base case](https://morrison-lab.github.io/mcs/chapters/recursion.html#def-recursive-definition): $\delta^*(s, \lambda) = s$;
 > - recursive rule: if $w \in \Sigma^*$ and $x \in \Sigma$, then $\delta^*(s, w x) = \delta\mathopen{}\left(\delta^*(s, w), x\right)\mathclose{}$.
@@ -235,7 +242,7 @@ Last modified: 2026-12-29 20:06:40 (PST)
 > **Theorem 2 (Exactly one walk from a state spells a given string, and its vertices are the run)** Let $M = (S, \Sigma, \delta, s_0)$ be a [state machine](#def-state-machine), let $s \in S$, and let $w = x_1 \cdots x_n$ be a string over $\Sigma$. In the [state diagram](#def-state-diagram) of $M$, there is exactly one [walk](../chapters/walks.llms.md#def-walk) $v_0, e_1, v_1, \ldots, e_n, v_n$ from $s$ in which each [edge](../chapters/graphs.llms.md#def-graph-vertices-edges) $e_i$ is labeled $x_i$, and its [vertices](../chapters/graphs.llms.md#def-graph-vertices-edges) are the [run](#def-run) of $M$ on $w$ from $s$:
 >
 > $$v_0 = s, \qquad v_i = \delta(v_{i - 1}, x_i) \quad \text{for } i = 1, \ldots, n.
-> \tag{1}$$
+> \tag{2}$$
 
 > **NOTE:**
 >
