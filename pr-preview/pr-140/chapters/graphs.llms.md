@@ -6,7 +6,7 @@ Vertices and edges, loops and parallel edges, directed graphs, and degree
 
 Published
 
-Last modified: 2026-12-29 20:22:13 (PST)
+Last modified: 2026-12-29 20:34:32 (PST)
 
 What this page builds on in CSCI 201: arrows lead from earlier topics to this page's topics, in bold. A solid arrow joins two CSCI 201 topics in the order the notes teach them. See the [full topic map](https://morrison-lab.github.io/csci201/chapters/topic-map.html).
 
@@ -59,16 +59,13 @@ flowchart TB
 
 > **NOTE:**
 >
-> **Definition 1 (Graph)** A **graph** $G$ is an [ordered pair](https://morrison-lab.github.io/mcs/chapters/cartesian-products.html#def-ordered-pair) $(V, E)$ of [sets](https://morrison-lab.github.io/mcs/chapters/sets.html#def-set), together with the endpoints of each edge [\[1\]](#ref-wiktionary_graph), [\[2\]](#ref-wikipedia_graph_discrete_mathematics):
+> **Definition 1 (Graph)**  
+>
+> A **graph** $G$ is an [ordered pair](https://morrison-lab.github.io/mcs/chapters/cartesian-products.html#def-ordered-pair) $(V, E)$ of [sets](https://morrison-lab.github.io/mcs/chapters/sets.html#def-set), together with the endpoints of each edge [\[1\]](#ref-wiktionary_graph), [\[2\]](#ref-wikipedia_graph_discrete_mathematics):
 >
 > - $V$ is a nonempty [finite set](https://morrison-lab.github.io/mcs/chapters/cardinality.html#def-finite-set), whose [elements](https://morrison-lab.github.io/mcs/chapters/sets.html#def-element) are called the *vertices* of $G$;
 > - $E$ is a finite set, whose elements are called the *edges* of $G$;
 > - each edge has a set of one or two vertices, called the *endpoints* of the edge.
->
-> We [denote](https://morrison-lab.github.io/mcs/chapters/expressions-algorithms.html#def-denotes) the graph by
->
-> $$G = (V, E).
-> \tag{1}$$
 >
 > An edge *joins* its endpoints. To stress that its edges have no direction, $G$ is also called an *undirected* graph.
 
@@ -157,12 +154,7 @@ flowchart TB
 > - $E$ is a finite set of edges;
 > - each edge has a vertex where it *starts* and a vertex where it *ends*.
 >
-> We [denote](https://morrison-lab.github.io/mcs/chapters/expressions-algorithms.html#def-denotes) the directed graph by
->
-> $$G = (V, E).
-> \tag{2}$$
->
-> An edge that starts at $u$ and ends at $v$ goes *from* $u$ *to* $v$. Two different edges of a directed graph are [parallel edges](#def-parallel-edges) if they start at the same vertex and end at the same vertex. When $G$ has no parallel edges, we denote each edge from $u$ to $v$ by the ordered pair $(u, v)$. An edge that starts and ends at the same vertex is a [loop](#def-graph-loop).
+> An edge that starts at $u$ and ends at $v$ goes *from* $u$ *to* $v$. Two different edges of a directed graph are [parallel edges](#def-parallel-edges) if they start at the same vertex and end at the same vertex. When $G$ has no parallel edges, we [denote](https://morrison-lab.github.io/mcs/chapters/expressions-algorithms.html#def-denotes) each edge from $u$ to $v$ by the ordered pair $(u, v)$. An edge that starts and ends at the same vertex is a [loop](#def-graph-loop).
 
 > **NOTE:**
 >
@@ -299,7 +291,7 @@ flowchart TB
 > **Theorem 2 (Every simple graph with at least two vertices has two vertices of the same degree)** Every [simple graph](#def-simple-graph) with at least two vertices has two different vertices with the same [degree](#def-degree). If $G = (V, E)$ is a simple graph with at least two vertices, then
 >
 > $$\exists u, v \in V : (u \ne v) \land (\deg(u) = \deg(v)).
-> \tag{3}$$
+> \tag{1}$$
 
 > **NOTE:**
 >
