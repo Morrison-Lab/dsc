@@ -6,7 +6,7 @@ Reflexive, symmetric, antisymmetric and transitive relations, and checking them 
 
 Published
 
-Last modified: 2026-12-29 18:40:14 (PST)
+Last modified: 2026-12-29 20:01:18 (PST)
 
 > **NOTE:**
 >
@@ -68,7 +68,7 @@ Last modified: 2026-12-29 18:40:14 (PST)
 
 > **NOTE:**
 >
-> **Definition 3 (Antisymmetric relation)** Let $R$ be a relation on a set $S$ ([Remark: A relation on a set is a set of pairs](../chapters/relations.llms.md#rem-relation-on-set)). The relation $R$ is **antisymmetric** [\[3\]](#ref-wikipedia_antisymmetric_relation) if, for all $a, b \in S$, $a \mathrel{R} b$ and $b \mathrel{R} a$ together imply $a = b$.
+> **Definition 3 (Antisymmetric relation)** Let $R$ be a [relation](https://morrison-lab.github.io/mcs/chapters/functions.html#def-relation) on a [set](https://morrison-lab.github.io/mcs/chapters/sets.html#def-set) $S$ ([Remark: A relation on a set is a set of pairs](../chapters/relations.llms.md#rem-relation-on-set)). The relation $R$ is **antisymmetric** [\[3\]](#ref-wikipedia_antisymmetric_relation) if, [for all](https://morrison-lab.github.io/mcs/chapters/predicates-quantifiers.html#def-universal-quantifier) $a, b \in S$, $a \mathrel{R} b$ and $b \mathrel{R} a$ together [imply](https://morrison-lab.github.io/mcs/chapters/propositional-logic.html#def-implies) $a = b$.
 
 > **NOTE:**
 >
