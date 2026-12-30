@@ -4,7 +4,7 @@
 Let $R$ be a [relation on a set](#rem-relation-on-set) $A$.
 The **[directed graph](https://en.wiktionary.org/wiki/directed_graph)** of $R$ [@wikipedia_directed_graph]
 is a diagram that draws each [element](@mcs:def-element) of $A$ once, as a labeled point,
-with an arrow from $a$ to $b$ for each pair $(a, b) \in R$.
-A pair $(a, a)$ is drawn as an arrow that leaves $a$ and comes back to $a$.
+with an arrow from $a$ to $b$ for each [pair](@mcs:def-ordered-pair) $(a, b) \in R$.
+A pair $(a, a)$ is drawn as an arrow that leaves $a$ and comes back to $a$. <!-- check-term-links: allow: leaves is the verb, not the leaves of a tree -->
 
 :::

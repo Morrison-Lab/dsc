@@ -1,16 +1,16 @@
 ::: {#def-directed-graph}
 #### Directed graph (digraph)
 
-A **directed graph**, or **digraph**, $G = (V, E)$ [@wikipedia_directed_graph] is an [ordered pair](@mcs:def-ordered-pair) of sets,
-together with where each edge starts and ends:
+A **directed graph**, or **digraph**, $G = (V, E)$ [@wikipedia_directed_graph] is an [ordered pair](@mcs:def-ordered-pair) of [sets](@mcs:def-set),
+together with where each [edge](#def-graph-vertices-edges) starts and ends:
 
 - $V$ is a nonempty [finite set](@mcs:def-finite-set) of [vertices](#def-graph-vertices-edges);
-- $E$ is a finite set of [edges](#def-graph-vertices-edges);
+- $E$ is a finite set of edges;
 - each edge has a vertex where it *starts* and a vertex where it *ends*.
 
 An edge that starts at $u$ and ends at $v$ goes *from* $u$ *to* $v$.
-Two different edges of a directed graph are parallel edges (@def-parallel-edges) if they start at the same vertex and end at the same vertex.
-When $G$ has no parallel edges, we write each edge from $u$ to $v$ as the ordered pair $(u, v)$ (@mcs:def-ordered-pair).
-An edge that starts and ends at the same vertex is a loop, as in @def-graph-loop.
+Two different edges of a directed graph are [parallel edges](#def-parallel-edges) if they start at the same vertex and end at the same vertex.
+When $G$ has no parallel edges, we write each edge from $u$ to $v$ as the ordered pair $(u, v)$.
+An edge that starts and ends at the same vertex is a [loop](#def-graph-loop).
 
 :::

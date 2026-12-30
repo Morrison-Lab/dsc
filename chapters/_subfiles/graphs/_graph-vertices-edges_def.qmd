@@ -1,7 +1,7 @@
 ::: {#def-graph-vertices-edges}
 #### Graph
 
-A **[graph](https://en.wiktionary.org/wiki/graph)** $G = (V, E)$ [@wikipedia_graph_discrete_mathematics] is an [ordered pair](@mcs:def-ordered-pair) of sets,
+A **[graph](https://en.wiktionary.org/wiki/graph)** $G = (V, E)$ [@wikipedia_graph_discrete_mathematics] is an [ordered pair](@mcs:def-ordered-pair) of [sets](@mcs:def-set),
 together with the endpoints of each edge:
 
 - $V$ is a nonempty [finite set](@mcs:def-finite-set), whose [elements](@mcs:def-element) are called the *vertices* of $G$;
