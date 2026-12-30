@@ -6,7 +6,7 @@ Complete, cycle and bipartite graphs, subgraphs and induced subgraphs, isomorphi
 
 Published
 
-Last modified: 2026-12-29 19:45:35 (PST)
+Last modified: 2026-12-29 20:06:40 (PST)
 
 > **NOTE:**
 >
@@ -278,10 +278,10 @@ Last modified: 2026-12-29 19:45:35 (PST)
 
 > **NOTE:**
 >
-> **Definition 8 (Adjacency list)** Let $G$ be a [graph](../chapters/graphs.llms.md#def-graph-vertices-edges) or a [directed graph](../chapters/graphs.llms.md#def-directed-graph) with no [parallel edges](../chapters/graphs.llms.md#def-parallel-edges). An **[adjacency list](https://en.wiktionary.org/wiki/adjacency_list)** of $G$ is a [list](https://morrison-lab.github.io/mcs/chapters/recursion.html#def-list) [\[11\]](#ref-wikipedia_adjacency_list) that gives, for each [vertex](../chapters/graphs.llms.md#def-graph-vertices-edges) $v$,
+> **Definition 8 (Adjacency list)** Let $G$ be a [graph](../chapters/graphs.llms.md#def-graph-vertices-edges) or a [directed graph](../chapters/graphs.llms.md#def-directed-graph) with no [parallel edges](../chapters/graphs.llms.md#def-parallel-edges). An **adjacency list** of $G$ is a [list](https://morrison-lab.github.io/mcs/chapters/recursion.html#def-list) that gives, for each [vertex](../chapters/graphs.llms.md#def-graph-vertices-edges) $v$,
 >
 > - if $G$ is a graph, the [neighbors](../chapters/graphs.llms.md#def-adjacent) of $v$;
-> - if $G$ is a directed graph, the vertices $u$ with an [edge](../chapters/graphs.llms.md#def-graph-vertices-edges) $(v, u)$ from $v$ to $u$.
+> - if $G$ is a directed graph, the vertices $u$ with an [edge](../chapters/graphs.llms.md#def-graph-vertices-edges) $(v, u)$ from $v$ to $u$ [\[11\]](#ref-wiktionary_adjacency_list), [\[12\]](#ref-wikipedia_adjacency_list).
 
 > **NOTE:**
 >
@@ -307,7 +307,7 @@ Last modified: 2026-12-29 19:45:35 (PST)
 
 > **NOTE:**
 >
-> **Definition 9 (Adjacency matrix)** Let $G$ be a graph ([Definition: Graph](../chapters/graphs.llms.md#def-graph-vertices-edges)) or a directed graph ([Definition: Directed graph (digraph)](../chapters/graphs.llms.md#def-directed-graph)), and list its vertices in a chosen order as $v_1, \ldots, v_n$. The **adjacency matrix** of $G$ is the $n \times n$ [matrix](https://morrison-lab.github.io/lads/linear-algebra-matrices.html#def-matrix) $A_G$ whose entry $a_{ij}$ in row $i$ and column $j$ is [\[12\]](#ref-wiktionary_adjacency_matrix), [\[13\]](#ref-wikipedia_adjacency_matrix):
+> **Definition 9 (Adjacency matrix)** Let $G$ be a graph ([Definition: Graph](../chapters/graphs.llms.md#def-graph-vertices-edges)) or a directed graph ([Definition: Directed graph (digraph)](../chapters/graphs.llms.md#def-directed-graph)), and list its vertices in a chosen order as $v_1, \ldots, v_n$. The **adjacency matrix** of $G$ is the $n \times n$ [matrix](https://morrison-lab.github.io/lads/linear-algebra-matrices.html#def-matrix) $A_G$ whose entry $a_{ij}$ in row $i$ and column $j$ is [\[13\]](#ref-wiktionary_adjacency_matrix), [\[14\]](#ref-wikipedia_adjacency_matrix):
 >
 > - if $G$ is a graph, the number of edges with endpoints $v_i$ and $v_j$;
 > - if $G$ is a directed graph, the number of edges from $v_i$ to $v_j$.
@@ -372,7 +372,7 @@ Last modified: 2026-12-29 19:45:35 (PST)
 > *Remark 2* (What the adjacency matrix shows). Let $A_G = (a_{ij})$ be the adjacency matrix ([Definition 9](#def-adjacency-matrix)) of $G$.
 >
 > - If $G$ is a graph, then $a_{ij} = a_{ji}$ for all $i$ and $j$, since an edge with endpoints $v_i$ and $v_j$ has endpoints $v_j$ and $v_i$.
-> - If $G$ is a graph with no loops ([Definition: Loop](../chapters/graphs.llms.md#def-graph-loop)), then row $i$ adds up to $\deg(v_i)$ ([Definition: Degree](../chapters/graphs.llms.md#def-degree)). Some books put 2 on the diagonal for each loop [\[13\]](#ref-wikipedia_adjacency_matrix), which makes the rows add up to the degrees even with loops.
+> - If $G$ is a graph with no loops ([Definition: Loop](../chapters/graphs.llms.md#def-graph-loop)), then row $i$ adds up to $\deg(v_i)$ ([Definition: Degree](../chapters/graphs.llms.md#def-degree)). Some books put 2 on the diagonal for each loop [\[14\]](#ref-wikipedia_adjacency_matrix), which makes the rows add up to the degrees even with loops.
 > - If $G$ is a directed graph, then row $i$ adds up to the out-degree $\deg^+(v_i)$ ([Definition: Out-degree](../chapters/graphs.llms.md#def-out-degree)), and column $i$ adds up to the in-degree $\deg^-(v_i)$ ([Definition: In-degree](../chapters/graphs.llms.md#def-in-degree)).
 >
 > An adjacency list ([Definition 8](#def-adjacency-list)) of a graph with no loops has $2 {\mathopen{}\left|E\right|\mathclose{}}$ entries, by [Theorem: The handshake theorem](../chapters/graphs.llms.md#thm-handshake), and an adjacency matrix has $n^2$ entries. When there are few edges, as in [Exercise 4](#exr-list-or-table), the list is shorter. When most pairs of vertices are adjacent, the matrix is about as long, and it answers “are $v_i$ and $v_j$ adjacent?” with a single entry.
@@ -433,13 +433,17 @@ Wikipedia contributors, “Graph property — Wikipedia, the free encyclopedia.�
 
 \[11\]
 
-Wikipedia contributors, “Adjacency list — Wikipedia, the free encyclopedia.” 2026. Available: <https://en.wikipedia.org/wiki/Adjacency_list>
+Wiktionary contributors, “Adjacency list — Wiktionary, the free dictionary.” 2026. Available: <https://en.wiktionary.org/wiki/adjacency_list>
 
 \[12\]
 
-Wiktionary contributors, “Adjacency matrix — Wiktionary, the free dictionary.” 2026. Available: <https://en.wiktionary.org/wiki/adjacency_matrix>
+Wikipedia contributors, “Adjacency list — Wikipedia, the free encyclopedia.” 2026. Available: <https://en.wikipedia.org/wiki/Adjacency_list>
 
 \[13\]
+
+Wiktionary contributors, “Adjacency matrix — Wiktionary, the free dictionary.” 2026. Available: <https://en.wiktionary.org/wiki/adjacency_matrix>
+
+\[14\]
 
 Wikipedia contributors, “Adjacency matrix — Wikipedia, the free encyclopedia.” 2026. Available: <https://en.wikipedia.org/wiki/Adjacency_matrix>
 

@@ -277,7 +277,7 @@
 <div class="quarto-title-authors">
 </div>
 
-  <p class="date">Last modified: 2026-12-29 19:45:35 (PST)</p>
+  <p class="date">Last modified: 2026-12-29 20:06:40 (PST)</p>
 </section>
 <section class="slide level2">
 
@@ -648,10 +648,10 @@ Figure&nbsp;6: Two <a href="#/def-isomorphism">isomorphic</a> <a href="../chapte
 <section class="slide level2">
 
 <div id="def-adjacency-list" class="theorem definition">
-<p><span class="theorem-title"><strong>Definition 8 (Adjacency list)</strong></span> Let <span class="math inline">\(G\)</span> be a <a href="../chapters/graphs.html#def-graph-vertices-edges">graph</a> or a <a href="../chapters/graphs.html#def-directed-graph">directed graph</a> with no <a href="../chapters/graphs.html#def-parallel-edges">parallel edges</a>. An <strong><a href="https://en.wiktionary.org/wiki/adjacency_list">adjacency list</a></strong> of <span class="math inline">\(G\)</span> is a <a href="https://morrison-lab.github.io/mcs/chapters/recursion.html#def-list" class="cross-site-xref">list</a> <span class="citation" data-cites="wikipedia_adjacency_list"><a href="#/references" role="doc-biblioref" onclick="">[11]</a></span> that gives, for each <a href="../chapters/graphs.html#def-graph-vertices-edges">vertex</a> <span class="math inline">\(v\)</span>,</p>
+<p><span class="theorem-title"><strong>Definition 8 (Adjacency list)</strong></span> Let <span class="math inline">\(G\)</span> be a <a href="../chapters/graphs.html#def-graph-vertices-edges">graph</a> or a <a href="../chapters/graphs.html#def-directed-graph">directed graph</a> with no <a href="../chapters/graphs.html#def-parallel-edges">parallel edges</a>. An <strong>adjacency list</strong> of <span class="math inline">\(G\)</span> is a <a href="https://morrison-lab.github.io/mcs/chapters/recursion.html#def-list" class="cross-site-xref">list</a> that gives, for each <a href="../chapters/graphs.html#def-graph-vertices-edges">vertex</a> <span class="math inline">\(v\)</span>,</p>
 <ul>
 <li>if <span class="math inline">\(G\)</span> is a graph, the <a href="../chapters/graphs.html#def-adjacent">neighbors</a> of <span class="math inline">\(v\)</span>;</li>
-<li>if <span class="math inline">\(G\)</span> is a directed graph, the vertices <span class="math inline">\(u\)</span> with an <a href="../chapters/graphs.html#def-graph-vertices-edges">edge</a> <span class="math inline">\((v, u)\)</span> from <span class="math inline">\(v\)</span> to <span class="math inline">\(u\)</span>.</li>
+<li>if <span class="math inline">\(G\)</span> is a directed graph, the vertices <span class="math inline">\(u\)</span> with an <a href="../chapters/graphs.html#def-graph-vertices-edges">edge</a> <span class="math inline">\((v, u)\)</span> from <span class="math inline">\(v\)</span> to <span class="math inline">\(u\)</span> <span class="citation" data-cites="wiktionary_adjacency_list wikipedia_adjacency_list"><a href="#/references" role="doc-biblioref" onclick="">[11]</a>, <a href="#/references" role="doc-biblioref" onclick="">[12]</a></span>.</li>
 </ul>
 </div>
 </section>
@@ -729,7 +729,7 @@ Figure&nbsp;6: Two <a href="#/def-isomorphism">isomorphic</a> <a href="../chapte
 <section class="slide level2">
 
 <div id="def-adjacency-matrix" class="theorem definition">
-<p><span class="theorem-title"><strong>Definition 9 (Adjacency matrix)</strong></span> Let <span class="math inline">\(G\)</span> be a graph (<a href="../chapters/graphs.html#def-graph-vertices-edges">Definition: Graph</a>) or a directed graph (<a href="../chapters/graphs.html#def-directed-graph">Definition: Directed graph (digraph)</a>), and list its vertices in a chosen order as <span class="math inline">\(v_1, \ldots, v_n\)</span>. The <strong>adjacency matrix</strong> of <span class="math inline">\(G\)</span> is the <span class="math inline">\(n \times n\)</span> <a href="https://morrison-lab.github.io/lads/linear-algebra-matrices.html#def-matrix" class="cross-site-xref">matrix</a> <span class="math inline">\(A_G\)</span> whose entry <span class="math inline">\(a_{ij}\)</span> in row <span class="math inline">\(i\)</span> and column <span class="math inline">\(j\)</span> is <span class="citation" data-cites="wiktionary_adjacency_matrix wikipedia_adjacency_matrix"><a href="#/references" role="doc-biblioref" onclick="">[12]</a>, <a href="#/references" role="doc-biblioref" onclick="">[13]</a></span>:</p>
+<p><span class="theorem-title"><strong>Definition 9 (Adjacency matrix)</strong></span> Let <span class="math inline">\(G\)</span> be a graph (<a href="../chapters/graphs.html#def-graph-vertices-edges">Definition: Graph</a>) or a directed graph (<a href="../chapters/graphs.html#def-directed-graph">Definition: Directed graph (digraph)</a>), and list its vertices in a chosen order as <span class="math inline">\(v_1, \ldots, v_n\)</span>. The <strong>adjacency matrix</strong> of <span class="math inline">\(G\)</span> is the <span class="math inline">\(n \times n\)</span> <a href="https://morrison-lab.github.io/lads/linear-algebra-matrices.html#def-matrix" class="cross-site-xref">matrix</a> <span class="math inline">\(A_G\)</span> whose entry <span class="math inline">\(a_{ij}\)</span> in row <span class="math inline">\(i\)</span> and column <span class="math inline">\(j\)</span> is <span class="citation" data-cites="wiktionary_adjacency_matrix wikipedia_adjacency_matrix"><a href="#/references" role="doc-biblioref" onclick="">[13]</a>, <a href="#/references" role="doc-biblioref" onclick="">[14]</a></span>:</p>
 <ul>
 <li>if <span class="math inline">\(G\)</span> is a graph, the number of edges with endpoints <span class="math inline">\(v_i\)</span> and <span class="math inline">\(v_j\)</span>;</li>
 <li>if <span class="math inline">\(G\)</span> is a directed graph, the number of edges from <span class="math inline">\(v_i\)</span> to <span class="math inline">\(v_j\)</span>.</li>
@@ -802,7 +802,7 @@ A_G =
 <p><span class="proof-title"><em>Remark 2</em> (What the adjacency matrix shows). </span>Let <span class="math inline">\(A_G = (a_{ij})\)</span> be the adjacency matrix (<a href="#/def-adjacency-matrix" class="quarto-xref">Definition&nbsp;9</a>) of <span class="math inline">\(G\)</span>.</p>
 <ul>
 <li>If <span class="math inline">\(G\)</span> is a graph, then <span class="math inline">\(a_{ij} = a_{ji}\)</span> for all <span class="math inline">\(i\)</span> and <span class="math inline">\(j\)</span>, since an edge with endpoints <span class="math inline">\(v_i\)</span> and <span class="math inline">\(v_j\)</span> has endpoints <span class="math inline">\(v_j\)</span> and <span class="math inline">\(v_i\)</span>.</li>
-<li>If <span class="math inline">\(G\)</span> is a graph with no loops (<a href="../chapters/graphs.html#def-graph-loop">Definition: Loop</a>), then row <span class="math inline">\(i\)</span> adds up to <span class="math inline">\(\deg(v_i)\)</span> (<a href="../chapters/graphs.html#def-degree">Definition: Degree</a>). Some books put 2 on the diagonal for each loop <span class="citation" data-cites="wikipedia_adjacency_matrix"><a href="#/references" role="doc-biblioref" onclick="">[13]</a></span>, which makes the rows add up to the degrees even with loops.</li>
+<li>If <span class="math inline">\(G\)</span> is a graph with no loops (<a href="../chapters/graphs.html#def-graph-loop">Definition: Loop</a>), then row <span class="math inline">\(i\)</span> adds up to <span class="math inline">\(\deg(v_i)\)</span> (<a href="../chapters/graphs.html#def-degree">Definition: Degree</a>). Some books put 2 on the diagonal for each loop <span class="citation" data-cites="wikipedia_adjacency_matrix"><a href="#/references" role="doc-biblioref" onclick="">[14]</a></span>, which makes the rows add up to the degrees even with loops.</li>
 <li>If <span class="math inline">\(G\)</span> is a directed graph, then row <span class="math inline">\(i\)</span> adds up to the out-degree <span class="math inline">\(\deg^+(v_i)\)</span> (<a href="../chapters/graphs.html#def-out-degree">Definition: Out-degree</a>), and column <span class="math inline">\(i\)</span> adds up to the in-degree <span class="math inline">\(\deg^-(v_i)\)</span> (<a href="../chapters/graphs.html#def-in-degree">Definition: In-degree</a>).</li>
 </ul>
 <p>An adjacency list (<a href="#/def-adjacency-list" class="quarto-xref">Definition&nbsp;8</a>) of a graph with no loops has <span class="math inline">\(2 {\mathopen{}\left|E\right|\mathclose{}}\)</span> entries, by <a href="../chapters/graphs.html#thm-handshake">Theorem: The handshake theorem</a>, and an adjacency matrix has <span class="math inline">\(n^2\)</span> entries. When there are few edges, as in <a href="#/exr-list-or-table" class="quarto-xref">Exercise&nbsp;4</a>, the list is shorter. When most pairs of vertices are adjacent, the matrix is about as long, and it answers “are <span class="math inline">\(v_i\)</span> and <span class="math inline">\(v_j\)</span> adjacent?” with a single entry.</p>
@@ -846,14 +846,17 @@ A_G =
 <div id="ref-wikipedia_graph_property" class="csl-entry" role="listitem">
 <div class="csl-left-margin">[10] </div><div class="csl-right-inline">Wikipedia contributors, <span>“Graph property — <span>Wikipedia</span><span>,</span> the free encyclopedia.”</span> 2026. Available: <a href="https://en.wikipedia.org/wiki/Graph_property">https://en.wikipedia.org/wiki/Graph_property</a></div>
 </div>
+<div id="ref-wiktionary_adjacency_list" class="csl-entry" role="listitem">
+<div class="csl-left-margin">[11] </div><div class="csl-right-inline">Wiktionary contributors, <span>“Adjacency list — <span>Wiktionary</span><span>,</span> the free dictionary.”</span> 2026. Available: <a href="https://en.wiktionary.org/wiki/adjacency_list">https://en.wiktionary.org/wiki/adjacency_list</a></div>
+</div>
 <div id="ref-wikipedia_adjacency_list" class="csl-entry" role="listitem">
-<div class="csl-left-margin">[11] </div><div class="csl-right-inline">Wikipedia contributors, <span>“Adjacency list — <span>Wikipedia</span><span>,</span> the free encyclopedia.”</span> 2026. Available: <a href="https://en.wikipedia.org/wiki/Adjacency_list">https://en.wikipedia.org/wiki/Adjacency_list</a></div>
+<div class="csl-left-margin">[12] </div><div class="csl-right-inline">Wikipedia contributors, <span>“Adjacency list — <span>Wikipedia</span><span>,</span> the free encyclopedia.”</span> 2026. Available: <a href="https://en.wikipedia.org/wiki/Adjacency_list">https://en.wikipedia.org/wiki/Adjacency_list</a></div>
 </div>
 <div id="ref-wiktionary_adjacency_matrix" class="csl-entry" role="listitem">
-<div class="csl-left-margin">[12] </div><div class="csl-right-inline">Wiktionary contributors, <span>“Adjacency matrix — <span>Wiktionary</span><span>,</span> the free dictionary.”</span> 2026. Available: <a href="https://en.wiktionary.org/wiki/adjacency_matrix">https://en.wiktionary.org/wiki/adjacency_matrix</a></div>
+<div class="csl-left-margin">[13] </div><div class="csl-right-inline">Wiktionary contributors, <span>“Adjacency matrix — <span>Wiktionary</span><span>,</span> the free dictionary.”</span> 2026. Available: <a href="https://en.wiktionary.org/wiki/adjacency_matrix">https://en.wiktionary.org/wiki/adjacency_matrix</a></div>
 </div>
 <div id="ref-wikipedia_adjacency_matrix" class="csl-entry" role="listitem">
-<div class="csl-left-margin">[13] </div><div class="csl-right-inline">Wikipedia contributors, <span>“Adjacency matrix — <span>Wikipedia</span><span>,</span> the free encyclopedia.”</span> 2026. Available: <a href="https://en.wikipedia.org/wiki/Adjacency_matrix">https://en.wikipedia.org/wiki/Adjacency_matrix</a></div>
+<div class="csl-left-margin">[14] </div><div class="csl-right-inline">Wikipedia contributors, <span>“Adjacency matrix — <span>Wikipedia</span><span>,</span> the free encyclopedia.”</span> 2026. Available: <a href="https://en.wikipedia.org/wiki/Adjacency_matrix">https://en.wikipedia.org/wiki/Adjacency_matrix</a></div>
 </div>
 </div>
 
