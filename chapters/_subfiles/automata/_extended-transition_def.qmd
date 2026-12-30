@@ -1,6 +1,8 @@
 ::: {#def-extended-transition}
 #### Extended transition function
 
+<!-- def-prose-ok: a recursive definition; its base case and recursive rule are its formula, each an equation in the list -->
+
 Let $M = (S, \Sigma, \delta, s_0)$ be a [state machine](#def-state-machine).
 Its **extended transition function** $\delta^* : S \times \Sigma^* \to S$
 is the [function](@mcs:def-function) that gives the state that $M$ reaches from a state $s$ by reading a [string](@mcs:def-string) $w \in \Sigma^*$
@@ -8,16 +10,7 @@ is the [function](@mcs:def-function) that gives the state that $M$ reaches from 
 @wikipedia_deterministic_finite_automaton].
 It is defined recursively, following the [recursive definition](@mcs:def-recursive-definition) of $\Sigma^*$:
 
-- [base case](@mcs:def-recursive-definition): for each state $s$,
-
-  $$
-  \delta^*(s, \lambda) = s;
-  $$
-
-- recursive rule: if $w \in \Sigma^*$ and $x \in \Sigma$, then
-
-  $$
-  \delta^*(s, w x) = \delta\paren{\delta^*(s, w), x}.
-  $$
+- [base case](@mcs:def-recursive-definition): $\delta^*(s, \lambda) = s$;
+- recursive rule: if $w \in \Sigma^*$ and $x \in \Sigma$, then $\delta^*(s, w x) = \delta\paren{\delta^*(s, w), x}$.
 
 :::

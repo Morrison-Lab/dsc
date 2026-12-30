@@ -13,7 +13,7 @@ We write
 
 $$
 M = (S, \Sigma, \delta, s_0).
-$$
+$$ {#eq-state-machine}
 
 When $M$ is in state $s$ and reads the input $x$, it moves to the state $\delta(s, x)$.
 Names and [tuples](@mcs:def-tuple) for these machines vary between sources:

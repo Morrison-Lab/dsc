@@ -14,7 +14,7 @@ We write
 
 $$
 G = (V, E).
-$$
+$$ {#eq-graph}
 
 An edge *joins* its endpoints.
 To stress that its edges have no direction, $G$ is also called an *undirected* graph.
