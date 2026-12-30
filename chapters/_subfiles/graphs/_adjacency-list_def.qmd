@@ -1,6 +1,8 @@
 ::: {#def-adjacency-list}
 #### Adjacency list
 
+<!-- def-prose-ok: a way of writing a graph down, with no formula of its own -->
+
 Let $G$ be a [graph](#def-graph-vertices-edges) or a [directed graph](#def-directed-graph) with no [parallel edges](#def-parallel-edges).
 An **adjacency list** of $G$ is a [list](@mcs:def-list) that gives,
 for each [vertex](#def-graph-vertices-edges) $v$,

@@ -10,6 +10,12 @@ together with where each [edge](#def-graph-vertices-edges) starts and ends [@wik
 - $E$ is a finite set of edges;
 - each edge has a vertex where it *starts* and a vertex where it *ends*.
 
+We write
+
+$$
+G = (V, E).
+$$
+
 An edge that starts at $u$ and ends at $v$ goes *from* $u$ *to* $v$.
 Two different edges of a directed graph are [parallel edges](#def-parallel-edges) if they start at the same vertex and end at the same vertex.
 When $G$ has no parallel edges, we [denote](@mcs:def-denotes) each edge from $u$ to $v$ by the ordered pair $(u, v)$.

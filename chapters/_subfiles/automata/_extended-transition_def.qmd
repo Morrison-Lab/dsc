@@ -8,7 +8,16 @@ is the [function](@mcs:def-function) that gives the state that $M$ reaches from 
 @wikipedia_deterministic_finite_automaton].
 It is defined recursively, following the [recursive definition](@mcs:def-recursive-definition) of $\Sigma^*$:
 
-- [base case](@mcs:def-recursive-definition): $\delta^*(s, \lambda) = s$;
-- recursive rule: if $w \in \Sigma^*$ and $x \in \Sigma$, then $\delta^*(s, w x) = \delta\paren{\delta^*(s, w), x}$.
+- [base case](@mcs:def-recursive-definition): for each state $s$,
+
+  $$
+  \delta^*(s, \lambda) = s;
+  $$
+
+- recursive rule: if $w \in \Sigma^*$ and $x \in \Sigma$, then
+
+  $$
+  \delta^*(s, w x) = \delta\paren{\delta^*(s, w), x}.
+  $$
 
 :::

@@ -1,6 +1,8 @@
 ::: {#def-hasse-diagram}
 #### Hasse diagram
 
+<!-- def-prose-ok: a drawing of a partial order, with no formula of its own -->
+
 Let $R$ be a [partial order](#def-partial-order) on a [finite set](@mcs:def-finite-set) $S$.
 For distinct [elements](@mcs:def-element) $a$ and $b$ of $S$ with $\relates{R}{a}{b}$, say that $a$ is below $b$.
 The **Hasse diagram** of $R$ is a diagram that draws each element of $S$ as a point,

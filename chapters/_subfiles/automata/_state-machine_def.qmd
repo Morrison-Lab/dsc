@@ -4,10 +4,16 @@
 A **state machine** $M = (S, \Sigma, \delta, s_0)$ is a [4-tuple](@mcs:def-tuple) of these four parts [@wiktionary_state_machine]:
 
 - a nonempty [finite set](@mcs:def-finite-set) $S$, whose [elements](@mcs:def-element) are called *states*;
-- an [alphabet](@mcs:def-alphabet) $\Sigma$, whose symbols are called *inputs*;
+- an [alphabet](@mcs:def-alphabet) $\Sigma$, whose symbols are called *inputs*; <!-- check-informal-definitions: allow: the inputs are a part of the tuple this div defines -->
 - a [function](@mcs:def-function) $\delta : S \times \Sigma \to S$ on the [Cartesian product](@mcs:def-cartesian-product) $S \times \Sigma$,
   called the *transition function*;
 - an *initial state* $s_0 \in S$.
+
+We write
+
+$$
+M = (S, \Sigma, \delta, s_0).
+$$
 
 When $M$ is in state $s$ and reads the input $x$, it moves to the state $\delta(s, x)$.
 Names and [tuples](@mcs:def-tuple) for these machines vary between sources:

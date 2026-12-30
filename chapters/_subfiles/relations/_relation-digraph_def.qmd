@@ -1,6 +1,8 @@
 ::: {#def-relation-digraph}
 #### Directed graph of a relation
 
+<!-- def-prose-ok: a drawing of a relation, with no formula of its own -->
+
 Let $R$ be a [relation on a set](#rem-relation-on-set) $A$.
 <!-- local-definition-ok: the directed graph of a relation is a drawing of the relation; def-directed-graph is the structure of vertices and edges, defined later on the Graphs page -->
 The **directed graph** of $R$
