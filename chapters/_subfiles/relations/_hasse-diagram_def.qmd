@@ -6,7 +6,7 @@ For distinct [elements](@mcs:def-element) $a$ and $b$ of $S$ with $\relates{R}{a
 The **Hasse diagram** of $R$ is a diagram that draws each element of $S$ as a point,
 with each element higher on the page than every element below it [@wiktionary_hasse_diagram].
 It draws a line from $a$ up to $b$
-exactly when $a$ is below $b$
+[exactly when](@mcs:def-iff) $a$ is below $b$
 and no element $c$ of $S$ has $a$ below $c$ and $c$ below $b$.
 
 :::
