@@ -1,11 +1,12 @@
 ::: {#def-graph-vertices-edges}
 #### Graph
 
-A **[graph](https://en.wiktionary.org/wiki/graph)** $G = (V, E)$ [@wikipedia_graph_discrete_mathematics] consists of
+A **[graph](https://en.wiktionary.org/wiki/graph)** $G = (V, E)$ [@wikipedia_graph_discrete_mathematics] is an [ordered pair](@mcs:def-ordered-pair) of sets,
+together with the endpoints of each edge:
 
-- a nonempty finite set $V$ (@mcs:def-finite-set), whose elements are called the *vertices* of $G$;
-- a finite set $E$, whose elements are called the *edges* of $G$;
-- for each edge, a set of one or two vertices, called the *endpoints* of the edge.
+- $V$ is a nonempty [finite set](@mcs:def-finite-set), whose [elements](@mcs:def-element) are called the *vertices* of $G$;
+- $E$ is a finite set, whose elements are called the *edges* of $G$;
+- each edge has a set of one or two vertices, called the *endpoints* of the edge.
 
 An edge *joins* its endpoints.
 To stress that its edges have no direction, $G$ is also called an *undirected* graph.
