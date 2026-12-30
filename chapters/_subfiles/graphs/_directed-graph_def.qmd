@@ -1,6 +1,8 @@
 ::: {#def-directed-graph}
 #### Directed graph (digraph)
 
+<!-- local-definition-ok: this is the structure of vertices and edges; def-relation-digraph is the drawing of a relation, defined earlier on the Relations page -->
+
 A **directed graph**, or **digraph**, $G$ is an [ordered pair](@mcs:def-ordered-pair) $(V, E)$ of [sets](@mcs:def-set),
 together with where each [edge](#def-graph-vertices-edges) starts and ends [@wikipedia_directed_graph]:
 

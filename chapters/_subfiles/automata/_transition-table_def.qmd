@@ -1,7 +1,7 @@
 ::: {#def-transition-table}
 #### State-transition table
 
-The **state-transition table** of a DFA $M = (S, \Sigma, \delta, s_0, F)$ (@def-dfa)
+The **state-transition table** of a [DFA](#def-dfa) $M = (S, \Sigma, \delta, s_0, F)$
 is a table with one row for each state and one column for each [input](#def-state-machine),
 and the entry in the row of $s$ and the column of $x$ is $\delta(s, x)$
 [@wikipedia_state_transition_table].
