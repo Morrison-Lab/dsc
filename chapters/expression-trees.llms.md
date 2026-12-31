@@ -2,11 +2,21 @@
 
 Code
 
+- [Show All Code](javascript:void(0))
+
+- [Hide All Code](javascript:void(0))
+
+- 
+
+  ------------------------------------------------------------------------
+
+- [View Source](javascript:void(0))
+
 Expression trees, and the infix, prefix and postfix forms of an expression
 
 Published
 
-Last modified: 2026-12-31 14:44:07 (PST)
+Last modified: 2026-12-31 14:59:14 (PST)
 
 > **NOTE:**
 >
@@ -30,15 +40,25 @@ Last modified: 2026-12-31 14:44:07 (PST)
 
 > **NOTE:**
 >
-> **Example 1 (The expression tree of** $(7 - 2) \times (3 + 4 \times 2)$) The [expression tree](#def-expression-tree) of $(7 - 2) \times (3 + 4 \times 2)$ is the [binary tree](../chapters/binary-trees.llms.md#def-binary-tree)
+> **Example 1 (An expression with four operations)** With $\operatorname{single}$ as in [Remark: Writing a binary tree with one vertex](../chapters/binary-trees.llms.md#rem-single), the [expression tree](#def-expression-tree) $E$ of $(7 - 2) \times (3 + 4 \times 2)$ is the [binary tree](../chapters/binary-trees.llms.md#def-binary-tree) with these parts:
 >
-> $$\operatorname{node}\mathopen{}\left(\times, \operatorname{node}\mathopen{}\left(-, \operatorname{single}(7), \operatorname{single}(2)\right)\mathclose{}, \operatorname{node}\mathopen{}\left(+, \operatorname{single}(3), \operatorname{node}\mathopen{}\left(\times, \operatorname{single}(4), \operatorname{single}(2)\right)\mathclose{}\right)\mathclose{}\right)\mathclose{},$$
+> $$\begin{aligned}E_1 &= {\operatorname{node}\mathopen{}\left(-, {\operatorname{single}\mathopen{}\left(7\right)\mathclose{}}, {\operatorname{single}\mathopen{}\left(2\right)\mathclose{}}\right)\mathclose{}},
+> \\ E_2 &= {\operatorname{node}\mathopen{}\left(+, {\operatorname{single}\mathopen{}\left(3\right)\mathclose{}}, {\operatorname{node}\mathopen{}\left(\times, {\operatorname{single}\mathopen{}\left(4\right)\mathclose{}}, {\operatorname{single}\mathopen{}\left(2\right)\mathclose{}}\right)\mathclose{}}\right)\mathclose{}},
+> \\ E &= {\operatorname{node}\mathopen{}\left(\times, E_1, E_2\right)\mathclose{}}.
+> \end{aligned}
+> \tag{1}$$
 >
-> with $\operatorname{single}$ as in [Remark: Writing a binary tree with one vertex](../chapters/binary-trees.llms.md#rem-single), drawn in [Figure 1](#fig-expression). Its root is the last operation, found in [Solution 1](#sol-last-operation), its leaves ([Definition: Leaf](../chapters/rooted-trees.llms.md#def-tree-leaf)) are the numbers, and each internal vertex ([Definition: Internal vertex](../chapters/rooted-trees.llms.md#def-internal-vertex)) is an operation with its two operands as its subtrees. Two vertices have the label 2, and two have the label $\times$.
+> $E_1$ is the expression tree of $7 - 2$, and $E_2$ is the expression tree of $3 + 4 \times 2$.
+
+> **NOTE:**
 >
-> [![A binary tree with root labeled times. Below the root to the left is minus, whose left and right children are 7 and 2. Below the root to the right is plus, whose left child is 3 and whose right child is times, whose children are 4 and 2.](../images/trees-expression.png)](../images/trees-expression.png "Figure 1: The expression tree of (7 - 2) \times (3 + 4 \times 2).")
+> **Example 2 (Drawing an expression tree)**  
 >
-> Figure 1: The [expression tree](#def-expression-tree) of $(7 - 2) \times (3 + 4 \times 2)$.
+> [![A binary tree with root labeled times. Below the root to the left is minus, whose left and right children are 7 and 2. Below the root to the right is plus, whose left child is 3 and whose right child is times, whose children are 4 and 2.](../images/trees-expression.svg)](../images/trees-expression.svg "Figure 1: The expression tree E of (7 - 2) \times (3 + 4 \times 2).")
+>
+> Figure 1: The [expression tree](#def-expression-tree) $E$ of $(7 - 2) \times (3 + 4 \times 2)$.
+>
+> The root is the last operation, found in [Solution 1](#sol-last-operation). The [leaves](../chapters/rooted-trees.llms.md#def-tree-leaf) are the numbers. Each [internal vertex](../chapters/rooted-trees.llms.md#def-internal-vertex) is an operation, with its two operands as its [subtrees](../chapters/binary-trees.llms.md#def-binary-tree). Two vertices have the label 2, and two have the label $\times$.
 
 > **NOTE:**
 >
@@ -52,7 +72,7 @@ Last modified: 2026-12-31 14:44:07 (PST)
 
 > **NOTE:**
 >
-> **Example 2 (A prefix form)** The prefix form ([Definition 2](#def-prefix-form)) of $(7 - 2) \times (3 + 4 \times 2)$, the preorder of the tree of [Figure 1](#fig-expression), is
+> **Example 3 (A prefix form)** The prefix form ([Definition 2](#def-prefix-form)) of $(7 - 2) \times (3 + 4 \times 2)$, the preorder of the tree of [Figure 1](#fig-expression), is
 >
 > $$\times \; - \; 7 \; 2 \; + \; 3 \; \times \; 4 \; 2.$$
 >
@@ -64,17 +84,26 @@ Last modified: 2026-12-31 14:44:07 (PST)
 
 > **NOTE:**
 >
-> **Example 3 (A postfix form)** The postfix form ([Definition 3](#def-postfix-form)) of $(7 - 2) \times (3 + 4 \times 2)$, the postorder of the tree of [Figure 1](#fig-expression), is
+> **Example 4 (A postfix form)** The postfix form ([Definition 3](#def-postfix-form)) of $(7 - 2) \times (3 + 4 \times 2)$, the postorder of the tree of [Figure 1](#fig-expression), is
 >
 > $$7 \; 2 \; - \; 3 \; 4 \; 2 \; \times \; + \; \times.$$
 
 > **NOTE:**
 >
-> *Remark 2* (Inorder needs parentheses). The inorder ([Definition: Inorder](../chapters/tree-traversals.llms.md#def-inorder)) of the tree of [Figure 1](#fig-expression) is
+> **Example 5 (Inorder loses the parentheses)** The [inorder](../chapters/tree-traversals.llms.md#def-inorder) of the [expression tree](#def-expression-tree) of $(7 - 2) \times (3 + 4 \times 2)$ in [Figure 1](#fig-expression) is
 >
-> $$7 - 2 \times 3 + 4 \times 2,$$
+> $$7 - 2 \times 3 + 4 \times 2,
+> \tag{2}$$
 >
-> the symbols of the expression in their order, without the parentheses. With the usual precedence ([Remark 1 in Expressions and Algorithms (Mathematics for Computational Sciences)](https://morrison-lab.github.io/mcs/chapters/expressions-algorithms.html#rem-expression-parse-tree)), this string groups as $(7 - (2 \times 3)) + (4 \times 2)$, whose parse tree has $+$ at its root and whose value is 9, not 55. So the inorder needs parentheses to give back the expression, for example a pair around each operation: $((7 - 2) \times (3 + (4 \times 2)))$. The prefix form ([Definition 2](#def-prefix-form)) and the postfix form ([Definition 3](#def-postfix-form)) need no parentheses, since each operation has exactly two operands.
+> the symbols of the expression in their order, without the parentheses. With [the usual precedence](https://morrison-lab.github.io/mcs/chapters/expressions-algorithms.html#rem-expression-parse-tree), this [string](https://morrison-lab.github.io/mcs/chapters/recursion.html#def-string) groups as $(7 - (2 \times 3)) + (4 \times 2)$. The root of its [parse tree](https://morrison-lab.github.io/mcs/chapters/expressions-algorithms.html#def-parse-tree) is $+$, and its value is 9, not 55.
+>
+> Adding parentheses around each operation gives $((7 - 2) \times (3 + (4 \times 2)))$, whose value is 55.
+
+> **NOTE:**
+>
+> *Remark 2* (Inorder needs parentheses). The [inorder](../chapters/tree-traversals.llms.md#def-inorder) of an [expression tree](#def-expression-tree) needs parentheses to give back the expression. Parentheses around each operation are enough.
+>
+> The [prefix form](#def-prefix-form) and the [postfix form](#def-postfix-form) need no parentheses, since each operation has exactly two operands.
 
 # 3 Evaluating an expression
 
@@ -84,30 +113,74 @@ Last modified: 2026-12-31 14:44:07 (PST)
 
 > **NOTE:**
 >
-> **Example 4 (Computing a postfix form with a stack)** To compute the value of a postfix form ([Definition 3](#def-postfix-form)), read it from left to right with a stack ([Definition 4](#def-stack)) that starts empty:
+> *Remark 3* (Computing a postfix form with a stack). To compute the value of a [postfix form](#def-postfix-form), start with an empty [stack](#def-stack), and read the symbols from left to right:
 >
 > - push each number;
-> - for each operation, pop a number $b$, then pop a number $a$, and push the result of $a$ and $b$ under that operation.
+> - for each operation, pop a number $b$, then pop a number $a$, and push the result of the operation on $a$ and $b$, in this order.
 >
-> At the end the stack holds only the value. For $7 \; 2 \; - \; 3 \; 4 \; 2 \; \times \; + \; \times$ ([Example 3](#exm-postfix-form)), with the front of the stack written first:
->
-> |   Read   | Stack after it                    |
-> |:--------:|:----------------------------------|
-> |   $7$    | $7$                               |
-> |   $2$    | $2, 7$                            |
-> |   $-$    | $5$, since $7 - 2 = 5$            |
-> |   $3$    | $3, 5$                            |
-> |   $4$    | $4, 3, 5$                         |
-> |   $2$    | $2, 4, 3, 5$                      |
-> | $\times$ | $8, 3, 5$, since $4 \times 2 = 8$ |
-> |   $+$    | $11, 5$, since $3 + 8 = 11$       |
-> | $\times$ | $55$, since $5 \times 11 = 55$    |
->
-> The value is 55, as in [Solution 1](#sol-last-operation).
+> At the end, the stack holds only the value.
 
 > **NOTE:**
 >
-> **Example 5 (Evaluating a parse tree in Racket)** In Racket, store a parse tree ([Definition 3 in Expressions and Algorithms (Mathematics for Computational Sciences)](https://morrison-lab.github.io/mcs/chapters/expressions-algorithms.html#def-parse-tree)) as a number for a leaf, and as a list `(op a b)` for an operation `op` with operands `a` and `b`. The tree of [Figure 1](#fig-expression) is `'(* (- 7 2) (+ 3 (* 4 2)))`. These functions compute its value, working from the leaves up:
+> **Example 6 (The first six symbols of a postfix form)** [Example 4](#exm-postfix-form) gives the [postfix form](#def-postfix-form) of $(7 - 2) \times (3 + 4 \times 2)$:
+>
+> $$7 \; 2 \; - \; 3 \; 4 \; 2 \; \times \; + \; \times.
+> \tag{3}$$
+>
+> [Table 1](#tbl-postfix-stack) follows the method of [Remark 3](#rem-postfix-stack) on its first six symbols, with the front of the [stack](#def-stack) written first. The $-$ pops 2, then pops 7, and pushes $7 - 2 = 5$.
+>
+> | Read                | $7$ |  $2$   | $-$ |  $3$   |    $4$    |     $2$      |
+> |:--------------------|:---:|:------:|:---:|:------:|:---------:|:------------:|
+> | [Stack](#def-stack) | $7$ | $2, 7$ | $5$ | $3, 5$ | $4, 3, 5$ | $2, 4, 3, 5$ |
+>
+> Table 1: The [stack](#def-stack) after each of the first six symbols.
+
+> **NOTE:**
+>
+> **Example 7 (The last three symbols of a postfix form)** After the first six symbols of $7 \; 2 \; - \; 3 \; 4 \; 2 \; \times \; + \; \times$, the [stack](#def-stack) is $2, 4, 3, 5$ ([Table 1](#tbl-postfix-stack)).
+>
+> 1.  The first $\times$ pops 2 and 4, and pushes $4 \times 2 = 8$. The stack is $8, 3, 5$.
+> 2.  The $+$ pops 8 and 3, and pushes $3 + 8 = 11$. The stack is $11, 5$.
+> 3.  The last $\times$ pops 11 and 5, and pushes $5 \times 11 = 55$.
+>
+> The value of the [postfix form](#def-postfix-form) is 55, as in [Solution 1](#sol-last-operation).
+
+> **NOTE:**
+>
+> **Example 8 (A parse tree in Racket)** In Racket, store a [parse tree](https://morrison-lab.github.io/mcs/chapters/expressions-algorithms.html#def-parse-tree) as a number for a [leaf](../chapters/rooted-trees.llms.md#def-tree-leaf), and as a [list](https://morrison-lab.github.io/mcs/chapters/recursion.html#def-list) `(op a b)` for an operation `op` with operands `a` and `b`. The tree of [Figure 1](#fig-expression) is `'(* (- 7 2) (+ 3 (* 4 2)))`.
+>
+> Without the quote, this list is itself Racket code, because Racket writes each arithmetic operation in [prefix form](#def-prefix-form), with parentheses around each operation:
+>
+> Show code
+>
+> ``` racket
+> (* (- 7 2) (+ 3 (* 4 2)))
+> ; 55
+> ```
+
+> **NOTE:**
+>
+> **Example 9 (Choosing between cases in Racket)** `(cond [test value] ...)` returns the `value` of the first clause whose `test` is true. A last clause `[else value]` handles every other case.
+>
+> Show code
+>
+> ``` racket
+> (define (sign-name n)
+>   (cond [(< n 0) 'negative]
+>         [(= n 0) 'zero]
+>         [else 'positive]))
+>
+> (sign-name -3)
+> ; 'negative
+> (sign-name 4)
+> ; 'positive
+> ```
+
+> **NOTE:**
+>
+> **Example 10 (Applying one operation in Racket)** `(apply-op op a b)` returns the result of the operation named by the symbol `op` on the numbers `a` and `b`:
+>
+> Show code
 >
 > ``` racket
 > (define (apply-op op a b)
@@ -116,28 +189,37 @@ Last modified: 2026-12-31 14:44:07 (PST)
 >         [(eq? op '*) (* a b)]
 >         [(eq? op '/) (/ a b)]))
 >
-> (define (evaluate e)
->   (if (number? e)
->       e
->       (apply-op (first e) (evaluate (second e)) (evaluate (third e)))))
+> (apply-op '- 7 2)
+> ; 5
 > ```
 >
-> - `(cond [test value] ...)` returns the `value` of the first clause whose `test` is true.
-> - `(eq? x y)` is true when `x` and `y` are the same symbol.
-> - `(number? e)` is true when `e` is a number.
->
-> `evaluate` computes the value of the tree. Without the quote, `(* (- 7 2) (+ 3 (* 4 2)))` is itself Racket code, and it has the same value, because Racket writes each arithmetic operation in [prefix form](#def-prefix-form), with a pair of parentheses around each operation:
->
-> ``` racket
-> (evaluate '(* (- 7 2) (+ 3 (* 4 2))))
-> ; 55
-> (* (- 7 2) (+ 3 (* 4 2)))
-> ; 55
-> ```
+> `cond` is explained in [Example 9](#exm-racket-cond), and `(eq? x y)` is true when `x` and `y` are the same symbol.
 
 > **NOTE:**
 >
-> **Example 6 (A postfix calculator in Racket)** The method of [Example 4](#exm-postfix-stack) uses a list as the stack ([Definition 4](#def-stack)): `cons` pushes, and `first` and `rest` pop. With `apply-op` from [Example 5](#exm-racket-evaluate),
+> **Example 11 (Evaluating a parse tree in Racket)** `evaluate` computes the value of a [parse tree](https://morrison-lab.github.io/mcs/chapters/expressions-algorithms.html#def-parse-tree) `e` stored as in [Example 8](#exm-racket-expression), from the [leaves](../chapters/rooted-trees.llms.md#def-tree-leaf) up. It uses `apply-op` of [Example 10](#exm-racket-apply-op), and `(number? e)`, which is true when `e` is a number.
+>
+> Show code
+>
+> ``` racket
+> (define (evaluate e)
+>   (if (number? e)
+>       e
+>       (apply-op (first e)
+>                 (evaluate (second e))
+>                 (evaluate (third e)))))
+>
+> (evaluate '(* (- 7 2) (+ 3 (* 4 2))))
+> ; 55
+> ```
+>
+> The value is that of the same [list](https://morrison-lab.github.io/mcs/chapters/recursion.html#def-list) without the quote.
+
+> **NOTE:**
+>
+> **Example 12 (One step of a postfix calculator in Racket)** `postfix-loop` returns the value of the [list](https://morrison-lab.github.io/mcs/chapters/recursion.html#def-list) `symbols`, by the method of [Remark 3](#rem-postfix-stack) with the list `stack` as the [stack](#def-stack). [`apply-op`](#exm-racket-apply-op) gets the number popped second, then the number popped first.
+>
+> Show code
 >
 > ``` racket
 > (define (postfix-loop symbols stack)
@@ -150,17 +232,23 @@ Last modified: 2026-12-31 14:44:07 (PST)
 >                                        (second stack)
 >                                        (first stack))
 >                              (rest (rest stack))))]))
->
-> (define (evaluate-postfix symbols)
->   (postfix-loop symbols empty))
 > ```
+
+> **NOTE:**
 >
-> In the last clause, `(first stack)` is the number $b$ popped first and `(second stack)` is the number $a$ under it. The postfix form of the tree of [Figure 1](#fig-expression) has the same value as the tree:
+> **Example 13 (A postfix calculator in Racket)** `evaluate-postfix` starts `postfix-loop` of [Example 12](#exm-racket-postfix-loop) with an empty [stack](#def-stack):
+>
+> Show code
 >
 > ``` racket
+> (define (evaluate-postfix symbols)
+>   (postfix-loop symbols empty))
+>
 > (evaluate-postfix '(7 2 - 3 4 2 * + *))
 > ; 55
 > ```
+>
+> The [postfix form](#def-postfix-form) of the [tree](#def-expression-tree) of [Figure 1](#fig-expression) has the same value as the tree ([Example 11](#exm-racket-evaluate)).
 
 # Definitions on this page
 

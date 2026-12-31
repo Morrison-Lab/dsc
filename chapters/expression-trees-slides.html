@@ -340,7 +340,7 @@
 <div class="quarto-title-authors">
 </div>
 
-  <p class="date">Last modified: 2026-12-31 14:44:07 (PST)</p>
+  <p class="date">Last modified: 2026-12-31 14:59:14 (PST)</p>
 </section><section class="slide level2"><!-- Registers the knitr engine for `racket` chunks (tools/racket-engine.R).
 Include it once, near the top of a chapter, before its first racket chunk.
 The paths are relative to chapters/, where knitr runs a chapter's chunks. --><div class="callout callout-note callout-titled callout-style-simple">
@@ -372,19 +372,26 @@ The paths are relative to chapters/, where knitr runs a chapter's chunks. --><di
 <!-- wiktionary-link: no-entry: expression tree -->
 </div>
 </section><section class="slide level2"><div id="exm-expression-tree" class="theorem example">
-<p><span class="theorem-title"><strong>Example 1 (The expression tree of <span class="math inline">\((7 - 2) \times (3 + 4 \times 2)\)</span>)</strong></span> The <a href="#/def-expression-tree">expression tree</a> of <span class="math inline">\((7 - 2) \times (3 + 4 \times 2)\)</span> is the <a href="../chapters/binary-trees.html#def-binary-tree">binary tree</a></p>
-<p><span id="eqn-b40245fb" class="equation-anchor-auto"><span class="math display">\[
-\operatorname{node}\mathopen{}\left(\times, \operatorname{node}\mathopen{}\left(-, \operatorname{single}(7), \operatorname{single}(2)\right)\mathclose{}, \operatorname{node}\mathopen{}\left(+, \operatorname{single}(3), \operatorname{node}\mathopen{}\left(\times, \operatorname{single}(4), \operatorname{single}(2)\right)\mathclose{}\right)\mathclose{}\right)\mathclose{},
-\]</span></span></p>
-<p>with <span class="math inline">\(\operatorname{single}\)</span> as in <a href="../chapters/binary-trees.html#rem-single">Remark: Writing a binary tree with one vertex</a>, drawn in <a href="#/fig-expression" class="quarto-xref">Figure&nbsp;1</a>. Its root is the last operation, found in <a href="#/sol-last-operation" class="quarto-xref">Solution&nbsp;1</a>, its leaves (<a href="../chapters/rooted-trees.html#def-tree-leaf">Definition: Leaf</a>) are the numbers, and each internal vertex (<a href="../chapters/rooted-trees.html#def-internal-vertex">Definition: Internal vertex</a>) is an operation with its two operands as its subtrees. Two vertices have the label 2, and two have the label <span class="math inline">\(\times\)</span>.</p>
+<p><span class="theorem-title"><strong>Example 1 (An expression with four operations)</strong></span> With <span class="math inline">\(\operatorname{single}\)</span> as in <a href="../chapters/binary-trees.html#rem-single">Remark: Writing a binary tree with one vertex</a>, the <a href="#/def-expression-tree">expression tree</a> <span class="math inline">\(E\)</span> of <span class="math inline">\((7 - 2) \times (3 + 4 \times 2)\)</span> is the <a href="../chapters/binary-trees.html#def-binary-tree">binary tree</a> with these parts:</p>
+<p><span id="eq-expression-tree-e"><span class="math display">\[ \begin{aligned}E_1 &amp;= {\operatorname{node}\mathopen{}\left(-, {\operatorname{single}\mathopen{}\left(7\right)\mathclose{}}, {\operatorname{single}\mathopen{}\left(2\right)\mathclose{}}\right)\mathclose{}},
+\\ E_2 &amp;= {\operatorname{node}\mathopen{}\left(+, {\operatorname{single}\mathopen{}\left(3\right)\mathclose{}}, {\operatorname{node}\mathopen{}\left(\times, {\operatorname{single}\mathopen{}\left(4\right)\mathclose{}}, {\operatorname{single}\mathopen{}\left(2\right)\mathclose{}}\right)\mathclose{}}\right)\mathclose{}},
+\\ E &amp;= {\operatorname{node}\mathopen{}\left(\times, E_1, E_2\right)\mathclose{}}.
+\end{aligned}
+\tag{1}\]</span></span></p>
+<p><span class="math inline">\(E_1\)</span> is the expression tree of <span class="math inline">\(7 - 2\)</span>, and <span class="math inline">\(E_2\)</span> is the expression tree of <span class="math inline">\(3 + 4 \times 2\)</span>.</p>
+<!-- no-figure: the example builds the binary tree from its two rules, and the drawing needs a slide of its own -->
+</div>
+</section><section class="slide level2"><div id="exm-expression-tree-drawing" class="theorem example">
+<p><span class="theorem-title"><strong>Example 2 (Drawing an expression tree)</strong></span> &nbsp;</p>
 <div id="fig-expression" class="quarto-float quarto-figure quarto-figure-center" alt="A binary tree with root labeled times. Below the root to the left is minus, whose left and right children are 7 and 2. Below the root to the right is plus, whose left child is 3 and whose right child is times, whose children are 4 and 2.">
 <figure class="quarto-float quarto-float-fig"><figcaption class="quarto-float-caption-top quarto-float-caption quarto-float-fig" id="fig-expression-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
-Figure&nbsp;1: The <a href="#/def-expression-tree">expression tree</a> of <span class="math inline">\((7 - 2) \times (3 + 4 \times 2)\)</span>.
+Figure&nbsp;1: The <a href="#/def-expression-tree">expression tree</a> <span class="math inline">\(E\)</span> of <span class="math inline">\((7 - 2) \times (3 + 4 \times 2)\)</span>.
 </figcaption><div aria-describedby="fig-expression-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
-<a href="../images/trees-expression.png" class="lightbox" data-gallery="quarto-lightbox-gallery-1" title="Figure&nbsp;1: The expression tree of (7 - 2) \times (3 + 4 \times 2)."><img data-src="../images/trees-expression.png" style="width:55.0%" alt="A binary tree with root labeled times. Below the root to the left is minus, whose left and right children are 7 and 2. Below the root to the right is plus, whose left child is 3 and whose right child is times, whose children are 4 and 2."></a>
+<a href="../images/trees-expression.svg" class="lightbox" data-gallery="quarto-lightbox-gallery-1" title="Figure&nbsp;1: The expression tree E of (7 - 2) \times (3 + 4 \times 2)."><img data-src="../images/trees-expression.svg" style="width:42.0%" alt="A binary tree with root labeled times. Below the root to the left is minus, whose left and right children are 7 and 2. Below the root to the right is plus, whose left child is 3 and whose right child is times, whose children are 4 and 2."></a>
 </div>
 </figure>
 </div>
+<p>The root is the last operation, found in <a href="#/sol-last-operation" class="quarto-xref">Solution&nbsp;1</a>. The <a href="../chapters/rooted-trees.html#def-tree-leaf">leaves</a> are the numbers. Each <a href="../chapters/rooted-trees.html#def-internal-vertex">internal vertex</a> is an operation, with its two operands as its <a href="../chapters/binary-trees.html#def-binary-tree">subtrees</a>. Two vertices have the label 2, and two have the label <span class="math inline">\(\times\)</span>.</p>
 </div>
 </section><section class="slide level2"><div id="rem-expression-tree-name" class="proof remark">
 <p><span class="proof-title"><em>Remark 1</em> (Expression trees are binary trees). </span>An <a href="#/def-expression-tree">expression tree</a> is a <a href="../chapters/binary-trees.html#def-binary-tree">binary tree</a> whose <a href="../chapters/rooted-trees.html#def-tree-leaf">leaves</a> are the constants and variables and whose <a href="../chapters/rooted-trees.html#def-internal-vertex">internal vertices</a> are the operations, each with two <a href="../chapters/rooted-trees.html#def-tree-child">children</a>. The <em>internal nodes</em> of <a href="https://morrison-lab.github.io/mcs/chapters/expressions-algorithms.html#def-parse-tree" class="cross-site-xref">Definition&nbsp;3 in Expressions and Algorithms (Mathematics for Computational Sciences)</a> are these internal vertices: the two names mean the same. The <a href="../chapters/tree-traversals.html#sec-traversals">traversals</a> turn an expression tree back into a <a href="https://morrison-lab.github.io/mcs/chapters/recursion.html#def-string" class="cross-site-xref">string</a> of symbols, in three different ways.</p>
@@ -396,7 +403,7 @@ Figure&nbsp;1: The <a href="#/def-expression-tree">expression tree</a> of <span 
 <p><span class="theorem-title"><strong>Definition 2 (Prefix form (Polish notation))</strong></span> The <strong>prefix form</strong>, or <strong>Polish notation</strong> <span class="citation" data-cites="wikipedia_polish_notation"><a href="#/references" role="doc-biblioref" onclick="">[2]</a></span>, of an expression whose operations each have two operands is the preorder (<a href="../chapters/tree-traversals.html#def-preorder">Definition: Preorder</a>) of its parse tree (<a href="https://morrison-lab.github.io/mcs/chapters/expressions-algorithms.html#def-parse-tree" class="cross-site-xref">Definition&nbsp;3 in Expressions and Algorithms (Mathematics for Computational Sciences)</a>). Each operation comes before its two operands.</p>
 </div>
 </section><section class="slide level2"><div id="exm-prefix-form" class="theorem example">
-<p><span class="theorem-title"><strong>Example 2 (A prefix form)</strong></span> The prefix form (<a href="#/def-prefix-form" class="quarto-xref">Definition&nbsp;2</a>) of <span class="math inline">\((7 - 2) \times (3 + 4 \times 2)\)</span>, the preorder of the tree of <a href="#/fig-expression" class="quarto-xref">Figure&nbsp;1</a>, is</p>
+<p><span class="theorem-title"><strong>Example 3 (A prefix form)</strong></span> The prefix form (<a href="#/def-prefix-form" class="quarto-xref">Definition&nbsp;2</a>) of <span class="math inline">\((7 - 2) \times (3 + 4 \times 2)\)</span>, the preorder of the tree of <a href="#/fig-expression" class="quarto-xref">Figure&nbsp;1</a>, is</p>
 <p><span id="eqn-f31c2673" class="equation-anchor-auto"><span class="math display">\[
 \times \; - \; 7 \; 2 \; + \; 3 \; \times \; 4 \; 2.
 \]</span></span></p>
@@ -406,17 +413,23 @@ Figure&nbsp;1: The <a href="#/def-expression-tree">expression tree</a> of <span 
 <p><span class="theorem-title"><strong>Definition 3 (Postfix form (reverse Polish notation))</strong></span> The <strong>postfix form</strong>, or <strong>reverse Polish notation</strong> <span class="citation" data-cites="wikipedia_reverse_polish_notation"><a href="#/references" role="doc-biblioref" onclick="">[3]</a></span>, of an expression whose operations each have two operands is the postorder (<a href="../chapters/tree-traversals.html#def-postorder">Definition: Postorder</a>) of its parse tree (<a href="https://morrison-lab.github.io/mcs/chapters/expressions-algorithms.html#def-parse-tree" class="cross-site-xref">Definition&nbsp;3 in Expressions and Algorithms (Mathematics for Computational Sciences)</a>). Each operation comes after its two operands.</p>
 </div>
 </section><section class="slide level2"><div id="exm-postfix-form" class="theorem example">
-<p><span class="theorem-title"><strong>Example 3 (A postfix form)</strong></span> The postfix form (<a href="#/def-postfix-form" class="quarto-xref">Definition&nbsp;3</a>) of <span class="math inline">\((7 - 2) \times (3 + 4 \times 2)\)</span>, the postorder of the tree of <a href="#/fig-expression" class="quarto-xref">Figure&nbsp;1</a>, is</p>
+<p><span class="theorem-title"><strong>Example 4 (A postfix form)</strong></span> The postfix form (<a href="#/def-postfix-form" class="quarto-xref">Definition&nbsp;3</a>) of <span class="math inline">\((7 - 2) \times (3 + 4 \times 2)\)</span>, the postorder of the tree of <a href="#/fig-expression" class="quarto-xref">Figure&nbsp;1</a>, is</p>
 <p><span id="eqn-bad7ada5" class="equation-anchor-auto"><span class="math display">\[
 7 \; 2 \; - \; 3 \; 4 \; 2 \; \times \; + \; \times.
 \]</span></span></p>
 </div>
-</section><section class="slide level2"><div id="rem-infix-parentheses" class="proof remark">
-<p><span class="proof-title"><em>Remark 2</em> (Inorder needs parentheses). </span>The inorder (<a href="../chapters/tree-traversals.html#def-inorder">Definition: Inorder</a>) of the tree of <a href="#/fig-expression" class="quarto-xref">Figure&nbsp;1</a> is</p>
-<p><span id="eqn-e4996dd8" class="equation-anchor-auto"><span class="math display">\[
+</section><section class="slide level2"><div id="exm-expression-inorder" class="theorem example">
+<p><span class="theorem-title"><strong>Example 5 (Inorder loses the parentheses)</strong></span> The <a href="../chapters/tree-traversals.html#def-inorder">inorder</a> of the <a href="#/def-expression-tree">expression tree</a> of <span class="math inline">\((7 - 2) \times (3 + 4 \times 2)\)</span> in <a href="#/fig-expression" class="quarto-xref">Figure&nbsp;1</a> is</p>
+<p><span id="eq-expression-inorder"><span class="math display">\[
 7 - 2 \times 3 + 4 \times 2,
-\]</span></span></p>
-<p>the symbols of the expression in their order, without the parentheses. With the usual precedence (<a href="https://morrison-lab.github.io/mcs/chapters/expressions-algorithms.html#rem-expression-parse-tree" class="cross-site-xref">Remark&nbsp;1 in Expressions and Algorithms (Mathematics for Computational Sciences)</a>), this string groups as <span class="math inline">\((7 - (2 \times 3)) + (4 \times 2)\)</span>, whose parse tree has <span class="math inline">\(+\)</span> at its root and whose value is 9, not 55. So the inorder needs parentheses to give back the expression, for example a pair around each operation: <span class="math inline">\(((7 - 2) \times (3 + (4 \times 2)))\)</span>. The prefix form (<a href="#/def-prefix-form" class="quarto-xref">Definition&nbsp;2</a>) and the postfix form (<a href="#/def-postfix-form" class="quarto-xref">Definition&nbsp;3</a>) need no parentheses, since each operation has exactly two operands.</p>
+\tag{2}\]</span></span></p>
+<p>the symbols of the expression in their order, without the parentheses. With <a href="https://morrison-lab.github.io/mcs/chapters/expressions-algorithms.html#rem-expression-parse-tree" class="cross-site-xref">the usual precedence</a>, this <a href="https://morrison-lab.github.io/mcs/chapters/recursion.html#def-string" class="cross-site-xref">string</a> groups as <span class="math inline">\((7 - (2 \times 3)) + (4 \times 2)\)</span>. The root of its <a href="https://morrison-lab.github.io/mcs/chapters/expressions-algorithms.html#def-parse-tree" class="cross-site-xref">parse tree</a> is <span class="math inline">\(+\)</span>, and its value is 9, not 55.</p>
+<p>Adding parentheses around each operation gives <span class="math inline">\(((7 - 2) \times (3 + (4 \times 2)))\)</span>, whose value is 55.</p>
+</div>
+</section><section class="slide level2"><div id="rem-infix-parentheses" class="proof remark">
+<p><span class="proof-title"><em>Remark 2</em> (Inorder needs parentheses). </span>The <a href="../chapters/tree-traversals.html#def-inorder">inorder</a> of an <a href="#/def-expression-tree">expression tree</a> needs parentheses to give back the expression. Parentheses around each operation are enough.</p>
+<p>The <a href="#/def-prefix-form">prefix form</a> and the <a href="#/def-postfix-form">postfix form</a> need no parentheses, since each operation has exactly two operands.</p>
+<!-- one-point-remark-ok: one point, which of the three forms needs parentheses -->
 </div>
 </section></section><section><section id="sec-evaluating-expression" class="title-slide slide level1 center" data-number="3"><h1>
 <span class="header-section-number">3</span> Evaluating an expression</h1>
@@ -424,119 +437,148 @@ Figure&nbsp;1: The <a href="#/def-expression-tree">expression tree</a> of <span 
 </section><section class="slide level2"><div id="def-stack" class="theorem definition">
 <p><span class="theorem-title"><strong>Definition 4 (Stack)</strong></span> A <strong><a href="https://en.wiktionary.org/wiki/stack">stack</a></strong> <span class="citation" data-cites="wikipedia_stack_abstract_data_type"><a href="#/references" role="doc-biblioref" onclick="">[4]</a></span> is a list that a program changes in only two ways: it adds an element at the front of the list, which is called <em>pushing</em> the element, and it removes the element at the front, which is called <em>popping</em> it. So the last element pushed is the first one popped, as with a stack of plates. A queue (<a href="../chapters/graph-search.html#def-queue">Definition: Queue</a>), in contrast, adds at the back.</p>
 </div>
-</section><section class="slide level2"><div id="exm-postfix-stack" class="theorem example">
-<p><span class="theorem-title"><strong>Example 4 (Computing a postfix form with a stack)</strong></span> To compute the value of a postfix form (<a href="#/def-postfix-form" class="quarto-xref">Definition&nbsp;3</a>), read it from left to right with a stack (<a href="#/def-stack" class="quarto-xref">Definition&nbsp;4</a>) that starts empty:</p>
+</section><section class="slide level2"><div id="rem-postfix-stack" class="proof remark">
+<p><span class="proof-title"><em>Remark 3</em> (Computing a postfix form with a stack). </span>To compute the value of a <a href="#/def-postfix-form">postfix form</a>, start with an empty <a href="#/def-stack">stack</a>, and read the symbols from left to right:</p>
 <ul>
 <li>push each number;</li>
-<li>for each operation, pop a number <span class="math inline">\(b\)</span>, then pop a number <span class="math inline">\(a\)</span>, and push the result of <span class="math inline">\(a\)</span> and <span class="math inline">\(b\)</span> under that operation.</li>
+<li>for each operation, pop a number <span class="math inline">\(b\)</span>, then pop a number <span class="math inline">\(a\)</span>, and push the result of the operation on <span class="math inline">\(a\)</span> and <span class="math inline">\(b\)</span>, in this order.</li>
 </ul>
-<p>At the end the stack holds only the value. For <span class="math inline">\(7 \; 2 \; - \; 3 \; 4 \; 2 \; \times \; + \; \times\)</span> (<a href="#/exm-postfix-form" class="quarto-xref">Example&nbsp;3</a>), with the front of the stack written first:</p>
+<p>At the end, the stack holds only the value.</p>
+<!-- one-point-remark-ok: one point, the steps of one method -->
+</div>
+</section><section class="slide level2"><div id="exm-postfix-stack" class="theorem example">
+<p><span class="theorem-title"><strong>Example 6 (The first six symbols of a postfix form)</strong></span> <a href="#/exm-postfix-form" class="quarto-xref">Example&nbsp;4</a> gives the <a href="#/def-postfix-form">postfix form</a> of <span class="math inline">\((7 - 2) \times (3 + 4 \times 2)\)</span>:</p>
+<p><span id="eq-postfix-stack"><span class="math display">\[
+7 \; 2 \; - \; 3 \; 4 \; 2 \; \times \; + \; \times.
+\tag{3}\]</span></span></p>
+<p><a href="#/tbl-postfix-stack" class="quarto-xref">Table&nbsp;1</a> follows the method of <a href="#/rem-postfix-stack" class="quarto-xref">Remark&nbsp;3</a> on its first six symbols, with the front of the <a href="#/def-stack">stack</a> written first. The <span class="math inline">\(-\)</span> pops 2, then pops 7, and pushes <span class="math inline">\(7 - 2 = 5\)</span>.</p>
+<div id="tbl-postfix-stack" class="quarto-float quarto-figure quarto-figure-center">
+<figure class="quarto-float quarto-float-tbl"><figcaption class="quarto-float-caption-top quarto-float-caption quarto-float-tbl" id="tbl-postfix-stack-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+Table&nbsp;1: The <a href="#/def-stack">stack</a> after each of the first six symbols.
+</figcaption><div aria-describedby="tbl-postfix-stack-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
 <table class="caption-top">
 <thead><tr class="header">
-<th style="text-align: center;">Read</th>
-<th style="text-align: left;">Stack after it</th>
+<th style="text-align: left;">Read</th>
+<th style="text-align: center;"><span class="math inline">\(7\)</span></th>
+<th style="text-align: center;"><span class="math inline">\(2\)</span></th>
+<th style="text-align: center;"><span class="math inline">\(-\)</span></th>
+<th style="text-align: center;"><span class="math inline">\(3\)</span></th>
+<th style="text-align: center;"><span class="math inline">\(4\)</span></th>
+<th style="text-align: center;"><span class="math inline">\(2\)</span></th>
 </tr></thead>
-<tbody>
-<tr class="odd">
+<tbody><tr class="odd">
+<td style="text-align: left;"><a href="#/def-stack">Stack</a></td>
 <td style="text-align: center;"><span class="math inline">\(7\)</span></td>
-<td style="text-align: left;"><span class="math inline">\(7\)</span></td>
-</tr>
-<tr class="even">
-<td style="text-align: center;"><span class="math inline">\(2\)</span></td>
-<td style="text-align: left;"><span class="math inline">\(2, 7\)</span></td>
-</tr>
-<tr class="odd">
-<td style="text-align: center;"><span class="math inline">\(-\)</span></td>
-<td style="text-align: left;">
-<span class="math inline">\(5\)</span>, since <span class="math inline">\(7 - 2 = 5\)</span>
-</td>
-</tr>
-<tr class="even">
-<td style="text-align: center;"><span class="math inline">\(3\)</span></td>
-<td style="text-align: left;"><span class="math inline">\(3, 5\)</span></td>
-</tr>
-<tr class="odd">
-<td style="text-align: center;"><span class="math inline">\(4\)</span></td>
-<td style="text-align: left;"><span class="math inline">\(4, 3, 5\)</span></td>
-</tr>
-<tr class="even">
-<td style="text-align: center;"><span class="math inline">\(2\)</span></td>
-<td style="text-align: left;"><span class="math inline">\(2, 4, 3, 5\)</span></td>
-</tr>
-<tr class="odd">
-<td style="text-align: center;"><span class="math inline">\(\times\)</span></td>
-<td style="text-align: left;">
-<span class="math inline">\(8, 3, 5\)</span>, since <span class="math inline">\(4 \times 2 = 8\)</span>
-</td>
-</tr>
-<tr class="even">
-<td style="text-align: center;"><span class="math inline">\(+\)</span></td>
-<td style="text-align: left;">
-<span class="math inline">\(11, 5\)</span>, since <span class="math inline">\(3 + 8 = 11\)</span>
-</td>
-</tr>
-<tr class="odd">
-<td style="text-align: center;"><span class="math inline">\(\times\)</span></td>
-<td style="text-align: left;">
-<span class="math inline">\(55\)</span>, since <span class="math inline">\(5 \times 11 = 55\)</span>
-</td>
-</tr>
-</tbody>
+<td style="text-align: center;"><span class="math inline">\(2, 7\)</span></td>
+<td style="text-align: center;"><span class="math inline">\(5\)</span></td>
+<td style="text-align: center;"><span class="math inline">\(3, 5\)</span></td>
+<td style="text-align: center;"><span class="math inline">\(4, 3, 5\)</span></td>
+<td style="text-align: center;"><span class="math inline">\(2, 4, 3, 5\)</span></td>
+</tr></tbody>
 </table>
-<p>The value is 55, as in <a href="#/sol-last-operation" class="quarto-xref">Solution&nbsp;1</a>.</p>
+</div>
+</figure>
+</div>
+<!-- no-figure: the example is a table of the steps of a method -->
+</div>
+</section><section class="slide level2 scrollable"><div id="exm-postfix-stack-end" class="theorem example">
+<p><span class="theorem-title"><strong>Example 7 (The last three symbols of a postfix form)</strong></span> After the first six symbols of <span class="math inline">\(7 \; 2 \; - \; 3 \; 4 \; 2 \; \times \; + \; \times\)</span>, the <a href="#/def-stack">stack</a> is <span class="math inline">\(2, 4, 3, 5\)</span> (<a href="#/tbl-postfix-stack" class="quarto-xref">Table&nbsp;1</a>).</p>
+<ol type="1">
+<li>The first <span class="math inline">\(\times\)</span> pops 2 and 4, and pushes <span class="math inline">\(4 \times 2 = 8\)</span>. The stack is <span class="math inline">\(8, 3, 5\)</span>.</li>
+<li>The <span class="math inline">\(+\)</span> pops 8 and 3, and pushes <span class="math inline">\(3 + 8 = 11\)</span>. The stack is <span class="math inline">\(11, 5\)</span>.</li>
+<li>The last <span class="math inline">\(\times\)</span> pops 11 and 5, and pushes <span class="math inline">\(5 \times 11 = 55\)</span>.</li>
+</ol>
+<p>The value of the <a href="#/def-postfix-form">postfix form</a> is 55, as in <a href="#/sol-last-operation" class="quarto-xref">Solution&nbsp;1</a>.</p>
+<!-- no-figure: the example lists the last steps of a method -->
+</div>
+</section><section class="slide level2"><div id="exm-racket-expression" class="theorem example">
+<p><span class="theorem-title"><strong>Example 8 (A parse tree in Racket)</strong></span> In Racket, store a <a href="https://morrison-lab.github.io/mcs/chapters/expressions-algorithms.html#def-parse-tree" class="cross-site-xref">parse tree</a> as a number for a <a href="../chapters/rooted-trees.html#def-tree-leaf">leaf</a>, and as a <a href="https://morrison-lab.github.io/mcs/chapters/recursion.html#def-list" class="cross-site-xref">list</a> <code>(op a b)</code> for an operation <code>op</code> with operands <code>a</code> and <code>b</code>. The tree of <a href="#/fig-expression" class="quarto-xref">Figure&nbsp;1</a> is <code>'(* (- 7 2) (+ 3 (* 4 2)))</code>.</p>
+<p>Without the quote, this list is itself Racket code, because Racket writes each arithmetic operation in <a href="#/def-prefix-form">prefix form</a>, with parentheses around each operation:</p>
+<div class="cell">
+<details open="" class="code-fold"><summary>[Code]</summary><div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb1"><pre class="sourceCode numberSource racket number-lines code-with-copy"><code class="sourceCode racket"><span id="cb1-1"><a aria-label="1"></a><span class="op">(*</span> <span class="op">(-</span> <span class="dv">7</span> <span class="dv">2</span><span class="op">)</span> <span class="op">(+</span> <span class="dv">3</span> <span class="op">(*</span> <span class="dv">4</span> <span class="dv">2</span><span class="op">)))</span></span>
+<span id="cb1-2"><a aria-label="2"></a><span class="co">; 55</span></span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
+</details>
+</div>
+<!-- no-figure: this shows a Racket expression and its value -->
+</div>
+</section><section class="slide level2"><div id="exm-racket-cond" class="theorem example">
+<p><span class="theorem-title"><strong>Example 9 (Choosing between cases in Racket)</strong></span> <code>(cond [test value] ...)</code> returns the <code>value</code> of the first clause whose <code>test</code> is true. A last clause <code>[else value]</code> handles every other case.</p>
+<div class="cell">
+<details open="" class="code-fold"><summary>[Code]</summary><div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb2"><pre class="sourceCode numberSource racket number-lines code-with-copy"><code class="sourceCode racket"><span id="cb2-1"><a aria-label="1"></a><span class="op">(</span><span class="ex">define</span><span class="fu"> </span><span class="op">(</span>sign-name n<span class="op">)</span></span>
+<span id="cb2-2"><a aria-label="2"></a>  <span class="op">(</span><span class="kw">cond</span> <span class="op">[(&lt;</span> n <span class="dv">0</span><span class="op">)</span> 'negative<span class="op">]</span></span>
+<span id="cb2-3"><a aria-label="3"></a>        <span class="op">[(=</span> n <span class="dv">0</span><span class="op">)</span> 'zero<span class="op">]</span></span>
+<span id="cb2-4"><a aria-label="4"></a>        <span class="op">[</span><span class="kw">else</span> 'positive<span class="op">]))</span></span>
+<span id="cb2-5"><a aria-label="5"></a></span>
+<span id="cb2-6"><a aria-label="6"></a><span class="op">(</span>sign-name -<span class="dv">3</span><span class="op">)</span></span>
+<span id="cb2-7"><a aria-label="7"></a><span class="co">; 'negative</span></span>
+<span id="cb2-8"><a aria-label="8"></a><span class="op">(</span>sign-name <span class="dv">4</span><span class="op">)</span></span>
+<span id="cb2-9"><a aria-label="9"></a><span class="co">; 'positive</span></span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
+</details>
+</div>
+<!-- no-figure: this shows a Racket function and the two symbols it returns -->
+</div>
+</section><section class="slide level2"><div id="exm-racket-apply-op" class="theorem example">
+<p><span class="theorem-title"><strong>Example 10 (Applying one operation in Racket)</strong></span> <code>(apply-op op a b)</code> returns the result of the operation named by the symbol <code>op</code> on the numbers <code>a</code> and <code>b</code>:</p>
+<div class="cell">
+<details open="" class="code-fold"><summary>[Code]</summary><div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb3"><pre class="sourceCode numberSource racket number-lines code-with-copy"><code class="sourceCode racket"><span id="cb3-1"><a aria-label="1"></a><span class="op">(</span><span class="ex">define</span><span class="fu"> </span><span class="op">(</span>apply-op op a b<span class="op">)</span></span>
+<span id="cb3-2"><a aria-label="2"></a>  <span class="op">(</span><span class="kw">cond</span> <span class="op">[(</span><span class="kw">eq?</span> op '+<span class="op">)</span> <span class="op">(+</span> a b<span class="op">)]</span></span>
+<span id="cb3-3"><a aria-label="3"></a>        <span class="op">[(</span><span class="kw">eq?</span> op '-<span class="op">)</span> <span class="op">(-</span> a b<span class="op">)]</span></span>
+<span id="cb3-4"><a aria-label="4"></a>        <span class="op">[(</span><span class="kw">eq?</span> op '*<span class="op">)</span> <span class="op">(*</span> a b<span class="op">)]</span></span>
+<span id="cb3-5"><a aria-label="5"></a>        <span class="op">[(</span><span class="kw">eq?</span> op '/<span class="op">)</span> <span class="op">(/</span> a b<span class="op">)]))</span></span>
+<span id="cb3-6"><a aria-label="6"></a></span>
+<span id="cb3-7"><a aria-label="7"></a><span class="op">(</span>apply-op '- <span class="dv">7</span> <span class="dv">2</span><span class="op">)</span></span>
+<span id="cb3-8"><a aria-label="8"></a><span class="co">; 5</span></span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
+</details>
+</div>
+<p><code>cond</code> is explained in <a href="#/exm-racket-cond" class="quarto-xref">Example&nbsp;9</a>, and <code>(eq? x y)</code> is true when <code>x</code> and <code>y</code> are the same symbol.</p>
+<!-- no-figure: this shows a Racket function and the number it returns -->
 </div>
 </section><section class="slide level2"><div id="exm-racket-evaluate" class="theorem example">
-<p><span class="theorem-title"><strong>Example 5 (Evaluating a parse tree in Racket)</strong></span> In Racket, store a parse tree (<a href="https://morrison-lab.github.io/mcs/chapters/expressions-algorithms.html#def-parse-tree" class="cross-site-xref">Definition&nbsp;3 in Expressions and Algorithms (Mathematics for Computational Sciences)</a>) as a number for a leaf, and as a list <code>(op a b)</code> for an operation <code>op</code> with operands <code>a</code> and <code>b</code>. The tree of <a href="#/fig-expression" class="quarto-xref">Figure&nbsp;1</a> is <code>'(* (- 7 2) (+ 3 (* 4 2)))</code>. These functions compute its value, working from the leaves up:</p>
+<p><span class="theorem-title"><strong>Example 11 (Evaluating a parse tree in Racket)</strong></span> <code>evaluate</code> computes the value of a <a href="https://morrison-lab.github.io/mcs/chapters/expressions-algorithms.html#def-parse-tree" class="cross-site-xref">parse tree</a> <code>e</code> stored as in <a href="#/exm-racket-expression" class="quarto-xref">Example&nbsp;8</a>, from the <a href="../chapters/rooted-trees.html#def-tree-leaf">leaves</a> up. It uses <code>apply-op</code> of <a href="#/exm-racket-apply-op" class="quarto-xref">Example&nbsp;10</a>, and <code>(number? e)</code>, which is true when <code>e</code> is a number.</p>
 <div class="cell">
-<div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb1"><pre class="sourceCode numberSource racket number-lines code-with-copy"><code class="sourceCode racket"><span id="cb1-1"><a aria-label="1"></a><span class="op">(</span><span class="ex">define</span><span class="fu"> </span><span class="op">(</span>apply-op op a b<span class="op">)</span></span>
-<span id="cb1-2"><a aria-label="2"></a>  <span class="op">(</span><span class="kw">cond</span> <span class="op">[(</span><span class="kw">eq?</span> op '+<span class="op">)</span> <span class="op">(+</span> a b<span class="op">)]</span></span>
-<span id="cb1-3"><a aria-label="3"></a>        <span class="op">[(</span><span class="kw">eq?</span> op '-<span class="op">)</span> <span class="op">(-</span> a b<span class="op">)]</span></span>
-<span id="cb1-4"><a aria-label="4"></a>        <span class="op">[(</span><span class="kw">eq?</span> op '*<span class="op">)</span> <span class="op">(*</span> a b<span class="op">)]</span></span>
-<span id="cb1-5"><a aria-label="5"></a>        <span class="op">[(</span><span class="kw">eq?</span> op '/<span class="op">)</span> <span class="op">(/</span> a b<span class="op">)]))</span></span>
-<span id="cb1-6"><a aria-label="6"></a></span>
-<span id="cb1-7"><a aria-label="7"></a><span class="op">(</span><span class="ex">define</span><span class="fu"> </span><span class="op">(</span>evaluate e<span class="op">)</span></span>
-<span id="cb1-8"><a aria-label="8"></a>  <span class="op">(</span><span class="kw">if</span> <span class="op">(</span><span class="kw">number?</span> e<span class="op">)</span></span>
-<span id="cb1-9"><a aria-label="9"></a>      e</span>
-<span id="cb1-10"><a aria-label="10"></a>      <span class="op">(</span>apply-op <span class="op">(</span>first e<span class="op">)</span> <span class="op">(</span>evaluate <span class="op">(</span>second e<span class="op">))</span> <span class="op">(</span>evaluate <span class="op">(</span>third e<span class="op">)))))</span></span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
+<details open="" class="code-fold"><summary>[Code]</summary><div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb4"><pre class="sourceCode numberSource racket number-lines code-with-copy"><code class="sourceCode racket"><span id="cb4-1"><a aria-label="1"></a><span class="op">(</span><span class="ex">define</span><span class="fu"> </span><span class="op">(</span>evaluate e<span class="op">)</span></span>
+<span id="cb4-2"><a aria-label="2"></a>  <span class="op">(</span><span class="kw">if</span> <span class="op">(</span><span class="kw">number?</span> e<span class="op">)</span></span>
+<span id="cb4-3"><a aria-label="3"></a>      e</span>
+<span id="cb4-4"><a aria-label="4"></a>      <span class="op">(</span>apply-op <span class="op">(</span>first e<span class="op">)</span></span>
+<span id="cb4-5"><a aria-label="5"></a>                <span class="op">(</span>evaluate <span class="op">(</span>second e<span class="op">))</span></span>
+<span id="cb4-6"><a aria-label="6"></a>                <span class="op">(</span>evaluate <span class="op">(</span>third e<span class="op">)))))</span></span>
+<span id="cb4-7"><a aria-label="7"></a></span>
+<span id="cb4-8"><a aria-label="8"></a><span class="op">(</span>evaluate '<span class="op">(*</span> <span class="op">(-</span> <span class="dv">7</span> <span class="dv">2</span><span class="op">)</span> <span class="op">(+</span> <span class="dv">3</span> <span class="op">(*</span> <span class="dv">4</span> <span class="dv">2</span><span class="op">))))</span></span>
+<span id="cb4-9"><a aria-label="9"></a><span class="co">; 55</span></span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
+</details>
 </div>
-<ul>
-<li>
-<code>(cond [test value] ...)</code> returns the <code>value</code> of the first clause whose <code>test</code> is true.</li>
-<li>
-<code>(eq? x y)</code> is true when <code>x</code> and <code>y</code> are the same symbol.</li>
-<li>
-<code>(number? e)</code> is true when <code>e</code> is a number.</li>
-</ul>
-<p><code>evaluate</code> computes the value of the tree. Without the quote, <code>(* (- 7 2) (+ 3 (* 4 2)))</code> is itself Racket code, and it has the same value, because Racket writes each arithmetic operation in <a href="#/def-prefix-form">prefix form</a>, with a pair of parentheses around each operation:</p>
+<p>The value is that of the same <a href="https://morrison-lab.github.io/mcs/chapters/recursion.html#def-list" class="cross-site-xref">list</a> without the quote.</p>
+<!-- no-figure: this shows a Racket function and the number it returns -->
+</div>
+</section><section class="slide level2"><div id="exm-racket-postfix-loop" class="theorem example">
+<p><span class="theorem-title"><strong>Example 12 (One step of a postfix calculator in Racket)</strong></span> <code>postfix-loop</code> returns the value of the <a href="https://morrison-lab.github.io/mcs/chapters/recursion.html#def-list" class="cross-site-xref">list</a> <code>symbols</code>, by the method of <a href="#/rem-postfix-stack" class="quarto-xref">Remark&nbsp;3</a> with the list <code>stack</code> as the <a href="#/def-stack">stack</a>. <a href="#/exm-racket-apply-op"><code>apply-op</code></a> gets the number popped second, then the number popped first.</p>
 <div class="cell">
-<div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb2"><pre class="sourceCode numberSource racket number-lines code-with-copy"><code class="sourceCode racket"><span id="cb2-1"><a aria-label="1"></a><span class="op">(</span>evaluate '<span class="op">(*</span> <span class="op">(-</span> <span class="dv">7</span> <span class="dv">2</span><span class="op">)</span> <span class="op">(+</span> <span class="dv">3</span> <span class="op">(*</span> <span class="dv">4</span> <span class="dv">2</span><span class="op">))))</span></span>
-<span id="cb2-2"><a aria-label="2"></a><span class="co">; 55</span></span>
-<span id="cb2-3"><a aria-label="3"></a><span class="op">(*</span> <span class="op">(-</span> <span class="dv">7</span> <span class="dv">2</span><span class="op">)</span> <span class="op">(+</span> <span class="dv">3</span> <span class="op">(*</span> <span class="dv">4</span> <span class="dv">2</span><span class="op">)))</span></span>
-<span id="cb2-4"><a aria-label="4"></a><span class="co">; 55</span></span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
+<details open="" class="code-fold"><summary>[Code]</summary><div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb5"><pre class="sourceCode numberSource racket number-lines code-with-copy"><code class="sourceCode racket"><span id="cb5-1"><a aria-label="1"></a><span class="op">(</span><span class="ex">define</span><span class="fu"> </span><span class="op">(</span>postfix-loop symbols stack<span class="op">)</span></span>
+<span id="cb5-2"><a aria-label="2"></a>  <span class="op">(</span><span class="kw">cond</span> <span class="op">[(</span>empty? symbols<span class="op">)</span> <span class="op">(</span>first stack<span class="op">)]</span></span>
+<span id="cb5-3"><a aria-label="3"></a>        <span class="op">[(</span><span class="kw">number?</span> <span class="op">(</span>first symbols<span class="op">))</span></span>
+<span id="cb5-4"><a aria-label="4"></a>         <span class="op">(</span>postfix-loop <span class="op">(</span>rest symbols<span class="op">)</span> <span class="op">(</span><span class="kw">cons</span> <span class="op">(</span>first symbols<span class="op">)</span> stack<span class="op">))]</span></span>
+<span id="cb5-5"><a aria-label="5"></a>        <span class="op">[</span><span class="kw">else</span></span>
+<span id="cb5-6"><a aria-label="6"></a>         <span class="op">(</span>postfix-loop <span class="op">(</span>rest symbols<span class="op">)</span></span>
+<span id="cb5-7"><a aria-label="7"></a>                       <span class="op">(</span><span class="kw">cons</span> <span class="op">(</span>apply-op <span class="op">(</span>first symbols<span class="op">)</span></span>
+<span id="cb5-8"><a aria-label="8"></a>                                       <span class="op">(</span>second stack<span class="op">)</span></span>
+<span id="cb5-9"><a aria-label="9"></a>                                       <span class="op">(</span>first stack<span class="op">))</span></span>
+<span id="cb5-10"><a aria-label="10"></a>                             <span class="op">(</span>rest <span class="op">(</span>rest stack<span class="op">))))]))</span></span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
+</details>
 </div>
+<!-- no-figure: this shows a Racket function -->
 </div>
 </section><section class="slide level2"><div id="exm-racket-postfix" class="theorem example">
-<p><span class="theorem-title"><strong>Example 6 (A postfix calculator in Racket)</strong></span> The method of <a href="#/exm-postfix-stack" class="quarto-xref">Example&nbsp;4</a> uses a list as the stack (<a href="#/def-stack" class="quarto-xref">Definition&nbsp;4</a>): <code>cons</code> pushes, and <code>first</code> and <code>rest</code> pop. With <code>apply-op</code> from <a href="#/exm-racket-evaluate" class="quarto-xref">Example&nbsp;5</a>,</p>
+<p><span class="theorem-title"><strong>Example 13 (A postfix calculator in Racket)</strong></span> <code>evaluate-postfix</code> starts <code>postfix-loop</code> of <a href="#/exm-racket-postfix-loop" class="quarto-xref">Example&nbsp;12</a> with an empty <a href="#/def-stack">stack</a>:</p>
 <div class="cell">
-<div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb3"><pre class="sourceCode numberSource racket number-lines code-with-copy"><code class="sourceCode racket"><span id="cb3-1"><a aria-label="1"></a><span class="op">(</span><span class="ex">define</span><span class="fu"> </span><span class="op">(</span>postfix-loop symbols stack<span class="op">)</span></span>
-<span id="cb3-2"><a aria-label="2"></a>  <span class="op">(</span><span class="kw">cond</span> <span class="op">[(</span>empty? symbols<span class="op">)</span> <span class="op">(</span>first stack<span class="op">)]</span></span>
-<span id="cb3-3"><a aria-label="3"></a>        <span class="op">[(</span><span class="kw">number?</span> <span class="op">(</span>first symbols<span class="op">))</span></span>
-<span id="cb3-4"><a aria-label="4"></a>         <span class="op">(</span>postfix-loop <span class="op">(</span>rest symbols<span class="op">)</span> <span class="op">(</span><span class="kw">cons</span> <span class="op">(</span>first symbols<span class="op">)</span> stack<span class="op">))]</span></span>
-<span id="cb3-5"><a aria-label="5"></a>        <span class="op">[</span><span class="kw">else</span></span>
-<span id="cb3-6"><a aria-label="6"></a>         <span class="op">(</span>postfix-loop <span class="op">(</span>rest symbols<span class="op">)</span></span>
-<span id="cb3-7"><a aria-label="7"></a>                       <span class="op">(</span><span class="kw">cons</span> <span class="op">(</span>apply-op <span class="op">(</span>first symbols<span class="op">)</span></span>
-<span id="cb3-8"><a aria-label="8"></a>                                       <span class="op">(</span>second stack<span class="op">)</span></span>
-<span id="cb3-9"><a aria-label="9"></a>                                       <span class="op">(</span>first stack<span class="op">))</span></span>
-<span id="cb3-10"><a aria-label="10"></a>                             <span class="op">(</span>rest <span class="op">(</span>rest stack<span class="op">))))]))</span></span>
-<span id="cb3-11"><a aria-label="11"></a></span>
-<span id="cb3-12"><a aria-label="12"></a><span class="op">(</span><span class="ex">define</span><span class="fu"> </span><span class="op">(</span>evaluate-postfix symbols<span class="op">)</span></span>
-<span id="cb3-13"><a aria-label="13"></a>  <span class="op">(</span>postfix-loop symbols empty<span class="op">))</span></span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
+<details open="" class="code-fold"><summary>[Code]</summary><div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb6"><pre class="sourceCode numberSource racket number-lines code-with-copy"><code class="sourceCode racket"><span id="cb6-1"><a aria-label="1"></a><span class="op">(</span><span class="ex">define</span><span class="fu"> </span><span class="op">(</span>evaluate-postfix symbols<span class="op">)</span></span>
+<span id="cb6-2"><a aria-label="2"></a>  <span class="op">(</span>postfix-loop symbols empty<span class="op">))</span></span>
+<span id="cb6-3"><a aria-label="3"></a></span>
+<span id="cb6-4"><a aria-label="4"></a><span class="op">(</span>evaluate-postfix '<span class="op">(</span><span class="dv">7</span> <span class="dv">2</span> <span class="op">-</span> <span class="dv">3</span> <span class="dv">4</span> <span class="dv">2</span> <span class="op">*</span> <span class="op">+</span> <span class="op">*))</span></span>
+<span id="cb6-5"><a aria-label="5"></a><span class="co">; 55</span></span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
+</details>
 </div>
-<p>In the last clause, <code>(first stack)</code> is the number <span class="math inline">\(b\)</span> popped first and <code>(second stack)</code> is the number <span class="math inline">\(a\)</span> under it. The postfix form of the tree of <a href="#/fig-expression" class="quarto-xref">Figure&nbsp;1</a> has the same value as the tree:</p>
-<div class="cell">
-<div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb4"><pre class="sourceCode numberSource racket number-lines code-with-copy"><code class="sourceCode racket"><span id="cb4-1"><a aria-label="1"></a><span class="op">(</span>evaluate-postfix '<span class="op">(</span><span class="dv">7</span> <span class="dv">2</span> <span class="op">-</span> <span class="dv">3</span> <span class="dv">4</span> <span class="dv">2</span> <span class="op">*</span> <span class="op">+</span> <span class="op">*))</span></span>
-<span id="cb4-2"><a aria-label="2"></a><span class="co">; 55</span></span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
-</div>
+<p>The <a href="#/def-postfix-form">postfix form</a> of the <a href="#/def-expression-tree">tree</a> of <a href="#/fig-expression" class="quarto-xref">Figure&nbsp;1</a> has the same value as the tree (<a href="#/exm-racket-evaluate" class="quarto-xref">Example&nbsp;11</a>).</p>
+<!-- no-figure: this shows a Racket function and the number it returns -->
 </div>
 </section></section><section><section id="references" class="title-slide slide level1 unnumbered center"><h1>References</h1>
 
