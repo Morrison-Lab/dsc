@@ -1,0 +1,9 @@
+::: {#def-edge-joins}
+#### Joins
+
+<!-- def-prose-ok: "joins" names how an edge relates to its endpoints, which has no formula of its own -->
+<!-- no-figure: the office graph example below draws edges joining their endpoints -->
+
+An [edge](#def-graph-vertices-edges) of a [graph](#def-graph-vertices-edges) is said to **join** its [endpoints](#def-graph-vertices-edges).
+
+:::

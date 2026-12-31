@@ -1,0 +1,11 @@
+::: {#def-undirected-graph}
+#### Undirected graph
+
+<!-- def-prose-ok: an undirected graph is another name for a graph, whose pair the graph definition displays -->
+<!-- no-figure: the office graph example below draws an undirected graph -->
+
+An **undirected graph** is a [graph](#def-graph-vertices-edges):
+its [edges](#def-graph-vertices-edges) have [endpoints](#def-graph-vertices-edges) but no start or end
+[@wiktionary_undirected_graph].
+
+:::
