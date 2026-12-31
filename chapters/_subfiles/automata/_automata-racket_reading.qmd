@@ -1,0 +1,9 @@
+::: {.reading #read-automata-racket title="Going further: automata in Racket"}
+- Marco Morazán's
+  [*Programming-Based Formal Languages and Automata Theory: Design, Implement, Validate, and Prove*](https://doi.org/10.1007/978-3-031-43973-5)
+  (Springer, 2024)
+  teaches the theory by programming:
+  readers build and test automata in FSM, a language embedded in [Racket](https://racket-lang.org/).
+  It is a commercial book, not free.
+  The Racket website lists it among its [books](https://racket-lang.org/books.html).
+:::

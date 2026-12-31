@@ -178,7 +178,7 @@ transition(ax, ZEROS["t1"], ZEROS["t2"], "0")
 transition(ax, ZEROS["t2"], ZEROS["t0"], "0")
 finish(fig, ax, "automata-zeros-mod-3.svg", (-1.4, 5.6), (-1.8, 3.1))
 
-# Watching for 110 (exm-table-language).
+# Watching for 110 (exm-table-diagram).
 W = {"p0": (0, 0), "p1": (2.6, 0), "p2": (5.2, 0), "p3": (7.8, 0)}
 fig, ax = plt.subplots(figsize=(6.4, 2.6), dpi=200)
 for label, xy in W.items():
@@ -191,4 +191,4 @@ transition(ax, W["p1"], W["p2"], "1")
 self_loop(ax, W["p2"], "1")
 transition(ax, W["p2"], W["p3"], "0")
 self_loop(ax, W["p3"], "0,1")
-finish(fig, ax, "automata-110.png", (-1.4, 8.6), (-1.3, 1.9))
+finish(fig, ax, "automata-110.svg", (-1.4, 8.6), (-1.3, 1.9))

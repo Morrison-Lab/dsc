@@ -1,0 +1,21 @@
+::: {#exm-racket-classify}
+#### Turning characters into inputs
+
+The function `classify` takes a character `c` and returns the input of the numeral checker (@exm-racket-numeral-table) that `c` stands for,
+or `'other` if there is none:
+
+```{racket}
+#| code-fold: show
+(define (classify c)
+  (cond [(char<=? #\0 c #\9) 'digit]
+        [(char=? c #\.) 'point]
+        [else 'other]))
+
+(map classify (string->list "3.d"))
+```
+
+`(char<=? #\0 c #\9)` is true when `c` is one of the ten digits 0 to 9.
+
+<!-- no-figure: the example runs code, and its output shows the result -->
+
+:::

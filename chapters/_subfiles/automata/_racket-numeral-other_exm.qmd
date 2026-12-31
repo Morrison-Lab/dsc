@@ -1,0 +1,18 @@
+::: {#exm-racket-numeral-other}
+#### Strings that are not numerals
+
+None of these four [strings](@mcs:def-string) is a numeral (@exm-racket-numeral):
+
+```{racket}
+#| code-fold: show
+(map numeral? '("1.2.3" "d.d" "-3" "\u00BD"))
+```
+
+- `"1.2.3"` has a second point.
+- The letter in `"d.d"` and the sign in `"-3"` become `'other`.
+- The one character of `"\u00BD"`, the fraction one half, becomes `'other` too,
+  even though Racket's `char-numeric?` counts it as numeric.
+
+<!-- no-figure: the example runs code, and its output shows the result -->
+
+:::
