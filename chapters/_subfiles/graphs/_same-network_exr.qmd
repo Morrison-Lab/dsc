@@ -2,17 +2,17 @@
 #### Two descriptions of one network
 
 Two technicians each describe the cables of a five-computer network.
-The first names the computers $1$, $2$, $3$, $4$ and $5$ and lists the cables
+The first names the computers $1$, $2$, $3$, $4$, and $5$,
+and the second names them $p$, $q$, $r$, $s$, and $t$.
+They [list](@mcs:def-list) these cables:
 
 $$
-\set{1, 2}, \set{2, 3}, \set{3, 4}, \set{4, 5}, \set{5, 1}.
-$$
-
-The second names the computers $p$, $q$, $r$, $s$ and $t$ and lists the cables
-
-$$
-\set{p, r}, \set{r, t}, \set{t, q}, \set{q, s}, \set{s, p}.
-$$
+\begin{aligned}
+\text{first:} & \quad \set{1, 2}, \set{2, 3}, \set{3, 4}, \set{4, 5}, \set{5, 1}
+\\
+\text{second:} & \quad \set{p, r}, \set{r, t}, \set{t, q}, \set{q, s}, \set{s, p}
+\end{aligned}
+$$ {#eq-two-cable-lists}
 
 Could the two lists describe the same network, with the computers named differently?
 If so, say which letter each number could be.

@@ -1,0 +1,13 @@
+::: {#exm-not-subgraph}
+#### Keeping a cable without its computer
+
+<!-- no-figure: what is left is not a graph, so there is no graph to draw -->
+
+Take the computer $b$ out of the office (@exm-office-graph),
+but keep the cable $\set{b, d}$.
+What is left is not a [subgraph](#def-subgraph) of the office [graph](#def-graph-vertices-edges),
+since the [endpoint](#def-graph-vertices-edges) $b$ of that [edge](#def-graph-vertices-edges) is no longer a [vertex](#def-graph-vertices-edges).
+For this reason, @exm-subgraph takes out all three cables of $b$:
+ $\set{a, b}$, $\set{b, c}$, and $\set{b, d}$.
+
+:::

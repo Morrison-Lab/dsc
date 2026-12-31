@@ -1,0 +1,12 @@
+::: {#exm-cube-graph}
+#### The cube graph
+
+<!-- no-figure: a rule that says which strings are adjacent; nothing to plot -->
+
+Let $Q_3$ be the [graph](#def-graph-vertices-edges) whose [vertices](#def-graph-vertices-edges) are the eight bit [strings](@mcs:def-string) of length 3,
+with an [edge](#def-graph-vertices-edges) between two strings
+when they differ in exactly one position [@wikipedia_hypercube_graph].
+For example, $000$ and $010$ are [adjacent](#def-adjacent),
+but $000$ and $011$ are not.
+
+:::

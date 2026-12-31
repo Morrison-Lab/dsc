@@ -1,38 +1,22 @@
 ::: {#exm-adjacency-list}
-#### Two adjacency lists
+#### The adjacency list of the office graph
 
-The adjacency list (@def-adjacency-list) of the office graph (@exm-office-graph), on the left,
-and of the web pages (@exm-web-links), on the right, are
+<!-- no-figure: the example shows how to store a graph as a table -->
 
-:::: {.columns}
+@tbl-office-adjacency-list is the [adjacency list](#def-adjacency-list) of the office [graph](#def-graph-vertices-edges) (@exm-office-graph).
 
-::: {.column width="50%"}
+::: {#tbl-office-adjacency-list}
 
-| Vertex | Neighbors |
-|:------:|:---------:|
-| $a$ | $b, c$ |
-| $b$ | $a, c, d$ |
-| $c$ | $a, b, e$ |
-| $d$ | $b, e, f$ |
-| $e$ | $c, d, f$ |
-| $f$ | $d, e$ |
+| [Vertex](#def-graph-vertices-edges) | $a$ | $b$ | $c$ | $d$ | $e$ | $f$ |
+|:-----------|:---:|:---:|:---:|:---:|:---:|:---:|
+| [Neighbors](#def-adjacent) | $b, c$ | $a, c, d$ | $a, b, e$ | $b, e, f$ | $c, d, f$ | $d, e$ |
+
+The neighbors of each vertex of the office [graph](#def-graph-vertices-edges).
 
 :::
 
-::: {.column width="50%"}
-
-| Page | Links to |
-|:----:|:--------:|
-| home | about, blog |
-| about | contact |
-| blog | home, blog, contact |
-| contact | home |
-
-:::
-
-::::
-
-In the office graph, each edge $\set{u, v}$ appears twice: $v$ is in the list of $u$, and $u$ is in the list of $v$.
-In the web graph, each edge appears once, in the list of the page where it starts.
+Each [edge](#def-graph-vertices-edges) $\set{u, v}$ appears twice:
+$v$ is in the [list](@mcs:def-list) of $u$,
+and $u$ is in the list of $v$.
 
 :::

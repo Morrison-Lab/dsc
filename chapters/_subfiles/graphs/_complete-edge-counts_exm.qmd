@@ -1,0 +1,14 @@
+::: {#exm-complete-edge-counts}
+#### Counting the edges of small complete graphs
+
+<!-- no-figure: a list of five counts; nothing to plot -->
+
+The [complete graphs](#def-complete-graph) of @exm-complete-small have these numbers of [edges](#def-graph-vertices-edges):
+
+- **$K_1$:** a single [vertex](#def-graph-vertices-edges) with no edges.
+- **$K_2$:** 1 edge.
+- **$K_3$:** a triangle, with 3 edges.
+- **$K_4$:** 6 edges.
+- **$K_5$:** 10 edges.
+
+:::
