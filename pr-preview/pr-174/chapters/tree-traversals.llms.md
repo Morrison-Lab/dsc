@@ -16,7 +16,7 @@ Preorder, inorder, postorder and level order, and binary trees in Racket
 
 Published
 
-Last modified: 2026-12-31 14:24:14 (PST)
+Last modified: 2026-12-31 14:33:33 (PST)
 
 > **NOTE:**
 >
@@ -420,7 +420,7 @@ Last modified: 2026-12-31 14:24:14 (PST)
 > ; 9
 > ```
 >
-> `B` is the [binary tree](../chapters/binary-trees.llms.md#def-binary-tree) of [Exercise 4](#exr-racket-tree), which has nine [vertices](../chapters/binary-trees.llms.md#def-binary-tree).
+> `B` is the [binary tree](../chapters/binary-trees.llms.md#def-binary-tree) of [Exercise 4](#exr-racket-tree), which has nine [vertices](../chapters/graphs.llms.md#def-graph-vertices-edges).
 
 > **NOTE:**
 >
