@@ -38,7 +38,7 @@ since erasing $v$ and its edges from a plane drawing of $G$ leaves a plane drawi
 
 As before, $G'$ is left after removing from $G$ a [vertex](#def-graph-vertices-edges) $v$ of [degree](#def-degree) at most 5, with its [edges](#def-graph-vertices-edges).
 $G'$ is a [simple](#def-simple-graph) [planar graph](#def-planar-graph) with one vertex fewer than $G$,
-so the [induction hypothesis](@mcs:def-proof-by-induction) gives it a [6-coloring](#def-coloring) $c'$.
+so the [induction hypothesis](@mcs:def-proof-by-induction) gives $G'$ a [6-coloring](#def-coloring) $c'$.
 Give each vertex other than $v$ its color in $c'$.
 The vertex $v$ has at most 5 [neighbors](#def-adjacent),
 which use at most 5 of the 6 colors,
