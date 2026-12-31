@@ -6,7 +6,7 @@ Drawings without crossings, Euler’s formula, and coloring planar graphs
 
 Published
 
-Last modified: 2026-12-31 13:24:51 (PST)
+Last modified: 2026-12-31 13:34:35 (PST)
 
 > **NOTE:**
 >
@@ -348,7 +348,7 @@ Last modified: 2026-12-31 13:24:51 (PST)
 
 > **NOTE:**
 >
-> **Example 9 (The Petersen graph is not planar)** Take the [complete bipartite graph](#def-complete-bipartite) $K_{3,3}$ with $a$, $h$, and $i$ on one side and $b$, $e$, and $f$ on the other. Four [edge subdivisions](#def-edge-subdivision) turn it into the [subgraph](../chapters/special-graphs.llms.md#def-subgraph) of [Figure 4](#fig-petersen-k33):
+> **Example 9 (The Petersen graph is not planar)** With the names of [Figure 4](#fig-petersen-k33), take the [complete bipartite graph](#def-complete-bipartite) $K_{3,3}$ with $a$, $h$, and $i$ on one side and $b$, $e$, and $f$ on the other. Four [edge subdivisions](#def-edge-subdivision) turn it into the [subgraph](../chapters/special-graphs.llms.md#def-subgraph) in that figure:
 >
 > - $c$ goes on the [edge](../chapters/graphs.llms.md#def-graph-vertices-edges) ${\mathopen{}\left\{h, b\right\}\mathclose{}}$, and $j$ on ${\mathopen{}\left\{h, e\right\}\mathclose{}}$;
 > - $g$ goes on ${\mathopen{}\left\{i, b\right\}\mathclose{}}$, and $d$ on ${\mathopen{}\left\{i, e\right\}\mathclose{}}$.

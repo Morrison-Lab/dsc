@@ -6,7 +6,7 @@ Trees as connected graphs with no cycles, the unique path between two vertices, 
 
 Published
 
-Last modified: 2026-12-31 13:24:51 (PST)
+Last modified: 2026-12-31 13:34:35 (PST)
 
 What this page builds on in CSCI 201: arrows lead from earlier topics to this page's topics, in bold. A solid arrow joins two CSCI 201 topics in the order the notes teach them. A dashed arrow is an inferred link: the later topic uses the earlier one, but no syllabus or catalog description links them. Each box's color names the notes site that teaches it: blue for Math for Computer Science, green for Introduction to Functional Programming, and orange for Discrete Structures for Computing. See the [full topic map](https://morrison-lab.github.io/csci201/chapters/topic-map.html).
 
@@ -47,15 +47,13 @@ flowchart TB
 
 > **NOTE:**
 >
-> **Exercise 1 (Pipes between houses)** Seven houses, named $p$, $q$, $r$, $s$, $t$, $u$ and $w$, share a water system. A pipe joins the two houses in each of these six pairs:
+> **Exercise 1 (Pipes between houses)** Seven houses, named $p$, $q$, $r$, $s$, $t$, $u$, and $w$, share a water system. [Figure 1](#fig-pipes) draws the houses and the six pipes between them.
 >
-> $${\mathopen{}\left\{p, q\right\}\mathclose{}}, {\mathopen{}\left\{q, r\right\}\mathclose{}}, {\mathopen{}\left\{q, s\right\}\mathclose{}}, {\mathopen{}\left\{s, t\right\}\mathclose{}}, {\mathopen{}\left\{t, u\right\}\mathclose{}}, {\mathopen{}\left\{t, w\right\}\mathclose{}}.$$
+> [![Seven points and six lines. On the left, p and r each have a line to q. In the middle, q has a line to s, and s has a line to t. On the right, t has a line to u and a line to w.](../images/trees-pipes.svg)](../images/trees-pipes.svg "Figure 1: Seven houses and the pipes between them.")
 >
-> [Figure 1](#fig-pipes) draws them. How many routes are there from house $r$ to house $w$ that go along pipes and visit no house twice?
+> Figure 1: Seven houses and the pipes between them.
 >
-> [![Seven points joined by six lines. On the left, p and r are each joined to q. In the middle, q is joined to s, and s is joined to t. On the right, t is joined to u and to w.](../images/trees-pipes.png)](../images/trees-pipes.png "Figure 1: The houses and pipes of Exercise 1.")
->
-> Figure 1: The houses and pipes of [Exercise 1](#exr-pipes).
+> How many routes are there from house $r$ to house $w$ that go along pipes and visit no house twice?
 
 > **NOTE:**
 >
@@ -83,22 +81,25 @@ flowchart TB
 
 > **NOTE:**
 >
-> **Example 1 (The pipes form a tree)** The houses and pipes of [Exercise 1](#exr-pipes) form a graph ([Definition: Graph](../chapters/graphs.llms.md#def-graph-vertices-edges)) $P$, with vertex set ${\mathopen{}\left\{p, q, r, s, t, u, w\right\}\mathclose{}}$ and the six edges listed there. $P$ is a tree ([Definition 1](#def-tree)).
+> **Example 1 (The pipes form a tree)** The houses and pipes of [Figure 1](#fig-pipes) form a [graph](../chapters/graphs.llms.md#def-graph-vertices-edges) $P$ with seven [vertices](../chapters/graphs.llms.md#def-graph-vertices-edges) and six [edges](../chapters/graphs.llms.md#def-graph-vertices-edges). $P$ is a [tree](#def-tree).
 >
-> - It is connected ([Definition: Connected graph](../chapters/walks.llms.md#def-connected)). The walks $q, p$ and $q, r$ and $q, s$ and $q, s, t$ and $q, s, t, u$ and $q, s, t, w$ go from $q$ to every other vertex, and reading one of them backward and then following another gives a walk between any two vertices.
-> - It has no cycles, by [Lemma 1](#lem-degree-one). Take out $p$, $r$, $u$ and $w$, which have degree 1. Then $q$ and $t$ have degree 1; take out $q$. Then $t$ has degree 1; take it out. What is left is the vertex $s$ with no edges.
+> - $P$ is [connected](../chapters/walks.llms.md#def-connected). The [walks](../chapters/walks.llms.md#def-walk) $q, p$ and $q, r$ and $q, s, t, u$ and $q, s, t, w$ start at $q$ and visit every vertex. Going back along part of one of them and then along part of another leads from any vertex to any other.
+> - $P$ has no [cycles](../chapters/walks.llms.md#def-graph-cycle), by [Lemma 1](#lem-degree-one). Take out $p$, $r$, $u$, and $w$, which have [degree](../chapters/graphs.llms.md#def-degree) 1. Then $q$ and $t$ have degree 1. Take out $q$, and then $t$. Only $s$ is left, with no edges.
 
 > **NOTE:**
 >
-> **Example 2 (Trees and graphs that are not trees)** In [Figure 2](#fig-trees-or-not):
+> **Example 2 (Trees and graphs that are not trees)** In [Figure 2](#fig-trees-or-not), $T$ is a [tree](#def-tree). $H$ is not a tree, since $b, c, d, b$ is a [cycle](../chapters/walks.llms.md#def-graph-cycle). $F$ is not a tree, since $F$ is not [connected](../chapters/walks.llms.md#def-connected): no [edge](../chapters/graphs.llms.md#def-graph-vertices-edges) has $a$ as an [endpoint](../chapters/graphs.llms.md#def-graph-vertices-edges), so there is no [walk](../chapters/walks.llms.md#def-walk) from $a$ to $b$.
 >
-> - $T$ is a tree ([Definition 1](#def-tree)). It is connected, since $b$ is adjacent ([Definition: Adjacent vertices (neighbors)](../chapters/graphs.llms.md#def-adjacent)) to $a$, $c$ and $d$, and $d$ to $e$. Taking out $a$, $c$ and $e$, then $b$, leaves $d$ with no edges, so $T$ has no cycles, by [Lemma 1](#lem-degree-one).
-> - $H$ is not a tree, since $b, c, d, b$ is a cycle ([Definition: Cycle](../chapters/walks.llms.md#def-graph-cycle)).
-> - $F$ is not a tree, since it is not connected: no edge has $a$ as an endpoint, so there is no walk from $a$ to $b$.
+> [![Three graphs side by side, each with labeled points. T: b has lines to a, c, and d, and d has a line to e. H: b has lines to a, c, and d, c has a line to d, and d has a line to e, so b, c, and d form a triangle. F: eight points. In F, a and b have no lines, c has a line to d, and e has lines to f, g, and h.](../images/trees-or-not.svg)](../images/trees-or-not.svg "Figure 2: A tree T and two graphs, H and F, that are not trees.")
 >
-> [![Three graphs side by side, each with labeled points. T: b is joined to a, c and d, and d is joined to e. H: b is joined to a, c and d, c is joined to d, and d is joined to e, so b, c and d form a triangle. F: eight points. In F, a and b are joined to nothing, c is joined to d, and e is joined to f, g and h.](../images/trees-or-not.png)](../images/trees-or-not.png "Figure 2: A tree T and two graphs, H and F, that are not trees.")
+> Figure 2: A [tree](#def-tree) $T$ and two [graphs](../chapters/graphs.llms.md#def-graph-vertices-edges), $H$ and $F$, that are not trees.
+
+> **NOTE:**
 >
-> Figure 2: A tree $T$ and two graphs, $H$ and $F$, that are not trees.
+> **Example 3 (Checking that a graph is a tree)** The [graph](../chapters/graphs.llms.md#def-graph-vertices-edges) $T$ of [Figure 2](#fig-trees-or-not) is a [tree](#def-tree) for two reasons.
+>
+> - $T$ is [connected](../chapters/walks.llms.md#def-connected), since $b$ is [adjacent](../chapters/graphs.llms.md#def-adjacent) to $a$, $c$, and $d$, and $d$ is adjacent to $e$.
+> - $T$ has no [cycles](../chapters/walks.llms.md#def-graph-cycle), by [Lemma 1](#lem-degree-one). Take out $a$, $c$, and $e$, which have [degree](../chapters/graphs.llms.md#def-degree) 1. Then $b$ has degree 1. Take out $b$. Only $d$ is left, with no [edges](../chapters/graphs.llms.md#def-graph-vertices-edges).
 
 > **NOTE:**
 >
@@ -112,33 +113,60 @@ flowchart TB
 
 > **NOTE:**
 >
-> *Proof*. **A tree has exactly one path between two vertices.** Let $G$ be a tree, and let $u$ and $v$ be vertices of $G$. Since $G$ is connected ([Definition: Connected graph](../chapters/walks.llms.md#def-connected)), there is a walk from $u$ to $v$, so there is a path from $u$ to $v$, by [Theorem: A shortest walk is a path](../chapters/walks.llms.md#thm-walk-path).
+> *Proof*. **A [tree](#def-tree) has exactly one [path](../chapters/walks.llms.md#def-graph-path) between two [vertices](../chapters/graphs.llms.md#def-graph-vertices-edges).** A tree $G$ is [connected](../chapters/walks.llms.md#def-connected), so there is a path between every two vertices, by [Theorem: A shortest walk is a path](../chapters/walks.llms.md#thm-walk-path).
 >
-> Suppose, for contradiction ([Definition 3 in Contrapositive and Contradiction (Mathematics for Computational Sciences)](https://morrison-lab.github.io/mcs/chapters/contrapositive-contradiction.html#def-proof-by-contradiction)), that there are two different paths from $u$ to $v$, written by their vertices ([Remark 1](#rem-tree-simple)) as
+> Suppose, for [contradiction](https://morrison-lab.github.io/mcs/chapters/contrapositive-contradiction.html#def-proof-by-contradiction), that some two vertices have two different paths between them. Of all such choices, take two paths with the smallest total length, from $u$ to $v$. Write them [by their vertices](#rem-tree-simple) as $p_0, \ldots, p_m$ and $q_0, \ldots, q_k$.
 >
-> $$\begin{aligned}
-> u &= p_0, p_1, \ldots, p_m = v,
-> \\ u &= q_0, q_1, \ldots, q_k = v.
-> \end{aligned}$$
->
-> If $p_j = q_j$ for every $j \le \min(m, k)$, the paths are the same: if $m < k$, then $q_m = p_m = v = q_k$ would repeat a vertex of the second path, and $k < m$ is ruled out in the same way. So there is a smallest $j \ge 1$ with $p_j \ne q_j$. Let $i = j - 1$, so that $p_i = q_i$ and $p_{i + 1} \ne q_{i + 1}$.
->
-> The vertex $p_m = v = q_k$ of the first path is one of $q_{i + 1}, \ldots, q_k$. Let $a > i$ be the smallest index for which $p_a$ is one of $q_{i + 1}, \ldots, q_k$, say $p_a = q_b$ with $b > i$. Then
->
-> $$p_i, p_{i + 1}, \ldots, p_a = q_b, q_{b - 1}, \ldots, q_{i + 1}, q_i = p_i$$
->
-> is a closed walk from $p_i$ to itself. Its vertices before the last one are all different: $p_i, \ldots, p_a$ are vertices of a path, and so are $q_{b - 1}, \ldots, q_{i + 1}, q_i$; by the choice of $a$, none of $p_{i + 1}, \ldots, p_{a - 1}$ is one of $q_{i + 1}, \ldots, q_{b - 1}$; $p_a = q_b$ is not one of $q_{i + 1}, \ldots, q_{b - 1}$; and $p_i = q_i$ is not one of $q_{i + 1}, \ldots, q_{b - 1}$. Its length is $(a - i) + (b - i) \ge 3$, since both terms are at least 1, and $a = b = i + 1$ would give $p_{i + 1} = q_{i + 1}$. Each edge of the closed walk joins two consecutive vertices, and since there are at least three vertices before the last one, all different, no two of these pairs of consecutive vertices are the same set. So the edges are all different, and the closed walk is a cycle ([Definition: Cycle](../chapters/walks.llms.md#def-graph-cycle)), which contradicts that $G$ is a tree. So there is exactly one path from $u$ to $v$.
+> A path from a vertex to itself has length 0, so $u \ne v$.
 
 > **NOTE:**
 >
-> *Proof* (continued). **A [graph](../chapters/graphs.llms.md#def-graph-vertices-edges) with no [loops](../chapters/graphs.llms.md#def-graph-loop) and exactly one [path](../chapters/walks.llms.md#def-graph-path) between every two [vertices](../chapters/graphs.llms.md#def-graph-vertices-edges) is a [tree](#def-tree).** Suppose that $G$ has no loops and exactly one path between every two vertices. A path is a walk, so $G$ is connected. Suppose, for contradiction, that $G$ has a cycle $v_0, e_1, v_1, \ldots, e_n, v_n$, with $v_n = v_0$. Then $n \ge 2$, since a cycle of length 1 is a loop. Both
+> *Proof* (continued). The [paths](../chapters/walks.llms.md#def-graph-path) $p_0, \ldots, p_m$ and $q_0, \ldots, q_k$ are different and go from $u$ to $v$, and no two different paths between any two [vertices](../chapters/graphs.llms.md#def-graph-vertices-edges) have a smaller total length. If they shared another vertex $x$, then their parts from $u$ to $x$ or from $x$ to $v$ would be different paths with a smaller total length, since the whole paths are different.
+>
+> So the two paths share only $u$ and $v$.
+
+> **NOTE:**
+>
+> *Proof* (continued). The different [paths](../chapters/walks.llms.md#def-graph-path) $p_0, \ldots, p_m$ and $q_0, \ldots, q_k$ from $u$ to $v$ share only $u$ and $v$. Going along the first path and back along the second gives the closed [walk](../chapters/walks.llms.md#def-walk)
+>
+> $$p_0, p_1, \ldots, p_m = q_k, q_{k - 1}, \ldots, q_0 = p_0,
+> \tag{1}$$
+>
+> whose [vertices](../chapters/graphs.llms.md#def-graph-vertices-edges) before the last one are all different.
+
+> **NOTE:**
+>
+> *Proof* (continued). The closed [walk](../chapters/walks.llms.md#def-walk) of [Equation 1](#eq-two-paths-closed-walk) goes along a [path](../chapters/walks.llms.md#def-graph-path) of length $m$ from $u$ to $v$ in the [tree](#def-tree) $G$, and back along a different path of length $k$.
+>
+> - Since $u \ne v$, both $m$ and $k$ are at least 1.
+> - They are not both 1, since $G$ is [simple](#rem-tree-simple) and has at most one [edge](../chapters/graphs.llms.md#def-graph-vertices-edges) between $u$ and $v$.
+>
+> So at least three [vertices](../chapters/graphs.llms.md#def-graph-vertices-edges) of the closed walk come before the last one.
+
+> **NOTE:**
+>
+> *Proof* (continued). The closed [walk](../chapters/walks.llms.md#def-walk) of [Equation 1](#eq-two-paths-closed-walk) lies in the [tree](#def-tree) $G$. Before the last one, its [vertices](../chapters/graphs.llms.md#def-graph-vertices-edges) are all different, and there are at least three of them. With three or more different vertices, no two [edges](../chapters/graphs.llms.md#def-graph-vertices-edges) of the closed walk have the same [endpoints](../chapters/graphs.llms.md#def-graph-vertices-edges), so the closed walk is a [cycle](../chapters/walks.llms.md#def-graph-cycle). But a tree has no cycles, so there is exactly one [path](../chapters/walks.llms.md#def-graph-path) from $u$ to $v$.
+
+> **NOTE:**
+>
+> *Proof* (continued). **A [graph](../chapters/graphs.llms.md#def-graph-vertices-edges) with no [loops](../chapters/graphs.llms.md#def-graph-loop) and exactly one [path](../chapters/walks.llms.md#def-graph-path) between every two [vertices](../chapters/graphs.llms.md#def-graph-vertices-edges) is a [tree](#def-tree).** Let $G$ be such a graph. $G$ is [connected](../chapters/walks.llms.md#def-connected), since a path is a [walk](../chapters/walks.llms.md#def-walk). Suppose, for [contradiction](https://morrison-lab.github.io/mcs/chapters/contrapositive-contradiction.html#def-proof-by-contradiction), that $G$ has a [cycle](../chapters/walks.llms.md#def-graph-cycle) $v_0, e_1, v_1, \ldots, e_n, v_n$, with $v_n = v_0$. Then $n \ge 2$, since a cycle of length 1 is a loop. Both
 >
 > $$\begin{aligned}
 > & v_0, e_1, v_1,
 > \\ & v_0, e_n, v_{n - 1}, e_{n - 1}, \ldots, e_2, v_1
-> \end{aligned}$$
+> \end{aligned}
+> \tag{2}$$
 >
-> are paths from $v_0$ to $v_1$, since the vertices $v_0, \ldots, v_{n - 1}$ of the cycle are all different. They are different paths: if $n \ge 3$, the first has length 1 and the second has length $n - 1 \ge 2$, and if $n = 2$, they use the edges $e_1$ and $e_2$, which are different since a cycle is a trail ([Definition: Trail](../chapters/walks.llms.md#def-trail)). This contradicts that there is exactly one path from $v_0$ to $v_1$. So $G$ has no cycles, and $G$ is a tree.
+> are paths from $v_0$ to $v_1$, since $v_0, \ldots, v_{n - 1}$ are all different.
+
+> **NOTE:**
+>
+> *Proof* (continued). The two [paths](../chapters/walks.llms.md#def-graph-path) of [Equation 2](#eq-two-paths-in-cycle), from the [cycle](../chapters/walks.llms.md#def-graph-cycle) $v_0, e_1, v_1, \ldots, e_n, v_n$ with $n \ge 2$, are different:
+>
+> - if $n \ge 3$, the first has length 1 and the second has length $n - 1 \ge 2$;
+> - if $n = 2$, the first uses the [edge](../chapters/graphs.llms.md#def-graph-vertices-edges) $e_1$ and the second uses $e_2$. These edges are different, since a cycle is a [trail](../chapters/walks.llms.md#def-trail).
+>
+> But $G$ has exactly one path from $v_0$ to $v_1$. So $G$ has no cycles, and $G$ is a [tree](#def-tree).
 
 > **NOTE:**
 >
@@ -173,7 +201,7 @@ flowchart TB
 > **Theorem 2 (A tree with at least two vertices has at least two vertices of degree 1)** Every [tree](#def-tree) with at least two vertices has at least two different vertices of [degree](../chapters/graphs.llms.md#def-degree) $1$. If $T = (V, E)$ is a tree with at least two vertices, then
 >
 > $${\mathopen{}\left|{\mathopen{}\left\{v \in V : \deg(v) = 1\right\}\mathclose{}}\right|\mathclose{}} \ge 2.
-> \tag{1}$$
+> \tag{3}$$
 
 > **NOTE:**
 >
@@ -192,7 +220,7 @@ flowchart TB
 
 > **NOTE:**
 >
-> **Example 3 (Trees with the fewest and the most vertices of degree 1)** [Figure 3](#fig-path-star) draws two [trees](#def-tree) with five vertices. The one on the left has two vertices of [degree](../chapters/graphs.llms.md#def-degree) $1$, the fewest that [Theorem 2](#thm-degree-one-two) allows. The one on the right has four, the most possible: if all five vertices had degree $1$, the degrees would add up to $5$, but [the degrees add up to an even number](../chapters/graphs.llms.md#thm-handshake).
+> **Example 4 (Trees with the fewest and the most vertices of degree 1)** [Figure 3](#fig-path-star) draws two [trees](#def-tree) with five vertices. The one on the left has two vertices of [degree](../chapters/graphs.llms.md#def-degree) $1$, the fewest that [Theorem 2](#thm-degree-one-two) allows. The one on the right has four, the most possible: if all five vertices had degree $1$, the degrees would add up to $5$, but [the degrees add up to an even number](../chapters/graphs.llms.md#thm-handshake).
 >
 > [![Two trees with five vertices each. On the left, the vertices form a row, and the two vertices at its ends are shaded. On the right, one vertex in the center is joined to the four others, and those four are shaded.](../images/trees-path-star.svg)](../images/trees-path-star.svg "Figure 3: Two trees with five vertices, with the vertices of degree 1 shaded.")
 >
@@ -206,14 +234,13 @@ flowchart TB
 
 > **NOTE:**
 >
-> **Example 4 (A forest of four trees)** The graph $F$ of [Figure 2](#fig-trees-or-not) is a forest ([Definition 2](#def-forest)): taking out $d$, $f$, $g$ and $h$, which have degree 1, leaves no edges, so $F$ has no cycles, by [Lemma 1](#lem-degree-one). Its connected components ([Definition: Connected component](../chapters/walks.llms.md#def-connected-component)) are
+> **Example 5 (A forest of four trees)** The [graph](../chapters/graphs.llms.md#def-graph-vertices-edges) $F$ of [Figure 2](#fig-trees-or-not) is a [forest](#def-forest): taking out $d$, $f$, $g$, and $h$, which have [degree](../chapters/graphs.llms.md#def-degree) 1, takes out every [edge](../chapters/graphs.llms.md#def-graph-vertices-edges), so $F$ has no [cycles](../chapters/walks.llms.md#def-graph-cycle), by [Lemma 1](#lem-degree-one). $F$ has four [connected components](../chapters/walks.llms.md#def-connected-component), each of them a [tree](#def-tree):
 >
-> - the vertex $a$, with no edges;
-> - the vertex $b$, with no edges;
-> - the vertices $c$ and $d$, with the edge ${\mathopen{}\left\{c, d\right\}\mathclose{}}$;
-> - the vertices $e$, $f$, $g$ and $h$, with the edges ${\mathopen{}\left\{e, f\right\}\mathclose{}}$, ${\mathopen{}\left\{e, g\right\}\mathclose{}}$ and ${\mathopen{}\left\{e, h\right\}\mathclose{}}$.
+> - the [vertex](../chapters/graphs.llms.md#def-graph-vertices-edges) $a$ alone, and the vertex $b$ alone;
+> - the vertices $c$ and $d$, with one edge;
+> - the vertices $e$, $f$, $g$, and $h$, with three edges.
 >
-> Each of them is a tree ([Definition 1](#def-tree)). The tree $T$ of [Figure 2](#fig-trees-or-not) is a forest too, and the graph $H$ is not a forest.
+> In the same figure, the tree $T$ is a forest too, and the graph $H$ is not a forest.
 
 > **NOTE:**
 >
