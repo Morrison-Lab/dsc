@@ -1,0 +1,18 @@
+::: {#exm-bfs-tree-levels}
+#### Levels in a breadth-first search tree
+
+Give the [breadth-first search tree](#def-bfs-tree) of @fig-hub-bfs the root $a$.
+Its [levels](#def-tree-level) are the [distances](#def-graph-distance) from $a$ in the town [graph](#def-graph-vertices-edges),
+as @thm-bfs-tree says.
+
+- Level 1 holds $b$, $f$, and $g$.
+- Level 2 holds $c$ and $e$.
+- Level 3 holds $d$.
+
+This breadth-first search tree is a different [spanning tree](#def-spanning-tree) from the [tree](#def-tree) $S$ of @exm-spanning-tree.
+The breadth-first search tree has the [edge](#def-graph-vertices-edges) $\set{a, f}$,
+and $S$ does not.
+
+<!-- no-figure: the example reads a figure that is already on the page -->
+
+:::

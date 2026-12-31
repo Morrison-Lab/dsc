@@ -15,18 +15,31 @@ and for $u \ne s$ that call is made by a call `dfs(G, v)` with $v$ adjacent (@de
 ::: proof
 
 **At most one call.**
-Apart from the first call, a call `dfs(G, u)` is made only when $u$ is not marked,
+Apart from the first call, a call `dfs(G, u)` is made only
+when the [vertex](#def-graph-vertices-edges) $u$ is not marked,
 and every call `dfs(G, u)` marks $u$ before it makes any other call.
-Marks are never removed, so after the first call on $u$, $u$ stays marked, and no later call on $u$ is made.
+Marks are never removed,
+so $u$ stays marked after the first call on $u$,
+and no later call on $u$ is made.
 
 **At least one call.**
-Since $G$ is connected, there is a walk (@def-walk) from $s$ to every vertex,
+Since $G$ is [connected](#def-connected), there is a [walk](#def-walk) from $s$ to every vertex,
 so @thm-dfs-reachable says that `dfs(G, s)` marks every vertex.
-A vertex is marked only by a call on it, so there is a call on every vertex.
+A vertex is marked only by a call on it,
+so there is a call on every vertex.
 
-**Who makes the call.**
-For $u \ne s$, the call on $u$ is not the first call,
-so it is made by a call `dfs(G, v)` while it goes through the list of $v$,
-and $u$ is in that list, so $u$ is adjacent to $v$.
+:::
+
+{{< slidebreak >}}
+
+::: {.proof name="continued"}
+
+**The call on a [vertex](#def-graph-vertices-edges) $u \ne s$ is made by a call on a vertex [adjacent](#def-adjacent) to $u$.**
+The first call is on $s$,
+so the call on $u$ is a later one.
+It is made by a call `dfs(G, v)`
+while that call goes through the [list](@mcs:def-list) of $v$.
+So $u$ is in the list of $v$,
+which means that $u$ is adjacent to $v$.
 
 :::

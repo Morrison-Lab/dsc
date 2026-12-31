@@ -13,32 +13,84 @@ $$\operatorname{level}(u) = \operatorname{dist}(s, u).$$ {#eq-bfs-tree-level}<!-
 
 ::: proof
 
-Let $S$ be the breadth-first search tree, let $n$ be the number of vertices of $G$,
-and for each vertex $u \ne s$ let $v(u)$ be the vertex whose removal marks $u$,
-so that $\set{v(u), u}$ is the edge of $S$ for $u$.
+Let $S$ be the [breadth-first search tree](#def-bfs-tree) of $G$ from $s$,
+and let $n$ be the number of [vertices](#def-graph-vertices-edges) of $G$.
+For each vertex $u \ne s$, let $v(u)$ be the vertex whose removal from the [queue](#def-queue) marks $u$,
+so that $\set{v(u), u}$ is the [edge](#def-graph-vertices-edges) of $S$ for $u$.
 Since $v(u)$ was marked before $u$, $v(u) \ne u$.
 
-**$S$ has $n - 1$ edges.**
-There is one edge for each of the $n - 1$ vertices $u \ne s$.
-Suppose, for contradiction (@mcs:def-proof-by-contradiction), that two vertices $u \ne w$ give the same edge.
+The proof has three parts.
+
+1. $S$ has $n - 1$ edges.
+2. $S$ has a [path](#def-graph-path) from $s$ to each vertex $u$ of length $\texttt{dist}[u]$.
+3. $S$ is a [spanning tree](#def-spanning-tree),
+   and its [levels](#def-tree-level) are [distances](#def-graph-distance).
+
+:::
+
+{{< slidebreak >}}
+
+::: {.proof name="continued"}
+
+**1. The [breadth-first search tree](#def-bfs-tree) $S$ has $n - 1$ [edges](#def-graph-vertices-edges).**
+Here $n$ is the number of [vertices](#def-graph-vertices-edges) of $G$.
+Each of the $n - 1$ vertices $u \ne s$ gives one edge $\set{v(u), u}$,
+where removing $v(u)$ from the [queue](#def-queue) marks $u$,
+so $v(u)$ is marked before $u$.
+Suppose, for [contradiction](@mcs:def-proof-by-contradiction), that two vertices $u \ne w$ give the same edge.
 Then $w = v(u)$ and $u = v(w)$,
-so $w$ was marked before $u$ and $u$ was marked before $w$, which is impossible.
+so $w$ was marked before $u$,
+and $u$ was marked before $w$,
+which is impossible.
 So these $n - 1$ edges are all different.
 
-**$S$ is connected, and each level is the distance.**
-We show, by strong induction (@mcs:def-strong-induction) on the order in which the vertices are marked,
-that for each vertex $u$ there is a path (@def-graph-path) in $S$ from $s$ to $u$ of length $\texttt{dist}[u]$,
-whose vertices were marked in the order of the path.
-For $s$, the path $s$ has length $0 = \texttt{dist}[s]$.
-For $u \ne s$, the vertex $v(u)$ was marked earlier,
-so there is such a path from $s$ to $v(u)$ of length $\texttt{dist}[v(u)]$.
-All its vertices were marked no later than $v(u)$, so before $u$,
-and following it with the edge $\set{v(u), u}$ gives a path from $s$ to $u$,
-of length $\texttt{dist}[v(u)] + 1 = \texttt{dist}[u]$ (@def-bfs).
+:::
 
-So $S$ has a walk from $s$ to every vertex, and two of these walks, one read backward, join any two vertices.
-$S$ is connected with $n$ vertices and $n - 1$ edges, so it is a tree by @cor-connected-edges.
-With root $s$, the path just built is the only path from $s$ to $u$ (@thm-tree-paths),
-so $\operatorname{level}(u) = \texttt{dist}[u] = \operatorname{dist}(s, u)$, by @thm-bfs-distance.
+{{< slidebreak >}}
+
+::: {.proof name="continued"}
+
+**2. The [breadth-first search tree](#def-bfs-tree) $S$ has a [path](#def-graph-path) from $s$ to each [vertex](#def-graph-vertices-edges) $u$ of length $\texttt{dist}[u]$.**
+We use [strong induction](@mcs:def-strong-induction) on the order in which the vertices are marked,
+and also show that the vertices of the path were marked in the order of the path.
+
+For $s$, the path $s$ has length 0,
+which is $\texttt{dist}[s]$.
+
+:::
+
+{{< slidebreak >}}
+
+::: {.proof name="continued"}
+
+For $u \ne s$, let $v(u)$ be the [vertex](#def-graph-vertices-edges) whose removal from the [queue](#def-queue) marks $u$.
+It was marked before $u$.
+By the [induction hypothesis](@mcs:def-strong-induction), the [breadth-first search tree](#def-bfs-tree) $S$ has a [path](#def-graph-path) from $s$ to $v(u)$ of length $\texttt{dist}[v(u)]$,
+whose vertices were marked in the order of the path.
+All of them were marked before $u$,
+so $u$ is not on the path.
+
+Following the path with the [edge](#def-graph-vertices-edges) $\set{v(u), u}$ gives a path from $s$ to $u$ of length $\texttt{dist}[v(u)] + 1$,
+which is $\texttt{dist}[u]$ by the pseudocode of [`bfs`](#def-bfs).
+
+:::
+
+{{< slidebreak >}}
+
+::: {.proof name="continued"}
+
+**3. The [breadth-first search tree](#def-bfs-tree) $S$ is a [spanning tree](#def-spanning-tree), and its [levels](#def-tree-level) are [distances](#def-graph-distance).**
+$S$ has a [path](#def-graph-path) from $s$ to every [vertex](#def-graph-vertices-edges),
+and two of these paths, one read backward, give a [walk](#def-walk) between any two vertices.
+So $S$ is [connected](#def-connected).
+$S$ also has all $n$ vertices of $G$ and $n - 1$ [edges](#def-graph-vertices-edges),
+so it is a [tree](#def-tree) by @cor-connected-edges,
+and so a spanning tree of $G$.
+
+Let $u$ be a vertex of $G$,
+and give $S$ the root $s$.
+The path of length $\texttt{dist}[u]$ is the only path from $s$ to $u$ in $S$, by @thm-tree-paths.
+So the level of $u$ is $\texttt{dist}[u]$,
+which is the distance from $s$ to $u$ by @thm-bfs-distance.
 
 :::

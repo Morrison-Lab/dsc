@@ -12,23 +12,47 @@ Then the depth-first search tree of $G$ from $s$ is a spanning tree (@def-spanni
 
 ::: proof
 
-Let $S$ be the depth-first search tree, let $n$ be the number of vertices of $G$,
-and for each vertex $u \ne s$ let $v(u)$ be the vertex whose call makes the call `dfs(G, u)`.
-The call on $v(u)$ starts before the call on $u$, so $v(u) \ne u$.
+Let $S$ be the [depth-first search tree](#def-dfs-tree) of $G$ from $s$,
+and let $n$ be the number of [vertices](#def-graph-vertices-edges) of $G$.
+For each vertex $u \ne s$, let $v(u)$ be the vertex whose call makes the call `dfs(G, u)`.
+The call on $v(u)$ starts before the call on $u$,
+so $v(u) \ne u$.
 
-**$S$ has $n - 1$ edges.**
+**$S$ has $n - 1$ [edges](#def-graph-vertices-edges).**
 There is one edge $\set{v(u), u}$ for each of the $n - 1$ vertices $u \ne s$.
-If two vertices $u \ne w$ gave the same edge, then $w = v(u)$ and $u = v(w)$,
-so the call on $w$ started before the call on $u$, and the call on $u$ started before the call on $w$, which is impossible.
+If two vertices $u \ne w$ gave the same edge,
+then $w = v(u)$ and $u = v(w)$,
+so each of the calls on $u$ and $w$ would start before the other,
+which is impossible.
 
-**$S$ is connected.**
-By strong induction (@mcs:def-strong-induction) on the order in which the calls start,
-there is a walk in $S$ from $s$ to each vertex $u$:
-for $u = s$ the walk $s$, and for $u \ne s$ a walk from $s$ to $v(u)$, whose call started earlier,
-followed by the edge $\set{v(u), u}$.
-Two of these walks, one read backward, join any two vertices.
+:::
 
-$S$ is connected with $n$ vertices and $n - 1$ edges, so it is a tree by @cor-connected-edges,
-and it has every vertex of $G$.
+{{< slidebreak >}}
+
+::: {.proof name="continued"}
+
+**The [depth-first search tree](#def-dfs-tree) $S$ is [connected](#def-connected).**
+We show by [strong induction](@mcs:def-strong-induction) on the order in which the calls start that $S$ has a [walk](#def-walk) from $s$ to each [vertex](#def-graph-vertices-edges) $u$.
+
+- For the starting vertex $s$, the walk is $s$.
+- For $u \ne s$, let $v(u)$ be the vertex whose call makes the call on $u$.
+  The call on $v(u)$ started earlier.
+  So $S$ has a walk from $s$ to $v(u)$,
+  and the [edge](#def-graph-vertices-edges) $\set{v(u), u}$ extends it to $u$.
+
+Two of these walks, one read backward, give a walk between any two vertices.
+
+:::
+
+{{< slidebreak >}}
+
+::: {.proof name="continued"}
+
+The [depth-first search tree](#def-dfs-tree) $S$ is [connected](#def-connected),
+and it has $n - 1$ [edges](#def-graph-vertices-edges),
+where $n$ is the number of [vertices](#def-graph-vertices-edges) of $G$.
+$S$ has all $n$ vertices,
+so it is a [tree](#def-tree) by @cor-connected-edges,
+and so a [spanning tree](#def-spanning-tree) of $G$.
 
 :::

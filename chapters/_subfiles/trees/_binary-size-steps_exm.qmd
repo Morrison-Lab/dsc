@@ -1,8 +1,9 @@
 ::: {#exm-binary-size-steps}
 #### The size of $B$, step by step
 
-Take the [binary tree](#def-binary-tree) $B$ of @fig-binary, with left [subtree](#def-binary-tree) $B_1$ and right subtree $B_2$,
-and work from the bottom of its drawing to the top.
+Take the [binary tree](#def-binary-tree) $B$ of @exm-binary-tree,
+with left [subtree](#def-binary-tree) $B_1$ and right subtree $B_2$,
+and work up from the bottom of @fig-binary.
 
 - The binary tree $\singletreef{p}$ has two empty subtrees,
   so its [size](#def-binary-size) is $1 + 0 + 0 = 1$.

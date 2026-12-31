@@ -1,0 +1,22 @@
+::: {#exm-town-adjacency-list}
+#### The adjacency list of the town graph
+
+@tbl-town-adjacency-list is an [adjacency list](#def-adjacency-list) of the town [graph](#def-graph-vertices-edges) $W$ of @fig-hub,
+with each [list](@mcs:def-list) in alphabetical order.
+
+::: {#tbl-town-adjacency-list}
+
+| Town | [Neighbors](#def-adjacent) | Town | Neighbors |
+|:----:|:---------|:----:|:---------|
+| $a$ | $b, f, g$ | $e$ | $d, f, g$ |
+| $b$ | $a, c$ | $f$ | $a, e$ |
+| $c$ | $b, d, g$ | $g$ | $a, c, e$ |
+| $d$ | $c, e$ | | |
+
+The [neighbors](#def-adjacent) of each town.
+
+:::
+
+<!-- no-figure: the example shows how to store a graph as a table -->
+
+:::

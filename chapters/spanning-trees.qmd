@@ -47,6 +47,10 @@ The proofs, the examples and the exercises are new.
 
 {{< slidebreak >}}
 
+{{< include _subfiles/trees/_why-spanning-tree_exm.qmd >}}
+
+{{< slidebreak >}}
+
 {{< include _subfiles/trees/_spanning-tree_thm.qmd >}}
 
 {{< slidebreak >}}
@@ -75,7 +79,19 @@ The proofs, the examples and the exercises are new.
 
 {{< slidebreak >}}
 
+{{< include _subfiles/trees/_town-adjacency-list_exm.qmd >}}
+
+{{< slidebreak >}}
+
+{{< include _subfiles/trees/_bfs-tree-trace_exm.qmd >}}
+
+{{< slidebreak >}}
+
 {{< include _subfiles/trees/_bfs-tree_exm.qmd >}}
+
+{{< slidebreak >}}
+
+{{< include _subfiles/trees/_bfs-tree-levels_exm.qmd >}}
 
 {{< slidebreak >}}
 
@@ -99,7 +115,15 @@ The proofs, the examples and the exercises are new.
 
 {{< slidebreak >}}
 
+{{< include _subfiles/trees/_dfs-tree-calls_exm.qmd >}}
+
+{{< slidebreak >}}
+
 {{< include _subfiles/trees/_dfs-tree_exm.qmd >}}
+
+{{< slidebreak >}}
+
+{{< include _subfiles/trees/_dfs-tree-levels_exm.qmd >}}
 
 {{< slidebreak >}}
 

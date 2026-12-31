@@ -1,7 +1,7 @@
 ::: {#exr-dfs-tree-from-d}
 #### Depth-first search from another town
 
-Take the town [graph](#def-graph-vertices-edges) with the [adjacency list](#def-adjacency-list) of @exm-bfs-tree again.
+Take the town [graph](#def-graph-vertices-edges) with the [adjacency list](#def-adjacency-list) of @exm-town-adjacency-list again.
 
 Find the [edges](#def-graph-vertices-edges) of the town graph's [depth-first search tree](#def-dfs-tree) from $d$.
 

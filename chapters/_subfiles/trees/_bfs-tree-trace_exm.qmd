@@ -1,0 +1,23 @@
+::: {#exm-bfs-tree-trace}
+#### Breadth-first search in the town graph
+
+@tbl-bfs-tree-trace follows [`bfs`](#def-bfs) from $a$ in the town [graph](#def-graph-vertices-edges),
+with the [adjacency list](#def-adjacency-list) of @exm-town-adjacency-list.
+Each column is one pass: it removes $v$, marks each $u$, and ends with the [queue](#def-queue) $Q$.
+The seventh pass only removes $d$.
+
+::: {#tbl-bfs-tree-trace}
+
+| $v$ | $a$ | $b$ | $f$ | $g$ | $c$ | $e$ |
+|:-----------|:--------:|:--------:|:--------:|:-----:|:-----:|:-----:|
+| $u$ | $b, f, g$ | $c$ | $e$ | none | $d$ | none |
+| `dist[u]` | 1 | 2 | 2 | | 3 | |
+| $Q$ | $b, f, g$ | $f, g, c$ | $g, c, e$ | $c, e$ | $e, d$ | $d$ |
+
+The first six passes of [breadth-first search](#def-bfs) from $a$ in the town [graph](#def-graph-vertices-edges).
+
+:::
+
+<!-- no-figure: the example is a table of the steps of an algorithm -->
+
+:::

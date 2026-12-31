@@ -1,0 +1,18 @@
+::: {#exm-why-spanning-tree}
+#### Checking that a subgraph is a spanning tree
+
+The [subgraph](#def-subgraph) $S$ of the town [graph](#def-graph-vertices-edges) in @fig-hub-spanning has all seven towns,
+and it is a [tree](#def-tree) for two reasons.
+
+- $S$ is [connected](#def-connected), by @sol-fewest-roads.
+- $S$ has no [cycles](#def-graph-cycle), by @lem-degree-one.
+  Take out $a$, $d$, and $f$,
+  which have [degree](#def-degree) 1 in $S$.
+  Then take out $b$, then $c$, and then $g$.
+  Only $e$ is left, with no [edges](#def-graph-vertices-edges).
+
+So $S$ is a [spanning tree](#def-spanning-tree).
+
+<!-- no-figure: the example reads a figure that is already on the page -->
+
+:::
