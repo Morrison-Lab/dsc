@@ -7,7 +7,7 @@ A **directed graph**, or **digraph**, $G$ is an [ordered pair](@mcs:def-ordered-
 together with where each [edge](#def-graph-vertices-edges) starts and ends [@wikipedia_directed_graph]:
 
 $$
-G \equiv (V, E)
+G \eqdef (V, E)
 $$ {#eq-directed-graph}
 
 - $V$ is a nonempty [finite set](@mcs:def-finite-set) of [vertices](#def-graph-vertices-edges);

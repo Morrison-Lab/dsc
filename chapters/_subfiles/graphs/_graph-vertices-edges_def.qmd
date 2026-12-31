@@ -7,7 +7,7 @@ together with the endpoints of each edge
 @wikipedia_graph_discrete_mathematics]:
 
 $$
-G \equiv (V, E)
+G \eqdef (V, E)
 $$ {#eq-graph-vertices-edges}
 
 - $V$ is a nonempty [finite set](@mcs:def-finite-set), whose [elements](@mcs:def-element) are called the *vertices* of $G$; <!-- check-informal-definitions: allow: the vertex and edge sets are parts of the pair this div defines, and the pages link #def-graph-vertices-edges for them -->
