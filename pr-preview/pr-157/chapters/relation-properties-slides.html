@@ -340,7 +340,7 @@
 <div class="quarto-title-authors">
 </div>
 
-  <p class="date">Last modified: 2026-12-31 06:04:27 (PST)</p>
+  <p class="date">Last modified: 2026-12-31 06:17:07 (PST)</p>
 </section><section class="slide level2"><!-- Registers the knitr engine for `racket` chunks (tools/racket-engine.R).
 Include it once, near the top of a chapter, before its first racket chunk.
 The paths are relative to chapters/, where knitr runs a chapter's chunks. --><div class="callout callout-note callout-titled callout-style-simple">
@@ -683,6 +683,7 @@ Figure&nbsp;2: The <a href="#/def-hasse-diagram">Hasse diagram</a> of “divides
 </div>
 <p>It returns <code>#f</code> for <code>beats</code>, as <a href="#/exm-transitive-or-not" class="quarto-xref">Example&nbsp;10</a> found.</p>
 <!-- no-figure: the example shows a Racket predicate and the truth value it returns, so there is nothing to plot -->
+<!-- keeps the id of the example that it was split from, so old links still work -->
 </div>
 </section><section class="slide level2"><div id="rem-racket-transitive" class="proof remark">
 <p><span class="proof-title"><em>Remark 7</em> (The <code>or</code> in <code>transitive?</code>). </span>For two <a href="https://morrison-lab.github.io/mcs/chapters/cartesian-products.html#def-ordered-pair" class="cross-site-xref">pairs</a> <span class="math inline">\((a, b)\)</span> and <span class="math inline">\((b', c)\)</span> of the <a href="https://morrison-lab.github.io/mcs/chapters/recursion.html#def-list" class="cross-site-xref">list</a> <code>R</code>, the definition of <a href="#/def-transitive">transitive</a> asks for the <a href="https://morrison-lab.github.io/mcs/chapters/propositional-logic.html#def-implies" class="cross-site-xref">conditional</a> “if <span class="math inline">\(b = b'\)</span>, then <span class="math inline">\({a} \mathrel{R} {c}\)</span>”. <code>transitive?</code> (<a href="#/exm-racket-properties" class="quarto-xref">Example&nbsp;24</a>) writes the conditional as an <code>or</code>, by <a href="https://morrison-lab.github.io/mcs/chapters/equivalence-negation.html#cor-conditional-as-or" class="cross-site-xref">Corollary&nbsp;1 in Logical Equivalence and Negation (Mathematics for Computational Sciences)</a>.</p>
