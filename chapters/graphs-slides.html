@@ -277,7 +277,7 @@
 <div class="quarto-title-authors">
 </div>
 
-  <p class="date">Last modified: 2026-12-31 11:44:41 (PST)</p>
+  <p class="date">Last modified: 2026-12-31 11:56:40 (PST)</p>
 </section>
 <section class="slide level2">
 
@@ -412,21 +412,19 @@ E &amp;= {\mathopen{}\left\{{\mathopen{}\left\{a, b\right\}\mathclose{}}, {\math
 <section class="slide level2">
 
 <div id="exm-loop-parallel" class="theorem example">
-<p><span class="theorem-title"><strong>Example 2 (A loop and two parallel edges)</strong></span> The graph in <a href="#/fig-loop-parallel" class="quarto-xref">Figure&nbsp;2</a> has vertices <span class="math inline">\(p\)</span>, <span class="math inline">\(q\)</span>, <span class="math inline">\(r\)</span> and <span class="math inline">\(s\)</span>, and five edges:</p>
+<p><span class="theorem-title"><strong>Example 2 (A loop and two parallel edges)</strong></span> The <a href="#/def-graph-vertices-edges">graph</a> in <a href="#/fig-loop-parallel" class="quarto-xref">Figure&nbsp;2</a> has <a href="#/def-graph-vertices-edges">vertices</a> <span class="math inline">\(p\)</span>, <span class="math inline">\(q\)</span>, <span class="math inline">\(r\)</span>, and <span class="math inline">\(s\)</span>, and five <a href="#/def-graph-vertices-edges">edges</a>:</p>
 <ul>
-<li>a loop (<a href="#/def-graph-loop" class="quarto-xref">Definition&nbsp;4</a>) at <span class="math inline">\(p\)</span>;</li>
-<li>an edge joining <span class="math inline">\(p\)</span> and <span class="math inline">\(q\)</span>;</li>
-<li>two parallel edges (<a href="#/def-parallel-edges" class="quarto-xref">Definition&nbsp;5</a>) joining <span class="math inline">\(q\)</span> and <span class="math inline">\(r\)</span>;</li>
-<li>an edge joining <span class="math inline">\(r\)</span> and <span class="math inline">\(s\)</span>.</li>
+<li>a <a href="#/def-graph-loop">loop</a> at <span class="math inline">\(p\)</span>;</li>
+<li>two <a href="#/def-parallel-edges">parallel edges</a> <a href="#/def-edge-joins">joining</a> <span class="math inline">\(q\)</span> and <span class="math inline">\(r\)</span>;</li>
+<li>an edge joining <span class="math inline">\(p\)</span> and <span class="math inline">\(q\)</span>, and an edge joining <span class="math inline">\(r\)</span> and <span class="math inline">\(s\)</span>.</li>
 </ul>
-<p>The two edges joining <span class="math inline">\(q\)</span> and <span class="math inline">\(r\)</span> have the same set of endpoints, <span class="math inline">\({\mathopen{}\left\{q, r\right\}\mathclose{}}\)</span>, so writing an edge as the set of its endpoints does not tell them apart. We name them instead, say <span class="math inline">\(e_1\)</span> and <span class="math inline">\(e_2\)</span>, and say that each has endpoints <span class="math inline">\(q\)</span> and <span class="math inline">\(r\)</span>.</p>
 <div id="fig-loop-parallel" class="quarto-float quarto-figure quarto-figure-center" alt="Four points p, q, r and s in a row. A small loop leaves p and comes back to p. One line joins p and q, two curved lines join q and r, and one line joins r and s.">
 <figure class="quarto-float quarto-float-fig">
 <figcaption class="quarto-float-caption-top quarto-float-caption quarto-float-fig" id="fig-loop-parallel-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
 Figure&nbsp;2: A graph with a loop at <span class="math inline">\(p\)</span> and two parallel edges between <span class="math inline">\(q\)</span> and <span class="math inline">\(r\)</span>.
 </figcaption>
 <div aria-describedby="fig-loop-parallel-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
-<a href="../images/graphs-loop-parallel.png" class="lightbox" data-gallery="quarto-lightbox-gallery-2" title="Figure&nbsp;2: A graph with a loop at p and two parallel edges between q and r."><img data-src="../images/graphs-loop-parallel.png" style="width:60.0%" alt="Four points p, q, r and s in a row. A small loop leaves p and comes back to p. One line joins p and q, two curved lines join q and r, and one line joins r and s."></a>
+<a href="../images/graphs-loop-parallel.svg" class="lightbox" data-gallery="quarto-lightbox-gallery-2" title="Figure&nbsp;2: A graph with a loop at p and two parallel edges between q and r."><img data-src="../images/graphs-loop-parallel.svg" style="width:50.0%" alt="Four points p, q, r and s in a row. A small loop leaves p and comes back to p. One line joins p and q, two curved lines join q and r, and one line joins r and s."></a>
 </div>
 </figure>
 </div>
@@ -434,16 +432,36 @@ Figure&nbsp;2: A graph with a loop at <span class="math inline">\(p\)</span> and
 </section>
 <section class="slide level2">
 
+<div id="exm-parallel-edge-names" class="theorem example">
+<p><span class="theorem-title"><strong>Example 3 (Telling two parallel edges apart)</strong></span> In the <a href="#/def-graph-vertices-edges">graph</a> of <a href="#/exm-loop-parallel" class="quarto-xref">Example&nbsp;2</a>, two <a href="#/def-graph-vertices-edges">edges</a> <a href="#/def-edge-joins">join</a> <span class="math inline">\(q\)</span> and <span class="math inline">\(r\)</span>. Both have the same set of <a href="#/def-graph-vertices-edges">endpoints</a>, <span class="math inline">\({\mathopen{}\left\{q, r\right\}\mathclose{}}\)</span>, so writing an edge as the set of its endpoints does not tell these two <a href="#/def-parallel-edges">parallel edges</a> apart. We name them instead, say <span class="math inline">\(e_1\)</span> and <span class="math inline">\(e_2\)</span>, and say that each has endpoints <span class="math inline">\(q\)</span> and <span class="math inline">\(r\)</span>.</p>
+<!-- no-figure: the example is about the names of two edges, which a drawing does not show -->
+</div>
+</section>
+<section class="slide level2">
+
+<div id="exm-konigsberg-bridges" class="theorem example">
+<p><span class="theorem-title"><strong>Example 4 (The bridges of Königsberg)</strong></span> The city of Königsberg was built on four pieces of land, divided by a river, with seven bridges between them <span class="citation" data-cites="wikipedia_seven_bridges_of_konigsberg"><a href="#/references" role="doc-biblioref" onclick="">[9]</a></span>. Name the pieces of land <span class="math inline">\(A\)</span>, <span class="math inline">\(B\)</span>, <span class="math inline">\(C\)</span>, and <span class="math inline">\(D\)</span>, where <span class="math inline">\(A\)</span> is an island.</p>
+<ul>
+<li>Two bridges joined <span class="math inline">\(A\)</span> and <span class="math inline">\(B\)</span>.</li>
+<li>Two bridges joined <span class="math inline">\(A\)</span> and <span class="math inline">\(C\)</span>.</li>
+<li>One bridge joined <span class="math inline">\(A\)</span> and <span class="math inline">\(D\)</span>.</li>
+<li>One bridge joined <span class="math inline">\(B\)</span> and <span class="math inline">\(D\)</span>.</li>
+<li>One bridge joined <span class="math inline">\(C\)</span> and <span class="math inline">\(D\)</span>.</li>
+</ul>
+<!-- no-figure: the example only lists which pieces of land the bridges joined -->
+</div>
+</section>
+<section class="slide level2">
+
 <div id="exm-konigsberg" class="theorem example">
-<p><span class="theorem-title"><strong>Example 3 (The bridges of Königsberg)</strong></span> The city of Königsberg was built on four pieces of land, divided by a river, with seven bridges between them <span class="citation" data-cites="wikipedia_seven_bridges_of_konigsberg"><a href="#/references" role="doc-biblioref" onclick="">[9]</a></span>. Name the pieces of land <span class="math inline">\(A\)</span>, <span class="math inline">\(B\)</span>, <span class="math inline">\(C\)</span> and <span class="math inline">\(D\)</span>, where <span class="math inline">\(A\)</span> is an island. Two bridges joined <span class="math inline">\(A\)</span> and <span class="math inline">\(B\)</span>, two joined <span class="math inline">\(A\)</span> and <span class="math inline">\(C\)</span>, and one bridge joined each of the pairs <span class="math inline">\({\mathopen{}\left\{A, D\right\}\mathclose{}}\)</span>, <span class="math inline">\({\mathopen{}\left\{B, D\right\}\mathclose{}}\)</span> and <span class="math inline">\({\mathopen{}\left\{C, D\right\}\mathclose{}}\)</span>.</p>
-<p><a href="#/fig-konigsberg" class="quarto-xref">Figure&nbsp;3</a> draws the graph (<a href="#/def-graph-vertices-edges" class="quarto-xref">Definition&nbsp;1</a>) with a vertex for each piece of land and an edge for each bridge. It has two pairs of parallel edges (<a href="#/def-parallel-edges" class="quarto-xref">Definition&nbsp;5</a>), and no loops (<a href="#/def-graph-loop" class="quarto-xref">Definition&nbsp;4</a>).</p>
+<p><span class="theorem-title"><strong>Example 5 (The graph of the bridges of Königsberg)</strong></span> <a href="#/fig-konigsberg" class="quarto-xref">Figure&nbsp;3</a> draws the <a href="#/def-graph-vertices-edges">graph</a> of the bridges of <a href="#/exm-konigsberg-bridges" class="quarto-xref">Example&nbsp;4</a>, with a <a href="#/def-graph-vertices-edges">vertex</a> for each piece of land and an <a href="#/def-graph-vertices-edges">edge</a> for each bridge. Two <a href="#/def-parallel-edges">parallel edges</a> <a href="#/def-edge-joins">join</a> <span class="math inline">\(A\)</span> and <span class="math inline">\(B\)</span>, and two join <span class="math inline">\(A\)</span> and <span class="math inline">\(C\)</span>. The graph has no <a href="#/def-graph-loop">loops</a>.</p>
 <div id="fig-konigsberg" class="quarto-float quarto-figure quarto-figure-center" alt="Four points A, B, C and D. A is in the middle of a column, with B above and C below. Two curved lines join A and B, two curved lines join A and C, and single lines join A to D, B to D and C to D, where D is to the right.">
 <figure class="quarto-float quarto-float-fig">
 <figcaption class="quarto-float-caption-top quarto-float-caption quarto-float-fig" id="fig-konigsberg-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
-Figure&nbsp;3: The bridges of Königsberg as a graph: a vertex for each piece of land, and an edge for each bridge.
+Figure&nbsp;3: The <a href="#/def-graph-vertices-edges">graph</a> of the bridges of Königsberg.
 </figcaption>
 <div aria-describedby="fig-konigsberg-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
-<a href="../images/graphs-konigsberg.png" class="lightbox" data-gallery="quarto-lightbox-gallery-3" title="Figure&nbsp;3: The bridges of Königsberg as a graph: a vertex for each piece of land, and an edge for each bridge."><img data-src="../images/graphs-konigsberg.png" style="width:35.0%" alt="Four points A, B, C and D. A is in the middle of a column, with B above and C below. Two curved lines join A and B, two curved lines join A and C, and single lines join A to D, B to D and C to D, where D is to the right."></a>
+<a href="../images/graphs-konigsberg.svg" class="lightbox" data-gallery="quarto-lightbox-gallery-3" title="Figure&nbsp;3: The graph of the bridges of Königsberg."><img data-src="../images/graphs-konigsberg.svg" style="width:23.0%" alt="Four points A, B, C and D. A is in the middle of a column, with B above and C below. Two curved lines join A and B, two curved lines join A and C, and single lines join A to D, B to D and C to D, where D is to the right."></a>
 </div>
 </figure>
 </div>
@@ -458,11 +476,11 @@ Figure&nbsp;3: The bridges of Königsberg as a graph: a vertex for each piece of
 <section class="slide level2">
 
 <div id="exm-simple-graph" class="theorem example">
-<p><span class="theorem-title"><strong>Example 4 (Simple or not)</strong></span> &nbsp;</p>
+<p><span class="theorem-title"><strong>Example 6 (Simple or not)</strong></span> &nbsp;</p>
 <ul>
 <li>The office graph of <a href="#/exm-office-graph" class="quarto-xref">Example&nbsp;1</a> is simple (<a href="#/def-simple-graph" class="quarto-xref">Definition&nbsp;6</a>): each of its edges has two endpoints, and no two of its edges have the same endpoints.</li>
 <li>The graph of <a href="#/exm-loop-parallel" class="quarto-xref">Example&nbsp;2</a> is not simple, since it has a loop and two parallel edges.</li>
-<li>The bridge graph of <a href="#/exm-konigsberg" class="quarto-xref">Example&nbsp;3</a> is not simple, since it has parallel edges.</li>
+<li>The bridge graph of <a href="#/exm-konigsberg" class="quarto-xref">Example&nbsp;5</a> is not simple, since it has parallel edges.</li>
 </ul>
 <p>In a simple graph, each edge is the only edge with its two endpoints, so writing each edge as the set of its endpoints, as in <a href="#/exm-office-graph" class="quarto-xref">Example&nbsp;1</a>, names every edge exactly once.</p>
 </div>
@@ -495,22 +513,29 @@ G \stackrel{\text{def}}{=}(V, E)
 <section class="slide level2">
 
 <div id="exm-web-links" class="theorem example">
-<p><span class="theorem-title"><strong>Example 5 (Links between web pages)</strong></span> A small website has four pages: home, about, blog and contact. <a href="#/fig-web" class="quarto-xref">Figure&nbsp;4</a> draws the directed graph (<a href="#/def-directed-graph" class="quarto-xref">Definition&nbsp;7</a>) with a vertex for each page and an edge <a href="#/def-edge-from-to">from</a> page <span class="math inline">\(u\)</span> to page <span class="math inline">\(v\)</span> when <span class="math inline">\(u\)</span> links to <span class="math inline">\(v\)</span>. Its edges are</p>
-<p><span id="eqn-e36cfdd0" class="equation-anchor-auto"><span class="math display">\[
+<p><span class="theorem-title"><strong>Example 7 (Links between web pages)</strong></span> A small website has four pages: home, about, blog, and contact. Take the <a href="#/def-directed-graph">directed graph</a> with a <a href="#/def-graph-vertices-edges">vertex</a> for each page, and an <a href="#/def-edge-from-to">edge from</a> page <span class="math inline">\(u\)</span> to page <span class="math inline">\(v\)</span> when <span class="math inline">\(u\)</span> links to <span class="math inline">\(v\)</span>. Its <a href="#/def-graph-vertices-edges">edges</a> are</p>
+<p><span id="eq-web-links"><span class="math display">\[
 \begin{aligned}
 &amp; (\text{home}, \text{about}), (\text{home}, \text{blog}), (\text{about}, \text{contact}),
 \\
 &amp; (\text{blog}, \text{home}), (\text{blog}, \text{blog}), (\text{blog}, \text{contact}), (\text{contact}, \text{home}).
 \end{aligned}
-\]</span></span></p>
-<p>The blog links to itself, so the edge <span class="math inline">\((\text{blog}, \text{blog})\)</span> is a loop. The edges <span class="math inline">\((\text{home}, \text{blog})\)</span> and <span class="math inline">\((\text{blog}, \text{home})\)</span> are different edges: one starts at home and the other starts at blog.</p>
+\tag{3}\]</span></span></p>
+<p>The edges <span class="math inline">\((\text{home}, \text{blog})\)</span> and <span class="math inline">\((\text{blog}, \text{home})\)</span> are different edges: one starts at home and the other starts at blog.</p>
+<!-- no-figure: the example lists every edge of the directed graph -->
+</div>
+</section>
+<section class="slide level2">
+
+<div id="exm-web-links-figure" class="theorem example">
+<p><span class="theorem-title"><strong>Example 8 (Drawing the links between web pages)</strong></span> <a href="#/fig-web" class="quarto-xref">Figure&nbsp;4</a> draws the <a href="#/def-directed-graph">directed graph</a> of <a href="#/exm-web-links" class="quarto-xref">Example&nbsp;7</a>. The blog links to itself, so the <a href="#/def-graph-vertices-edges">edge</a> <span class="math inline">\((\text{blog}, \text{blog})\)</span> is a <a href="#/def-graph-loop">loop</a>.</p>
 <div id="fig-web" class="quarto-float quarto-figure quarto-figure-center" alt="Four circles labeled home, about, blog and contact at the corners of a rectangle, with home at the top left, about at the top right, blog at the bottom left and contact at the bottom right. Arrows go from home to about, from home to blog, from blog to home, from blog back to itself, from blog to contact, from about to contact, and from contact to home.">
 <figure class="quarto-float quarto-float-fig">
 <figcaption class="quarto-float-caption-top quarto-float-caption quarto-float-fig" id="fig-web-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
 Figure&nbsp;4: The links between the four pages of a website.
 </figcaption>
 <div aria-describedby="fig-web-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
-<a href="../images/graphs-web.png" class="lightbox" data-gallery="quarto-lightbox-gallery-4" title="Figure&nbsp;4: The links between the four pages of a website."><img data-src="../images/graphs-web.png" style="width:50.0%" alt="Four circles labeled home, about, blog and contact at the corners of a rectangle, with home at the top left, about at the top right, blog at the bottom left and contact at the bottom right. Arrows go from home to about, from home to blog, from blog to home, from blog back to itself, from blog to contact, from about to contact, and from contact to home."></a>
+<a href="../images/graphs-web.svg" class="lightbox" data-gallery="quarto-lightbox-gallery-4" title="Figure&nbsp;4: The links between the four pages of a website."><img data-src="../images/graphs-web.svg" style="width:46.0%" alt="Four circles labeled home, about, blog and contact at the corners of a rectangle, with home at the top left, about at the top right, blog at the bottom left and contact at the bottom right. Arrows go from home to about, from home to blog, from blog to home, from blog back to itself, from blog to contact, from about to contact, and from contact to home."></a>
 </div>
 </figure>
 </div>
@@ -519,7 +544,7 @@ Figure&nbsp;4: The links between the four pages of a website.
 <section class="slide level2">
 
 <div id="rem-relation-digraph-graph" class="proof remark">
-<p><span class="proof-title"><em>Remark 3</em> (Relations and directed graphs). </span>Let <span class="math inline">\(R\)</span> be a <a href="../chapters/relations.html#def-binary-relation">relation</a> on a nonempty finite set <span class="math inline">\(A\)</span>. The drawing of <a href="../chapters/relations.html#def-relation-digraph">Definition: Directed graph of a relation</a> draws the directed graph (<a href="#/def-directed-graph" class="quarto-xref">Definition&nbsp;7</a>) with vertex set <span class="math inline">\(A\)</span> and edge set <span class="math inline">\(R\)</span>. That directed graph has no parallel edges, since <span class="math inline">\(R\)</span> is a set and has each pair at most once. Going the other way, the edges of a directed graph with no parallel edges form a relation on its vertex set. The links of <a href="#/exm-web-links" class="quarto-xref">Example&nbsp;5</a> form the relation “links to” on the set of four pages.</p>
+<p><span class="proof-title"><em>Remark 3</em> (Relations and directed graphs). </span>Let <span class="math inline">\(R\)</span> be a <a href="../chapters/relations.html#def-binary-relation">relation</a> on a nonempty finite set <span class="math inline">\(A\)</span>. The drawing of <a href="../chapters/relations.html#def-relation-digraph">Definition: Directed graph of a relation</a> draws the directed graph (<a href="#/def-directed-graph" class="quarto-xref">Definition&nbsp;7</a>) with vertex set <span class="math inline">\(A\)</span> and edge set <span class="math inline">\(R\)</span>. That directed graph has no parallel edges, since <span class="math inline">\(R\)</span> is a set and has each pair at most once. Going the other way, the edges of a directed graph with no parallel edges form a relation on its vertex set. The links of <a href="#/exm-web-links" class="quarto-xref">Example&nbsp;7</a> form the relation “links to” on the set of four pages.</p>
 </div>
 </section></section>
 <section>
@@ -573,7 +598,7 @@ Figure&nbsp;4: The links between the four pages of a website.
 <section class="slide level2">
 
 <div id="exm-adjacent" class="theorem example">
-<p><span class="theorem-title"><strong>Example 6 (Neighbors in the office graph)</strong></span> In the office graph (<a href="#/exm-office-graph" class="quarto-xref">Example&nbsp;1</a>), the neighbors (<a href="#/def-adjacent" class="quarto-xref">Definition&nbsp;9</a>) of <span class="math inline">\(b\)</span> are <span class="math inline">\(a\)</span>, <span class="math inline">\(c\)</span> and <span class="math inline">\(d\)</span>. The vertices <span class="math inline">\(a\)</span> and <span class="math inline">\(f\)</span> are not adjacent, since no edge has endpoints <span class="math inline">\(a\)</span> and <span class="math inline">\(f\)</span>. In the graph of <a href="#/exm-loop-parallel" class="quarto-xref">Example&nbsp;2</a>, the loop at <span class="math inline">\(p\)</span> makes <span class="math inline">\(p\)</span> adjacent to itself.</p>
+<p><span class="theorem-title"><strong>Example 9 (Neighbors in the office graph)</strong></span> In the office graph (<a href="#/exm-office-graph" class="quarto-xref">Example&nbsp;1</a>), the neighbors (<a href="#/def-adjacent" class="quarto-xref">Definition&nbsp;9</a>) of <span class="math inline">\(b\)</span> are <span class="math inline">\(a\)</span>, <span class="math inline">\(c\)</span> and <span class="math inline">\(d\)</span>. The vertices <span class="math inline">\(a\)</span> and <span class="math inline">\(f\)</span> are not adjacent, since no edge has endpoints <span class="math inline">\(a\)</span> and <span class="math inline">\(f\)</span>. In the graph of <a href="#/exm-loop-parallel" class="quarto-xref">Example&nbsp;2</a>, the loop at <span class="math inline">\(p\)</span> makes <span class="math inline">\(p\)</span> adjacent to itself.</p>
 </div>
 </section>
 <section class="slide level2">
@@ -585,7 +610,7 @@ Figure&nbsp;4: The links between the four pages of a website.
 <section class="slide level2">
 
 <div id="exm-incident" class="theorem example">
-<p><span class="theorem-title"><strong>Example 7 (Edges at a vertex of the office graph)</strong></span> In the office graph (<a href="#/exm-office-graph" class="quarto-xref">Example&nbsp;1</a>), the edges incident (<a href="#/def-incident" class="quarto-xref">Definition&nbsp;10</a>) with <span class="math inline">\(e\)</span> are <span class="math inline">\({\mathopen{}\left\{c, e\right\}\mathclose{}}\)</span>, <span class="math inline">\({\mathopen{}\left\{d, e\right\}\mathclose{}}\)</span> and <span class="math inline">\({\mathopen{}\left\{e, f\right\}\mathclose{}}\)</span>. The edge <span class="math inline">\({\mathopen{}\left\{c, e\right\}\mathclose{}}\)</span> is incident with <span class="math inline">\(c\)</span> and with <span class="math inline">\(e\)</span>, and with no other vertex.</p>
+<p><span class="theorem-title"><strong>Example 10 (Edges at a vertex of the office graph)</strong></span> In the office graph (<a href="#/exm-office-graph" class="quarto-xref">Example&nbsp;1</a>), the edges incident (<a href="#/def-incident" class="quarto-xref">Definition&nbsp;10</a>) with <span class="math inline">\(e\)</span> are <span class="math inline">\({\mathopen{}\left\{c, e\right\}\mathclose{}}\)</span>, <span class="math inline">\({\mathopen{}\left\{d, e\right\}\mathclose{}}\)</span> and <span class="math inline">\({\mathopen{}\left\{e, f\right\}\mathclose{}}\)</span>. The edge <span class="math inline">\({\mathopen{}\left\{c, e\right\}\mathclose{}}\)</span> is incident with <span class="math inline">\(c\)</span> and with <span class="math inline">\(e\)</span>, and with no other vertex.</p>
 </div>
 </section>
 <section class="slide level2">
@@ -597,7 +622,7 @@ Figure&nbsp;4: The links between the four pages of a website.
 <section class="slide level2">
 
 <div id="exm-neighborhood" class="theorem example">
-<p><span class="theorem-title"><strong>Example 8 (Neighborhoods with a loop and parallel edges)</strong></span> In the graph of <a href="#/exm-loop-parallel" class="quarto-xref">Example&nbsp;2</a>,</p>
+<p><span class="theorem-title"><strong>Example 11 (Neighborhoods with a loop and parallel edges)</strong></span> In the graph of <a href="#/exm-loop-parallel" class="quarto-xref">Example&nbsp;2</a>,</p>
 <p><span id="eqn-9dcc8d6d" class="equation-anchor-auto"><span class="math display">\[
 N(p) = {\mathopen{}\left\{p, q\right\}\mathclose{}}, \qquad N(q) = {\mathopen{}\left\{p, r\right\}\mathclose{}}, \qquad N(r) = {\mathopen{}\left\{q, s\right\}\mathclose{}}, \qquad N(s) = {\mathopen{}\left\{r\right\}\mathclose{}}.
 \]</span></span></p>
@@ -613,7 +638,7 @@ N(p) = {\mathopen{}\left\{p, q\right\}\mathclose{}}, \qquad N(q) = {\mathopen{}\
 <section class="slide level2">
 
 <div id="exm-degree" class="theorem example">
-<p><span class="theorem-title"><strong>Example 9 (Degrees with a loop)</strong></span> In the graph of <a href="#/exm-loop-parallel" class="quarto-xref">Example&nbsp;2</a> (<a href="#/fig-loop-parallel" class="quarto-xref">Figure&nbsp;2</a>), <span class="math inline">\(\deg(p) = 2 + 1 = 3\)</span> (<a href="#/def-degree" class="quarto-xref">Definition&nbsp;12</a>), since the loop at <span class="math inline">\(p\)</span> counts twice and one more edge joins <span class="math inline">\(p\)</span> to <span class="math inline">\(q\)</span>. Both parallel edges (<a href="#/def-parallel-edges" class="quarto-xref">Definition&nbsp;5</a>) count at <span class="math inline">\(q\)</span> and at <span class="math inline">\(r\)</span>, so</p>
+<p><span class="theorem-title"><strong>Example 12 (Degrees with a loop)</strong></span> In the graph of <a href="#/exm-loop-parallel" class="quarto-xref">Example&nbsp;2</a> (<a href="#/fig-loop-parallel" class="quarto-xref">Figure&nbsp;2</a>), <span class="math inline">\(\deg(p) = 2 + 1 = 3\)</span> (<a href="#/def-degree" class="quarto-xref">Definition&nbsp;12</a>), since the loop at <span class="math inline">\(p\)</span> counts twice and one more edge joins <span class="math inline">\(p\)</span> to <span class="math inline">\(q\)</span>. Both parallel edges (<a href="#/def-parallel-edges" class="quarto-xref">Definition&nbsp;5</a>) count at <span class="math inline">\(q\)</span> and at <span class="math inline">\(r\)</span>, so</p>
 <p><span id="eqn-2e39364e" class="equation-anchor-auto"><span class="math display">\[
 \deg(q) = 3, \quad \deg(r) = 3, \quad \deg(s) = 1.
 \]</span></span></p>
@@ -639,7 +664,7 @@ N(p) = {\mathopen{}\left\{p, q\right\}\mathclose{}}, \qquad N(q) = {\mathopen{}\
 <section class="slide level2">
 
 <div id="exm-handshake" class="theorem example">
-<p><span class="theorem-title"><strong>Example 10 (Checking the handshake theorem)</strong></span> In the office graph (<a href="#/exm-office-graph" class="quarto-xref">Example&nbsp;1</a>), the degrees add up to 16 (<a href="#/sol-degree-sum" class="quarto-xref">Solution&nbsp;2</a>), and <span class="math inline">\(2 {\mathopen{}\left|E\right|\mathclose{}} = 2 \cdot 8 = 16\)</span>. In the graph of <a href="#/exm-loop-parallel" class="quarto-xref">Example&nbsp;2</a>, the degrees of <a href="#/exm-degree" class="quarto-xref">Example&nbsp;9</a> add up to <span class="math inline">\(3 + 3 + 3 + 1 = 10\)</span>, and <span class="math inline">\(2 {\mathopen{}\left|E\right|\mathclose{}} = 2 \cdot 5 = 10\)</span>, as <a href="#/thm-handshake" class="quarto-xref">Theorem&nbsp;1</a> says.</p>
+<p><span class="theorem-title"><strong>Example 13 (Checking the handshake theorem)</strong></span> In the office graph (<a href="#/exm-office-graph" class="quarto-xref">Example&nbsp;1</a>), the degrees add up to 16 (<a href="#/sol-degree-sum" class="quarto-xref">Solution&nbsp;2</a>), and <span class="math inline">\(2 {\mathopen{}\left|E\right|\mathclose{}} = 2 \cdot 8 = 16\)</span>. In the graph of <a href="#/exm-loop-parallel" class="quarto-xref">Example&nbsp;2</a>, the degrees of <a href="#/exm-degree" class="quarto-xref">Example&nbsp;12</a> add up to <span class="math inline">\(3 + 3 + 3 + 1 = 10\)</span>, and <span class="math inline">\(2 {\mathopen{}\left|E\right|\mathclose{}} = 2 \cdot 5 = 10\)</span>, as <a href="#/thm-handshake" class="quarto-xref">Theorem&nbsp;1</a> says.</p>
 </div>
 </section>
 <section class="slide level2">
@@ -651,7 +676,7 @@ N(p) = {\mathopen{}\left\{p, q\right\}\mathclose{}}, \qquad N(q) = {\mathopen{}\
 <section class="slide level2">
 
 <div id="exm-degree-list" class="theorem example">
-<p><span class="theorem-title"><strong>Example 11 (Degrees that no graph has)</strong></span> No graph has five vertices with degrees 4, 3, 3, 2 and 1. Such a graph would have three vertices of odd degree, the two of degree 3 and the one of degree 1, and <a href="#/cor-odd-degree" class="quarto-xref">Corollary&nbsp;1</a> says that the number of vertices of odd degree is even. Equivalently, by <a href="#/thm-handshake" class="quarto-xref">Theorem&nbsp;1</a>, the degrees would add up to <span class="math inline">\(4 + 3 + 3 + 2 + 1 = 13\)</span>, which is not twice a number of edges.</p>
+<p><span class="theorem-title"><strong>Example 14 (Degrees that no graph has)</strong></span> No graph has five vertices with degrees 4, 3, 3, 2 and 1. Such a graph would have three vertices of odd degree, the two of degree 3 and the one of degree 1, and <a href="#/cor-odd-degree" class="quarto-xref">Corollary&nbsp;1</a> says that the number of vertices of odd degree is even. Equivalently, by <a href="#/thm-handshake" class="quarto-xref">Theorem&nbsp;1</a>, the degrees would add up to <span class="math inline">\(4 + 3 + 3 + 2 + 1 = 13\)</span>, which is not twice a number of edges.</p>
 </div>
 </section>
 <section class="slide level2">
@@ -674,21 +699,20 @@ N(p) = {\mathopen{}\left\{p, q\right\}\mathclose{}}, \qquad N(q) = {\mathopen{}\
 <p><span class="theorem-title"><strong>Theorem 2 (Every simple graph with at least two vertices has two vertices of the same degree)</strong></span> Every <a href="#/def-simple-graph">simple graph</a> with at least two vertices has two different vertices with the same <a href="#/def-degree">degree</a>. If <span class="math inline">\(G = (V, E)\)</span> is a simple graph with at least two vertices, then</p>
 <p><span id="eq-same-degree"><span class="math display">\[
 \exists u, v \in V : (u \ne v) \land (\deg(u) = \deg(v)).
-\tag{3}\]</span></span></p>
+\tag{4}\]</span></span></p>
 </div>
 </section>
 <section class="slide level2">
 
 <div class="proof">
-<p><span class="proof-title"><em>Proof</em>. </span>Let <span class="math inline">\(n\)</span> be the number of vertices, a number at least <span class="math inline">\(2\)</span>. A <a href="#/def-simple-graph">simple graph</a> has no <a href="#/def-graph-loop">loops</a> and no <a href="#/def-parallel-edges">parallel edges</a>, so the <a href="#/def-degree">degree</a> of a vertex is its number of <a href="#/def-adjacent">neighbors</a>. Each vertex has at most <span class="math inline">\(n - 1\)</span> neighbors, so each degree is one of the <span class="math inline">\(n\)</span> numbers <span class="math inline">\(0, 1, \ldots, n - 1\)</span>.</p>
-<p>A vertex of degree <span class="math inline">\(n - 1\)</span> is a neighbor of every other vertex, so no other vertex has degree <span class="math inline">\(0\)</span>. So <span class="math inline">\(0\)</span> and <span class="math inline">\(n - 1\)</span> are not both degrees of vertices. They are different numbers, because <span class="math inline">\(n \ge 2\)</span>.</p>
-<p>So the degrees of the <span class="math inline">\(n\)</span> vertices take at most <span class="math inline">\(n - 1\)</span> different values. By <a href="https://morrison-lab.github.io/mcs/chapters/counting.html#thm-pigeonhole" class="cross-site-xref">Theorem&nbsp;9 in Counting (Mathematics for Computational Sciences)</a>, two different vertices have the same degree.</p>
+<p><span class="proof-title"><em>Proof</em>. </span>Let <span class="math inline">\(n\)</span>, a number at least <span class="math inline">\(2\)</span>, be the number of <a href="#/def-graph-vertices-edges">vertices</a> of a <a href="#/def-simple-graph">simple graph</a>. This <a href="#/def-graph-vertices-edges">graph</a> has no <a href="#/def-graph-loop">loops</a> and no <a href="#/def-parallel-edges">parallel edges</a>, so the <a href="#/def-degree">degree</a> of a vertex is its number of <a href="#/def-adjacent">neighbors</a>. That number is at most <span class="math inline">\(n - 1\)</span>, so each degree is one of the <span class="math inline">\(n\)</span> numbers <span class="math inline">\(0, 1, \ldots, n - 1\)</span>.</p>
+<p>Since <span class="math inline">\(n \ge 2\)</span>, the numbers <span class="math inline">\(0\)</span> and <span class="math inline">\(n - 1\)</span> are different. A vertex of degree <span class="math inline">\(n - 1\)</span> is a neighbor of every other vertex, so no other vertex has degree <span class="math inline">\(0\)</span>. So <span class="math inline">\(0\)</span> and <span class="math inline">\(n - 1\)</span> are not both degrees, and the degrees of the <span class="math inline">\(n\)</span> vertices take at most <span class="math inline">\(n - 1\)</span> different values. By <a href="https://morrison-lab.github.io/mcs/chapters/counting.html#thm-pigeonhole" class="cross-site-xref">Theorem&nbsp;9 in Counting (Mathematics for Computational Sciences)</a>, two different vertices have the same degree.</p>
 </div>
 </section>
 <section class="slide level2">
 
 <div id="exm-same-degree" class="theorem example">
-<p><span class="theorem-title"><strong>Example 12 (Three different degrees in a graph that is not simple)</strong></span> The <a href="#/def-graph-vertices-edges">graph</a> in <a href="#/fig-three-degrees" class="quarto-xref">Figure&nbsp;5</a> has three vertices, and no two of them have the same <a href="#/def-degree">degree</a>. It does not break <a href="#/thm-same-degree" class="quarto-xref">Theorem&nbsp;2</a>, because its two <a href="#/def-parallel-edges">parallel edges</a> keep it from being <a href="#/def-simple-graph">simple</a>.</p>
+<p><span class="theorem-title"><strong>Example 15 (Three different degrees in a graph that is not simple)</strong></span> The <a href="#/def-graph-vertices-edges">graph</a> in <a href="#/fig-three-degrees" class="quarto-xref">Figure&nbsp;5</a> has three vertices, and no two of them have the same <a href="#/def-degree">degree</a>. It does not break <a href="#/thm-same-degree" class="quarto-xref">Theorem&nbsp;2</a>, because its two <a href="#/def-parallel-edges">parallel edges</a> keep it from being <a href="#/def-simple-graph">simple</a>.</p>
 <div id="fig-three-degrees" class="quarto-float quarto-figure quarto-figure-center" alt="Three vertices in a row, named x, y, and z. Two edges join x and y, and one edge joins y and z.">
 <figure class="quarto-float quarto-float-fig">
 <figcaption class="quarto-float-caption-top quarto-float-caption quarto-float-fig" id="fig-three-degrees-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
@@ -726,7 +750,7 @@ Figure&nbsp;5: A <a href="#/def-graph-vertices-edges">graph</a> that is not <a h
 <section class="slide level2">
 
 <div id="exm-web-degrees" class="theorem example">
-<p><span class="theorem-title"><strong>Example 13 (Degrees of the web pages)</strong></span> In the directed graph of <a href="#/exm-web-links" class="quarto-xref">Example&nbsp;5</a>:</p>
+<p><span class="theorem-title"><strong>Example 16 (Degrees of the web pages)</strong></span> In the directed graph of <a href="#/exm-web-links" class="quarto-xref">Example&nbsp;7</a>:</p>
 <table class="caption-top">
 <thead>
 <tr class="header">

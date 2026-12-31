@@ -6,7 +6,7 @@ Complete, cycle and bipartite graphs, subgraphs and induced subgraphs, isomorphi
 
 Published
 
-Last modified: 2026-12-31 11:44:41 (PST)
+Last modified: 2026-12-31 11:56:40 (PST)
 
 > **NOTE:**
 >
@@ -339,7 +339,7 @@ Last modified: 2026-12-31 11:44:41 (PST)
 
 > **NOTE:**
 >
-> **Example 14 (Counting parallel edges)** With its vertices in the order $A, B, C, D$, the bridge graph of [Example: The bridges of Königsberg](../chapters/graphs.llms.md#exm-konigsberg) has the adjacency matrix ([Definition 9](#def-adjacency-matrix))
+> **Example 14 (Counting parallel edges)** With its vertices in the order $A, B, C, D$, the bridge graph of [Example: The graph of the bridges of Königsberg](../chapters/graphs.llms.md#exm-konigsberg) has the adjacency matrix ([Definition 9](#def-adjacency-matrix))
 >
 > $$\begin{bmatrix}
 > 0 & 2 & 2 & 1

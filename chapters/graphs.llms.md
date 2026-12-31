@@ -6,7 +6,7 @@ Vertices and edges, loops and parallel edges, directed graphs, and degree
 
 Published
 
-Last modified: 2026-12-31 11:44:41 (PST)
+Last modified: 2026-12-31 11:56:40 (PST)
 
 What this page builds on in CSCI 201: arrows lead from earlier topics to this page's topics, in bold. A solid arrow joins two CSCI 201 topics in the order the notes teach them. See the [full topic map](https://morrison-lab.github.io/csci201/chapters/topic-map.html).
 
@@ -118,28 +118,37 @@ flowchart TB
 
 > **NOTE:**
 >
-> **Example 2 (A loop and two parallel edges)** The graph in [Figure 2](#fig-loop-parallel) has vertices $p$, $q$, $r$ and $s$, and five edges:
+> **Example 2 (A loop and two parallel edges)** The [graph](#def-graph-vertices-edges) in [Figure 2](#fig-loop-parallel) has [vertices](#def-graph-vertices-edges) $p$, $q$, $r$, and $s$, and five [edges](#def-graph-vertices-edges):
 >
-> - a loop ([Definition 4](#def-graph-loop)) at $p$;
-> - an edge joining $p$ and $q$;
-> - two parallel edges ([Definition 5](#def-parallel-edges)) joining $q$ and $r$;
-> - an edge joining $r$ and $s$.
+> - a [loop](#def-graph-loop) at $p$;
+> - two [parallel edges](#def-parallel-edges) [joining](#def-edge-joins) $q$ and $r$;
+> - an edge joining $p$ and $q$, and an edge joining $r$ and $s$.
 >
-> The two edges joining $q$ and $r$ have the same set of endpoints, ${\mathopen{}\left\{q, r\right\}\mathclose{}}$, so writing an edge as the set of its endpoints does not tell them apart. We name them instead, say $e_1$ and $e_2$, and say that each has endpoints $q$ and $r$.
->
-> [![Four points p, q, r and s in a row. A small loop leaves p and comes back to p. One line joins p and q, two curved lines join q and r, and one line joins r and s.](../images/graphs-loop-parallel.png)](../images/graphs-loop-parallel.png "Figure 2: A graph with a loop at p and two parallel edges between q and r.")
+> [![Four points p, q, r and s in a row. A small loop leaves p and comes back to p. One line joins p and q, two curved lines join q and r, and one line joins r and s.](../images/graphs-loop-parallel.svg)](../images/graphs-loop-parallel.svg "Figure 2: A graph with a loop at p and two parallel edges between q and r.")
 >
 > Figure 2: A graph with a loop at $p$ and two parallel edges between $q$ and $r$.
 
 > **NOTE:**
 >
-> **Example 3 (The bridges of Königsberg)** The city of Königsberg was built on four pieces of land, divided by a river, with seven bridges between them [\[9\]](#ref-wikipedia_seven_bridges_of_konigsberg). Name the pieces of land $A$, $B$, $C$ and $D$, where $A$ is an island. Two bridges joined $A$ and $B$, two joined $A$ and $C$, and one bridge joined each of the pairs ${\mathopen{}\left\{A, D\right\}\mathclose{}}$, ${\mathopen{}\left\{B, D\right\}\mathclose{}}$ and ${\mathopen{}\left\{C, D\right\}\mathclose{}}$.
+> **Example 3 (Telling two parallel edges apart)** In the [graph](#def-graph-vertices-edges) of [Example 2](#exm-loop-parallel), two [edges](#def-graph-vertices-edges) [join](#def-edge-joins) $q$ and $r$. Both have the same set of [endpoints](#def-graph-vertices-edges), ${\mathopen{}\left\{q, r\right\}\mathclose{}}$, so writing an edge as the set of its endpoints does not tell these two [parallel edges](#def-parallel-edges) apart. We name them instead, say $e_1$ and $e_2$, and say that each has endpoints $q$ and $r$.
+
+> **NOTE:**
 >
-> [Figure 3](#fig-konigsberg) draws the graph ([Definition 1](#def-graph-vertices-edges)) with a vertex for each piece of land and an edge for each bridge. It has two pairs of parallel edges ([Definition 5](#def-parallel-edges)), and no loops ([Definition 4](#def-graph-loop)).
+> **Example 4 (The bridges of Königsberg)** The city of Königsberg was built on four pieces of land, divided by a river, with seven bridges between them [\[9\]](#ref-wikipedia_seven_bridges_of_konigsberg). Name the pieces of land $A$, $B$, $C$, and $D$, where $A$ is an island.
 >
-> [![Four points A, B, C and D. A is in the middle of a column, with B above and C below. Two curved lines join A and B, two curved lines join A and C, and single lines join A to D, B to D and C to D, where D is to the right.](../images/graphs-konigsberg.png)](../images/graphs-konigsberg.png "Figure 3: The bridges of Königsberg as a graph: a vertex for each piece of land, and an edge for each bridge.")
+> - Two bridges joined $A$ and $B$.
+> - Two bridges joined $A$ and $C$.
+> - One bridge joined $A$ and $D$.
+> - One bridge joined $B$ and $D$.
+> - One bridge joined $C$ and $D$.
+
+> **NOTE:**
 >
-> Figure 3: The bridges of Königsberg as a graph: a vertex for each piece of land, and an edge for each bridge.
+> **Example 5 (The graph of the bridges of Königsberg)** [Figure 3](#fig-konigsberg) draws the [graph](#def-graph-vertices-edges) of the bridges of [Example 4](#exm-konigsberg-bridges), with a [vertex](#def-graph-vertices-edges) for each piece of land and an [edge](#def-graph-vertices-edges) for each bridge. Two [parallel edges](#def-parallel-edges) [join](#def-edge-joins) $A$ and $B$, and two join $A$ and $C$. The graph has no [loops](#def-graph-loop).
+>
+> [![Four points A, B, C and D. A is in the middle of a column, with B above and C below. Two curved lines join A and B, two curved lines join A and C, and single lines join A to D, B to D and C to D, where D is to the right.](../images/graphs-konigsberg.svg)](../images/graphs-konigsberg.svg "Figure 3: The graph of the bridges of Königsberg.")
+>
+> Figure 3: The [graph](#def-graph-vertices-edges) of the bridges of Königsberg.
 
 > **NOTE:**
 >
@@ -147,11 +156,11 @@ flowchart TB
 
 > **NOTE:**
 >
-> **Example 4 (Simple or not)**  
+> **Example 6 (Simple or not)**  
 >
 > - The office graph of [Example 1](#exm-office-graph) is simple ([Definition 6](#def-simple-graph)): each of its edges has two endpoints, and no two of its edges have the same endpoints.
 > - The graph of [Example 2](#exm-loop-parallel) is not simple, since it has a loop and two parallel edges.
-> - The bridge graph of [Example 3](#exm-konigsberg) is not simple, since it has parallel edges.
+> - The bridge graph of [Example 5](#exm-konigsberg) is not simple, since it has parallel edges.
 >
 > In a simple graph, each edge is the only edge with its two endpoints, so writing each edge as the set of its endpoints, as in [Example 1](#exm-office-graph), names every edge exactly once.
 
@@ -176,23 +185,28 @@ flowchart TB
 
 > **NOTE:**
 >
-> **Example 5 (Links between web pages)** A small website has four pages: home, about, blog and contact. [Figure 4](#fig-web) draws the directed graph ([Definition 7](#def-directed-graph)) with a vertex for each page and an edge [from](#def-edge-from-to) page $u$ to page $v$ when $u$ links to $v$. Its edges are
+> **Example 7 (Links between web pages)** A small website has four pages: home, about, blog, and contact. Take the [directed graph](#def-directed-graph) with a [vertex](#def-graph-vertices-edges) for each page, and an [edge from](#def-edge-from-to) page $u$ to page $v$ when $u$ links to $v$. Its [edges](#def-graph-vertices-edges) are
 >
 > $$\begin{aligned}
 > & (\text{home}, \text{about}), (\text{home}, \text{blog}), (\text{about}, \text{contact}),
 > \\
 > & (\text{blog}, \text{home}), (\text{blog}, \text{blog}), (\text{blog}, \text{contact}), (\text{contact}, \text{home}).
-> \end{aligned}$$
+> \end{aligned}
+> \tag{3}$$
 >
-> The blog links to itself, so the edge $(\text{blog}, \text{blog})$ is a loop. The edges $(\text{home}, \text{blog})$ and $(\text{blog}, \text{home})$ are different edges: one starts at home and the other starts at blog.
+> The edges $(\text{home}, \text{blog})$ and $(\text{blog}, \text{home})$ are different edges: one starts at home and the other starts at blog.
+
+> **NOTE:**
 >
-> [![Four circles labeled home, about, blog and contact at the corners of a rectangle, with home at the top left, about at the top right, blog at the bottom left and contact at the bottom right. Arrows go from home to about, from home to blog, from blog to home, from blog back to itself, from blog to contact, from about to contact, and from contact to home.](../images/graphs-web.png)](../images/graphs-web.png "Figure 4: The links between the four pages of a website.")
+> **Example 8 (Drawing the links between web pages)** [Figure 4](#fig-web) draws the [directed graph](#def-directed-graph) of [Example 7](#exm-web-links). The blog links to itself, so the [edge](#def-graph-vertices-edges) $(\text{blog}, \text{blog})$ is a [loop](#def-graph-loop).
+>
+> [![Four circles labeled home, about, blog and contact at the corners of a rectangle, with home at the top left, about at the top right, blog at the bottom left and contact at the bottom right. Arrows go from home to about, from home to blog, from blog to home, from blog back to itself, from blog to contact, from about to contact, and from contact to home.](../images/graphs-web.svg)](../images/graphs-web.svg "Figure 4: The links between the four pages of a website.")
 >
 > Figure 4: The links between the four pages of a website.
 
 > **NOTE:**
 >
-> *Remark 3* (Relations and directed graphs). Let $R$ be a [relation](../chapters/relations.llms.md#def-binary-relation) on a nonempty finite set $A$. The drawing of [Definition: Directed graph of a relation](../chapters/relations.llms.md#def-relation-digraph) draws the directed graph ([Definition 7](#def-directed-graph)) with vertex set $A$ and edge set $R$. That directed graph has no parallel edges, since $R$ is a set and has each pair at most once. Going the other way, the edges of a directed graph with no parallel edges form a relation on its vertex set. The links of [Example 5](#exm-web-links) form the relation “links to” on the set of four pages.
+> *Remark 3* (Relations and directed graphs). Let $R$ be a [relation](../chapters/relations.llms.md#def-binary-relation) on a nonempty finite set $A$. The drawing of [Definition: Directed graph of a relation](../chapters/relations.llms.md#def-relation-digraph) draws the directed graph ([Definition 7](#def-directed-graph)) with vertex set $A$ and edge set $R$. That directed graph has no parallel edges, since $R$ is a set and has each pair at most once. Going the other way, the edges of a directed graph with no parallel edges form a relation on its vertex set. The links of [Example 7](#exm-web-links) form the relation “links to” on the set of four pages.
 
 # 2 Degree
 
@@ -216,7 +230,7 @@ flowchart TB
 
 > **NOTE:**
 >
-> **Example 6 (Neighbors in the office graph)** In the office graph ([Example 1](#exm-office-graph)), the neighbors ([Definition 9](#def-adjacent)) of $b$ are $a$, $c$ and $d$. The vertices $a$ and $f$ are not adjacent, since no edge has endpoints $a$ and $f$. In the graph of [Example 2](#exm-loop-parallel), the loop at $p$ makes $p$ adjacent to itself.
+> **Example 9 (Neighbors in the office graph)** In the office graph ([Example 1](#exm-office-graph)), the neighbors ([Definition 9](#def-adjacent)) of $b$ are $a$, $c$ and $d$. The vertices $a$ and $f$ are not adjacent, since no edge has endpoints $a$ and $f$. In the graph of [Example 2](#exm-loop-parallel), the loop at $p$ makes $p$ adjacent to itself.
 
 > **NOTE:**
 >
@@ -224,7 +238,7 @@ flowchart TB
 
 > **NOTE:**
 >
-> **Example 7 (Edges at a vertex of the office graph)** In the office graph ([Example 1](#exm-office-graph)), the edges incident ([Definition 10](#def-incident)) with $e$ are ${\mathopen{}\left\{c, e\right\}\mathclose{}}$, ${\mathopen{}\left\{d, e\right\}\mathclose{}}$ and ${\mathopen{}\left\{e, f\right\}\mathclose{}}$. The edge ${\mathopen{}\left\{c, e\right\}\mathclose{}}$ is incident with $c$ and with $e$, and with no other vertex.
+> **Example 10 (Edges at a vertex of the office graph)** In the office graph ([Example 1](#exm-office-graph)), the edges incident ([Definition 10](#def-incident)) with $e$ are ${\mathopen{}\left\{c, e\right\}\mathclose{}}$, ${\mathopen{}\left\{d, e\right\}\mathclose{}}$ and ${\mathopen{}\left\{e, f\right\}\mathclose{}}$. The edge ${\mathopen{}\left\{c, e\right\}\mathclose{}}$ is incident with $c$ and with $e$, and with no other vertex.
 
 > **NOTE:**
 >
@@ -232,7 +246,7 @@ flowchart TB
 
 > **NOTE:**
 >
-> **Example 8 (Neighborhoods with a loop and parallel edges)** In the graph of [Example 2](#exm-loop-parallel),
+> **Example 11 (Neighborhoods with a loop and parallel edges)** In the graph of [Example 2](#exm-loop-parallel),
 >
 > $$N(p) = {\mathopen{}\left\{p, q\right\}\mathclose{}}, \qquad N(q) = {\mathopen{}\left\{p, r\right\}\mathclose{}}, \qquad N(r) = {\mathopen{}\left\{q, s\right\}\mathclose{}}, \qquad N(s) = {\mathopen{}\left\{r\right\}\mathclose{}}.$$
 >
@@ -244,7 +258,7 @@ flowchart TB
 
 > **NOTE:**
 >
-> **Example 9 (Degrees with a loop)** In the graph of [Example 2](#exm-loop-parallel) ([Figure 2](#fig-loop-parallel)), $\deg(p) = 2 + 1 = 3$ ([Definition 12](#def-degree)), since the loop at $p$ counts twice and one more edge joins $p$ to $q$. Both parallel edges ([Definition 5](#def-parallel-edges)) count at $q$ and at $r$, so
+> **Example 12 (Degrees with a loop)** In the graph of [Example 2](#exm-loop-parallel) ([Figure 2](#fig-loop-parallel)), $\deg(p) = 2 + 1 = 3$ ([Definition 12](#def-degree)), since the loop at $p$ counts twice and one more edge joins $p$ to $q$. Both parallel edges ([Definition 5](#def-parallel-edges)) count at $q$ and at $r$, so
 >
 > $$\deg(q) = 3, \quad \deg(r) = 3, \quad \deg(s) = 1.$$
 >
@@ -274,7 +288,7 @@ flowchart TB
 
 > **NOTE:**
 >
-> **Example 10 (Checking the handshake theorem)** In the office graph ([Example 1](#exm-office-graph)), the degrees add up to 16 ([Solution 2](#sol-degree-sum)), and $2 {\mathopen{}\left|E\right|\mathclose{}} = 2 \cdot 8 = 16$. In the graph of [Example 2](#exm-loop-parallel), the degrees of [Example 9](#exm-degree) add up to $3 + 3 + 3 + 1 = 10$, and $2 {\mathopen{}\left|E\right|\mathclose{}} = 2 \cdot 5 = 10$, as [Theorem 1](#thm-handshake) says.
+> **Example 13 (Checking the handshake theorem)** In the office graph ([Example 1](#exm-office-graph)), the degrees add up to 16 ([Solution 2](#sol-degree-sum)), and $2 {\mathopen{}\left|E\right|\mathclose{}} = 2 \cdot 8 = 16$. In the graph of [Example 2](#exm-loop-parallel), the degrees of [Example 12](#exm-degree) add up to $3 + 3 + 3 + 1 = 10$, and $2 {\mathopen{}\left|E\right|\mathclose{}} = 2 \cdot 5 = 10$, as [Theorem 1](#thm-handshake) says.
 
 > **NOTE:**
 >
@@ -290,7 +304,7 @@ flowchart TB
 
 > **NOTE:**
 >
-> **Example 11 (Degrees that no graph has)** No graph has five vertices with degrees 4, 3, 3, 2 and 1. Such a graph would have three vertices of odd degree, the two of degree 3 and the one of degree 1, and [Corollary 1](#cor-odd-degree) says that the number of vertices of odd degree is even. Equivalently, by [Theorem 1](#thm-handshake), the degrees would add up to $4 + 3 + 3 + 2 + 1 = 13$, which is not twice a number of edges.
+> **Example 14 (Degrees that no graph has)** No graph has five vertices with degrees 4, 3, 3, 2 and 1. Such a graph would have three vertices of odd degree, the two of degree 3 and the one of degree 1, and [Corollary 1](#cor-odd-degree) says that the number of vertices of odd degree is even. Equivalently, by [Theorem 1](#thm-handshake), the degrees would add up to $4 + 3 + 3 + 2 + 1 = 13$, which is not twice a number of edges.
 
 > **NOTE:**
 >
@@ -309,19 +323,17 @@ flowchart TB
 > **Theorem 2 (Every simple graph with at least two vertices has two vertices of the same degree)** Every [simple graph](#def-simple-graph) with at least two vertices has two different vertices with the same [degree](#def-degree). If $G = (V, E)$ is a simple graph with at least two vertices, then
 >
 > $$\exists u, v \in V : (u \ne v) \land (\deg(u) = \deg(v)).
-> \tag{3}$$
+> \tag{4}$$
 
 > **NOTE:**
 >
-> *Proof*. Let $n$ be the number of vertices, a number at least $2$. A [simple graph](#def-simple-graph) has no [loops](#def-graph-loop) and no [parallel edges](#def-parallel-edges), so the [degree](#def-degree) of a vertex is its number of [neighbors](#def-adjacent). Each vertex has at most $n - 1$ neighbors, so each degree is one of the $n$ numbers $0, 1, \ldots, n - 1$.
+> *Proof*. Let $n$, a number at least $2$, be the number of [vertices](#def-graph-vertices-edges) of a [simple graph](#def-simple-graph). This [graph](#def-graph-vertices-edges) has no [loops](#def-graph-loop) and no [parallel edges](#def-parallel-edges), so the [degree](#def-degree) of a vertex is its number of [neighbors](#def-adjacent). That number is at most $n - 1$, so each degree is one of the $n$ numbers $0, 1, \ldots, n - 1$.
 >
-> A vertex of degree $n - 1$ is a neighbor of every other vertex, so no other vertex has degree $0$. So $0$ and $n - 1$ are not both degrees of vertices. They are different numbers, because $n \ge 2$.
->
-> So the degrees of the $n$ vertices take at most $n - 1$ different values. By [Theorem 9 in Counting (Mathematics for Computational Sciences)](https://morrison-lab.github.io/mcs/chapters/counting.html#thm-pigeonhole), two different vertices have the same degree.
+> Since $n \ge 2$, the numbers $0$ and $n - 1$ are different. A vertex of degree $n - 1$ is a neighbor of every other vertex, so no other vertex has degree $0$. So $0$ and $n - 1$ are not both degrees, and the degrees of the $n$ vertices take at most $n - 1$ different values. By [Theorem 9 in Counting (Mathematics for Computational Sciences)](https://morrison-lab.github.io/mcs/chapters/counting.html#thm-pigeonhole), two different vertices have the same degree.
 
 > **NOTE:**
 >
-> **Example 12 (Three different degrees in a graph that is not simple)** The [graph](#def-graph-vertices-edges) in [Figure 5](#fig-three-degrees) has three vertices, and no two of them have the same [degree](#def-degree). It does not break [Theorem 2](#thm-same-degree), because its two [parallel edges](#def-parallel-edges) keep it from being [simple](#def-simple-graph).
+> **Example 15 (Three different degrees in a graph that is not simple)** The [graph](#def-graph-vertices-edges) in [Figure 5](#fig-three-degrees) has three vertices, and no two of them have the same [degree](#def-degree). It does not break [Theorem 2](#thm-same-degree), because its two [parallel edges](#def-parallel-edges) keep it from being [simple](#def-simple-graph).
 >
 > [![Three vertices in a row, named x, y, and z. Two edges join x and y, and one edge joins y and z.](../images/graphs-three-degrees.svg)](../images/graphs-three-degrees.svg "Figure 5: A graph that is not simple. Its vertices x, y, and z have degrees 2, 3, and 1.")
 >
@@ -349,7 +361,7 @@ flowchart TB
 
 > **NOTE:**
 >
-> **Example 13 (Degrees of the web pages)** In the directed graph of [Example 5](#exm-web-links):
+> **Example 16 (Degrees of the web pages)** In the directed graph of [Example 7](#exm-web-links):
 >
 > |        Page         | home | about | blog | contact | Sum |
 > |:-------------------:|:----:|:-----:|:----:|:-------:|:---:|

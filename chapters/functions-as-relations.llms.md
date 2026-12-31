@@ -16,7 +16,7 @@ A function as a relation with one output for each input, and injective, surjecti
 
 Published
 
-Last modified: 2026-12-31 11:44:41 (PST)
+Last modified: 2026-12-31 11:56:40 (PST)
 
 > **NOTE:**
 >
@@ -136,7 +136,7 @@ Last modified: 2026-12-31 11:44:41 (PST)
 >         (list 'paper 'rock)))
 > ```
 >
-> [`count-outputs`](#exm-racket-count-outputs) counts one output for each [element](https://morrison-lab.github.io/mcs/chapters/sets.html#def-element) of $G$:
+> [`count-outputs`](#exm-racket-count-outputs) counts one output for each [element](https://morrison-lab.github.io/mcs/chapters/sets.html#def-element) of $G = {\mathopen{}\left\{\text{rock}, \text{paper}, \text{scissors}\right\}\mathclose{}}$:
 >
 > Show code
 >

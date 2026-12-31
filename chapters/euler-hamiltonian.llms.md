@@ -6,7 +6,7 @@ Circuits that use each edge once, and cycles that visit each vertex once
 
 Published
 
-Last modified: 2026-12-31 11:44:41 (PST)
+Last modified: 2026-12-31 11:56:40 (PST)
 
 > **NOTE:**
 >
@@ -127,7 +127,7 @@ Last modified: 2026-12-31 11:44:41 (PST)
 
 > **NOTE:**
 >
-> **Example 5 (No walk over each bridge once)** The people of Königsberg asked whether they could walk through the city, cross each bridge exactly once, and come back to where they started. In 1736, Leonhard Euler showed that they could not [\[3\]](#ref-wikipedia_seven_bridges_of_konigsberg). In the graph of [Example: The bridges of Königsberg](../chapters/graphs.llms.md#exm-konigsberg), such a walk is an Euler circuit ([Definition 1](#def-euler-circuit)). The graph is connected ([Definition: Connected graph](../chapters/walks.llms.md#def-connected)), since $D$ is adjacent ([Definition: Adjacent vertices (neighbors)](../chapters/graphs.llms.md#def-adjacent)) to $A$, $B$ and $C$. The degrees are
+> **Example 5 (No walk over each bridge once)** The people of Königsberg asked whether they could walk through the city, cross each bridge exactly once, and come back to where they started. In 1736, Leonhard Euler showed that they could not [\[3\]](#ref-wikipedia_seven_bridges_of_konigsberg). In the graph of [Example: The graph of the bridges of Königsberg](../chapters/graphs.llms.md#exm-konigsberg), such a walk is an Euler circuit ([Definition 1](#def-euler-circuit)). The graph is connected ([Definition: Connected graph](../chapters/walks.llms.md#def-connected)), since $D$ is adjacent ([Definition: Adjacent vertices (neighbors)](../chapters/graphs.llms.md#def-adjacent)) to $A$, $B$ and $C$. The degrees are
 >
 > $$\deg(A) = 5, \quad \deg(B) = 3, \quad \deg(C) = 3, \quad \deg(D) = 3,$$
 >
@@ -151,7 +151,7 @@ Last modified: 2026-12-31 11:44:41 (PST)
 >
 > - The envelope graph ([Figure 1](#fig-envelope)) is connected ([Definition: Connected graph](../chapters/walks.llms.md#def-connected)), since $x$ is adjacent ([Definition: Adjacent vertices (neighbors)](../chapters/graphs.llms.md#def-adjacent)) to $v$, $w$, $y$ and $z$. In it, $\deg(v) = \deg(w) = 3$, $\deg(x) = \deg(y) = 4$ and $\deg(z) = 2$. By [Theorem 2](#thm-euler-trail), every Euler trail goes from $v$ to $w$ or from $w$ to $v$. A drawing of the envelope that starts at $x$ without lifting the pencil cannot draw every line once.
 > - The office graph ([Figure](../chapters/graphs.llms.md#fig-office)) is connected ([Example: Connected or not](../chapters/walks.llms.md#exm-connected)) and has four vertices of odd degree, $b$, $c$, $d$ and $e$ ([Solution](../chapters/graphs.llms.md#sol-degree-sum)), so it has neither an Euler trail nor an Euler circuit.
-> - The bridge graph ([Example: The bridges of Königsberg](../chapters/graphs.llms.md#exm-konigsberg)) is connected ([Example 5](#exm-konigsberg-euler)) and has four vertices of odd degree, so there is no walk that crosses each bridge once, even one that ends away from where it started.
+> - The bridge graph ([Example: The graph of the bridges of Königsberg](../chapters/graphs.llms.md#exm-konigsberg)) is connected ([Example 5](#exm-konigsberg-euler)) and has four vertices of odd degree, so there is no walk that crosses each bridge once, even one that ends away from where it started.
 
 # 2 Hamiltonian cycles
 

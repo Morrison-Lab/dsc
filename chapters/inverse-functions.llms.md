@@ -6,7 +6,7 @@ The identity function, inverse functions, and composing functions
 
 Published
 
-Last modified: 2026-12-31 11:44:41 (PST)
+Last modified: 2026-12-31 11:56:40 (PST)
 
 > **NOTE:**
 >
@@ -108,15 +108,62 @@ Last modified: 2026-12-31 11:44:41 (PST)
 
 > **NOTE:**
 >
-> *Proof*. ($\Rightarrow$) Suppose $g : B \to A$ is an inverse function of $f$.
+> *Proof* (A function with an inverse function is a bijection). Let $f : A \to B$ be a [function](https://morrison-lab.github.io/mcs/chapters/functions.html#def-function), and suppose $g : B \to A$ is an [inverse function](https://morrison-lab.github.io/mcs/chapters/functions.html#def-inverse-function) of $f$.
 >
-> **Injective.** If $f(a) = f(a')$, then $a = g(f(a)) = g(f(a')) = a'$.
+> **Injective.** If $f(a) = f(a')$, then
+>
+> $$\begin{aligned}
+> a
+> &= g(f(a))
+> && \text{(definition of inverse function)}
+> \\
+> &= g(f(a'))
+> && \text{(} f(a) = f(a') \text{)}
+> \\
+> &= a'.
+> && \text{(definition of inverse function)}
+> \end{aligned}
+> \tag{5}$$
 >
 > **Surjective.** Each $b \in B$ has $b = f(g(b))$, so $b$ is the value of $f$ at $g(b) \in A$.
+
+> **NOTE:**
 >
-> ($\Leftarrow$) Suppose $f$ is bijective, and let $b \in B$. Since $f$ is surjective, some $a \in A$ has $f(a) = b$, and since $f$ is injective, only one $a$ does. Let $g(b)$ be that $a$. Then $g : B \to A$ is a function with $f(g(b)) = b$ for every $b \in B$. For $a \in A$, $g(f(a))$ is the one element $a'$ with $f(a') = f(a)$, which is $a$ itself. So $g$ is an inverse function of $f$.
+> *Proof* (A bijection has an inverse function). Let $f : A \to B$ be a [bijective function](../chapters/functions-as-relations.llms.md#def-bijective), and let $b \in B$. Since $f$ is [surjective](../chapters/functions-as-relations.llms.md#def-surjective), some $a \in A$ has $f(a) = b$. Since $f$ is [injective](../chapters/functions-as-relations.llms.md#def-injective), only one $a$ does. Let $g(b)$ be that $a$. Then $g : B \to A$ is a function with $f(g(b)) = b$ for every $b \in B$.
 >
-> **The graph of the inverse.** In both cases, $f(g(b)) = b$ for every $b \in B$ and $g(f(a)) = a$ for every $a \in A$. Let $a \in A$ and $b \in B$. If $g(b) = a$, then $f(a) = f(g(b)) = b$. If $f(a) = b$, then $g(b) = g(f(a)) = a$. So $(b, a)$ is in the graph of $g$ exactly when $(a, b)$ is in the graph of $f$.
+> For $a \in A$, $g(f(a))$ is the one [element](https://morrison-lab.github.io/mcs/chapters/sets.html#def-element) $a'$ with $f(a') = f(a)$, which is $a$ itself. So $g$ is an [inverse function](https://morrison-lab.github.io/mcs/chapters/functions.html#def-inverse-function) of $f$.
+
+> **NOTE:**
+>
+> *Proof* (If $g(b) = a$, then $f(a) = b$). Let $g$ be the [inverse function](https://morrison-lab.github.io/mcs/chapters/functions.html#def-inverse-function) of a [function](https://morrison-lab.github.io/mcs/chapters/functions.html#def-function) $f : A \to B$. Let $a \in A$ and $b \in B$.
+>
+> If $g(b) = a$, then
+>
+> $$\begin{aligned}
+> f(a)
+> &= f(g(b))
+> && \text{(} a = g(b) \text{)}
+> \\
+> &= b.
+> && \text{(definition of inverse function)}
+> \end{aligned}
+> \tag{6}$$
+
+> **NOTE:**
+>
+> *Proof* (If $f(a) = b$, then $g(b) = a$). Let $g$ be the [inverse function](https://morrison-lab.github.io/mcs/chapters/functions.html#def-inverse-function) of a [function](https://morrison-lab.github.io/mcs/chapters/functions.html#def-function) $f : A \to B$. Let $a \in A$ and $b \in B$. If $f(a) = b$, then
+>
+> $$\begin{aligned}
+> g(b)
+> &= g(f(a))
+> && \text{(} b = f(a) \text{)}
+> \\
+> &= a.
+> && \text{(definition of inverse function)}
+> \end{aligned}
+> \tag{7}$$
+>
+> The two directions together say that $(b, a)$ is in the [graph](https://morrison-lab.github.io/mcs/chapters/functions.html#def-graph) of $g$ [exactly when](https://morrison-lab.github.io/mcs/chapters/propositional-logic.html#def-iff) $(a, b)$ is in the graph of $f$.
 
 # 3 Composition
 
@@ -138,7 +185,7 @@ Last modified: 2026-12-31 11:44:41 (PST)
 > (\operatorname{flip}\circ \operatorname{pad})(1) &= {\operatorname{flip}\mathopen{}\left(10\right)\mathclose{}} = 01
 > \\ (\operatorname{pad}\circ \operatorname{flip})(1) &= {\operatorname{pad}\mathopen{}\left(0\right)\mathclose{}} = 00
 > \end{aligned}
-> \tag{5}$$
+> \tag{8}$$
 
 > **NOTE:**
 >
@@ -169,7 +216,7 @@ Last modified: 2026-12-31 11:44:41 (PST)
 > \\ &= {\operatorname{dup}\mathopen{}\left(100\right)\mathclose{}}
 > \\ &= 100100.
 > \end{aligned}
-> \tag{6}$$
+> \tag{9}$$
 >
 > In the other order, the result is ${\operatorname{pad}\mathopen{}\left({\operatorname{dup}\mathopen{}\left(10\right)\mathclose{}}\right)\mathclose{}} = 10100$.
 
@@ -178,7 +225,7 @@ Last modified: 2026-12-31 11:44:41 (PST)
 > **Example 9 (The length of a string written twice)** Take the length function $\operatorname{len}$ of [Example: Two length functions that are not injective](../chapters/functions-as-relations.llms.md#exm-injective-or-not) and the function $\operatorname{dup}$ of [Exercise: Writing a string twice](../chapters/functions-as-relations.llms.md#exr-dup-odd), which writes a [string](https://morrison-lab.github.io/mcs/chapters/recursion.html#def-string) twice. For every string $s \in {\mathopen{}\left\{0, 1\right\}\mathclose{}}^*$,
 >
 > $$(\operatorname{len}\circ \operatorname{dup})(s) = {\operatorname{len}\mathopen{}\left({\operatorname{dup}\mathopen{}\left(s\right)\mathclose{}}\right)\mathclose{}} = 2 {\operatorname{len}\mathopen{}\left(s\right)\mathclose{}}.
-> \tag{7}$$
+> \tag{10}$$
 >
 > So the [composition](https://morrison-lab.github.io/mcs/chapters/functions.html#def-composition) $\operatorname{len}\circ \operatorname{dup}$ doubles the length of a string.
 
@@ -187,7 +234,7 @@ Last modified: 2026-12-31 11:44:41 (PST)
 > **Example 10 (Beating the element that beats you)** Let $b$ be the [function](https://morrison-lab.github.io/mcs/chapters/functions.html#def-function) of [Example: A relation that is the graph of a function](../chapters/functions-as-relations.llms.md#exm-function-or-not), whose [graph](https://morrison-lab.github.io/mcs/chapters/functions.html#def-graph) is $B$. By [Theorem 2](#thm-composition-graph) and [Example: The square of “beats”](../chapters/relation-composition.llms.md#exm-relation-power), the graph of $b \circ b$ is $B^2 = {B^{-1}}$. By [Theorem 1](#thm-inverse-bijective), ${B^{-1}}$ is also the graph of the [inverse function](https://morrison-lab.github.io/mcs/chapters/functions.html#def-inverse-function) ${b^{-1}}$ of [Example 4](#exm-inverse-game). By [Theorem: Functions are relations with one output per input](../chapters/functions-as-relations.llms.md#thm-function-relation), only one function has that graph, so
 >
 > $$b \circ b = {b^{-1}}.
-> \tag{8}$$
+> \tag{11}$$
 >
 > So for each $a \in G$, $a$’s victim beats the element that beats $a$.
 
