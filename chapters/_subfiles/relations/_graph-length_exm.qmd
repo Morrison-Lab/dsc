@@ -1,18 +1,21 @@
 ::: {#exm-graph-length}
 #### The graph of a length function
 
-Let $\len_K : K \to \nonnegints$ (@mcs:def-function, @mcs:def-nonnegative-integers) give the length of each word of the set $K$ of @exr-same-length,
-so $\len_K(a) = \lenf{a}$, as in @exm-same-length.
-Its [domain](@mcs:def-domain) is $K$ and its [codomain](@mcs:def-codomain) is $\nonnegints$.
-Its graph (@mcs:def-graph) is the set of six pairs
+Let the [function](@mcs:def-function) $\len_K : K \to \nonnegints$ give the length of each word of the set $K$ of @exr-same-length,
+so $\len_K(a) = \lenf{a}$ for each word $a$,
+as in @exm-same-length.
+For example, $\len_K(\text{let}) = 3$.
+Its [domain](@mcs:def-domain) is $K$,
+and its [codomain](@mcs:def-codomain) is the set of [non-negative integers](@mcs:def-nonnegative-integers).
+Its [graph](@mcs:def-graph) is the set of six [pairs](@mcs:def-ordered-pair)
 
 $$
-\set{(\text{if}, 2), (\text{let}, 3), (\text{cond}, 4), (\text{list}, 4), (\text{cons}, 4), (\text{define}, 6)},
-$$
+\set{(\text{if}, 2), (\text{let}, 3), (\text{cond}, 4), (\text{list}, 4), (\text{cons}, 4), (\text{define}, 6)}.
+$$ {#eq-graph-length}
 
-a subset of $K \times \nonnegints$,
-and so [a relation from $K$ to $\nonnegints$](#def-binary-relation).
-Each word appears as the first entry of exactly one pair.
+This set is a [subset](@mcs:def-subset) of $K \times \nonnegints$,
+so it is [a relation from $K$ to $\nonnegints$](#def-binary-relation).
+Each word is the first entry of exactly one pair.
 
 <!-- no-figure: the graph is written out in full as its six pairs, so there is nothing further to plot -->
 

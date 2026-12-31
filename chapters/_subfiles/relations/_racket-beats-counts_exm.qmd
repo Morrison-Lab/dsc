@@ -1,0 +1,25 @@
+::: {#exm-racket-beats-counts}
+#### Counting the outputs of "beats" in Racket
+
+Store [the relation "beats"](#exm-beats) as a [list](@mcs:def-list) of [pairs](@mcs:def-ordered-pair):
+
+```{racket}
+#| code-fold: show
+(define beats
+  (list (list 'rock 'scissors)
+        (list 'scissors 'paper)
+        (list 'paper 'rock)))
+```
+
+[`count-outputs`](#exm-racket-count-outputs) counts one output for each [element](@mcs:def-element) of $G$:
+
+```{racket}
+#| code-fold: show
+(list (count-outputs beats 'rock)
+      (count-outputs beats 'paper)
+      (count-outputs beats 'scissors))
+```
+
+<!-- no-figure: the example shows the values that a Racket function returns, so there is nothing to plot -->
+
+:::

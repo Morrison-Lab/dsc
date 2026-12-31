@@ -1,0 +1,15 @@
+::: {#exm-even-difference}
+#### Integers with an even difference
+
+On the [integers](@mcs:def-integers),
+define the [relation](@mcs:def-relation) $\sim$ by
+$a \sim b$ when $a - b$ is [even](@mcs:def-even-odd).
+
+- $7 \sim 3$,
+  since $7 - 3 = 4$ is even.
+- $7 \not\sim 4$,
+  since $7 - 4 = 3$ is [odd](@mcs:def-odd).
+
+<!-- no-figure: the example decides two pairs of numbers by subtraction -->
+
+:::

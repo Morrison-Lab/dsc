@@ -1,0 +1,15 @@
+::: {#exm-inverse-parent}
+#### Reversing pairs
+
+- The [inverse](#def-inverse-relation) of the [relation](@mcs:def-relation) $P$ of @exm-parent is the relation "is a [child](https://en.wiktionary.org/wiki/child) of",
+
+  $$
+  \invn{P} = \set{(\text{Ben}, \text{Ada}), (\text{Cora}, \text{Ada}), (\text{Dev}, \text{Ben}), (\text{Eva}, \text{Cora})}.
+  $$ {#eq-inverse-parent}
+
+- The inverse of the relation $H$ of @exm-word-letters is the [relation from $L$ to $W$](#def-binary-relation) in which $\relates{\invn{H}}{x}{w}$ when the letter $x$ appears in the word $w$.
+  Two of its [pairs](@mcs:def-ordered-pair) are $(\text{o}, \text{dog})$ and $(\text{o}, \text{owl})$.
+
+<!-- no-figure: the example lists the reversed pairs, which is the whole computation -->
+
+:::

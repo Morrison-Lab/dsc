@@ -222,7 +222,8 @@ partition_panel(
 partition_panel("relations-partition-length.svg", [["if"], ["let"], ["list", "cond", "cons"], ["define"]])
 
 # The relation "has the same length as" on K as a directed graph: plain
-# (exm-same-length), and with its classes circled (exm-equivalence-classes).
+# (exm-same-length-graph), and with its classes circled
+# (exm-same-length-classes-figure).
 NODE_RADIUS = 0.62
 length_pos = {
     "if": (0, 0),

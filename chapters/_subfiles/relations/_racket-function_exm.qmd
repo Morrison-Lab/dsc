@@ -1,44 +1,25 @@
 ::: {#exm-racket-function}
 #### Checking for one output per input in Racket
 
-`(for/sum ([x L]) body)` evaluates `body` once for each element `x` of the list `L`,
-and returns the sum of the values.
-With a finite relation stored as a list of pairs, as in @exr-racket-member,
-`count-outputs` uses it to count the pairs whose first entry is `a`,
-and `function?` uses `for/and` (@rem-racket-for-and) to check the condition of @thm-function-relation for each element of the list `A`:
+With [`count-outputs`](#exm-racket-count-outputs) and [`for/and`](#rem-racket-for-and),
+`function?` checks [the condition for a relation `R` to be the graph of a function](#thm-function-relation):
+each [element](@mcs:def-element) of the [list](@mcs:def-list) `A` has exactly one output.
 
 ```{racket}
-#| code-fold: false
-(define (count-outputs R a)
-  (for/sum ([p R])
-    (if (equal? (first p) a) 1 0)))
-
+#| code-fold: show
 (define (function? A R)
   (for/and ([a A])
     (= (count-outputs R a) 1)))
 ```
 
-Store the relation $B$ of @exm-beats as in @exr-racket-member:
+It returns `#t` for [the list `beats`](#exm-racket-beats-counts),
+as @exm-function-or-not found:
 
 ```{racket}
-#| code-fold: false
-(define beats
-  (list (list 'rock 'scissors)
-        (list 'scissors 'paper)
-        (list 'paper 'rock)))
-```
-
-`(count-outputs beats a)` is 1 for each of the three elements,
-so `function?` returns `#t`, as @exm-function-or-not found:
-
-```{racket}
-#| code-fold: false
-(count-outputs beats 'rock)
-(count-outputs beats 'paper)
-(count-outputs beats 'scissors)
+#| code-fold: show
 (function? (list 'rock 'paper 'scissors) beats)
 ```
 
-<!-- no-figure: the example shows two Racket functions and the values they return, so there is nothing to plot -->
+<!-- no-figure: the example shows a Racket function and the value it returns, so there is nothing to plot -->
 
 :::
