@@ -9,7 +9,7 @@ given by an [adjacency list](#def-adjacency-list).
 which keeps a [queue](#def-queue) $Q$ and gives each vertex $u$ that it marks a label `dist[u]`
 [@wiktionary_breadth_first_search;
 @wikipedia_breadth_first_search].
-It is in [pseudocode](@mcs:rem-pseudocode):
+Its [pseudocode](@mcs:rem-pseudocode) is:
 
 ```text
 procedure bfs(G, s)

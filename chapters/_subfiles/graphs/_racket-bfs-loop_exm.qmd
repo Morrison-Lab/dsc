@@ -1,10 +1,11 @@
 ::: {#exm-racket-bfs-loop}
 #### One pass of breadth-first search in Racket
 
-Each call of `bfs-loop` with a nonempty [queue](#def-queue) removes one [vertex](#def-graph-vertices-edges) `v`,
+`bfs-loop` takes an [adjacency list](#def-adjacency-list) `G`, a [queue](#def-queue), and the [list](@mcs:def-list) `dist` of labels.
+Each call with a nonempty queue removes one [vertex](#def-graph-vertices-edges) `v`,
 as each pass of [`bfs`](#def-bfs) does.
 The call with an empty queue returns the labels.
-It uses `neighbors` (@exm-racket-neighbors), `unmarked` (@exm-racket-unmarked), and `label` (@exm-racket-label).
+`bfs-loop` uses `neighbors` (@exm-racket-neighbors), `unmarked` (@exm-racket-unmarked), and `label` (@exm-racket-label).
 
 ```{racket}
 #| code-fold: show

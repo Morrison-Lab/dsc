@@ -1,7 +1,7 @@
 ::: {#exm-racket-bfs}
 #### Breadth-first search in Racket
 
-[`bfs`](#def-bfs) from `s` starts `bfs-loop` of @exm-racket-bfs-loop with a [queue](#def-queue) that holds only `s`,
+[`bfs`](#def-bfs) from a [vertex](#def-graph-vertices-edges) `s` of the [adjacency list](#def-adjacency-list) `G` starts `bfs-loop` of @exm-racket-bfs-loop with a [queue](#def-queue) that holds only `s`,
 and with the label 0 for `s`.
 
 ```{racket}
@@ -12,7 +12,7 @@ and with the label 0 for `s`.
 (bfs office 'a)
 ```
 
-For the office [graph](#def-graph-vertices-edges), stored as in @exm-racket-office,
+For `office`, the office [graph](#def-graph-vertices-edges) as stored in @exm-racket-office,
 the labels are those of @tbl-bfs-trace.
 
 <!-- no-figure: this shows a Racket function and the list of labels it returns -->

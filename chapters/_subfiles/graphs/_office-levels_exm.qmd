@@ -1,5 +1,5 @@
 ::: {#exm-office-levels}
-#### Edges between levels
+#### Edges between columns
 
 Every [edge](#def-graph-vertices-edges) in @fig-office-levels [joins](#def-edge-joins) two [vertices](#def-graph-vertices-edges) in the same column or in columns next to each other.
 So a [walk](#def-walk) from $a$ needs at least three edges to reach $f$,

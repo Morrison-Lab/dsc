@@ -2,9 +2,9 @@
 #### Distances in the office graph
 
 @fig-office-levels draws the [office](#exm-office-graph) [graph](#def-graph-vertices-edges) with the [vertices](#def-graph-vertices-edges) in columns by their [distance](#def-graph-distance) from $a$.
-So $b$ and $c$ are at distance 1,
-$d$ and $e$ are at distance 2,
-and $f$ is at distance 3.
+The columns put $b$ with $c$ at distance 1,
+$d$ with $e$ at distance 2,
+and $f$ at distance 3.
 
 ::: {#fig-office-levels}
 

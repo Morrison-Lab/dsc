@@ -1,8 +1,8 @@
 ::: {#exm-racket-dfs}
 #### Depth-first search in Racket
 
-[`dfs`](#def-dfs) from `s` calls `dfs-from` of @exm-racket-dfs-each with no [vertex](#def-graph-vertices-edges) marked.
-It returns the [list](@mcs:def-list) of marked vertices, in the order in which it marked them.
+[`dfs`](#def-dfs) from a [vertex](#def-graph-vertices-edges) `s` of the [adjacency list](#def-adjacency-list) `G` calls `dfs-from` of @exm-racket-dfs-each with no vertex marked.
+`dfs` returns the [list](@mcs:def-list) of marked vertices, in the order in which it marked them.
 
 ```{racket}
 #| code-fold: show
@@ -12,7 +12,7 @@ It returns the [list](@mcs:def-list) of marked vertices, in the order in which i
 (dfs office 'a)
 ```
 
-For the office [graph](#def-graph-vertices-edges), stored as in @exm-racket-office,
+For `office`, the office [graph](#def-graph-vertices-edges) as stored in @exm-racket-office,
 the order is that of @sol-follow-first.
 
 <!-- no-figure: this shows a Racket function and the list it returns -->

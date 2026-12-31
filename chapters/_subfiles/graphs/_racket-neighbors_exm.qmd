@@ -2,7 +2,7 @@
 #### Neighbors and degrees in Racket
 
 Let `G` be the [adjacency list](#def-adjacency-list) of a [graph](#def-graph-vertices-edges) with no [loops](#def-graph-loop) or [parallel edges](#def-parallel-edges),
-stored as in @exm-racket-office.
+such as `office` of @exm-racket-office.
 These functions return the [neighbors](#def-adjacent) and the [degree](#def-degree) of a [vertex](#def-graph-vertices-edges) `v`.
 
 ```{racket}

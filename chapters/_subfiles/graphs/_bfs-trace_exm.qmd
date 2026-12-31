@@ -11,10 +11,10 @@ Each column is one pass through the lines under `while`.
 |:-------------------|:-----:|:---:|:---:|:---:|:---:|:---:|
 | Removed $v$ | $a$ | $b$ | $c$ | $d$ | $e$ | $f$ |
 | Newly marked $u$ | $b, c$ | $d$ | $e$ | $f$ | none | none |
-| `dist[u]` | 1 | 2 | 2 | 3 | | |
-| $Q$ after the pass | $b, c$ | $c, d$ | $d, e$ | $e, f$ | $f$ | empty |
+| Label `dist[u]` | 1 | 2 | 2 | 3 | | |
+| [Queue](#def-queue) $Q$ after | $b, c$ | $c, d$ | $d, e$ | $e, f$ | $f$ | empty |
 
-[Breadth-first search](#def-bfs) from $a$ in the office [graph](#def-graph-vertices-edges).
+[Breadth-first search](#def-bfs) from $a$.
 
 :::
 
