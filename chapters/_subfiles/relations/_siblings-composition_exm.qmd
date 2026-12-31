@@ -3,7 +3,10 @@
 
 Let $P$ be the [relation](@mcs:def-relation) "is a [parent](https://en.wiktionary.org/wiki/parent) of" of @exm-parent,
 and $\invn{P}$ its [inverse](#def-inverse-relation) from @exm-inverse-parent.
-In the [composition](#def-relation-composition) $P \circ \invn{P}$, a person $a$ is related to $c$ when some $b$ has $\relates{\invn{P}}{a}{b}$ and $\relates{P}{b}{c}$,
+In the [composition](#def-relation-composition) $P \circ \invn{P}$,
+a person $a$ is related to $c$
+when some $b$ has $\relates{\invn{P}}{a}{b}$
+and $\relates{P}{b}{c}$,
 that is, when $b$ is a parent of $a$ and of $c$.
 So $P \circ \invn{P}$ is the relation "has a parent in common with":
 

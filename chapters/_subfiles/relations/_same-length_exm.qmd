@@ -11,12 +11,16 @@ For each word $a$, $\lenf{a} = \lenf{a}$, <!-- check-tautological-equations: all
 so $a \sim a$.
 
 **[Symmetric](#def-symmetric-relation).**
-If $a \sim b$, then $\lenf{a} = \lenf{b}$,
-so $\lenf{b} = \lenf{a}$, and $b \sim a$.
+If $a \sim b$,
+then $\lenf{a} = \lenf{b}$,
+so $\lenf{b} = \lenf{a}$,
+and $b \sim a$.
 
 **[Transitive](#def-transitive).**
-If $a \sim b$ and $b \sim c$, then $\lenf{a} = \lenf{b}$ and $\lenf{b} = \lenf{c}$,
-so [$\lenf{a} = \lenf{c}$](@mds:thm-equal-trans), and $a \sim c$.
+If $a \sim b$ and $b \sim c$,
+then $\lenf{a} = \lenf{b}$ and $\lenf{b} = \lenf{c}$,
+so [$\lenf{a} = \lenf{c}$](@mds:thm-equal-trans),
+and $a \sim c$.
 
 <!-- no-figure: the example is a proof for all words, not a picture of a few -->
 
