@@ -6,7 +6,7 @@ The identity function, inverse functions, and composing functions
 
 Published
 
-Last modified: 2026-12-31 09:32:11 (PST)
+Last modified: 2026-12-31 11:31:30 (PST)
 
 > **NOTE:**
 >
@@ -30,8 +30,8 @@ Last modified: 2026-12-31 09:32:11 (PST)
 >
 > **Example 1 (Identity functions)**  
 >
-> - Flipping twice is the identity function ([Definition 1](#def-identity-function)) on ${\mathopen{}\left\{0, 1\right\}\mathclose{}}^*$: ${\operatorname{flip}\mathopen{}\left({\operatorname{flip}\mathopen{}\left(s\right)\mathclose{}}\right)\mathclose{}} = s$ for every $s \in {\mathopen{}\left\{0, 1\right\}\mathclose{}}^*$, as [Solution 1](#sol-flip-twice) found for $s = 0110$.
-> - The graph ([Definition 11 in Functions (Mathematics for Computational Sciences)](https://morrison-lab.github.io/mcs/chapters/functions.html#def-graph)) of $\operatorname{id}_G$ is the relation $B^3$ of [Example: Powers of “beats”](../chapters/relation-composition.llms.md#exm-relation-power), which relates each element of $G$ to itself.
+> - Flipping twice is the [identity function](#def-identity-function) on ${\mathopen{}\left\{0, 1\right\}\mathclose{}}^*$: ${\operatorname{flip}\mathopen{}\left({\operatorname{flip}\mathopen{}\left(s\right)\mathclose{}}\right)\mathclose{}} = s$ for every $s \in {\mathopen{}\left\{0, 1\right\}\mathclose{}}^*$, as [Solution 1](#sol-flip-twice) found for $s = 0110$.
+> - The [graph](https://morrison-lab.github.io/mcs/chapters/functions.html#def-graph) of the identity function on $G$ is the [relation](https://morrison-lab.github.io/mcs/chapters/functions.html#def-relation) $B^3$ of [Example: The higher powers of “beats”](../chapters/relation-composition.llms.md#exm-beats-cube), which relates each [element](https://morrison-lab.github.io/mcs/chapters/sets.html#def-element) of $G$ to itself.
 
 > **NOTE:**
 >
@@ -61,7 +61,7 @@ Last modified: 2026-12-31 09:32:11 (PST)
 > \end{aligned}
 > \tag{2}$$
 >
-> Its [graph](https://morrison-lab.github.io/mcs/chapters/functions.html#def-graph) is the [inverse relation](../chapters/relation-composition.llms.md#def-inverse-relation) ${B^{-1}}$ of [Example: Reversing pairs](../chapters/relation-composition.llms.md#exm-inverse-relation).
+> Its [graph](https://morrison-lab.github.io/mcs/chapters/functions.html#def-graph) is the [inverse relation](../chapters/relation-composition.llms.md#def-inverse-relation) ${B^{-1}}$ of [Example: The inverse of “beats”](../chapters/relation-composition.llms.md#exm-inverse-relation).
 
 > **NOTE:**
 >
@@ -184,7 +184,7 @@ Last modified: 2026-12-31 09:32:11 (PST)
 
 > **NOTE:**
 >
-> **Example 10 (Beating the element that beats you)** Let $b$ be the [function](https://morrison-lab.github.io/mcs/chapters/functions.html#def-function) of [Example: A function and two relations that are not functions](../chapters/functions-as-relations.llms.md#exm-function-or-not), whose [graph](https://morrison-lab.github.io/mcs/chapters/functions.html#def-graph) is $B$. By [Theorem 2](#thm-composition-graph) and [Example: Powers of “beats”](../chapters/relation-composition.llms.md#exm-relation-power), the graph of $b \circ b$ is $B^2 = {B^{-1}}$. By [Theorem 1](#thm-inverse-bijective), ${B^{-1}}$ is also the graph of the [inverse function](https://morrison-lab.github.io/mcs/chapters/functions.html#def-inverse-function) ${b^{-1}}$ of [Example 4](#exm-inverse-game). By [Theorem: Functions are relations with one output per input](../chapters/functions-as-relations.llms.md#thm-function-relation), only one function has that graph, so
+> **Example 10 (Beating the element that beats you)** Let $b$ be the [function](https://morrison-lab.github.io/mcs/chapters/functions.html#def-function) of [Example: A function and two relations that are not functions](../chapters/functions-as-relations.llms.md#exm-function-or-not), whose [graph](https://morrison-lab.github.io/mcs/chapters/functions.html#def-graph) is $B$. By [Theorem 2](#thm-composition-graph) and [Example: The square of “beats”](../chapters/relation-composition.llms.md#exm-relation-power), the graph of $b \circ b$ is $B^2 = {B^{-1}}$. By [Theorem 1](#thm-inverse-bijective), ${B^{-1}}$ is also the graph of the [inverse function](https://morrison-lab.github.io/mcs/chapters/functions.html#def-inverse-function) ${b^{-1}}$ of [Example 4](#exm-inverse-game). By [Theorem: Functions are relations with one output per input](../chapters/functions-as-relations.llms.md#thm-function-relation), only one function has that graph, so
 >
 > $$b \circ b = {b^{-1}}.
 > \tag{8}$$

@@ -277,7 +277,7 @@
 <div class="quarto-title-authors">
 </div>
 
-  <p class="date">Last modified: 2026-12-31 09:32:11 (PST)</p>
+  <p class="date">Last modified: 2026-12-31 11:31:30 (PST)</p>
 </section>
 <section class="slide level2">
 
@@ -302,25 +302,8 @@
 </section>
 <section>
 <section id="sec-inverse-composition" class="title-slide slide level1 center" data-number="1">
-<h1><span class="header-section-number">1</span> Inverses and composition</h1>
+<h1><span class="header-section-number">1</span> Inverse relations</h1>
 
-</section>
-<section class="slide level2">
-
-<div id="exr-grandparent" class="theorem exercise">
-<p><span class="theorem-title"><strong>Exercise 1 (Grandparents)</strong></span> In the family of <a href="../chapters/relations.html#exm-parent">Example: Parents in a family</a>, a person <span class="math inline">\(a\)</span> is a grandparent of a person <span class="math inline">\(c\)</span> when <span class="math inline">\(a\)</span> is a parent of some person <span class="math inline">\(b\)</span> who is a parent of <span class="math inline">\(c\)</span>. List the pairs <span class="math inline">\((a, c)\)</span> of people in <span class="math inline">\(F\)</span> for which <span class="math inline">\(a\)</span> is a grandparent of <span class="math inline">\(c\)</span>.</p>
-</div>
-</section>
-<section class="slide level2">
-
-<div id="sol-grandparent" class="proof solution">
-<p><span class="proof-title"><em>Solution 1</em>. </span>Follow two pairs of <span class="math inline">\(P\)</span> in a row, where the second entry of the first pair is the first entry of the second:</p>
-<ul>
-<li><span class="math inline">\((\text{Ada}, \text{Ben})\)</span> and then <span class="math inline">\((\text{Ben}, \text{Dev})\)</span> give <span class="math inline">\((\text{Ada}, \text{Dev})\)</span>;</li>
-<li><span class="math inline">\((\text{Ada}, \text{Cora})\)</span> and then <span class="math inline">\((\text{Cora}, \text{Eva})\)</span> give <span class="math inline">\((\text{Ada}, \text{Eva})\)</span>.</li>
-</ul>
-<p>No other two pairs chain together, since Dev and Eva are nobody’s parent in <span class="math inline">\(F\)</span>. So the pairs are <span class="math inline">\((\text{Ada}, \text{Dev})\)</span> and <span class="math inline">\((\text{Ada}, \text{Eva})\)</span>.</p>
-</div>
 </section>
 <section class="slide level2">
 
@@ -339,26 +322,16 @@ R^{-1} \stackrel{\text{def}}{=}{\mathopen{}\left\{(b, a) : (a, b) \in R\right\}\
 </section>
 <section class="slide level2">
 
-<div id="exm-inverse-relation" class="theorem example">
+<div id="exm-inverse-parent" class="theorem example">
 <p><span class="theorem-title"><strong>Example 1 (Reversing pairs)</strong></span> &nbsp;</p>
 <ul>
-<li><p>The inverse (<a href="#/def-inverse-relation" class="quarto-xref">Definition&nbsp;1</a>) of the relation <span class="math inline">\(P\)</span> of <a href="../chapters/relations.html#exm-parent">Example: Parents in a family</a> is the relation “is a child of”,</p>
-<p><span id="eqn-149d9892" class="equation-anchor-auto"><span class="math display">\[
-P^{-1} = {\mathopen{}\left\{(\text{Ben}, \text{Ada}), (\text{Cora}, \text{Ada}), (\text{Dev}, \text{Ben}), (\text{Eva}, \text{Cora})\right\}\mathclose{}}.
-\]</span></span></p></li>
-<li><p>The inverse of the relation <span class="math inline">\(H\)</span> of <a href="../chapters/relations.html#exm-word-letters">Example: Words and their letters</a> is the relation from <span class="math inline">\(L\)</span> to <span class="math inline">\(W\)</span> in which <span class="math inline">\(x \mathrel{H^{-1}} w\)</span> when the letter <span class="math inline">\(x\)</span> appears in the word <span class="math inline">\(w\)</span>; for example, <span class="math inline">\(\text{o} \mathrel{H^{-1}} \text{dog}\)</span> and <span class="math inline">\(\text{o} \mathrel{H^{-1}} \text{owl}\)</span>.</p></li>
-<li><p>The inverse of the relation <span class="math inline">\(B\)</span> of <a href="../chapters/relations.html#exm-beats">Example: The relation “beats”</a> is “is beaten by”. Its directed graph (<a href="../chapters/relations.html#def-relation-digraph">Definition: Directed graph of a relation</a>) is <a href="../chapters/relations.html#fig-beats">Figure</a> with every arrow reversed, and its <a href="../chapters/relations.html#def-relation-matrix">matrix</a> is the <a href="https://morrison-lab.github.io/lads/linear-algebra-vectors.html#def-transpose" class="cross-site-xref">transpose</a> of <span class="math inline">\(M_B\)</span> from <a href="../chapters/relations.html#exm-relation-matrix">Example: The matrix of “beats”</a>:</p>
-<p><span id="eqn-7e1c2930" class="equation-anchor-auto"><span class="math display">\[
-M_{B^{-1}} =
-\begin{bmatrix}
-0 &amp; 1 &amp; 0
-\\
-0 &amp; 0 &amp; 1
-\\
-1 &amp; 0 &amp; 0
-\end{bmatrix}.
-\]</span></span></p></li>
+<li><p>The <a href="#/def-inverse-relation">inverse</a> of the <a href="https://morrison-lab.github.io/mcs/chapters/functions.html#def-relation" class="cross-site-xref">relation</a> <span class="math inline">\(P\)</span> of <a href="../chapters/relations.html#exm-parent">Example: Parents in a family</a> is the relation “is a <a href="https://en.wiktionary.org/wiki/child">child</a> of”,</p>
+<p><span id="eq-inverse-parent"><span class="math display">\[
+{P^{-1}} = {\mathopen{}\left\{(\text{Ben}, \text{Ada}), (\text{Cora}, \text{Ada}), (\text{Dev}, \text{Ben}), (\text{Eva}, \text{Cora})\right\}\mathclose{}}.
+\tag{1}\]</span></span></p></li>
+<li><p>The inverse of the relation <span class="math inline">\(H\)</span> of <a href="../chapters/relations.html#exm-word-letters">Example: Words and their letters</a> is the <a href="../chapters/relations.html#def-binary-relation">relation from <span class="math inline">\(L\)</span> to <span class="math inline">\(W\)</span></a> in which <span class="math inline">\({x} \mathrel{{H^{-1}}} {w}\)</span> when the letter <span class="math inline">\(x\)</span> appears in the word <span class="math inline">\(w\)</span>. Two of its <a href="https://morrison-lab.github.io/mcs/chapters/cartesian-products.html#def-ordered-pair" class="cross-site-xref">pairs</a> are <span class="math inline">\((\text{o}, \text{dog})\)</span> and <span class="math inline">\((\text{o}, \text{owl})\)</span>.</p></li>
 </ul>
+<!-- no-figure: the example lists the reversed pairs, which is the whole computation -->
 </div>
 </section>
 <section class="slide level2">
@@ -367,7 +340,7 @@ M_{B^{-1}} =
 <p><span class="theorem-title"><strong>Example 2 (Drawing a relation and its inverse)</strong></span> &nbsp;</p>
 <div class="columns">
 <div class="column" style="width:40%;">
-<p><a href="#/fig-inverse-relation" class="quarto-xref">Figure&nbsp;1</a> draws the <a href="https://morrison-lab.github.io/mcs/chapters/functions.html#def-relation" class="cross-site-xref">relation</a> <span class="math inline">\(P\)</span> of <a href="../chapters/relations.html#exm-parent">Example: Parents in a family</a> and its <a href="#/def-inverse-relation">inverse</a> <span class="math inline">\({P^{-1}}\)</span> of <a href="#/exm-inverse-relation" class="quarto-xref">Example&nbsp;1</a>. Each arrow of <a href="#/fig-inverse-relation-p" class="quarto-xref">Figure&nbsp;1 (a)</a> is reversed in <a href="#/fig-inverse-relation-inv" class="quarto-xref">Figure&nbsp;1 (b)</a>: the arrow from Ada to Ben becomes an arrow from Ben to Ada.</p>
+<p><a href="#/fig-inverse-relation" class="quarto-xref">Figure&nbsp;1</a> draws the <a href="https://morrison-lab.github.io/mcs/chapters/functions.html#def-relation" class="cross-site-xref">relation</a> <span class="math inline">\(P\)</span> of <a href="../chapters/relations.html#exm-parent">Example: Parents in a family</a> and its <a href="#/def-inverse-relation">inverse</a> <span class="math inline">\({P^{-1}}\)</span> of <a href="#/exm-inverse-parent" class="quarto-xref">Example&nbsp;1</a>. Each arrow of <a href="#/fig-inverse-relation-p" class="quarto-xref">Figure&nbsp;1 (a)</a> is reversed in <a href="#/fig-inverse-relation-inv" class="quarto-xref">Figure&nbsp;1 (b)</a>: the arrow from Ada to Ben becomes an arrow from Ben to Ada.</p>
 </div><div class="column" style="width:60%;">
 <div id="fig-inverse-relation" class="quarto-layout-panel">
 <figure class="quarto-float quarto-float-fig">
@@ -409,21 +382,38 @@ Figure&nbsp;1: A <a href="https://morrison-lab.github.io/mcs/chapters/functions.
 </section>
 <section class="slide level2">
 
+<div id="exm-inverse-relation" class="theorem example">
+<p><span class="theorem-title"><strong>Example 3 (The inverse of “beats”)</strong></span> The <a href="#/def-inverse-relation">inverse</a> of the <a href="https://morrison-lab.github.io/mcs/chapters/functions.html#def-relation" class="cross-site-xref">relation</a> <span class="math inline">\(B\)</span> of <a href="../chapters/relations.html#exm-beats">Example: The relation “beats”</a> is “is beaten by”. Its <a href="../chapters/relations.html#def-relation-digraph">directed graph</a> is <a href="../chapters/relations.html#fig-beats">Figure</a> with every arrow reversed. Its <a href="../chapters/relations.html#def-relation-matrix">matrix</a> is the <a href="https://morrison-lab.github.io/lads/linear-algebra-vectors.html#def-transpose" class="cross-site-xref">transpose</a> of <span class="math inline">\(M_B\)</span> from <a href="../chapters/relations.html#exm-relation-matrix">Example: The matrix of “beats”</a>:</p>
+<p><span id="eq-inverse-beats-matrix"><span class="math display">\[
+M_{{B^{-1}}} =
+\begin{bmatrix}
+0 &amp; 1 &amp; 0
+\\
+0 &amp; 0 &amp; 1
+\\
+1 &amp; 0 &amp; 0
+\end{bmatrix}.
+\tag{2}\]</span></span></p>
+<!-- no-figure: the example computes a matrix, and a cited figure already draws the arrows to reverse -->
+</div>
+</section>
+<section class="slide level2">
+
 <div id="exr-teaches-inverse" class="theorem exercise">
-<p><span class="theorem-title"><strong>Exercise 2 (Reversing “teaches”)</strong></span> Kim teaches logic and music, and Lee teaches music. As a set of pairs, this <a href="https://morrison-lab.github.io/mcs/chapters/functions.html#def-relation" class="cross-site-xref">relation</a> from teachers to courses is</p>
+<p><span class="theorem-title"><strong>Exercise 1 (Reversing “teaches”)</strong></span> Kim teaches logic and music, and Lee teaches music. As a set of pairs, this <a href="https://morrison-lab.github.io/mcs/chapters/functions.html#def-relation" class="cross-site-xref">relation</a> from teachers to courses is</p>
 <p><span id="eq-teaches"><span class="math display">\[
 T = {\mathopen{}\left\{(\text{Kim}, \text{logic}), (\text{Kim}, \text{music}), (\text{Lee}, \text{music})\right\}\mathclose{}}.
-\tag{1}\]</span></span></p>
+\tag{3}\]</span></span></p>
 <p>Find the pairs of the <a href="#/def-inverse-relation">inverse</a> <span class="math inline">\({T^{-1}}\)</span>.</p>
 </div>
 </section>
 <section class="slide level2">
 
 <div id="sol-teaches-inverse" class="proof solution">
-<p><span class="proof-title"><em>Solution 2</em>. </span>Reverse each pair:</p>
+<p><span class="proof-title"><em>Solution 1</em>. </span>Reverse each pair:</p>
 <p><span id="eq-teaches-inverse"><span class="math display">\[
 {T^{-1}} = {\mathopen{}\left\{(\text{logic}, \text{Kim}), (\text{music}, \text{Kim}), (\text{music}, \text{Lee})\right\}\mathclose{}}.
-\tag{2}\]</span></span></p>
+\tag{4}\]</span></span></p>
 <p>The <a href="#/def-inverse-relation">inverse</a> is the <a href="https://morrison-lab.github.io/mcs/chapters/functions.html#def-relation" class="cross-site-xref">relation</a> “is taught by”, from courses to teachers.</p>
 <!-- restated-ok: one worked relation, not a general result -->
 </div>
@@ -432,6 +422,28 @@ T = {\mathopen{}\left\{(\text{Kim}, \text{logic}), (\text{Kim}, \text{music}), (
 
 <div id="thm-symmetric-inverse" class="theorem">
 <p><span class="theorem-title"><strong>Theorem 1 (Symmetric relations are their own inverses)</strong></span> Let <span class="math inline">\(R\)</span> be a relation on a set <span class="math inline">\(S\)</span> (<a href="../chapters/relations.html#rem-relation-on-set">Remark: A relation on a set is a set of pairs</a>). Then <span class="math inline">\(R\)</span> is symmetric (<a href="../chapters/relation-properties.html#def-symmetric-relation">Definition: Symmetric relation</a>) if and only if <span class="math inline">\(R^{-1} = R\)</span> (<a href="#/def-inverse-relation" class="quarto-xref">Definition&nbsp;1</a>).</p>
+</div>
+</section></section>
+<section>
+<section id="sec-relation-composition" class="title-slide slide level1 center" data-number="2">
+<h1><span class="header-section-number">2</span> Composition of relations</h1>
+
+</section>
+<section class="slide level2">
+
+<div id="exr-grandparent" class="theorem exercise">
+<p><span class="theorem-title"><strong>Exercise 2 (Grandparents)</strong></span> In the family of <a href="../chapters/relations.html#exm-parent">Example: Parents in a family</a>, a person <span class="math inline">\(a\)</span> is a grandparent of a person <span class="math inline">\(c\)</span> when <span class="math inline">\(a\)</span> is a parent of some person <span class="math inline">\(b\)</span> who is a parent of <span class="math inline">\(c\)</span>. List the pairs <span class="math inline">\((a, c)\)</span> of people in <span class="math inline">\(F\)</span> for which <span class="math inline">\(a\)</span> is a grandparent of <span class="math inline">\(c\)</span>.</p>
+</div>
+</section>
+<section class="slide level2">
+
+<div id="sol-grandparent" class="proof solution">
+<p><span class="proof-title"><em>Solution 2</em>. </span>Follow two pairs of <span class="math inline">\(P\)</span> in a row, where the second entry of the first pair is the first entry of the second:</p>
+<ul>
+<li><span class="math inline">\((\text{Ada}, \text{Ben})\)</span> and then <span class="math inline">\((\text{Ben}, \text{Dev})\)</span> give <span class="math inline">\((\text{Ada}, \text{Dev})\)</span>;</li>
+<li><span class="math inline">\((\text{Ada}, \text{Cora})\)</span> and then <span class="math inline">\((\text{Cora}, \text{Eva})\)</span> give <span class="math inline">\((\text{Ada}, \text{Eva})\)</span>.</li>
+</ul>
+<p>No other two pairs chain together, since Dev and Eva are nobody’s parent in <span class="math inline">\(F\)</span>. So the pairs are <span class="math inline">\((\text{Ada}, \text{Dev})\)</span> and <span class="math inline">\((\text{Ada}, \text{Eva})\)</span>.</p>
 </div>
 </section>
 <section class="slide level2">
@@ -447,31 +459,20 @@ Q \circ R \stackrel{\text{def}}{=}{\mathopen{}\left\{(a, e) \in A \times E : a \
 <section class="slide level2">
 
 <div id="exm-relation-composition" class="theorem example">
-<p><span class="theorem-title"><strong>Example 3 (Grandparents and siblings)</strong></span> &nbsp;</p>
-<ul>
-<li><p>The grandparent relation of <a href="#/exr-grandparent" class="quarto-xref">Exercise&nbsp;1</a> is the composition (<a href="#/def-relation-composition" class="quarto-xref">Definition&nbsp;2</a>) of the relation <span class="math inline">\(P\)</span> of <a href="../chapters/relations.html#exm-parent">Example: Parents in a family</a> with itself:</p>
-<p><span id="eqn-ec40d8d2" class="equation-anchor-auto"><span class="math display">\[
+<p><span class="theorem-title"><strong>Example 4 (Grandparents as a composition)</strong></span> The grandparent <a href="https://morrison-lab.github.io/mcs/chapters/functions.html#def-relation" class="cross-site-xref">relation</a> of <a href="#/exr-grandparent" class="quarto-xref">Exercise&nbsp;2</a> is the <a href="#/def-relation-composition">composition</a> of the relation <span class="math inline">\(P\)</span> of <a href="../chapters/relations.html#exm-parent">Example: Parents in a family</a> with itself:</p>
+<p><span id="eq-grandparent-composition"><span class="math display">\[
 P \circ P = {\mathopen{}\left\{(\text{Ada}, \text{Dev}), (\text{Ada}, \text{Eva})\right\}\mathclose{}}.
-\]</span></span></p></li>
-<li><p>In <span class="math inline">\(P \circ P^{-1}\)</span>, a person <span class="math inline">\(a\)</span> is related to <span class="math inline">\(c\)</span> when some <span class="math inline">\(b\)</span> has <span class="math inline">\(a \mathrel{P^{-1}} b\)</span> and <span class="math inline">\(b \mathrel{P} c\)</span>, that is, when <span class="math inline">\(b\)</span> is a parent of <span class="math inline">\(a\)</span> and of <span class="math inline">\(c\)</span> (<a href="#/exm-inverse-relation" class="quarto-xref">Example&nbsp;1</a>). So <span class="math inline">\(P \circ P^{-1}\)</span> is the relation “has a parent in common with”:</p>
-<p><span id="eqn-1bfedbf6" class="equation-anchor-auto"><span class="math display">\[
-\begin{aligned}
-P \circ P^{-1}
-= \{&amp;(\text{Ben}, \text{Ben}), (\text{Ben}, \text{Cora}), (\text{Cora}, \text{Ben}), (\text{Cora}, \text{Cora}), \\
-&amp;(\text{Dev}, \text{Dev}), (\text{Eva}, \text{Eva})\}.
-\end{aligned}
-\]</span></span></p>
-<p>Ada is in no pair, since her parents are not in <span class="math inline">\(F\)</span>.</p></li>
-</ul>
+\tag{5}\]</span></span></p>
+<!-- no-figure: the example names a list of pairs that the exercise before it found -->
 </div>
 </section>
 <section class="slide level2">
 
 <div id="exm-relation-composition-figure" class="theorem example">
-<p><span class="theorem-title"><strong>Example 4 (Following two arrows)</strong></span> &nbsp;</p>
+<p><span class="theorem-title"><strong>Example 5 (Following two arrows)</strong></span> &nbsp;</p>
 <div class="columns">
 <div class="column" style="width:55%;">
-<p><a href="#/fig-relation-composition-chain" class="quarto-xref">Figure&nbsp;2 (a)</a> draws <span class="math inline">\(P\)</span> twice in a row. Its two thick orange routes cross both steps: Ada to Ben to Dev, and Ada to Cora to Eva. <a href="#/fig-relation-composition-result" class="quarto-xref">Figure&nbsp;2 (b)</a> draws the pairs they give, so <a href="#/fig-relation-composition" class="quarto-xref">Figure&nbsp;2</a> shows both steps of <span class="math inline">\(P \circ P\)</span> (<a href="#/exm-relation-composition" class="quarto-xref">Example&nbsp;3</a>).</p>
+<p><a href="#/fig-relation-composition-chain" class="quarto-xref">Figure&nbsp;2 (a)</a> draws <span class="math inline">\(P\)</span> twice in a row. Its two thick orange routes cross both steps: Ada to Ben to Dev, and Ada to Cora to Eva. <a href="#/fig-relation-composition-result" class="quarto-xref">Figure&nbsp;2 (b)</a> draws the pairs they give, so <a href="#/fig-relation-composition" class="quarto-xref">Figure&nbsp;2</a> shows both steps of <span class="math inline">\(P \circ P\)</span> (<a href="#/exm-relation-composition" class="quarto-xref">Example&nbsp;4</a>).</p>
 </div><div class="column" style="width:45%;">
 <div id="fig-relation-composition" class="quarto-layout-panel">
 <figure class="quarto-float quarto-float-fig">
@@ -526,6 +527,21 @@ Figure&nbsp;2: The grandparent <a href="https://morrison-lab.github.io/mcs/chapt
 </section>
 <section class="slide level2">
 
+<div id="exm-siblings-composition" class="theorem example">
+<p><span class="theorem-title"><strong>Example 6 (Having a parent in common)</strong></span> Let <span class="math inline">\(P\)</span> be the <a href="https://morrison-lab.github.io/mcs/chapters/functions.html#def-relation" class="cross-site-xref">relation</a> “is a <a href="https://en.wiktionary.org/wiki/parent">parent</a> of” of <a href="../chapters/relations.html#exm-parent">Example: Parents in a family</a>, and <span class="math inline">\({P^{-1}}\)</span> its <a href="#/def-inverse-relation">inverse</a> from <a href="#/exm-inverse-parent" class="quarto-xref">Example&nbsp;1</a>. In the <a href="#/def-relation-composition">composition</a> <span class="math inline">\(P \circ {P^{-1}}\)</span>, a person <span class="math inline">\(a\)</span> is related to <span class="math inline">\(c\)</span> when some <span class="math inline">\(b\)</span> has <span class="math inline">\({a} \mathrel{{P^{-1}}} {b}\)</span> and <span class="math inline">\({b} \mathrel{P} {c}\)</span>, that is, when <span class="math inline">\(b\)</span> is a parent of <span class="math inline">\(a\)</span> and of <span class="math inline">\(c\)</span>. So <span class="math inline">\(P \circ {P^{-1}}\)</span> is the relation “has a parent in common with”:</p>
+<p><span id="eq-common-parent"><span class="math display">\[
+\begin{aligned}
+P \circ {P^{-1}}
+= \{&amp;(\text{Ben}, \text{Ben}), (\text{Ben}, \text{Cora}), (\text{Cora}, \text{Ben}), (\text{Cora}, \text{Cora}), \\
+&amp;(\text{Dev}, \text{Dev}), (\text{Eva}, \text{Eva})\}.
+\end{aligned}
+\tag{6}\]</span></span></p>
+<p>Ada is in no <a href="https://morrison-lab.github.io/mcs/chapters/cartesian-products.html#def-ordered-pair" class="cross-site-xref">pair</a>, since her parents are not in the set <span class="math inline">\(F\)</span> of people.</p>
+<!-- no-figure: the example works out a list of pairs from a description in words -->
+</div>
+</section>
+<section class="slide level2">
+
 <div id="exr-bus-stops" class="theorem exercise">
 <p><span class="theorem-title"><strong>Exercise 3 (Two bus rides in a row)</strong></span> Four buses each make one trip: from the library to the station, from the station to the campus, from the station to the museum, and from the campus to the library. Let <span class="math inline">\(R\)</span> be the <a href="../chapters/relations.html#rem-relation-on-set">relation</a> on these four places with <span class="math inline">\((a, b) \in R\)</span> when a bus goes from <span class="math inline">\(a\)</span> to <span class="math inline">\(b\)</span>.</p>
 <p>Find the pairs of <span class="math inline">\(R \circ R\)</span>, the <a href="#/def-relation-composition">composition</a> of <span class="math inline">\(R\)</span> with itself.</p>
@@ -556,16 +572,33 @@ Figure&nbsp;2: The grandparent <a href="https://morrison-lab.github.io/mcs/chapt
 <section class="slide level2">
 
 <div id="exm-relation-power" class="theorem example">
-<p><span class="theorem-title"><strong>Example 5 (Powers of “beats”)</strong></span> For the relation <span class="math inline">\(B\)</span> of <a href="../chapters/relations.html#exm-beats">Example: The relation “beats”</a>, <span class="math inline">\(B^2 = B \circ B\)</span> (<a href="#/def-relation-power" class="quarto-xref">Definition&nbsp;3</a>) relates <span class="math inline">\(a\)</span> to <span class="math inline">\(c\)</span> when <span class="math inline">\(a\)</span> beats something that beats <span class="math inline">\(c\)</span>:</p>
-<p><span id="eqn-32f713b3" class="equation-anchor-auto"><span class="math display">\[
-B^2 = {\mathopen{}\left\{(\text{rock}, \text{paper}), (\text{scissors}, \text{rock}), (\text{paper}, \text{scissors})\right\}\mathclose{}},
-\]</span></span></p>
-<p>which is the inverse <span class="math inline">\(B^{-1}\)</span> of <a href="#/exm-inverse-relation" class="quarto-xref">Example&nbsp;1</a>. Then <span class="math inline">\(B^3 = B^2 \circ B\)</span> relates each element to itself:</p>
-<p><span id="eqn-45ebbe44" class="equation-anchor-auto"><span class="math display">\[
-B^3 = {\mathopen{}\left\{(\text{rock}, \text{rock}), (\text{paper}, \text{paper}), (\text{scissors}, \text{scissors})\right\}\mathclose{}},
-\]</span></span></p>
-<p>as following three arrows of <a href="../chapters/relations.html#fig-beats">Figure</a> leads back to the start. So <span class="math inline">\(B^4 = B^3 \circ B = B\)</span>, and the powers of <span class="math inline">\(B\)</span> repeat after every three steps.</p>
-<p>For the relation <span class="math inline">\(P\)</span> of <a href="../chapters/relations.html#exm-parent">Example: Parents in a family</a>, <span class="math inline">\(P^2\)</span> is the grandparent relation of <a href="#/exm-relation-composition" class="quarto-xref">Example&nbsp;3</a>, and <span class="math inline">\(P^3 = \emptyset\)</span>, since no one in <span class="math inline">\(F\)</span> has a great-grandchild in <span class="math inline">\(F\)</span>.</p>
+<p><span class="theorem-title"><strong>Example 7 (The square of “beats”)</strong></span> For the <a href="https://morrison-lab.github.io/mcs/chapters/functions.html#def-relation" class="cross-site-xref">relation</a> <span class="math inline">\(B\)</span> of <a href="../chapters/relations.html#exm-beats">Example: The relation “beats”</a>, the <a href="#/def-relation-power">power</a> <span class="math inline">\(B^2 = B \circ B\)</span> relates <span class="math inline">\(a\)</span> to <span class="math inline">\(c\)</span> when <span class="math inline">\(a\)</span> beats something that beats <span class="math inline">\(c\)</span>:</p>
+<p><span id="eq-beats-square"><span class="math display">\[
+B^2 = {\mathopen{}\left\{(\text{rock}, \text{paper}), (\text{scissors}, \text{rock}), (\text{paper}, \text{scissors})\right\}\mathclose{}}.
+\tag{7}\]</span></span></p>
+<p>So <span class="math inline">\(B^2\)</span> is the <a href="#/def-inverse-relation">inverse</a> <span class="math inline">\({B^{-1}}\)</span> of <a href="#/exm-inverse-relation" class="quarto-xref">Example&nbsp;3</a>.</p>
+<!-- no-figure: the example computes a set of pairs by following arrows of the graph of $B$ -->
+</div>
+</section>
+<section class="slide level2">
+
+<div id="exm-beats-cube" class="theorem example">
+<p><span class="theorem-title"><strong>Example 8 (The higher powers of “beats”)</strong></span> For the <a href="https://morrison-lab.github.io/mcs/chapters/functions.html#def-relation" class="cross-site-xref">relation</a> <span class="math inline">\(B\)</span> of <a href="../chapters/relations.html#exm-beats">Example: The relation “beats”</a>, the <a href="#/def-relation-power">power</a> <span class="math inline">\(B^3 = B^2 \circ B\)</span> relates each <a href="https://morrison-lab.github.io/mcs/chapters/sets.html#def-element" class="cross-site-xref">element</a> to itself:</p>
+<p><span id="eq-beats-cube"><span class="math display">\[
+B^3 = {\mathopen{}\left\{(\text{rock}, \text{rock}), (\text{paper}, \text{paper}), (\text{scissors}, \text{scissors})\right\}\mathclose{}}.
+\tag{8}\]</span></span></p>
+<p>The reason is that following three arrows of <a href="../chapters/relations.html#fig-beats">Figure</a> leads back to the start. The next power, <span class="math inline">\(B^3 \circ B\)</span>, is <span class="math inline">\(B\)</span> again, so the powers of <span class="math inline">\(B\)</span> repeat after every three steps.</p>
+<!-- no-figure: the example computes a set of pairs by following arrows of the graph of $B$ -->
+</div>
+</section>
+<section class="slide level2">
+
+<div id="exm-parent-power" class="theorem example">
+<p><span class="theorem-title"><strong>Example 9 (Powers of “is a parent of”)</strong></span> For the <a href="https://morrison-lab.github.io/mcs/chapters/functions.html#def-relation" class="cross-site-xref">relation</a> <span class="math inline">\(P\)</span> of <a href="../chapters/relations.html#exm-parent">Example: Parents in a family</a>, the <a href="#/def-relation-power">power</a> <span class="math inline">\(P^2\)</span> is the grandparent relation of <a href="#/exm-relation-composition" class="quarto-xref">Example&nbsp;4</a>. The power <span class="math inline">\(P^3\)</span> is empty, since no one in the family <span class="math inline">\(F\)</span> has a great-grandchild in <span class="math inline">\(F\)</span>:</p>
+<p><span id="eq-parent-cube"><span class="math display">\[
+P^3 = \emptyset.
+\tag{9}\]</span></span></p>
+<!-- no-figure: one of the powers has two pairs and the other has none, so there is little to plot -->
 </div>
 </section>
 <section class="slide level2">
@@ -577,9 +610,9 @@ B^3 = {\mathopen{}\left\{(\text{rock}, \text{rock}), (\text{paper}, \text{paper}
 <section class="slide level2">
 
 <div id="exm-transitive-composition" class="theorem example">
-<p><span class="theorem-title"><strong>Example 6 (Checking transitivity with a square)</strong></span> &nbsp;</p>
+<p><span class="theorem-title"><strong>Example 10 (Checking transitivity with a square)</strong></span> &nbsp;</p>
 <ul>
-<li>For the relation <span class="math inline">\(B\)</span> of <a href="../chapters/relations.html#exm-beats">Example: The relation “beats”</a>, <span class="math inline">\(B^2 = B^{-1}\)</span> by <a href="#/exm-relation-power" class="quarto-xref">Example&nbsp;5</a>, and <span class="math inline">\(B^2\)</span> has no pair in common with <span class="math inline">\(B\)</span>. So <span class="math inline">\(B^2 \not\subseteq B\)</span>, and <span class="math inline">\(B\)</span> is not transitive, by <a href="#/thm-transitive-composition" class="quarto-xref">Theorem&nbsp;2</a>, as <a href="../chapters/relation-properties.html#sol-beats-transitive">Solution</a> found.</li>
+<li>For the relation <span class="math inline">\(B\)</span> of <a href="../chapters/relations.html#exm-beats">Example: The relation “beats”</a>, <span class="math inline">\(B^2 = B^{-1}\)</span> by <a href="#/exm-relation-power" class="quarto-xref">Example&nbsp;7</a>, and <span class="math inline">\(B^2\)</span> has no pair in common with <span class="math inline">\(B\)</span>. So <span class="math inline">\(B^2 \not\subseteq B\)</span>, and <span class="math inline">\(B\)</span> is not transitive, by <a href="#/thm-transitive-composition" class="quarto-xref">Theorem&nbsp;2</a>, as <a href="../chapters/relation-properties.html#sol-beats-transitive">Solution</a> found.</li>
 <li>For the relation <span class="math inline">\(T\)</span> of <a href="../chapters/relation-properties.html#exm-shares-letter">Example: Words that share a letter</a>, <span class="math inline">\(T^2\)</span> holds <span class="math inline">\((\text{cat}, \text{dog})\)</span>, since <span class="math inline">\(\text{cat} \mathrel{T} \text{cow}\)</span> and <span class="math inline">\(\text{cow} \mathrel{T} \text{dog}\)</span>. That pair is not in <span class="math inline">\(T\)</span>, so <span class="math inline">\(T\)</span> is not transitive.</li>
 </ul>
 </div>
@@ -587,10 +620,10 @@ B^3 = {\mathopen{}\left\{(\text{rock}, \text{rock}), (\text{paper}, \text{paper}
 <section class="slide level2">
 
 <div id="exm-beats-square-figure" class="theorem example">
-<p><span class="theorem-title"><strong>Example 7 (Drawing a relation and its square)</strong></span> &nbsp;</p>
+<p><span class="theorem-title"><strong>Example 11 (Drawing a relation and its square)</strong></span> &nbsp;</p>
 <div class="columns">
 <div class="column" style="width:60%;">
-<p><a href="#/fig-beats-square" class="quarto-xref">Figure&nbsp;3</a> draws the arrows of <span class="math inline">\(B^2\)</span> dashed on the <a href="../chapters/graphs.html#def-directed-graph">directed graph</a> of <span class="math inline">\(B\)</span> from <a href="../chapters/relations.html#fig-beats">Figure</a>. Each dashed arrow points the opposite way from a solid one. The reason is that <span class="math inline">\(B^2 = {B^{-1}}\)</span> (<a href="#/exm-relation-power" class="quarto-xref">Example&nbsp;5</a>). No dashed arrow lies on a solid one. So <span class="math inline">\(B^2 \not\subseteq B\)</span>, which is why <span class="math inline">\(B\)</span> is not <a href="../chapters/relation-properties.html#def-transitive">transitive</a> (<a href="#/exm-transitive-composition" class="quarto-xref">Example&nbsp;6</a>).</p>
+<p><a href="#/fig-beats-square" class="quarto-xref">Figure&nbsp;3</a> draws the arrows of <span class="math inline">\(B^2\)</span> dashed on the <a href="../chapters/graphs.html#def-directed-graph">directed graph</a> of <span class="math inline">\(B\)</span> from <a href="../chapters/relations.html#fig-beats">Figure</a>. Each dashed arrow points the opposite way from a solid one. The reason is that <span class="math inline">\(B^2 = {B^{-1}}\)</span> (<a href="#/exm-relation-power" class="quarto-xref">Example&nbsp;7</a>). No dashed arrow lies on a solid one. So <span class="math inline">\(B^2 \not\subseteq B\)</span>, which is why <span class="math inline">\(B\)</span> is not <a href="../chapters/relation-properties.html#def-transitive">transitive</a> (<a href="#/exm-transitive-composition" class="quarto-xref">Example&nbsp;10</a>).</p>
 </div><div class="column" style="width:40%;">
 <div id="fig-beats-square" class="quarto-float quarto-figure quarto-figure-center" alt="Directed graph on rock, paper, and scissors. Solid black arrows go from rock to scissors, scissors to paper, and paper to rock. Dashed orange arrows go the other way: rock to paper, paper to scissors, and scissors to rock.">
 <figure class="quarto-float quarto-float-fig">

@@ -6,7 +6,7 @@ The inverse of a relation, composing relations, and the powers of a relation
 
 Published
 
-Last modified: 2026-12-31 09:32:11 (PST)
+Last modified: 2026-12-31 11:31:30 (PST)
 
 > **NOTE:**
 >
@@ -17,20 +17,7 @@ Last modified: 2026-12-31 09:32:11 (PST)
 >
 > The definition of the composition of relations follows the standard one cited with it. The exercises, the other examples and the proofs are new.
 
-# 1 Inverses and composition
-
-> **NOTE:**
->
-> **Exercise 1 (Grandparents)** In the family of [Example: Parents in a family](../chapters/relations.llms.md#exm-parent), a person $a$ is a grandparent of a person $c$ when $a$ is a parent of some person $b$ who is a parent of $c$. List the pairs $(a, c)$ of people in $F$ for which $a$ is a grandparent of $c$.
-
-> **NOTE:**
->
-> *Solution 1*. Follow two pairs of $P$ in a row, where the second entry of the first pair is the first entry of the second:
->
-> - $(\text{Ada}, \text{Ben})$ and then $(\text{Ben}, \text{Dev})$ give $(\text{Ada}, \text{Dev})$;
-> - $(\text{Ada}, \text{Cora})$ and then $(\text{Cora}, \text{Eva})$ give $(\text{Ada}, \text{Eva})$.
->
-> No other two pairs chain together, since Dev and Eva are nobody’s parent in $F$. So the pairs are $(\text{Ada}, \text{Dev})$ and $(\text{Ada}, \text{Eva})$.
+# 1 Inverse relations
 
 > **NOTE:**
 >
@@ -46,28 +33,18 @@ Last modified: 2026-12-31 09:32:11 (PST)
 >
 > **Example 1 (Reversing pairs)**  
 >
-> - The inverse ([Definition 1](#def-inverse-relation)) of the relation $P$ of [Example: Parents in a family](../chapters/relations.llms.md#exm-parent) is the relation “is a child of”,
+> - The [inverse](#def-inverse-relation) of the [relation](https://morrison-lab.github.io/mcs/chapters/functions.html#def-relation) $P$ of [Example: Parents in a family](../chapters/relations.llms.md#exm-parent) is the relation “is a [child](https://en.wiktionary.org/wiki/child) of”,
 >
->   $$P^{-1} = {\mathopen{}\left\{(\text{Ben}, \text{Ada}), (\text{Cora}, \text{Ada}), (\text{Dev}, \text{Ben}), (\text{Eva}, \text{Cora})\right\}\mathclose{}}.$$
+>   $${P^{-1}} = {\mathopen{}\left\{(\text{Ben}, \text{Ada}), (\text{Cora}, \text{Ada}), (\text{Dev}, \text{Ben}), (\text{Eva}, \text{Cora})\right\}\mathclose{}}.
+>   \tag{1}$$
 >
-> - The inverse of the relation $H$ of [Example: Words and their letters](../chapters/relations.llms.md#exm-word-letters) is the relation from $L$ to $W$ in which $x \mathrel{H^{-1}} w$ when the letter $x$ appears in the word $w$; for example, $\text{o} \mathrel{H^{-1}} \text{dog}$ and $\text{o} \mathrel{H^{-1}} \text{owl}$.
->
-> - The inverse of the relation $B$ of [Example: The relation “beats”](../chapters/relations.llms.md#exm-beats) is “is beaten by”. Its directed graph ([Definition: Directed graph of a relation](../chapters/relations.llms.md#def-relation-digraph)) is [Figure](../chapters/relations.llms.md#fig-beats) with every arrow reversed, and its [matrix](../chapters/relations.llms.md#def-relation-matrix) is the [transpose](https://morrison-lab.github.io/lads/linear-algebra-vectors.html#def-transpose) of $M_B$ from [Example: The matrix of “beats”](../chapters/relations.llms.md#exm-relation-matrix):
->
->   $$M_{B^{-1}} =
->   \begin{bmatrix}
->   0 & 1 & 0
->   \\
->   0 & 0 & 1
->   \\
->   1 & 0 & 0
->   \end{bmatrix}.$$
+> - The inverse of the relation $H$ of [Example: Words and their letters](../chapters/relations.llms.md#exm-word-letters) is the [relation from](../chapters/relations.llms.md#def-binary-relation) $L$ to $W$ in which ${x} \mathrel{{H^{-1}}} {w}$ when the letter $x$ appears in the word $w$. Two of its [pairs](https://morrison-lab.github.io/mcs/chapters/cartesian-products.html#def-ordered-pair) are $(\text{o}, \text{dog})$ and $(\text{o}, \text{owl})$.
 
 > **NOTE:**
 >
 > **Example 2 (Drawing a relation and its inverse)**  
 >
-> [Figure 1](#fig-inverse-relation) draws the [relation](https://morrison-lab.github.io/mcs/chapters/functions.html#def-relation) $P$ of [Example: Parents in a family](../chapters/relations.llms.md#exm-parent) and its [inverse](#def-inverse-relation) ${P^{-1}}$ of [Example 1](#exm-inverse-relation). Each arrow of [Figure 1 (a)](#fig-inverse-relation-p) is reversed in [Figure 1 (b)](#fig-inverse-relation-inv): the arrow from Ada to Ben becomes an arrow from Ben to Ada.
+> [Figure 1](#fig-inverse-relation) draws the [relation](https://morrison-lab.github.io/mcs/chapters/functions.html#def-relation) $P$ of [Example: Parents in a family](../chapters/relations.llms.md#exm-parent) and its [inverse](#def-inverse-relation) ${P^{-1}}$ of [Example 1](#exm-inverse-parent). Each arrow of [Figure 1 (a)](#fig-inverse-relation-p) is reversed in [Figure 1 (b)](#fig-inverse-relation-inv): the arrow from Ada to Ben becomes an arrow from Ben to Ada.
 >
 > [![Arrow diagram from F to F, both columns listing Ada, Ben, Cora, Dev, and Eva. Ada has arrows to Ben and to Cora, Ben has an arrow to Dev, and Cora has an arrow to Eva.](../images/relations-parent.svg)](../images/relations-parent.svg "Figure 1 (a): The relation P, “is a parent of”.")
 >
@@ -81,19 +58,33 @@ Last modified: 2026-12-31 09:32:11 (PST)
 
 > **NOTE:**
 >
-> **Exercise 2 (Reversing “teaches”)** Kim teaches logic and music, and Lee teaches music. As a set of pairs, this [relation](https://morrison-lab.github.io/mcs/chapters/functions.html#def-relation) from teachers to courses is
+> **Example 3 (The inverse of “beats”)** The [inverse](#def-inverse-relation) of the [relation](https://morrison-lab.github.io/mcs/chapters/functions.html#def-relation) $B$ of [Example: The relation “beats”](../chapters/relations.llms.md#exm-beats) is “is beaten by”. Its [directed graph](../chapters/relations.llms.md#def-relation-digraph) is [Figure](../chapters/relations.llms.md#fig-beats) with every arrow reversed. Its [matrix](../chapters/relations.llms.md#def-relation-matrix) is the [transpose](https://morrison-lab.github.io/lads/linear-algebra-vectors.html#def-transpose) of $M_B$ from [Example: The matrix of “beats”](../chapters/relations.llms.md#exm-relation-matrix):
+>
+> $$M_{{B^{-1}}} =
+> \begin{bmatrix}
+> 0 & 1 & 0
+> \\
+> 0 & 0 & 1
+> \\
+> 1 & 0 & 0
+> \end{bmatrix}.
+> \tag{2}$$
+
+> **NOTE:**
+>
+> **Exercise 1 (Reversing “teaches”)** Kim teaches logic and music, and Lee teaches music. As a set of pairs, this [relation](https://morrison-lab.github.io/mcs/chapters/functions.html#def-relation) from teachers to courses is
 >
 > $$T = {\mathopen{}\left\{(\text{Kim}, \text{logic}), (\text{Kim}, \text{music}), (\text{Lee}, \text{music})\right\}\mathclose{}}.
-> \tag{1}$$
+> \tag{3}$$
 >
 > Find the pairs of the [inverse](#def-inverse-relation) ${T^{-1}}$.
 
 > **NOTE:**
 >
-> *Solution 2*. Reverse each pair:
+> *Solution 1*. Reverse each pair:
 >
 > $${T^{-1}} = {\mathopen{}\left\{(\text{logic}, \text{Kim}), (\text{music}, \text{Kim}), (\text{music}, \text{Lee})\right\}\mathclose{}}.
-> \tag{2}$$
+> \tag{4}$$
 >
 > The [inverse](#def-inverse-relation) is the [relation](https://morrison-lab.github.io/mcs/chapters/functions.html#def-relation) “is taught by”, from courses to teachers.
 
@@ -110,6 +101,21 @@ Last modified: 2026-12-31 09:32:11 (PST)
 >
 > ($\Leftarrow$) Suppose $R^{-1} = R$, and let $a \mathrel{R} b$. Then $(b, a) \in R^{-1}$, by the definition of $R^{-1}$, and $R^{-1} = R$, so $b \mathrel{R} a$. So $R$ is symmetric.
 
+# 2 Composition of relations
+
+> **NOTE:**
+>
+> **Exercise 2 (Grandparents)** In the family of [Example: Parents in a family](../chapters/relations.llms.md#exm-parent), a person $a$ is a grandparent of a person $c$ when $a$ is a parent of some person $b$ who is a parent of $c$. List the pairs $(a, c)$ of people in $F$ for which $a$ is a grandparent of $c$.
+
+> **NOTE:**
+>
+> *Solution 2*. Follow two pairs of $P$ in a row, where the second entry of the first pair is the first entry of the second:
+>
+> - $(\text{Ada}, \text{Ben})$ and then $(\text{Ben}, \text{Dev})$ give $(\text{Ada}, \text{Dev})$;
+> - $(\text{Ada}, \text{Cora})$ and then $(\text{Cora}, \text{Eva})$ give $(\text{Ada}, \text{Eva})$.
+>
+> No other two pairs chain together, since Dev and Eva are nobody’s parent in $F$. So the pairs are $(\text{Ada}, \text{Dev})$ and $(\text{Ada}, \text{Eva})$.
+
 > **NOTE:**
 >
 > **Definition 2 (Composition of relations)** Let $R$ be a relation from a set $A$ to a set $B$, and $Q$ a relation from $B$ to a set $E$ ([Definition: Relation from one set to another](../chapters/relations.llms.md#def-binary-relation)). The **composition** of $R$ and $Q$ [\[3\]](#ref-wikipedia_composition_of_relations) is the relation from $A$ to $E$
@@ -120,27 +126,16 @@ Last modified: 2026-12-31 09:32:11 (PST)
 
 > **NOTE:**
 >
-> **Example 3 (Grandparents and siblings)**  
+> **Example 4 (Grandparents as a composition)** The grandparent [relation](https://morrison-lab.github.io/mcs/chapters/functions.html#def-relation) of [Exercise 2](#exr-grandparent) is the [composition](#def-relation-composition) of the relation $P$ of [Example: Parents in a family](../chapters/relations.llms.md#exm-parent) with itself:
 >
-> - The grandparent relation of [Exercise 1](#exr-grandparent) is the composition ([Definition 2](#def-relation-composition)) of the relation $P$ of [Example: Parents in a family](../chapters/relations.llms.md#exm-parent) with itself:
->
->   $$P \circ P = {\mathopen{}\left\{(\text{Ada}, \text{Dev}), (\text{Ada}, \text{Eva})\right\}\mathclose{}}.$$
->
-> - In $P \circ P^{-1}$, a person $a$ is related to $c$ when some $b$ has $a \mathrel{P^{-1}} b$ and $b \mathrel{P} c$, that is, when $b$ is a parent of $a$ and of $c$ ([Example 1](#exm-inverse-relation)). So $P \circ P^{-1}$ is the relation “has a parent in common with”:
->
->   $$\begin{aligned}
->   P \circ P^{-1}
->   = \{&(\text{Ben}, \text{Ben}), (\text{Ben}, \text{Cora}), (\text{Cora}, \text{Ben}), (\text{Cora}, \text{Cora}), \\
->   &(\text{Dev}, \text{Dev}), (\text{Eva}, \text{Eva})\}.
->   \end{aligned}$$
->
->   Ada is in no pair, since her parents are not in $F$.
+> $$P \circ P = {\mathopen{}\left\{(\text{Ada}, \text{Dev}), (\text{Ada}, \text{Eva})\right\}\mathclose{}}.
+> \tag{5}$$
 
 > **NOTE:**
 >
-> **Example 4 (Following two arrows)**  
+> **Example 5 (Following two arrows)**  
 >
-> [Figure 2 (a)](#fig-relation-composition-chain) draws $P$ twice in a row. Its two thick orange routes cross both steps: Ada to Ben to Dev, and Ada to Cora to Eva. [Figure 2 (b)](#fig-relation-composition-result) draws the pairs they give, so [Figure 2](#fig-relation-composition) shows both steps of $P \circ P$ ([Example 3](#exm-relation-composition)).
+> [Figure 2 (a)](#fig-relation-composition-chain) draws $P$ twice in a row. Its two thick orange routes cross both steps: Ada to Ben to Dev, and Ada to Cora to Eva. [Figure 2 (b)](#fig-relation-composition-result) draws the pairs they give, so [Figure 2](#fig-relation-composition) shows both steps of $P \circ P$ ([Example 4](#exm-relation-composition)).
 >
 > [![Three columns, each listing Ada, Ben, Cora, Dev, and Eva, with the arrows of P from the first column to the second and from the second to the third. The arrows from Ada to Ben and Cora, and then from Ben to Dev and Cora to Eva, are thick and orange.](../images/relations-parent-chain.svg)](../images/relations-parent-chain.svg "Figure 2 (a): P followed by P.")
 >
@@ -155,6 +150,19 @@ Last modified: 2026-12-31 09:32:11 (PST)
 > **NOTE:**
 >
 > *Remark 1* (Only two routes cross both steps). A pair of $P \circ P$ needs two arrows in a row, from the left column of [Figure 2 (a)](#fig-relation-composition-chain) to its right column. Every other route stops in the middle column, at Dev or Eva, because Dev and Eva have no children in $F$.
+
+> **NOTE:**
+>
+> **Example 6 (Having a parent in common)** Let $P$ be the [relation](https://morrison-lab.github.io/mcs/chapters/functions.html#def-relation) “is a [parent](https://en.wiktionary.org/wiki/parent) of” of [Example: Parents in a family](../chapters/relations.llms.md#exm-parent), and ${P^{-1}}$ its [inverse](#def-inverse-relation) from [Example 1](#exm-inverse-parent). In the [composition](#def-relation-composition) $P \circ {P^{-1}}$, a person $a$ is related to $c$ when some $b$ has ${a} \mathrel{{P^{-1}}} {b}$ and ${b} \mathrel{P} {c}$, that is, when $b$ is a parent of $a$ and of $c$. So $P \circ {P^{-1}}$ is the relation “has a parent in common with”:
+>
+> $$\begin{aligned}
+> P \circ {P^{-1}}
+> = \{&(\text{Ben}, \text{Ben}), (\text{Ben}, \text{Cora}), (\text{Cora}, \text{Ben}), (\text{Cora}, \text{Cora}), \\
+> &(\text{Dev}, \text{Dev}), (\text{Eva}, \text{Eva})\}.
+> \end{aligned}
+> \tag{6}$$
+>
+> Ada is in no [pair](https://morrison-lab.github.io/mcs/chapters/cartesian-products.html#def-ordered-pair), since her parents are not in the set $F$ of people.
 
 > **NOTE:**
 >
@@ -181,17 +189,28 @@ Last modified: 2026-12-31 09:32:11 (PST)
 
 > **NOTE:**
 >
-> **Example 5 (Powers of “beats”)** For the relation $B$ of [Example: The relation “beats”](../chapters/relations.llms.md#exm-beats), $B^2 = B \circ B$ ([Definition 3](#def-relation-power)) relates $a$ to $c$ when $a$ beats something that beats $c$:
+> **Example 7 (The square of “beats”)** For the [relation](https://morrison-lab.github.io/mcs/chapters/functions.html#def-relation) $B$ of [Example: The relation “beats”](../chapters/relations.llms.md#exm-beats), the [power](#def-relation-power) $B^2 = B \circ B$ relates $a$ to $c$ when $a$ beats something that beats $c$:
 >
-> $$B^2 = {\mathopen{}\left\{(\text{rock}, \text{paper}), (\text{scissors}, \text{rock}), (\text{paper}, \text{scissors})\right\}\mathclose{}},$$
+> $$B^2 = {\mathopen{}\left\{(\text{rock}, \text{paper}), (\text{scissors}, \text{rock}), (\text{paper}, \text{scissors})\right\}\mathclose{}}.
+> \tag{7}$$
 >
-> which is the inverse $B^{-1}$ of [Example 1](#exm-inverse-relation). Then $B^3 = B^2 \circ B$ relates each element to itself:
+> So $B^2$ is the [inverse](#def-inverse-relation) ${B^{-1}}$ of [Example 3](#exm-inverse-relation).
+
+> **NOTE:**
 >
-> $$B^3 = {\mathopen{}\left\{(\text{rock}, \text{rock}), (\text{paper}, \text{paper}), (\text{scissors}, \text{scissors})\right\}\mathclose{}},$$
+> **Example 8 (The higher powers of “beats”)** For the [relation](https://morrison-lab.github.io/mcs/chapters/functions.html#def-relation) $B$ of [Example: The relation “beats”](../chapters/relations.llms.md#exm-beats), the [power](#def-relation-power) $B^3 = B^2 \circ B$ relates each [element](https://morrison-lab.github.io/mcs/chapters/sets.html#def-element) to itself:
 >
-> as following three arrows of [Figure](../chapters/relations.llms.md#fig-beats) leads back to the start. So $B^4 = B^3 \circ B = B$, and the powers of $B$ repeat after every three steps.
+> $$B^3 = {\mathopen{}\left\{(\text{rock}, \text{rock}), (\text{paper}, \text{paper}), (\text{scissors}, \text{scissors})\right\}\mathclose{}}.
+> \tag{8}$$
 >
-> For the relation $P$ of [Example: Parents in a family](../chapters/relations.llms.md#exm-parent), $P^2$ is the grandparent relation of [Example 3](#exm-relation-composition), and $P^3 = \emptyset$, since no one in $F$ has a great-grandchild in $F$.
+> The reason is that following three arrows of [Figure](../chapters/relations.llms.md#fig-beats) leads back to the start. The next power, $B^3 \circ B$, is $B$ again, so the powers of $B$ repeat after every three steps.
+
+> **NOTE:**
+>
+> **Example 9 (Powers of “is a parent of”)** For the [relation](https://morrison-lab.github.io/mcs/chapters/functions.html#def-relation) $P$ of [Example: Parents in a family](../chapters/relations.llms.md#exm-parent), the [power](#def-relation-power) $P^2$ is the grandparent relation of [Example 4](#exm-relation-composition). The power $P^3$ is empty, since no one in the family $F$ has a great-grandchild in $F$:
+>
+> $$P^3 = \emptyset.
+> \tag{9}$$
 
 > **NOTE:**
 >
@@ -205,16 +224,16 @@ Last modified: 2026-12-31 09:32:11 (PST)
 
 > **NOTE:**
 >
-> **Example 6 (Checking transitivity with a square)**  
+> **Example 10 (Checking transitivity with a square)**  
 >
-> - For the relation $B$ of [Example: The relation “beats”](../chapters/relations.llms.md#exm-beats), $B^2 = B^{-1}$ by [Example 5](#exm-relation-power), and $B^2$ has no pair in common with $B$. So $B^2 \not\subseteq B$, and $B$ is not transitive, by [Theorem 2](#thm-transitive-composition), as [Solution](../chapters/relation-properties.llms.md#sol-beats-transitive) found.
+> - For the relation $B$ of [Example: The relation “beats”](../chapters/relations.llms.md#exm-beats), $B^2 = B^{-1}$ by [Example 7](#exm-relation-power), and $B^2$ has no pair in common with $B$. So $B^2 \not\subseteq B$, and $B$ is not transitive, by [Theorem 2](#thm-transitive-composition), as [Solution](../chapters/relation-properties.llms.md#sol-beats-transitive) found.
 > - For the relation $T$ of [Example: Words that share a letter](../chapters/relation-properties.llms.md#exm-shares-letter), $T^2$ holds $(\text{cat}, \text{dog})$, since $\text{cat} \mathrel{T} \text{cow}$ and $\text{cow} \mathrel{T} \text{dog}$. That pair is not in $T$, so $T$ is not transitive.
 
 > **NOTE:**
 >
-> **Example 7 (Drawing a relation and its square)**  
+> **Example 11 (Drawing a relation and its square)**  
 >
-> [Figure 3](#fig-beats-square) draws the arrows of $B^2$ dashed on the [directed graph](../chapters/graphs.llms.md#def-directed-graph) of $B$ from [Figure](../chapters/relations.llms.md#fig-beats). Each dashed arrow points the opposite way from a solid one. The reason is that $B^2 = {B^{-1}}$ ([Example 5](#exm-relation-power)). No dashed arrow lies on a solid one. So $B^2 \not\subseteq B$, which is why $B$ is not [transitive](../chapters/relation-properties.llms.md#def-transitive) ([Example 6](#exm-transitive-composition)).
+> [Figure 3](#fig-beats-square) draws the arrows of $B^2$ dashed on the [directed graph](../chapters/graphs.llms.md#def-directed-graph) of $B$ from [Figure](../chapters/relations.llms.md#fig-beats). Each dashed arrow points the opposite way from a solid one. The reason is that $B^2 = {B^{-1}}$ ([Example 7](#exm-relation-power)). No dashed arrow lies on a solid one. So $B^2 \not\subseteq B$, which is why $B$ is not [transitive](../chapters/relation-properties.llms.md#def-transitive) ([Example 10](#exm-transitive-composition)).
 >
 > [![Directed graph on rock, paper, and scissors. Solid black arrows go from rock to scissors, scissors to paper, and paper to rock. Dashed orange arrows go the other way: rock to paper, paper to scissors, and scissors to rock.](../images/relations-beats-square.svg)](../images/relations-beats-square.svg "Figure 3: The relation B, solid, and B^2, dashed.")
 >
