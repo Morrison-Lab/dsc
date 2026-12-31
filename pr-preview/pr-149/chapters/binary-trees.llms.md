@@ -6,7 +6,7 @@ Ordered rooted trees, binary trees, and how many vertices a binary tree of a giv
 
 Published
 
-Last modified: 2026-12-30 21:21:32 (PST)
+Last modified: 2026-12-30 21:31:19 (PST)
 
 > **NOTE:**
 >
@@ -204,7 +204,17 @@ Last modified: 2026-12-30 21:21:32 (PST)
 > **Example 6 (Using the bound)**  
 >
 > - The [binary tree](#def-binary-tree) $B$ of [Example 2](#exm-binary-tree) has size 9 and height 3, and $9 \le 2^{4} - 1 = 15$, as [Theorem 1](#thm-binary-size) says.
-> - The binary tree ${\operatorname{node}\mathopen{}\left(d, {\operatorname{node}\mathopen{}\left(b, {\operatorname{single}\mathopen{}\left(a\right)\mathclose{}}, {\operatorname{single}\mathopen{}\left(c\right)\mathclose{}}\right)\mathclose{}}, {\operatorname{node}\mathopen{}\left(f, {\operatorname{single}\mathopen{}\left(e\right)\mathclose{}}, {\operatorname{single}\mathopen{}\left(g\right)\mathclose{}}\right)\mathclose{}}\right)\mathclose{}}$ (with $\operatorname{single}$ as in [Remark 1](#rem-single)) has size 7 and height 2, and $7 = 2^{3} - 1$, so the bound can be reached. [Figure 6](#fig-seven-vertices) draws it.
+>
+> - With $\operatorname{single}$ as in [Remark 1](#rem-single), let
+>
+>   $$\begin{aligned}S_1 &= {\operatorname{node}\mathopen{}\left(b, {\operatorname{single}\mathopen{}\left(a\right)\mathclose{}}, {\operatorname{single}\mathopen{}\left(c\right)\mathclose{}}\right)\mathclose{}},
+>   \\ S_2 &= {\operatorname{node}\mathopen{}\left(f, {\operatorname{single}\mathopen{}\left(e\right)\mathclose{}}, {\operatorname{single}\mathopen{}\left(g\right)\mathclose{}}\right)\mathclose{}},
+>   \\ S &= {\operatorname{node}\mathopen{}\left(d, S_1, S_2\right)\mathclose{}}.
+>   \end{aligned}
+>   \tag{11}$$
+>
+>   The binary tree $S$ has size 7 and height 2, and $7 = 2^{3} - 1$, so the bound can be reached. [Figure 6](#fig-seven-vertices) draws $S$.
+>
 > - A binary tree with 1000 vertices has height at least 9: a binary tree of height at most 8 has at most $2^{9} - 1 = 511$ vertices.
 >
 > [![A binary tree with three full rows. Row 1 holds d. Row 2 holds b and f. Row 3 holds a and c, below b, and e and g, below f.](../images/trees-seven.svg)](../images/trees-seven.svg "Figure 6: A binary tree of height 2 with 7 vertices, the most that its height allows.")
