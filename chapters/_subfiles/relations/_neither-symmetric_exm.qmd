@@ -1,0 +1,12 @@
+::: {#exm-neither-symmetric}
+#### A relation that is neither symmetric nor antisymmetric
+
+On the set $V$ of @exm-shares-letter, take the [relation](@mcs:def-relation)
+$\set{(\text{cat}, \text{cow}), (\text{cow}, \text{cat}), (\text{dog}, \text{pig})}$.
+
+- The relation is not [antisymmetric](#def-antisymmetric), since it relates cat and cow both ways.
+- The relation is not [symmetric](#def-symmetric-relation), since it has $(\text{dog}, \text{pig})$ but not $(\text{pig}, \text{dog})$.
+
+<!-- no-figure: the relation has only three pairs, which the example lists -->
+
+:::

@@ -56,6 +56,10 @@ The exercises and the examples are new.
 
 {{< slidebreak >}}
 
+{{< include _subfiles/relations/_less-than-plane-figure_exm.qmd >}}
+
+{{< slidebreak >}}
+
 {{< include _subfiles/relations/_parent_exm.qmd >}}
 
 # Drawing relations {#sec-drawing-relations}
@@ -89,6 +93,10 @@ The exercises and the examples are new.
 {{< slidebreak >}}
 
 {{< include _subfiles/relations/_relation-matrix_def.qmd >}}
+
+{{< slidebreak >}}
+
+{{< include _subfiles/relations/_word-letters-matrix_exm.qmd >}}
 
 {{< slidebreak >}}
 

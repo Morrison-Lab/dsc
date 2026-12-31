@@ -1,0 +1,11 @@
+::: {#exm-symmetric-antisymmetric}
+#### Symmetric, antisymmetric, or both
+
+- The [relation](@mcs:def-relation) $T$ of @exm-shares-letter is [symmetric](#def-symmetric-relation) but not [antisymmetric](#def-antisymmetric).
+- The relation $B$ of @exm-beats is antisymmetric but not symmetric.
+- The relation $\set{(\text{cow}, \text{cow}), (\text{dog}, \text{dog})}$ on the set $V$ of @exm-shares-letter is both.
+  It relates no word to a different word, so no [pair](@mcs:def-ordered-pair) can break either property.
+
+<!-- no-figure: the example compares two properties of three small relations -->
+
+:::

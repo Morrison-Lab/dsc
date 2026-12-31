@@ -1,0 +1,17 @@
+::: {#exm-racket-related}
+#### Checking one pair in Racket
+
+The [predicate](@mcs:def-predicate) `related?` turns the answer of `member` (@exr-racket-member) into `#t` or `#f`:
+
+```{racket}
+#| code-fold: show
+(define (related? R a b)
+  (if (member (list a b) R) #t #f))
+
+(related? beats 'rock 'scissors)
+(related? beats 'rock 'paper)
+```
+
+<!-- no-figure: the example shows a Racket predicate and the two truth values it returns -->
+
+:::

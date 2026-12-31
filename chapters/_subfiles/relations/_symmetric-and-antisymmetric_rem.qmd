@@ -1,0 +1,10 @@
+::: {#rem-symmetric-and-antisymmetric}
+#### A relation that is both symmetric and antisymmetric
+
+A [relation](@mcs:def-relation) $R$ that is both [symmetric](#def-symmetric-relation) and [antisymmetric](#def-antisymmetric)
+never relates two different [elements](@mcs:def-element):
+if $\relates{R}{a}{b}$,
+then $\relates{R}{b}{a}$ by symmetry,
+and then $a = b$ by antisymmetry.
+
+:::

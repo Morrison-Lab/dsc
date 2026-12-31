@@ -1,0 +1,10 @@
+::: {#exm-power-set-transitive}
+#### The subset relation is transitive
+
+For a [set](@mcs:def-set) $U$,
+the [relation](@mcs:def-relation) [$\subseteq$](@mcs:def-subset) on the [power set](@mcs:def-power-set) $\powerset{U}$ is [transitive](#def-transitive),
+by @mcs:thm-subset-transitive.
+
+<!-- no-figure: the example is a statement about every set, so there is no one relation to draw -->
+
+:::

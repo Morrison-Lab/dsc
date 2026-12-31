@@ -9,7 +9,7 @@ and back to the start after three arrows.
 
 ::: {#fig-beats}
 
-![](../images/relations-beats.png){fig-alt="A directed graph with points rock, paper and scissors at the corners of a triangle, and arrows from rock to scissors, from scissors to paper, and from paper to rock." width="40%"}
+![](../images/relations-beats.svg){fig-alt="A directed graph with points rock, paper, and scissors at the corners of a triangle, and arrows from rock to scissors, from scissors to paper, and from paper to rock." width="24%"}
 
 The directed graph of the relation "beats" on $G$.
 

@@ -35,6 +35,10 @@ The exercises, the other examples, the Racket functions and the proofs are new.
 
 {{< include _subfiles/relations/_shares-letter_exm.qmd >}}
 
+{{< slidebreak >}}
+
+{{< include _subfiles/relations/_shares-letter-figure_exm.qmd >}}
+
 # Reflexive relations {#sec-reflexive-relations}
 
 {{< include _subfiles/relations/_reflexive_def.qmd >}}
@@ -65,7 +69,15 @@ The exercises, the other examples, the Racket functions and the proofs are new.
 
 {{< slidebreak >}}
 
+{{< include _subfiles/relations/_antisymmetric-contrapositive_rem.qmd >}}
+
+{{< slidebreak >}}
+
 {{< include _subfiles/relations/_antisymmetric_exm.qmd >}}
+
+{{< slidebreak >}}
+
+{{< include _subfiles/relations/_subset-antisymmetric_exm.qmd >}}
 
 # Transitive relations {#sec-transitive-relations}
 
@@ -79,13 +91,37 @@ The exercises, the other examples, the Racket functions and the proofs are new.
 
 {{< include _subfiles/relations/_transitive_exm.qmd >}}
 
+{{< slidebreak >}}
+
+{{< include _subfiles/relations/_subset-transitive_exm.qmd >}}
+
 # Comparing the properties {#sec-comparing-properties}
+
+{{< include _subfiles/relations/_symmetric-antisymmetric_exm.qmd >}}
+
+{{< slidebreak >}}
+
+{{< include _subfiles/relations/_neither-symmetric_exm.qmd >}}
+
+{{< slidebreak >}}
 
 {{< include _subfiles/relations/_symmetric-antisymmetric_rem.qmd >}}
 
 {{< slidebreak >}}
 
+{{< include _subfiles/relations/_symmetric-and-antisymmetric_rem.qmd >}}
+
+{{< slidebreak >}}
+
+{{< include _subfiles/relations/_properties-matrix_rem.qmd >}}
+
+{{< slidebreak >}}
+
 {{< include _subfiles/relations/_properties-pictures_rem.qmd >}}
+
+{{< slidebreak >}}
+
+{{< include _subfiles/relations/_properties-pictures_exm.qmd >}}
 
 {{< slidebreak >}}
 
@@ -100,6 +136,14 @@ The exercises, the other examples, the Racket functions and the proofs are new.
 {{< slidebreak >}}
 
 {{< include _subfiles/relations/_partial-order_exm.qmd >}}
+
+{{< slidebreak >}}
+
+{{< include _subfiles/relations/_divides-partial-order_exm.qmd >}}
+
+{{< slidebreak >}}
+
+{{< include _subfiles/relations/_not-partial-order_exm.qmd >}}
 
 {{< slidebreak >}}
 
@@ -125,6 +169,10 @@ The exercises, the other examples, the Racket functions and the proofs are new.
 
 {{< include _subfiles/relations/_divisors-twelve-hasse-figure_exm.qmd >}}
 
+{{< slidebreak >}}
+
+{{< include _subfiles/relations/_divisors-twelve-lines_exm.qmd >}}
+
 # Relations in Racket {#sec-racket-relations}
 
 {{< include _subfiles/relations/_racket-member_exr.qmd >}}
@@ -135,7 +183,27 @@ The exercises, the other examples, the Racket functions and the proofs are new.
 
 {{< slidebreak >}}
 
-{{< include _subfiles/relations/_racket-properties_exm.qmd >}}
+{{< include _subfiles/relations/_racket-related_exm.qmd >}}
+
+{{< slidebreak >}}
+
+{{< include _subfiles/relations/_racket-for-and_rem.qmd >}}
+
+{{< slidebreak >}}
+
+{{< include _subfiles/relations/_racket-reflexive_exm.qmd >}}
+
+{{< slidebreak >}}
+
+{{< include _subfiles/relations/_racket-symmetric_exm.qmd >}}
+
+{{< slidebreak >}}
+
+{{< include _subfiles/relations/_racket-transitive_exm.qmd >}}
+
+{{< slidebreak >}}
+
+{{< include _subfiles/relations/_racket-transitive_rem.qmd >}}
 
 # References {.unnumbered}
 

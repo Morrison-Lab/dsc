@@ -1,0 +1,23 @@
+::: {#exm-racket-properties}
+#### Checking "transitive" in Racket
+
+With `related?` of @exm-racket-related,
+`transitive?` checks every two [pairs](@mcs:def-ordered-pair) of the [list](@mcs:def-list) `R`,
+as in the definition of [transitive](#def-transitive):
+
+```{racket}
+#| code-fold: show
+(define (transitive? R)
+  (for*/and ([p R]
+             [q R])
+    (or (not (equal? (second p) (first q)))
+        (related? R (first p) (second q)))))
+
+(transitive? beats)
+```
+
+It returns `#f` for `beats`, as @exm-transitive-or-not found.
+
+<!-- no-figure: the example shows a Racket predicate and the truth value it returns, so there is nothing to plot -->
+
+:::
