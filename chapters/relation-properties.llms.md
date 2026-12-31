@@ -16,7 +16,7 @@ Reflexive, symmetric, antisymmetric and transitive relations, and checking them 
 
 Published
 
-Last modified: 2026-12-31 11:31:30 (PST)
+Last modified: 2026-12-31 11:44:41 (PST)
 
 > **NOTE:**
 >
@@ -299,7 +299,7 @@ Last modified: 2026-12-31 11:31:30 (PST)
 >
 > *Remark 6* (Checking every element of a list in Racket). `(for/and ([x L]) body)`, with a `body` that returns `#t` or `#f`, evaluates `body` for the [elements](https://morrison-lab.github.io/mcs/chapters/sets.html#def-element) `x` of the [list](https://morrison-lab.github.io/mcs/chapters/recursion.html#def-list) `L` in order. It returns `#f` as soon as `body` returns `#f`, and `#t` if `body` never does.
 >
-> `for*/and`, which [Remark 3 in Logical Equivalence and Negation (Mathematics for Computational Sciences)](https://morrison-lab.github.io/mcs/chapters/equivalence-negation.html#rem-racket-equivalence) uses to go through the rows of a truth table, does the same for every combination of values of its variables.
+> `for*/and`, which [Remark 6 in Logical Equivalence and Negation (Mathematics for Computational Sciences)](https://morrison-lab.github.io/mcs/chapters/equivalence-negation.html#rem-racket-equivalence) uses to go through the rows of a truth table, does the same for every combination of values of its variables.
 
 > **NOTE:**
 >
