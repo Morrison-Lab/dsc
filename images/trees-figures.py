@@ -172,25 +172,29 @@ draw_binary(ax, EXPR, 0, 0, 2.4)
 finish(fig, ax, "trees-expression.png", (-4.1, 4.7), (-4.2, 0.5))
 
 # The town graph W: towns a to f around g (exr-fewest-roads), with spanning trees drawn thick.
-HUB = {"a": (0, 2), "b": (1.73, 1), "c": (1.73, -1), "d": (0, -2), "e": (-1.73, -1), "f": (-1.73, 1), "g": (0, 0)}
+HUB = {
+    "a": (0, 1.5), "b": (2, 0.75), "c": (2, -0.75), "d": (0, -1.5),
+    "e": (-2, -0.75), "f": (-2, 0.75), "g": (0, 0),
+}
 HUB_EDGES = [("a", "b"), ("b", "c"), ("c", "d"), ("d", "e"), ("e", "f"), ("f", "a"), ("g", "a"), ("g", "c"), ("g", "e")]
-for name, tree in [
-    ("trees-hub.png", None),
-    ("trees-hub-spanning.png", [("a", "b"), ("b", "c"), ("c", "g"), ("g", "e"), ("e", "d"), ("e", "f")]),
-    ("trees-hub-bfs.png", [("a", "b"), ("a", "f"), ("a", "g"), ("b", "c"), ("f", "e"), ("c", "d")]),
-    ("trees-hub-dfs.png", [("a", "b"), ("b", "c"), ("c", "d"), ("d", "e"), ("e", "f"), ("e", "g")]),
-]:
-    fig, ax = plt.subplots(figsize=(2.9, 3.1), dpi=200)
+HUB_TREES = {
+    "trees-hub.svg": None,
+    "trees-hub-spanning.svg": "ab bc cg ge ed ef",
+    "trees-hub-bfs.svg": "ab af ag bc fe cd",
+    "trees-hub-dfs.svg": "ab bc cd de ef eg",
+}
+for name, tree in HUB_TREES.items():
+    fig, ax = plt.subplots(figsize=(3.4, 2.7), dpi=200)
     for label, xy in HUB.items():
         node(ax, xy, label)
-    chosen = None if tree is None else {frozenset(e) for e in tree}
+    chosen = None if tree is None else {frozenset(e) for e in tree.split()}
     for u, v in HUB_EDGES:
         if chosen is None:
             style = "solid"
         else:
             style = "thick" if frozenset((u, v)) in chosen else "dashed"
         edge(ax, HUB[u], HUB[v], style=style)
-    finish(fig, ax, name, (-2.3, 2.3), (-2.6, 2.6))
+    finish(fig, ax, name, (-2.4, 2.4), (-1.9, 1.9))
 
 
 # The four traversal orders of B, each drawn as B with every vertex numbered by its

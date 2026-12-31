@@ -1,0 +1,23 @@
+::: {#exm-dfs-tree-calls}
+#### Depth-first search in the town graph
+
+Apply [`dfs`](#def-dfs) from $a$ to the town [graph](#def-graph-vertices-edges) $W$,
+with the [adjacency list](#def-adjacency-list) of @exm-town-adjacency-list.
+Each call is indented under the call that made it:
+
+```text
+dfs(W, a)             marks a; its list is b, f, g
+  dfs(W, b)           marks b; its list is a, c
+    dfs(W, c)         marks c; its list is b, d, g
+      dfs(W, d)       marks d; its list is c, e
+        dfs(W, e)     marks e; its list is d, f, g
+          dfs(W, f)   marks f; a and e are marked, so it returns
+          dfs(W, g)   marks g; a, c, and e are marked, so it returns
+```
+
+After `dfs(W, g)` returns, every [vertex](#def-graph-vertices-edges) is marked,
+so each call returns in turn.
+
+<!-- no-figure: the example is a list of the calls of an algorithm -->
+
+:::

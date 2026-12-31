@@ -1,0 +1,14 @@
+::: {#exm-dfs-tree-levels}
+#### Levels in a depth-first search tree
+
+Give the [depth-first search tree](#def-dfs-tree) of @fig-hub-dfs the root $a$.
+It has [height](#def-tree-height) 5, with $f$ and $g$ at [level](#def-tree-level) 5.
+The [breadth-first search tree](#def-bfs-tree) of @fig-hub-bfs has height 3.
+
+The level of $g$ is 5,
+but the [distance](#def-graph-distance) from $a$ to $g$ is 1.
+Unlike the breadth-first search tree, the depth-first search tree does not give distances.
+
+<!-- no-figure: the example reads a figure that is already on the page -->
+
+:::
