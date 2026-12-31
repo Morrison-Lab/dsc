@@ -71,7 +71,7 @@ def draw(ax, pos, edges, labels=True):
 PIPES = {"p": (0, 1.2), "r": (0, -0.4), "q": (1.3, 0.4), "s": (2.8, 0.4), "t": (4.3, 0.4), "u": (5.6, 1.2), "w": (5.6, -0.4)}
 fig, ax = plt.subplots(figsize=(4.6, 1.9), dpi=200)
 draw(ax, PIPES, [("p", "q"), ("q", "r"), ("q", "s"), ("s", "t"), ("t", "u"), ("t", "w")])
-finish(fig, ax, "trees-pipes.png", (-0.6, 6.2), (-1.0, 1.8))
+finish(fig, ax, "trees-pipes.svg", (-0.6, 6.2), (-1.0, 1.8))
 
 # Three graphs: a tree T, a graph H with a cycle, and a forest F (exm-trees-or-not).
 fig, ax = plt.subplots(figsize=(7.4, 2.3), dpi=200)
@@ -85,7 +85,7 @@ F = {k: (x + 8.0, y) for k, (x, y) in {
 draw(ax, F, [("c", "d"), ("e", "f"), ("e", "g"), ("e", "h")])
 for x, name in [(1.35, "T"), (5.35, "H"), (9.9, "F")]:
     ax.text(x, -1.45, name, ha="center", fontsize=13, style="italic")
-finish(fig, ax, "trees-or-not.png", (-0.6, 12.4), (-1.8, 1.9))
+finish(fig, ax, "trees-or-not.svg", (-0.6, 12.4), (-1.8, 1.9))
 
 # The phone tree of the club, rooted at a (exr-phone-calls), and rooted at c (exm-rerooted).
 PHONE = {"a": (0, 0), "b": (-2.0, -1.3), "c": (0, -1.3), "d": (2.0, -1.3),

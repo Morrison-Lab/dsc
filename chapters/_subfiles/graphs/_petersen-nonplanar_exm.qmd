@@ -1,8 +1,9 @@
 ::: {#exm-petersen-nonplanar}
 #### The Petersen graph is not planar
 
-Take the [complete bipartite graph](#def-complete-bipartite) $K_{3,3}$ with $a$, $h$, and $i$ on one side and $b$, $e$, and $f$ on the other.
-Four [edge subdivisions](#def-edge-subdivision) turn it into the [subgraph](#def-subgraph) of @fig-petersen-k33:
+With the names of @fig-petersen-k33,
+take the [complete bipartite graph](#def-complete-bipartite) $K_{3,3}$ with $a$, $h$, and $i$ on one side and $b$, $e$, and $f$ on the other.
+Four [edge subdivisions](#def-edge-subdivision) turn it into the [subgraph](#def-subgraph) in that figure:
 
 - $c$ goes on the [edge](#def-graph-vertices-edges) $\set{h, b}$,
   and $j$ on $\set{h, e}$;

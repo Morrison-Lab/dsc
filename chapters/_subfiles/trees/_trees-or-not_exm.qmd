@@ -1,24 +1,24 @@
 ::: {#exm-trees-or-not}
 #### Trees and graphs that are not trees
 
-In @fig-trees-or-not:
-
-- $T$ is a tree (@def-tree).
-  It is connected, since $b$ is adjacent (@def-adjacent) to $a$, $c$ and $d$, and $d$ to $e$.
-  Taking out $a$, $c$ and $e$, then $b$, leaves $d$ with no edges, so $T$ has no cycles, by @lem-degree-one.
-- $H$ is not a tree, since $b, c, d, b$ is a cycle (@def-graph-cycle).
-- $F$ is not a tree, since it is not connected:
-  no edge has $a$ as an endpoint, so there is no walk from $a$ to $b$.
+In @fig-trees-or-not, $T$ is a [tree](#def-tree).
+$H$ is not a tree,
+since $b, c, d, b$ is a [cycle](#def-graph-cycle).
+$F$ is not a tree,
+since $F$ is not [connected](#def-connected):
+no [edge](#def-graph-vertices-edges) has $a$ as an [endpoint](#def-graph-vertices-edges),
+so there is no [walk](#def-walk) from $a$ to $b$.
 
 ::: {#fig-trees-or-not}
 
-![](../images/trees-or-not.png){fig-alt="Three graphs side by side, each with labeled points.
-T: b is joined to a, c and d, and d is joined to e.
-H: b is joined to a, c and d, c is joined to d, and d is joined to e, so b, c and d form a triangle.
+![](../images/trees-or-not.svg){fig-alt="Three graphs side by side, each with labeled points.
+T: b has lines to a, c, and d, and d has a line to e.
+H: b has lines to a, c, and d, c has a line to d, and d has a line to e,
+so b, c, and d form a triangle.
 F: eight points.
-In F, a and b are joined to nothing, c is joined to d, and e is joined to f, g and h." width="90%"}
+In F, a and b have no lines, c has a line to d, and e has lines to f, g, and h." width="90%"}
 
-A tree $T$ and two graphs, $H$ and $F$, that are not trees.
+A [tree](#def-tree) $T$ and two [graphs](#def-graph-vertices-edges), $H$ and $F$, that are not trees.
 
 :::
 

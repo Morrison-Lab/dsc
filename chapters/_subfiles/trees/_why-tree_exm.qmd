@@ -1,0 +1,18 @@
+::: {#exm-why-tree}
+#### Checking that a graph is a tree
+
+The [graph](#def-graph-vertices-edges) $T$ of @fig-trees-or-not is a [tree](#def-tree) for two reasons.
+
+- $T$ is [connected](#def-connected),
+  since $b$ is [adjacent](#def-adjacent) to $a$, $c$, and $d$,
+  and $d$ is adjacent to $e$.
+- $T$ has no [cycles](#def-graph-cycle), by @lem-degree-one.
+  Take out $a$, $c$, and $e$,
+  which have [degree](#def-degree) 1.
+  Then $b$ has degree 1.
+  Take out $b$.
+  Only $d$ is left, with no [edges](#def-graph-vertices-edges).
+
+<!-- no-figure: the example reads a figure that is already on the page -->
+
+:::

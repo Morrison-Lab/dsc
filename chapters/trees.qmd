@@ -59,6 +59,10 @@ The other proofs, the examples, and the exercises are new.
 
 {{< slidebreak >}}
 
+{{< include _subfiles/trees/_why-tree_exm.qmd >}}
+
+{{< slidebreak >}}
+
 {{< include _subfiles/trees/_tree-simple_rem.qmd >}}
 
 # Paths in a tree {#sec-tree-paths}
