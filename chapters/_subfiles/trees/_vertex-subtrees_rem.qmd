@@ -1,0 +1,16 @@
+::: {#rem-vertex-subtrees}
+#### The left and right subtrees of a vertex
+
+In a [binary tree](#def-binary-tree) $T$ that is not empty,
+each [vertex](#rem-binary-vertices) $v$ is the root of exactly one of the binary trees $\treenodef{y}{L_v}{R_v}$ from which the recursive rule builds $T$.
+Then $L_v$ and $R_v$ are the left and right [subtrees](#def-binary-tree) of $v$.
+For the root of $T$, they are the left and right subtrees of $T$.
+
+When $L_v$ is not empty, its root is a [child](#def-tree-child) of $v$,
+and the drawing of $L_v$ is the [subtree](#def-subtree) of the drawing of $T$ rooted at that child,
+since the [descendants](#def-descendant) of that child are the vertices of $L_v$.
+The same holds for $R_v$.
+
+<!-- one-point-remark-ok: one point, what the left and right subtrees of a vertex are -->
+
+:::

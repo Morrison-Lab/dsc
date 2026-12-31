@@ -1,0 +1,14 @@
+::: {#rem-drawing-connected}
+#### The drawing of a binary tree is connected
+
+@rem-binary-drawing says that the drawing of a [binary tree](#def-binary-tree) $\treenodef{x}{L}{R}$ is a [rooted tree](#def-rooted-tree).
+[Structural induction](@mcs:def-structural-induction) shows that the drawing is a [tree](#def-tree):
+suppose that the drawings of $L$ and $R$ are trees, when $L$ and $R$ are not empty.
+
+The drawing of $\treenodef{x}{L}{R}$ is [connected](#def-connected),
+since the root has an [edge](#def-graph-vertices-edges) to the root of each of $L$ and $R$ that is not empty,
+and the drawings of $L$ and $R$ are connected.
+
+<!-- one-point-remark-ok: one point, why the drawing is connected -->
+
+:::

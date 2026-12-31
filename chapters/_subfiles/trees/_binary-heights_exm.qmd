@@ -1,0 +1,20 @@
+::: {#exm-binary-heights}
+#### The height at each vertex
+
+@fig-binary-heights shows the [heights](#def-binary-height) of the [binary trees](#def-binary-tree) that build $B$ of @exm-binary-tree.
+
+::: {#fig-binary-heights}
+
+![](../images/trees-heights.svg){fig-alt="The binary tree B, with a black numbered disc beside each vertex.
+The root m has 3.
+Its children f and t have 2 each.
+Below f are c with 0, and h with 1.
+Below t are r with 1, and w with 0.
+In the bottom row, j and p have 0 each." width="55%"}
+
+The [binary tree](#def-binary-tree) $B$.
+The number beside each vertex is the [height](#def-binary-height) of the binary tree whose root is that vertex.
+
+:::
+
+:::

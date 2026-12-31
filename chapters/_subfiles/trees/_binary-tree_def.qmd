@@ -10,15 +10,9 @@ is the [recursively defined set](@mcs:def-recursive-set) with these two rules
 - base case: the *empty tree*, denoted $\mathtt{nil}$, is a binary tree;
 - recursive rule: if $x \in A$ and $L$ and $R$ are binary trees,
   then $\treenodef{x}{L}{R}$ is a binary tree,
-  whose *root* has the label $x$, and whose *left subtree* is $L$ and *right subtree* is $R$.
+  whose *root* has the label $x$,
+  and whose *left subtree* is $L$ and *right subtree* is $R$.
 
-The vertices of $\treenodef{x}{L}{R}$ are its root and the vertices of $L$ and of $R$.
-The empty tree has no vertices.
-The root, the vertices of $L$ and the vertices of $R$ are taken as different vertices,
-even when $L$ and $R$ are the same binary tree:
-a vertex is a position in the tree, such as "the root of the left subtree",
-and its label is the element of $A$ at that position.
-So $\treenodef{x}{L}{R}$ has one more vertex than $L$ and $R$ together,
-and two vertices may have the same label.
+<!-- def-prose-ok: the two rules are the definition, and the second one gives the formula for a binary tree -->
 
 :::

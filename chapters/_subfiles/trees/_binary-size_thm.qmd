@@ -21,16 +21,22 @@ The [empty tree](#def-binary-tree) has [size](#def-binary-size) 0 and [height](#
 Since $2^0 - 1 = 0$,
 both sides of @eq-binary-size-bound are 0.
 
+:::
+
+{{< slidebreak >}}
+
+::: {.proof name="continued"}
+
 **Inductive step.**
-Let $T = \treenodef{x}{L}{R}$,
-where $L$ and $R$ satisfy the inequality.
+Let $T = \treenodef{x}{L}{R}$ be a [binary tree](#def-binary-tree),
+where $L$ and $R$ satisfy @eq-binary-size-bound.
 By @def-binary-height, the heights of $L$ and $R$ are at most $\treeheightf{T} - 1$.
 Then
 
 $$
 \ba
-& \sizef{T}
-\\&= 1 + \sizef{L} + \sizef{R}
+\sizef{T}
+&= 1 + \sizef{L} + \sizef{R}
 && \text{(definition of size)}
 \\&\le 1 + \paren{2^{\treeheightf{L} + 1} - 1} + \paren{2^{\treeheightf{R} + 1} - 1}
 && \text{(induction hypothesis)}

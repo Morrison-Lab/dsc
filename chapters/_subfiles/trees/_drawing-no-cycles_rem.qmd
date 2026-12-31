@@ -1,0 +1,16 @@
+::: {#rem-drawing-no-cycles}
+#### The drawing of a binary tree has no cycles
+
+Let $T = \treenodef{x}{L}{R}$ be a [binary tree](#def-binary-tree),
+where the drawings of $L$ and $R$ have no [cycles](#def-graph-cycle).
+A cycle in the drawing of $T$ would not lie in the drawing of $L$ or of $R$,
+so it would use an [edge](#def-graph-vertices-edges) at the root,
+say the edge to the root of $L$.
+Once around, the cycle would go into the drawing of $L$ and out of it,
+so it would cross between that drawing and the rest at least twice.
+But only one edge crosses,
+and a cycle uses each edge once.
+So the drawing of $T$ has no cycles.
+By [structural induction](@mcs:def-structural-induction), no drawing of a binary tree has a cycle.
+
+:::
