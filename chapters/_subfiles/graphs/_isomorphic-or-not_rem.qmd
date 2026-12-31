@@ -9,6 +9,6 @@
   as in @exm-path-or-star.
 
 Trying every [bijection](#def-bijective) takes too long:
-two graphs with four [vertices](#def-graph-vertices-edges) each already have $4! = 24$ of them.
+there are already $4! = 24$ bijections between two sets of four [vertices](#def-graph-vertices-edges).
 
 :::

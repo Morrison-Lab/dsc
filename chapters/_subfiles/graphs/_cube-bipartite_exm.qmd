@@ -11,9 +11,10 @@ $$
 V_1 = \set{000, 011, 101, 110}, \qquad V_2 = \set{001, 010, 100, 111}.
 $$ {#eq-cube-parts}
 
+An [edge](#def-graph-vertices-edges) [joins](#def-edge-joins) two strings that differ in exactly one position.
 Changing one position of a string changes its number of ones by exactly one,
 from even to odd or from odd to even.
-So every [edge](#def-graph-vertices-edges) has one [endpoint](#def-graph-vertices-edges) in $V_1$ and the other in $V_2$,
+So every edge has one [endpoint](#def-graph-vertices-edges) in $V_1$ and the other in $V_2$,
 and $Q_3$ is [bipartite](#def-bipartite).
 
 :::

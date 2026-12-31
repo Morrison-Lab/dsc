@@ -11,6 +11,6 @@ and its [adjacency matrix](#def-adjacency-matrix) has $n^2$ entries.
   the [list](@mcs:def-list) is shorter.
 - When most of the possible edges are there,
   the [matrix](@lads:def-matrix) is about as long as the list,
-  and it answers "are $v_i$ and $v_j$ [adjacent](#def-adjacent)?" with a single entry.
+  and a single entry of it says whether two vertices are [adjacent](#def-adjacent).
 
 :::

@@ -3,10 +3,12 @@
 
 <!-- no-figure: an order of five vertices, read from an edge list; nothing to plot -->
 
-Both [graphs](#def-graph-vertices-edges) of @exm-same-network are [cycle graphs](#def-cycle-graph) $C_5$.
+The [graphs](#def-graph-vertices-edges) $G$ and $H$ of @exm-same-network are both [cycle graphs](#def-cycle-graph) $C_5$.
 
-- The [edges](#def-graph-vertices-edges) of $G$ [join](#def-edge-joins) its [vertices](#def-graph-vertices-edges) in the order $1, 2, 3, 4, 5$.
-- The edges of $H$ join its vertices in the order $p, r, t, q, s$.
+- The [edges](#def-graph-vertices-edges) of $G$ [join](#def-edge-joins) its [vertices](#def-graph-vertices-edges) in the order $1, 2, 3, 4, 5$,
+  and then back to $1$.
+- The edges of $H$ join its vertices in the order $p, r, t, q, s$,
+  and then back to $p$.
   The alphabetical names hide that order.
 
 :::

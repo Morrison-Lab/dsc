@@ -1,7 +1,7 @@
 ::: {#exm-same-network}
 #### The two networks are isomorphic
 
-Let $G$ and $H$ be the [graphs](#def-graph-vertices-edges) of the first and second cable [list](@mcs:def-list) in @exr-same-network.
+Let $G$ and $H$ be the [graphs](#def-graph-vertices-edges) of the first and second cable [lists](@mcs:def-list) in @exr-same-network.
 Let $f$ send $1, 2, 3, 4, 5$ to $p, r, t, q, s$, in order.
 
 - $f$ is [bijective](#def-bijective),
@@ -9,8 +9,9 @@ Let $f$ send $1, 2, 3, 4, 5$ to $p, r, t, q, s$, in order.
 - $f$ sends each [edge](#def-graph-vertices-edges) of $G$ to an edge of $H$,
   and [each edge of $H$ comes from one of $G$](#sol-same-network).
 - If $\set{f(u), f(v)}$ is an edge of $H$,
-  then the edge of $G$ that it comes from is $\set{u, v}$,
-  since $f$ is [injective](#def-injective).
+  it comes from $\set{u, v}$,
+  since $f$ is [injective](#def-injective),
+  so $u$ and $v$ are [adjacent](#def-adjacent) in $G$.
 
 So $f$ is an [isomorphism](#def-isomorphism),
 and $G \cong H$.

@@ -2,14 +2,15 @@
 #### Drawing the cube graph
 
 @fig-cube draws the [graph](#def-graph-vertices-edges) $Q_3$ of @exm-cube-graph as a cube.
-The shaded [strings](@mcs:def-string) are the ones in the [set](@mcs:def-set) $V_1$ of @exm-cube-bipartite.
+The shaded [strings](@mcs:def-string) have an [even](@mcs:def-even-odd) number of ones,
+and form the [set](@mcs:def-set) $V_1$ of @exm-cube-bipartite.
 Every [edge](#def-graph-vertices-edges) [joins](#def-edge-joins) a shaded string to an unshaded one.
 
 ::: {#fig-cube}
 
 ![](../images/graphs-cube.svg){fig-alt="Eight circles labeled with the bit strings of length 3, drawn as an outer square 000, 100, 110, 010 and an inner square 001, 101, 111, 011, with each outer corner joined to the inner corner whose label differs in the last position.
 Lines join exactly the strings that differ in one position.
-The strings 000, 011, 101 and 110 are shaded gray, and every line joins a shaded circle to an unshaded one." width="32%"}
+The strings 000, 011, 101, and 110 are shaded gray, and every line joins a shaded circle to an unshaded one." width="32%"}
 
 The cube [graph](#def-graph-vertices-edges) $Q_3$, with the [strings](@mcs:def-string) in $V_1$ shaded.
 
