@@ -6,7 +6,7 @@ $P$ is a [tree](#def-tree).
 
 - $P$ is [connected](#def-connected).
   The [walks](#def-walk) $q, p$ and $q, r$ and $q, s, t, u$ and $q, s, t, w$ start at $q$ and visit every vertex.
-  Going back along one of them and then along another leads from any vertex to any other.
+  Going back along part of one of them and then along part of another leads from any vertex to any other.
 - $P$ has no [cycles](#def-graph-cycle), by @lem-degree-one.
   Take out $p$, $r$, $u$, and $w$,
   which have [degree](#def-degree) 1.

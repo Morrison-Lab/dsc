@@ -19,9 +19,8 @@ Suppose, for [contradiction](@mcs:def-proof-by-contradiction), that some two ver
 Of all such choices, take two paths with the smallest total length, from $u$ to $v$.
 Write them [by their vertices](#rem-tree-simple) as $p_0, \ldots, p_m$ and $q_0, \ldots, q_k$.
 
-The two paths share only the vertices $u$ and $v$.
-If they shared another vertex $x$,
-then their parts from $u$ to $x$ or from $x$ to $v$ would be different paths with a smaller total length.
+A path from a vertex to itself has length 0,
+so $u \ne v$.
 
 :::
 
@@ -29,17 +28,37 @@ then their parts from $u$ to $x$ or from $x$ to $v$ would be different paths wit
 
 ::: {.proof name="continued"}
 
-Going along the [path](#def-graph-path) $p_0, \ldots, p_m$ and back along the path $q_0, \ldots, q_k$ gives the closed [walk](#def-walk)
+The [paths](#def-graph-path) $p_0, \ldots, p_m$ and $q_0, \ldots, q_k$ are different and go from $u$ to $v$,
+with the smallest total length of all such choices.
+They share only the [vertices](#def-graph-vertices-edges) $u$ and $v$.
+If they shared another vertex $x$,
+then their parts from $u$ to $x$ or from $x$ to $v$ would be different paths with a smaller total length,
+since the whole paths are different.
+
+Going along the first path and back along the second gives the closed [walk](#def-walk)
 
 $$
 p_0, p_1, \ldots, p_m = q_k, q_{k - 1}, \ldots, q_0 = p_0,
 $$ {#eq-two-paths-closed-walk}
 
-whose [vertices](#def-graph-vertices-edges) before the last one are all different.
-Its length $m + k$ is at least 3,
-since the [tree](#def-tree) $G$ is [simple](#rem-tree-simple) and so has only one path of length 1 from $u$ to $v$.
-With three or more different vertices, no two of its [edges](#def-graph-vertices-edges) have the same [endpoints](#def-graph-vertices-edges),
-so the walk is a [cycle](#def-graph-cycle).
+whose vertices before the last one are all different.
+
+:::
+
+{{< slidebreak >}}
+
+::: {.proof name="continued"}
+
+The closed [walk](#def-walk) of @eq-two-paths-closed-walk goes along a [path](#def-graph-path) of length $m$ from $u$ to $v$ in the [tree](#def-tree) $G$,
+and back along a different path of length $k$.
+
+- Since $u \ne v$, both $m$ and $k$ are at least 1.
+- They are not both 1,
+  since $G$ is [a simple graph](#rem-tree-simple) and has at most one [edge](#def-graph-vertices-edges) between $u$ and $v$.
+
+So the closed walk has at least three [vertices](#def-graph-vertices-edges) before the last one, all different.
+No two edges of the closed walk have the same [endpoints](#def-graph-vertices-edges),
+so the closed walk is a [cycle](#def-graph-cycle).
 But a tree has no cycles,
 so there is exactly one path from $u$ to $v$.
 
@@ -76,8 +95,10 @@ since $v_0, \ldots, v_{n - 1}$ are all different.
 
 The two [paths](#def-graph-path) of @eq-two-paths-in-cycle, from the [cycle](#def-graph-cycle) $v_0, e_1, v_1, \ldots, e_n, v_n$ with $n \ge 2$, are different:
 
-- if $n \ge 3$, the first has length 1 and the second has length $n - 1 \ge 2$;
-- if $n = 2$, the first uses the [edge](#def-graph-vertices-edges) $e_1$ and the second uses $e_2$.
+- if $n \ge 3$, the first has length 1
+  and the second has length $n - 1 \ge 2$;
+- if $n = 2$, the first uses the [edge](#def-graph-vertices-edges) $e_1$
+  and the second uses $e_2$.
   These edges are different,
   since a cycle is a [trail](#def-trail).
 
