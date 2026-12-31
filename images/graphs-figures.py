@@ -1,4 +1,4 @@
-"""Draw the graphs of the pages in the Graphs module.
+"""Draw the graphs of the pages in the Graphs chapter.
 
 Usage: python3 images/graphs-figures.py images/
 """

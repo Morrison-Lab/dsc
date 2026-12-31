@@ -1,4 +1,4 @@
-"""Draw the trees of the pages in the Trees module.
+"""Draw the trees of the pages in the Trees chapter.
 
 Usage: python3 images/trees-figures.py images/
 """
