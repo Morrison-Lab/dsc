@@ -7,7 +7,8 @@ In @exm-even-difference, $a \sim b$ when $a - b$ is [even](@mcs:def-even-odd).
 For every [integer](@mcs:def-integers) $a$, $a - a = 0 = 2 \cdot 0$, so $a \sim a$.
 
 **[Symmetric](#def-symmetric-relation).**
-If $a \sim b$, then $a - b = 2k$ for some integer $k$, so
+If $a \sim b$, then $a - b = 2k$ for some integer $k$,
+so
 
 $$
 \ba
@@ -23,7 +24,8 @@ b - a
 \ea
 $$ {#eq-even-difference-symmetric}
 
-The number $-k$ is an integer, so $b \sim a$.
+The number $-k$ is an integer,
+so $b \sim a$.
 
 <!-- no-figure: the example is a proof about all integers, so there is nothing to plot -->
 

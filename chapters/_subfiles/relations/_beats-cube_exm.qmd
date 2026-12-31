@@ -9,7 +9,8 @@ B^3 = \set{(\text{rock}, \text{rock}), (\text{paper}, \text{paper}), (\text{scis
 $$ {#eq-beats-cube}
 
 The reason is that following three arrows of @fig-beats leads back to the start.
-The next power, $B^3 \circ B$, is $B$ again, so the powers of $B$ repeat after every three steps.
+The next power, $B^3 \circ B$, is $B$ again,
+so the powers of $B$ repeat after every three steps.
 
 <!-- no-figure: the example computes a set of pairs by following arrows of the graph of $B$ -->
 

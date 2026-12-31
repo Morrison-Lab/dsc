@@ -13,7 +13,8 @@ $$
 \ea
 $$ {#eq-class-of-quarter}
 
-The class $[3.25]$ is the same set, and the class $[0]$ is the set of integers.
+The class $[3.25]$ is the same set,
+and the class $[0]$ is the set of integers.
 
 <!-- no-figure: the example gives an infinite set by its pattern -->
 

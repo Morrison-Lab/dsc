@@ -22,7 +22,8 @@ a - c
 \ea
 $$ {#eq-even-difference-transitive}
 
-The number $j + k$ is an integer, so $a \sim c$.
+The number $j + k$ is an integer,
+so $a \sim c$.
 
 Since $\sim$ is also [reflexive and symmetric](#exm-equivalence-relation),
 $\sim$ is an [equivalence relation](#def-equivalence-relation).

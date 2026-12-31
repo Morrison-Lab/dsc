@@ -4,8 +4,10 @@
 On the [real numbers](@mcs:def-real-numbers) $\reals$,
 define the [relation](@mcs:def-relation) $\sim$ by $x \sim y$ when $x - y$ is an [integer](@mcs:def-integers).
 
-- $3.25 \sim 0.25$, since $3.25 - 0.25 = 3$ is an integer.
-- $0.75 \not\sim 0.25$, since $0.75 - 0.25 = 0.5$ is not an integer.
+- $3.25 \sim 0.25$,
+  since $3.25 - 0.25 = 3$ is an integer.
+- $0.75 \not\sim 0.25$,
+  since $0.75 - 0.25 = 0.5$ is not an integer.
 
 <!-- no-figure: the example decides two pairs of numbers by subtraction -->
 

@@ -6,7 +6,8 @@ In @exr-same-length, $a \sim b$ when $\lenf{a} = \lenf{b}$.
 This [relation](@mcs:def-relation) $\sim$ is an [equivalence relation](#def-equivalence-relation).
 
 **[Reflexive](#def-reflexive).**
-For each word $a$, $\lenf{a} = \lenf{a}$, so $a \sim a$. <!-- check-tautological-equations: allow -->
+For each word $a$, $\lenf{a} = \lenf{a}$, <!-- check-tautological-equations: allow -->
+so $a \sim a$.
 
 **[Symmetric](#def-symmetric-relation).**
 If $a \sim b$, then $\lenf{a} = \lenf{b}$,

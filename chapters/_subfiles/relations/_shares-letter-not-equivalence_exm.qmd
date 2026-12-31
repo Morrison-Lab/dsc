@@ -2,7 +2,8 @@
 #### Sharing a letter is not an equivalence relation
 
 The [relation](@mcs:def-relation) $T$ of @exm-shares-letter, "shares a letter with", is not an [equivalence relation](#def-equivalence-relation).
-It is not [transitive](#def-transitive), as @exm-transitive-or-not shows.
+It is not [transitive](#def-transitive),
+as @exm-transitive-or-not shows.
 
 <!-- no-figure: the example is one sentence of reasoning about a relation that the cited example draws -->
 

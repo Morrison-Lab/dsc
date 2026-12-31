@@ -14,7 +14,8 @@ P \circ \invn{P}
 \end{aligned}
 $$ {#eq-common-parent}
 
-Ada is in no [pair](@mcs:def-ordered-pair), since her parents are not in the set $F$ of people.
+Ada is in no [pair](@mcs:def-ordered-pair),
+since her parents are not in the set $F$ of people.
 
 <!-- no-figure: the example works out a list of pairs from a description in words -->
 
