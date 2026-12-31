@@ -1,0 +1,22 @@
+::: {#exm-racket-apply-op}
+#### Applying one operation in Racket
+
+`(apply-op op a b)` returns the result of the operation named by the symbol `op` on the numbers `a` and `b`:
+
+```{racket}
+#| code-fold: show
+(define (apply-op op a b)
+  (cond [(eq? op '+) (+ a b)]
+        [(eq? op '-) (- a b)]
+        [(eq? op '*) (* a b)]
+        [(eq? op '/) (/ a b)]))
+
+(apply-op '- 7 2)
+```
+
+`cond` is explained in @exm-racket-cond,
+and `(eq? x y)` is true when `x` and `y` are the same symbol.
+
+<!-- no-figure: this shows a Racket function and the number it returns -->
+
+:::

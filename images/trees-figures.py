@@ -164,12 +164,12 @@ draw_binary(ax, ("x", ("y", None, None), None), 0, 0, 0.9)
 draw_binary(ax, ("x", None, ("y", None, None)), 3.4, 0, 0.9)
 finish(fig, ax, "trees-left-right.svg", (-1.4, 4.8), (-1.7, 0.5))
 
-# The expression tree of (7 - 2) x (3 + 4 x 2) (exm-expression-tree).
+# The expression tree of (7 - 2) x (3 + 4 x 2) (exm-expression-tree-drawing).
 EXPR = (TIMES, (MINUS, ("7", None, None), ("2", None, None)),
                ("+", ("3", None, None), (TIMES, ("4", None, None), ("2", None, None))))
 fig, ax = plt.subplots(figsize=(4.2, 2.9), dpi=200)
 draw_binary(ax, EXPR, 0, 0, 2.4)
-finish(fig, ax, "trees-expression.png", (-4.1, 4.7), (-4.2, 0.5))
+finish(fig, ax, "trees-expression.svg", (-4.1, 4.7), (-4.2, 0.5))
 
 # The town graph W: towns a to f around g (exr-fewest-roads), with spanning trees drawn thick.
 HUB = {

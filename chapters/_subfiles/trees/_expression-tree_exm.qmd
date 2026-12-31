@@ -1,26 +1,18 @@
 ::: {#exm-expression-tree}
-#### The expression tree of $(7 - 2) \times (3 + 4 \times 2)$
+#### An expression with four operations
 
-The [expression tree](#def-expression-tree) of $(7 - 2) \times (3 + 4 \times 2)$ is the [binary tree](#def-binary-tree)
+With $\singletree$ as in @rem-single,
+the [expression tree](#def-expression-tree) $E$ of $(7 - 2) \times (3 + 4 \times 2)$ is the [binary tree](#def-binary-tree) with these parts:
 
-$$
-\operatorname{node}\paren{\times, \operatorname{node}\paren{-, \operatorname{single}(7), \operatorname{single}(2)}, \operatorname{node}\paren{+, \operatorname{single}(3), \operatorname{node}\paren{\times, \operatorname{single}(4), \operatorname{single}(2)}}},
-$$
+$$ \ba E_1 &= \treenodef{-}{\singletreef{7}}{\singletreef{2}},
+\\ E_2 &= \treenodef{+}{\singletreef{3}}{\treenodef{\times}{\singletreef{4}}{\singletreef{2}}},
+\\ E &= \treenodef{\times}{E_1}{E_2}.
+\ea
+$$ {#eq-expression-tree-e}
 
-with $\operatorname{single}$ as in @rem-single, drawn in @fig-expression.
-Its root is the last operation, found in @sol-last-operation,
-its leaves (@def-tree-leaf) are the numbers,
-and each internal vertex (@def-internal-vertex) is an operation with its two operands as its subtrees.
-Two vertices have the label 2, and two have the label $\times$.
+$E_1$ is the expression tree of $7 - 2$,
+and $E_2$ is the expression tree of $3 + 4 \times 2$.
 
-::: {#fig-expression}
-
-![](../images/trees-expression.png){fig-alt="A binary tree with root labeled times.
-Below the root to the left is minus, whose left and right children are 7 and 2.
-Below the root to the right is plus, whose left child is 3 and whose right child is times, whose children are 4 and 2." width="55%"}
-
-The [expression tree](#def-expression-tree) of $(7 - 2) \times (3 + 4 \times 2)$.
-
-:::
+<!-- no-figure: the example builds the binary tree from its two rules, and the drawing needs a slide of its own -->
 
 :::

@@ -41,6 +41,10 @@ The examples, the exercises and the Racket functions are new.
 
 {{< slidebreak >}}
 
+{{< include _subfiles/trees/_expression-tree-drawing_exm.qmd >}}
+
+{{< slidebreak >}}
+
 {{< include _subfiles/trees/_expression-tree-name_rem.qmd >}}
 
 # Prefix and postfix forms {#sec-prefix-postfix}
@@ -61,6 +65,10 @@ The examples, the exercises and the Racket functions are new.
 
 {{< slidebreak >}}
 
+{{< include _subfiles/trees/_expression-inorder_exm.qmd >}}
+
+{{< slidebreak >}}
+
 {{< include _subfiles/trees/_infix-parentheses_rem.qmd >}}
 
 # Evaluating an expression {#sec-evaluating-expression}
@@ -69,11 +77,35 @@ The examples, the exercises and the Racket functions are new.
 
 {{< slidebreak >}}
 
+{{< include _subfiles/trees/_postfix-stack_rem.qmd >}}
+
+{{< slidebreak >}}
+
 {{< include _subfiles/trees/_postfix-stack_exm.qmd >}}
 
 {{< slidebreak >}}
 
+{{< include _subfiles/trees/_postfix-stack-end_exm.qmd >}}
+
+{{< slidebreak >}}
+
+{{< include _subfiles/trees/_racket-expression_exm.qmd >}}
+
+{{< slidebreak >}}
+
+{{< include _subfiles/trees/_racket-cond_exm.qmd >}}
+
+{{< slidebreak >}}
+
+{{< include _subfiles/trees/_racket-apply-op_exm.qmd >}}
+
+{{< slidebreak >}}
+
 {{< include _subfiles/trees/_racket-evaluate_exm.qmd >}}
+
+{{< slidebreak >}}
+
+{{< include _subfiles/trees/_racket-postfix-loop_exm.qmd >}}
 
 {{< slidebreak >}}
 

@@ -1,0 +1,20 @@
+::: {#exm-postfix-stack-end}
+#### The last three symbols of a postfix form
+
+After the first six symbols of $7 \; 2 \; - \; 3 \; 4 \; 2 \; \times \; + \; \times$, the [stack](#def-stack) is $2, 4, 3, 5$ (@tbl-postfix-stack).
+
+1. The first $\times$ pops 2 and 4,
+   and pushes $4 \times 2 = 8$.
+   The stack is $8, 3, 5$.
+2. The $+$ pops 8 and 3,
+   and pushes $3 + 8 = 11$.
+   The stack is $11, 5$.
+3. The last $\times$ pops 11 and 5,
+   and pushes $5 \times 11 = 55$.
+
+The value of the [postfix form](#def-postfix-form) is 55,
+as in @sol-last-operation.
+
+<!-- no-figure: the example lists the last steps of a method -->
+
+:::

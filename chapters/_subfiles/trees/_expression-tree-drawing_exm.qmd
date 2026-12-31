@@ -1,0 +1,19 @@
+::: {#exm-expression-tree-drawing}
+#### Drawing an expression tree
+
+::: {#fig-expression}
+
+![](../images/trees-expression.svg){fig-alt="A binary tree with root labeled times.
+Below the root to the left is minus, whose left and right children are 7 and 2.
+Below the root to the right is plus, whose left child is 3 and whose right child is times, whose children are 4 and 2." width="42%"}
+
+The [expression tree](#def-expression-tree) $E$ of $(7 - 2) \times (3 + 4 \times 2)$.
+
+:::
+
+The root is the last operation, found in @sol-last-operation.
+The [leaves](#def-tree-leaf) are the numbers.
+Each [internal vertex](#def-internal-vertex) is an operation, with its two operands as its [subtrees](#def-binary-tree).
+Two vertices have the label 2, and two have the label $\times$.
+
+:::
