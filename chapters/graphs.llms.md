@@ -6,7 +6,7 @@ Vertices and edges, loops and parallel edges, directed graphs, and degree
 
 Published
 
-Last modified: 2026-12-30 16:53:34 (PST)
+Last modified: 2026-12-30 18:15:46 (PST)
 
 What this page builds on in CSCI 201: arrows lead from earlier topics to this page's topics, in bold. A solid arrow joins two CSCI 201 topics in the order the notes teach them. See the [full topic map](https://morrison-lab.github.io/csci201/chapters/topic-map.html).
 
@@ -59,23 +59,34 @@ flowchart TB
 
 > **NOTE:**
 >
-> **Definition 1 (Graph)**  
+> **Definition 1 (Graph)** A **graph** $G$ is an [ordered pair](https://morrison-lab.github.io/mcs/chapters/cartesian-products.html#def-ordered-pair) of [sets](https://morrison-lab.github.io/mcs/chapters/sets.html#def-set), together with the endpoints of each edge [\[1\]](#ref-wiktionary_graph), [\[2\]](#ref-wikipedia_graph_discrete_mathematics):
 >
-> A **graph** $G$ is an [ordered pair](https://morrison-lab.github.io/mcs/chapters/cartesian-products.html#def-ordered-pair) $(V, E)$ of [sets](https://morrison-lab.github.io/mcs/chapters/sets.html#def-set), together with the endpoints of each edge [\[1\]](#ref-wiktionary_graph), [\[2\]](#ref-wikipedia_graph_discrete_mathematics):
+> $$G \stackrel{\text{def}}{=}(V, E)
+> \tag{1}$$
 >
 > - $V$ is a nonempty [finite set](https://morrison-lab.github.io/mcs/chapters/cardinality.html#def-finite-set), whose [elements](https://morrison-lab.github.io/mcs/chapters/sets.html#def-element) are called the *vertices* of $G$;
 > - $E$ is a finite set, whose elements are called the *edges* of $G$;
 > - each edge has a set of one or two vertices, called the *endpoints* of the edge.
->
-> An edge *joins* its endpoints. To stress that its edges have no direction, $G$ is also called an *undirected* graph.
 
 > **NOTE:**
 >
-> Trefor Bazett introduces graphs with the seven bridges of Konigsberg in [Intro to Graph Theory](https://www.youtube.com/watch?v=C7YrMRdLkqo) (6 min) [\[3\]](#ref-bazettdiscrete).
+> **Definition 2 (Joins)**  
 >
-> Luvreet Sangha defines a graph in [7.1.1 What is a Graph?](https://www.youtube.com/watch?v=iUMN9BdAnKE) (8 min) [\[4\]](#ref-sangha2024discrete).
+> An [edge](#def-graph-vertices-edges) of a [graph](#def-graph-vertices-edges) is said to **join** its [endpoints](#def-graph-vertices-edges).
+
+> **NOTE:**
 >
-> MIT’s 6.042J introduces graphs and graph coloring in [Lecture 6: Graph Theory and Coloring](https://www.youtube.com/watch?v=h9wxtqoa1jY) (83 min) [\[5\]](#ref-leighton2010mcs).
+> **Definition 3 (Undirected graph)**  
+>
+> An **undirected graph** is a [graph](#def-graph-vertices-edges): its [edges](#def-graph-vertices-edges) have [endpoints](#def-graph-vertices-edges) but no start or end [\[3\]](#ref-wiktionary_undirected_graph).
+
+> **NOTE:**
+>
+> Trefor Bazett introduces graphs with the seven bridges of Konigsberg in [Intro to Graph Theory](https://www.youtube.com/watch?v=C7YrMRdLkqo) (6 min) [\[4\]](#ref-bazettdiscrete).
+>
+> Luvreet Sangha defines a graph in [7.1.1 What is a Graph?](https://www.youtube.com/watch?v=iUMN9BdAnKE) (8 min) [\[5\]](#ref-sangha2024discrete).
+>
+> MIT’s 6.042J introduces graphs and graph coloring in [Lecture 6: Graph Theory and Coloring](https://www.youtube.com/watch?v=h9wxtqoa1jY) (83 min) [\[6\]](#ref-leighton2010mcs).
 
 > **NOTE:**
 >
@@ -87,7 +98,7 @@ flowchart TB
 > E &= {\mathopen{}\left\{{\mathopen{}\left\{a, b\right\}\mathclose{}}, {\mathopen{}\left\{a, c\right\}\mathclose{}}, {\mathopen{}\left\{b, c\right\}\mathclose{}}, {\mathopen{}\left\{b, d\right\}\mathclose{}}, {\mathopen{}\left\{c, e\right\}\mathclose{}}, {\mathopen{}\left\{d, e\right\}\mathclose{}}, {\mathopen{}\left\{d, f\right\}\mathclose{}}, {\mathopen{}\left\{e, f\right\}\mathclose{}}\right\}\mathclose{}}.
 > \end{aligned}$$
 >
-> Here each edge is written as the set of its endpoints: the edge ${\mathopen{}\left\{b, d\right\}\mathclose{}}$ joins the vertices $b$ and $d$. [Figure 1](#fig-office) draws $G$. We call $G$ the *office graph*.
+> Here each edge is written as the set of its endpoints: the edge ${\mathopen{}\left\{b, d\right\}\mathclose{}}$ [joins](#def-edge-joins) the vertices $b$ and $d$. [Figure 1](#fig-office) draws $G$. We call $G$ the *office graph*.
 
 > **NOTE:**
 >
@@ -99,19 +110,19 @@ flowchart TB
 
 > **NOTE:**
 >
-> **Definition 2 (Loop)** A **[loop](https://en.wiktionary.org/wiki/loop)** [\[6\]](#ref-wikipedia_loop_graph_theory) is an edge of a graph ([Definition 1](#def-graph-vertices-edges)) that has only one endpoint. It joins that vertex to itself.
+> **Definition 4 (Loop)** A **[loop](https://en.wiktionary.org/wiki/loop)** [\[7\]](#ref-wikipedia_loop_graph_theory) is an edge of a graph ([Definition 1](#def-graph-vertices-edges)) that has only one endpoint. It joins that vertex to itself.
 
 > **NOTE:**
 >
-> **Definition 3 (Parallel edges)** Two different edges of a graph ([Definition 1](#def-graph-vertices-edges)) are **[parallel edges](https://en.wikipedia.org/wiki/Parallel_edges)** [\[7\]](#ref-wikipedia_multiple_edges) if they have the same set of endpoints.
+> **Definition 5 (Parallel edges)** Two different edges of a graph ([Definition 1](#def-graph-vertices-edges)) are **[parallel edges](https://en.wikipedia.org/wiki/Parallel_edges)** [\[8\]](#ref-wikipedia_multiple_edges) if they have the same set of endpoints.
 
 > **NOTE:**
 >
 > **Example 2 (A loop and two parallel edges)** The graph in [Figure 2](#fig-loop-parallel) has vertices $p$, $q$, $r$ and $s$, and five edges:
 >
-> - a loop ([Definition 2](#def-graph-loop)) at $p$;
+> - a loop ([Definition 4](#def-graph-loop)) at $p$;
 > - an edge joining $p$ and $q$;
-> - two parallel edges ([Definition 3](#def-parallel-edges)) joining $q$ and $r$;
+> - two parallel edges ([Definition 5](#def-parallel-edges)) joining $q$ and $r$;
 > - an edge joining $r$ and $s$.
 >
 > The two edges joining $q$ and $r$ have the same set of endpoints, ${\mathopen{}\left\{q, r\right\}\mathclose{}}$, so writing an edge as the set of its endpoints does not tell them apart. We name them instead, say $e_1$ and $e_2$, and say that each has endpoints $q$ and $r$.
@@ -122,9 +133,9 @@ flowchart TB
 
 > **NOTE:**
 >
-> **Example 3 (The bridges of Königsberg)** The city of Königsberg was built on four pieces of land, divided by a river, with seven bridges between them [\[8\]](#ref-wikipedia_seven_bridges_of_konigsberg). Name the pieces of land $A$, $B$, $C$ and $D$, where $A$ is an island. Two bridges joined $A$ and $B$, two joined $A$ and $C$, and one bridge joined each of the pairs ${\mathopen{}\left\{A, D\right\}\mathclose{}}$, ${\mathopen{}\left\{B, D\right\}\mathclose{}}$ and ${\mathopen{}\left\{C, D\right\}\mathclose{}}$.
+> **Example 3 (The bridges of Königsberg)** The city of Königsberg was built on four pieces of land, divided by a river, with seven bridges between them [\[9\]](#ref-wikipedia_seven_bridges_of_konigsberg). Name the pieces of land $A$, $B$, $C$ and $D$, where $A$ is an island. Two bridges joined $A$ and $B$, two joined $A$ and $C$, and one bridge joined each of the pairs ${\mathopen{}\left\{A, D\right\}\mathclose{}}$, ${\mathopen{}\left\{B, D\right\}\mathclose{}}$ and ${\mathopen{}\left\{C, D\right\}\mathclose{}}$.
 >
-> [Figure 3](#fig-konigsberg) draws the graph ([Definition 1](#def-graph-vertices-edges)) with a vertex for each piece of land and an edge for each bridge. It has two pairs of parallel edges ([Definition 3](#def-parallel-edges)), and no loops ([Definition 2](#def-graph-loop)).
+> [Figure 3](#fig-konigsberg) draws the graph ([Definition 1](#def-graph-vertices-edges)) with a vertex for each piece of land and an edge for each bridge. It has two pairs of parallel edges ([Definition 5](#def-parallel-edges)), and no loops ([Definition 4](#def-graph-loop)).
 >
 > [![Four points A, B, C and D. A is in the middle of a column, with B above and C below. Two curved lines join A and B, two curved lines join A and C, and single lines join A to D, B to D and C to D, where D is to the right.](../images/graphs-konigsberg.png)](../images/graphs-konigsberg.png "Figure 3: The bridges of Königsberg as a graph: a vertex for each piece of land, and an edge for each bridge.")
 >
@@ -132,13 +143,13 @@ flowchart TB
 
 > **NOTE:**
 >
-> **Definition 4 (Simple graph)** A graph ([Definition 1](#def-graph-vertices-edges)) is **simple** [\[2\]](#ref-wikipedia_graph_discrete_mathematics) if it has no loops ([Definition 2](#def-graph-loop)) and no parallel edges ([Definition 3](#def-parallel-edges)).
+> **Definition 6 (Simple graph)** A graph ([Definition 1](#def-graph-vertices-edges)) is **simple** [\[2\]](#ref-wikipedia_graph_discrete_mathematics) if it has no loops ([Definition 4](#def-graph-loop)) and no parallel edges ([Definition 5](#def-parallel-edges)).
 
 > **NOTE:**
 >
 > **Example 4 (Simple or not)**  
 >
-> - The office graph of [Example 1](#exm-office-graph) is simple ([Definition 4](#def-simple-graph)): each of its edges has two endpoints, and no two of its edges have the same endpoints.
+> - The office graph of [Example 1](#exm-office-graph) is simple ([Definition 6](#def-simple-graph)): each of its edges has two endpoints, and no two of its edges have the same endpoints.
 > - The graph of [Example 2](#exm-loop-parallel) is not simple, since it has a loop and two parallel edges.
 > - The bridge graph of [Example 3](#exm-konigsberg) is not simple, since it has parallel edges.
 >
@@ -146,19 +157,26 @@ flowchart TB
 
 > **NOTE:**
 >
-> **Definition 5 (Directed graph (digraph))**  
+> **Definition 7 (Directed graph (digraph))**  
 >
-> A **directed graph**, or **digraph**, $G$ is an [ordered pair](https://morrison-lab.github.io/mcs/chapters/cartesian-products.html#def-ordered-pair) $(V, E)$ of [sets](https://morrison-lab.github.io/mcs/chapters/sets.html#def-set), together with where each [edge](#def-graph-vertices-edges) starts and ends [\[9\]](#ref-wikipedia_directed_graph):
+> A **directed graph**, or **digraph**, $G$ is an [ordered pair](https://morrison-lab.github.io/mcs/chapters/cartesian-products.html#def-ordered-pair) of [sets](https://morrison-lab.github.io/mcs/chapters/sets.html#def-set), together with where each [edge](#def-graph-vertices-edges) starts and ends [\[10\]](#ref-wikipedia_directed_graph):
+>
+> $$G \stackrel{\text{def}}{=}(V, E)
+> \tag{2}$$
 >
 > - $V$ is a nonempty [finite set](https://morrison-lab.github.io/mcs/chapters/cardinality.html#def-finite-set) of [vertices](#def-graph-vertices-edges);
 > - $E$ is a finite set of edges;
 > - each edge has a vertex where it *starts* and a vertex where it *ends*.
->
-> An edge that starts at $u$ and ends at $v$ goes *from* $u$ *to* $v$. Two different edges of a directed graph are [parallel edges](#def-parallel-edges) if they start at the same vertex and end at the same vertex. When $G$ has no parallel edges, we [denote](https://morrison-lab.github.io/mcs/chapters/expressions-algorithms.html#def-denotes) each edge from $u$ to $v$ by the ordered pair $(u, v)$. An edge that starts and ends at the same vertex is a [loop](#def-graph-loop).
 
 > **NOTE:**
 >
-> **Example 5 (Links between web pages)** A small website has four pages: home, about, blog and contact. [Figure 4](#fig-web) draws the directed graph ([Definition 5](#def-directed-graph)) with a vertex for each page and an edge from page $u$ to page $v$ when $u$ links to $v$. Its edges are
+> **Definition 8 (Edge direction)**  
+>
+> An [edge](#def-graph-vertices-edges) of a [directed graph](#def-directed-graph) that starts at $u$ and ends at $v$ **goes from** $u$ to $v$. Two different edges of a directed graph are [parallel edges](#def-parallel-edges) if they start at the same [vertex](#def-graph-vertices-edges) and end at the same vertex. For a directed graph, this rule replaces the one that compares only their [sets](https://morrison-lab.github.io/mcs/chapters/sets.html#def-set) of [endpoints](#def-graph-vertices-edges). When a directed graph has no parallel edges, we [denote](https://morrison-lab.github.io/mcs/chapters/expressions-algorithms.html#def-denotes) each edge from $u$ to $v$ by the [ordered pair](https://morrison-lab.github.io/mcs/chapters/cartesian-products.html#def-ordered-pair) $(u, v)$. An edge that starts and ends at the same vertex is a [loop](#def-graph-loop).
+
+> **NOTE:**
+>
+> **Example 5 (Links between web pages)** A small website has four pages: home, about, blog and contact. [Figure 4](#fig-web) draws the directed graph ([Definition 7](#def-directed-graph)) with a vertex for each page and an edge [from](#def-edge-from-to) page $u$ to page $v$ when $u$ links to $v$. Its edges are
 >
 > $$\begin{aligned}
 > & (\text{home}, \text{about}), (\text{home}, \text{blog}), (\text{about}, \text{contact}),
@@ -174,7 +192,7 @@ flowchart TB
 
 > **NOTE:**
 >
-> *Remark 3* (Relations and directed graphs). Let $R$ be a [relation](../chapters/relations.llms.md#def-binary-relation) on a nonempty finite set $A$. The drawing of [Definition: Directed graph of a relation](../chapters/relations.llms.md#def-relation-digraph) draws the directed graph ([Definition 5](#def-directed-graph)) with vertex set $A$ and edge set $R$. That directed graph has no parallel edges, since $R$ is a set and has each pair at most once. Going the other way, the edges of a directed graph with no parallel edges form a relation on its vertex set. The links of [Example 5](#exm-web-links) form the relation “links to” on the set of four pages.
+> *Remark 3* (Relations and directed graphs). Let $R$ be a [relation](../chapters/relations.llms.md#def-binary-relation) on a nonempty finite set $A$. The drawing of [Definition: Directed graph of a relation](../chapters/relations.llms.md#def-relation-digraph) draws the directed graph ([Definition 7](#def-directed-graph)) with vertex set $A$ and edge set $R$. That directed graph has no parallel edges, since $R$ is a set and has each pair at most once. Going the other way, the edges of a directed graph with no parallel edges form a relation on its vertex set. The links of [Example 5](#exm-web-links) form the relation “links to” on the set of four pages.
 
 # 2 Degree
 
@@ -194,23 +212,23 @@ flowchart TB
 
 > **NOTE:**
 >
-> **Definition 6 (Adjacent vertices (neighbors))** Two vertices $u$ and $v$ of a graph ([Definition 1](#def-graph-vertices-edges)) are **adjacent**, or **neighbors**, if some edge has endpoints $u$ and $v$.
+> **Definition 9 (Adjacent vertices (neighbors))** Two vertices $u$ and $v$ of a graph ([Definition 1](#def-graph-vertices-edges)) are **adjacent**, or **neighbors**, if some edge has endpoints $u$ and $v$.
 
 > **NOTE:**
 >
-> **Example 6 (Neighbors in the office graph)** In the office graph ([Example 1](#exm-office-graph)), the neighbors ([Definition 6](#def-adjacent)) of $b$ are $a$, $c$ and $d$. The vertices $a$ and $f$ are not adjacent, since no edge has endpoints $a$ and $f$. In the graph of [Example 2](#exm-loop-parallel), the loop at $p$ makes $p$ adjacent to itself.
+> **Example 6 (Neighbors in the office graph)** In the office graph ([Example 1](#exm-office-graph)), the neighbors ([Definition 9](#def-adjacent)) of $b$ are $a$, $c$ and $d$. The vertices $a$ and $f$ are not adjacent, since no edge has endpoints $a$ and $f$. In the graph of [Example 2](#exm-loop-parallel), the loop at $p$ makes $p$ adjacent to itself.
 
 > **NOTE:**
 >
-> **Definition 7 (Incident)** An edge of a graph ([Definition 1](#def-graph-vertices-edges)) is **[incident](https://en.wiktionary.org/wiki/incident)** with each of its endpoints.
+> **Definition 10 (Incident)** An edge of a graph ([Definition 1](#def-graph-vertices-edges)) is **[incident](https://en.wiktionary.org/wiki/incident)** with each of its endpoints.
 
 > **NOTE:**
 >
-> **Example 7 (Edges at a vertex of the office graph)** In the office graph ([Example 1](#exm-office-graph)), the edges incident ([Definition 7](#def-incident)) with $e$ are ${\mathopen{}\left\{c, e\right\}\mathclose{}}$, ${\mathopen{}\left\{d, e\right\}\mathclose{}}$ and ${\mathopen{}\left\{e, f\right\}\mathclose{}}$. The edge ${\mathopen{}\left\{c, e\right\}\mathclose{}}$ is incident with $c$ and with $e$, and with no other vertex.
+> **Example 7 (Edges at a vertex of the office graph)** In the office graph ([Example 1](#exm-office-graph)), the edges incident ([Definition 10](#def-incident)) with $e$ are ${\mathopen{}\left\{c, e\right\}\mathclose{}}$, ${\mathopen{}\left\{d, e\right\}\mathclose{}}$ and ${\mathopen{}\left\{e, f\right\}\mathclose{}}$. The edge ${\mathopen{}\left\{c, e\right\}\mathclose{}}$ is incident with $c$ and with $e$, and with no other vertex.
 
 > **NOTE:**
 >
-> **Definition 8 (Neighborhood)** The **[neighborhood](https://en.wiktionary.org/wiki/neighborhood)** $N(v)$ of a vertex $v$ of a graph ([Definition 1](#def-graph-vertices-edges)) is the set of neighbors ([Definition 6](#def-adjacent)) of $v$.
+> **Definition 11 (Neighborhood)** The **[neighborhood](https://en.wiktionary.org/wiki/neighborhood)** $N(v)$ of a vertex $v$ of a graph ([Definition 1](#def-graph-vertices-edges)) is the set of neighbors ([Definition 9](#def-adjacent)) of $v$.
 
 > **NOTE:**
 >
@@ -218,15 +236,15 @@ flowchart TB
 >
 > $$N(p) = {\mathopen{}\left\{p, q\right\}\mathclose{}}, \qquad N(q) = {\mathopen{}\left\{p, r\right\}\mathclose{}}, \qquad N(r) = {\mathopen{}\left\{q, s\right\}\mathclose{}}, \qquad N(s) = {\mathopen{}\left\{r\right\}\mathclose{}}.$$
 >
-> The loop at $p$ puts $p$ in its own neighborhood ([Definition 8](#def-neighborhood)). The two parallel edges joining $q$ and $r$ put $r$ in $N(q)$ only once, since $N(q)$ is a set.
+> The loop at $p$ puts $p$ in its own neighborhood ([Definition 11](#def-neighborhood)). The two parallel edges joining $q$ and $r$ put $r$ in $N(q)$ only once, since $N(q)$ is a set.
 
 > **NOTE:**
 >
-> **Definition 9 (Degree)** The **[degree](https://en.wiktionary.org/wiki/degree)** $\deg(v)$ of a vertex $v$ of a graph ([Definition 1](#def-graph-vertices-edges)) [\[10\]](#ref-wikipedia_degree_graph_theory) is the number of edges that have $v$ as an endpoint, where each loop ([Definition 2](#def-graph-loop)) at $v$ counts twice.
+> **Definition 12 (Degree)** The **[degree](https://en.wiktionary.org/wiki/degree)** $\deg(v)$ of a vertex $v$ of a graph ([Definition 1](#def-graph-vertices-edges)) [\[11\]](#ref-wikipedia_degree_graph_theory) is the number of edges that have $v$ as an endpoint, where each loop ([Definition 4](#def-graph-loop)) at $v$ counts twice.
 
 > **NOTE:**
 >
-> **Example 9 (Degrees with a loop)** In the graph of [Example 2](#exm-loop-parallel) ([Figure 2](#fig-loop-parallel)), $\deg(p) = 2 + 1 = 3$ ([Definition 9](#def-degree)), since the loop at $p$ counts twice and one more edge joins $p$ to $q$. Both parallel edges ([Definition 3](#def-parallel-edges)) count at $q$ and at $r$, so
+> **Example 9 (Degrees with a loop)** In the graph of [Example 2](#exm-loop-parallel) ([Figure 2](#fig-loop-parallel)), $\deg(p) = 2 + 1 = 3$ ([Definition 12](#def-degree)), since the loop at $p$ counts twice and one more edge joins $p$ to $q$. Both parallel edges ([Definition 5](#def-parallel-edges)) count at $q$ and at $r$, so
 >
 > $$\deg(q) = 3, \quad \deg(r) = 3, \quad \deg(s) = 1.$$
 >
@@ -238,7 +256,7 @@ flowchart TB
 >
 > $$\sum_{v \in V} \deg(v) = 2 {\mathopen{}\left|E\right|\mathclose{}},$$
 >
-> where $\deg(v)$ is the degree ([Definition 9](#def-degree)) of $v$ and ${\mathopen{}\left|E\right|\mathclose{}}$ is the number of edges ([Definition 2 in Cardinality (Mathematics for Computational Sciences)](https://morrison-lab.github.io/mcs/chapters/cardinality.html#def-cardinality)). It is called the handshake theorem [\[11\]](#ref-wikipedia_handshaking_lemma) because, when the vertices are the people at a party and the edges are the handshakes between them, it says that the numbers of hands that the people shook add up to twice the number of handshakes.
+> where $\deg(v)$ is the degree ([Definition 12](#def-degree)) of $v$ and ${\mathopen{}\left|E\right|\mathclose{}}$ is the number of edges ([Definition 2 in Cardinality (Mathematics for Computational Sciences)](https://morrison-lab.github.io/mcs/chapters/cardinality.html#def-cardinality)). It is called the handshake theorem [\[12\]](#ref-wikipedia_handshaking_lemma) because, when the vertices are the people at a party and the edges are the handshakes between them, it says that the numbers of hands that the people shook add up to twice the number of handshakes.
 
 > **NOTE:**
 >
@@ -246,13 +264,13 @@ flowchart TB
 >
 > Counted edge by edge, each edge gives two ends, so there are $2 {\mathopen{}\left|E\right|\mathclose{}}$ ends.
 >
-> Counted vertex by vertex, the ends at $v$ are one end of each non-loop edge with endpoint $v$ and two ends of each loop at $v$. That is $\deg(v)$ ends, by [Definition 9](#def-degree), and each end is at exactly one vertex, so there are $\sum_{v \in V} \deg(v)$ ends.
+> Counted vertex by vertex, the ends at $v$ are one end of each non-loop edge with endpoint $v$ and two ends of each loop at $v$. That is $\deg(v)$ ends, by [Definition 12](#def-degree), and each end is at exactly one vertex, so there are $\sum_{v \in V} \deg(v)$ ends.
 >
 > The two counts count the same set, so they are equal.
 
 > **NOTE:**
 >
-> Trefor Bazett defines the degree of a vertex and proves a theorem about degrees in [Degree of Vertices](https://www.youtube.com/watch?v=WTNBNSUhSTY) (5 min) [\[3\]](#ref-bazettdiscrete).
+> Trefor Bazett defines the degree of a vertex and proves a theorem about degrees in [Degree of Vertices](https://www.youtube.com/watch?v=WTNBNSUhSTY) (5 min) [\[4\]](#ref-bazettdiscrete).
 
 > **NOTE:**
 >
@@ -260,7 +278,7 @@ flowchart TB
 
 > **NOTE:**
 >
-> **Corollary 1 (An even number of odd degrees)** Every graph ([Definition 1](#def-graph-vertices-edges)) has an even number of vertices of odd degree ([Definition 9](#def-degree)).
+> **Corollary 1 (An even number of odd degrees)** Every graph ([Definition 1](#def-graph-vertices-edges)) has an even number of vertices of odd degree ([Definition 12](#def-degree)).
 
 > **NOTE:**
 >
@@ -291,7 +309,7 @@ flowchart TB
 > **Theorem 2 (Every simple graph with at least two vertices has two vertices of the same degree)** Every [simple graph](#def-simple-graph) with at least two vertices has two different vertices with the same [degree](#def-degree). If $G = (V, E)$ is a simple graph with at least two vertices, then
 >
 > $$\exists u, v \in V : (u \ne v) \land (\deg(u) = \deg(v)).
-> \tag{1}$$
+> \tag{3}$$
 
 > **NOTE:**
 >
@@ -311,19 +329,19 @@ flowchart TB
 
 > **NOTE:**
 >
-> **Definition 10 (Out-degree)** The **[out-degree](https://en.wikipedia.org/wiki/Out-degree)** $\deg^+(v)$ of a vertex $v$ of a directed graph ([Definition 5](#def-directed-graph)) [\[9\]](#ref-wikipedia_directed_graph) is the number of edges that start at $v$.
+> **Definition 13 (Out-degree)** The **[out-degree](https://en.wikipedia.org/wiki/Out-degree)** $\deg^+(v)$ of a vertex $v$ of a directed graph ([Definition 7](#def-directed-graph)) [\[10\]](#ref-wikipedia_directed_graph) is the number of edges that start at $v$.
 
 > **NOTE:**
 >
-> **Definition 11 (In-degree)** The **[in-degree](https://en.wikipedia.org/wiki/In-degree)** $\deg^-(v)$ of a vertex $v$ of a directed graph ([Definition 5](#def-directed-graph)) [\[9\]](#ref-wikipedia_directed_graph) is the number of edges that end at $v$.
+> **Definition 14 (In-degree)** The **[in-degree](https://en.wikipedia.org/wiki/In-degree)** $\deg^-(v)$ of a vertex $v$ of a directed graph ([Definition 7](#def-directed-graph)) [\[10\]](#ref-wikipedia_directed_graph) is the number of edges that end at $v$.
 
 > **NOTE:**
 >
-> **Theorem 3 (Degrees in a directed graph)** For every directed graph $G = (V, E)$ ([Definition 5](#def-directed-graph)),
+> **Theorem 3 (Degrees in a directed graph)** For every directed graph $G = (V, E)$ ([Definition 7](#def-directed-graph)),
 >
 > $$\sum_{v \in V} \deg^+(v) = {\mathopen{}\left|E\right|\mathclose{}} = \sum_{v \in V} \deg^-(v),$$
 >
-> where $\deg^+$ is the out-degree ([Definition 10](#def-out-degree)) and $\deg^-$ is the in-degree ([Definition 11](#def-in-degree)).
+> where $\deg^+$ is the out-degree ([Definition 13](#def-out-degree)) and $\deg^-$ is the in-degree ([Definition 14](#def-in-degree)).
 
 > **NOTE:**
 >
@@ -338,7 +356,7 @@ flowchart TB
 > | Out-degree $\deg^+$ |  2   |   1   |  3   |    1    |  7  |
 > | In-degree $\deg^-$  |  2   |   1   |  2   |    2    |  7  |
 >
-> Both rows add up to 7, the number of edges, as [Theorem 3](#thm-directed-degrees) says. The loop at blog counts once in its out-degree ([Definition 10](#def-out-degree)) and once in its in-degree ([Definition 11](#def-in-degree)).
+> Both rows add up to 7, the number of edges, as [Theorem 3](#thm-directed-degrees) says. The loop at blog counts once in its out-degree ([Definition 13](#def-out-degree)) and once in its in-degree ([Definition 14](#def-in-degree)).
 
 What builds on this page in CSCI 201: arrows lead from this page's topics, in bold, to later topics. A solid arrow joins two CSCI 201 topics in the order the notes teach them. A dashed arrow is an inferred link: the later topic uses the earlier one, but no syllabus or catalog description links them. See the [full topic map](https://morrison-lab.github.io/csci201/chapters/topic-map.html).
 
@@ -378,16 +396,19 @@ flowchart TB
 # Definitions on this page
 
 - [Definition 1 (Graph)](#def-graph-vertices-edges)
-- [Definition 2 (Loop)](#def-graph-loop)
-- [Definition 3 (Parallel edges)](#def-parallel-edges)
-- [Definition 4 (Simple graph)](#def-simple-graph)
-- [Definition 5 (Directed graph (digraph))](#def-directed-graph)
-- [Definition 6 (Adjacent vertices (neighbors))](#def-adjacent)
-- [Definition 7 (Incident)](#def-incident)
-- [Definition 8 (Neighborhood)](#def-neighborhood)
-- [Definition 9 (Degree)](#def-degree)
-- [Definition 10 (Out-degree)](#def-out-degree)
-- [Definition 11 (In-degree)](#def-in-degree)
+- [Definition 2 (Joins)](#def-edge-joins)
+- [Definition 3 (Undirected graph)](#def-undirected-graph)
+- [Definition 4 (Loop)](#def-graph-loop)
+- [Definition 5 (Parallel edges)](#def-parallel-edges)
+- [Definition 6 (Simple graph)](#def-simple-graph)
+- [Definition 7 (Directed graph (digraph))](#def-directed-graph)
+- [Definition 8 (Edge direction)](#def-edge-from-to)
+- [Definition 9 (Adjacent vertices (neighbors))](#def-adjacent)
+- [Definition 10 (Incident)](#def-incident)
+- [Definition 11 (Neighborhood)](#def-neighborhood)
+- [Definition 12 (Degree)](#def-degree)
+- [Definition 13 (Out-degree)](#def-out-degree)
+- [Definition 14 (In-degree)](#def-in-degree)
 
 # References
 
@@ -401,37 +422,41 @@ Wikipedia contributors, “Graph (discrete mathematics) — Wikipedia, the free 
 
 \[3\]
 
-T. Bazett, “Discrete math (full course: Sets, logic, proofs, probability, graph theory, etc).” YouTube playlist. Available: <https://www.youtube.com/playlist?list=PLHXZ9OQGMqxersk8fUxiUMSIx0DBqsKZS>
+Wiktionary contributors, “Undirected graph — Wiktionary, the free dictionary.” 2026. Available: <https://en.wiktionary.org/wiki/undirected_graph>
 
 \[4\]
 
-L. Sangha, “Discrete math (full course), math 51, santa clara university.” YouTube playlist, 2024. Available: <https://www.youtube.com/playlist?list=PLShth7hrtLHOsT1pv0cvxP00rq1m6vETw>
+T. Bazett, “Discrete math (full course: Sets, logic, proofs, probability, graph theory, etc).” YouTube playlist. Available: <https://www.youtube.com/playlist?list=PLHXZ9OQGMqxersk8fUxiUMSIx0DBqsKZS>
 
 \[5\]
 
-T. Leighton and M. van Dijk, “6.042J mathematics for computer science, fall 2010: Video lectures.” MIT OpenCourseWare, 2010. Available: <https://ocw.mit.edu/courses/6-042j-mathematics-for-computer-science-fall-2010/video_galleries/video-lectures/>
+L. Sangha, “Discrete math (full course), math 51, santa clara university.” YouTube playlist, 2024. Available: <https://www.youtube.com/playlist?list=PLShth7hrtLHOsT1pv0cvxP00rq1m6vETw>
 
 \[6\]
 
-Wikipedia contributors, “Loop (graph theory) — Wikipedia, the free encyclopedia.” 2026. Available: <https://en.wikipedia.org/wiki/Loop_(graph_theory)>
+T. Leighton and M. van Dijk, “6.042J mathematics for computer science, fall 2010: Video lectures.” MIT OpenCourseWare, 2010. Available: <https://ocw.mit.edu/courses/6-042j-mathematics-for-computer-science-fall-2010/video_galleries/video-lectures/>
 
 \[7\]
 
-Wikipedia contributors, “Multiple edges — Wikipedia, the free encyclopedia.” 2026. Available: <https://en.wikipedia.org/wiki/Multiple_edges>
+Wikipedia contributors, “Loop (graph theory) — Wikipedia, the free encyclopedia.” 2026. Available: <https://en.wikipedia.org/wiki/Loop_(graph_theory)>
 
 \[8\]
 
-Wikipedia contributors, “Seven bridges of Königsberg — Wikipedia, the free encyclopedia.” 2026. Available: <https://en.wikipedia.org/wiki/Seven_Bridges_of_K%C3%B6nigsberg>
+Wikipedia contributors, “Multiple edges — Wikipedia, the free encyclopedia.” 2026. Available: <https://en.wikipedia.org/wiki/Multiple_edges>
 
 \[9\]
 
-Wikipedia contributors, “Directed graph — Wikipedia, the free encyclopedia.” 2026. Available: <https://en.wikipedia.org/wiki/Directed_graph>
+Wikipedia contributors, “Seven bridges of Königsberg — Wikipedia, the free encyclopedia.” 2026. Available: <https://en.wikipedia.org/wiki/Seven_Bridges_of_K%C3%B6nigsberg>
 
 \[10\]
 
-Wikipedia contributors, “Degree (graph theory) — Wikipedia, the free encyclopedia.” 2026. Available: <https://en.wikipedia.org/wiki/Degree_(graph_theory)>
+Wikipedia contributors, “Directed graph — Wikipedia, the free encyclopedia.” 2026. Available: <https://en.wikipedia.org/wiki/Directed_graph>
 
 \[11\]
+
+Wikipedia contributors, “Degree (graph theory) — Wikipedia, the free encyclopedia.” 2026. Available: <https://en.wikipedia.org/wiki/Degree_(graph_theory)>
+
+\[12\]
 
 Wikipedia contributors, “Handshaking lemma — Wikipedia, the free encyclopedia.” 2026. Available: <https://en.wikipedia.org/wiki/Handshaking_lemma>
 

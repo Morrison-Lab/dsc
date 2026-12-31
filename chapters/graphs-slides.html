@@ -277,7 +277,7 @@
 <div class="quarto-title-authors">
 </div>
 
-  <p class="date">Last modified: 2026-12-30 16:53:34 (PST)</p>
+  <p class="date">Last modified: 2026-12-30 18:15:46 (PST)</p>
 </section>
 <section class="slide level2">
 
@@ -337,23 +337,38 @@ Figure&nbsp;1: The computers and cables of <a href="#/exr-office-cables" class="
 <section class="slide level2">
 
 <div id="def-graph-vertices-edges" class="theorem definition">
-<p><span class="theorem-title"><strong>Definition 1 (Graph)</strong></span> &nbsp;</p>
-<!-- def-prose-ok: the opening sentence names the pair $(V, E)$; a display of it would push the slide past one screen until the div is split (dsc#141) -->
-<p>A <strong>graph</strong> <span class="math inline">\(G\)</span> is an <a href="https://morrison-lab.github.io/mcs/chapters/cartesian-products.html#def-ordered-pair" class="cross-site-xref">ordered pair</a> <span class="math inline">\((V, E)\)</span> of <a href="https://morrison-lab.github.io/mcs/chapters/sets.html#def-set" class="cross-site-xref">sets</a>, together with the endpoints of each edge <span class="citation" data-cites="wiktionary_graph wikipedia_graph_discrete_mathematics"><a href="#/references" role="doc-biblioref" onclick="">[1]</a>, <a href="#/references" role="doc-biblioref" onclick="">[2]</a></span>:</p>
+<p><span class="theorem-title"><strong>Definition 1 (Graph)</strong></span> A <strong>graph</strong> <span class="math inline">\(G\)</span> is an <a href="https://morrison-lab.github.io/mcs/chapters/cartesian-products.html#def-ordered-pair" class="cross-site-xref">ordered pair</a> of <a href="https://morrison-lab.github.io/mcs/chapters/sets.html#def-set" class="cross-site-xref">sets</a>, together with the endpoints of each edge <span class="citation" data-cites="wiktionary_graph wikipedia_graph_discrete_mathematics"><a href="#/references" role="doc-biblioref" onclick="">[1]</a>, <a href="#/references" role="doc-biblioref" onclick="">[2]</a></span>:</p>
+<p><span id="eq-graph-vertices-edges"><span class="math display">\[
+G \stackrel{\text{def}}{=}(V, E)
+\tag{1}\]</span></span></p>
 <ul>
 <li><span class="math inline">\(V\)</span> is a nonempty <a href="https://morrison-lab.github.io/mcs/chapters/cardinality.html#def-finite-set" class="cross-site-xref">finite set</a>, whose <a href="https://morrison-lab.github.io/mcs/chapters/sets.html#def-element" class="cross-site-xref">elements</a> are called the <em>vertices</em> of <span class="math inline">\(G\)</span>; <!-- check-informal-definitions: allow: the vertex and edge sets are parts of the pair this div defines, and the pages link #def-graph-vertices-edges for them --></li>
 <li><span class="math inline">\(E\)</span> is a finite set, whose elements are called the <em>edges</em> of <span class="math inline">\(G\)</span>; <!-- check-informal-definitions: allow: the vertex and edge sets are parts of the pair this div defines, and the pages link #def-graph-vertices-edges for them --></li>
 <li>each edge has a set of one or two vertices, called the <em>endpoints</em> of the edge.</li>
 </ul>
-<p>An edge <em>joins</em> its endpoints. To stress that its edges have no direction, <span class="math inline">\(G\)</span> is also called an <em>undirected</em> graph.</p>
+</div>
+</section>
+<section class="slide level2">
+
+<div id="def-edge-joins" class="theorem definition">
+<p><span class="theorem-title"><strong>Definition 2 (Joins)</strong></span> &nbsp;</p>
+<!-- def-prose-ok: "joins" names how an edge relates to its endpoints, which has no formula of its own -->
+<!-- no-figure: the office graph example below draws edges joining their endpoints -->
+<p>An <a href="#/def-graph-vertices-edges">edge</a> of a <a href="#/def-graph-vertices-edges">graph</a> is said to <strong>join</strong> its <a href="#/def-graph-vertices-edges">endpoints</a>.</p>
+</div>
+<div id="def-undirected-graph" class="theorem definition">
+<p><span class="theorem-title"><strong>Definition 3 (Undirected graph)</strong></span> &nbsp;</p>
+<!-- def-prose-ok: an undirected graph is another name for a graph, whose pair the graph definition displays -->
+<!-- no-figure: the office graph example below draws an undirected graph -->
+<p>An <strong>undirected graph</strong> is a <a href="#/def-graph-vertices-edges">graph</a>: its <a href="#/def-graph-vertices-edges">edges</a> have <a href="#/def-graph-vertices-edges">endpoints</a> but no start or end <span class="citation" data-cites="wiktionary_undirected_graph"><a href="#/references" role="doc-biblioref" onclick="">[3]</a></span>.</p>
 </div>
 </section>
 <section class="slide level2">
 
 <div class="videos">
-<p>Trefor Bazett introduces graphs with the seven bridges of Konigsberg in <a href="https://www.youtube.com/watch?v=C7YrMRdLkqo">Intro to Graph Theory</a> (6 min) <span class="citation" data-cites="bazettdiscrete"><a href="#/references" role="doc-biblioref" onclick="">[3]</a></span>.</p>
-<p>Luvreet Sangha defines a graph in <a href="https://www.youtube.com/watch?v=iUMN9BdAnKE">7.1.1 What is a Graph?</a> (8 min) <span class="citation" data-cites="sangha2024discrete"><a href="#/references" role="doc-biblioref" onclick="">[4]</a></span>.</p>
-<p>MIT’s 6.042J introduces graphs and graph coloring in <a href="https://www.youtube.com/watch?v=h9wxtqoa1jY">Lecture 6: Graph Theory and Coloring</a> (83 min) <span class="citation" data-cites="leighton2010mcs"><a href="#/references" role="doc-biblioref" onclick="">[5]</a></span>.</p>
+<p>Trefor Bazett introduces graphs with the seven bridges of Konigsberg in <a href="https://www.youtube.com/watch?v=C7YrMRdLkqo">Intro to Graph Theory</a> (6 min) <span class="citation" data-cites="bazettdiscrete"><a href="#/references" role="doc-biblioref" onclick="">[4]</a></span>.</p>
+<p>Luvreet Sangha defines a graph in <a href="https://www.youtube.com/watch?v=iUMN9BdAnKE">7.1.1 What is a Graph?</a> (8 min) <span class="citation" data-cites="sangha2024discrete"><a href="#/references" role="doc-biblioref" onclick="">[5]</a></span>.</p>
+<p>MIT’s 6.042J introduces graphs and graph coloring in <a href="https://www.youtube.com/watch?v=h9wxtqoa1jY">Lecture 6: Graph Theory and Coloring</a> (83 min) <span class="citation" data-cites="leighton2010mcs"><a href="#/references" role="doc-biblioref" onclick="">[6]</a></span>.</p>
 </div>
 </section>
 <section class="slide level2">
@@ -367,7 +382,7 @@ V &amp;= {\mathopen{}\left\{a, b, c, d, e, f\right\}\mathclose{}},
 E &amp;= {\mathopen{}\left\{{\mathopen{}\left\{a, b\right\}\mathclose{}}, {\mathopen{}\left\{a, c\right\}\mathclose{}}, {\mathopen{}\left\{b, c\right\}\mathclose{}}, {\mathopen{}\left\{b, d\right\}\mathclose{}}, {\mathopen{}\left\{c, e\right\}\mathclose{}}, {\mathopen{}\left\{d, e\right\}\mathclose{}}, {\mathopen{}\left\{d, f\right\}\mathclose{}}, {\mathopen{}\left\{e, f\right\}\mathclose{}}\right\}\mathclose{}}.
 \end{aligned}
 \]</span></p>
-<p>Here each edge is written as the set of its endpoints: the edge <span class="math inline">\({\mathopen{}\left\{b, d\right\}\mathclose{}}\)</span> joins the vertices <span class="math inline">\(b\)</span> and <span class="math inline">\(d\)</span>. <a href="#/fig-office" class="quarto-xref">Figure&nbsp;1</a> draws <span class="math inline">\(G\)</span>. We call <span class="math inline">\(G\)</span> the <em>office graph</em>.</p>
+<p>Here each edge is written as the set of its endpoints: the edge <span class="math inline">\({\mathopen{}\left\{b, d\right\}\mathclose{}}\)</span> <a href="#/def-edge-joins">joins</a> the vertices <span class="math inline">\(b\)</span> and <span class="math inline">\(d\)</span>. <a href="#/fig-office" class="quarto-xref">Figure&nbsp;1</a> draws <span class="math inline">\(G\)</span>. We call <span class="math inline">\(G\)</span> the <em>office graph</em>.</p>
 </div>
 </section>
 <section class="slide level2">
@@ -385,13 +400,13 @@ E &amp;= {\mathopen{}\left\{{\mathopen{}\left\{a, b\right\}\mathclose{}}, {\math
 <section class="slide level2">
 
 <div id="def-graph-loop" class="theorem definition">
-<p><span class="theorem-title"><strong>Definition 2 (Loop)</strong></span> A <strong><a href="https://en.wiktionary.org/wiki/loop">loop</a></strong> <span class="citation" data-cites="wikipedia_loop_graph_theory"><a href="#/references" role="doc-biblioref" onclick="">[6]</a></span> is an edge of a graph (<a href="#/def-graph-vertices-edges" class="quarto-xref">Definition&nbsp;1</a>) that has only one endpoint. It joins that vertex to itself.</p>
+<p><span class="theorem-title"><strong>Definition 4 (Loop)</strong></span> A <strong><a href="https://en.wiktionary.org/wiki/loop">loop</a></strong> <span class="citation" data-cites="wikipedia_loop_graph_theory"><a href="#/references" role="doc-biblioref" onclick="">[7]</a></span> is an edge of a graph (<a href="#/def-graph-vertices-edges" class="quarto-xref">Definition&nbsp;1</a>) that has only one endpoint. It joins that vertex to itself.</p>
 </div>
 </section>
 <section class="slide level2">
 
 <div id="def-parallel-edges" class="theorem definition">
-<p><span class="theorem-title"><strong>Definition 3 (Parallel edges)</strong></span> Two different edges of a graph (<a href="#/def-graph-vertices-edges" class="quarto-xref">Definition&nbsp;1</a>) are <strong><a href="https://en.wikipedia.org/wiki/Parallel_edges">parallel edges</a></strong> <span class="citation" data-cites="wikipedia_multiple_edges"><a href="#/references" role="doc-biblioref" onclick="">[7]</a></span> if they have the same set of endpoints.</p>
+<p><span class="theorem-title"><strong>Definition 5 (Parallel edges)</strong></span> Two different edges of a graph (<a href="#/def-graph-vertices-edges" class="quarto-xref">Definition&nbsp;1</a>) are <strong><a href="https://en.wikipedia.org/wiki/Parallel_edges">parallel edges</a></strong> <span class="citation" data-cites="wikipedia_multiple_edges"><a href="#/references" role="doc-biblioref" onclick="">[8]</a></span> if they have the same set of endpoints.</p>
 </div>
 </section>
 <section class="slide level2">
@@ -399,9 +414,9 @@ E &amp;= {\mathopen{}\left\{{\mathopen{}\left\{a, b\right\}\mathclose{}}, {\math
 <div id="exm-loop-parallel" class="theorem example">
 <p><span class="theorem-title"><strong>Example 2 (A loop and two parallel edges)</strong></span> The graph in <a href="#/fig-loop-parallel" class="quarto-xref">Figure&nbsp;2</a> has vertices <span class="math inline">\(p\)</span>, <span class="math inline">\(q\)</span>, <span class="math inline">\(r\)</span> and <span class="math inline">\(s\)</span>, and five edges:</p>
 <ul>
-<li>a loop (<a href="#/def-graph-loop" class="quarto-xref">Definition&nbsp;2</a>) at <span class="math inline">\(p\)</span>;</li>
+<li>a loop (<a href="#/def-graph-loop" class="quarto-xref">Definition&nbsp;4</a>) at <span class="math inline">\(p\)</span>;</li>
 <li>an edge joining <span class="math inline">\(p\)</span> and <span class="math inline">\(q\)</span>;</li>
-<li>two parallel edges (<a href="#/def-parallel-edges" class="quarto-xref">Definition&nbsp;3</a>) joining <span class="math inline">\(q\)</span> and <span class="math inline">\(r\)</span>;</li>
+<li>two parallel edges (<a href="#/def-parallel-edges" class="quarto-xref">Definition&nbsp;5</a>) joining <span class="math inline">\(q\)</span> and <span class="math inline">\(r\)</span>;</li>
 <li>an edge joining <span class="math inline">\(r\)</span> and <span class="math inline">\(s\)</span>.</li>
 </ul>
 <p>The two edges joining <span class="math inline">\(q\)</span> and <span class="math inline">\(r\)</span> have the same set of endpoints, <span class="math inline">\({\mathopen{}\left\{q, r\right\}\mathclose{}}\)</span>, so writing an edge as the set of its endpoints does not tell them apart. We name them instead, say <span class="math inline">\(e_1\)</span> and <span class="math inline">\(e_2\)</span>, and say that each has endpoints <span class="math inline">\(q\)</span> and <span class="math inline">\(r\)</span>.</p>
@@ -420,8 +435,8 @@ Figure&nbsp;2: A graph with a loop at <span class="math inline">\(p\)</span> and
 <section class="slide level2">
 
 <div id="exm-konigsberg" class="theorem example">
-<p><span class="theorem-title"><strong>Example 3 (The bridges of Königsberg)</strong></span> The city of Königsberg was built on four pieces of land, divided by a river, with seven bridges between them <span class="citation" data-cites="wikipedia_seven_bridges_of_konigsberg"><a href="#/references" role="doc-biblioref" onclick="">[8]</a></span>. Name the pieces of land <span class="math inline">\(A\)</span>, <span class="math inline">\(B\)</span>, <span class="math inline">\(C\)</span> and <span class="math inline">\(D\)</span>, where <span class="math inline">\(A\)</span> is an island. Two bridges joined <span class="math inline">\(A\)</span> and <span class="math inline">\(B\)</span>, two joined <span class="math inline">\(A\)</span> and <span class="math inline">\(C\)</span>, and one bridge joined each of the pairs <span class="math inline">\({\mathopen{}\left\{A, D\right\}\mathclose{}}\)</span>, <span class="math inline">\({\mathopen{}\left\{B, D\right\}\mathclose{}}\)</span> and <span class="math inline">\({\mathopen{}\left\{C, D\right\}\mathclose{}}\)</span>.</p>
-<p><a href="#/fig-konigsberg" class="quarto-xref">Figure&nbsp;3</a> draws the graph (<a href="#/def-graph-vertices-edges" class="quarto-xref">Definition&nbsp;1</a>) with a vertex for each piece of land and an edge for each bridge. It has two pairs of parallel edges (<a href="#/def-parallel-edges" class="quarto-xref">Definition&nbsp;3</a>), and no loops (<a href="#/def-graph-loop" class="quarto-xref">Definition&nbsp;2</a>).</p>
+<p><span class="theorem-title"><strong>Example 3 (The bridges of Königsberg)</strong></span> The city of Königsberg was built on four pieces of land, divided by a river, with seven bridges between them <span class="citation" data-cites="wikipedia_seven_bridges_of_konigsberg"><a href="#/references" role="doc-biblioref" onclick="">[9]</a></span>. Name the pieces of land <span class="math inline">\(A\)</span>, <span class="math inline">\(B\)</span>, <span class="math inline">\(C\)</span> and <span class="math inline">\(D\)</span>, where <span class="math inline">\(A\)</span> is an island. Two bridges joined <span class="math inline">\(A\)</span> and <span class="math inline">\(B\)</span>, two joined <span class="math inline">\(A\)</span> and <span class="math inline">\(C\)</span>, and one bridge joined each of the pairs <span class="math inline">\({\mathopen{}\left\{A, D\right\}\mathclose{}}\)</span>, <span class="math inline">\({\mathopen{}\left\{B, D\right\}\mathclose{}}\)</span> and <span class="math inline">\({\mathopen{}\left\{C, D\right\}\mathclose{}}\)</span>.</p>
+<p><a href="#/fig-konigsberg" class="quarto-xref">Figure&nbsp;3</a> draws the graph (<a href="#/def-graph-vertices-edges" class="quarto-xref">Definition&nbsp;1</a>) with a vertex for each piece of land and an edge for each bridge. It has two pairs of parallel edges (<a href="#/def-parallel-edges" class="quarto-xref">Definition&nbsp;5</a>), and no loops (<a href="#/def-graph-loop" class="quarto-xref">Definition&nbsp;4</a>).</p>
 <div id="fig-konigsberg" class="quarto-float quarto-figure quarto-figure-center" alt="Four points A, B, C and D. A is in the middle of a column, with B above and C below. Two curved lines join A and B, two curved lines join A and C, and single lines join A to D, B to D and C to D, where D is to the right.">
 <figure class="quarto-float quarto-float-fig">
 <figcaption class="quarto-float-caption-top quarto-float-caption quarto-float-fig" id="fig-konigsberg-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
@@ -437,7 +452,7 @@ Figure&nbsp;3: The bridges of Königsberg as a graph: a vertex for each piece of
 <section class="slide level2">
 
 <div id="def-simple-graph" class="theorem definition">
-<p><span class="theorem-title"><strong>Definition 4 (Simple graph)</strong></span> A graph (<a href="#/def-graph-vertices-edges" class="quarto-xref">Definition&nbsp;1</a>) is <strong>simple</strong> <span class="citation" data-cites="wikipedia_graph_discrete_mathematics"><a href="#/references" role="doc-biblioref" onclick="">[2]</a></span> if it has no loops (<a href="#/def-graph-loop" class="quarto-xref">Definition&nbsp;2</a>) and no parallel edges (<a href="#/def-parallel-edges" class="quarto-xref">Definition&nbsp;3</a>).</p>
+<p><span class="theorem-title"><strong>Definition 6 (Simple graph)</strong></span> A graph (<a href="#/def-graph-vertices-edges" class="quarto-xref">Definition&nbsp;1</a>) is <strong>simple</strong> <span class="citation" data-cites="wikipedia_graph_discrete_mathematics"><a href="#/references" role="doc-biblioref" onclick="">[2]</a></span> if it has no loops (<a href="#/def-graph-loop" class="quarto-xref">Definition&nbsp;4</a>) and no parallel edges (<a href="#/def-parallel-edges" class="quarto-xref">Definition&nbsp;5</a>).</p>
 </div>
 </section>
 <section class="slide level2">
@@ -445,7 +460,7 @@ Figure&nbsp;3: The bridges of Königsberg as a graph: a vertex for each piece of
 <div id="exm-simple-graph" class="theorem example">
 <p><span class="theorem-title"><strong>Example 4 (Simple or not)</strong></span> &nbsp;</p>
 <ul>
-<li>The office graph of <a href="#/exm-office-graph" class="quarto-xref">Example&nbsp;1</a> is simple (<a href="#/def-simple-graph" class="quarto-xref">Definition&nbsp;4</a>): each of its edges has two endpoints, and no two of its edges have the same endpoints.</li>
+<li>The office graph of <a href="#/exm-office-graph" class="quarto-xref">Example&nbsp;1</a> is simple (<a href="#/def-simple-graph" class="quarto-xref">Definition&nbsp;6</a>): each of its edges has two endpoints, and no two of its edges have the same endpoints.</li>
 <li>The graph of <a href="#/exm-loop-parallel" class="quarto-xref">Example&nbsp;2</a> is not simple, since it has a loop and two parallel edges.</li>
 <li>The bridge graph of <a href="#/exm-konigsberg" class="quarto-xref">Example&nbsp;3</a> is not simple, since it has parallel edges.</li>
 </ul>
@@ -455,22 +470,32 @@ Figure&nbsp;3: The bridges of Königsberg as a graph: a vertex for each piece of
 <section class="slide level2">
 
 <div id="def-directed-graph" class="theorem definition">
-<p><span class="theorem-title"><strong>Definition 5 (Directed graph (digraph))</strong></span> &nbsp;</p>
-<!-- def-prose-ok: the opening sentence names the pair $(V, E)$; a display of it would push the slide past one screen until the div is split (dsc#141) -->
+<p><span class="theorem-title"><strong>Definition 7 (Directed graph (digraph))</strong></span> &nbsp;</p>
 <!-- local-definition-ok: this is the structure of vertices and edges; def-relation-digraph is the drawing of a relation, defined earlier on the Relations page -->
-<p>A <strong>directed graph</strong>, or <strong>digraph</strong>, <span class="math inline">\(G\)</span> is an <a href="https://morrison-lab.github.io/mcs/chapters/cartesian-products.html#def-ordered-pair" class="cross-site-xref">ordered pair</a> <span class="math inline">\((V, E)\)</span> of <a href="https://morrison-lab.github.io/mcs/chapters/sets.html#def-set" class="cross-site-xref">sets</a>, together with where each <a href="#/def-graph-vertices-edges">edge</a> starts and ends <span class="citation" data-cites="wikipedia_directed_graph"><a href="#/references" role="doc-biblioref" onclick="">[9]</a></span>:</p>
+<p>A <strong>directed graph</strong>, or <strong>digraph</strong>, <span class="math inline">\(G\)</span> is an <a href="https://morrison-lab.github.io/mcs/chapters/cartesian-products.html#def-ordered-pair" class="cross-site-xref">ordered pair</a> of <a href="https://morrison-lab.github.io/mcs/chapters/sets.html#def-set" class="cross-site-xref">sets</a>, together with where each <a href="#/def-graph-vertices-edges">edge</a> starts and ends <span class="citation" data-cites="wikipedia_directed_graph"><a href="#/references" role="doc-biblioref" onclick="">[10]</a></span>:</p>
+<p><span id="eq-directed-graph"><span class="math display">\[
+G \stackrel{\text{def}}{=}(V, E)
+\tag{2}\]</span></span></p>
 <ul>
 <li><span class="math inline">\(V\)</span> is a nonempty <a href="https://morrison-lab.github.io/mcs/chapters/cardinality.html#def-finite-set" class="cross-site-xref">finite set</a> of <a href="#/def-graph-vertices-edges">vertices</a>;</li>
 <li><span class="math inline">\(E\)</span> is a finite set of edges;</li>
 <li>each edge has a vertex where it <em>starts</em> and a vertex where it <em>ends</em>.</li>
 </ul>
-<p>An edge that starts at <span class="math inline">\(u\)</span> and ends at <span class="math inline">\(v\)</span> goes <em>from</em> <span class="math inline">\(u\)</span> <em>to</em> <span class="math inline">\(v\)</span>. Two different edges of a directed graph are <a href="#/def-parallel-edges">parallel edges</a> if they start at the same vertex and end at the same vertex. When <span class="math inline">\(G\)</span> has no parallel edges, we <a href="https://morrison-lab.github.io/mcs/chapters/expressions-algorithms.html#def-denotes" class="cross-site-xref">denote</a> each edge from <span class="math inline">\(u\)</span> to <span class="math inline">\(v\)</span> by the ordered pair <span class="math inline">\((u, v)\)</span>. An edge that starts and ends at the same vertex is a <a href="#/def-graph-loop">loop</a>.</p>
+</div>
+</section>
+<section class="slide level2">
+
+<div id="def-edge-from-to" class="theorem definition">
+<p><span class="theorem-title"><strong>Definition 8 (Edge direction)</strong></span> &nbsp;</p>
+<!-- def-prose-ok: "goes from u to v" names where an edge starts and ends, which has no formula of its own -->
+<!-- no-figure: the web links example below draws edges that go from one page to another -->
+<p>An <a href="#/def-graph-vertices-edges">edge</a> of a <a href="#/def-directed-graph">directed graph</a> that starts at <span class="math inline">\(u\)</span> and ends at <span class="math inline">\(v\)</span> <strong>goes from</strong> <span class="math inline">\(u\)</span> to <span class="math inline">\(v\)</span>. Two different edges of a directed graph are <a href="#/def-parallel-edges">parallel edges</a> if they start at the same <a href="#/def-graph-vertices-edges">vertex</a> and end at the same vertex. For a directed graph, this rule replaces the one that compares only their <a href="https://morrison-lab.github.io/mcs/chapters/sets.html#def-set" class="cross-site-xref">sets</a> of <a href="#/def-graph-vertices-edges">endpoints</a>. When a directed graph has no parallel edges, we <a href="https://morrison-lab.github.io/mcs/chapters/expressions-algorithms.html#def-denotes" class="cross-site-xref">denote</a> each edge from <span class="math inline">\(u\)</span> to <span class="math inline">\(v\)</span> by the <a href="https://morrison-lab.github.io/mcs/chapters/cartesian-products.html#def-ordered-pair" class="cross-site-xref">ordered pair</a> <span class="math inline">\((u, v)\)</span>. An edge that starts and ends at the same vertex is a <a href="#/def-graph-loop">loop</a>.</p>
 </div>
 </section>
 <section class="slide level2">
 
 <div id="exm-web-links" class="theorem example">
-<p><span class="theorem-title"><strong>Example 5 (Links between web pages)</strong></span> A small website has four pages: home, about, blog and contact. <a href="#/fig-web" class="quarto-xref">Figure&nbsp;4</a> draws the directed graph (<a href="#/def-directed-graph" class="quarto-xref">Definition&nbsp;5</a>) with a vertex for each page and an edge from page <span class="math inline">\(u\)</span> to page <span class="math inline">\(v\)</span> when <span class="math inline">\(u\)</span> links to <span class="math inline">\(v\)</span>. Its edges are</p>
+<p><span class="theorem-title"><strong>Example 5 (Links between web pages)</strong></span> A small website has four pages: home, about, blog and contact. <a href="#/fig-web" class="quarto-xref">Figure&nbsp;4</a> draws the directed graph (<a href="#/def-directed-graph" class="quarto-xref">Definition&nbsp;7</a>) with a vertex for each page and an edge <a href="#/def-edge-from-to">from</a> page <span class="math inline">\(u\)</span> to page <span class="math inline">\(v\)</span> when <span class="math inline">\(u\)</span> links to <span class="math inline">\(v\)</span>. Its edges are</p>
 <p><span class="math display">\[
 \begin{aligned}
 &amp; (\text{home}, \text{about}), (\text{home}, \text{blog}), (\text{about}, \text{contact}),
@@ -494,7 +519,7 @@ Figure&nbsp;4: The links between the four pages of a website.
 <section class="slide level2">
 
 <div id="rem-relation-digraph-graph" class="proof remark">
-<p><span class="proof-title"><em>Remark 3</em> (Relations and directed graphs). </span>Let <span class="math inline">\(R\)</span> be a <a href="../chapters/relations.html#def-binary-relation">relation</a> on a nonempty finite set <span class="math inline">\(A\)</span>. The drawing of <a href="../chapters/relations.html#def-relation-digraph">Definition: Directed graph of a relation</a> draws the directed graph (<a href="#/def-directed-graph" class="quarto-xref">Definition&nbsp;5</a>) with vertex set <span class="math inline">\(A\)</span> and edge set <span class="math inline">\(R\)</span>. That directed graph has no parallel edges, since <span class="math inline">\(R\)</span> is a set and has each pair at most once. Going the other way, the edges of a directed graph with no parallel edges form a relation on its vertex set. The links of <a href="#/exm-web-links" class="quarto-xref">Example&nbsp;5</a> form the relation “links to” on the set of four pages.</p>
+<p><span class="proof-title"><em>Remark 3</em> (Relations and directed graphs). </span>Let <span class="math inline">\(R\)</span> be a <a href="../chapters/relations.html#def-binary-relation">relation</a> on a nonempty finite set <span class="math inline">\(A\)</span>. The drawing of <a href="../chapters/relations.html#def-relation-digraph">Definition: Directed graph of a relation</a> draws the directed graph (<a href="#/def-directed-graph" class="quarto-xref">Definition&nbsp;7</a>) with vertex set <span class="math inline">\(A\)</span> and edge set <span class="math inline">\(R\)</span>. That directed graph has no parallel edges, since <span class="math inline">\(R\)</span> is a set and has each pair at most once. Going the other way, the edges of a directed graph with no parallel edges form a relation on its vertex set. The links of <a href="#/exm-web-links" class="quarto-xref">Example&nbsp;5</a> form the relation “links to” on the set of four pages.</p>
 </div>
 </section></section>
 <section>
@@ -542,31 +567,31 @@ Figure&nbsp;4: The links between the four pages of a website.
 <section class="slide level2">
 
 <div id="def-adjacent" class="theorem definition">
-<p><span class="theorem-title"><strong>Definition 6 (Adjacent vertices (neighbors))</strong></span> Two vertices <span class="math inline">\(u\)</span> and <span class="math inline">\(v\)</span> of a graph (<a href="#/def-graph-vertices-edges" class="quarto-xref">Definition&nbsp;1</a>) are <strong>adjacent</strong>, or <strong>neighbors</strong>, if some edge has endpoints <span class="math inline">\(u\)</span> and <span class="math inline">\(v\)</span>.</p>
+<p><span class="theorem-title"><strong>Definition 9 (Adjacent vertices (neighbors))</strong></span> Two vertices <span class="math inline">\(u\)</span> and <span class="math inline">\(v\)</span> of a graph (<a href="#/def-graph-vertices-edges" class="quarto-xref">Definition&nbsp;1</a>) are <strong>adjacent</strong>, or <strong>neighbors</strong>, if some edge has endpoints <span class="math inline">\(u\)</span> and <span class="math inline">\(v\)</span>.</p>
 </div>
 </section>
 <section class="slide level2">
 
 <div id="exm-adjacent" class="theorem example">
-<p><span class="theorem-title"><strong>Example 6 (Neighbors in the office graph)</strong></span> In the office graph (<a href="#/exm-office-graph" class="quarto-xref">Example&nbsp;1</a>), the neighbors (<a href="#/def-adjacent" class="quarto-xref">Definition&nbsp;6</a>) of <span class="math inline">\(b\)</span> are <span class="math inline">\(a\)</span>, <span class="math inline">\(c\)</span> and <span class="math inline">\(d\)</span>. The vertices <span class="math inline">\(a\)</span> and <span class="math inline">\(f\)</span> are not adjacent, since no edge has endpoints <span class="math inline">\(a\)</span> and <span class="math inline">\(f\)</span>. In the graph of <a href="#/exm-loop-parallel" class="quarto-xref">Example&nbsp;2</a>, the loop at <span class="math inline">\(p\)</span> makes <span class="math inline">\(p\)</span> adjacent to itself.</p>
+<p><span class="theorem-title"><strong>Example 6 (Neighbors in the office graph)</strong></span> In the office graph (<a href="#/exm-office-graph" class="quarto-xref">Example&nbsp;1</a>), the neighbors (<a href="#/def-adjacent" class="quarto-xref">Definition&nbsp;9</a>) of <span class="math inline">\(b\)</span> are <span class="math inline">\(a\)</span>, <span class="math inline">\(c\)</span> and <span class="math inline">\(d\)</span>. The vertices <span class="math inline">\(a\)</span> and <span class="math inline">\(f\)</span> are not adjacent, since no edge has endpoints <span class="math inline">\(a\)</span> and <span class="math inline">\(f\)</span>. In the graph of <a href="#/exm-loop-parallel" class="quarto-xref">Example&nbsp;2</a>, the loop at <span class="math inline">\(p\)</span> makes <span class="math inline">\(p\)</span> adjacent to itself.</p>
 </div>
 </section>
 <section class="slide level2">
 
 <div id="def-incident" class="theorem definition">
-<p><span class="theorem-title"><strong>Definition 7 (Incident)</strong></span> An edge of a graph (<a href="#/def-graph-vertices-edges" class="quarto-xref">Definition&nbsp;1</a>) is <strong><a href="https://en.wiktionary.org/wiki/incident">incident</a></strong> with each of its endpoints.</p>
+<p><span class="theorem-title"><strong>Definition 10 (Incident)</strong></span> An edge of a graph (<a href="#/def-graph-vertices-edges" class="quarto-xref">Definition&nbsp;1</a>) is <strong><a href="https://en.wiktionary.org/wiki/incident">incident</a></strong> with each of its endpoints.</p>
 </div>
 </section>
 <section class="slide level2">
 
 <div id="exm-incident" class="theorem example">
-<p><span class="theorem-title"><strong>Example 7 (Edges at a vertex of the office graph)</strong></span> In the office graph (<a href="#/exm-office-graph" class="quarto-xref">Example&nbsp;1</a>), the edges incident (<a href="#/def-incident" class="quarto-xref">Definition&nbsp;7</a>) with <span class="math inline">\(e\)</span> are <span class="math inline">\({\mathopen{}\left\{c, e\right\}\mathclose{}}\)</span>, <span class="math inline">\({\mathopen{}\left\{d, e\right\}\mathclose{}}\)</span> and <span class="math inline">\({\mathopen{}\left\{e, f\right\}\mathclose{}}\)</span>. The edge <span class="math inline">\({\mathopen{}\left\{c, e\right\}\mathclose{}}\)</span> is incident with <span class="math inline">\(c\)</span> and with <span class="math inline">\(e\)</span>, and with no other vertex.</p>
+<p><span class="theorem-title"><strong>Example 7 (Edges at a vertex of the office graph)</strong></span> In the office graph (<a href="#/exm-office-graph" class="quarto-xref">Example&nbsp;1</a>), the edges incident (<a href="#/def-incident" class="quarto-xref">Definition&nbsp;10</a>) with <span class="math inline">\(e\)</span> are <span class="math inline">\({\mathopen{}\left\{c, e\right\}\mathclose{}}\)</span>, <span class="math inline">\({\mathopen{}\left\{d, e\right\}\mathclose{}}\)</span> and <span class="math inline">\({\mathopen{}\left\{e, f\right\}\mathclose{}}\)</span>. The edge <span class="math inline">\({\mathopen{}\left\{c, e\right\}\mathclose{}}\)</span> is incident with <span class="math inline">\(c\)</span> and with <span class="math inline">\(e\)</span>, and with no other vertex.</p>
 </div>
 </section>
 <section class="slide level2">
 
 <div id="def-neighborhood" class="theorem definition">
-<p><span class="theorem-title"><strong>Definition 8 (Neighborhood)</strong></span> The <strong><a href="https://en.wiktionary.org/wiki/neighborhood">neighborhood</a></strong> <span class="math inline">\(N(v)\)</span> of a vertex <span class="math inline">\(v\)</span> of a graph (<a href="#/def-graph-vertices-edges" class="quarto-xref">Definition&nbsp;1</a>) is the set of neighbors (<a href="#/def-adjacent" class="quarto-xref">Definition&nbsp;6</a>) of <span class="math inline">\(v\)</span>.</p>
+<p><span class="theorem-title"><strong>Definition 11 (Neighborhood)</strong></span> The <strong><a href="https://en.wiktionary.org/wiki/neighborhood">neighborhood</a></strong> <span class="math inline">\(N(v)\)</span> of a vertex <span class="math inline">\(v\)</span> of a graph (<a href="#/def-graph-vertices-edges" class="quarto-xref">Definition&nbsp;1</a>) is the set of neighbors (<a href="#/def-adjacent" class="quarto-xref">Definition&nbsp;9</a>) of <span class="math inline">\(v\)</span>.</p>
 </div>
 </section>
 <section class="slide level2">
@@ -576,19 +601,19 @@ Figure&nbsp;4: The links between the four pages of a website.
 <p><span class="math display">\[
 N(p) = {\mathopen{}\left\{p, q\right\}\mathclose{}}, \qquad N(q) = {\mathopen{}\left\{p, r\right\}\mathclose{}}, \qquad N(r) = {\mathopen{}\left\{q, s\right\}\mathclose{}}, \qquad N(s) = {\mathopen{}\left\{r\right\}\mathclose{}}.
 \]</span></p>
-<p>The loop at <span class="math inline">\(p\)</span> puts <span class="math inline">\(p\)</span> in its own neighborhood (<a href="#/def-neighborhood" class="quarto-xref">Definition&nbsp;8</a>). The two parallel edges joining <span class="math inline">\(q\)</span> and <span class="math inline">\(r\)</span> put <span class="math inline">\(r\)</span> in <span class="math inline">\(N(q)\)</span> only once, since <span class="math inline">\(N(q)\)</span> is a set.</p>
+<p>The loop at <span class="math inline">\(p\)</span> puts <span class="math inline">\(p\)</span> in its own neighborhood (<a href="#/def-neighborhood" class="quarto-xref">Definition&nbsp;11</a>). The two parallel edges joining <span class="math inline">\(q\)</span> and <span class="math inline">\(r\)</span> put <span class="math inline">\(r\)</span> in <span class="math inline">\(N(q)\)</span> only once, since <span class="math inline">\(N(q)\)</span> is a set.</p>
 </div>
 </section>
 <section class="slide level2">
 
 <div id="def-degree" class="theorem definition">
-<p><span class="theorem-title"><strong>Definition 9 (Degree)</strong></span> The <strong><a href="https://en.wiktionary.org/wiki/degree">degree</a></strong> <span class="math inline">\(\deg(v)\)</span> of a vertex <span class="math inline">\(v\)</span> of a graph (<a href="#/def-graph-vertices-edges" class="quarto-xref">Definition&nbsp;1</a>) <span class="citation" data-cites="wikipedia_degree_graph_theory"><a href="#/references" role="doc-biblioref" onclick="">[10]</a></span> is the number of edges that have <span class="math inline">\(v\)</span> as an endpoint, where each loop (<a href="#/def-graph-loop" class="quarto-xref">Definition&nbsp;2</a>) at <span class="math inline">\(v\)</span> counts twice.</p>
+<p><span class="theorem-title"><strong>Definition 12 (Degree)</strong></span> The <strong><a href="https://en.wiktionary.org/wiki/degree">degree</a></strong> <span class="math inline">\(\deg(v)\)</span> of a vertex <span class="math inline">\(v\)</span> of a graph (<a href="#/def-graph-vertices-edges" class="quarto-xref">Definition&nbsp;1</a>) <span class="citation" data-cites="wikipedia_degree_graph_theory"><a href="#/references" role="doc-biblioref" onclick="">[11]</a></span> is the number of edges that have <span class="math inline">\(v\)</span> as an endpoint, where each loop (<a href="#/def-graph-loop" class="quarto-xref">Definition&nbsp;4</a>) at <span class="math inline">\(v\)</span> counts twice.</p>
 </div>
 </section>
 <section class="slide level2">
 
 <div id="exm-degree" class="theorem example">
-<p><span class="theorem-title"><strong>Example 9 (Degrees with a loop)</strong></span> In the graph of <a href="#/exm-loop-parallel" class="quarto-xref">Example&nbsp;2</a> (<a href="#/fig-loop-parallel" class="quarto-xref">Figure&nbsp;2</a>), <span class="math inline">\(\deg(p) = 2 + 1 = 3\)</span> (<a href="#/def-degree" class="quarto-xref">Definition&nbsp;9</a>), since the loop at <span class="math inline">\(p\)</span> counts twice and one more edge joins <span class="math inline">\(p\)</span> to <span class="math inline">\(q\)</span>. Both parallel edges (<a href="#/def-parallel-edges" class="quarto-xref">Definition&nbsp;3</a>) count at <span class="math inline">\(q\)</span> and at <span class="math inline">\(r\)</span>, so</p>
+<p><span class="theorem-title"><strong>Example 9 (Degrees with a loop)</strong></span> In the graph of <a href="#/exm-loop-parallel" class="quarto-xref">Example&nbsp;2</a> (<a href="#/fig-loop-parallel" class="quarto-xref">Figure&nbsp;2</a>), <span class="math inline">\(\deg(p) = 2 + 1 = 3\)</span> (<a href="#/def-degree" class="quarto-xref">Definition&nbsp;12</a>), since the loop at <span class="math inline">\(p\)</span> counts twice and one more edge joins <span class="math inline">\(p\)</span> to <span class="math inline">\(q\)</span>. Both parallel edges (<a href="#/def-parallel-edges" class="quarto-xref">Definition&nbsp;5</a>) count at <span class="math inline">\(q\)</span> and at <span class="math inline">\(r\)</span>, so</p>
 <p><span class="math display">\[
 \deg(q) = 3, \quad \deg(r) = 3, \quad \deg(s) = 1.
 \]</span></p>
@@ -602,13 +627,13 @@ N(p) = {\mathopen{}\left\{p, q\right\}\mathclose{}}, \qquad N(q) = {\mathopen{}\
 <p><span class="math display">\[
 \sum_{v \in V} \deg(v) = 2 {\mathopen{}\left|E\right|\mathclose{}},
 \]</span></p>
-<p>where <span class="math inline">\(\deg(v)\)</span> is the degree (<a href="#/def-degree" class="quarto-xref">Definition&nbsp;9</a>) of <span class="math inline">\(v\)</span> and <span class="math inline">\({\mathopen{}\left|E\right|\mathclose{}}\)</span> is the number of edges (<a href="https://morrison-lab.github.io/mcs/chapters/cardinality.html#def-cardinality" class="cross-site-xref">Definition&nbsp;2 in Cardinality (Mathematics for Computational Sciences)</a>). It is called the handshake theorem <span class="citation" data-cites="wikipedia_handshaking_lemma"><a href="#/references" role="doc-biblioref" onclick="">[11]</a></span> because, when the vertices are the people at a party and the edges are the handshakes between them, it says that the numbers of hands that the people shook add up to twice the number of handshakes.</p>
+<p>where <span class="math inline">\(\deg(v)\)</span> is the degree (<a href="#/def-degree" class="quarto-xref">Definition&nbsp;12</a>) of <span class="math inline">\(v\)</span> and <span class="math inline">\({\mathopen{}\left|E\right|\mathclose{}}\)</span> is the number of edges (<a href="https://morrison-lab.github.io/mcs/chapters/cardinality.html#def-cardinality" class="cross-site-xref">Definition&nbsp;2 in Cardinality (Mathematics for Computational Sciences)</a>). It is called the handshake theorem <span class="citation" data-cites="wikipedia_handshaking_lemma"><a href="#/references" role="doc-biblioref" onclick="">[12]</a></span> because, when the vertices are the people at a party and the edges are the handshakes between them, it says that the numbers of hands that the people shook add up to twice the number of handshakes.</p>
 </div>
 </section>
 <section class="slide level2">
 
 <div class="videos">
-<p>Trefor Bazett defines the degree of a vertex and proves a theorem about degrees in <a href="https://www.youtube.com/watch?v=WTNBNSUhSTY">Degree of Vertices</a> (5 min) <span class="citation" data-cites="bazettdiscrete"><a href="#/references" role="doc-biblioref" onclick="">[3]</a></span>.</p>
+<p>Trefor Bazett defines the degree of a vertex and proves a theorem about degrees in <a href="https://www.youtube.com/watch?v=WTNBNSUhSTY">Degree of Vertices</a> (5 min) <span class="citation" data-cites="bazettdiscrete"><a href="#/references" role="doc-biblioref" onclick="">[4]</a></span>.</p>
 </div>
 </section>
 <section class="slide level2">
@@ -620,7 +645,7 @@ N(p) = {\mathopen{}\left\{p, q\right\}\mathclose{}}, \qquad N(q) = {\mathopen{}\
 <section class="slide level2">
 
 <div id="cor-odd-degree" class="theorem corollary">
-<p><span class="theorem-title"><strong>Corollary 1 (An even number of odd degrees)</strong></span> Every graph (<a href="#/def-graph-vertices-edges" class="quarto-xref">Definition&nbsp;1</a>) has an even number of vertices of odd degree (<a href="#/def-degree" class="quarto-xref">Definition&nbsp;9</a>).</p>
+<p><span class="theorem-title"><strong>Corollary 1 (An even number of odd degrees)</strong></span> Every graph (<a href="#/def-graph-vertices-edges" class="quarto-xref">Definition&nbsp;1</a>) has an even number of vertices of odd degree (<a href="#/def-degree" class="quarto-xref">Definition&nbsp;12</a>).</p>
 </div>
 </section>
 <section class="slide level2">
@@ -649,7 +674,7 @@ N(p) = {\mathopen{}\left\{p, q\right\}\mathclose{}}, \qquad N(q) = {\mathopen{}\
 <p><span class="theorem-title"><strong>Theorem 2 (Every simple graph with at least two vertices has two vertices of the same degree)</strong></span> Every <a href="#/def-simple-graph">simple graph</a> with at least two vertices has two different vertices with the same <a href="#/def-degree">degree</a>. If <span class="math inline">\(G = (V, E)\)</span> is a simple graph with at least two vertices, then</p>
 <p><span id="eq-same-degree"><span class="math display">\[
 \exists u, v \in V : (u \ne v) \land (\deg(u) = \deg(v)).
-\tag{1}\]</span></span></p>
+\tag{3}\]</span></span></p>
 </div>
 </section>
 <section class="slide level2">
@@ -679,23 +704,23 @@ Figure&nbsp;5: A <a href="#/def-graph-vertices-edges">graph</a> that is not <a h
 <section class="slide level2">
 
 <div id="def-out-degree" class="theorem definition">
-<p><span class="theorem-title"><strong>Definition 10 (Out-degree)</strong></span> The <strong><a href="https://en.wikipedia.org/wiki/Out-degree">out-degree</a></strong> <span class="math inline">\(\deg^+(v)\)</span> of a vertex <span class="math inline">\(v\)</span> of a directed graph (<a href="#/def-directed-graph" class="quarto-xref">Definition&nbsp;5</a>) <span class="citation" data-cites="wikipedia_directed_graph"><a href="#/references" role="doc-biblioref" onclick="">[9]</a></span> is the number of edges that start at <span class="math inline">\(v\)</span>.</p>
+<p><span class="theorem-title"><strong>Definition 13 (Out-degree)</strong></span> The <strong><a href="https://en.wikipedia.org/wiki/Out-degree">out-degree</a></strong> <span class="math inline">\(\deg^+(v)\)</span> of a vertex <span class="math inline">\(v\)</span> of a directed graph (<a href="#/def-directed-graph" class="quarto-xref">Definition&nbsp;7</a>) <span class="citation" data-cites="wikipedia_directed_graph"><a href="#/references" role="doc-biblioref" onclick="">[10]</a></span> is the number of edges that start at <span class="math inline">\(v\)</span>.</p>
 </div>
 </section>
 <section class="slide level2">
 
 <div id="def-in-degree" class="theorem definition">
-<p><span class="theorem-title"><strong>Definition 11 (In-degree)</strong></span> The <strong><a href="https://en.wikipedia.org/wiki/In-degree">in-degree</a></strong> <span class="math inline">\(\deg^-(v)\)</span> of a vertex <span class="math inline">\(v\)</span> of a directed graph (<a href="#/def-directed-graph" class="quarto-xref">Definition&nbsp;5</a>) <span class="citation" data-cites="wikipedia_directed_graph"><a href="#/references" role="doc-biblioref" onclick="">[9]</a></span> is the number of edges that end at <span class="math inline">\(v\)</span>.</p>
+<p><span class="theorem-title"><strong>Definition 14 (In-degree)</strong></span> The <strong><a href="https://en.wikipedia.org/wiki/In-degree">in-degree</a></strong> <span class="math inline">\(\deg^-(v)\)</span> of a vertex <span class="math inline">\(v\)</span> of a directed graph (<a href="#/def-directed-graph" class="quarto-xref">Definition&nbsp;7</a>) <span class="citation" data-cites="wikipedia_directed_graph"><a href="#/references" role="doc-biblioref" onclick="">[10]</a></span> is the number of edges that end at <span class="math inline">\(v\)</span>.</p>
 </div>
 </section>
 <section class="slide level2">
 
 <div id="thm-directed-degrees" class="theorem">
-<p><span class="theorem-title"><strong>Theorem 3 (Degrees in a directed graph)</strong></span> For every directed graph <span class="math inline">\(G = (V, E)\)</span> (<a href="#/def-directed-graph" class="quarto-xref">Definition&nbsp;5</a>),</p>
+<p><span class="theorem-title"><strong>Theorem 3 (Degrees in a directed graph)</strong></span> For every directed graph <span class="math inline">\(G = (V, E)\)</span> (<a href="#/def-directed-graph" class="quarto-xref">Definition&nbsp;7</a>),</p>
 <p><span class="math display">\[
 \sum_{v \in V} \deg^+(v) = {\mathopen{}\left|E\right|\mathclose{}} = \sum_{v \in V} \deg^-(v),
 \]</span></p>
-<p>where <span class="math inline">\(\deg^+\)</span> is the out-degree (<a href="#/def-out-degree" class="quarto-xref">Definition&nbsp;10</a>) and <span class="math inline">\(\deg^-\)</span> is the in-degree (<a href="#/def-in-degree" class="quarto-xref">Definition&nbsp;11</a>).</p>
+<p>where <span class="math inline">\(\deg^+\)</span> is the out-degree (<a href="#/def-out-degree" class="quarto-xref">Definition&nbsp;13</a>) and <span class="math inline">\(\deg^-\)</span> is the in-degree (<a href="#/def-in-degree" class="quarto-xref">Definition&nbsp;14</a>).</p>
 </div>
 </section>
 <section class="slide level2">
@@ -732,7 +757,7 @@ Figure&nbsp;5: A <a href="#/def-graph-vertices-edges">graph</a> that is not <a h
 </tr>
 </tbody>
 </table>
-<p>Both rows add up to 7, the number of edges, as <a href="#/thm-directed-degrees" class="quarto-xref">Theorem&nbsp;3</a> says. The loop at blog counts once in its out-degree (<a href="#/def-out-degree" class="quarto-xref">Definition&nbsp;10</a>) and once in its in-degree (<a href="#/def-in-degree" class="quarto-xref">Definition&nbsp;11</a>).</p>
+<p>Both rows add up to 7, the number of edges, as <a href="#/thm-directed-degrees" class="quarto-xref">Theorem&nbsp;3</a> says. The loop at blog counts once in its out-degree (<a href="#/def-out-degree" class="quarto-xref">Definition&nbsp;13</a>) and once in its in-degree (<a href="#/def-in-degree" class="quarto-xref">Definition&nbsp;14</a>).</p>
 </div>
 </section></section>
 <section>
@@ -749,32 +774,35 @@ Figure&nbsp;5: A <a href="#/def-graph-vertices-edges">graph</a> that is not <a h
 <div id="ref-wikipedia_graph_discrete_mathematics" class="csl-entry" role="listitem">
 <div class="csl-left-margin">[2] </div><div class="csl-right-inline">Wikipedia contributors, <span>“Graph (discrete mathematics) — <span>Wikipedia</span><span>,</span> the free encyclopedia.”</span> 2026. Available: <a href="https://en.wikipedia.org/wiki/Graph_(discrete_mathematics)">https://en.wikipedia.org/wiki/Graph_(discrete_mathematics)</a></div>
 </div>
+<div id="ref-wiktionary_undirected_graph" class="csl-entry" role="listitem">
+<div class="csl-left-margin">[3] </div><div class="csl-right-inline">Wiktionary contributors, <span>“Undirected graph — <span>Wiktionary</span><span>,</span> the free dictionary.”</span> 2026. Available: <a href="https://en.wiktionary.org/wiki/undirected_graph">https://en.wiktionary.org/wiki/undirected_graph</a></div>
+</div>
 <div id="ref-bazettdiscrete" class="csl-entry" role="listitem">
-<div class="csl-left-margin">[3] </div><div class="csl-right-inline">T. Bazett, <span>“Discrete math (full course: Sets, logic, proofs, probability, graph theory, etc).”</span> YouTube playlist. Available: <a href="https://www.youtube.com/playlist?list=PLHXZ9OQGMqxersk8fUxiUMSIx0DBqsKZS">https://www.youtube.com/playlist?list=PLHXZ9OQGMqxersk8fUxiUMSIx0DBqsKZS</a></div>
+<div class="csl-left-margin">[4] </div><div class="csl-right-inline">T. Bazett, <span>“Discrete math (full course: Sets, logic, proofs, probability, graph theory, etc).”</span> YouTube playlist. Available: <a href="https://www.youtube.com/playlist?list=PLHXZ9OQGMqxersk8fUxiUMSIx0DBqsKZS">https://www.youtube.com/playlist?list=PLHXZ9OQGMqxersk8fUxiUMSIx0DBqsKZS</a></div>
 </div>
 <div id="ref-sangha2024discrete" class="csl-entry" role="listitem">
-<div class="csl-left-margin">[4] </div><div class="csl-right-inline">L. Sangha, <span>“Discrete math (full course), math 51, santa clara university.”</span> YouTube playlist, 2024. Available: <a href="https://www.youtube.com/playlist?list=PLShth7hrtLHOsT1pv0cvxP00rq1m6vETw">https://www.youtube.com/playlist?list=PLShth7hrtLHOsT1pv0cvxP00rq1m6vETw</a></div>
+<div class="csl-left-margin">[5] </div><div class="csl-right-inline">L. Sangha, <span>“Discrete math (full course), math 51, santa clara university.”</span> YouTube playlist, 2024. Available: <a href="https://www.youtube.com/playlist?list=PLShth7hrtLHOsT1pv0cvxP00rq1m6vETw">https://www.youtube.com/playlist?list=PLShth7hrtLHOsT1pv0cvxP00rq1m6vETw</a></div>
 </div>
 <div id="ref-leighton2010mcs" class="csl-entry" role="listitem">
-<div class="csl-left-margin">[5] </div><div class="csl-right-inline"><span class="nocase">T. Leighton and M. van Dijk</span>, <span>“6.042J mathematics for computer science, fall 2010: Video lectures.”</span> MIT OpenCourseWare, 2010. Available: <a href="https://ocw.mit.edu/courses/6-042j-mathematics-for-computer-science-fall-2010/video_galleries/video-lectures/">https://ocw.mit.edu/courses/6-042j-mathematics-for-computer-science-fall-2010/video_galleries/video-lectures/</a></div>
+<div class="csl-left-margin">[6] </div><div class="csl-right-inline"><span class="nocase">T. Leighton and M. van Dijk</span>, <span>“6.042J mathematics for computer science, fall 2010: Video lectures.”</span> MIT OpenCourseWare, 2010. Available: <a href="https://ocw.mit.edu/courses/6-042j-mathematics-for-computer-science-fall-2010/video_galleries/video-lectures/">https://ocw.mit.edu/courses/6-042j-mathematics-for-computer-science-fall-2010/video_galleries/video-lectures/</a></div>
 </div>
 <div id="ref-wikipedia_loop_graph_theory" class="csl-entry" role="listitem">
-<div class="csl-left-margin">[6] </div><div class="csl-right-inline">Wikipedia contributors, <span>“Loop (graph theory) — <span>Wikipedia</span><span>,</span> the free encyclopedia.”</span> 2026. Available: <a href="https://en.wikipedia.org/wiki/Loop_(graph_theory)">https://en.wikipedia.org/wiki/Loop_(graph_theory)</a></div>
+<div class="csl-left-margin">[7] </div><div class="csl-right-inline">Wikipedia contributors, <span>“Loop (graph theory) — <span>Wikipedia</span><span>,</span> the free encyclopedia.”</span> 2026. Available: <a href="https://en.wikipedia.org/wiki/Loop_(graph_theory)">https://en.wikipedia.org/wiki/Loop_(graph_theory)</a></div>
 </div>
 <div id="ref-wikipedia_multiple_edges" class="csl-entry" role="listitem">
-<div class="csl-left-margin">[7] </div><div class="csl-right-inline">Wikipedia contributors, <span>“Multiple edges — <span>Wikipedia</span><span>,</span> the free encyclopedia.”</span> 2026. Available: <a href="https://en.wikipedia.org/wiki/Multiple_edges">https://en.wikipedia.org/wiki/Multiple_edges</a></div>
+<div class="csl-left-margin">[8] </div><div class="csl-right-inline">Wikipedia contributors, <span>“Multiple edges — <span>Wikipedia</span><span>,</span> the free encyclopedia.”</span> 2026. Available: <a href="https://en.wikipedia.org/wiki/Multiple_edges">https://en.wikipedia.org/wiki/Multiple_edges</a></div>
 </div>
 <div id="ref-wikipedia_seven_bridges_of_konigsberg" class="csl-entry" role="listitem">
-<div class="csl-left-margin">[8] </div><div class="csl-right-inline">Wikipedia contributors, <span>“Seven bridges of <span class="nocase">K<span class="nocase">ö</span>nigsberg</span> — <span>Wikipedia</span><span>,</span> the free encyclopedia.”</span> 2026. Available: <a href="https://en.wikipedia.org/wiki/Seven_Bridges_of_K%C3%B6nigsberg">https://en.wikipedia.org/wiki/Seven_Bridges_of_K%C3%B6nigsberg</a></div>
+<div class="csl-left-margin">[9] </div><div class="csl-right-inline">Wikipedia contributors, <span>“Seven bridges of <span class="nocase">K<span class="nocase">ö</span>nigsberg</span> — <span>Wikipedia</span><span>,</span> the free encyclopedia.”</span> 2026. Available: <a href="https://en.wikipedia.org/wiki/Seven_Bridges_of_K%C3%B6nigsberg">https://en.wikipedia.org/wiki/Seven_Bridges_of_K%C3%B6nigsberg</a></div>
 </div>
 <div id="ref-wikipedia_directed_graph" class="csl-entry" role="listitem">
-<div class="csl-left-margin">[9] </div><div class="csl-right-inline">Wikipedia contributors, <span>“Directed graph — <span>Wikipedia</span><span>,</span> the free encyclopedia.”</span> 2026. Available: <a href="https://en.wikipedia.org/wiki/Directed_graph">https://en.wikipedia.org/wiki/Directed_graph</a></div>
+<div class="csl-left-margin">[10] </div><div class="csl-right-inline">Wikipedia contributors, <span>“Directed graph — <span>Wikipedia</span><span>,</span> the free encyclopedia.”</span> 2026. Available: <a href="https://en.wikipedia.org/wiki/Directed_graph">https://en.wikipedia.org/wiki/Directed_graph</a></div>
 </div>
 <div id="ref-wikipedia_degree_graph_theory" class="csl-entry" role="listitem">
-<div class="csl-left-margin">[10] </div><div class="csl-right-inline">Wikipedia contributors, <span>“Degree (graph theory) — <span>Wikipedia</span><span>,</span> the free encyclopedia.”</span> 2026. Available: <a href="https://en.wikipedia.org/wiki/Degree_(graph_theory)">https://en.wikipedia.org/wiki/Degree_(graph_theory)</a></div>
+<div class="csl-left-margin">[11] </div><div class="csl-right-inline">Wikipedia contributors, <span>“Degree (graph theory) — <span>Wikipedia</span><span>,</span> the free encyclopedia.”</span> 2026. Available: <a href="https://en.wikipedia.org/wiki/Degree_(graph_theory)">https://en.wikipedia.org/wiki/Degree_(graph_theory)</a></div>
 </div>
 <div id="ref-wikipedia_handshaking_lemma" class="csl-entry" role="listitem">
-<div class="csl-left-margin">[11] </div><div class="csl-right-inline">Wikipedia contributors, <span>“Handshaking lemma — <span>Wikipedia</span><span>,</span> the free encyclopedia.”</span> 2026. Available: <a href="https://en.wikipedia.org/wiki/Handshaking_lemma">https://en.wikipedia.org/wiki/Handshaking_lemma</a></div>
+<div class="csl-left-margin">[12] </div><div class="csl-right-inline">Wikipedia contributors, <span>“Handshaking lemma — <span>Wikipedia</span><span>,</span> the free encyclopedia.”</span> 2026. Available: <a href="https://en.wikipedia.org/wiki/Handshaking_lemma">https://en.wikipedia.org/wiki/Handshaking_lemma</a></div>
 </div>
 </div>
 
