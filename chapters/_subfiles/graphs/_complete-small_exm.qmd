@@ -2,13 +2,7 @@
 #### The first five complete graphs
 
 @fig-complete-small draws the [complete graphs](#def-complete-graph) $K_1$ to $K_5$.
-Each has one [edge](#def-graph-vertices-edges) for each pair of its [vertices](#def-graph-vertices-edges):
-
-- **$K_1$:** a single vertex with no edges.
-- **$K_2$:** one edge.
-- **$K_3$:** a triangle, with 3 edges.
-- **$K_4$:** 6 edges.
-- **$K_5$:** 10 edges.
+Each has one [edge](#def-graph-vertices-edges) between every two of its [vertices](#def-graph-vertices-edges).
 
 ::: {#fig-complete-small}
 

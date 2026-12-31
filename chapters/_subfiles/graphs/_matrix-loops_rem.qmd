@@ -1,0 +1,12 @@
+::: {#rem-matrix-loops}
+#### Another way to count loops in the matrix
+
+Let $\genent{i}{j}$ be the entries of the [adjacency matrix](#def-adjacency-matrix) of a [graph](#def-graph-vertices-edges),
+with the [vertices](#def-graph-vertices-edges) in the order $\dsn{v}$.
+A [loop](#def-graph-loop) at $v_i$ adds 1 to the diagonal entry $\genent{i}{i}$,
+but it adds 2 to the [degree](#def-degree) of $v_i$.
+So in a graph with loops, some rows do not add up to the degrees.
+Some books put 2 on the diagonal for each loop [@wikipedia_adjacency_matrix],
+which makes every row add up to the degree.
+
+:::

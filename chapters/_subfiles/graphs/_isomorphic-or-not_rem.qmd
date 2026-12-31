@@ -1,0 +1,14 @@
+::: {#rem-isomorphic-or-not}
+#### Showing that two graphs are isomorphic, or that they are not
+
+- To show that two [graphs](#def-graph-vertices-edges) are [isomorphic](#def-isomorphism),
+  give an [isomorphism](#def-isomorphism) and check it,
+  as in @exm-same-network.
+- To show that they are not,
+  find a [graph invariant](#def-graph-invariant) on which they differ,
+  as in @exm-path-or-star.
+
+Trying every [bijection](#def-bijective) takes too long:
+there are already $4! = 24$ bijections between two sets of four [vertices](#def-graph-vertices-edges).
+
+:::

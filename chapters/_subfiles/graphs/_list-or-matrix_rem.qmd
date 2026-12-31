@@ -1,0 +1,16 @@
+::: {#rem-list-or-matrix}
+#### Choosing an adjacency list or an adjacency matrix
+
+Let $G = (V, E)$ be a [graph](#def-graph-vertices-edges) with $n$ [vertices](#def-graph-vertices-edges),
+no [loops](#def-graph-loop), and no [parallel edges](#def-parallel-edges).
+Its [adjacency list](#def-adjacency-list) has $2 \card{E}$ entries, by @thm-handshake,
+and its [adjacency matrix](#def-adjacency-matrix) has $n^2$ entries.
+
+- When there are few [edges](#def-graph-vertices-edges),
+  as in @exr-list-or-table,
+  the [list](@mcs:def-list) is shorter.
+- When most of the possible edges are there,
+  the [matrix](@lads:def-matrix) is about as long as the list,
+  and a single entry of the matrix says whether two vertices are [adjacent](#def-adjacent).
+
+:::

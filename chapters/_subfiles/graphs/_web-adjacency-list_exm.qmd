@@ -1,0 +1,21 @@
+::: {#exm-web-adjacency-list}
+#### The adjacency list of the web pages
+
+<!-- no-figure: the example shows how to store a graph as a table -->
+
+@tbl-web-adjacency-list is the [adjacency list](#def-adjacency-list) of the [directed graph](#def-directed-graph) of web pages (@exm-web-links).
+
+::: {#tbl-web-adjacency-list}
+
+| Page | home | about | blog | contact |
+|:---------|:----:|:-----:|:----:|:-------:|
+| Links to | about, blog | contact | home, blog, contact | home |
+
+The pages that each page links to.
+
+:::
+
+Each [edge](#def-graph-vertices-edges) appears once,
+in the [list](@mcs:def-list) of the page where it starts.
+
+:::

@@ -162,7 +162,7 @@ for u, v in [("v", "w"), ("v", "x"), ("w", "y"), ("x", "y"), ("v", "y"), ("w", "
     edge(ax, ENV[u], ENV[v])
 finish(fig, ax, "graphs-envelope.png", (-0.6, 3.0), (-0.6, 4.4))
 
-# The cube graph on the bit strings of length 3 (exm-cube-bipartite).
+# The cube graph on the bit strings of length 3 (exm-cube-figure).
 # Strings with an even number of 1s are shaded, to show the two parts.
 fig, ax = plt.subplots(figsize=(3.8, 3.8), dpi=200)
 R = 0.45
@@ -178,7 +178,7 @@ for u in CUBE:
     for v in CUBE:
         if u < v and sum(x != y for x, y in zip(u, v)) == 1:
             edge(ax, CUBE[u], CUBE[v], radius=R)
-finish(fig, ax, "graphs-cube.png", (-0.7, 4.3), (-0.7, 4.3))
+finish(fig, ax, "graphs-cube.svg", (-0.7, 4.3), (-0.7, 4.3))
 
 # Fills for colors 1 to 4 of a coloring, light to dark, so they differ in grayscale too.
 # Each vertex also shows its color's number, so the figure does not rely on color alone.

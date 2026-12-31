@@ -1,0 +1,19 @@
+::: {#exm-web-matrix-entries}
+#### Reading the matrix of the web pages
+
+<!-- no-figure: the example reads four entries of a matrix; nothing to plot -->
+
+In the [adjacency matrix](#def-adjacency-matrix) of @exm-web-matrix,
+the [vertices](#def-graph-vertices-edges) are in the order home, about, blog, contact.
+
+- **Row 1, column 3:** the entry is 1,
+  since home links to blog.
+- **Row 3, column 1:** the entry is 1,
+  since blog links to home.
+- **Row 2, column 1:** the entry is 0,
+  since about does not link to home,
+  although home links to about.
+- **Row 3, column 3:** the entry is 1,
+  which is the [loop](#def-graph-loop) at blog.
+
+:::

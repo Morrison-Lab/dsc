@@ -48,6 +48,10 @@ The examples and the exercises are new.
 
 {{< slidebreak >}}
 
+{{< include _subfiles/graphs/_complete-edge-counts_exm.qmd >}}
+
+{{< slidebreak >}}
+
 {{< include _subfiles/graphs/_round-robin_exm.qmd >}}
 
 {{< slidebreak >}}
@@ -72,7 +76,15 @@ The examples and the exercises are new.
 
 {{< slidebreak >}}
 
+{{< include _subfiles/graphs/_cube-graph_exm.qmd >}}
+
+{{< slidebreak >}}
+
 {{< include _subfiles/graphs/_cube-bipartite_exm.qmd >}}
+
+{{< slidebreak >}}
+
+{{< include _subfiles/graphs/_cube-figure_exm.qmd >}}
 
 {{< slidebreak >}}
 
@@ -81,6 +93,10 @@ The examples and the exercises are new.
 {{< slidebreak >}}
 
 {{< include _subfiles/graphs/_subgraph_exm.qmd >}}
+
+{{< slidebreak >}}
+
+{{< include _subfiles/graphs/_not-subgraph_exm.qmd >}}
 
 {{< slidebreak >}}
 
@@ -124,6 +140,10 @@ The examples and the exercises are new.
 
 {{< slidebreak >}}
 
+{{< include _subfiles/graphs/_same-network-cycles_exm.qmd >}}
+
+{{< slidebreak >}}
+
 {{< include _subfiles/graphs/_isomorphism-invariants_thm.qmd >}}
 
 {{< slidebreak >}}
@@ -137,6 +157,10 @@ The examples and the exercises are new.
 {{< slidebreak >}}
 
 {{< include _subfiles/graphs/_path-or-star_exm.qmd >}}
+
+{{< slidebreak >}}
+
+{{< include _subfiles/graphs/_isomorphic-or-not_rem.qmd >}}
 
 {{< slidebreak >}}
 
@@ -160,6 +184,10 @@ The examples and the exercises are new.
 
 {{< slidebreak >}}
 
+{{< include _subfiles/graphs/_web-adjacency-list_exm.qmd >}}
+
+{{< slidebreak >}}
+
 {{< include _subfiles/graphs/_adjacency-matrix_def.qmd >}}
 
 {{< slidebreak >}}
@@ -176,7 +204,19 @@ The examples and the exercises are new.
 
 {{< slidebreak >}}
 
+{{< include _subfiles/graphs/_web-matrix-entries_exm.qmd >}}
+
+{{< slidebreak >}}
+
 {{< include _subfiles/graphs/_matrix-reading_rem.qmd >}}
+
+{{< slidebreak >}}
+
+{{< include _subfiles/graphs/_matrix-loops_rem.qmd >}}
+
+{{< slidebreak >}}
+
+{{< include _subfiles/graphs/_list-or-matrix_rem.qmd >}}
 
 # References {.unnumbered}
 
