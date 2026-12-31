@@ -1,0 +1,18 @@
+::: {#exm-binary-drawing}
+#### Drawing a binary tree
+
+@fig-binary draws the [binary tree](#def-binary-tree) $B$ of @exm-binary-tree.
+
+::: {#fig-binary}
+
+![](../images/trees-binary.svg){fig-alt="Nine labeled points in four rows.
+Row 1 holds m.
+Row 2 holds f, below m to the left, and t, below m to the right.
+Row 3 holds c, below f to the left, h, below f to the right, r, below t to the left, and w, below t to the right.
+Row 4 holds j, below h to the right, and p, below r to the left." width="55%"}
+
+The [binary tree](#def-binary-tree) $B$ with nine [vertices](#def-binary-tree), drawn from its root $m$ down.
+
+:::
+
+:::

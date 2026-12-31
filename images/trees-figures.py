@@ -149,20 +149,20 @@ SHAPES = [
 ]
 for i, shape in enumerate(SHAPES):
     draw_binary(ax, shape, 2.6 * i, 0, 0.7, dy=0.9, radius=0.2)
-finish(fig, ax, "trees-three-vertices.png", (-1.5, 11.8), (-2.1, 0.4))
+finish(fig, ax, "trees-three-vertices.svg", (-1.5, 11.8), (-2.1, 0.4))
 
 # The binary tree B (exm-binary-tree).
 B = ("m", ("f", ("c", None, None), ("h", None, ("j", None, None))),
           ("t", ("r", ("p", None, None), None), ("w", None, None)))
 fig, ax = plt.subplots(figsize=(4.4, 2.9), dpi=200)
 draw_binary(ax, B, 0, 0, 2.2)
-finish(fig, ax, "trees-binary.png", (-3.8, 3.8), (-4.2, 0.5))
+finish(fig, ax, "trees-binary.svg", (-3.8, 3.8), (-4.2, 0.5))
 
 # A left child and a right child (exm-left-right).
 fig, ax = plt.subplots(figsize=(3.4, 1.6), dpi=200)
 draw_binary(ax, ("x", ("y", None, None), None), 0, 0, 0.9)
 draw_binary(ax, ("x", None, ("y", None, None)), 3.4, 0, 0.9)
-finish(fig, ax, "trees-left-right.png", (-1.4, 4.8), (-1.7, 0.5))
+finish(fig, ax, "trees-left-right.svg", (-1.4, 4.8), (-1.7, 0.5))
 
 # The expression tree of (7 - 2) x (3 + 4 x 2) (exm-expression-tree).
 EXPR = (TIMES, (MINUS, ("7", None, None), ("2", None, None)),

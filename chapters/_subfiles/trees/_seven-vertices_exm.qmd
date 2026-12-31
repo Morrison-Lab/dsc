@@ -1,0 +1,18 @@
+::: {#exm-seven-vertices}
+#### A binary tree with three full levels
+
+With $\singletree$ as in @rem-single, let
+
+$$
+\ba S_1 &= \treenodef{b}{\singletreef{a}}{\singletreef{c}},
+\\ S_2 &= \treenodef{f}{\singletreef{e}}{\singletreef{g}},
+\\ S &= \treenodef{d}{S_1}{S_2}.
+\ea
+$$ {#eq-binary-size-seven}
+
+The [binary tree](#def-binary-tree) $S$ has 1 [vertex](#def-binary-tree) on [level](#def-tree-level) 0, 2 on level 1, and 4 on level 2,
+so its [size](#def-binary-size) is $1 + 2 + 4 = 7$.
+
+<!-- no-figure: the next example draws this binary tree -->
+
+:::

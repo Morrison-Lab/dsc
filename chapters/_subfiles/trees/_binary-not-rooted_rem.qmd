@@ -1,0 +1,8 @@
+::: {#rem-binary-not-rooted}
+#### A binary tree says more than its rooted tree
+
+As [rooted trees](#def-rooted-tree), the two [binary trees](#def-binary-tree) of @fig-left-right are the same: a root $x$ with one [child](#def-tree-child) $y$.
+So a binary tree says more than its rooted tree:
+it says whether each child is on the left or on the right.
+
+:::

@@ -1,0 +1,20 @@
+::: {#exm-binary-sizes}
+#### The size at each vertex
+
+@fig-binary-sizes shows the [sizes](#def-binary-size) of the [binary trees](#def-binary-tree) that build $B$ of @exm-binary-tree.
+
+::: {#fig-binary-sizes}
+
+![](../images/trees-sizes.svg){fig-alt="The binary tree B, with a black numbered disc beside each vertex.
+The root m has 9.
+Its children f and t have 4 each.
+Below f are c with 1, and h with 2.
+Below t are r with 2, and w with 1.
+In the bottom row, j and p have 1 each." width="55%"}
+
+The [binary tree](#def-binary-tree) $B$.
+The number beside each vertex is the [size](#def-binary-size) of the binary tree whose root is that vertex.
+
+:::
+
+:::
