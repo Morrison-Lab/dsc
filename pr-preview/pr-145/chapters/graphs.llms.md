@@ -6,7 +6,7 @@ Vertices and edges, loops and parallel edges, directed graphs, and degree
 
 Published
 
-Last modified: 2026-12-30 17:06:47 (PST)
+Last modified: 2026-12-30 17:29:11 (PST)
 
 What this page builds on in CSCI 201: arrows lead from earlier topics to this page's topics, in bold. A solid arrow joins two CSCI 201 topics in the order the notes teach them. See the [full topic map](https://morrison-lab.github.io/csci201/chapters/topic-map.html).
 
@@ -70,11 +70,23 @@ flowchart TB
 
 > **NOTE:**
 >
-> Trefor Bazett introduces graphs with the seven bridges of Konigsberg in [Intro to Graph Theory](https://www.youtube.com/watch?v=C7YrMRdLkqo) (6 min) [\[3\]](#ref-bazettdiscrete).
+> **Definition 2 (Joins)**  
 >
-> Luvreet Sangha defines a graph in [7.1.1 What is a Graph?](https://www.youtube.com/watch?v=iUMN9BdAnKE) (8 min) [\[4\]](#ref-sangha2024discrete).
+> An [edge](#def-graph-vertices-edges) of a [graph](#def-graph-vertices-edges) is said to **join** its [endpoints](#def-graph-vertices-edges).
+
+> **NOTE:**
 >
-> MIT’s 6.042J introduces graphs and graph coloring in [Lecture 6: Graph Theory and Coloring](https://www.youtube.com/watch?v=h9wxtqoa1jY) (83 min) [\[5\]](#ref-leighton2010mcs).
+> **Definition 3 (Undirected graph)**  
+>
+> An **undirected graph** is a [graph](#def-graph-vertices-edges): its [edges](#def-graph-vertices-edges) have [endpoints](#def-graph-vertices-edges) but no start or end [\[3\]](#ref-wiktionary_undirected_graph).
+
+> **NOTE:**
+>
+> Trefor Bazett introduces graphs with the seven bridges of Konigsberg in [Intro to Graph Theory](https://www.youtube.com/watch?v=C7YrMRdLkqo) (6 min) [\[4\]](#ref-bazettdiscrete).
+>
+> Luvreet Sangha defines a graph in [7.1.1 What is a Graph?](https://www.youtube.com/watch?v=iUMN9BdAnKE) (8 min) [\[5\]](#ref-sangha2024discrete).
+>
+> MIT’s 6.042J introduces graphs and graph coloring in [Lecture 6: Graph Theory and Coloring](https://www.youtube.com/watch?v=h9wxtqoa1jY) (83 min) [\[6\]](#ref-leighton2010mcs).
 
 > **NOTE:**
 >
@@ -86,19 +98,7 @@ flowchart TB
 > E &= {\mathopen{}\left\{{\mathopen{}\left\{a, b\right\}\mathclose{}}, {\mathopen{}\left\{a, c\right\}\mathclose{}}, {\mathopen{}\left\{b, c\right\}\mathclose{}}, {\mathopen{}\left\{b, d\right\}\mathclose{}}, {\mathopen{}\left\{c, e\right\}\mathclose{}}, {\mathopen{}\left\{d, e\right\}\mathclose{}}, {\mathopen{}\left\{d, f\right\}\mathclose{}}, {\mathopen{}\left\{e, f\right\}\mathclose{}}\right\}\mathclose{}}.
 > \end{aligned}$$
 >
-> Here each edge is written as the set of its endpoints: the edge ${\mathopen{}\left\{b, d\right\}\mathclose{}}$ joins the vertices $b$ and $d$. [Figure 1](#fig-office) draws $G$. We call $G$ the *office graph*.
-
-> **NOTE:**
->
-> **Definition 2 (Joins)**  
->
-> An [edge](#def-graph-vertices-edges) of a [graph](#def-graph-vertices-edges) is said to **join** its [endpoints](#def-graph-vertices-edges).
-
-> **NOTE:**
->
-> **Definition 3 (Undirected graph)**  
->
-> An **undirected graph** is a [graph](#def-graph-vertices-edges): its [edges](#def-graph-vertices-edges) have [endpoints](#def-graph-vertices-edges) but no start or end [\[6\]](#ref-wiktionary_undirected_graph).
+> Here each edge is written as the set of its endpoints: the edge ${\mathopen{}\left\{b, d\right\}\mathclose{}}$ [joins](#def-edge-joins) the vertices $b$ and $d$. [Figure 1](#fig-office) draws $G$. We call $G$ the *office graph*.
 
 > **NOTE:**
 >
@@ -170,7 +170,13 @@ flowchart TB
 
 > **NOTE:**
 >
-> **Example 5 (Links between web pages)** A small website has four pages: home, about, blog and contact. [Figure 4](#fig-web) draws the directed graph ([Definition 7](#def-directed-graph)) with a vertex for each page and an edge from page $u$ to page $v$ when $u$ links to $v$. Its edges are
+> **Definition 8 (Edge direction)**  
+>
+> An [edge](#def-graph-vertices-edges) of a [directed graph](#def-directed-graph) that starts at $u$ and ends at $v$ **goes from** $u$ to $v$. Two different edges of a directed graph are [parallel edges](#def-parallel-edges) if they start at the same [vertex](#def-graph-vertices-edges) and end at the same vertex; for a directed graph, this rule replaces the one that compares only their [sets](https://morrison-lab.github.io/mcs/chapters/sets.html#def-set) of [endpoints](#def-graph-vertices-edges). When a directed graph has no parallel edges, we [denote](https://morrison-lab.github.io/mcs/chapters/expressions-algorithms.html#def-denotes) each edge from $u$ to $v$ by the [ordered pair](https://morrison-lab.github.io/mcs/chapters/cartesian-products.html#def-ordered-pair) $(u, v)$. An edge that starts and ends at the same vertex is a [loop](#def-graph-loop).
+
+> **NOTE:**
+>
+> **Example 5 (Links between web pages)** A small website has four pages: home, about, blog and contact. [Figure 4](#fig-web) draws the directed graph ([Definition 7](#def-directed-graph)) with a vertex for each page and an edge [from](#def-edge-from-to) page $u$ to page $v$ when $u$ links to $v$. Its edges are
 >
 > $$\begin{aligned}
 > & (\text{home}, \text{about}), (\text{home}, \text{blog}), (\text{about}, \text{contact}),
@@ -183,12 +189,6 @@ flowchart TB
 > [![Four circles labeled home, about, blog and contact at the corners of a rectangle, with home at the top left, about at the top right, blog at the bottom left and contact at the bottom right. Arrows go from home to about, from home to blog, from blog to home, from blog back to itself, from blog to contact, from about to contact, and from contact to home.](../images/graphs-web.png)](../images/graphs-web.png "Figure 4: The links between the four pages of a website.")
 >
 > Figure 4: The links between the four pages of a website.
-
-> **NOTE:**
->
-> **Definition 8 (Edge direction)**  
->
-> An [edge](#def-graph-vertices-edges) of a [directed graph](#def-directed-graph) that starts at $u$ and ends at $v$ **goes from** $u$ to $v$. Two different edges of a directed graph are [parallel edges](#def-parallel-edges) if they start at the same [vertex](#def-graph-vertices-edges) and end at the same vertex. When a directed graph has no parallel edges, we [denote](https://morrison-lab.github.io/mcs/chapters/expressions-algorithms.html#def-denotes) each edge from $u$ to $v$ by the [ordered pair](https://morrison-lab.github.io/mcs/chapters/cartesian-products.html#def-ordered-pair) $(u, v)$. An edge that starts and ends at the same vertex is a [loop](#def-graph-loop).
 
 > **NOTE:**
 >
@@ -270,7 +270,7 @@ flowchart TB
 
 > **NOTE:**
 >
-> Trefor Bazett defines the degree of a vertex and proves a theorem about degrees in [Degree of Vertices](https://www.youtube.com/watch?v=WTNBNSUhSTY) (5 min) [\[3\]](#ref-bazettdiscrete).
+> Trefor Bazett defines the degree of a vertex and proves a theorem about degrees in [Degree of Vertices](https://www.youtube.com/watch?v=WTNBNSUhSTY) (5 min) [\[4\]](#ref-bazettdiscrete).
 
 > **NOTE:**
 >
@@ -422,19 +422,19 @@ Wikipedia contributors, “Graph (discrete mathematics) — Wikipedia, the free 
 
 \[3\]
 
-T. Bazett, “Discrete math (full course: Sets, logic, proofs, probability, graph theory, etc).” YouTube playlist. Available: <https://www.youtube.com/playlist?list=PLHXZ9OQGMqxersk8fUxiUMSIx0DBqsKZS>
+Wiktionary contributors, “Undirected graph — Wiktionary, the free dictionary.” 2026. Available: <https://en.wiktionary.org/wiki/undirected_graph>
 
 \[4\]
 
-L. Sangha, “Discrete math (full course), math 51, santa clara university.” YouTube playlist, 2024. Available: <https://www.youtube.com/playlist?list=PLShth7hrtLHOsT1pv0cvxP00rq1m6vETw>
+T. Bazett, “Discrete math (full course: Sets, logic, proofs, probability, graph theory, etc).” YouTube playlist. Available: <https://www.youtube.com/playlist?list=PLHXZ9OQGMqxersk8fUxiUMSIx0DBqsKZS>
 
 \[5\]
 
-T. Leighton and M. van Dijk, “6.042J mathematics for computer science, fall 2010: Video lectures.” MIT OpenCourseWare, 2010. Available: <https://ocw.mit.edu/courses/6-042j-mathematics-for-computer-science-fall-2010/video_galleries/video-lectures/>
+L. Sangha, “Discrete math (full course), math 51, santa clara university.” YouTube playlist, 2024. Available: <https://www.youtube.com/playlist?list=PLShth7hrtLHOsT1pv0cvxP00rq1m6vETw>
 
 \[6\]
 
-Wiktionary contributors, “Undirected graph — Wiktionary, the free dictionary.” 2026. Available: <https://en.wiktionary.org/wiki/undirected_graph>
+T. Leighton and M. van Dijk, “6.042J mathematics for computer science, fall 2010: Video lectures.” MIT OpenCourseWare, 2010. Available: <https://ocw.mit.edu/courses/6-042j-mathematics-for-computer-science-fall-2010/video_galleries/video-lectures/>
 
 \[7\]
 
