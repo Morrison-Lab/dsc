@@ -3,8 +3,10 @@
 
 @fig-shares-letter is the [directed graph](#def-relation-digraph) of the [relation](@mcs:def-relation) $T$ of @exm-shares-letter.
 
-- Every point there has an arrow back to itself, so $T$ is [reflexive](#def-reflexive).
-- Every arrow there comes with its reverse, so $T$ is [symmetric](#def-symmetric-relation).
+- Every point there has an arrow back to itself,
+  so $T$ is [reflexive](#def-reflexive).
+- Every arrow there comes with its reverse,
+  so $T$ is [symmetric](#def-symmetric-relation).
 
 <!-- no-figure: the example reads a figure that the page has already shown, rather than drawing it twice -->
 

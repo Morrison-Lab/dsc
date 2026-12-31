@@ -14,7 +14,8 @@ as in the definition of [reflexive](#def-reflexive):
 (reflexive? (list 'rock 'paper 'scissors) beats)
 ```
 
-`S` is an input because the [list](@mcs:def-list) `R` says nothing about an element in no [pair](@mcs:def-ordered-pair).
+`S` is an input
+because the [list](@mcs:def-list) `R` says nothing about an element in no [pair](@mcs:def-ordered-pair).
 The answer `#f` agrees with @exm-reflexive-or-not.
 
 <!-- no-figure: the example shows a Racket predicate and the truth value it returns, so there is nothing to plot -->

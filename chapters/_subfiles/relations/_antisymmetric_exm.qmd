@@ -6,7 +6,8 @@
 - The relation $P$ of @exm-parent is antisymmetric:
   no two people of $F$ are each other's parent.
 - The relation $T$ of @exm-shares-letter is not antisymmetric:
-  $\text{cat} \mathrel{T} \text{cow}$ and $\text{cow} \mathrel{T} \text{cat}$, but cat and cow are different words.
+  $\text{cat} \mathrel{T} \text{cow}$ and $\text{cow} \mathrel{T} \text{cat}$,
+  but cat and cow are different words.
 
 <!-- no-figure: the Relations page draws B, and an earlier example draws T -->
 

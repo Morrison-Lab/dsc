@@ -3,7 +3,8 @@
 
 - The [relation](@mcs:def-relation) $\le$ on $\reals$ is a [partial order](#def-partial-order).
   It is [reflexive](#def-reflexive) by @exm-reflexive and [transitive](#def-transitive) by @exm-transitive.
-  It is [antisymmetric](#def-antisymmetric), since $a \le b$ and $b \le a$ together give $a = b$.
+  It is [antisymmetric](#def-antisymmetric),
+  since $a \le b$ and $b \le a$ together give $a = b$.
 - For a [set](@mcs:def-set) $U$, the relation [$\subseteq$](@mcs:def-subset) on the [power set](@mcs:def-power-set) $\powerset{U}$ is a partial order.
   It is reflexive by @mcs:thm-subset-reflexive, transitive by @mcs:thm-subset-transitive,
   and antisymmetric by @exm-subset-antisymmetric.

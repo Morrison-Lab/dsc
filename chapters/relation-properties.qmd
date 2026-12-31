@@ -93,7 +93,7 @@ The exercises, the other examples, the Racket functions and the proofs are new.
 
 {{< slidebreak >}}
 
-{{< include _subfiles/relations/_subset-transitive_exm.qmd >}}
+{{< include _subfiles/relations/_power-set-transitive_exm.qmd >}}
 
 # Comparing the properties {#sec-comparing-properties}
 
