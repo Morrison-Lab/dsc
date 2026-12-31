@@ -1,0 +1,22 @@
+::: {#exm-racket-count-outputs}
+#### Counting the outputs of an input in Racket
+
+Store a finite [relation](@mcs:def-relation) as a [list](@mcs:def-list) of [pairs](@mcs:def-ordered-pair),
+as in @exr-racket-member.
+`(for/sum ([x L]) body)` evaluates `body` once for each element `x` of the list `L`,
+and returns the sum of the values.
+So `count-outputs` counts the pairs of `R` whose first entry is `a`,
+as in this relation of cat to its letters c and t:
+
+```{racket}
+#| code-fold: show
+(define (count-outputs R a)
+  (for/sum ([p R])
+    (if (equal? (first p) a) 1 0)))
+
+(count-outputs (list (list 'cat 'c) (list 'cat 't)) 'cat)
+```
+
+<!-- no-figure: the example shows a Racket function and the value it returns, so there is nothing to plot -->
+
+:::

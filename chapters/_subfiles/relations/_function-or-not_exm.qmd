@@ -1,15 +1,14 @@
 ::: {#exm-function-or-not}
-#### A function and two relations that are not functions
-<!-- no-figure: the next example, exm-function-or-not-figure, draws these relations as arrow diagrams -->
+#### A relation that is the graph of a function
 
-- The relation $B$ of @exm-beats relates each element of $G$ to exactly one element, as @sol-beats-one found.
-  By @thm-function-relation, it is the graph of a function $b : G \to G$, with
-  $b(\text{rock}) = \text{scissors}$, $b(\text{scissors}) = \text{paper}$ and $b(\text{paper}) = \text{rock}$.
-- The relation $H$ of @exm-word-letters is not the graph of a function from $W$ to $L$,
-  since cat is related to two letters, c and t.
-- The relation $P$ of @exm-parent is not the graph of a function from $F$ to $F$,
-  for two reasons:
-  Ada is related to two people,
-  and Dev is related to none.
+The [relation](@mcs:def-relation) $B$ of @exm-beats relates each [element](@mcs:def-element) of $G$ to exactly one element,
+as @sol-beats-one found.
+So $B$ is [the graph of a function](#thm-function-relation) $b : G \to G$:
+
+- $b(\text{rock}) = \text{scissors}$;
+- $b(\text{scissors}) = \text{paper}$;
+- $b(\text{paper}) = \text{rock}$.
+
+<!-- no-figure: exm-function-or-not-figure draws this function as an arrow diagram -->
 
 :::

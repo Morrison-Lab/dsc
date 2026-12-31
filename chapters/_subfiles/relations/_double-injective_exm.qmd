@@ -1,0 +1,16 @@
+::: {#exm-double-injective}
+#### Doubling a string is injective
+
+The [function](@mcs:def-function) $\strdup$ of @exr-dup-odd is [injective](#def-injective).
+
+Suppose $\strdupf{s} = \strdupf{t}$,
+so $s s = t t$.
+The [strings](@mcs:def-string) $s s$ and $t t$ have the same length,
+so $s$ and $t$ have the same length $n$.
+The first $n$ symbols of $s s$ are $s$,
+and the first $n$ symbols of $t t$ are $t$.
+So $s = t$.
+
+<!-- no-figure: exm-injective-figure draws this function on four strings -->
+
+:::
