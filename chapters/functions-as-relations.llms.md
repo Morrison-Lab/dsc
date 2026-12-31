@@ -6,7 +6,7 @@ A function as a relation with one output for each input, and injective, surjecti
 
 Published
 
-Last modified: 2026-12-31 00:10:32 (PST)
+Last modified: 2026-12-31 09:32:11 (PST)
 
 > **NOTE:**
 >
@@ -92,7 +92,7 @@ Last modified: 2026-12-31 00:10:32 (PST)
 
 > **NOTE:**
 >
-> **Example 5 (Checking for one output per input in Racket)** `(for/sum ([x L]) body)` evaluates `body` once for each element `x` of the list `L`, and returns the sum of the values. With a finite relation stored as a list of pairs, as in [Exercise: Looking up a pair](../chapters/relation-properties.llms.md#exr-racket-member), `count-outputs` uses it to count the pairs whose first entry is `a`, and `function?` uses `for/and` ([Example: Checking properties in Racket](../chapters/relation-properties.llms.md#exm-racket-properties)) to check the condition of [Theorem 1](#thm-function-relation) for each element of the list `A`:
+> **Example 5 (Checking for one output per input in Racket)** `(for/sum ([x L]) body)` evaluates `body` once for each element `x` of the list `L`, and returns the sum of the values. With a finite relation stored as a list of pairs, as in [Exercise: Looking up a pair](../chapters/relation-properties.llms.md#exr-racket-member), `count-outputs` uses it to count the pairs whose first entry is `a`, and `function?` uses `for/and` ([Remark: Checking every element of a list in Racket](../chapters/relation-properties.llms.md#rem-racket-for-and)) to check the condition of [Theorem 1](#thm-function-relation) for each element of the list `A`:
 >
 > ``` racket
 > (define (count-outputs R a)

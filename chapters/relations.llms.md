@@ -6,7 +6,7 @@ Relations between sets, and three ways to draw them
 
 Published
 
-Last modified: 2026-12-31 00:10:32 (PST)
+Last modified: 2026-12-31 09:32:11 (PST)
 
 What this page builds on in CSCI 201: arrows lead from earlier topics to this page's topics, in bold. A solid arrow joins two CSCI 201 topics in the order the notes teach them. A dashed arrow is an inferred link: the later topic uses the earlier one, but no syllabus or catalog description links them. Each box's color names the notes site that teaches it: blue for Math for Computer Science and orange for Discrete Structures for Computing. See the [full topic map](https://morrison-lab.github.io/csci201/chapters/topic-map.html).
 
@@ -83,15 +83,19 @@ flowchart TB
 
 > **NOTE:**
 >
-> **Example 2 (The relation** $<$ as a set of points) The relation $<$ on $\mathbb{R}$ of [Example 8 in Functions (Mathematics for Computational Sciences)](https://morrison-lab.github.io/mcs/chapters/functions.html#exm-relation) is, as a subset of $\mathbb{R}\times \mathbb{R}$, the set of points $(x, y)$ of the plane with $x < y$. These are the points above the line $y = x$, as [Figure 1](#fig-less-than-plane) shows. So $(1, 2)$ is in the set, since $1 < 2$, and $(2, 1)$ is not.
->
-> [![A square of the plane with x and y from -3 to 3, shaded above the dashed line y = x, with a filled dot at the point (1, 2) above the line and an open dot at the point (2, 1) below it.](../images/relations-less-than.svg)](../images/relations-less-than.svg "Figure 1: The relation < on \mathbb{R}, drawn as the shaded set of points (x, y) with x < y. The dashed line y = x is not part of the set.")
->
-> Figure 1: The relation $<$ on $\mathbb{R}$, drawn as the shaded set of points $(x, y)$ with $x < y$. The dashed line $y = x$ is not part of the set.
+> **Example 2 (The relation** $<$ as a set of points) The [relation](https://morrison-lab.github.io/mcs/chapters/functions.html#def-relation) $<$ on $\mathbb{R}$ of [Example 8 in Functions (Mathematics for Computational Sciences)](https://morrison-lab.github.io/mcs/chapters/functions.html#exm-relation) is, as a subset of $\mathbb{R}\times \mathbb{R}$, the set of points $(x, y)$ of the plane with $x < y$. The point $(1, 2)$ is in the set, since $1 < 2$, and $(2, 1)$ is not.
 
 > **NOTE:**
 >
-> **Example 3 (Parents in a family)** Let $F = {\mathopen{}\left\{\text{Ada}, \text{Ben}, \text{Cora}, \text{Dev}, \text{Eva}\right\}\mathclose{}}$ be five people in a family, where Ada is the parent of Ben and of Cora, Ben is the parent of Dev, and Cora is the parent of Eva. The [relation](#rem-relation-on-set) “is a parent of” on $F$ is the set of four pairs
+> **Example 3 (Drawing the relation** $<$) In [Figure 1](#fig-less-than-plane), the [relation](https://morrison-lab.github.io/mcs/chapters/functions.html#def-relation) $<$ on $\mathbb{R}$ is the set of points above the line $y = x$. The filled dot $(1, 2)$ is in the set, and the open dot $(2, 1)$ is not.
+>
+> [![A square of the plane with x and y from -3 to 3, shaded above the dashed line y = x, with a filled dot at the point (1, 2) above the line and an open dot at the point (2, 1) below it.](../images/relations-less-than.svg)](../images/relations-less-than.svg "Figure 1: The relation < on \mathbb{R} is the shaded set, without the dashed line y = x.")
+>
+> Figure 1: The [relation](https://morrison-lab.github.io/mcs/chapters/functions.html#def-relation) $<$ on $\mathbb{R}$ is the shaded set, without the dashed line $y = x$.
+
+> **NOTE:**
+>
+> **Example 4 (Parents in a family)** Let $F = {\mathopen{}\left\{\text{Ada}, \text{Ben}, \text{Cora}, \text{Dev}, \text{Eva}\right\}\mathclose{}}$ be five people in a family, where Ada is the parent of Ben and of Cora, Ben is the parent of Dev, and Cora is the parent of Eva. The [relation](#rem-relation-on-set) “is a parent of” on $F$ is the set of four pairs
 >
 > $$P = {\mathopen{}\left\{(\text{Ada}, \text{Ben}), (\text{Ada}, \text{Cora}), (\text{Ben}, \text{Dev}), (\text{Cora}, \text{Eva})\right\}\mathclose{}}.$$
 >
@@ -113,7 +117,7 @@ flowchart TB
 
 > **NOTE:**
 >
-> **Example 4 (The relation “beats”)** By [Solution 2](#sol-beats), the [relation](#rem-relation-on-set) “beats” on $G = {\mathopen{}\left\{\text{rock}, \text{paper}, \text{scissors}\right\}\mathclose{}}$ is
+> **Example 5 (The relation “beats”)** By [Solution 2](#sol-beats), the [relation](#rem-relation-on-set) “beats” on $G = {\mathopen{}\left\{\text{rock}, \text{paper}, \text{scissors}\right\}\mathclose{}}$ is
 >
 > $$B = {\mathopen{}\left\{(\text{rock}, \text{scissors}), (\text{scissors}, \text{paper}), (\text{paper}, \text{rock})\right\}\mathclose{}}.$$
 >
@@ -127,9 +131,9 @@ flowchart TB
 
 > **NOTE:**
 >
-> **Example 5 (An arrow diagram of words and letters)** [Figure 2](#fig-word-letters) is the [arrow diagram](#def-arrow-diagram) of the relation $H$ of [Example 1](#exm-word-letters). Each of the five pairs of $H$ is one arrow. Two arrows leave cat, and two arrive at o.
+> **Example 6 (An arrow diagram of words and letters)** [Figure 2](#fig-word-letters) is the [arrow diagram](#def-arrow-diagram) of the relation $H$ of [Example 1](#exm-word-letters). Each of the five pairs of $H$ is one arrow. Two arrows leave cat, and two arrive at o.
 >
-> [![An arrow diagram with the words cat, dog and owl in a column on the left and the letters c, d, o and t in a column on the right, and arrows from cat to c, cat to t, dog to d, dog to o, and owl to o.](../images/relations-word-letters.png)](../images/relations-word-letters.png "Figure 2: The arrow diagram of the relation H from the words W to the letters L they contain.")
+> [![An arrow diagram with the words cat, dog, and owl in a column on the left and the letters c, d, o, and t in a column on the right, and arrows from cat to c, cat to t, dog to d, dog to o, and owl to o.](../images/relations-word-letters.svg)](../images/relations-word-letters.svg "Figure 2: The arrow diagram of the relation H from the words W to the letters L they contain.")
 >
 > Figure 2: The arrow diagram of the relation $H$ from the words $W$ to the letters $L$ they contain.
 
@@ -141,9 +145,9 @@ flowchart TB
 
 > **NOTE:**
 >
-> **Example 6 (The directed graph of “beats”)** [Figure 3](#fig-beats) is the [directed graph](#def-relation-digraph) of the relation $B$ of [Example 4](#exm-beats). Each element of $G$ appears once, where an [arrow diagram](#def-arrow-diagram) of $B$ would draw $G$ twice, once in each column. Starting from any element and following the arrows leads around the triangle, and back to the start after three arrows.
+> **Example 7 (The directed graph of “beats”)** [Figure 3](#fig-beats) is the [directed graph](#def-relation-digraph) of the relation $B$ of [Example 5](#exm-beats). Each element of $G$ appears once, where an [arrow diagram](#def-arrow-diagram) of $B$ would draw $G$ twice, once in each column. Starting from any element and following the arrows leads around the triangle, and back to the start after three arrows.
 >
-> [![A directed graph with points rock, paper and scissors at the corners of a triangle, and arrows from rock to scissors, from scissors to paper, and from paper to rock.](../images/relations-beats.png)](../images/relations-beats.png "Figure 3: The directed graph of the relation “beats” on G.")
+> [![A directed graph with points rock, paper, and scissors at the corners of a triangle, and arrows from rock to scissors, from scissors to paper, and from paper to rock.](../images/relations-beats.svg)](../images/relations-beats.svg "Figure 3: The directed graph of the relation “beats” on G.")
 >
 > Figure 3: The directed graph of the relation “beats” on $G$.
 
@@ -162,7 +166,7 @@ flowchart TB
 
 > **NOTE:**
 >
-> **Example 7 (Matrices of two relations)** List the words of $W$ in the order cat, dog, owl, and the letters of $L$ in the order c, d, o, t. The [relation](#def-binary-relation) $H$ of [Example 1](#exm-word-letters) has the [matrix](#def-relation-matrix)
+> **Example 8 (The matrix of a relation from words to letters)** List the words of $W$ in the order cat, dog, owl, and the letters of $L$ in the order c, d, o, t. The [relation](#def-binary-relation) $H$ of [Example 1](#exm-word-letters) has the [matrix](#def-relation-matrix)
 >
 > $$M_H =
 > \begin{bmatrix}
@@ -174,8 +178,10 @@ flowchart TB
 > \end{bmatrix}.$$
 >
 > Row 1, for cat, has a 1 in the columns for c and t, the two arrows that leave cat in [Figure 2](#fig-word-letters).
+
+> **NOTE:**
 >
-> List $G$ in the order rock, paper, scissors. The relation $B$ of [Example 4](#exm-beats) has the matrix
+> **Example 9 (The matrix of “beats”)** List $G$ in the order rock, paper, scissors. The [relation](#rem-relation-on-set) $B$ of [Example 5](#exm-beats) has the [matrix](#def-relation-matrix)
 >
 > $$M_B =
 > \begin{bmatrix}

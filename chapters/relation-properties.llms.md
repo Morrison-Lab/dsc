@@ -2,11 +2,21 @@
 
 Code
 
+- [Show All Code](javascript:void(0))
+
+- [Hide All Code](javascript:void(0))
+
+- 
+
+  ------------------------------------------------------------------------
+
+- [View Source](javascript:void(0))
+
 Reflexive, symmetric, antisymmetric and transitive relations, and checking them in Racket
 
 Published
 
-Last modified: 2026-12-31 00:10:32 (PST)
+Last modified: 2026-12-31 09:32:11 (PST)
 
 > **NOTE:**
 >
@@ -24,9 +34,13 @@ Last modified: 2026-12-31 00:10:32 (PST)
 
 > **NOTE:**
 >
-> **Example 1 (Words that share a letter)** Let $V = {\mathopen{}\left\{\text{cat}, \text{cow}, \text{dog}, \text{pig}\right\}\mathclose{}}$, and on $V$ let $a \mathrel{T} b$ when the words $a$ and $b$ have at least one letter in common ([Remark: A relation on a set is a set of pairs](../chapters/relations.llms.md#rem-relation-on-set)). For example, $\text{cat} \mathrel{T} \text{cow}$, since both have a c, and $\text{cow} \mathrel{T} \text{dog}$, since both have an o, but $(\text{cat}, \text{dog}) \notin T$. [Figure 1](#fig-shares-letter) is the directed graph ([Definition: Directed graph of a relation](../chapters/relations.llms.md#def-relation-digraph)) of $T$. Each word has a letter in common with itself, so each point has an arrow that comes back to it.
+> **Example 1 (Words that share a letter)** Let $V = {\mathopen{}\left\{\text{cat}, \text{cow}, \text{dog}, \text{pig}\right\}\mathclose{}}$, and on $V$ let $a \mathrel{T} b$ when the words $a$ and $b$ have at least one letter in common ([Remark: A relation on a set is a set of pairs](../chapters/relations.llms.md#rem-relation-on-set)). For example, $\text{cat} \mathrel{T} \text{cow}$, since both have a c, and $\text{cow} \mathrel{T} \text{dog}$, since both have an o, but $(\text{cat}, \text{dog}) \notin T$.
+
+> **NOTE:**
 >
-> [![A directed graph with points cat, cow, dog and pig in a row, where each point has an arrow back to itself and arrows go both ways between cat and cow, between cow and dog, and between dog and pig.](../images/relations-shares-letter.png)](../images/relations-shares-letter.png "Figure 1: The directed graph of the relation “shares a letter with” on V.")
+> **Example 2 (Drawing “shares a letter with”)** [Figure 1](#fig-shares-letter) is the [directed graph](../chapters/relations.llms.md#def-relation-digraph) of the [relation](https://morrison-lab.github.io/mcs/chapters/functions.html#def-relation) $T$ of [Example 1](#exm-shares-letter). Each word has a letter in common with itself, so each point has an arrow that comes back to it.
+>
+> [![A directed graph with points cat, cow, dog, and pig in a row, where each point has an arrow back to itself and arrows go both ways between cat and cow, between cow and dog, and between dog and pig.](../images/relations-shares-letter.svg)](../images/relations-shares-letter.svg "Figure 1: The directed graph of the relation “shares a letter with” on V.")
 >
 > Figure 1: The directed graph of the relation “shares a letter with” on $V$.
 
@@ -38,7 +52,7 @@ Last modified: 2026-12-31 00:10:32 (PST)
 
 > **NOTE:**
 >
-> **Example 2 (Reflexive or not)**  
+> **Example 3 (Reflexive or not)**  
 >
 > - The relation $T$ of [Example 1](#exm-shares-letter) is reflexive ([Definition 1](#def-reflexive)), since every word of $V$ has a letter in common with itself.
 > - The relation $B$ of [Example: The relation “beats”](../chapters/relations.llms.md#exm-beats) is not reflexive, since rock does not beat rock.
@@ -46,7 +60,7 @@ Last modified: 2026-12-31 00:10:32 (PST)
 
 > **NOTE:**
 >
-> **Example 3 (Reflexive and non-reflexive relations on the real numbers)** On $\mathbb{R}$, the [relation](https://morrison-lab.github.io/mcs/chapters/functions.html#def-relation) $=$ is [reflexive](#def-reflexive), since $a = a$ for every [real number](https://morrison-lab.github.io/mcs/chapters/sets.html#def-real-numbers) $a$. The relation $\le$ is also reflexive, since $a \le a$ for every real number $a$. The relation $<$ is not reflexive, since $2 < 2$ is false.
+> **Example 4 (Reflexive and non-reflexive relations on the real numbers)** On $\mathbb{R}$, the [relation](https://morrison-lab.github.io/mcs/chapters/functions.html#def-relation) $=$ is [reflexive](#def-reflexive), since $a = a$ for every [real number](https://morrison-lab.github.io/mcs/chapters/sets.html#def-real-numbers) $a$. The relation $\le$ is also reflexive, since $a \le a$ for every real number $a$. The relation $<$ is not reflexive, since $2 < 2$ is false.
 
 # 3 Symmetric and antisymmetric relations
 
@@ -56,7 +70,7 @@ Last modified: 2026-12-31 00:10:32 (PST)
 
 > **NOTE:**
 >
-> **Example 4 (Symmetric or not)**  
+> **Example 5 (Symmetric or not)**  
 >
 > - The relation $T$ of [Example 1](#exm-shares-letter) is symmetric ([Definition 2](#def-symmetric-relation)): if $a$ has a letter in common with $b$, then $b$ has the same letter in common with $a$.
 > - The relation $B$ of [Example: The relation “beats”](../chapters/relations.llms.md#exm-beats) is not symmetric: rock beats scissors, but scissors does not beat rock.
@@ -64,7 +78,7 @@ Last modified: 2026-12-31 00:10:32 (PST)
 
 > **NOTE:**
 >
-> **Example 5 (Symmetric and non-symmetric relations on the real numbers)** On $\mathbb{R}$, the [relation](https://morrison-lab.github.io/mcs/chapters/functions.html#def-relation) $=$ is [symmetric](#def-symmetric-relation): whenever $a = b$, also $b = a$. The relation $\le$ is not symmetric, since $2 \le 5$ is true but $5 \le 2$ is false.
+> **Example 6 (Symmetric and non-symmetric relations on the real numbers)** On $\mathbb{R}$, the [relation](https://morrison-lab.github.io/mcs/chapters/functions.html#def-relation) $=$ is [symmetric](#def-symmetric-relation): whenever $a = b$, also $b = a$. The relation $\le$ is not symmetric, since $2 \le 5$ is true but $5 \le 2$ is false.
 
 > **NOTE:**
 >
@@ -72,12 +86,19 @@ Last modified: 2026-12-31 00:10:32 (PST)
 
 > **NOTE:**
 >
-> **Example 6 (Antisymmetric or not)** By its contrapositive ([Definition 1 in Contrapositive and Contradiction (Mathematics for Computational Sciences)](https://morrison-lab.github.io/mcs/chapters/contrapositive-contradiction.html#def-contrapositive)), a relation $R$ is antisymmetric ([Definition 3](#def-antisymmetric)) exactly when, for any two different elements $a \ne b$, at most one of $a \mathrel{R} b$ and $b \mathrel{R} a$ holds.
+> *Remark 1* (Antisymmetric, in terms of different elements). By the [contrapositive](https://morrison-lab.github.io/mcs/chapters/contrapositive-contradiction.html#def-contrapositive) of the condition in [Definition 3](#def-antisymmetric), a [relation](https://morrison-lab.github.io/mcs/chapters/functions.html#def-relation) $R$ is [antisymmetric](#def-antisymmetric) [exactly when](https://morrison-lab.github.io/mcs/chapters/propositional-logic.html#def-iff), for any two different [elements](https://morrison-lab.github.io/mcs/chapters/sets.html#def-element) $a \ne b$, at most one of $a \mathrel{R} b$ and $b \mathrel{R} a$ holds.
+
+> **NOTE:**
 >
-> - The relation $B$ of [Example: The relation “beats”](../chapters/relations.llms.md#exm-beats) is antisymmetric: no two different elements of $G$ beat each other.
+> **Example 7 (Antisymmetric or not)**  
+>
+> - The [relation](https://morrison-lab.github.io/mcs/chapters/functions.html#def-relation) $B$ of [Example: The relation “beats”](../chapters/relations.llms.md#exm-beats) is [antisymmetric](#def-antisymmetric): no two different [elements](https://morrison-lab.github.io/mcs/chapters/sets.html#def-element) of $G$ beat each other.
 > - The relation $P$ of [Example: Parents in a family](../chapters/relations.llms.md#exm-parent) is antisymmetric: no two people of $F$ are each other’s parent.
 > - The relation $T$ of [Example 1](#exm-shares-letter) is not antisymmetric: $\text{cat} \mathrel{T} \text{cow}$ and $\text{cow} \mathrel{T} \text{cat}$, but cat and cow are different words.
-> - For a set $U$, the relation $\subseteq$ ([Definition 1 in Subsets (Mathematics for Computational Sciences)](https://morrison-lab.github.io/mcs/chapters/subsets.html#def-subset)) on the power set $\mathcal{P}(U)$ ([Definition 12 in Subsets (Mathematics for Computational Sciences)](https://morrison-lab.github.io/mcs/chapters/subsets.html#def-power-set)) is antisymmetric: if $X \subseteq Y$ and $Y \subseteq X$, then $X = Y$, by [Theorem 2 in Proofs with Sets (Mathematics for Computational Sciences)](https://morrison-lab.github.io/mcs/chapters/set-proofs.html#thm-double-inclusion).
+
+> **NOTE:**
+>
+> **Example 8 (The subset relation is antisymmetric)** For a [set](https://morrison-lab.github.io/mcs/chapters/sets.html#def-set) $U$, the [relation](https://morrison-lab.github.io/mcs/chapters/functions.html#def-relation) $\subseteq$ on the [power set](https://morrison-lab.github.io/mcs/chapters/subsets.html#def-power-set) ${\mathcal{P}\mathopen{}\left(U\right)\mathclose{}}$ is [antisymmetric](#def-antisymmetric): if $X \subseteq Y$ and $Y \subseteq X$, then $X = Y$, by [Theorem 2 in Proofs with Sets (Mathematics for Computational Sciences)](https://morrison-lab.github.io/mcs/chapters/set-proofs.html#thm-double-inclusion).
 
 # 4 Transitive relations
 
@@ -87,42 +108,70 @@ Last modified: 2026-12-31 00:10:32 (PST)
 
 > **NOTE:**
 >
-> **Example 7 (A transitive relation and a relation that is not transitive)**  
+> **Example 9 (A transitive relation and a relation that is not transitive)**  
 >
 > - $\le$ is [transitive](#def-transitive): for example, $1 \le 2$ and $2 \le 5$, and indeed $1 \le 5$.
 > - $\ne$ is not transitive: $1 \ne 2$ and $2 \ne 1$, but $1 \ne 1$ is false.
 
 > **NOTE:**
 >
-> **Example 8 (Transitive or not)**  
+> **Example 10 (Transitive or not)**  
 >
 > - The relation $B$ of [Example: The relation “beats”](../chapters/relations.llms.md#exm-beats) is not transitive ([Definition 4](#def-transitive)), as [Solution 1](#sol-beats-transitive) found.
 > - The relation $T$ of [Example 1](#exm-shares-letter) is not transitive: $\text{cat} \mathrel{T} \text{cow}$ and $\text{cow} \mathrel{T} \text{dog}$, but $(\text{cat}, \text{dog}) \notin T$.
 > - The relation $P$ of [Example: Parents in a family](../chapters/relations.llms.md#exm-parent) is not transitive: Ada is a parent of Ben and Ben is a parent of Dev, but Ada is not a parent of Dev.
-> - For a set $U$, the relation $\subseteq$ on $\mathcal{P}(U)$ is transitive, by [Theorem 1 in Proofs with Sets (Mathematics for Computational Sciences)](https://morrison-lab.github.io/mcs/chapters/set-proofs.html#thm-subset-transitive).
+
+> **NOTE:**
+>
+> **Example 11 (The subset relation is transitive)** For a [set](https://morrison-lab.github.io/mcs/chapters/sets.html#def-set) $U$, the [relation](https://morrison-lab.github.io/mcs/chapters/functions.html#def-relation) $\subseteq$ on the [power set](https://morrison-lab.github.io/mcs/chapters/subsets.html#def-power-set) ${\mathcal{P}\mathopen{}\left(U\right)\mathclose{}}$ is [transitive](#def-transitive), by [Theorem 1 in Proofs with Sets (Mathematics for Computational Sciences)](https://morrison-lab.github.io/mcs/chapters/set-proofs.html#thm-subset-transitive).
 
 # 5 Comparing the properties
 
 > **NOTE:**
 >
-> *Remark 1* (Antisymmetric is not the opposite of symmetric). A relation can be symmetric ([Definition 2](#def-symmetric-relation)) and antisymmetric ([Definition 3](#def-antisymmetric)), only one of the two, or neither:
+> **Example 12 (Symmetric, antisymmetric, or both)**  
 >
-> - the relation ${\mathopen{}\left\{(\text{cow}, \text{cow}), (\text{dog}, \text{dog})\right\}\mathclose{}}$ on $V$ is both, since it relates no word to a different word, so no pair can break either property;
-> - the relation $T$ of [Example 1](#exm-shares-letter) is symmetric but not antisymmetric;
-> - the relation $B$ of [Example: The relation “beats”](../chapters/relations.llms.md#exm-beats) is antisymmetric but not symmetric;
-> - the relation ${\mathopen{}\left\{(\text{cat}, \text{cow}), (\text{cow}, \text{cat}), (\text{dog}, \text{pig})\right\}\mathclose{}}$ on $V$ is neither: it relates cat and cow both ways, so it is not antisymmetric, and it has $(\text{dog}, \text{pig})$ but not $(\text{pig}, \text{dog})$, so it is not symmetric.
->
-> A relation with both properties never relates two different elements: if $a \mathrel{R} b$, then $b \mathrel{R} a$ by symmetry, and then $a = b$ by antisymmetry. So “not symmetric” and “antisymmetric” say different things. A relation is not symmetric when one pair $(a, b)$ in it has its reverse $(b, a)$ missing, while it is antisymmetric when no two different elements are related both ways.
+> - The [relation](https://morrison-lab.github.io/mcs/chapters/functions.html#def-relation) $T$ of [Example 1](#exm-shares-letter) is [symmetric](#def-symmetric-relation) but not [antisymmetric](#def-antisymmetric).
+> - The relation $B$ of [Example: The relation “beats”](../chapters/relations.llms.md#exm-beats) is antisymmetric but not symmetric.
+> - The relation ${\mathopen{}\left\{(\text{cow}, \text{cow}), (\text{dog}, \text{dog})\right\}\mathclose{}}$ on the set $V$ of [Example 1](#exm-shares-letter) is both. It relates no word to a different word, so no [pair](https://morrison-lab.github.io/mcs/chapters/cartesian-products.html#def-ordered-pair) can break either property.
 
 > **NOTE:**
 >
-> *Remark 2* (Three properties in a matrix and a directed graph). Let $R$ be a relation on a finite set, with matrix $M_R = (m_{ij})$ ([Definition: Matrix of a relation](../chapters/relations.llms.md#def-relation-matrix)) and a directed graph ([Definition: Directed graph of a relation](../chapters/relations.llms.md#def-relation-digraph)).
+> **Example 13 (A relation that is neither symmetric nor antisymmetric)** On the set $V$ of [Example 1](#exm-shares-letter), take the [relation](https://morrison-lab.github.io/mcs/chapters/functions.html#def-relation) ${\mathopen{}\left\{(\text{cat}, \text{cow}), (\text{cow}, \text{cat}), (\text{dog}, \text{pig})\right\}\mathclose{}}$.
 >
-> - $R$ is reflexive ([Definition 1](#def-reflexive)) exactly when every diagonal entry $m_{ii}$ is 1, and exactly when every point of the directed graph has an arrow that comes back to it.
-> - $R$ is symmetric ([Definition 2](#def-symmetric-relation)) exactly when $m_{ij} = m_{ji}$ for all $i$ and $j$, and exactly when every arrow from $a$ to $b$ comes with an arrow from $b$ to $a$.
-> - $R$ is antisymmetric ([Definition 3](#def-antisymmetric)) exactly when $m_{ij}$ and $m_{ji}$ are never both 1 for $i \ne j$, and exactly when no two different points have arrows both ways between them.
+> - The relation is not [antisymmetric](#def-antisymmetric), since it relates cat and cow both ways.
+> - The relation is not [symmetric](#def-symmetric-relation), since it has $(\text{dog}, \text{pig})$ but not $(\text{pig}, \text{dog})$.
+
+> **NOTE:**
 >
-> For example, [Figure 1](#fig-shares-letter) has an arrow back to every point, and every arrow there comes with its reverse, so it shows again that $T$ is reflexive and symmetric.
+> *Remark 2* (Antisymmetric is not the opposite of symmetric). “Not [symmetric](#def-symmetric-relation)” and “[antisymmetric](#def-antisymmetric)” are different properties. A [relation](https://morrison-lab.github.io/mcs/chapters/functions.html#def-relation) is not symmetric when one pair $(a, b)$ in it has its reverse $(b, a)$ missing, while it is antisymmetric when no two different [elements](https://morrison-lab.github.io/mcs/chapters/sets.html#def-element) are related both ways.
+
+> **NOTE:**
+>
+> *Remark 3* (A relation that is both symmetric and antisymmetric). A [relation](https://morrison-lab.github.io/mcs/chapters/functions.html#def-relation) $R$ that is both [symmetric](#def-symmetric-relation) and [antisymmetric](#def-antisymmetric) never relates two different [elements](https://morrison-lab.github.io/mcs/chapters/sets.html#def-element): if ${a} \mathrel{R} {b}$, then ${b} \mathrel{R} {a}$ by symmetry, and then $a = b$ by antisymmetry.
+
+> **NOTE:**
+>
+> *Remark 4* (Three properties in a matrix). Let $R$ be a [relation](https://morrison-lab.github.io/mcs/chapters/functions.html#def-relation) on a [finite set](https://morrison-lab.github.io/mcs/chapters/cardinality.html#def-finite-set), with [matrix](../chapters/relations.llms.md#def-relation-matrix) $M_R = (m_{ij})$.
+>
+> - $R$ is [reflexive](#def-reflexive) [exactly when](https://morrison-lab.github.io/mcs/chapters/propositional-logic.html#def-iff) every diagonal entry $m_{ii}$ is 1.
+> - $R$ is [symmetric](#def-symmetric-relation) exactly when $m_{ij} = m_{ji}$ [for all](https://morrison-lab.github.io/mcs/chapters/predicates-quantifiers.html#def-universal-quantifier) $i$ and $j$.
+> - $R$ is [antisymmetric](#def-antisymmetric) exactly when $m_{ij}$ and $m_{ji}$ are never both 1 for $i \ne j$.
+
+> **NOTE:**
+>
+> *Remark 5* (Three properties in a directed graph). Let $R$ be a [relation](https://morrison-lab.github.io/mcs/chapters/functions.html#def-relation) on a [finite set](https://morrison-lab.github.io/mcs/chapters/cardinality.html#def-finite-set).
+>
+> - $R$ is [reflexive](#def-reflexive) [exactly when](https://morrison-lab.github.io/mcs/chapters/propositional-logic.html#def-iff) every point of its [directed graph](../chapters/relations.llms.md#def-relation-digraph) has an arrow that comes back to it.
+> - $R$ is [symmetric](#def-symmetric-relation) exactly when every arrow from $a$ to $b$ comes with an arrow from $b$ to $a$.
+> - $R$ is [antisymmetric](#def-antisymmetric) exactly when no two different points have arrows both ways between them.
+
+> **NOTE:**
+>
+> **Example 14 (Reading two properties from a directed graph)** [Figure 1](#fig-shares-letter) is the [directed graph](../chapters/relations.llms.md#def-relation-digraph) of the [relation](https://morrison-lab.github.io/mcs/chapters/functions.html#def-relation) $T$ of [Example 1](#exm-shares-letter).
+>
+> - Every point there has an arrow back to itself, so $T$ is [reflexive](#def-reflexive).
+> - Every arrow there comes with its reverse, so $T$ is [symmetric](#def-symmetric-relation).
 
 > **NOTE:**
 >
@@ -142,13 +191,25 @@ Last modified: 2026-12-31 00:10:32 (PST)
 
 > **NOTE:**
 >
-> **Example 9 (Partial orders and relations that are not partial orders)**  
+> **Example 15 (Two partial orders)**  
 >
-> - The [relation](https://morrison-lab.github.io/mcs/chapters/functions.html#def-relation) $\le$ on $\mathbb{R}$ is a [partial order](#def-partial-order). It is [reflexive](#def-reflexive) by [Example 3](#exm-reflexive) and [transitive](#def-transitive) by [Example 7](#exm-transitive). It is [antisymmetric](#def-antisymmetric), since $a \le b$ and $b \le a$ together give $a = b$.
-> - For a set $U$, the relation $\subseteq$ ([Definition 1 in Subsets (Mathematics for Computational Sciences)](https://morrison-lab.github.io/mcs/chapters/subsets.html#def-subset)) on the power set ${\mathcal{P}\mathopen{}\left(U\right)\mathclose{}}$ ([Definition 12 in Subsets (Mathematics for Computational Sciences)](https://morrison-lab.github.io/mcs/chapters/subsets.html#def-power-set)) is a partial order. It is reflexive by [Theorem 3 in Subsets (Mathematics for Computational Sciences)](https://morrison-lab.github.io/mcs/chapters/subsets.html#thm-subset-reflexive), transitive by [Theorem 1 in Proofs with Sets (Mathematics for Computational Sciences)](https://morrison-lab.github.io/mcs/chapters/set-proofs.html#thm-subset-transitive), and antisymmetric by [Example 6](#exm-antisymmetric-or-not).
-> - The relation “divides” ([Definition 2 in Divisibility (Mathematics for Computational Sciences)](https://morrison-lab.github.io/mcs/chapters/divisibility.html#def-divides)) on ${\mathbb{Z}_{> 0}}$ is a partial order. Every positive integer $a$ divides itself, since $a = 1 \cdot a$. If $a \mid b$ for positive integers $a$ and $b$, then $b = k a$ for some positive integer $k$, so $a \le k a = b$. So if $a \mid b$ and $b \mid a$, then $a \le b$ and $b \le a$, which give $a = b$. If $a \mid b$ and $b \mid c$, let $j$ and $k$ be integers with $b = j a$ and $c = k b$. Then $c = (k j) a$, so $a \mid c$.
-> - The relation $<$ on $\mathbb{R}$ is not a partial order, since it is not reflexive ([Example 3](#exm-reflexive)).
-> - The relation $B$ of [Example: The relation “beats”](../chapters/relations.llms.md#exm-beats) is not a partial order, since it is not reflexive ([Example 2](#exm-reflexive-or-not)).
+> - The [relation](https://morrison-lab.github.io/mcs/chapters/functions.html#def-relation) $\le$ on $\mathbb{R}$ is a [partial order](#def-partial-order). It is [reflexive](#def-reflexive) by [Example 4](#exm-reflexive) and [transitive](#def-transitive) by [Example 9](#exm-transitive). It is [antisymmetric](#def-antisymmetric), since $a \le b$ and $b \le a$ together give $a = b$.
+> - For a [set](https://morrison-lab.github.io/mcs/chapters/sets.html#def-set) $U$, the relation $\subseteq$ on the [power set](https://morrison-lab.github.io/mcs/chapters/subsets.html#def-power-set) ${\mathcal{P}\mathopen{}\left(U\right)\mathclose{}}$ is a partial order. It is reflexive by [Theorem 3 in Subsets (Mathematics for Computational Sciences)](https://morrison-lab.github.io/mcs/chapters/subsets.html#thm-subset-reflexive), transitive by [Theorem 1 in Proofs with Sets (Mathematics for Computational Sciences)](https://morrison-lab.github.io/mcs/chapters/set-proofs.html#thm-subset-transitive), and antisymmetric by [Example 8](#exm-subset-antisymmetric).
+
+> **NOTE:**
+>
+> **Example 16 (“Divides” is a partial order)** The [relation](https://morrison-lab.github.io/mcs/chapters/functions.html#def-relation) “[divides](https://morrison-lab.github.io/mcs/chapters/divisibility.html#def-divides)” on ${\mathbb{Z}_{> 0}}$ is a [partial order](#def-partial-order).
+>
+> - **[Reflexive](#def-reflexive):** every [positive integer](https://morrison-lab.github.io/mcs/chapters/sets.html#def-positive-integer) $a$ divides itself, since $a = 1 \cdot a$.
+> - **[Antisymmetric](#def-antisymmetric):** if $a \mid b$ for positive integers $a$ and $b$, then $b = k a$ for some positive integer $k$, so $a \le k a = b$. So if $a \mid b$ and $b \mid a$, then $a \le b$ and $b \le a$, which give $a = b$.
+> - **[Transitive](#def-transitive):** if $a \mid b$ and $b \mid c$, let $j$ and $k$ be integers with $b = j a$ and $c = k b$. Then $c = (k j) a$, so $a \mid c$.
+
+> **NOTE:**
+>
+> **Example 17 (Two relations that are not partial orders)**  
+>
+> - The [relation](https://morrison-lab.github.io/mcs/chapters/functions.html#def-relation) $<$ on $\mathbb{R}$ is not a [partial order](#def-partial-order), since it is not [reflexive](#def-reflexive) ([Example 4](#exm-reflexive)).
+> - The relation $B$ of [Example: The relation “beats”](../chapters/relations.llms.md#exm-beats) is not a partial order, since it is not reflexive ([Example 3](#exm-reflexive-or-not)).
 
 > **NOTE:**
 >
@@ -156,7 +217,7 @@ Last modified: 2026-12-31 00:10:32 (PST)
 
 > **NOTE:**
 >
-> **Example 10 (Total orders and partial orders that are not total orders)**  
+> **Example 18 (Total orders and partial orders that are not total orders)**  
 >
 > - The [partial order](#def-partial-order) $\le$ on $\mathbb{R}$ is a [total order](#def-total-order), since every two real numbers $a$ and $b$ satisfy $a \le b$ or $b \le a$.
 > - The partial order “divides” on ${\mathbb{Z}_{> 0}}$ is not a total order: $2$ does not divide $3$, and $3$ does not divide $2$.
@@ -164,7 +225,7 @@ Last modified: 2026-12-31 00:10:32 (PST)
 
 > **NOTE:**
 >
-> **Exercise 2 (Comparing powers of 2 by “divides”)** By [Example 9](#exm-partial-orders), “[divides](https://morrison-lab.github.io/mcs/chapters/divisibility.html#def-divides)” is a [partial order](#def-partial-order) on ${\mathbb{Z}_{> 0}}$, so it is one on the smaller set ${\mathopen{}\left\{1, 2, 4, 8\right\}\mathclose{}}$ too.
+> **Exercise 2 (Comparing powers of 2 by “divides”)** By [Example 16](#exm-divides-partial-order), “[divides](https://morrison-lab.github.io/mcs/chapters/divisibility.html#def-divides)” is a [partial order](#def-partial-order) on ${\mathbb{Z}_{> 0}}$, so it is one on the smaller set ${\mathopen{}\left\{1, 2, 4, 8\right\}\mathclose{}}$ too.
 >
 > Is it a [total order](#def-total-order) on ${\mathopen{}\left\{1, 2, 4, 8\right\}\mathclose{}}$?
 
@@ -172,7 +233,7 @@ Last modified: 2026-12-31 00:10:32 (PST)
 >
 > *Solution 2*. Yes, it is a [total order](#def-total-order). Each number after the first is 2 times the one before it, so $1 \mid 2$, $2 \mid 4$, and $4 \mid 8$. “Divides” is [transitive](#def-transitive), so every number in the list divides all of the later ones. Each number also divides itself. So of any two of these numbers, one divides the other.
 >
-> On all of ${\mathbb{Z}_{> 0}}$ it is not a total order, because of pairs such as 2 and 3 ([Example 10](#exm-total-orders)).
+> On all of ${\mathbb{Z}_{> 0}}$ it is not a total order, because of pairs such as 2 and 3 ([Example 18](#exm-total-orders)).
 
 > **NOTE:**
 >
@@ -182,11 +243,15 @@ Last modified: 2026-12-31 00:10:32 (PST)
 
 > **NOTE:**
 >
-> **Example 11 (The divisors of 12)** [Figure 2](#fig-divisors-twelve-hasse) is the [Hasse diagram](#def-hasse-diagram) of the [partial order](#def-partial-order) “divides” ([Example 9](#exm-partial-orders)) on the set ${\mathopen{}\left\{1, 2, 3, 4, 6, 12\right\}\mathclose{}}$ of divisors of $12$. There is a line from $2$ up to $4$, since $2 \mid 4$ and no other divisor lies between them. There is no line from $2$ up to $12$, since $2 \mid 4$ and $4 \mid 12$. The diagram still shows $2 \mid 12$, as the line from $2$ up to $4$ followed by the line from $4$ up to $12$.
+> **Example 19 (The divisors of 12)** [Figure 2](#fig-divisors-twelve-hasse) is the [Hasse diagram](#def-hasse-diagram) of the [partial order](#def-partial-order) “[divides](https://morrison-lab.github.io/mcs/chapters/divisibility.html#def-divides)” ([Example 16](#exm-divides-partial-order)) on the set ${\mathopen{}\left\{1, 2, 3, 4, 6, 12\right\}\mathclose{}}$ of divisors of $12$.
 >
 > [![Hasse diagram of divisibility on the divisors of 12, with 1 at the bottom and lines going up from 1 to 2 and to 3, from 2 to 4 and to 6, from 3 to 6, and from 4 and 6 up to 12 at the top](../images/relations-divisors-twelve.svg)](../images/relations-divisors-twelve.svg "Figure 2: The Hasse diagram of “divides” on the divisors of 12.")
 >
 > Figure 2: The [Hasse diagram](#def-hasse-diagram) of “divides” on the divisors of $12$.
+
+> **NOTE:**
+>
+> **Example 20 (The lines that a Hasse diagram draws and leaves out)** In the [Hasse diagram](#def-hasse-diagram) of [Figure 2](#fig-divisors-twelve-hasse), there is a line from $2$ up to $4$, since $2 \mid 4$ and no other divisor lies between them. There is no line from $2$ up to $12$, since $2 \mid 4$ and $4 \mid 12$. The diagram still shows $2 \mid 12$, as the line from $2$ up to $4$ followed by the line from $4$ up to $12$.
 
 # 7 Relations in Racket
 
@@ -216,45 +281,82 @@ Last modified: 2026-12-31 00:10:32 (PST)
 
 > **NOTE:**
 >
-> **Example 12 (Checking properties in Racket)** The predicate `related?` turns the answer of `member` into `#t` or `#f`:
+> **Example 21 (Checking one pair in Racket)** The [predicate](https://morrison-lab.github.io/mcs/chapters/propositional-logic.html#def-predicate) `related?` turns the answer of `member` ([Exercise 3](#exr-racket-member)) into `#t` or `#f`:
+>
+> Show code
 >
 > ``` racket
 > (define (related? R a b)
 >   (if (member (list a b) R) #t #f))
-> ```
 >
-> `(for/and ([x L]) body)`, with a `body` that returns `#t` or `#f`, evaluates `body` for the elements `x` of the list `L` in order. It returns `#f` as soon as `body` returns `#f`, and `#t` if `body` never does. `for*/and`, which [Remark 3 in Logical Equivalence and Negation (Mathematics for Computational Sciences)](https://morrison-lab.github.io/mcs/chapters/equivalence-negation.html#rem-racket-equivalence) uses to go through the rows of a truth table, does the same for every combination of values of its variables, here every two pairs of a relation:
+> (related? beats 'rock 'scissors)
+> ; #t
+> (related? beats 'rock 'paper)
+> ; #f
+> ```
+
+> **NOTE:**
+>
+> *Remark 6* (Checking every element of a list in Racket). `(for/and ([x L]) body)`, with a `body` that returns `#t` or `#f`, evaluates `body` for the [elements](https://morrison-lab.github.io/mcs/chapters/sets.html#def-element) `x` of the [list](https://morrison-lab.github.io/mcs/chapters/recursion.html#def-list) `L` in order. It returns `#f` as soon as `body` returns `#f`, and `#t` if `body` never does.
+>
+> `for*/and`, which [Remark 3 in Logical Equivalence and Negation (Mathematics for Computational Sciences)](https://morrison-lab.github.io/mcs/chapters/equivalence-negation.html#rem-racket-equivalence) uses to go through the rows of a truth table, does the same for every combination of values of its variables.
+
+> **NOTE:**
+>
+> **Example 22 (Checking “reflexive” in Racket)** With `related?` ([Example 21](#exm-racket-related)) and `for/and` ([Remark 6](#rem-racket-for-and)), `reflexive?` checks ${a} \mathrel{R} {a}$ for each [element](https://morrison-lab.github.io/mcs/chapters/sets.html#def-element) $a$ of the set `S`, as in the definition of [reflexive](#def-reflexive):
+>
+> Show code
 >
 > ``` racket
 > (define (reflexive? S R)
 >   (for/and ([a S])
 >     (related? R a a)))
 >
+> (reflexive? (list 'rock 'paper 'scissors) beats)
+> ; #f
+> ```
+>
+> `S` is an input because the [list](https://morrison-lab.github.io/mcs/chapters/recursion.html#def-list) `R` says nothing about an element in no [pair](https://morrison-lab.github.io/mcs/chapters/cartesian-products.html#def-ordered-pair). The answer `#f` agrees with [Example 3](#exm-reflexive-or-not).
+
+> **NOTE:**
+>
+> **Example 23 (Checking “symmetric” in Racket)** With `related?` ([Example 21](#exm-racket-related)) and `for/and` ([Remark 6](#rem-racket-for-and)), `symmetric?` checks, for each [pair](https://morrison-lab.github.io/mcs/chapters/cartesian-products.html#def-ordered-pair) $(a, b)$ in the [list](https://morrison-lab.github.io/mcs/chapters/recursion.html#def-list) `R`, that $(b, a)$ is in `R` too, as in the definition of [symmetric](#def-symmetric-relation):
+>
+> Show code
+>
+> ``` racket
 > (define (symmetric? R)
 >   (for/and ([p R])
 >     (related? R (second p) (first p))))
 >
+> (symmetric? beats)
+> ; #f
+> ```
+>
+> It returns `#f` for `beats`, as [Example 5](#exm-symmetric-or-not) found.
+
+> **NOTE:**
+>
+> **Example 24 (Checking “transitive” in Racket)** With `related?` ([Example 21](#exm-racket-related)) and `for*/and` ([Remark 6](#rem-racket-for-and)), `transitive?` checks every two [pairs](https://morrison-lab.github.io/mcs/chapters/cartesian-products.html#def-ordered-pair) of the [list](https://morrison-lab.github.io/mcs/chapters/recursion.html#def-list) `R`, as in the definition of [transitive](#def-transitive):
+>
+> Show code
+>
+> ``` racket
 > (define (transitive? R)
 >   (for*/and ([p R]
 >              [q R])
 >     (or (not (equal? (second p) (first q)))
 >         (related? R (first p) (second q)))))
-> ```
 >
-> - `reflexive?` checks $a \mathrel{R} a$ for each element $a$ of the set `S` ([Definition 1](#def-reflexive)). It needs `S`, because the list `R` says nothing about an element that is in no pair.
-> - `symmetric?` checks, for each pair $(a, b)$ in `R`, that $(b, a)$ is in `R` too ([Definition 2](#def-symmetric-relation)).
-> - `transitive?` checks, for every two pairs $(a, b)$ and $(b', c)$ of `R`, the conditional “if $b = b'$, then $a \mathrel{R} c$” ([Definition 4](#def-transitive)), written as an `or` by [Corollary 1 in Logical Equivalence and Negation (Mathematics for Computational Sciences)](https://morrison-lab.github.io/mcs/chapters/equivalence-negation.html#cor-conditional-as-or).
->
-> All three return `#f` for `beats`, as [Example 2](#exm-reflexive-or-not), [Example 4](#exm-symmetric-or-not) and [Example 8](#exm-transitive-or-not) found:
->
-> ``` racket
-> (reflexive? (list 'rock 'paper 'scissors) beats)
-> ; #f
-> (symmetric? beats)
-> ; #f
 > (transitive? beats)
 > ; #f
 > ```
+>
+> It returns `#f` for `beats`, as [Example 10](#exm-transitive-or-not) found.
+
+> **NOTE:**
+>
+> *Remark 7* (The `or` in `transitive?`). For two [pairs](https://morrison-lab.github.io/mcs/chapters/cartesian-products.html#def-ordered-pair) $(a, b)$ and $(b', c)$ of the [list](https://morrison-lab.github.io/mcs/chapters/recursion.html#def-list) `R`, the definition of [transitive](#def-transitive) asks for the [conditional](https://morrison-lab.github.io/mcs/chapters/propositional-logic.html#def-implies) “if $b = b'$, then ${a} \mathrel{R} {c}$”. `transitive?` ([Example 24](#exm-racket-properties)) writes the conditional as an `or`, by [Corollary 1 in Logical Equivalence and Negation (Mathematics for Computational Sciences)](https://morrison-lab.github.io/mcs/chapters/equivalence-negation.html#cor-conditional-as-or).
 
 # Definitions on this page
 
