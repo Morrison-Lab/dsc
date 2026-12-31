@@ -6,7 +6,7 @@ State-transition tables, and running automata in Racket
 
 Published
 
-Last modified: 2026-12-30 15:31:32 (PST)
+Last modified: 2026-12-30 16:53:34 (PST)
 
 > **NOTE:**
 >
@@ -39,7 +39,9 @@ Last modified: 2026-12-30 15:31:32 (PST)
 
 > **NOTE:**
 >
-> **Definition 1 (State-transition table)** The **[state-transition table](https://en.wikipedia.org/wiki/State-transition_table)** [\[1\]](#ref-wikipedia_state_transition_table) of a DFA $M = (S, \Sigma, \delta, s_0, F)$ ([Definition: Deterministic finite automaton (DFA)](../chapters/dfa.llms.md#def-dfa)) has one row for each state and one column for each input, and the entry in the row of $s$ and the column of $x$ is $\delta(s, x)$. The initial state is marked with $\to$ and each accepting state with $*$.
+> **Definition 1 (State-transition table)**  
+>
+> The **state-transition table** of a [DFA](../chapters/dfa.llms.md#def-dfa) $M = (S, \Sigma, \delta, s_0, F)$ is a table with one row for each state and one column for each [input](../chapters/automata.llms.md#def-state-machine), and the entry in the row of $s$ and the column of $x$ is $\delta(s, x)$ [\[1\]](#ref-wikipedia_state_transition_table). The initial state is marked with $\to$ and each accepting state with $*$.
 
 > **NOTE:**
 >

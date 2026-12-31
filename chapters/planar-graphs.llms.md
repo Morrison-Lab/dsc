@@ -16,7 +16,7 @@ Drawings without crossings, Euler’s formula, and coloring planar graphs
 
 Published
 
-Last modified: 2026-12-30 15:31:32 (PST)
+Last modified: 2026-12-30 16:53:34 (PST)
 
 > **NOTE:**
 >
@@ -292,7 +292,7 @@ Last modified: 2026-12-30 15:31:32 (PST)
 
 > **NOTE:**
 >
-> **Definition 4 (Edge subdivision)** Let $G = (V, E)$ be a [simple graph](../chapters/graphs.llms.md#def-simple-graph) with an [edge](../chapters/graphs.llms.md#def-graph-vertices-edges) ${\mathopen{}\left\{u, v\right\}\mathclose{}}$, and let $x$ be a new [vertex](../chapters/graphs.llms.md#def-graph-vertices-edges), not in $V$. The **edge subdivision** of ${\mathopen{}\left\{u, v\right\}\mathclose{}}$ changes $G$ to the [graph](../chapters/graphs.llms.md#def-graph-vertices-edges) that has the edges ${\mathopen{}\left\{u, x\right\}\mathclose{}}$ and ${\mathopen{}\left\{x, v\right\}\mathclose{}}$ in place of that edge [\[1, Definition 17.2.5\]](#ref-koltun2008cs103x):
+> **Definition 4 (Edge subdivision)** Let $G = (V, E)$ be a [simple graph](../chapters/graphs.llms.md#def-simple-graph) with an [edge](../chapters/graphs.llms.md#def-graph-vertices-edges) ${\mathopen{}\left\{u, v\right\}\mathclose{}}$, and let $x$ be a new [vertex](../chapters/graphs.llms.md#def-graph-vertices-edges), not in $V$. The **edge subdivision** of ${\mathopen{}\left\{u, v\right\}\mathclose{}}$ is the [graph](../chapters/graphs.llms.md#def-graph-vertices-edges) $H$ made from $G$ by putting the edges ${\mathopen{}\left\{u, x\right\}\mathclose{}}$ and ${\mathopen{}\left\{x, v\right\}\mathclose{}}$ in place of that edge [\[1, Definition 17.2.5\]](#ref-koltun2008cs103x):
 >
 > $$H = \mathopen{}\left(V \cup {\mathopen{}\left\{x\right\}\mathclose{}}, \; \mathopen{}\left(E \setminus {\mathopen{}\left\{{\mathopen{}\left\{u, v\right\}\mathclose{}}\right\}\mathclose{}}\right)\mathclose{} \cup {\mathopen{}\left\{{\mathopen{}\left\{u, x\right\}\mathclose{}}, {\mathopen{}\left\{x, v\right\}\mathclose{}}\right\}\mathclose{}}\right)\mathclose{}
 > \tag{13}$$

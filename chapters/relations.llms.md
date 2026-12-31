@@ -6,7 +6,7 @@ Relations between sets, and three ways to draw them
 
 Published
 
-Last modified: 2026-12-30 15:31:32 (PST)
+Last modified: 2026-12-30 16:53:34 (PST)
 
 What this page builds on in CSCI 201: arrows lead from earlier topics to this page's topics, in bold. A solid arrow joins two CSCI 201 topics in the order the notes teach them. A dashed arrow is an inferred link: the later topic uses the earlier one, but no syllabus or catalog description links them. Each box's color names the notes site that teaches it: blue for Math for Computer Science and orange for Discrete Structures for Computing. See the [full topic map](https://morrison-lab.github.io/csci201/chapters/topic-map.html).
 
@@ -121,7 +121,9 @@ flowchart TB
 
 > **NOTE:**
 >
-> **Definition 2 (Arrow diagram)** Let $R$ be a [relation from a set](#def-binary-relation) $A$ to a set $B$. The **[arrow](https://en.wiktionary.org/wiki/arrow) [diagram](https://en.wiktionary.org/wiki/diagram)** of $R$ draws the elements of $A$ in one column and the elements of $B$ in another, with an arrow from $a$ to $b$ for each pair $(a, b) \in R$.
+> **Definition 2 (Arrow diagram)**  
+>
+> Let $R$ be a [relation from a set](#def-binary-relation) $A$ to a set $B$. The **arrow diagram** of $R$ is a diagram that draws the [elements](https://morrison-lab.github.io/mcs/chapters/sets.html#def-element) of $A$ in one column and the elements of $B$ in another, with an arrow from $a$ to $b$ for each [pair](https://morrison-lab.github.io/mcs/chapters/cartesian-products.html#def-ordered-pair) $(a, b) \in R$ [\[3\]](#ref-wiktionary_arrow), [\[4\]](#ref-wiktionary_diagram).
 
 > **NOTE:**
 >
@@ -133,7 +135,9 @@ flowchart TB
 
 > **NOTE:**
 >
-> **Definition 3 (Directed graph of a relation)** Let $R$ be a [relation on a set](#rem-relation-on-set) $A$. The **[directed graph](https://en.wiktionary.org/wiki/directed_graph)** of $R$ [\[3\]](#ref-wikipedia_directed_graph) draws each element of $A$ once, as a labeled point, with an arrow from $a$ to $b$ for each pair $(a, b) \in R$. A pair $(a, a)$ is drawn as an arrow that leaves $a$ and comes back to $a$.
+> **Definition 3 (Directed graph of a relation)**  
+>
+> Let $R$ be a [relation on a set](#rem-relation-on-set) $A$. The **directed graph** of $R$ is a diagram that draws each [element](https://morrison-lab.github.io/mcs/chapters/sets.html#def-element) of $A$ once, as a labeled point, with an arrow from $a$ to $b$ for each [pair](https://morrison-lab.github.io/mcs/chapters/cartesian-products.html#def-ordered-pair) $(a, b) \in R$ [\[5\]](#ref-wikipedia_directed_graph). A pair $(a, a)$ is drawn as an arrow that leaves $a$ and comes back to $a$.
 
 > **NOTE:**
 >
@@ -145,7 +149,7 @@ flowchart TB
 
 > **NOTE:**
 >
-> **Definition 4 (Matrix of a relation)** Let $R$ be a [relation](#def-binary-relation) from a [finite set](https://morrison-lab.github.io/mcs/chapters/cardinality.html#def-finite-set) $A$ to a finite set $B$, and list their elements in a chosen order as $A = {\mathopen{}\left\{a_1, \ldots, a_m\right\}\mathclose{}}$ and $B = {\mathopen{}\left\{b_1, \ldots, b_n\right\}\mathclose{}}$. The **matrix** of $R$ is the $m \times n$ [matrix](https://morrison-lab.github.io/lads/linear-algebra-matrices.html#def-matrix) $M_R$ whose entry in row $i$ and column $j$ is [\[4\]](#ref-wiktionary_matrix), [\[5\]](#ref-wikipedia_logical_matrix):
+> **Definition 4 (Matrix of a relation)** Let $R$ be a [relation](#def-binary-relation) from a [finite set](https://morrison-lab.github.io/mcs/chapters/cardinality.html#def-finite-set) $A$ to a finite set $B$, and list their elements in a chosen order as $A = {\mathopen{}\left\{a_1, \ldots, a_m\right\}\mathclose{}}$ and $B = {\mathopen{}\left\{b_1, \ldots, b_n\right\}\mathclose{}}$. The **matrix** of $R$ is the $m \times n$ [matrix](https://morrison-lab.github.io/lads/linear-algebra-matrices.html#def-matrix) $M_R$ whose entry in row $i$ and column $j$ is [\[6\]](#ref-wiktionary_matrix), [\[7\]](#ref-wikipedia_logical_matrix):
 >
 > $$m_{ij} \stackrel{\text{def}}{=}
 > \begin{cases}
@@ -222,13 +226,21 @@ T. Bazett, “Discrete math (full course: Sets, logic, proofs, probability, grap
 
 \[3\]
 
-Wikipedia contributors, “Directed graph — Wikipedia, the free encyclopedia.” 2026. Available: <https://en.wikipedia.org/wiki/Directed_graph>
+Wiktionary contributors, “Arrow — Wiktionary, the free dictionary.” 2026. Available: <https://en.wiktionary.org/wiki/arrow>
 
 \[4\]
 
-Wiktionary contributors, “Matrix — Wiktionary, the free dictionary.” 2026. Available: <https://en.wiktionary.org/wiki/matrix>
+Wiktionary contributors, “Diagram — Wiktionary, the free dictionary.” 2026. Available: <https://en.wiktionary.org/wiki/diagram>
 
 \[5\]
+
+Wikipedia contributors, “Directed graph — Wikipedia, the free encyclopedia.” 2026. Available: <https://en.wikipedia.org/wiki/Directed_graph>
+
+\[6\]
+
+Wiktionary contributors, “Matrix — Wiktionary, the free dictionary.” 2026. Available: <https://en.wiktionary.org/wiki/matrix>
+
+\[7\]
 
 Wikipedia contributors, “Logical matrix — Wikipedia, the free encyclopedia.” 2026. Available: <https://en.wikipedia.org/wiki/Logical_matrix>
 

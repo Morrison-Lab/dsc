@@ -277,7 +277,7 @@
 <div class="quarto-title-authors">
 </div>
 
-  <p class="date">Last modified: 2026-12-30 15:31:32 (PST)</p>
+  <p class="date">Last modified: 2026-12-30 16:53:34 (PST)</p>
 </section>
 <section class="slide level2">
 
@@ -337,11 +337,13 @@ Figure&nbsp;1: The computers and cables of <a href="#/exr-office-cables" class="
 <section class="slide level2">
 
 <div id="def-graph-vertices-edges" class="theorem definition">
-<p><span class="theorem-title"><strong>Definition 1 (Graph)</strong></span> A <strong><a href="https://en.wiktionary.org/wiki/graph">graph</a></strong> <span class="math inline">\(G = (V, E)\)</span> <span class="citation" data-cites="wikipedia_graph_discrete_mathematics"><a href="#/references" role="doc-biblioref" onclick="">[1]</a></span> consists of</p>
+<p><span class="theorem-title"><strong>Definition 1 (Graph)</strong></span> &nbsp;</p>
+<!-- def-prose-ok: the opening sentence names the pair $(V, E)$; a display of it would push the slide past one screen until the div is split (dsc#141) -->
+<p>A <strong>graph</strong> <span class="math inline">\(G\)</span> is an <a href="https://morrison-lab.github.io/mcs/chapters/cartesian-products.html#def-ordered-pair" class="cross-site-xref">ordered pair</a> <span class="math inline">\((V, E)\)</span> of <a href="https://morrison-lab.github.io/mcs/chapters/sets.html#def-set" class="cross-site-xref">sets</a>, together with the endpoints of each edge <span class="citation" data-cites="wiktionary_graph wikipedia_graph_discrete_mathematics"><a href="#/references" role="doc-biblioref" onclick="">[1]</a>, <a href="#/references" role="doc-biblioref" onclick="">[2]</a></span>:</p>
 <ul>
-<li>a nonempty finite set <span class="math inline">\(V\)</span> (<a href="https://morrison-lab.github.io/mcs/chapters/cardinality.html#def-finite-set" class="cross-site-xref">Definition&nbsp;1 in Cardinality (Mathematics for Computational Sciences)</a>), whose elements are called the <em>vertices</em> of <span class="math inline">\(G\)</span>;</li>
-<li>a finite set <span class="math inline">\(E\)</span>, whose elements are called the <em>edges</em> of <span class="math inline">\(G\)</span>;</li>
-<li>for each edge, a set of one or two vertices, called the <em>endpoints</em> of the edge.</li>
+<li><span class="math inline">\(V\)</span> is a nonempty <a href="https://morrison-lab.github.io/mcs/chapters/cardinality.html#def-finite-set" class="cross-site-xref">finite set</a>, whose <a href="https://morrison-lab.github.io/mcs/chapters/sets.html#def-element" class="cross-site-xref">elements</a> are called the <em>vertices</em> of <span class="math inline">\(G\)</span>; <!-- check-informal-definitions: allow: the vertex and edge sets are parts of the pair this div defines, and the pages link #def-graph-vertices-edges for them --></li>
+<li><span class="math inline">\(E\)</span> is a finite set, whose elements are called the <em>edges</em> of <span class="math inline">\(G\)</span>; <!-- check-informal-definitions: allow: the vertex and edge sets are parts of the pair this div defines, and the pages link #def-graph-vertices-edges for them --></li>
+<li>each edge has a set of one or two vertices, called the <em>endpoints</em> of the edge.</li>
 </ul>
 <p>An edge <em>joins</em> its endpoints. To stress that its edges have no direction, <span class="math inline">\(G\)</span> is also called an <em>undirected</em> graph.</p>
 </div>
@@ -349,9 +351,9 @@ Figure&nbsp;1: The computers and cables of <a href="#/exr-office-cables" class="
 <section class="slide level2">
 
 <div class="videos">
-<p>Trefor Bazett introduces graphs with the seven bridges of Konigsberg in <a href="https://www.youtube.com/watch?v=C7YrMRdLkqo">Intro to Graph Theory</a> (6 min) <span class="citation" data-cites="bazettdiscrete"><a href="#/references" role="doc-biblioref" onclick="">[2]</a></span>.</p>
-<p>Luvreet Sangha defines a graph in <a href="https://www.youtube.com/watch?v=iUMN9BdAnKE">7.1.1 What is a Graph?</a> (8 min) <span class="citation" data-cites="sangha2024discrete"><a href="#/references" role="doc-biblioref" onclick="">[3]</a></span>.</p>
-<p>MIT’s 6.042J introduces graphs and graph coloring in <a href="https://www.youtube.com/watch?v=h9wxtqoa1jY">Lecture 6: Graph Theory and Coloring</a> (83 min) <span class="citation" data-cites="leighton2010mcs"><a href="#/references" role="doc-biblioref" onclick="">[4]</a></span>.</p>
+<p>Trefor Bazett introduces graphs with the seven bridges of Konigsberg in <a href="https://www.youtube.com/watch?v=C7YrMRdLkqo">Intro to Graph Theory</a> (6 min) <span class="citation" data-cites="bazettdiscrete"><a href="#/references" role="doc-biblioref" onclick="">[3]</a></span>.</p>
+<p>Luvreet Sangha defines a graph in <a href="https://www.youtube.com/watch?v=iUMN9BdAnKE">7.1.1 What is a Graph?</a> (8 min) <span class="citation" data-cites="sangha2024discrete"><a href="#/references" role="doc-biblioref" onclick="">[4]</a></span>.</p>
+<p>MIT’s 6.042J introduces graphs and graph coloring in <a href="https://www.youtube.com/watch?v=h9wxtqoa1jY">Lecture 6: Graph Theory and Coloring</a> (83 min) <span class="citation" data-cites="leighton2010mcs"><a href="#/references" role="doc-biblioref" onclick="">[5]</a></span>.</p>
 </div>
 </section>
 <section class="slide level2">
@@ -383,13 +385,13 @@ E &amp;= {\mathopen{}\left\{{\mathopen{}\left\{a, b\right\}\mathclose{}}, {\math
 <section class="slide level2">
 
 <div id="def-graph-loop" class="theorem definition">
-<p><span class="theorem-title"><strong>Definition 2 (Loop)</strong></span> A <strong><a href="https://en.wiktionary.org/wiki/loop">loop</a></strong> <span class="citation" data-cites="wikipedia_loop_graph_theory"><a href="#/references" role="doc-biblioref" onclick="">[5]</a></span> is an edge of a graph (<a href="#/def-graph-vertices-edges" class="quarto-xref">Definition&nbsp;1</a>) that has only one endpoint. It joins that vertex to itself.</p>
+<p><span class="theorem-title"><strong>Definition 2 (Loop)</strong></span> A <strong><a href="https://en.wiktionary.org/wiki/loop">loop</a></strong> <span class="citation" data-cites="wikipedia_loop_graph_theory"><a href="#/references" role="doc-biblioref" onclick="">[6]</a></span> is an edge of a graph (<a href="#/def-graph-vertices-edges" class="quarto-xref">Definition&nbsp;1</a>) that has only one endpoint. It joins that vertex to itself.</p>
 </div>
 </section>
 <section class="slide level2">
 
 <div id="def-parallel-edges" class="theorem definition">
-<p><span class="theorem-title"><strong>Definition 3 (Parallel edges)</strong></span> Two different edges of a graph (<a href="#/def-graph-vertices-edges" class="quarto-xref">Definition&nbsp;1</a>) are <strong><a href="https://en.wikipedia.org/wiki/Parallel_edges">parallel edges</a></strong> <span class="citation" data-cites="wikipedia_multiple_edges"><a href="#/references" role="doc-biblioref" onclick="">[6]</a></span> if they have the same set of endpoints.</p>
+<p><span class="theorem-title"><strong>Definition 3 (Parallel edges)</strong></span> Two different edges of a graph (<a href="#/def-graph-vertices-edges" class="quarto-xref">Definition&nbsp;1</a>) are <strong><a href="https://en.wikipedia.org/wiki/Parallel_edges">parallel edges</a></strong> <span class="citation" data-cites="wikipedia_multiple_edges"><a href="#/references" role="doc-biblioref" onclick="">[7]</a></span> if they have the same set of endpoints.</p>
 </div>
 </section>
 <section class="slide level2">
@@ -418,7 +420,7 @@ Figure&nbsp;2: A graph with a loop at <span class="math inline">\(p\)</span> and
 <section class="slide level2">
 
 <div id="exm-konigsberg" class="theorem example">
-<p><span class="theorem-title"><strong>Example 3 (The bridges of Königsberg)</strong></span> The city of Königsberg was built on four pieces of land, divided by a river, with seven bridges between them <span class="citation" data-cites="wikipedia_seven_bridges_of_konigsberg"><a href="#/references" role="doc-biblioref" onclick="">[7]</a></span>. Name the pieces of land <span class="math inline">\(A\)</span>, <span class="math inline">\(B\)</span>, <span class="math inline">\(C\)</span> and <span class="math inline">\(D\)</span>, where <span class="math inline">\(A\)</span> is an island. Two bridges joined <span class="math inline">\(A\)</span> and <span class="math inline">\(B\)</span>, two joined <span class="math inline">\(A\)</span> and <span class="math inline">\(C\)</span>, and one bridge joined each of the pairs <span class="math inline">\({\mathopen{}\left\{A, D\right\}\mathclose{}}\)</span>, <span class="math inline">\({\mathopen{}\left\{B, D\right\}\mathclose{}}\)</span> and <span class="math inline">\({\mathopen{}\left\{C, D\right\}\mathclose{}}\)</span>.</p>
+<p><span class="theorem-title"><strong>Example 3 (The bridges of Königsberg)</strong></span> The city of Königsberg was built on four pieces of land, divided by a river, with seven bridges between them <span class="citation" data-cites="wikipedia_seven_bridges_of_konigsberg"><a href="#/references" role="doc-biblioref" onclick="">[8]</a></span>. Name the pieces of land <span class="math inline">\(A\)</span>, <span class="math inline">\(B\)</span>, <span class="math inline">\(C\)</span> and <span class="math inline">\(D\)</span>, where <span class="math inline">\(A\)</span> is an island. Two bridges joined <span class="math inline">\(A\)</span> and <span class="math inline">\(B\)</span>, two joined <span class="math inline">\(A\)</span> and <span class="math inline">\(C\)</span>, and one bridge joined each of the pairs <span class="math inline">\({\mathopen{}\left\{A, D\right\}\mathclose{}}\)</span>, <span class="math inline">\({\mathopen{}\left\{B, D\right\}\mathclose{}}\)</span> and <span class="math inline">\({\mathopen{}\left\{C, D\right\}\mathclose{}}\)</span>.</p>
 <p><a href="#/fig-konigsberg" class="quarto-xref">Figure&nbsp;3</a> draws the graph (<a href="#/def-graph-vertices-edges" class="quarto-xref">Definition&nbsp;1</a>) with a vertex for each piece of land and an edge for each bridge. It has two pairs of parallel edges (<a href="#/def-parallel-edges" class="quarto-xref">Definition&nbsp;3</a>), and no loops (<a href="#/def-graph-loop" class="quarto-xref">Definition&nbsp;2</a>).</p>
 <div id="fig-konigsberg" class="quarto-float quarto-figure quarto-figure-center" alt="Four points A, B, C and D. A is in the middle of a column, with B above and C below. Two curved lines join A and B, two curved lines join A and C, and single lines join A to D, B to D and C to D, where D is to the right.">
 <figure class="quarto-float quarto-float-fig">
@@ -435,7 +437,7 @@ Figure&nbsp;3: The bridges of Königsberg as a graph: a vertex for each piece of
 <section class="slide level2">
 
 <div id="def-simple-graph" class="theorem definition">
-<p><span class="theorem-title"><strong>Definition 4 (Simple graph)</strong></span> A graph (<a href="#/def-graph-vertices-edges" class="quarto-xref">Definition&nbsp;1</a>) is <strong>simple</strong> <span class="citation" data-cites="wikipedia_graph_discrete_mathematics"><a href="#/references" role="doc-biblioref" onclick="">[1]</a></span> if it has no loops (<a href="#/def-graph-loop" class="quarto-xref">Definition&nbsp;2</a>) and no parallel edges (<a href="#/def-parallel-edges" class="quarto-xref">Definition&nbsp;3</a>).</p>
+<p><span class="theorem-title"><strong>Definition 4 (Simple graph)</strong></span> A graph (<a href="#/def-graph-vertices-edges" class="quarto-xref">Definition&nbsp;1</a>) is <strong>simple</strong> <span class="citation" data-cites="wikipedia_graph_discrete_mathematics"><a href="#/references" role="doc-biblioref" onclick="">[2]</a></span> if it has no loops (<a href="#/def-graph-loop" class="quarto-xref">Definition&nbsp;2</a>) and no parallel edges (<a href="#/def-parallel-edges" class="quarto-xref">Definition&nbsp;3</a>).</p>
 </div>
 </section>
 <section class="slide level2">
@@ -453,13 +455,16 @@ Figure&nbsp;3: The bridges of Königsberg as a graph: a vertex for each piece of
 <section class="slide level2">
 
 <div id="def-directed-graph" class="theorem definition">
-<p><span class="theorem-title"><strong>Definition 5 (Directed graph (digraph))</strong></span> A <strong>directed graph</strong>, or <strong>digraph</strong>, <span class="math inline">\(G = (V, E)\)</span> <span class="citation" data-cites="wikipedia_directed_graph"><a href="#/references" role="doc-biblioref" onclick="">[8]</a></span> consists of</p>
+<p><span class="theorem-title"><strong>Definition 5 (Directed graph (digraph))</strong></span> &nbsp;</p>
+<!-- def-prose-ok: the opening sentence names the pair $(V, E)$; a display of it would push the slide past one screen until the div is split (dsc#141) -->
+<!-- local-definition-ok: this is the structure of vertices and edges; def-relation-digraph is the drawing of a relation, defined earlier on the Relations page -->
+<p>A <strong>directed graph</strong>, or <strong>digraph</strong>, <span class="math inline">\(G\)</span> is an <a href="https://morrison-lab.github.io/mcs/chapters/cartesian-products.html#def-ordered-pair" class="cross-site-xref">ordered pair</a> <span class="math inline">\((V, E)\)</span> of <a href="https://morrison-lab.github.io/mcs/chapters/sets.html#def-set" class="cross-site-xref">sets</a>, together with where each <a href="#/def-graph-vertices-edges">edge</a> starts and ends <span class="citation" data-cites="wikipedia_directed_graph"><a href="#/references" role="doc-biblioref" onclick="">[9]</a></span>:</p>
 <ul>
-<li>a nonempty finite set <span class="math inline">\(V\)</span> of vertices;</li>
-<li>a finite set <span class="math inline">\(E\)</span> of edges;</li>
-<li>for each edge, a vertex where it <em>starts</em> and a vertex where it <em>ends</em>.</li>
+<li><span class="math inline">\(V\)</span> is a nonempty <a href="https://morrison-lab.github.io/mcs/chapters/cardinality.html#def-finite-set" class="cross-site-xref">finite set</a> of <a href="#/def-graph-vertices-edges">vertices</a>;</li>
+<li><span class="math inline">\(E\)</span> is a finite set of edges;</li>
+<li>each edge has a vertex where it <em>starts</em> and a vertex where it <em>ends</em>.</li>
 </ul>
-<p>An edge that starts at <span class="math inline">\(u\)</span> and ends at <span class="math inline">\(v\)</span> goes <em>from</em> <span class="math inline">\(u\)</span> <em>to</em> <span class="math inline">\(v\)</span>. Two different edges of a directed graph are parallel edges (<a href="#/def-parallel-edges" class="quarto-xref">Definition&nbsp;3</a>) if they start at the same vertex and end at the same vertex. When <span class="math inline">\(G\)</span> has no parallel edges, we write each edge from <span class="math inline">\(u\)</span> to <span class="math inline">\(v\)</span> as the ordered pair <span class="math inline">\((u, v)\)</span> (<a href="https://morrison-lab.github.io/mcs/chapters/cartesian-products.html#def-ordered-pair" class="cross-site-xref">Definition&nbsp;1 in Cartesian Products (Mathematics for Computational Sciences)</a>). An edge that starts and ends at the same vertex is a loop, as in <a href="#/def-graph-loop" class="quarto-xref">Definition&nbsp;2</a>.</p>
+<p>An edge that starts at <span class="math inline">\(u\)</span> and ends at <span class="math inline">\(v\)</span> goes <em>from</em> <span class="math inline">\(u\)</span> <em>to</em> <span class="math inline">\(v\)</span>. Two different edges of a directed graph are <a href="#/def-parallel-edges">parallel edges</a> if they start at the same vertex and end at the same vertex. When <span class="math inline">\(G\)</span> has no parallel edges, we <a href="https://morrison-lab.github.io/mcs/chapters/expressions-algorithms.html#def-denotes" class="cross-site-xref">denote</a> each edge from <span class="math inline">\(u\)</span> to <span class="math inline">\(v\)</span> by the ordered pair <span class="math inline">\((u, v)\)</span>. An edge that starts and ends at the same vertex is a <a href="#/def-graph-loop">loop</a>.</p>
 </div>
 </section>
 <section class="slide level2">
@@ -577,7 +582,7 @@ N(p) = {\mathopen{}\left\{p, q\right\}\mathclose{}}, \qquad N(q) = {\mathopen{}\
 <section class="slide level2">
 
 <div id="def-degree" class="theorem definition">
-<p><span class="theorem-title"><strong>Definition 9 (Degree)</strong></span> The <strong><a href="https://en.wiktionary.org/wiki/degree">degree</a></strong> <span class="math inline">\(\deg(v)\)</span> of a vertex <span class="math inline">\(v\)</span> of a graph (<a href="#/def-graph-vertices-edges" class="quarto-xref">Definition&nbsp;1</a>) <span class="citation" data-cites="wikipedia_degree_graph_theory"><a href="#/references" role="doc-biblioref" onclick="">[9]</a></span> is the number of edges that have <span class="math inline">\(v\)</span> as an endpoint, where each loop (<a href="#/def-graph-loop" class="quarto-xref">Definition&nbsp;2</a>) at <span class="math inline">\(v\)</span> counts twice.</p>
+<p><span class="theorem-title"><strong>Definition 9 (Degree)</strong></span> The <strong><a href="https://en.wiktionary.org/wiki/degree">degree</a></strong> <span class="math inline">\(\deg(v)\)</span> of a vertex <span class="math inline">\(v\)</span> of a graph (<a href="#/def-graph-vertices-edges" class="quarto-xref">Definition&nbsp;1</a>) <span class="citation" data-cites="wikipedia_degree_graph_theory"><a href="#/references" role="doc-biblioref" onclick="">[10]</a></span> is the number of edges that have <span class="math inline">\(v\)</span> as an endpoint, where each loop (<a href="#/def-graph-loop" class="quarto-xref">Definition&nbsp;2</a>) at <span class="math inline">\(v\)</span> counts twice.</p>
 </div>
 </section>
 <section class="slide level2">
@@ -597,13 +602,13 @@ N(p) = {\mathopen{}\left\{p, q\right\}\mathclose{}}, \qquad N(q) = {\mathopen{}\
 <p><span class="math display">\[
 \sum_{v \in V} \deg(v) = 2 {\mathopen{}\left|E\right|\mathclose{}},
 \]</span></p>
-<p>where <span class="math inline">\(\deg(v)\)</span> is the degree (<a href="#/def-degree" class="quarto-xref">Definition&nbsp;9</a>) of <span class="math inline">\(v\)</span> and <span class="math inline">\({\mathopen{}\left|E\right|\mathclose{}}\)</span> is the number of edges (<a href="https://morrison-lab.github.io/mcs/chapters/cardinality.html#def-cardinality" class="cross-site-xref">Definition&nbsp;2 in Cardinality (Mathematics for Computational Sciences)</a>). It is called the handshake theorem <span class="citation" data-cites="wikipedia_handshaking_lemma"><a href="#/references" role="doc-biblioref" onclick="">[10]</a></span> because, when the vertices are the people at a party and the edges are the handshakes between them, it says that the numbers of hands that the people shook add up to twice the number of handshakes.</p>
+<p>where <span class="math inline">\(\deg(v)\)</span> is the degree (<a href="#/def-degree" class="quarto-xref">Definition&nbsp;9</a>) of <span class="math inline">\(v\)</span> and <span class="math inline">\({\mathopen{}\left|E\right|\mathclose{}}\)</span> is the number of edges (<a href="https://morrison-lab.github.io/mcs/chapters/cardinality.html#def-cardinality" class="cross-site-xref">Definition&nbsp;2 in Cardinality (Mathematics for Computational Sciences)</a>). It is called the handshake theorem <span class="citation" data-cites="wikipedia_handshaking_lemma"><a href="#/references" role="doc-biblioref" onclick="">[11]</a></span> because, when the vertices are the people at a party and the edges are the handshakes between them, it says that the numbers of hands that the people shook add up to twice the number of handshakes.</p>
 </div>
 </section>
 <section class="slide level2">
 
 <div class="videos">
-<p>Trefor Bazett defines the degree of a vertex and proves a theorem about degrees in <a href="https://www.youtube.com/watch?v=WTNBNSUhSTY">Degree of Vertices</a> (5 min) <span class="citation" data-cites="bazettdiscrete"><a href="#/references" role="doc-biblioref" onclick="">[2]</a></span>.</p>
+<p>Trefor Bazett defines the degree of a vertex and proves a theorem about degrees in <a href="https://www.youtube.com/watch?v=WTNBNSUhSTY">Degree of Vertices</a> (5 min) <span class="citation" data-cites="bazettdiscrete"><a href="#/references" role="doc-biblioref" onclick="">[3]</a></span>.</p>
 </div>
 </section>
 <section class="slide level2">
@@ -674,13 +679,13 @@ Figure&nbsp;5: A <a href="#/def-graph-vertices-edges">graph</a> that is not <a h
 <section class="slide level2">
 
 <div id="def-out-degree" class="theorem definition">
-<p><span class="theorem-title"><strong>Definition 10 (Out-degree)</strong></span> The <strong><a href="https://en.wikipedia.org/wiki/Out-degree">out-degree</a></strong> <span class="math inline">\(\deg^+(v)\)</span> of a vertex <span class="math inline">\(v\)</span> of a directed graph (<a href="#/def-directed-graph" class="quarto-xref">Definition&nbsp;5</a>) <span class="citation" data-cites="wikipedia_directed_graph"><a href="#/references" role="doc-biblioref" onclick="">[8]</a></span> is the number of edges that start at <span class="math inline">\(v\)</span>.</p>
+<p><span class="theorem-title"><strong>Definition 10 (Out-degree)</strong></span> The <strong><a href="https://en.wikipedia.org/wiki/Out-degree">out-degree</a></strong> <span class="math inline">\(\deg^+(v)\)</span> of a vertex <span class="math inline">\(v\)</span> of a directed graph (<a href="#/def-directed-graph" class="quarto-xref">Definition&nbsp;5</a>) <span class="citation" data-cites="wikipedia_directed_graph"><a href="#/references" role="doc-biblioref" onclick="">[9]</a></span> is the number of edges that start at <span class="math inline">\(v\)</span>.</p>
 </div>
 </section>
 <section class="slide level2">
 
 <div id="def-in-degree" class="theorem definition">
-<p><span class="theorem-title"><strong>Definition 11 (In-degree)</strong></span> The <strong><a href="https://en.wikipedia.org/wiki/In-degree">in-degree</a></strong> <span class="math inline">\(\deg^-(v)\)</span> of a vertex <span class="math inline">\(v\)</span> of a directed graph (<a href="#/def-directed-graph" class="quarto-xref">Definition&nbsp;5</a>) <span class="citation" data-cites="wikipedia_directed_graph"><a href="#/references" role="doc-biblioref" onclick="">[8]</a></span> is the number of edges that end at <span class="math inline">\(v\)</span>.</p>
+<p><span class="theorem-title"><strong>Definition 11 (In-degree)</strong></span> The <strong><a href="https://en.wikipedia.org/wiki/In-degree">in-degree</a></strong> <span class="math inline">\(\deg^-(v)\)</span> of a vertex <span class="math inline">\(v\)</span> of a directed graph (<a href="#/def-directed-graph" class="quarto-xref">Definition&nbsp;5</a>) <span class="citation" data-cites="wikipedia_directed_graph"><a href="#/references" role="doc-biblioref" onclick="">[9]</a></span> is the number of edges that end at <span class="math inline">\(v\)</span>.</p>
 </div>
 </section>
 <section class="slide level2">
@@ -738,35 +743,38 @@ Figure&nbsp;5: A <a href="#/def-graph-vertices-edges">graph</a> that is not <a h
 <section class="slide level2 smaller scrollable" id="references">
 
 <div id="refs" class="references csl-bib-body" data-entry-spacing="0" role="list">
+<div id="ref-wiktionary_graph" class="csl-entry" role="listitem">
+<div class="csl-left-margin">[1] </div><div class="csl-right-inline">Wiktionary contributors, <span>“Graph — <span>Wiktionary</span><span>,</span> the free dictionary.”</span> 2026. Available: <a href="https://en.wiktionary.org/wiki/graph">https://en.wiktionary.org/wiki/graph</a></div>
+</div>
 <div id="ref-wikipedia_graph_discrete_mathematics" class="csl-entry" role="listitem">
-<div class="csl-left-margin">[1] </div><div class="csl-right-inline">Wikipedia contributors, <span>“Graph (discrete mathematics) — <span>Wikipedia</span><span>,</span> the free encyclopedia.”</span> 2026. Available: <a href="https://en.wikipedia.org/wiki/Graph_(discrete_mathematics)">https://en.wikipedia.org/wiki/Graph_(discrete_mathematics)</a></div>
+<div class="csl-left-margin">[2] </div><div class="csl-right-inline">Wikipedia contributors, <span>“Graph (discrete mathematics) — <span>Wikipedia</span><span>,</span> the free encyclopedia.”</span> 2026. Available: <a href="https://en.wikipedia.org/wiki/Graph_(discrete_mathematics)">https://en.wikipedia.org/wiki/Graph_(discrete_mathematics)</a></div>
 </div>
 <div id="ref-bazettdiscrete" class="csl-entry" role="listitem">
-<div class="csl-left-margin">[2] </div><div class="csl-right-inline">T. Bazett, <span>“Discrete math (full course: Sets, logic, proofs, probability, graph theory, etc).”</span> YouTube playlist. Available: <a href="https://www.youtube.com/playlist?list=PLHXZ9OQGMqxersk8fUxiUMSIx0DBqsKZS">https://www.youtube.com/playlist?list=PLHXZ9OQGMqxersk8fUxiUMSIx0DBqsKZS</a></div>
+<div class="csl-left-margin">[3] </div><div class="csl-right-inline">T. Bazett, <span>“Discrete math (full course: Sets, logic, proofs, probability, graph theory, etc).”</span> YouTube playlist. Available: <a href="https://www.youtube.com/playlist?list=PLHXZ9OQGMqxersk8fUxiUMSIx0DBqsKZS">https://www.youtube.com/playlist?list=PLHXZ9OQGMqxersk8fUxiUMSIx0DBqsKZS</a></div>
 </div>
 <div id="ref-sangha2024discrete" class="csl-entry" role="listitem">
-<div class="csl-left-margin">[3] </div><div class="csl-right-inline">L. Sangha, <span>“Discrete math (full course), math 51, santa clara university.”</span> YouTube playlist, 2024. Available: <a href="https://www.youtube.com/playlist?list=PLShth7hrtLHOsT1pv0cvxP00rq1m6vETw">https://www.youtube.com/playlist?list=PLShth7hrtLHOsT1pv0cvxP00rq1m6vETw</a></div>
+<div class="csl-left-margin">[4] </div><div class="csl-right-inline">L. Sangha, <span>“Discrete math (full course), math 51, santa clara university.”</span> YouTube playlist, 2024. Available: <a href="https://www.youtube.com/playlist?list=PLShth7hrtLHOsT1pv0cvxP00rq1m6vETw">https://www.youtube.com/playlist?list=PLShth7hrtLHOsT1pv0cvxP00rq1m6vETw</a></div>
 </div>
 <div id="ref-leighton2010mcs" class="csl-entry" role="listitem">
-<div class="csl-left-margin">[4] </div><div class="csl-right-inline"><span class="nocase">T. Leighton and M. van Dijk</span>, <span>“6.042J mathematics for computer science, fall 2010: Video lectures.”</span> MIT OpenCourseWare, 2010. Available: <a href="https://ocw.mit.edu/courses/6-042j-mathematics-for-computer-science-fall-2010/video_galleries/video-lectures/">https://ocw.mit.edu/courses/6-042j-mathematics-for-computer-science-fall-2010/video_galleries/video-lectures/</a></div>
+<div class="csl-left-margin">[5] </div><div class="csl-right-inline"><span class="nocase">T. Leighton and M. van Dijk</span>, <span>“6.042J mathematics for computer science, fall 2010: Video lectures.”</span> MIT OpenCourseWare, 2010. Available: <a href="https://ocw.mit.edu/courses/6-042j-mathematics-for-computer-science-fall-2010/video_galleries/video-lectures/">https://ocw.mit.edu/courses/6-042j-mathematics-for-computer-science-fall-2010/video_galleries/video-lectures/</a></div>
 </div>
 <div id="ref-wikipedia_loop_graph_theory" class="csl-entry" role="listitem">
-<div class="csl-left-margin">[5] </div><div class="csl-right-inline">Wikipedia contributors, <span>“Loop (graph theory) — <span>Wikipedia</span><span>,</span> the free encyclopedia.”</span> 2026. Available: <a href="https://en.wikipedia.org/wiki/Loop_(graph_theory)">https://en.wikipedia.org/wiki/Loop_(graph_theory)</a></div>
+<div class="csl-left-margin">[6] </div><div class="csl-right-inline">Wikipedia contributors, <span>“Loop (graph theory) — <span>Wikipedia</span><span>,</span> the free encyclopedia.”</span> 2026. Available: <a href="https://en.wikipedia.org/wiki/Loop_(graph_theory)">https://en.wikipedia.org/wiki/Loop_(graph_theory)</a></div>
 </div>
 <div id="ref-wikipedia_multiple_edges" class="csl-entry" role="listitem">
-<div class="csl-left-margin">[6] </div><div class="csl-right-inline">Wikipedia contributors, <span>“Multiple edges — <span>Wikipedia</span><span>,</span> the free encyclopedia.”</span> 2026. Available: <a href="https://en.wikipedia.org/wiki/Multiple_edges">https://en.wikipedia.org/wiki/Multiple_edges</a></div>
+<div class="csl-left-margin">[7] </div><div class="csl-right-inline">Wikipedia contributors, <span>“Multiple edges — <span>Wikipedia</span><span>,</span> the free encyclopedia.”</span> 2026. Available: <a href="https://en.wikipedia.org/wiki/Multiple_edges">https://en.wikipedia.org/wiki/Multiple_edges</a></div>
 </div>
 <div id="ref-wikipedia_seven_bridges_of_konigsberg" class="csl-entry" role="listitem">
-<div class="csl-left-margin">[7] </div><div class="csl-right-inline">Wikipedia contributors, <span>“Seven bridges of <span class="nocase">K<span class="nocase">ö</span>nigsberg</span> — <span>Wikipedia</span><span>,</span> the free encyclopedia.”</span> 2026. Available: <a href="https://en.wikipedia.org/wiki/Seven_Bridges_of_K%C3%B6nigsberg">https://en.wikipedia.org/wiki/Seven_Bridges_of_K%C3%B6nigsberg</a></div>
+<div class="csl-left-margin">[8] </div><div class="csl-right-inline">Wikipedia contributors, <span>“Seven bridges of <span class="nocase">K<span class="nocase">ö</span>nigsberg</span> — <span>Wikipedia</span><span>,</span> the free encyclopedia.”</span> 2026. Available: <a href="https://en.wikipedia.org/wiki/Seven_Bridges_of_K%C3%B6nigsberg">https://en.wikipedia.org/wiki/Seven_Bridges_of_K%C3%B6nigsberg</a></div>
 </div>
 <div id="ref-wikipedia_directed_graph" class="csl-entry" role="listitem">
-<div class="csl-left-margin">[8] </div><div class="csl-right-inline">Wikipedia contributors, <span>“Directed graph — <span>Wikipedia</span><span>,</span> the free encyclopedia.”</span> 2026. Available: <a href="https://en.wikipedia.org/wiki/Directed_graph">https://en.wikipedia.org/wiki/Directed_graph</a></div>
+<div class="csl-left-margin">[9] </div><div class="csl-right-inline">Wikipedia contributors, <span>“Directed graph — <span>Wikipedia</span><span>,</span> the free encyclopedia.”</span> 2026. Available: <a href="https://en.wikipedia.org/wiki/Directed_graph">https://en.wikipedia.org/wiki/Directed_graph</a></div>
 </div>
 <div id="ref-wikipedia_degree_graph_theory" class="csl-entry" role="listitem">
-<div class="csl-left-margin">[9] </div><div class="csl-right-inline">Wikipedia contributors, <span>“Degree (graph theory) — <span>Wikipedia</span><span>,</span> the free encyclopedia.”</span> 2026. Available: <a href="https://en.wikipedia.org/wiki/Degree_(graph_theory)">https://en.wikipedia.org/wiki/Degree_(graph_theory)</a></div>
+<div class="csl-left-margin">[10] </div><div class="csl-right-inline">Wikipedia contributors, <span>“Degree (graph theory) — <span>Wikipedia</span><span>,</span> the free encyclopedia.”</span> 2026. Available: <a href="https://en.wikipedia.org/wiki/Degree_(graph_theory)">https://en.wikipedia.org/wiki/Degree_(graph_theory)</a></div>
 </div>
 <div id="ref-wikipedia_handshaking_lemma" class="csl-entry" role="listitem">
-<div class="csl-left-margin">[10] </div><div class="csl-right-inline">Wikipedia contributors, <span>“Handshaking lemma — <span>Wikipedia</span><span>,</span> the free encyclopedia.”</span> 2026. Available: <a href="https://en.wikipedia.org/wiki/Handshaking_lemma">https://en.wikipedia.org/wiki/Handshaking_lemma</a></div>
+<div class="csl-left-margin">[11] </div><div class="csl-right-inline">Wikipedia contributors, <span>“Handshaking lemma — <span>Wikipedia</span><span>,</span> the free encyclopedia.”</span> 2026. Available: <a href="https://en.wikipedia.org/wiki/Handshaking_lemma">https://en.wikipedia.org/wiki/Handshaking_lemma</a></div>
 </div>
 </div>
 

@@ -277,7 +277,7 @@
 <div class="quarto-title-authors">
 </div>
 
-  <p class="date">Last modified: 2026-12-30 15:31:32 (PST)</p>
+  <p class="date">Last modified: 2026-12-30 16:53:34 (PST)</p>
 </section>
 <section class="slide level2">
 
@@ -389,14 +389,18 @@
 <section class="slide level2">
 
 <div id="def-state-machine" class="theorem definition">
-<p><span class="theorem-title"><strong>Definition 1 (State machine)</strong></span> A <strong><a href="https://en.wiktionary.org/wiki/state_machine">state machine</a></strong> <span class="math inline">\(M = (S, \Sigma, \delta, s_0)\)</span> consists of</p>
+<p><span class="theorem-title"><strong>Definition 1 (State machine)</strong></span> A <strong>state machine</strong> <span class="math inline">\(M = (S, \Sigma, \delta, s_0)\)</span> is a <a href="https://morrison-lab.github.io/mcs/chapters/cartesian-products.html#def-tuple" class="cross-site-xref">4-tuple</a> of these four parts <span class="citation" data-cites="wiktionary_state_machine"><a href="#/references" role="doc-biblioref" onclick="">[5]</a></span>:</p>
 <ul>
-<li>a nonempty finite set <span class="math inline">\(S\)</span> (<a href="https://morrison-lab.github.io/mcs/chapters/sets.html#def-set" class="cross-site-xref">Definition&nbsp;1 in Sets (Mathematics for Computational Sciences)</a>), whose elements are called <em>states</em>;</li>
-<li>an alphabet <span class="math inline">\(\Sigma\)</span> (<a href="https://morrison-lab.github.io/mcs/chapters/recursion.html#def-alphabet" class="cross-site-xref">Definition&nbsp;3 in Recursion (Mathematics for Computational Sciences)</a>), whose symbols are called <em>inputs</em>;</li>
-<li>a function (<a href="https://morrison-lab.github.io/mcs/chapters/functions.html#def-function" class="cross-site-xref">Definition&nbsp;1 in Functions (Mathematics for Computational Sciences)</a>) <span class="math inline">\(\delta : S \times \Sigma \to S\)</span> on the Cartesian product (<a href="https://morrison-lab.github.io/mcs/chapters/cartesian-products.html#def-cartesian-product" class="cross-site-xref">Definition&nbsp;3 in Cartesian Products (Mathematics for Computational Sciences)</a>) <span class="math inline">\(S \times \Sigma\)</span>, called the <em>transition function</em>;</li>
+<li>a nonempty <a href="https://morrison-lab.github.io/mcs/chapters/cardinality.html#def-finite-set" class="cross-site-xref">finite set</a> <span class="math inline">\(S\)</span>, whose <a href="https://morrison-lab.github.io/mcs/chapters/sets.html#def-element" class="cross-site-xref">elements</a> are called <em>states</em>;</li>
+<li>an <a href="https://morrison-lab.github.io/mcs/chapters/recursion.html#def-alphabet" class="cross-site-xref">alphabet</a> <span class="math inline">\(\Sigma\)</span>, whose symbols are called <em>inputs</em>; <!-- check-informal-definitions: allow: the inputs are a part of the tuple this div defines --></li>
+<li>a <a href="https://morrison-lab.github.io/mcs/chapters/functions.html#def-function" class="cross-site-xref">function</a> <span class="math inline">\(\delta : S \times \Sigma \to S\)</span> on the <a href="https://morrison-lab.github.io/mcs/chapters/cartesian-products.html#def-cartesian-product" class="cross-site-xref">Cartesian product</a> <span class="math inline">\(S \times \Sigma\)</span>, called the <em>transition function</em>;</li>
 <li>an <em>initial state</em> <span class="math inline">\(s_0 \in S\)</span>.</li>
 </ul>
-<p>When <span class="math inline">\(M\)</span> is in state <span class="math inline">\(s\)</span> and reads the input <span class="math inline">\(x\)</span>, it moves to the state <span class="math inline">\(\delta(s, x)\)</span>. Names and tuples for these machines vary between sources: for example, the finite-state machines of <span class="citation" data-cites="wikipedia_finite_state_machine"><a href="#/references" role="doc-biblioref" onclick="">[5]</a></span> also carry a set of final states in the tuple.</p>
+<p>We <a href="https://morrison-lab.github.io/mcs/chapters/expressions-algorithms.html#def-denotes" class="cross-site-xref">denote</a> the state machine by</p>
+<p><span id="eq-state-machine"><span class="math display">\[
+M = (S, \Sigma, \delta, s_0).
+\tag{1}\]</span></span></p>
+<p>When <span class="math inline">\(M\)</span> is in state <span class="math inline">\(s\)</span> and reads the input <span class="math inline">\(x\)</span>, it moves to the state <span class="math inline">\(\delta(s, x)\)</span>. Names and <a href="https://morrison-lab.github.io/mcs/chapters/cartesian-products.html#def-tuple" class="cross-site-xref">tuples</a> for these machines vary between sources: for example, the finite-state machines of <span class="citation" data-cites="wikipedia_finite_state_machine"><a href="#/references" role="doc-biblioref" onclick="">[6]</a></span> also carry a <a href="https://morrison-lab.github.io/mcs/chapters/sets.html#def-set" class="cross-site-xref">set</a> of final states in the tuple.</p>
 </div>
 </section>
 <section class="slide level2">
@@ -441,7 +445,7 @@
 <section class="slide level2">
 
 <div id="def-state-diagram" class="theorem definition">
-<p><span class="theorem-title"><strong>Definition 2 (State diagram)</strong></span> The <strong><a href="https://en.wiktionary.org/wiki/state_diagram">state diagram</a></strong> <span class="citation" data-cites="wikipedia_state_diagram"><a href="#/references" role="doc-biblioref" onclick="">[6]</a></span> of a state machine <span class="math inline">\(M = (S, \Sigma, \delta, s_0)\)</span> (<a href="#/def-state-machine" class="quarto-xref">Definition&nbsp;1</a>) is the directed graph (<a href="../chapters/graphs.html#def-directed-graph">Definition: Directed graph (digraph)</a>) with</p>
+<p><span class="theorem-title"><strong>Definition 2 (State diagram)</strong></span> The <strong><a href="https://en.wiktionary.org/wiki/state_diagram">state diagram</a></strong> <span class="citation" data-cites="wikipedia_state_diagram"><a href="#/references" role="doc-biblioref" onclick="">[7]</a></span> of a state machine <span class="math inline">\(M = (S, \Sigma, \delta, s_0)\)</span> (<a href="#/def-state-machine" class="quarto-xref">Definition&nbsp;1</a>) is the directed graph (<a href="../chapters/graphs.html#def-directed-graph">Definition: Directed graph (digraph)</a>) with</p>
 <ul>
 <li>vertex set <span class="math inline">\(S\)</span>;</li>
 <li>for each state <span class="math inline">\(s\)</span> and each input <span class="math inline">\(x\)</span>, one edge from <span class="math inline">\(s\)</span> to <span class="math inline">\(\delta(s, x)\)</span>, labeled <span class="math inline">\(x\)</span>.</li>
@@ -513,7 +517,7 @@ Figure&nbsp;1: The state diagram of the door.
 <section class="slide level2">
 
 <div id="def-run" class="theorem definition">
-<p><span class="theorem-title"><strong>Definition 3 (Run)</strong></span> Let <span class="math inline">\(M = (S, \Sigma, \delta, s_0)\)</span> be a state machine (<a href="#/def-state-machine" class="quarto-xref">Definition&nbsp;1</a>), let <span class="math inline">\(s \in S\)</span>, and let <span class="math inline">\(w = x_1 x_2 \cdots x_n\)</span> be a string (<a href="https://morrison-lab.github.io/mcs/chapters/recursion.html#def-string" class="cross-site-xref">Definition&nbsp;4 in Recursion (Mathematics for Computational Sciences)</a>) of <span class="math inline">\(n \ge 0\)</span> inputs <span class="math inline">\(x_i \in \Sigma\)</span>. The <strong><a href="https://en.wiktionary.org/wiki/run">run</a></strong> of <span class="math inline">\(M\)</span> on <span class="math inline">\(w\)</span> from <span class="math inline">\(s\)</span> <span class="citation" data-cites="wikipedia_deterministic_finite_automaton"><a href="#/references" role="doc-biblioref" onclick="">[7]</a></span> is the sequence of states</p>
+<p><span class="theorem-title"><strong>Definition 3 (Run)</strong></span> Let <span class="math inline">\(M = (S, \Sigma, \delta, s_0)\)</span> be a state machine (<a href="#/def-state-machine" class="quarto-xref">Definition&nbsp;1</a>), let <span class="math inline">\(s \in S\)</span>, and let <span class="math inline">\(w = x_1 x_2 \cdots x_n\)</span> be a string (<a href="https://morrison-lab.github.io/mcs/chapters/recursion.html#def-string" class="cross-site-xref">Definition&nbsp;4 in Recursion (Mathematics for Computational Sciences)</a>) of <span class="math inline">\(n \ge 0\)</span> inputs <span class="math inline">\(x_i \in \Sigma\)</span>. The <strong><a href="https://en.wiktionary.org/wiki/run">run</a></strong> of <span class="math inline">\(M\)</span> on <span class="math inline">\(w\)</span> from <span class="math inline">\(s\)</span> <span class="citation" data-cites="wikipedia_deterministic_finite_automaton"><a href="#/references" role="doc-biblioref" onclick="">[8]</a></span> is the sequence of states</p>
 <p><span class="math display">\[
 r_0, r_1, \ldots, r_n
 \]</span></p>
@@ -533,9 +537,11 @@ r_0, r_1, \ldots, r_n
 <section class="slide level2">
 
 <div id="def-extended-transition" class="theorem definition">
-<p><span class="theorem-title"><strong>Definition 4 (Extended transition function)</strong></span> Let <span class="math inline">\(M = (S, \Sigma, \delta, s_0)\)</span> be a state machine (<a href="#/def-state-machine" class="quarto-xref">Definition&nbsp;1</a>). Its <strong><a href="https://en.wikipedia.org/wiki/Extended_transition_function">extended transition function</a></strong> <span class="math inline">\(\delta^* : S \times \Sigma^* \to S\)</span> <span class="citation" data-cites="wikipedia_deterministic_finite_automaton"><a href="#/references" role="doc-biblioref" onclick="">[7]</a></span> gives the state that <span class="math inline">\(M\)</span> reaches from a state <span class="math inline">\(s\)</span> by reading a string <span class="math inline">\(w \in \Sigma^*\)</span> (<a href="https://morrison-lab.github.io/mcs/chapters/recursion.html#def-string" class="cross-site-xref">Definition&nbsp;4 in Recursion (Mathematics for Computational Sciences)</a>). It is defined recursively (<a href="https://morrison-lab.github.io/mcs/chapters/recursion.html#def-recursive-definition" class="cross-site-xref">Definition&nbsp;1 in Recursion (Mathematics for Computational Sciences)</a>), following the recursive definition of <span class="math inline">\(\Sigma^*\)</span>:</p>
+<p><span class="theorem-title"><strong>Definition 4 (Extended transition function)</strong></span> &nbsp;</p>
+<!-- def-prose-ok: a recursive definition; its base case and recursive rule are its formula, each an equation in the list -->
+<p>Let <span class="math inline">\(M = (S, \Sigma, \delta, s_0)\)</span> be a <a href="#/def-state-machine">state machine</a>. Its <strong>extended transition function</strong> <span class="math inline">\(\delta^* : S \times \Sigma^* \to S\)</span> is the <a href="https://morrison-lab.github.io/mcs/chapters/functions.html#def-function" class="cross-site-xref">function</a> that gives the state that <span class="math inline">\(M\)</span> reaches from a state <span class="math inline">\(s\)</span> by reading a <a href="https://morrison-lab.github.io/mcs/chapters/recursion.html#def-string" class="cross-site-xref">string</a> <span class="math inline">\(w \in \Sigma^*\)</span> <span class="citation" data-cites="wikipedia_extended_transition_function wikipedia_deterministic_finite_automaton"><a href="#/references" role="doc-biblioref" onclick="">[8]</a>, <a href="#/references" role="doc-biblioref" onclick="">[9]</a></span>. It is defined recursively, following the <a href="https://morrison-lab.github.io/mcs/chapters/recursion.html#def-recursive-definition" class="cross-site-xref">recursive definition</a> of <span class="math inline">\(\Sigma^*\)</span>:</p>
 <ul>
-<li>base case: <span class="math inline">\(\delta^*(s, \lambda) = s\)</span>;</li>
+<li><a href="https://morrison-lab.github.io/mcs/chapters/recursion.html#def-recursive-definition" class="cross-site-xref">base case</a>: <span class="math inline">\(\delta^*(s, \lambda) = s\)</span>;</li>
 <li>recursive rule: if <span class="math inline">\(w \in \Sigma^*\)</span> and <span class="math inline">\(x \in \Sigma\)</span>, then <span class="math inline">\(\delta^*(s, w x) = \delta\mathopen{}\left(\delta^*(s, w), x\right)\mathclose{}\)</span>.</li>
 </ul>
 </div>
@@ -580,7 +586,7 @@ r_n = \delta^*(s, w),
 <p><span class="theorem-title"><strong>Theorem 2 (Exactly one walk from a state spells a given string, and its vertices are the run<!-- check-exercise-before-result: allow -->)</strong></span> Let <span class="math inline">\(M = (S, \Sigma, \delta, s_0)\)</span> be a <a href="#/def-state-machine">state machine</a>, let <span class="math inline">\(s \in S\)</span>, and let <span class="math inline">\(w = x_1 \cdots x_n\)</span> be a string over <span class="math inline">\(\Sigma\)</span>. In the <a href="#/def-state-diagram">state diagram</a> of <span class="math inline">\(M\)</span>, there is exactly one <a href="../chapters/walks.html#def-walk">walk</a> <span class="math inline">\(v_0, e_1, v_1, \ldots, e_n, v_n\)</span> from <span class="math inline">\(s\)</span> in which each <a href="../chapters/graphs.html#def-graph-vertices-edges">edge</a> <span class="math inline">\(e_i\)</span> is labeled <span class="math inline">\(x_i\)</span>, and its <a href="../chapters/graphs.html#def-graph-vertices-edges">vertices</a> are the <a href="#/def-run">run</a> of <span class="math inline">\(M\)</span> on <span class="math inline">\(w\)</span> from <span class="math inline">\(s\)</span>:</p>
 <p><span id="eq-run-walk"><span class="math display">\[
 v_0 = s, \qquad v_i = \delta(v_{i - 1}, x_i) \quad \text{for } i = 1, \ldots, n.
-\tag{1}\]</span></span></p>
+\tag{2}\]</span></span></p>
 </div>
 </section>
 <section class="slide level2">
@@ -611,14 +617,20 @@ v_0 = s, \qquad v_i = \delta(v_{i - 1}, x_i) \quad \text{for } i = 1, \ldots, n.
 <div id="ref-wikipedia_turing_machine" class="csl-entry" role="listitem">
 <div class="csl-left-margin">[4] </div><div class="csl-right-inline">Wikipedia contributors, <span>“Turing machine — <span>Wikipedia</span><span>,</span> the free encyclopedia.”</span> 2026. Available: <a href="https://en.wikipedia.org/wiki/Turing_machine">https://en.wikipedia.org/wiki/Turing_machine</a></div>
 </div>
+<div id="ref-wiktionary_state_machine" class="csl-entry" role="listitem">
+<div class="csl-left-margin">[5] </div><div class="csl-right-inline">Wiktionary contributors, <span>“State machine — <span>Wiktionary</span><span>,</span> the free dictionary.”</span> 2026. Available: <a href="https://en.wiktionary.org/wiki/state_machine">https://en.wiktionary.org/wiki/state_machine</a></div>
+</div>
 <div id="ref-wikipedia_finite_state_machine" class="csl-entry" role="listitem">
-<div class="csl-left-margin">[5] </div><div class="csl-right-inline">Wikipedia contributors, <span>“Finite-state machine — <span>Wikipedia</span><span>,</span> the free encyclopedia.”</span> 2026. Available: <a href="https://en.wikipedia.org/wiki/Finite-state_machine">https://en.wikipedia.org/wiki/Finite-state_machine</a></div>
+<div class="csl-left-margin">[6] </div><div class="csl-right-inline">Wikipedia contributors, <span>“Finite-state machine — <span>Wikipedia</span><span>,</span> the free encyclopedia.”</span> 2026. Available: <a href="https://en.wikipedia.org/wiki/Finite-state_machine">https://en.wikipedia.org/wiki/Finite-state_machine</a></div>
 </div>
 <div id="ref-wikipedia_state_diagram" class="csl-entry" role="listitem">
-<div class="csl-left-margin">[6] </div><div class="csl-right-inline">Wikipedia contributors, <span>“State diagram — <span>Wikipedia</span><span>,</span> the free encyclopedia.”</span> 2026. Available: <a href="https://en.wikipedia.org/wiki/State_diagram">https://en.wikipedia.org/wiki/State_diagram</a></div>
+<div class="csl-left-margin">[7] </div><div class="csl-right-inline">Wikipedia contributors, <span>“State diagram — <span>Wikipedia</span><span>,</span> the free encyclopedia.”</span> 2026. Available: <a href="https://en.wikipedia.org/wiki/State_diagram">https://en.wikipedia.org/wiki/State_diagram</a></div>
 </div>
 <div id="ref-wikipedia_deterministic_finite_automaton" class="csl-entry" role="listitem">
-<div class="csl-left-margin">[7] </div><div class="csl-right-inline">Wikipedia contributors, <span>“Deterministic finite automaton — <span>Wikipedia</span><span>,</span> the free encyclopedia.”</span> 2026. Available: <a href="https://en.wikipedia.org/wiki/Deterministic_finite_automaton">https://en.wikipedia.org/wiki/Deterministic_finite_automaton</a></div>
+<div class="csl-left-margin">[8] </div><div class="csl-right-inline">Wikipedia contributors, <span>“Deterministic finite automaton — <span>Wikipedia</span><span>,</span> the free encyclopedia.”</span> 2026. Available: <a href="https://en.wikipedia.org/wiki/Deterministic_finite_automaton">https://en.wikipedia.org/wiki/Deterministic_finite_automaton</a></div>
+</div>
+<div id="ref-wikipedia_extended_transition_function" class="csl-entry" role="listitem">
+<div class="csl-left-margin">[9] </div><div class="csl-right-inline">Wikipedia contributors, <span>“Extended transition function — <span>Wikipedia</span><span>,</span> the free encyclopedia.”</span> 2026. Available: <a href="https://en.wikipedia.org/wiki/Extended_transition_function">https://en.wikipedia.org/wiki/Extended_transition_function</a></div>
 </div>
 </div>
 

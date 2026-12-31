@@ -6,7 +6,7 @@ State machines and their state diagrams, and runs
 
 Published
 
-Last modified: 2026-12-30 15:31:32 (PST)
+Last modified: 2026-12-30 16:53:34 (PST)
 
 > **NOTE:**
 >
@@ -62,14 +62,19 @@ Last modified: 2026-12-30 15:31:32 (PST)
 
 > **NOTE:**
 >
-> **Definition 1 (State machine)** A **[state machine](https://en.wiktionary.org/wiki/state_machine)** $M = (S, \Sigma, \delta, s_0)$ consists of
+> **Definition 1 (State machine)** A **state machine** $M = (S, \Sigma, \delta, s_0)$ is a [4-tuple](https://morrison-lab.github.io/mcs/chapters/cartesian-products.html#def-tuple) of these four parts [\[5\]](#ref-wiktionary_state_machine):
 >
-> - a nonempty finite set $S$ ([Definition 1 in Sets (Mathematics for Computational Sciences)](https://morrison-lab.github.io/mcs/chapters/sets.html#def-set)), whose elements are called *states*;
-> - an alphabet $\Sigma$ ([Definition 3 in Recursion (Mathematics for Computational Sciences)](https://morrison-lab.github.io/mcs/chapters/recursion.html#def-alphabet)), whose symbols are called *inputs*;
-> - a function ([Definition 1 in Functions (Mathematics for Computational Sciences)](https://morrison-lab.github.io/mcs/chapters/functions.html#def-function)) $\delta : S \times \Sigma \to S$ on the Cartesian product ([Definition 3 in Cartesian Products (Mathematics for Computational Sciences)](https://morrison-lab.github.io/mcs/chapters/cartesian-products.html#def-cartesian-product)) $S \times \Sigma$, called the *transition function*;
+> - a nonempty [finite set](https://morrison-lab.github.io/mcs/chapters/cardinality.html#def-finite-set) $S$, whose [elements](https://morrison-lab.github.io/mcs/chapters/sets.html#def-element) are called *states*;
+> - an [alphabet](https://morrison-lab.github.io/mcs/chapters/recursion.html#def-alphabet) $\Sigma$, whose symbols are called *inputs*;
+> - a [function](https://morrison-lab.github.io/mcs/chapters/functions.html#def-function) $\delta : S \times \Sigma \to S$ on the [Cartesian product](https://morrison-lab.github.io/mcs/chapters/cartesian-products.html#def-cartesian-product) $S \times \Sigma$, called the *transition function*;
 > - an *initial state* $s_0 \in S$.
 >
-> When $M$ is in state $s$ and reads the input $x$, it moves to the state $\delta(s, x)$. Names and tuples for these machines vary between sources: for example, the finite-state machines of [\[5\]](#ref-wikipedia_finite_state_machine) also carry a set of final states in the tuple.
+> We [denote](https://morrison-lab.github.io/mcs/chapters/expressions-algorithms.html#def-denotes) the state machine by
+>
+> $$M = (S, \Sigma, \delta, s_0).
+> \tag{1}$$
+>
+> When $M$ is in state $s$ and reads the input $x$, it moves to the state $\delta(s, x)$. Names and [tuples](https://morrison-lab.github.io/mcs/chapters/cartesian-products.html#def-tuple) for these machines vary between sources: for example, the finite-state machines of [\[6\]](#ref-wikipedia_finite_state_machine) also carry a [set](https://morrison-lab.github.io/mcs/chapters/sets.html#def-set) of final states in the tuple.
 
 > **NOTE:**
 >
@@ -106,7 +111,7 @@ Last modified: 2026-12-30 15:31:32 (PST)
 
 > **NOTE:**
 >
-> **Definition 2 (State diagram)** The **[state diagram](https://en.wiktionary.org/wiki/state_diagram)** [\[6\]](#ref-wikipedia_state_diagram) of a state machine $M = (S, \Sigma, \delta, s_0)$ ([Definition 1](#def-state-machine)) is the directed graph ([Definition: Directed graph (digraph)](../chapters/graphs.llms.md#def-directed-graph)) with
+> **Definition 2 (State diagram)** The **[state diagram](https://en.wiktionary.org/wiki/state_diagram)** [\[7\]](#ref-wikipedia_state_diagram) of a state machine $M = (S, \Sigma, \delta, s_0)$ ([Definition 1](#def-state-machine)) is the directed graph ([Definition: Directed graph (digraph)](../chapters/graphs.llms.md#def-directed-graph)) with
 >
 > - vertex set $S$;
 > - for each state $s$ and each input $x$, one edge from $s$ to $\delta(s, x)$, labeled $x$.
@@ -159,7 +164,7 @@ Last modified: 2026-12-30 15:31:32 (PST)
 
 > **NOTE:**
 >
-> **Definition 3 (Run)** Let $M = (S, \Sigma, \delta, s_0)$ be a state machine ([Definition 1](#def-state-machine)), let $s \in S$, and let $w = x_1 x_2 \cdots x_n$ be a string ([Definition 4 in Recursion (Mathematics for Computational Sciences)](https://morrison-lab.github.io/mcs/chapters/recursion.html#def-string)) of $n \ge 0$ inputs $x_i \in \Sigma$. The **[run](https://en.wiktionary.org/wiki/run)** of $M$ on $w$ from $s$ [\[7\]](#ref-wikipedia_deterministic_finite_automaton) is the sequence of states
+> **Definition 3 (Run)** Let $M = (S, \Sigma, \delta, s_0)$ be a state machine ([Definition 1](#def-state-machine)), let $s \in S$, and let $w = x_1 x_2 \cdots x_n$ be a string ([Definition 4 in Recursion (Mathematics for Computational Sciences)](https://morrison-lab.github.io/mcs/chapters/recursion.html#def-string)) of $n \ge 0$ inputs $x_i \in \Sigma$. The **[run](https://en.wiktionary.org/wiki/run)** of $M$ on $w$ from $s$ [\[8\]](#ref-wikipedia_deterministic_finite_automaton) is the sequence of states
 >
 > $$r_0, r_1, \ldots, r_n$$
 >
@@ -175,9 +180,11 @@ Last modified: 2026-12-30 15:31:32 (PST)
 
 > **NOTE:**
 >
-> **Definition 4 (Extended transition function)** Let $M = (S, \Sigma, \delta, s_0)$ be a state machine ([Definition 1](#def-state-machine)). Its **[extended transition function](https://en.wikipedia.org/wiki/Extended_transition_function)** $\delta^* : S \times \Sigma^* \to S$ [\[7\]](#ref-wikipedia_deterministic_finite_automaton) gives the state that $M$ reaches from a state $s$ by reading a string $w \in \Sigma^*$ ([Definition 4 in Recursion (Mathematics for Computational Sciences)](https://morrison-lab.github.io/mcs/chapters/recursion.html#def-string)). It is defined recursively ([Definition 1 in Recursion (Mathematics for Computational Sciences)](https://morrison-lab.github.io/mcs/chapters/recursion.html#def-recursive-definition)), following the recursive definition of $\Sigma^*$:
+> **Definition 4 (Extended transition function)**  
 >
-> - base case: $\delta^*(s, \lambda) = s$;
+> Let $M = (S, \Sigma, \delta, s_0)$ be a [state machine](#def-state-machine). Its **extended transition function** $\delta^* : S \times \Sigma^* \to S$ is the [function](https://morrison-lab.github.io/mcs/chapters/functions.html#def-function) that gives the state that $M$ reaches from a state $s$ by reading a [string](https://morrison-lab.github.io/mcs/chapters/recursion.html#def-string) $w \in \Sigma^*$ [\[8\]](#ref-wikipedia_deterministic_finite_automaton), [\[9\]](#ref-wikipedia_extended_transition_function). It is defined recursively, following the [recursive definition](https://morrison-lab.github.io/mcs/chapters/recursion.html#def-recursive-definition) of $\Sigma^*$:
+>
+> - [base case](https://morrison-lab.github.io/mcs/chapters/recursion.html#def-recursive-definition): $\delta^*(s, \lambda) = s$;
 > - recursive rule: if $w \in \Sigma^*$ and $x \in \Sigma$, then $\delta^*(s, w x) = \delta\mathopen{}\left(\delta^*(s, w), x\right)\mathclose{}$.
 
 > **NOTE:**
@@ -235,7 +242,7 @@ Last modified: 2026-12-30 15:31:32 (PST)
 > **Theorem 2 (Exactly one walk from a state spells a given string, and its vertices are the run)** Let $M = (S, \Sigma, \delta, s_0)$ be a [state machine](#def-state-machine), let $s \in S$, and let $w = x_1 \cdots x_n$ be a string over $\Sigma$. In the [state diagram](#def-state-diagram) of $M$, there is exactly one [walk](../chapters/walks.llms.md#def-walk) $v_0, e_1, v_1, \ldots, e_n, v_n$ from $s$ in which each [edge](../chapters/graphs.llms.md#def-graph-vertices-edges) $e_i$ is labeled $x_i$, and its [vertices](../chapters/graphs.llms.md#def-graph-vertices-edges) are the [run](#def-run) of $M$ on $w$ from $s$:
 >
 > $$v_0 = s, \qquad v_i = \delta(v_{i - 1}, x_i) \quad \text{for } i = 1, \ldots, n.
-> \tag{1}$$
+> \tag{2}$$
 
 > **NOTE:**
 >
@@ -272,14 +279,22 @@ Wikipedia contributors, “Turing machine — Wikipedia, the free encyclopedia.�
 
 \[5\]
 
-Wikipedia contributors, “Finite-state machine — Wikipedia, the free encyclopedia.” 2026. Available: <https://en.wikipedia.org/wiki/Finite-state_machine>
+Wiktionary contributors, “State machine — Wiktionary, the free dictionary.” 2026. Available: <https://en.wiktionary.org/wiki/state_machine>
 
 \[6\]
 
-Wikipedia contributors, “State diagram — Wikipedia, the free encyclopedia.” 2026. Available: <https://en.wikipedia.org/wiki/State_diagram>
+Wikipedia contributors, “Finite-state machine — Wikipedia, the free encyclopedia.” 2026. Available: <https://en.wikipedia.org/wiki/Finite-state_machine>
 
 \[7\]
 
+Wikipedia contributors, “State diagram — Wikipedia, the free encyclopedia.” 2026. Available: <https://en.wikipedia.org/wiki/State_diagram>
+
+\[8\]
+
 Wikipedia contributors, “Deterministic finite automaton — Wikipedia, the free encyclopedia.” 2026. Available: <https://en.wikipedia.org/wiki/Deterministic_finite_automaton>
+
+\[9\]
+
+Wikipedia contributors, “Extended transition function — Wikipedia, the free encyclopedia.” 2026. Available: <https://en.wikipedia.org/wiki/Extended_transition_function>
 
 Back to top

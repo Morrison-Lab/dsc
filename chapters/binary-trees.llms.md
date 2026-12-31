@@ -6,7 +6,7 @@ Ordered rooted trees, binary trees, and how many vertices a binary tree of a giv
 
 Published
 
-Last modified: 2026-12-30 15:31:32 (PST)
+Last modified: 2026-12-30 16:53:34 (PST)
 
 > **NOTE:**
 >
@@ -90,7 +90,7 @@ Last modified: 2026-12-30 15:31:32 (PST)
 
 > **NOTE:**
 >
-> **Definition 3 (Size of a binary tree)** The **size** ${\operatorname{size}\mathopen{}\left(T\right)\mathclose{}}$ of a [binary tree](#def-binary-tree) $T$ [\[2\]](#ref-wiktionary_binary_tree), [\[4\]](#ref-wiktionary_size) is defined recursively, following the two parts of the definition of a binary tree. The size of the [empty tree](#def-binary-tree) is
+> **Definition 3 (Size of a binary tree)** The **size** of a [binary tree](#def-binary-tree) $T$ is the [integer](https://morrison-lab.github.io/mcs/chapters/sets.html#def-integers) ${\operatorname{size}\mathopen{}\left(T\right)\mathclose{}}$ [\[2\]](#ref-wiktionary_binary_tree), [\[4\]](#ref-wiktionary_size) defined recursively, following the two parts of the definition of a binary tree. The size of the [empty tree](#def-binary-tree) is
 >
 > $${\operatorname{size}\mathopen{}\left(\mathtt{nil}\right)\mathclose{}} \stackrel{\text{def}}{=}0,
 > \tag{3}$$
@@ -117,7 +117,7 @@ Last modified: 2026-12-30 15:31:32 (PST)
 >
 > **Definition 4 (Height of a binary tree)**  
 >
-> The **height** ${h\mathopen{}\left(T\right)\mathclose{}}$ of a [binary tree](#def-binary-tree) $T$ [\[2\]](#ref-wiktionary_binary_tree), [\[5\]](#ref-wiktionary_height) is defined recursively, following the two parts of the definition of a binary tree. The height of the [empty tree](#def-binary-tree) is
+> The **height** of a [binary tree](#def-binary-tree) $T$ is the [integer](https://morrison-lab.github.io/mcs/chapters/sets.html#def-integers) ${h\mathopen{}\left(T\right)\mathclose{}}$ [\[2\]](#ref-wiktionary_binary_tree), [\[5\]](#ref-wiktionary_height) defined recursively, following the two parts of the definition of a binary tree. The height of the [empty tree](#def-binary-tree) is
 >
 > $${h\mathopen{}\left(\mathtt{nil}\right)\mathclose{}} \stackrel{\text{def}}{=}-1,
 > \tag{6}$$
