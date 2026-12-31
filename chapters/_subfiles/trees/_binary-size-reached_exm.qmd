@@ -10,9 +10,9 @@ $$
 \ea
 $$ {#eq-binary-size-seven}
 
-The binary tree $S$ has size 7 and height 2,
+The [binary tree](#def-binary-tree) $S$ has [size](#def-binary-size) 7 and [height](#def-binary-height) 2,
 and $7 = 2^{3} - 1$,
-so the tree reaches the bound of @thm-binary-size.
+so $S$ reaches the bound of @thm-binary-size.
 @fig-seven-vertices draws $S$.
 
 ::: {#fig-seven-vertices}
