@@ -5,7 +5,7 @@
 <!-- no-figure: the office graph example above draws an undirected graph -->
 
 An **undirected graph** is a [graph](#def-graph-vertices-edges):
-its [edges](#def-graph-vertices-edges) have endpoints but no start or end
+its [edges](#def-graph-vertices-edges) have [endpoints](#def-graph-vertices-edges) but no start or end
 [@wiktionary_undirected_graph].
 
 :::
