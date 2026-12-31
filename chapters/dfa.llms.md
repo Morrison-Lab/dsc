@@ -6,7 +6,7 @@ Deterministic finite automata, their languages, dead states and complements, and
 
 Published
 
-Last modified: 2026-12-31 15:32:31 (PST)
+Last modified: 2026-12-31 15:47:04 (PST)
 
 What this page builds on in CSCI 201: arrows lead from earlier topics to this page's topics, in bold. A solid arrow joins two CSCI 201 topics in the order the notes teach them. A dashed arrow is an inferred link: the later topic uses the earlier one, but no syllabus or catalog description links them. Each box's color names the notes site that teaches it: blue for Math for Computer Science and orange for Discrete Structures for Computing. See the [full topic map](https://morrison-lab.github.io/csci201/chapters/topic-map.html).
 
@@ -296,7 +296,7 @@ flowchart TB
 >
 > 1.  Ask what about the part read so far matters for the rest.
 > 2.  Make one state for each case, and a [dead state](#def-dead-state) if a [string](https://morrison-lab.github.io/mcs/chapters/recursion.html#def-string) can go wrong for good.
-> 3.  Accept when the part read so far is in the language.
+> 3.  [Accept](#def-accept) when the part read so far is in the language.
 > 4.  Choose the next state for each state and input.
 > 5.  Check the [DFA](#def-dfa) on short strings that it should accept, and on short strings that it should reject.
 
