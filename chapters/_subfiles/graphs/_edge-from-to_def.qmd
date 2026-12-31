@@ -1,10 +1,15 @@
 ::: {#def-edge-from-to}
-#### Direction of an edge
+#### Edge direction
 
-<!-- def-prose-ok: the term is a phrase about an edge and its two vertices, with no formula of its own -->
+<!-- def-prose-ok: "goes from u to v" names where an edge starts and ends, which has no formula of its own -->
+<!-- no-figure: the web links example below draws edges that go from one page to another -->
 
-If an [edge](#def-graph-vertices-edges) of a [directed graph](#def-directed-graph) starts at $u$ and ends at $v$,
-it goes **from** $u$ to $v$.
-An edge that starts and ends at the same [vertex](#def-graph-vertices-edges) is a [loop](#def-graph-loop).
+An [edge](#def-graph-vertices-edges) of a [directed graph](#def-directed-graph) that starts at $u$ and ends at $v$ **goes from** $u$ to $v$.
+Two different edges of a directed graph are [parallel edges](#def-parallel-edges)
+if they start at the same [vertex](#def-graph-vertices-edges) and end at the same vertex.
+For a directed graph, this rule replaces the one that compares only their [sets](@mcs:def-set) of [endpoints](#def-graph-vertices-edges).
+When a directed graph has no parallel edges,
+we [denote](@mcs:def-denotes) each edge from $u$ to $v$ by the [ordered pair](@mcs:def-ordered-pair) $(u, v)$.
+An edge that starts and ends at the same vertex is a [loop](#def-graph-loop).
 
 :::

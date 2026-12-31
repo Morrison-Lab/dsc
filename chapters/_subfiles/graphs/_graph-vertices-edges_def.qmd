@@ -1,15 +1,14 @@
 ::: {#def-graph-vertices-edges}
 #### Graph
 
-A **graph** $G$ is an [ordered pair](@mcs:def-ordered-pair) of [sets](@mcs:def-set)
-
-$$
-G = (V, E),
-$$ {#eq-graph}
-
+A **graph** $G$ is an [ordered pair](@mcs:def-ordered-pair) of [sets](@mcs:def-set),
 together with the endpoints of each edge
 [@wiktionary_graph;
 @wikipedia_graph_discrete_mathematics]:
+
+$$
+G \eqdef (V, E)
+$$ {#eq-graph-vertices-edges}
 
 - $V$ is a nonempty [finite set](@mcs:def-finite-set), whose [elements](@mcs:def-element) are called the *vertices* of $G$; <!-- check-informal-definitions: allow: the vertex and edge sets are parts of the pair this div defines, and the pages link #def-graph-vertices-edges for them -->
 - $E$ is a finite set, whose elements are called the *edges* of $G$; <!-- check-informal-definitions: allow: the vertex and edge sets are parts of the pair this div defines, and the pages link #def-graph-vertices-edges for them -->

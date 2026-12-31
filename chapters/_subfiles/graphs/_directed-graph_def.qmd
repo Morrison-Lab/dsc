@@ -3,13 +3,12 @@
 
 <!-- local-definition-ok: this is the structure of vertices and edges; def-relation-digraph is the drawing of a relation, defined earlier on the Relations page -->
 
-A **directed graph**, or **digraph**, $G$ is an [ordered pair](@mcs:def-ordered-pair) of [sets](@mcs:def-set)
+A **directed graph**, or **digraph**, $G$ is an [ordered pair](@mcs:def-ordered-pair) of [sets](@mcs:def-set),
+together with where each [edge](#def-graph-vertices-edges) starts and ends [@wikipedia_directed_graph]:
 
 $$
-G = (V, E),
+G \eqdef (V, E)
 $$ {#eq-directed-graph}
-
-together with where each [edge](#def-graph-vertices-edges) starts and ends [@wikipedia_directed_graph]:
 
 - $V$ is a nonempty [finite set](@mcs:def-finite-set) of [vertices](#def-graph-vertices-edges);
 - $E$ is a finite set of edges;
