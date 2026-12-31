@@ -2,7 +2,7 @@
 #### Checking numerals in Racket
 
 The function `numeral?` takes a [string](@mcs:def-string) `text` and returns `#t` if it is a numeral, and `#f` otherwise.
-It uses `classify` from @exm-racket-classify and `accepts?` from @exm-racket-accepts:
+It uses `classify` from @exm-racket-classify, `numeral-table` from @exm-racket-numeral-table, and `accepts?` from @exm-racket-accepts:
 
 ```{racket}
 #| code-fold: show

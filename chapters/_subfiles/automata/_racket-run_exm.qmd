@@ -15,8 +15,8 @@ It returns the [run](#def-run) from `s` on `xs` as a list:
 (run pairs-table 'q0 '(#\a #\a #\b))
 ```
 
-`step` is from @exr-racket-step.
-The results are the first two runs of @exm-pairs-accept.
+`step` and `pairs-table` are from @exr-racket-step.
+The results are [two runs of $A$](#exm-pairs-accept).
 
 <!-- no-figure: the example runs code, and its output shows the result -->
 

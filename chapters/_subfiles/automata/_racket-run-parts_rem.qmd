@@ -1,7 +1,7 @@
 ::: {#rem-racket-run-parts}
 #### The parts of `accepts?`
 
-`accepts?` in @exm-racket-accepts uses `run` from @exm-racket-run and these functions of Racket:
+`accepts?` in @exm-racket-accepts and its example calls use `run` from @exm-racket-run and these functions of Racket:
 
 - `(string->list w)` is the [list](@mcs:def-list) of the characters of the [string](@mcs:def-string) `w`.
 - `(last L)` is the last [element](@mcs:def-element) of the list `L`.

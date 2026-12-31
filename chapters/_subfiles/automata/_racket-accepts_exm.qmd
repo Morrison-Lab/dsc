@@ -1,8 +1,8 @@
 ::: {#exm-racket-accepts}
 #### Accepting a string in Racket
 
-The function `accepts?` takes the table of a [DFA](#def-dfa), its initial state `start`, the [list](@mcs:def-list) `accepting` of its accepting states, and a list `xs` of inputs.
-It returns `#t` if the DFA [accepts](#def-accept) the [string](@mcs:def-string) of those inputs, and `#f` otherwise:
+`accepts?` takes the table of a [DFA](#def-dfa), its initial state `start`, the [list](@mcs:def-list) `accepting` of its accepting states, and a list `xs` of inputs.
+It returns whether the DFA [accepts](#def-accept) the [string](@mcs:def-string) of those inputs:
 
 ```{racket}
 #| code-fold: show
@@ -13,6 +13,8 @@ It returns `#t` if the DFA [accepts](#def-accept) the [string](@mcs:def-string) 
 (accepts? pairs-table 'q0 '(q0) (string->list ""))
 (accepts? pairs-table 'q0 '(q0) (string->list "ba"))
 ```
+
+The [DFA of `pairs-table`](#exm-pairs-dfa) rejects only `"ba"`.
 
 <!-- no-figure: the example runs code, and its output shows the result -->
 

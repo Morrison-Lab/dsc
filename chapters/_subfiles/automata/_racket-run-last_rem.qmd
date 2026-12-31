@@ -5,6 +5,7 @@ Let $w$ be the [string](@mcs:def-string) whose symbols are the [elements](@mcs:d
 The function `run` of @exm-racket-run reads the first symbol of $w$ first,
 as the definition of a [run](#def-run) does.
 So [the last state](#thm-run-last) of `(run table s xs)` is $\delta^*(s, w)$,
+where $\delta$ is the transition function of the [DFA](#def-dfa) that `table` holds,
 and `accepts?` in @exm-racket-accepts tests whether that state is accepting.
 
 :::
