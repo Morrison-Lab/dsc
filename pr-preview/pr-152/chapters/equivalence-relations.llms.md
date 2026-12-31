@@ -6,7 +6,7 @@ Equivalence relations, equivalence classes, and the partitions they make
 
 Published
 
-Last modified: 2026-12-30 22:11:41 (PST)
+Last modified: 2026-12-30 22:18:48 (PST)
 
 > **NOTE:**
 >
