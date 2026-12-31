@@ -29,19 +29,27 @@ so $u \ne v$.
 ::: {.proof name="continued"}
 
 The [paths](#def-graph-path) $p_0, \ldots, p_m$ and $q_0, \ldots, q_k$ are different and go from $u$ to $v$,
-and no two different paths between any two vertices have a smaller total length.
-They share only the [vertices](#def-graph-vertices-edges) $u$ and $v$.
+and no two different paths between any two [vertices](#def-graph-vertices-edges) have a smaller total length.
 If they shared another vertex $x$,
 then their parts from $u$ to $x$ or from $x$ to $v$ would be different paths with a smaller total length,
 since the whole paths are different.
 
+So the two paths share only $u$ and $v$.
+
+:::
+
+{{< slidebreak >}}
+
+::: {.proof name="continued"}
+
+The different [paths](#def-graph-path) $p_0, \ldots, p_m$ and $q_0, \ldots, q_k$ from $u$ to $v$ share only $u$ and $v$.
 Going along the first path and back along the second gives the closed [walk](#def-walk)
 
 $$
 p_0, p_1, \ldots, p_m = q_k, q_{k - 1}, \ldots, q_0 = p_0,
 $$ {#eq-two-paths-closed-walk}
 
-whose vertices before the last one are all different.
+whose [vertices](#def-graph-vertices-edges) before the last one are all different.
 
 :::
 
@@ -50,18 +58,28 @@ whose vertices before the last one are all different.
 ::: {.proof name="continued"}
 
 The closed [walk](#def-walk) of @eq-two-paths-closed-walk goes along a [path](#def-graph-path) of length $m$ from $u$ to $v$ in the [tree](#def-tree) $G$,
-and back along a different path of length $k$ that shares only $u$ and $v$ with the first.
+and back along a different path of length $k$.
 
 - Since $u \ne v$, both $m$ and $k$ are at least 1.
 - They are not both 1,
-  since $G$ is [a simple graph](#rem-tree-simple) and has at most one [edge](#def-graph-vertices-edges) between $u$ and $v$.
+  since $G$ is [simple](#rem-tree-simple) and has at most one [edge](#def-graph-vertices-edges) between $u$ and $v$.
 
-So the closed walk has at least three [vertices](#def-graph-vertices-edges) before the last one, all different.
+So at least three [vertices](#def-graph-vertices-edges) of the closed walk come before the last one.
+
+:::
+
+{{< slidebreak >}}
+
+::: {.proof name="continued"}
+
+The closed [walk](#def-walk) of @eq-two-paths-closed-walk lies in the [tree](#def-tree) $G$.
+Before the last one, its [vertices](#def-graph-vertices-edges) are all different,
+and there are at least three of them.
 With three or more different vertices,
-no two edges of the closed walk have the same [endpoints](#def-graph-vertices-edges),
+no two [edges](#def-graph-vertices-edges) of the closed walk have the same [endpoints](#def-graph-vertices-edges),
 so the closed walk is a [cycle](#def-graph-cycle).
 But a tree has no cycles,
-so there is exactly one path from $u$ to $v$.
+so there is exactly one [path](#def-graph-path) from $u$ to $v$.
 
 :::
 
