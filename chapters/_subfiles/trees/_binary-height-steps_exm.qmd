@@ -1,8 +1,9 @@
 ::: {#exm-binary-height-steps}
 #### The height of $B$, step by step
 
-Take the [binary tree](#def-binary-tree) $B$ of @fig-binary, with left [subtree](#def-binary-tree) $B_1$ and right subtree $B_2$,
-and work from the bottom of its drawing to the top.
+Take the [binary tree](#def-binary-tree) $B$ of @exm-binary-tree,
+with left [subtree](#def-binary-tree) $B_1$ and right subtree $B_2$,
+and work up from the bottom of @fig-binary.
 
 - The [height](#def-binary-height) of $\singletreef{p}$ is $1 + \maxf{-1, -1} = 0$.
 - $\treenodef{r}{\singletreef{p}}{\mathtt{nil}}$ has height $1 + \maxf{0, -1} = 1$.

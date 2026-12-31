@@ -2,7 +2,7 @@
 #### Vertices and labels
 
 A [vertex](#def-binary-tree) is a position in the [binary tree](#def-binary-tree) $\treenodef{x}{L}{R}$, such as "the root of the left [subtree](#def-binary-tree)",
-and its label is the [element](@mcs:def-element) of the label set at that position.
+and its label is the [element](@mcs:def-element) of the set $A$ of labels at that position.
 
 - The root, the vertices of $L$,
   and the vertices of $R$ are different vertices,
