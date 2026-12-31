@@ -1,8 +1,11 @@
 ::: {#def-arrow-diagram}
 #### Arrow diagram
 
+<!-- def-prose-ok: a drawing of a relation, with no formula of its own -->
+
 Let $R$ be a [relation from a set $A$ to a set $B$](#def-binary-relation).
-The **[arrow](https://en.wiktionary.org/wiki/arrow) [diagram](https://en.wiktionary.org/wiki/diagram)** of $R$ draws the elements of $A$ in one column and the elements of $B$ in another,
-with an arrow from $a$ to $b$ for each pair $(a, b) \in R$.
+The **arrow diagram** of $R$ is a diagram that draws the [elements](@mcs:def-element) of $A$ in one column and the elements of $B$ in another,
+with an arrow from $a$ to $b$ for each [pair](@mcs:def-ordered-pair) $(a, b) \in R$
+[@wiktionary_arrow; @wiktionary_diagram].
 
 :::

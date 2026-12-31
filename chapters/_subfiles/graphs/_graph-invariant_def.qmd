@@ -1,7 +1,7 @@
 ::: {#def-graph-invariant}
 #### Graph invariant
 
-A **graph invariant** assigns a value $I(G)$ to each [simple graph](#def-simple-graph) $G$,
+A **graph invariant** is a [function](@mcs:def-function) that assigns a value $I(G)$ to each [simple graph](#def-simple-graph) $G$,
 and gives every two [isomorphic](#def-isomorphism) [graphs](#def-graph-vertices-edges) the same value [@wikipedia_graph_property]:
 
 $$

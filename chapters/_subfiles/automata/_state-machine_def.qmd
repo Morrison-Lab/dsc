@@ -1,16 +1,22 @@
 ::: {#def-state-machine}
 #### State machine
 
-A **[state machine](https://en.wiktionary.org/wiki/state_machine)** $M = (S, \Sigma, \delta, s_0)$ consists of
+A **state machine** $M = (S, \Sigma, \delta, s_0)$ is a [4-tuple](@mcs:def-tuple) of these four parts [@wiktionary_state_machine]:
 
-- a nonempty finite set $S$ (@mcs:def-set), whose elements are called *states*;
-- an alphabet $\Sigma$ (@mcs:def-alphabet), whose symbols are called *inputs*;
-- a function (@mcs:def-function) $\delta : S \times \Sigma \to S$ on the Cartesian product (@mcs:def-cartesian-product) $S \times \Sigma$,
+- a nonempty [finite set](@mcs:def-finite-set) $S$, whose [elements](@mcs:def-element) are called *states*;
+- an [alphabet](@mcs:def-alphabet) $\Sigma$, whose symbols are called *inputs*; <!-- check-informal-definitions: allow: the inputs are a part of the tuple this div defines -->
+- a [function](@mcs:def-function) $\delta : S \times \Sigma \to S$ on the [Cartesian product](@mcs:def-cartesian-product) $S \times \Sigma$,
   called the *transition function*;
 - an *initial state* $s_0 \in S$.
 
+We [denote](@mcs:def-denotes) the state machine by
+
+$$
+M = (S, \Sigma, \delta, s_0).
+$$ {#eq-state-machine}
+
 When $M$ is in state $s$ and reads the input $x$, it moves to the state $\delta(s, x)$.
-Names and tuples for these machines vary between sources:
-for example, the finite-state machines of [@wikipedia_finite_state_machine] also carry a set of final states in the tuple.
+Names and [tuples](@mcs:def-tuple) for these machines vary between sources:
+for example, the finite-state machines of [@wikipedia_finite_state_machine] also carry a [set](@mcs:def-set) of final states in the tuple.
 
 :::

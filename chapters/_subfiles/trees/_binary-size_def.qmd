@@ -1,10 +1,10 @@
 ::: {#def-binary-size}
 #### Size of a binary tree
 
-The **size** $\sizef{T}$ of a [binary tree](#def-binary-tree) $T$
+The **size** of a [binary tree](#def-binary-tree) $T$ is the [integer](@mcs:def-integers) $\sizef{T}$
 [@wiktionary_size;
 @wiktionary_binary_tree]
-is defined recursively,
+defined recursively,
 following the two parts of the definition of a binary tree.
 The size of the [empty tree](#def-binary-tree) is
 
