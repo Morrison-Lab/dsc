@@ -3,17 +3,17 @@
 
 @fig-petersen draws the [Petersen graph](#def-petersen-graph).
 The first row of @eq-petersen-edges is the outer pentagon,
-the last row is the five-pointed star inside it,
-and the middle row joins each corner of the pentagon to a point of the star.
-The star's [edges](#def-graph-vertices-edges) cross in this drawing.
-The [graph](#def-graph-vertices-edges) is [planar](#def-planar-graph) only if some other drawing has no crossings.
+the last row is the star inside it,
+and the middle row holds the [edges](#def-graph-vertices-edges) between them.
+The star's edges cross,
+but a [planar graph](#def-planar-graph) can have such a drawing too.
 
 ::: {#fig-petersen}
 
 ![](../images/graphs-petersen.svg){fig-alt="Ten vertices.
 Vertices a, b, c, d, and e are the corners of a large pentagon.
 Vertices f, g, h, i, and j are the points of a five-pointed star inside it, whose five edges cross each other.
-Five short edges join a to f, b to g, c to h, d to i, and e to j." width="42%"}
+Five short edges join a to f, b to g, c to h, d to i, and e to j." width="30%"}
 
 The [Petersen graph](#def-petersen-graph).
 

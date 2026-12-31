@@ -3,6 +3,7 @@
 Usage: python3 images/graphs-figures.py images/
 """
 # check-one-function-per-file: allow-multiple
+import itertools
 import math
 import sys
 from pathlib import Path
@@ -514,7 +515,7 @@ for n in range(3, 7):
 finish(fig, ax, "graphs-cycle-small.svg", (-1.4, 10.4), (-1.95, 1.4))
 
 # The Petersen graph, whole and with a subdivision of K_{3,3} marked
-# (exm-petersen-figure, exm-petersen-nonplanar).
+# (exm-petersen-figure, exm-petersen-subgraph).
 PETERSEN = {}
 for k, (outer, inner) in enumerate(zip("abcde", "fghij")):
     angle = 2 * math.pi * k / 5
@@ -535,3 +536,12 @@ for name, marks, gone in [
     for label, xy in PETERSEN.items():
         node(ax, xy, label, **marks.get(label, {}))
     finish(fig, ax, name, (-3.5, 3.5), (-3.0, 3.6))
+
+# K_4 with no two edges crossing (sol-k4-plane).
+K4 = {"a": (0, 0), "b": (8, 0), "c": (4, 4), "d": (4, 1.5)}
+fig, ax = plt.subplots(figsize=(5.4, 3.0), dpi=200)
+for u, v in itertools.combinations(K4, 2):
+    edge(ax, K4[u], K4[v])
+for label, xy in K4.items():
+    node(ax, xy, label)
+finish(fig, ax, "graphs-k4-plane.svg", (-0.5, 8.5), (-0.5, 4.5))

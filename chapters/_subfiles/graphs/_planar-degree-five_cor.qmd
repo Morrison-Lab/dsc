@@ -19,7 +19,7 @@ This result follows from @thm-planar-edge-bound.
 Let $G$ have $n$ [vertices](#def-graph-vertices-edges) and $m$ [edges](#def-graph-vertices-edges).
 If $n \le 2$,
 every vertex has degree at most 1,
-since $G$ has no loops and no parallel edges.
+since $G$ is [simple](#def-simple-graph).
 
 Suppose $n \ge 3$.
 By the [handshake theorem](#thm-handshake) and @thm-planar-edge-bound,

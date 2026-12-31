@@ -1,29 +1,15 @@
 ::: {#exm-petersen-nonplanar}
 #### The Petersen graph is not planar
 
-@fig-petersen-k33 takes the [edges](#def-graph-vertices-edges) $\set{c, d}$ and $\set{g, j}$ out of the [Petersen graph](#def-petersen-graph).
-The [subgraph](#def-subgraph) that is left has six [vertices](#def-graph-vertices-edges) of [degree](#def-degree) 3:
-$a$, $h$, and $i$, drawn dark, and $b$, $e$, and $f$, drawn light.
-Each dark vertex is joined to each light vertex, by an edge or through one white vertex:
+Take the [complete bipartite graph](#def-complete-bipartite) $K_{3,3}$ with $a$, $h$, and $i$ on one side and $b$, $e$, and $f$ on the other.
+Four [edge subdivisions](#def-edge-subdivision) turn it into the [subgraph](#def-subgraph) of @fig-petersen-k33:
 
-- $a$ is joined to $b$, to $e$, and to $f$ by edges;
-- $h$ is joined to $f$ by an edge, to $b$ through $c$, and to $e$ through $j$;
-- $i$ is joined to $f$ by an edge, to $b$ through $g$, and to $e$ through $d$.
+- $c$ goes on the [edge](#def-graph-vertices-edges) $\set{h, b}$, and $j$ on $\set{h, e}$;
+- $g$ goes on $\set{i, b}$, and $d$ on $\set{i, e}$.
 
-So the subgraph can be made from $K_{3,3}$ by four [edge subdivisions](#def-edge-subdivision),
-with the new vertices $c$, $j$, $g$, and $d$.
-It is a [subdivision](#def-subdivision) of $K_{3,3}$,
-and by @thm-kuratowski the Petersen graph is not [planar](#def-planar-graph).
+So the subgraph is a [subdivision](#def-subdivision) of $K_{3,3}$,
+and [Kuratowski's theorem](#thm-kuratowski) says that the [Petersen graph](#def-petersen-graph) is not [planar](#def-planar-graph).
 
-::: {#fig-petersen-k33}
-
-![](../images/graphs-petersen-k33.svg){fig-alt="The drawing of the Petersen graph, with the edge from c to d and the edge from g to j dashed and pale.
-Vertices a, h, and i are filled dark blue, and vertices b, e, and f are filled light orange.
-Vertices c, d, g, and j are white, and each lies between one dark vertex and one light vertex." width="42%"}
-
-A [subdivision](#def-subdivision) of $K_{3,3}$ in the [Petersen graph](#def-petersen-graph).
-The two dashed [edges](#def-graph-vertices-edges) are left out.
-
-:::
+<!-- no-figure: the example reads a figure that is already on the page -->
 
 :::
