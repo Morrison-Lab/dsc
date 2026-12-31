@@ -3,8 +3,9 @@
 
 `level-loop` takes a [queue](#def-queue) of [binary trees](#def-binary-tree),
 and returns the labels in the order in which the method of @rem-subtree-queue writes them.
-Each call with a nonempty queue removes the front `T`,
-using [`let*`](#exm-racket-let) and [`append`](#exm-racket-append).
+Each call with a nonempty queue removes the front,
+which [`let*`](#exm-racket-let) names `T`.
+[`append`](#exm-racket-append) adds to the back.
 
 ```{racket}
 #| code-fold: show
