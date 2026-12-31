@@ -1,10 +1,10 @@
 ::: {#exm-racket-postfix-loop}
 #### One step of a postfix calculator in Racket
 
-`postfix-loop` follows the method of @rem-postfix-stack,
-with a [list](@mcs:def-list) as the [stack](#def-stack).
-`cons` pushes, and `first` and `rest` pop.
-So `apply-op` (@exm-racket-apply-op) gets $a$ as `(second stack)` and $b$ as `(first stack)`.
+`postfix-loop` returns the value of the [list](@mcs:def-list) `symbols`,
+by the method of @rem-postfix-stack with the list `stack` as the [stack](#def-stack).
+[`apply-op`](#exm-racket-apply-op) gets the number popped second,
+then the number popped first.
 
 ```{racket}
 #| code-fold: show

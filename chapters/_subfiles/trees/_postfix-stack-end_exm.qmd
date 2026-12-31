@@ -12,7 +12,8 @@ After the first six symbols of $7 \; 2 \; - \; 3 \; 4 \; 2 \; \times \; + \; \ti
 3. The last $\times$ pops 11 and 5,
    and pushes $5 \times 11 = 55$.
 
-The value of the [postfix form](#def-postfix-form) is 55, as in @sol-last-operation.
+The value of the [postfix form](#def-postfix-form) is 55,
+as in @sol-last-operation.
 
 <!-- no-figure: the example lists the last steps of a method -->
 

@@ -4,7 +4,8 @@
 `evaluate` computes the value of a [parse tree](@mcs:def-parse-tree) `e` stored as in @exm-racket-expression,
 from the [leaves](#def-tree-leaf) up.
 It uses `apply-op` of @exm-racket-apply-op,
-and `(number? e)`, which is true when `e` is a number.
+and `(number? e)`,
+which is true when `e` is a number.
 
 ```{racket}
 #| code-fold: show
