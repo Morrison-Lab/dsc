@@ -1,0 +1,12 @@
+::: {#exm-not-full-m-ary-tree}
+#### The phone tree is not full
+
+The [internal vertices](#def-internal-vertex) of the phone [tree](#def-tree) of @exm-m-ary-tree have 3, 2, 1, and 1 [children](#def-tree-child).
+They have different numbers of children,
+so the phone tree is not a [full $m$-ary tree](#def-full-m-ary-tree) for any $m$.
+
+@fig-phone draws the phone tree.
+
+<!-- no-figure: the example reads a figure that is already on the page -->
+
+:::

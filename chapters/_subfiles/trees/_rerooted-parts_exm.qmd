@@ -1,0 +1,17 @@
+::: {#exm-rerooted-parts}
+#### The phone tree with a new root
+
+The [tree](#def-tree) $C$ of @exm-phone-tree has root $a$ in @fig-phone and root $c$ in @fig-phone-c.
+With root $c$, the parts of $C$ change.
+
+- The [parent](#def-tree-parent) of $a$ is now $c$.
+  The [children](#def-tree-child) of $a$ are $b$ and $d$.
+- The [path](#def-graph-path) from $c$ to $h$ is $c, a, d, g, h$,
+  so $h$ is at [level](#def-tree-level) 4.
+  The [height](#def-tree-height) of $C$ is 4.
+- The [leaves](#def-tree-leaf) are $e$, $f$, and $h$,
+  and $c$ is now an [internal vertex](#def-internal-vertex).
+
+<!-- no-figure: the example reads a figure that is already on the page -->
+
+:::

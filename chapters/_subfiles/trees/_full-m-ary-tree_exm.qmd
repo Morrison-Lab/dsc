@@ -1,31 +1,16 @@
 ::: {#exm-full-m-ary-tree}
-#### Which trees are full
+#### A tournament as a full 3-ary tree
 
-**Not full:**
-the internal vertices of the phone tree of @exm-m-ary-tree have 3, 2, 1 and 1 children.
-They have different numbers of children,
-so it is not a full $m$-ary tree (@def-full-m-ary-tree) for any $m$.
-
-**Full:**
-the games of @exr-three-player-games form a rooted tree,
+The games and players of the 81-player tournament of @exr-three-player-games form a [rooted tree](#def-rooted-tree),
 with the final game as the root.
-The children of a game in round 2 or later are the three games of the round before whose winners play in it.
-The children of a game in round 1 are its three players,
-which are the leaves (@def-tree-leaf).
-Every internal vertex is a game with exactly 3 children,
-so the tree is a full 3-ary tree.
 
-For a smaller case, @fig-full-3-ary draws the same kind of tree for a smaller tournament of 9 players.
+- The [children](#def-tree-child) of a game in round 2 or later are the three games of the round before whose winners play in it.
+- The children of a game in round 1 are its three players,
+  which are the [leaves](#def-tree-leaf).
 
-::: {#fig-full-3-ary}
+Every [internal vertex](#def-internal-vertex) is a game with exactly 3 children,
+so the tree is a [full 3-ary tree](#def-full-m-ary-tree).
 
-![](../images/trees-full-3-ary.svg){fig-alt="A rooted tree in three rows, labeled final, round 1 and players.
-The root, a black dot in the final row, has three black children in the round 1 row.
-Each of them has three white children in the players row, nine white dots in all." width="70%"}
-
-A knockout tournament of 9 players in three-player games, as a [full 3-ary tree](#def-full-m-ary-tree).
-Black dots are games and white dots are players.
-
-:::
+<!-- no-figure: the tree has 121 vertices, too many to draw -->
 
 :::
