@@ -7,12 +7,12 @@
 <link href="../site_libs/quarto-html/tippy.css" rel="stylesheet">
 <link href="../site_libs/quarto-html/light-border.css" rel="stylesheet">
 <link href="../site_libs/quarto-html/quarto-syntax-highlighting-63b5708e65d6cd79cd7618c58d0c21e7.css" rel="stylesheet" id="quarto-text-highlighting-styles">
-<script src="../site_libs/quarto-contrib/qwx-a11y-0.14.0/a11y.js"></script>
-<link href="../site_libs/quarto-contrib/qwx-a11y-0.14.0/a11y.css" rel="stylesheet">
-<script src="../site_libs/quarto-contrib/qwx-slide-room-0.14.0/slide-room.js"></script>
-<link href="../site_libs/quarto-contrib/code-language-labels-1.2.1/code-language-labels.css" rel="stylesheet">
-<script src="../site_libs/quarto-contrib/rainbow-parens-0.1.0/rainbow-parens.js"></script>
-<link href="../site_libs/quarto-contrib/rainbow-parens-0.1.0/rainbow-parens.css" rel="stylesheet">
+<script src="../site_libs/quarto-contrib/qwx-a11y-0.19.2/a11y.js"></script>
+<link href="../site_libs/quarto-contrib/qwx-a11y-0.19.2/a11y.css" rel="stylesheet">
+<script src="../site_libs/quarto-contrib/qwx-slide-room-0.19.2/slide-room.js"></script>
+<link href="../site_libs/quarto-contrib/code-language-labels-1.2.2/code-language-labels.css" rel="stylesheet">
+<script src="../site_libs/quarto-contrib/rainbow-parens-0.2.0/rainbow-parens.js"></script>
+<link href="../site_libs/quarto-contrib/rainbow-parens-0.2.0/rainbow-parens.css" rel="stylesheet">
 <script src="../site_libs/quarto-contrib/glightbox/glightbox.min.js"></script>
 <link href="../site_libs/quarto-contrib/glightbox/glightbox.min.css" rel="stylesheet">
 <link href="../site_libs/quarto-contrib/glightbox/lightbox.css" rel="stylesheet"><meta charset="utf-8">
@@ -264,7 +264,7 @@
     }
   })();
   </script>
-  <meta name="rainbow-parens" data-math="true" data-code="*">
+  <meta name="rainbow-parens" data-math="true" data-code="*" data-innermost="plain">
 </head>
 <body class="quarto-light">
   <div class="reveal">
@@ -277,7 +277,7 @@
 <div class="quarto-title-authors">
 </div>
 
-  <p class="date">Last modified: 2026-12-30 22:49:04 (PST)</p>
+  <p class="date">Last modified: 2026-12-31 00:10:32 (PST)</p>
 </section>
 <section class="slide level2">
 
@@ -321,9 +321,9 @@
 
 <div id="def-walk" class="theorem definition">
 <p><span class="theorem-title"><strong>Definition 1 (Walk)</strong></span> Let <span class="math inline">\(G\)</span> be a graph (<a href="../chapters/graphs.html#def-graph-vertices-edges">Definition: Graph</a>) and let <span class="math inline">\(n \ge 0\)</span> be an integer. A <strong><a href="https://en.wiktionary.org/wiki/walk">walk</a></strong> of length <span class="math inline">\(n\)</span> from a vertex <span class="math inline">\(u\)</span> to a vertex <span class="math inline">\(v\)</span> <span class="citation" data-cites="wikipedia_path_graph_theory"><a href="#/references" role="doc-biblioref" onclick="">[1]</a></span> is a sequence</p>
-<p><span class="math display">\[
+<p><span id="eqn-09e0dcde" class="equation-anchor-auto"><span class="math display">\[
 v_0, e_1, v_1, e_2, v_2, \ldots, e_n, v_n
-\]</span></p>
+\]</span></span></p>
 <p>of vertices <span class="math inline">\(v_i\)</span> and edges <span class="math inline">\(e_i\)</span>, with <span class="math inline">\(v_0 = u\)</span> and <span class="math inline">\(v_n = v\)</span>, such that the endpoints of each edge <span class="math inline">\(e_i\)</span> are <span class="math inline">\(v_{i - 1}\)</span> and <span class="math inline">\(v_i\)</span>. The <em>length</em> <span class="math inline">\(n\)</span> is the number of edges in the sequence, counted with repeats. In a directed graph (<a href="../chapters/graphs.html#def-directed-graph">Definition: Directed graph (digraph)</a>), each edge <span class="math inline">\(e_i\)</span> must go from <span class="math inline">\(v_{i - 1}\)</span> to <span class="math inline">\(v_i\)</span>.</p>
 </div>
 </section>
@@ -331,9 +331,9 @@ v_0, e_1, v_1, e_2, v_2, \ldots, e_n, v_n
 
 <div id="exm-walk" class="theorem example">
 <p><span class="theorem-title"><strong>Example 1 (A walk in the office graph)</strong></span> In a simple graph (<a href="../chapters/graphs.html#def-simple-graph">Definition: Simple graph</a>), the vertices of a walk (<a href="#/def-walk" class="quarto-xref">Definition&nbsp;1</a>) name its edges, so we write the walk as its list of vertices. In the office graph (<a href="../chapters/graphs.html#fig-office">Figure</a>),</p>
-<p><span class="math display">\[
+<p><span id="eqn-d77ac1db" class="equation-anchor-auto"><span class="math display">\[
 a, b, c, a, b, d
-\]</span></p>
+\]</span></span></p>
 <p>is a walk of length 5 from <span class="math inline">\(a\)</span> to <span class="math inline">\(d\)</span>, along the edges <span class="math inline">\({\mathopen{}\left\{a, b\right\}\mathclose{}}\)</span>, <span class="math inline">\({\mathopen{}\left\{b, c\right\}\mathclose{}}\)</span>, <span class="math inline">\({\mathopen{}\left\{c, a\right\}\mathclose{}}\)</span>, <span class="math inline">\({\mathopen{}\left\{a, b\right\}\mathclose{}}\)</span> and <span class="math inline">\({\mathopen{}\left\{b, d\right\}\mathclose{}}\)</span>. It uses the edge <span class="math inline">\({\mathopen{}\left\{a, b\right\}\mathclose{}}\)</span> twice. A single vertex, such as <span class="math inline">\(a\)</span>, is a walk of length 0 from <span class="math inline">\(a\)</span> to <span class="math inline">\(a\)</span>.</p>
 </div>
 </section>
@@ -492,9 +492,9 @@ Figure&nbsp;4: Two <a href="#/def-circuit">circuits</a> in the <a href="../chapt
 
 <div class="proof">
 <p><span class="proof-title"><em>Proof</em> (continued). </span>Adding over <span class="math inline">\(k\)</span>, and using the definition of the matrix product (<a href="https://morrison-lab.github.io/lads/linear-algebra-matrix-multiplication.html#def-matrix-mult" class="cross-site-xref">Definition&nbsp;1 in Matrix Multiplication (Linear Algebra for Data Science)</a>), the number of walks of length <span class="math inline">\(r + 1\)</span> from <span class="math inline">\(v_i\)</span> to <span class="math inline">\(v_j\)</span> is</p>
-<p><span class="math display">\[
+<p><span id="eqn-d2e2056e" class="equation-anchor-auto"><span class="math display">\[
 \sum_{k = 1}^{n} (A_G^r)_{ik} \, a_{kj} = (A_G^r A_G)_{ij} = (A_G^{r + 1})_{ij}.
-\]</span></p>
+\]</span></span></p>
 <p>By induction, the statement holds for every <span class="math inline">\(r \ge 1\)</span>.</p>
 </div>
 </section>
@@ -502,7 +502,7 @@ Figure&nbsp;4: Two <a href="#/def-circuit">circuits</a> in the <a href="../chapt
 
 <div id="exm-count-walks" class="theorem example">
 <p><span class="theorem-title"><strong>Example 7 (Walks in the office graph)</strong></span> With the adjacency matrix <span class="math inline">\(A_G\)</span> of <a href="../chapters/special-graphs.html#exm-adjacency-matrix">Example: The adjacency matrix of the office graph</a>, in the order <span class="math inline">\(a, b, c, d, e, f\)</span>,</p>
-<p><span class="math display">\[
+<p><span id="eqn-f9c438b1" class="equation-anchor-auto"><span class="math display">\[
 A_G^2 =
 \begin{bmatrix}
 2 &amp; 1 &amp; 1 &amp; 1 &amp; 1 &amp; 0
@@ -517,7 +517,7 @@ A_G^2 =
 \\
 0 &amp; 1 &amp; 1 &amp; 1 &amp; 1 &amp; 2
 \end{bmatrix}.
-\]</span></p>
+\]</span></span></p>
 <p>By <a href="#/thm-count-walks" class="quarto-xref">Theorem&nbsp;2</a>, there are 2 walks of length 2 from <span class="math inline">\(b\)</span> to <span class="math inline">\(e\)</span> (row 2, column 5): <span class="math inline">\(b, c, e\)</span> and <span class="math inline">\(b, d, e\)</span>. In a simple graph (<a href="../chapters/graphs.html#def-simple-graph">Definition: Simple graph</a>) such as this one, the diagonal entries are the degrees (<a href="../chapters/graphs.html#def-degree">Definition: Degree</a>), since a walk of length 2 from <span class="math inline">\(v\)</span> back to <span class="math inline">\(v\)</span> goes out to a neighbor and comes back along the same edge.</p>
 <p>The entry of <span class="math inline">\(A_G^3\)</span> in row 1 and column 6 is 2: the walks of length 3 from <span class="math inline">\(a\)</span> to <span class="math inline">\(f\)</span> are <span class="math inline">\(a, b, d, f\)</span> and <span class="math inline">\(a, c, e, f\)</span>.</p>
 </div>
@@ -565,9 +565,9 @@ Figure&nbsp;5: The graph <span class="math inline">\(H\)</span>: the office grap
 
 <div id="exm-connected" class="theorem example">
 <p><span class="theorem-title"><strong>Example 8 (Connected or not)</strong></span> The office graph (<a href="../chapters/graphs.html#exm-office-graph">Example: The office graph</a>) is connected (<a href="#/def-connected" class="quarto-xref">Definition&nbsp;6</a>). The walks</p>
-<p><span class="math display">\[
+<p><span id="eqn-b3b2522a" class="equation-anchor-auto"><span class="math display">\[
 a, b \qquad a, c \qquad a, b, d \qquad a, c, e \qquad a, b, d, f
-\]</span></p>
+\]</span></span></p>
 <p>go from <span class="math inline">\(a\)</span> to each other vertex. For two vertices <span class="math inline">\(u\)</span> and <span class="math inline">\(v\)</span>, reading the walk from <span class="math inline">\(a\)</span> to <span class="math inline">\(u\)</span> backward and then following the walk from <span class="math inline">\(a\)</span> to <span class="math inline">\(v\)</span> gives a walk from <span class="math inline">\(u\)</span> to <span class="math inline">\(v\)</span>.</p>
 <p>The graph <span class="math inline">\(H\)</span> of <a href="#/exr-cut-cables" class="quarto-xref">Exercise&nbsp;2</a> is not connected, since it has no walk from <span class="math inline">\(a\)</span> to <span class="math inline">\(f\)</span>.</p>
 <p>By <a href="#/thm-walk-path" class="quarto-xref">Theorem&nbsp;1</a>, a graph is connected exactly when there is a path (<a href="#/def-graph-path" class="quarto-xref">Definition&nbsp;3</a>) between every two vertices.</p>
@@ -630,9 +630,9 @@ Figure&nbsp;6: A <a href="#/def-strongly-connected">strongly connected directed 
 
 <div id="exm-weakly-connected" class="theorem example">
 <p><span class="theorem-title"><strong>Example 12 (The steps of a software project)</strong></span> A project moves between four steps: plan, code, test and ship. The directed graph with these steps as vertices has the four edges</p>
-<p><span class="math display">\[
+<p><span id="eqn-f5c082de" class="equation-anchor-auto"><span class="math display">\[
 (\text{plan}, \text{code}), \quad (\text{code}, \text{test}), \quad (\text{test}, \text{code}), \quad (\text{test}, \text{ship}),
-\]</span></p>
+\]</span></span></p>
 <p>since after testing, the team either fixes the code or ships. It is weakly connected (<a href="#/def-weakly-connected" class="quarto-xref">Definition&nbsp;9</a>): ignoring the directions, the walk plan, code, test, ship visits every vertex, and the part of it between any two vertices, read in one direction or the other, is a walk between them. It is not strongly connected (<a href="#/def-strongly-connected" class="quarto-xref">Definition&nbsp;8</a>), since no edge starts at ship, so there is no walk from ship to any other step.</p>
 </div>
 </section>
@@ -680,80 +680,6 @@ Figure&nbsp;7: A <a href="../chapters/graphs.html#def-directed-graph">directed g
 </div>
 </div>
 
-
-<script>
-const defaultAnchorIconFallback = "#";
-
-function getDefaultAnchorTemplate() {
-  const defaultAnchor = document.querySelector("a.anchorjs-link[data-anchorjs-icon]");
-  if (!defaultAnchor) {
-    return null;
-  }
-
-  return {
-    icon: defaultAnchor.getAttribute("data-anchorjs-icon"),
-    style: defaultAnchor.getAttribute("style")
-  };
-}
-
-function alignEquationAnchorWithDefault(anchor, template) {
-  if (!anchor) {
-    return;
-  }
-
-  anchor.classList.remove("external");
-
-  if (template && template.icon) {
-    anchor.setAttribute("data-anchorjs-icon", template.icon);
-    anchor.textContent = "";
-  } else if (!anchor.textContent) {
-    anchor.textContent = defaultAnchorIconFallback;
-  }
-
-  if (template && template.style) {
-    anchor.setAttribute("style", template.style);
-  } else {
-    anchor.removeAttribute("style");
-  }
-}
-
-function alignEquationAnchorsWithDefault() {
-  const template = getDefaultAnchorTemplate();
-  document.querySelectorAll("a.equation-anchor").forEach(function (anchor) {
-    alignEquationAnchorWithDefault(anchor, template);
-  });
-}
-
-document.addEventListener("DOMContentLoaded", function () {
-  const equations = document.querySelectorAll("span[id^='eq-']");
-  equations.forEach(function (equation) {
-    if (equation.querySelector(".equation-anchor")) {
-      return;
-    }
-
-    if (!equation.querySelector(".math.display")) {
-      return;
-    }
-
-    const id = equation.getAttribute("id");
-    if (!id) {
-      return;
-    }
-
-    equation.classList.add("equation-anchor-target");
-
-    const anchor = document.createElement("a");
-    anchor.className = "equation-anchor anchorjs-link";
-    anchor.href = "#" + id;
-    anchor.setAttribute("aria-label", "Permalink to this equation");
-    equation.appendChild(anchor);
-  });
-
-  alignEquationAnchorsWithDefault();
-});
-
-window.addEventListener("load", alignEquationAnchorsWithDefault);
-</script>
 
 <script>
 (function () {
@@ -1093,6 +1019,8 @@ window.addEventListener("load", alignEquationAnchorsWithDefault);
     // so an R and a Python tab end up with their folds stacked above the whole figure.
     // For every language tabset, take the run of folds immediately before it (or before the figure
     // that holds it), match each fold to a tab by language, and move it to the top of that tab.
+    // When the folds outnumber the tabs (a data div's preview has two chunks per tab, and a chunk
+    // with several outputs has one fold per output), give each chunk's folds back to its output instead.
     // The selectors cover both the website tabsets (Bootstrap) and the slide tabsets (tabby).
     document.querySelectorAll("div.panel-tabset").forEach(function (tabset) {
       var anchor = tabset.closest("div.quarto-float") || tabset;
@@ -1104,7 +1032,7 @@ window.addEventListener("load", alignEquationAnchorsWithDefault);
         folds.unshift(node);
         node = node.previousElementSibling;
       }
-      if (folds.length === 0 || folds.length !== panes.length || tabs.length !== panes.length) {
+      if (folds.length === 0 || tabs.length !== panes.length) {
         return;
       }
       var language = function (fold) {
@@ -1114,6 +1042,52 @@ window.addEventListener("load", alignEquationAnchorsWithDefault);
         });
         return found ? found.toLowerCase() : "";
       };
+      if (folds.length !== panes.length) {
+        // Quarto hoists the folds in document order and leaves each chunk's output behind in a
+        // code-less `div.cell`. A chunk with several outputs gives several folds with one summary,
+        // so group consecutive folds by language and summary: the i-th group is the i-th chunk.
+        var summary = function (fold) {
+          var s = fold.querySelector("summary");
+          return s ? s.textContent.trim() : "";
+        };
+        var groups = [];
+        folds.forEach(function (fold) {
+          var last = groups[groups.length - 1];
+          var key = language(fold) + "\n" + summary(fold);
+          if (last && last.key === key) {
+            last.folds.push(fold);
+          } else {
+            groups.push({ key: key, folds: [fold] });
+          }
+        });
+        var cells = [];
+        panes.forEach(function (pane) {
+          pane.querySelectorAll("div.cell").forEach(function (cell) {
+            if (!cell.querySelector("details.code-fold, .cell-code")) {
+              cells.push(cell);
+            }
+          });
+        });
+        if (cells.length !== groups.length) {
+          return;
+        }
+        groups.forEach(function (group, i) {
+          var cell = cells[i];
+          var outputs = Array.prototype.slice.call(cell.children);
+          if (outputs.length === group.folds.length) {
+            // One fold per output: put each fold back just above the output it made.
+            group.folds.forEach(function (fold, j) {
+              cell.insertBefore(fold, outputs[j]);
+            });
+          } else {
+            // Otherwise stack the chunk's folds, in order, above all of its output.
+            group.folds.slice().reverse().forEach(function (fold) {
+              cell.insertBefore(fold, cell.firstChild);
+            });
+          }
+        });
+        return;
+      }
       var used = {};
       var unused = function () {
         return tabs.findIndex(function (tab, j) {
@@ -1131,6 +1105,29 @@ window.addEventListener("load", alignEquationAnchorsWithDefault);
         panes[index].insertBefore(fold, panes[index].firstChild);
       });
     });
+
+    // Fit each plotly figure made in Python to its tab or slide when that opens.
+    // Plotly draws a figure in a hidden tab at 700 pixels, its default width,
+    // and redraws it only on a window resize, so this sends one when the hidden part appears.
+    // The event reaches each figure's own copy of plotly.js,
+    // which `Plotly.Plots.resize()` would not on a page that loads two versions (one from R, one from Python).
+    // R's figures need nothing here: htmlwidgets resizes them already.
+    (function () {
+      var refit = function () {
+        var shown = Array.prototype.some.call(
+          document.querySelectorAll(".plotly-graph-div"),
+          function (figure) {
+            return figure.offsetWidth > 0;
+          }
+        );
+        if (shown) {
+          window.dispatchEvent(new Event("resize"));
+        }
+      };
+      // Bootstrap sends "shown.bs.tab" on the website; Quarto sends "slideenter" for a slide or a slide's tab.
+      document.addEventListener("shown.bs.tab", refit);
+      document.addEventListener("slideenter", refit);
+    })();
     </script>
     <script>
     // Shrink a displayed formula that is wider than its slide.

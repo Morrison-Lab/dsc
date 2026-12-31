@@ -7,12 +7,12 @@
 <link href="../site_libs/quarto-html/tippy.css" rel="stylesheet">
 <link href="../site_libs/quarto-html/light-border.css" rel="stylesheet">
 <link href="../site_libs/quarto-html/quarto-syntax-highlighting-63b5708e65d6cd79cd7618c58d0c21e7.css" rel="stylesheet" id="quarto-text-highlighting-styles">
-<script src="../site_libs/quarto-contrib/qwx-a11y-0.14.0/a11y.js"></script>
-<link href="../site_libs/quarto-contrib/qwx-a11y-0.14.0/a11y.css" rel="stylesheet">
-<script src="../site_libs/quarto-contrib/qwx-slide-room-0.14.0/slide-room.js"></script>
-<link href="../site_libs/quarto-contrib/code-language-labels-1.2.1/code-language-labels.css" rel="stylesheet">
-<script src="../site_libs/quarto-contrib/rainbow-parens-0.1.0/rainbow-parens.js"></script>
-<link href="../site_libs/quarto-contrib/rainbow-parens-0.1.0/rainbow-parens.css" rel="stylesheet">
+<script src="../site_libs/quarto-contrib/qwx-a11y-0.19.2/a11y.js"></script>
+<link href="../site_libs/quarto-contrib/qwx-a11y-0.19.2/a11y.css" rel="stylesheet">
+<script src="../site_libs/quarto-contrib/qwx-slide-room-0.19.2/slide-room.js"></script>
+<link href="../site_libs/quarto-contrib/code-language-labels-1.2.2/code-language-labels.css" rel="stylesheet">
+<script src="../site_libs/quarto-contrib/rainbow-parens-0.2.0/rainbow-parens.js"></script>
+<link href="../site_libs/quarto-contrib/rainbow-parens-0.2.0/rainbow-parens.css" rel="stylesheet">
 <script src="../site_libs/quarto-contrib/glightbox/glightbox.min.js"></script>
 <link href="../site_libs/quarto-contrib/glightbox/glightbox.min.css" rel="stylesheet">
 <link href="../site_libs/quarto-contrib/glightbox/lightbox.css" rel="stylesheet"><meta charset="UTF-8">
@@ -328,7 +328,7 @@
     }
   })();
   </script><link href="../site_libs/pagedtable-1.1/css/pagedtable.css" rel="stylesheet">
-<script src="../site_libs/pagedtable-1.1/js/pagedtable.js"></script><meta name="rainbow-parens" data-math="true" data-code="*">
+<script src="../site_libs/pagedtable-1.1/js/pagedtable.js"></script><meta name="rainbow-parens" data-math="true" data-code="*" data-innermost="plain">
 </head>
 <body class="quarto-light">
   <div class="reveal">
@@ -340,7 +340,7 @@
 <div class="quarto-title-authors">
 </div>
 
-  <p class="date">Last modified: 2026-12-30 22:49:04 (PST)</p>
+  <p class="date">Last modified: 2026-12-31 00:10:32 (PST)</p>
 </section><section class="slide level2"><!-- Registers the knitr engine for `racket` chunks (tools/racket-engine.R).
 Include it once, near the top of a chapter, before its first racket chunk.
 The paths are relative to chapters/, where knitr runs a chapter's chunks. --><div class="callout callout-note callout-titled callout-style-simple">
@@ -373,9 +373,9 @@ The paths are relative to chapters/, where knitr runs a chapter's chunks. --><di
 </div>
 </section><section class="slide level2"><div id="exm-expression-tree" class="theorem example">
 <p><span class="theorem-title"><strong>Example 1 (The expression tree of <span class="math inline">\((7 - 2) \times (3 + 4 \times 2)\)</span>)</strong></span> The <a href="#/def-expression-tree">expression tree</a> of <span class="math inline">\((7 - 2) \times (3 + 4 \times 2)\)</span> is the <a href="../chapters/binary-trees.html#def-binary-tree">binary tree</a></p>
-<p><span class="math display">\[
+<p><span id="eqn-b40245fb" class="equation-anchor-auto"><span class="math display">\[
 \operatorname{node}\mathopen{}\left(\times, \operatorname{node}\mathopen{}\left(-, \operatorname{single}(7), \operatorname{single}(2)\right)\mathclose{}, \operatorname{node}\mathopen{}\left(+, \operatorname{single}(3), \operatorname{node}\mathopen{}\left(\times, \operatorname{single}(4), \operatorname{single}(2)\right)\mathclose{}\right)\mathclose{}\right)\mathclose{},
-\]</span></p>
+\]</span></span></p>
 <p>with <span class="math inline">\(\operatorname{single}\)</span> as in <a href="../chapters/binary-trees.html#rem-single">Remark: Writing a binary tree with one vertex</a>, drawn in <a href="#/fig-expression" class="quarto-xref">Figure&nbsp;1</a>. Its root is the last operation, found in <a href="#/sol-last-operation" class="quarto-xref">Solution&nbsp;1</a>, its leaves (<a href="../chapters/rooted-trees.html#def-tree-leaf">Definition: Leaf</a>) are the numbers, and each internal vertex (<a href="../chapters/rooted-trees.html#def-internal-vertex">Definition: Internal vertex</a>) is an operation with its two operands as its subtrees. Two vertices have the label 2, and two have the label <span class="math inline">\(\times\)</span>.</p>
 <div id="fig-expression" class="quarto-float quarto-figure quarto-figure-center" alt="A binary tree with root labeled times. Below the root to the left is minus, whose left and right children are 7 and 2. Below the root to the right is plus, whose left child is 3 and whose right child is times, whose children are 4 and 2.">
 <figure class="quarto-float quarto-float-fig"><figcaption class="quarto-float-caption-top quarto-float-caption quarto-float-fig" id="fig-expression-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
@@ -397,9 +397,9 @@ Figure&nbsp;1: The <a href="#/def-expression-tree">expression tree</a> of <span 
 </div>
 </section><section class="slide level2"><div id="exm-prefix-form" class="theorem example">
 <p><span class="theorem-title"><strong>Example 2 (A prefix form)</strong></span> The prefix form (<a href="#/def-prefix-form" class="quarto-xref">Definition&nbsp;2</a>) of <span class="math inline">\((7 - 2) \times (3 + 4 \times 2)\)</span>, the preorder of the tree of <a href="#/fig-expression" class="quarto-xref">Figure&nbsp;1</a>, is</p>
-<p><span class="math display">\[
+<p><span id="eqn-f31c2673" class="equation-anchor-auto"><span class="math display">\[
 \times \; - \; 7 \; 2 \; + \; 3 \; \times \; 4 \; 2.
-\]</span></p>
+\]</span></span></p>
 <p>The first <span class="math inline">\(\times\)</span> applies to the two operands that follow it, <span class="math inline">\(- \; 7 \; 2\)</span> and <span class="math inline">\(+ \; 3 \; \times \; 4 \; 2\)</span>, and the <span class="math inline">\(+\)</span> applies to <span class="math inline">\(3\)</span> and <span class="math inline">\(\times \; 4 \; 2\)</span>.</p>
 </div>
 </section><section class="slide level2"><div id="def-postfix-form" class="theorem definition">
@@ -407,15 +407,15 @@ Figure&nbsp;1: The <a href="#/def-expression-tree">expression tree</a> of <span 
 </div>
 </section><section class="slide level2"><div id="exm-postfix-form" class="theorem example">
 <p><span class="theorem-title"><strong>Example 3 (A postfix form)</strong></span> The postfix form (<a href="#/def-postfix-form" class="quarto-xref">Definition&nbsp;3</a>) of <span class="math inline">\((7 - 2) \times (3 + 4 \times 2)\)</span>, the postorder of the tree of <a href="#/fig-expression" class="quarto-xref">Figure&nbsp;1</a>, is</p>
-<p><span class="math display">\[
+<p><span id="eqn-bad7ada5" class="equation-anchor-auto"><span class="math display">\[
 7 \; 2 \; - \; 3 \; 4 \; 2 \; \times \; + \; \times.
-\]</span></p>
+\]</span></span></p>
 </div>
 </section><section class="slide level2"><div id="rem-infix-parentheses" class="proof remark">
 <p><span class="proof-title"><em>Remark 2</em> (Inorder needs parentheses). </span>The inorder (<a href="../chapters/tree-traversals.html#def-inorder">Definition: Inorder</a>) of the tree of <a href="#/fig-expression" class="quarto-xref">Figure&nbsp;1</a> is</p>
-<p><span class="math display">\[
+<p><span id="eqn-e4996dd8" class="equation-anchor-auto"><span class="math display">\[
 7 - 2 \times 3 + 4 \times 2,
-\]</span></p>
+\]</span></span></p>
 <p>the symbols of the expression in their order, without the parentheses. With the usual precedence (<a href="https://morrison-lab.github.io/mcs/chapters/expressions-algorithms.html#rem-expression-parse-tree" class="cross-site-xref">Remark&nbsp;1 in Expressions and Algorithms (Mathematics for Computational Sciences)</a>), this string groups as <span class="math inline">\((7 - (2 \times 3)) + (4 \times 2)\)</span>, whose parse tree has <span class="math inline">\(+\)</span> at its root and whose value is 9, not 55. So the inorder needs parentheses to give back the expression, for example a pair around each operation: <span class="math inline">\(((7 - 2) \times (3 + (4 \times 2)))\)</span>. The prefix form (<a href="#/def-prefix-form" class="quarto-xref">Definition&nbsp;2</a>) and the postfix form (<a href="#/def-postfix-form" class="quarto-xref">Definition&nbsp;3</a>) need no parentheses, since each operation has exactly two operands.</p>
 </div>
 </section></section><section><section id="sec-evaluating-expression" class="title-slide slide level1 center" data-number="3"><h1>
@@ -565,78 +565,6 @@ Figure&nbsp;1: The <a href="#/def-expression-tree">expression tree</a> of <span 
 
 
 <script>
-const defaultAnchorIconFallback = "#";
-
-function getDefaultAnchorTemplate() {
-  const defaultAnchor = document.querySelector("a.anchorjs-link[data-anchorjs-icon]");
-  if (!defaultAnchor) {
-    return null;
-  }
-
-  return {
-    icon: defaultAnchor.getAttribute("data-anchorjs-icon"),
-    style: defaultAnchor.getAttribute("style")
-  };
-}
-
-function alignEquationAnchorWithDefault(anchor, template) {
-  if (!anchor) {
-    return;
-  }
-
-  anchor.classList.remove("external");
-
-  if (template && template.icon) {
-    anchor.setAttribute("data-anchorjs-icon", template.icon);
-    anchor.textContent = "";
-  } else if (!anchor.textContent) {
-    anchor.textContent = defaultAnchorIconFallback;
-  }
-
-  if (template && template.style) {
-    anchor.setAttribute("style", template.style);
-  } else {
-    anchor.removeAttribute("style");
-  }
-}
-
-function alignEquationAnchorsWithDefault() {
-  const template = getDefaultAnchorTemplate();
-  document.querySelectorAll("a.equation-anchor").forEach(function (anchor) {
-    alignEquationAnchorWithDefault(anchor, template);
-  });
-}
-
-document.addEventListener("DOMContentLoaded", function () {
-  const equations = document.querySelectorAll("span[id^='eq-']");
-  equations.forEach(function (equation) {
-    if (equation.querySelector(".equation-anchor")) {
-      return;
-    }
-
-    if (!equation.querySelector(".math.display")) {
-      return;
-    }
-
-    const id = equation.getAttribute("id");
-    if (!id) {
-      return;
-    }
-
-    equation.classList.add("equation-anchor-target");
-
-    const anchor = document.createElement("a");
-    anchor.className = "equation-anchor anchorjs-link";
-    anchor.href = "#" + id;
-    anchor.setAttribute("aria-label", "Permalink to this equation");
-    equation.appendChild(anchor);
-  });
-
-  alignEquationAnchorsWithDefault();
-});
-
-window.addEventListener("load", alignEquationAnchorsWithDefault);
-</script><script>
 (function () {
   var css = [
     "#revealjs-html-link {",
@@ -955,6 +883,8 @@ window.addEventListener("load", alignEquationAnchorsWithDefault);
     // so an R and a Python tab end up with their folds stacked above the whole figure.
     // For every language tabset, take the run of folds immediately before it (or before the figure
     // that holds it), match each fold to a tab by language, and move it to the top of that tab.
+    // When the folds outnumber the tabs (a data div's preview has two chunks per tab, and a chunk
+    // with several outputs has one fold per output), give each chunk's folds back to its output instead.
     // The selectors cover both the website tabsets (Bootstrap) and the slide tabsets (tabby).
     document.querySelectorAll("div.panel-tabset").forEach(function (tabset) {
       var anchor = tabset.closest("div.quarto-float") || tabset;
@@ -966,7 +896,7 @@ window.addEventListener("load", alignEquationAnchorsWithDefault);
         folds.unshift(node);
         node = node.previousElementSibling;
       }
-      if (folds.length === 0 || folds.length !== panes.length || tabs.length !== panes.length) {
+      if (folds.length === 0 || tabs.length !== panes.length) {
         return;
       }
       var language = function (fold) {
@@ -976,6 +906,52 @@ window.addEventListener("load", alignEquationAnchorsWithDefault);
         });
         return found ? found.toLowerCase() : "";
       };
+      if (folds.length !== panes.length) {
+        // Quarto hoists the folds in document order and leaves each chunk's output behind in a
+        // code-less `div.cell`. A chunk with several outputs gives several folds with one summary,
+        // so group consecutive folds by language and summary: the i-th group is the i-th chunk.
+        var summary = function (fold) {
+          var s = fold.querySelector("summary");
+          return s ? s.textContent.trim() : "";
+        };
+        var groups = [];
+        folds.forEach(function (fold) {
+          var last = groups[groups.length - 1];
+          var key = language(fold) + "\n" + summary(fold);
+          if (last && last.key === key) {
+            last.folds.push(fold);
+          } else {
+            groups.push({ key: key, folds: [fold] });
+          }
+        });
+        var cells = [];
+        panes.forEach(function (pane) {
+          pane.querySelectorAll("div.cell").forEach(function (cell) {
+            if (!cell.querySelector("details.code-fold, .cell-code")) {
+              cells.push(cell);
+            }
+          });
+        });
+        if (cells.length !== groups.length) {
+          return;
+        }
+        groups.forEach(function (group, i) {
+          var cell = cells[i];
+          var outputs = Array.prototype.slice.call(cell.children);
+          if (outputs.length === group.folds.length) {
+            // One fold per output: put each fold back just above the output it made.
+            group.folds.forEach(function (fold, j) {
+              cell.insertBefore(fold, outputs[j]);
+            });
+          } else {
+            // Otherwise stack the chunk's folds, in order, above all of its output.
+            group.folds.slice().reverse().forEach(function (fold) {
+              cell.insertBefore(fold, cell.firstChild);
+            });
+          }
+        });
+        return;
+      }
       var used = {};
       var unused = function () {
         return tabs.findIndex(function (tab, j) {
@@ -993,6 +969,29 @@ window.addEventListener("load", alignEquationAnchorsWithDefault);
         panes[index].insertBefore(fold, panes[index].firstChild);
       });
     });
+
+    // Fit each plotly figure made in Python to its tab or slide when that opens.
+    // Plotly draws a figure in a hidden tab at 700 pixels, its default width,
+    // and redraws it only on a window resize, so this sends one when the hidden part appears.
+    // The event reaches each figure's own copy of plotly.js,
+    // which `Plotly.Plots.resize()` would not on a page that loads two versions (one from R, one from Python).
+    // R's figures need nothing here: htmlwidgets resizes them already.
+    (function () {
+      var refit = function () {
+        var shown = Array.prototype.some.call(
+          document.querySelectorAll(".plotly-graph-div"),
+          function (figure) {
+            return figure.offsetWidth > 0;
+          }
+        );
+        if (shown) {
+          window.dispatchEvent(new Event("resize"));
+        }
+      };
+      // Bootstrap sends "shown.bs.tab" on the website; Quarto sends "slideenter" for a slide or a slide's tab.
+      document.addEventListener("shown.bs.tab", refit);
+      document.addEventListener("slideenter", refit);
+    })();
     </script><script>
     // Shrink a displayed formula that is wider than its slide.
     // A slide cuts off whatever runs past its right edge.

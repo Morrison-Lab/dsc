@@ -7,12 +7,12 @@
 <link href="../site_libs/quarto-html/tippy.css" rel="stylesheet">
 <link href="../site_libs/quarto-html/light-border.css" rel="stylesheet">
 <link href="../site_libs/quarto-html/quarto-syntax-highlighting-63b5708e65d6cd79cd7618c58d0c21e7.css" rel="stylesheet" id="quarto-text-highlighting-styles">
-<script src="../site_libs/quarto-contrib/qwx-a11y-0.14.0/a11y.js"></script>
-<link href="../site_libs/quarto-contrib/qwx-a11y-0.14.0/a11y.css" rel="stylesheet">
-<script src="../site_libs/quarto-contrib/qwx-slide-room-0.14.0/slide-room.js"></script>
-<link href="../site_libs/quarto-contrib/code-language-labels-1.2.1/code-language-labels.css" rel="stylesheet">
-<script src="../site_libs/quarto-contrib/rainbow-parens-0.1.0/rainbow-parens.js"></script>
-<link href="../site_libs/quarto-contrib/rainbow-parens-0.1.0/rainbow-parens.css" rel="stylesheet">
+<script src="../site_libs/quarto-contrib/qwx-a11y-0.19.2/a11y.js"></script>
+<link href="../site_libs/quarto-contrib/qwx-a11y-0.19.2/a11y.css" rel="stylesheet">
+<script src="../site_libs/quarto-contrib/qwx-slide-room-0.19.2/slide-room.js"></script>
+<link href="../site_libs/quarto-contrib/code-language-labels-1.2.2/code-language-labels.css" rel="stylesheet">
+<script src="../site_libs/quarto-contrib/rainbow-parens-0.2.0/rainbow-parens.js"></script>
+<link href="../site_libs/quarto-contrib/rainbow-parens-0.2.0/rainbow-parens.css" rel="stylesheet">
 <script src="../site_libs/quarto-contrib/glightbox/glightbox.min.js"></script>
 <link href="../site_libs/quarto-contrib/glightbox/glightbox.min.css" rel="stylesheet">
 <link href="../site_libs/quarto-contrib/glightbox/lightbox.css" rel="stylesheet"><meta charset="utf-8">
@@ -264,7 +264,7 @@
     }
   })();
   </script>
-  <meta name="rainbow-parens" data-math="true" data-code="*">
+  <meta name="rainbow-parens" data-math="true" data-code="*" data-innermost="plain">
 </head>
 <body class="quarto-light">
   <div class="reveal">
@@ -277,7 +277,7 @@
 <div class="quarto-title-authors">
 </div>
 
-  <p class="date">Last modified: 2026-12-30 22:49:04 (PST)</p>
+  <p class="date">Last modified: 2026-12-31 00:10:32 (PST)</p>
 </section>
 <section class="slide level2">
 
@@ -310,9 +310,9 @@
 
 <div id="exr-pipes" class="theorem exercise">
 <p><span class="theorem-title"><strong>Exercise 1 (Pipes between houses)</strong></span> Seven houses, named <span class="math inline">\(p\)</span>, <span class="math inline">\(q\)</span>, <span class="math inline">\(r\)</span>, <span class="math inline">\(s\)</span>, <span class="math inline">\(t\)</span>, <span class="math inline">\(u\)</span> and <span class="math inline">\(w\)</span>, share a water system. A pipe joins the two houses in each of these six pairs:</p>
-<p><span class="math display">\[
+<p><span id="eqn-147d01f0" class="equation-anchor-auto"><span class="math display">\[
 {\mathopen{}\left\{p, q\right\}\mathclose{}}, {\mathopen{}\left\{q, r\right\}\mathclose{}}, {\mathopen{}\left\{q, s\right\}\mathclose{}}, {\mathopen{}\left\{s, t\right\}\mathclose{}}, {\mathopen{}\left\{t, u\right\}\mathclose{}}, {\mathopen{}\left\{t, w\right\}\mathclose{}}.
-\]</span></p>
+\]</span></span></p>
 <p><a href="#/fig-pipes" class="quarto-xref">Figure&nbsp;1</a> draws them. How many routes are there from house <span class="math inline">\(r\)</span> to house <span class="math inline">\(w\)</span> that go along pipes and visit no house twice?</p>
 <div id="fig-pipes" class="quarto-float quarto-figure quarto-figure-center" alt="Seven points joined by six lines. On the left, p and r are each joined to q. In the middle, q is joined to s, and s is joined to t. On the right, t is joined to u and to w.">
 <figure class="quarto-float quarto-float-fig">
@@ -404,17 +404,17 @@ Figure&nbsp;2: A tree <span class="math inline">\(T\)</span> and two graphs, <sp
 <div class="proof">
 <p><span class="proof-title"><em>Proof</em>. </span><strong>A tree has exactly one path between two vertices.</strong> Let <span class="math inline">\(G\)</span> be a tree, and let <span class="math inline">\(u\)</span> and <span class="math inline">\(v\)</span> be vertices of <span class="math inline">\(G\)</span>. Since <span class="math inline">\(G\)</span> is connected (<a href="../chapters/walks.html#def-connected">Definition: Connected graph</a>), there is a walk from <span class="math inline">\(u\)</span> to <span class="math inline">\(v\)</span>, so there is a path from <span class="math inline">\(u\)</span> to <span class="math inline">\(v\)</span>, by <a href="../chapters/walks.html#thm-walk-path">Theorem: A shortest walk is a path</a>.</p>
 <p>Suppose, for contradiction (<a href="https://morrison-lab.github.io/mcs/chapters/contrapositive-contradiction.html#def-proof-by-contradiction" class="cross-site-xref">Definition&nbsp;3 in Contrapositive and Contradiction (Mathematics for Computational Sciences)</a>), that there are two different paths from <span class="math inline">\(u\)</span> to <span class="math inline">\(v\)</span>, written by their vertices (<a href="#/rem-tree-simple" class="quarto-xref">Remark&nbsp;1</a>) as</p>
-<p><span class="math display">\[
+<p><span id="eqn-06eb3037" class="equation-anchor-auto"><span class="math display">\[
 \begin{aligned}
 u &amp;= p_0, p_1, \ldots, p_m = v,
 \\ u &amp;= q_0, q_1, \ldots, q_k = v.
 \end{aligned}
-\]</span></p>
+\]</span></span></p>
 <p>If <span class="math inline">\(p_j = q_j\)</span> for every <span class="math inline">\(j \le \min(m, k)\)</span>, the paths are the same: if <span class="math inline">\(m &lt; k\)</span>, then <span class="math inline">\(q_m = p_m = v = q_k\)</span> would repeat a vertex of the second path, and <span class="math inline">\(k &lt; m\)</span> is ruled out in the same way. So there is a smallest <span class="math inline">\(j \ge 1\)</span> with <span class="math inline">\(p_j \ne q_j\)</span>. Let <span class="math inline">\(i = j - 1\)</span>, so that <span class="math inline">\(p_i = q_i\)</span> and <span class="math inline">\(p_{i + 1} \ne q_{i + 1}\)</span>.</p>
 <p>The vertex <span class="math inline">\(p_m = v = q_k\)</span> of the first path is one of <span class="math inline">\(q_{i + 1}, \ldots, q_k\)</span>. Let <span class="math inline">\(a &gt; i\)</span> be the smallest index for which <span class="math inline">\(p_a\)</span> is one of <span class="math inline">\(q_{i + 1}, \ldots, q_k\)</span>, say <span class="math inline">\(p_a = q_b\)</span> with <span class="math inline">\(b &gt; i\)</span>. Then</p>
-<p><span class="math display">\[
+<p><span id="eqn-b392ed03" class="equation-anchor-auto"><span class="math display">\[
 p_i, p_{i + 1}, \ldots, p_a = q_b, q_{b - 1}, \ldots, q_{i + 1}, q_i = p_i
-\]</span></p>
+\]</span></span></p>
 <p>is a closed walk from <span class="math inline">\(p_i\)</span> to itself. Its vertices before the last one are all different: <span class="math inline">\(p_i, \ldots, p_a\)</span> are vertices of a path, and so are <span class="math inline">\(q_{b - 1}, \ldots, q_{i + 1}, q_i\)</span>; by the choice of <span class="math inline">\(a\)</span>, none of <span class="math inline">\(p_{i + 1}, \ldots, p_{a - 1}\)</span> is one of <span class="math inline">\(q_{i + 1}, \ldots, q_{b - 1}\)</span>; <span class="math inline">\(p_a = q_b\)</span> is not one of <span class="math inline">\(q_{i + 1}, \ldots, q_{b - 1}\)</span>; and <span class="math inline">\(p_i = q_i\)</span> is not one of <span class="math inline">\(q_{i + 1}, \ldots, q_{b - 1}\)</span>. Its length is <span class="math inline">\((a - i) + (b - i) \ge 3\)</span>, since both terms are at least 1, and <span class="math inline">\(a = b = i + 1\)</span> would give <span class="math inline">\(p_{i + 1} = q_{i + 1}\)</span>. Each edge of the closed walk joins two consecutive vertices, and since there are at least three vertices before the last one, all different, no two of these pairs of consecutive vertices are the same set. So the edges are all different, and the closed walk is a cycle (<a href="../chapters/walks.html#def-graph-cycle">Definition: Cycle</a>), which contradicts that <span class="math inline">\(G\)</span> is a tree. So there is exactly one path from <span class="math inline">\(u\)</span> to <span class="math inline">\(v\)</span>.</p>
 </div>
 </section>
@@ -422,12 +422,12 @@ p_i, p_{i + 1}, \ldots, p_a = q_b, q_{b - 1}, \ldots, q_{i + 1}, q_i = p_i
 
 <div class="proof">
 <p><span class="proof-title"><em>Proof</em> (continued). </span><strong>A <a href="../chapters/graphs.html#def-graph-vertices-edges">graph</a> with no <a href="../chapters/graphs.html#def-graph-loop">loops</a> and exactly one <a href="../chapters/walks.html#def-graph-path">path</a> between every two <a href="../chapters/graphs.html#def-graph-vertices-edges">vertices</a> is a <a href="#/def-tree">tree</a>.</strong> Suppose that <span class="math inline">\(G\)</span> has no loops and exactly one path between every two vertices. A path is a walk, so <span class="math inline">\(G\)</span> is connected. Suppose, for contradiction, that <span class="math inline">\(G\)</span> has a cycle <span class="math inline">\(v_0, e_1, v_1, \ldots, e_n, v_n\)</span>, with <span class="math inline">\(v_n = v_0\)</span>. Then <span class="math inline">\(n \ge 2\)</span>, since a cycle of length 1 is a loop. Both</p>
-<p><span class="math display">\[
+<p><span id="eqn-cf14f757" class="equation-anchor-auto"><span class="math display">\[
 \begin{aligned}
 &amp; v_0, e_1, v_1,
 \\ &amp; v_0, e_n, v_{n - 1}, e_{n - 1}, \ldots, e_2, v_1
 \end{aligned}
-\]</span></p>
+\]</span></span></p>
 <p>are paths from <span class="math inline">\(v_0\)</span> to <span class="math inline">\(v_1\)</span>, since the vertices <span class="math inline">\(v_0, \ldots, v_{n - 1}\)</span> of the cycle are all different. They are different paths: if <span class="math inline">\(n \ge 3\)</span>, the first has length 1 and the second has length <span class="math inline">\(n - 1 \ge 2\)</span>, and if <span class="math inline">\(n = 2\)</span>, they use the edges <span class="math inline">\(e_1\)</span> and <span class="math inline">\(e_2\)</span>, which are different since a cycle is a trail (<a href="../chapters/walks.html#def-trail">Definition: Trail</a>). This contradicts that there is exactly one path from <span class="math inline">\(v_0\)</span> to <span class="math inline">\(v_1\)</span>. So <span class="math inline">\(G\)</span> has no cycles, and <span class="math inline">\(G\)</span> is a tree.</p>
 </div>
 </section>
@@ -558,80 +558,6 @@ Figure&nbsp;3: Two <a href="#/def-tree">trees</a> with five vertices, with the v
 </div>
 </div>
 
-
-<script>
-const defaultAnchorIconFallback = "#";
-
-function getDefaultAnchorTemplate() {
-  const defaultAnchor = document.querySelector("a.anchorjs-link[data-anchorjs-icon]");
-  if (!defaultAnchor) {
-    return null;
-  }
-
-  return {
-    icon: defaultAnchor.getAttribute("data-anchorjs-icon"),
-    style: defaultAnchor.getAttribute("style")
-  };
-}
-
-function alignEquationAnchorWithDefault(anchor, template) {
-  if (!anchor) {
-    return;
-  }
-
-  anchor.classList.remove("external");
-
-  if (template && template.icon) {
-    anchor.setAttribute("data-anchorjs-icon", template.icon);
-    anchor.textContent = "";
-  } else if (!anchor.textContent) {
-    anchor.textContent = defaultAnchorIconFallback;
-  }
-
-  if (template && template.style) {
-    anchor.setAttribute("style", template.style);
-  } else {
-    anchor.removeAttribute("style");
-  }
-}
-
-function alignEquationAnchorsWithDefault() {
-  const template = getDefaultAnchorTemplate();
-  document.querySelectorAll("a.equation-anchor").forEach(function (anchor) {
-    alignEquationAnchorWithDefault(anchor, template);
-  });
-}
-
-document.addEventListener("DOMContentLoaded", function () {
-  const equations = document.querySelectorAll("span[id^='eq-']");
-  equations.forEach(function (equation) {
-    if (equation.querySelector(".equation-anchor")) {
-      return;
-    }
-
-    if (!equation.querySelector(".math.display")) {
-      return;
-    }
-
-    const id = equation.getAttribute("id");
-    if (!id) {
-      return;
-    }
-
-    equation.classList.add("equation-anchor-target");
-
-    const anchor = document.createElement("a");
-    anchor.className = "equation-anchor anchorjs-link";
-    anchor.href = "#" + id;
-    anchor.setAttribute("aria-label", "Permalink to this equation");
-    equation.appendChild(anchor);
-  });
-
-  alignEquationAnchorsWithDefault();
-});
-
-window.addEventListener("load", alignEquationAnchorsWithDefault);
-</script>
 
 <script>
 (function () {
@@ -971,6 +897,8 @@ window.addEventListener("load", alignEquationAnchorsWithDefault);
     // so an R and a Python tab end up with their folds stacked above the whole figure.
     // For every language tabset, take the run of folds immediately before it (or before the figure
     // that holds it), match each fold to a tab by language, and move it to the top of that tab.
+    // When the folds outnumber the tabs (a data div's preview has two chunks per tab, and a chunk
+    // with several outputs has one fold per output), give each chunk's folds back to its output instead.
     // The selectors cover both the website tabsets (Bootstrap) and the slide tabsets (tabby).
     document.querySelectorAll("div.panel-tabset").forEach(function (tabset) {
       var anchor = tabset.closest("div.quarto-float") || tabset;
@@ -982,7 +910,7 @@ window.addEventListener("load", alignEquationAnchorsWithDefault);
         folds.unshift(node);
         node = node.previousElementSibling;
       }
-      if (folds.length === 0 || folds.length !== panes.length || tabs.length !== panes.length) {
+      if (folds.length === 0 || tabs.length !== panes.length) {
         return;
       }
       var language = function (fold) {
@@ -992,6 +920,52 @@ window.addEventListener("load", alignEquationAnchorsWithDefault);
         });
         return found ? found.toLowerCase() : "";
       };
+      if (folds.length !== panes.length) {
+        // Quarto hoists the folds in document order and leaves each chunk's output behind in a
+        // code-less `div.cell`. A chunk with several outputs gives several folds with one summary,
+        // so group consecutive folds by language and summary: the i-th group is the i-th chunk.
+        var summary = function (fold) {
+          var s = fold.querySelector("summary");
+          return s ? s.textContent.trim() : "";
+        };
+        var groups = [];
+        folds.forEach(function (fold) {
+          var last = groups[groups.length - 1];
+          var key = language(fold) + "\n" + summary(fold);
+          if (last && last.key === key) {
+            last.folds.push(fold);
+          } else {
+            groups.push({ key: key, folds: [fold] });
+          }
+        });
+        var cells = [];
+        panes.forEach(function (pane) {
+          pane.querySelectorAll("div.cell").forEach(function (cell) {
+            if (!cell.querySelector("details.code-fold, .cell-code")) {
+              cells.push(cell);
+            }
+          });
+        });
+        if (cells.length !== groups.length) {
+          return;
+        }
+        groups.forEach(function (group, i) {
+          var cell = cells[i];
+          var outputs = Array.prototype.slice.call(cell.children);
+          if (outputs.length === group.folds.length) {
+            // One fold per output: put each fold back just above the output it made.
+            group.folds.forEach(function (fold, j) {
+              cell.insertBefore(fold, outputs[j]);
+            });
+          } else {
+            // Otherwise stack the chunk's folds, in order, above all of its output.
+            group.folds.slice().reverse().forEach(function (fold) {
+              cell.insertBefore(fold, cell.firstChild);
+            });
+          }
+        });
+        return;
+      }
       var used = {};
       var unused = function () {
         return tabs.findIndex(function (tab, j) {
@@ -1009,6 +983,29 @@ window.addEventListener("load", alignEquationAnchorsWithDefault);
         panes[index].insertBefore(fold, panes[index].firstChild);
       });
     });
+
+    // Fit each plotly figure made in Python to its tab or slide when that opens.
+    // Plotly draws a figure in a hidden tab at 700 pixels, its default width,
+    // and redraws it only on a window resize, so this sends one when the hidden part appears.
+    // The event reaches each figure's own copy of plotly.js,
+    // which `Plotly.Plots.resize()` would not on a page that loads two versions (one from R, one from Python).
+    // R's figures need nothing here: htmlwidgets resizes them already.
+    (function () {
+      var refit = function () {
+        var shown = Array.prototype.some.call(
+          document.querySelectorAll(".plotly-graph-div"),
+          function (figure) {
+            return figure.offsetWidth > 0;
+          }
+        );
+        if (shown) {
+          window.dispatchEvent(new Event("resize"));
+        }
+      };
+      // Bootstrap sends "shown.bs.tab" on the website; Quarto sends "slideenter" for a slide or a slide's tab.
+      document.addEventListener("shown.bs.tab", refit);
+      document.addEventListener("slideenter", refit);
+    })();
     </script>
     <script>
     // Shrink a displayed formula that is wider than its slide.

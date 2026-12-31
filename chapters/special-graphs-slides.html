@@ -7,12 +7,12 @@
 <link href="../site_libs/quarto-html/tippy.css" rel="stylesheet">
 <link href="../site_libs/quarto-html/light-border.css" rel="stylesheet">
 <link href="../site_libs/quarto-html/quarto-syntax-highlighting-63b5708e65d6cd79cd7618c58d0c21e7.css" rel="stylesheet" id="quarto-text-highlighting-styles">
-<script src="../site_libs/quarto-contrib/qwx-a11y-0.14.0/a11y.js"></script>
-<link href="../site_libs/quarto-contrib/qwx-a11y-0.14.0/a11y.css" rel="stylesheet">
-<script src="../site_libs/quarto-contrib/qwx-slide-room-0.14.0/slide-room.js"></script>
-<link href="../site_libs/quarto-contrib/code-language-labels-1.2.1/code-language-labels.css" rel="stylesheet">
-<script src="../site_libs/quarto-contrib/rainbow-parens-0.1.0/rainbow-parens.js"></script>
-<link href="../site_libs/quarto-contrib/rainbow-parens-0.1.0/rainbow-parens.css" rel="stylesheet">
+<script src="../site_libs/quarto-contrib/qwx-a11y-0.19.2/a11y.js"></script>
+<link href="../site_libs/quarto-contrib/qwx-a11y-0.19.2/a11y.css" rel="stylesheet">
+<script src="../site_libs/quarto-contrib/qwx-slide-room-0.19.2/slide-room.js"></script>
+<link href="../site_libs/quarto-contrib/code-language-labels-1.2.2/code-language-labels.css" rel="stylesheet">
+<script src="../site_libs/quarto-contrib/rainbow-parens-0.2.0/rainbow-parens.js"></script>
+<link href="../site_libs/quarto-contrib/rainbow-parens-0.2.0/rainbow-parens.css" rel="stylesheet">
 <script src="../site_libs/quarto-contrib/glightbox/glightbox.min.js"></script>
 <link href="../site_libs/quarto-contrib/glightbox/glightbox.min.css" rel="stylesheet">
 <link href="../site_libs/quarto-contrib/glightbox/lightbox.css" rel="stylesheet"><meta charset="utf-8">
@@ -264,7 +264,7 @@
     }
   })();
   </script>
-  <meta name="rainbow-parens" data-math="true" data-code="*">
+  <meta name="rainbow-parens" data-math="true" data-code="*" data-innermost="plain">
 </head>
 <body class="quarto-light">
   <div class="reveal">
@@ -277,7 +277,7 @@
 <div class="quarto-title-authors">
 </div>
 
-  <p class="date">Last modified: 2026-12-30 22:49:04 (PST)</p>
+  <p class="date">Last modified: 2026-12-31 00:10:32 (PST)</p>
 </section>
 <section class="slide level2">
 
@@ -364,9 +364,9 @@ Figure&nbsp;1: The <a href="#/def-complete-graph">complete graphs</a> from <span
 
 <div id="def-cycle-graph" class="theorem definition">
 <p><span class="theorem-title"><strong>Definition 2 (Cycle graph)</strong></span> For an integer <span class="math inline">\(n \ge 3\)</span>, a <strong><a href="https://en.wikipedia.org/wiki/Cycle_graph">cycle graph</a></strong> <span class="math inline">\(C_n\)</span> <span class="citation" data-cites="wikipedia_cycle_graph"><a href="#/references" role="doc-biblioref" onclick="">[4]</a></span> is a simple graph (<a href="../chapters/graphs.html#def-simple-graph">Definition: Simple graph</a>) with vertices <span class="math inline">\(v_1, \ldots, v_n\)</span> and the <span class="math inline">\(n\)</span> edges</p>
-<p><span class="math display">\[
+<p><span id="eqn-088a00cc" class="equation-anchor-auto"><span class="math display">\[
 {\mathopen{}\left\{v_1, v_2\right\}\mathclose{}}, {\mathopen{}\left\{v_2, v_3\right\}\mathclose{}}, \ldots, {\mathopen{}\left\{v_{n - 1}, v_n\right\}\mathclose{}}, {\mathopen{}\left\{v_n, v_1\right\}\mathclose{}}.
-\]</span></p>
+\]</span></span></p>
 <p>Going along these edges in order from <span class="math inline">\(v_1\)</span> visits every vertex and returns to <span class="math inline">\(v_1\)</span>. Two cycle graphs with <span class="math inline">\(n\)</span> vertices differ only in the names of their vertices, so we write <span class="math inline">\(C_n\)</span> for any of them.</p>
 </div>
 </section>
@@ -409,9 +409,9 @@ Figure&nbsp;2: The <a href="#/def-cycle-graph">cycle graphs</a> from <span class
 <div id="exm-cube-bipartite" class="theorem example">
 <p><span class="theorem-title"><strong>Example 5 (The cube graph is bipartite)</strong></span> Let <span class="math inline">\(Q_3\)</span> be the graph whose vertices are the eight bit strings of length 3, with an edge between two strings when they differ in exactly one position <span class="citation" data-cites="wikipedia_hypercube_graph"><a href="#/references" role="doc-biblioref" onclick="">[6]</a></span>. For example, <span class="math inline">\(000\)</span> and <span class="math inline">\(010\)</span> are adjacent (<a href="../chapters/graphs.html#def-adjacent">Definition: Adjacent vertices (neighbors)</a>), but <span class="math inline">\(000\)</span> and <span class="math inline">\(011\)</span> are not. <a href="#/fig-cube" class="quarto-xref">Figure&nbsp;3</a> draws <span class="math inline">\(Q_3\)</span> as the corners and edges of a cube.</p>
 <p>Let <span class="math inline">\(V_1\)</span> be the strings with an even number of ones, and <span class="math inline">\(V_2\)</span> the strings with an odd number of ones:</p>
-<p><span class="math display">\[
+<p><span id="eqn-a6b09193" class="equation-anchor-auto"><span class="math display">\[
 V_1 = {\mathopen{}\left\{000, 011, 101, 110\right\}\mathclose{}}, \qquad V_2 = {\mathopen{}\left\{001, 010, 100, 111\right\}\mathclose{}}.
-\]</span></p>
+\]</span></span></p>
 <p>Changing one position of a string changes its number of ones by exactly one, from even to odd or from odd to even. So every edge has one endpoint in <span class="math inline">\(V_1\)</span> and the other in <span class="math inline">\(V_2\)</span>, and <span class="math inline">\(Q_3\)</span> is bipartite (<a href="#/def-bipartite" class="quarto-xref">Definition&nbsp;3</a>).</p>
 <div id="fig-cube" class="quarto-float quarto-figure quarto-figure-center" alt="Eight circles labeled with the bit strings of length 3, drawn as an outer square 000, 100, 110, 010 and an inner square 001, 101, 111, 011, with each outer corner joined to the inner corner whose label differs in the last position. Lines join exactly the strings that differ in one position. The strings 000, 011, 101 and 110 are shaded gray, and every line joins a shaded circle to an unshaded one.">
 <figure class="quarto-float quarto-float-fig">
@@ -435,9 +435,9 @@ Figure&nbsp;3: The cube graph <span class="math inline">\(Q_3\)</span>, with the
 
 <div id="exm-subgraph" class="theorem example">
 <p><span class="theorem-title"><strong>Example 6 (Leaving out a computer)</strong></span> Take the computer <span class="math inline">\(b\)</span> out of the office (<a href="../chapters/graphs.html#exm-office-graph">Example: The office graph</a>), with its cables <span class="math inline">\({\mathopen{}\left\{a, b\right\}\mathclose{}}\)</span>, <span class="math inline">\({\mathopen{}\left\{b, c\right\}\mathclose{}}\)</span> and <span class="math inline">\({\mathopen{}\left\{b, d\right\}\mathclose{}}\)</span>. What is left, drawn in <a href="#/fig-office-minus-b" class="quarto-xref">Figure&nbsp;4</a>, is a <a href="#/def-subgraph">subgraph</a> of the office <a href="../chapters/graphs.html#def-graph-vertices-edges">graph</a>, with <a href="../chapters/graphs.html#def-graph-vertices-edges">vertex</a> set <span class="math inline">\({\mathopen{}\left\{a, c, d, e, f\right\}\mathclose{}}\)</span> and the five <a href="../chapters/graphs.html#def-graph-vertices-edges">edges</a></p>
-<p><span class="math display">\[
+<p><span id="eqn-425ebe4f" class="equation-anchor-auto"><span class="math display">\[
 {\mathopen{}\left\{a, c\right\}\mathclose{}}, {\mathopen{}\left\{c, e\right\}\mathclose{}}, {\mathopen{}\left\{d, e\right\}\mathclose{}}, {\mathopen{}\left\{d, f\right\}\mathclose{}}, {\mathopen{}\left\{e, f\right\}\mathclose{}}.
-\]</span></p>
+\]</span></span></p>
 <p>Taking out <span class="math inline">\(b\)</span> but keeping the edge <span class="math inline">\({\mathopen{}\left\{b, d\right\}\mathclose{}}\)</span> would not give a subgraph, since one endpoint of that edge would not be a vertex.</p>
 <div id="fig-office-minus-b" class="quarto-float quarto-figure quarto-figure-center" alt="Five labeled points: a on the left, c and e along the bottom, d above e, and f on the right. Lines join a to c, c to e, e to d, d to f and e to f, so d, e and f form a triangle.">
 <figure class="quarto-float quarto-float-fig">
@@ -500,13 +500,13 @@ Figure&nbsp;5: The office <a href="../chapters/graphs.html#def-graph-vertices-ed
 
 <div id="exr-same-network" class="theorem exercise">
 <p><span class="theorem-title"><strong>Exercise 3 (Two descriptions of one network)</strong></span> Two technicians each describe the cables of a five-computer network. The first names the computers <span class="math inline">\(1\)</span>, <span class="math inline">\(2\)</span>, <span class="math inline">\(3\)</span>, <span class="math inline">\(4\)</span> and <span class="math inline">\(5\)</span> and lists the cables</p>
-<p><span class="math display">\[
+<p><span id="eqn-7c99a0a7" class="equation-anchor-auto"><span class="math display">\[
 {\mathopen{}\left\{1, 2\right\}\mathclose{}}, {\mathopen{}\left\{2, 3\right\}\mathclose{}}, {\mathopen{}\left\{3, 4\right\}\mathclose{}}, {\mathopen{}\left\{4, 5\right\}\mathclose{}}, {\mathopen{}\left\{5, 1\right\}\mathclose{}}.
-\]</span></p>
+\]</span></span></p>
 <p>The second names the computers <span class="math inline">\(p\)</span>, <span class="math inline">\(q\)</span>, <span class="math inline">\(r\)</span>, <span class="math inline">\(s\)</span> and <span class="math inline">\(t\)</span> and lists the cables</p>
-<p><span class="math display">\[
+<p><span id="eqn-778583c4" class="equation-anchor-auto"><span class="math display">\[
 {\mathopen{}\left\{p, r\right\}\mathclose{}}, {\mathopen{}\left\{r, t\right\}\mathclose{}}, {\mathopen{}\left\{t, q\right\}\mathclose{}}, {\mathopen{}\left\{q, s\right\}\mathclose{}}, {\mathopen{}\left\{s, p\right\}\mathclose{}}.
-\]</span></p>
+\]</span></span></p>
 <p>Could the two lists describe the same network, with the computers named differently? If so, say which letter each number could be.</p>
 </div>
 </section>
@@ -514,13 +514,13 @@ Figure&nbsp;5: The office <a href="../chapters/graphs.html#def-graph-vertices-ed
 
 <div id="sol-same-network" class="proof solution">
 <p><span class="proof-title"><em>Solution 3</em>. </span>Yes. In the first list, the cables join the computers in the order <span class="math inline">\(1, 2, 3, 4, 5\)</span> and back to <span class="math inline">\(1\)</span>. In the second list, they join <span class="math inline">\(p, r, t, q, s\)</span> and back to <span class="math inline">\(p\)</span>. Name <span class="math inline">\(1, 2, 3, 4, 5\)</span> as <span class="math inline">\(p, r, t, q, s\)</span>, in that order. Then each cable of the first list becomes a cable of the second:</p>
-<p><span class="math display">\[
+<p><span id="eqn-03e82730" class="equation-anchor-auto"><span class="math display">\[
 {\mathopen{}\left\{1, 2\right\}\mathclose{}} \mapsto {\mathopen{}\left\{p, r\right\}\mathclose{}}, \quad
 {\mathopen{}\left\{2, 3\right\}\mathclose{}} \mapsto {\mathopen{}\left\{r, t\right\}\mathclose{}}, \quad
 {\mathopen{}\left\{3, 4\right\}\mathclose{}} \mapsto {\mathopen{}\left\{t, q\right\}\mathclose{}}, \quad
 {\mathopen{}\left\{4, 5\right\}\mathclose{}} \mapsto {\mathopen{}\left\{q, s\right\}\mathclose{}}, \quad
 {\mathopen{}\left\{5, 1\right\}\mathclose{}} \mapsto {\mathopen{}\left\{s, p\right\}\mathclose{}}.
-\]</span></p>
+\]</span></span></p>
 <p>These are five different cables of the second list, and it has only five, so every cable of the second list comes from one of the first.</p>
 </div>
 </section>
@@ -528,11 +528,11 @@ Figure&nbsp;5: The office <a href="../chapters/graphs.html#def-graph-vertices-ed
 
 <div id="def-isomorphism" class="theorem definition">
 <p><span class="theorem-title"><strong>Definition 6 (Graph isomorphism)</strong></span> Let <span class="math inline">\(G = (V_G, E_G)\)</span> and <span class="math inline">\(H = (V_H, E_H)\)</span> be simple graphs (<a href="../chapters/graphs.html#def-simple-graph">Definition: Simple graph</a>). An <strong><a href="https://en.wiktionary.org/wiki/isomorphism">isomorphism</a></strong> from <span class="math inline">\(G\)</span> to <span class="math inline">\(H\)</span> <span class="citation" data-cites="wikipedia_graph_isomorphism"><a href="#/references" role="doc-biblioref" onclick="">[9]</a></span> is a bijective function (<a href="../chapters/functions-as-relations.html#def-bijective">Definition: Bijective function (bijection)</a>) <span class="math inline">\(f : V_G \to V_H\)</span> such that, for every two vertices <span class="math inline">\(u\)</span> and <span class="math inline">\(v\)</span> of <span class="math inline">\(G\)</span>,</p>
-<p><span class="math display">\[
+<p><span id="eqn-ae8e3677" class="equation-anchor-auto"><span class="math display">\[
 u \text{ and } v \text{ are adjacent in } G
 \quad\text{if and only if}\quad
 f(u) \text{ and } f(v) \text{ are adjacent in } H
-\]</span></p>
+\]</span></span></p>
 <p>(<a href="../chapters/graphs.html#def-adjacent">Definition: Adjacent vertices (neighbors)</a>). <span class="math inline">\(G\)</span> and <span class="math inline">\(H\)</span> are <em>isomorphic</em>, written <span class="math inline">\(G \cong H\)</span>, when there is an isomorphism from <span class="math inline">\(G\)</span> to <span class="math inline">\(H\)</span>. The word comes from the Greek <em>isos</em>, “equal”, and <em>morphē</em>, “form”: isomorphic graphs have the same form and differ only in the names of their vertices.</p>
 </div>
 </section>
@@ -546,9 +546,9 @@ f(u) \text{ and } f(v) \text{ are adjacent in } H
 
 <div id="exm-same-network" class="theorem example">
 <p><span class="theorem-title"><strong>Example 8 (The two networks are isomorphic)</strong></span> Let <span class="math inline">\(G\)</span> and <span class="math inline">\(H\)</span> be the graphs of the two cable lists in <a href="#/exr-same-network" class="quarto-xref">Exercise&nbsp;3</a>, and let <span class="math inline">\(f\)</span> be the renaming of <a href="#/sol-same-network" class="quarto-xref">Solution&nbsp;3</a>:</p>
-<p><span class="math display">\[
+<p><span id="eqn-89cd4bb8" class="equation-anchor-auto"><span class="math display">\[
 f(1) = p, \quad f(2) = r, \quad f(3) = t, \quad f(4) = q, \quad f(5) = s.
-\]</span></p>
+\]</span></span></p>
 <p><span class="math inline">\(f\)</span> is bijective (<a href="../chapters/functions-as-relations.html#def-bijective">Definition: Bijective function (bijection)</a>), since it gives the five numbers five different letters. <a href="#/sol-same-network" class="quarto-xref">Solution&nbsp;3</a> checks that <span class="math inline">\(f\)</span> sends each edge of <span class="math inline">\(G\)</span> to an edge of <span class="math inline">\(H\)</span>. For the converse, suppose <span class="math inline">\(f(u)\)</span> and <span class="math inline">\(f(v)\)</span> are adjacent in <span class="math inline">\(H\)</span>. The edge <span class="math inline">\({\mathopen{}\left\{f(u), f(v)\right\}\mathclose{}}\)</span> is one of the five edges of <span class="math inline">\(H\)</span>, and each of those is the image of one of the five edges of <span class="math inline">\(G\)</span>. Since <span class="math inline">\(f\)</span> is injective, that edge of <span class="math inline">\(G\)</span> is <span class="math inline">\({\mathopen{}\left\{u, v\right\}\mathclose{}}\)</span>, so <span class="math inline">\(u\)</span> and <span class="math inline">\(v\)</span> are adjacent in <span class="math inline">\(G\)</span>. So <span class="math inline">\(f\)</span> is an isomorphism (<a href="#/def-isomorphism" class="quarto-xref">Definition&nbsp;6</a>), and <span class="math inline">\(G \cong H\)</span>.</p>
 <p>Both graphs are cycle graphs <span class="math inline">\(C_5\)</span> (<a href="#/def-cycle-graph" class="quarto-xref">Definition&nbsp;2</a>). The edges of <span class="math inline">\(H\)</span> join its vertices in the order <span class="math inline">\(p, r, t, q, s\)</span>, and its alphabetical names hide that order.</p>
 </div>
@@ -743,7 +743,7 @@ Figure&nbsp;6: Two <a href="#/def-isomorphism">isomorphic</a> <a href="../chapte
 
 <div id="exm-adjacency-matrix" class="theorem example">
 <p><span class="theorem-title"><strong>Example 13 (The adjacency matrix of the office graph)</strong></span> With its vertices in the order <span class="math inline">\(a, b, c, d, e, f\)</span>, the office graph (<a href="../chapters/graphs.html#exm-office-graph">Example: The office graph</a>) has the adjacency matrix (<a href="#/def-adjacency-matrix" class="quarto-xref">Definition&nbsp;9</a>)</p>
-<p><span class="math display">\[
+<p><span id="eqn-defd67da" class="equation-anchor-auto"><span class="math display">\[
 A_G =
 \begin{bmatrix}
 0 &amp; 1 &amp; 1 &amp; 0 &amp; 0 &amp; 0
@@ -758,7 +758,7 @@ A_G =
 \\
 0 &amp; 0 &amp; 0 &amp; 1 &amp; 1 &amp; 0
 \end{bmatrix}.
-\]</span></p>
+\]</span></span></p>
 <p>Row 2 has a 1 in columns 1, 3 and 4, since the neighbors of <span class="math inline">\(b\)</span> are <span class="math inline">\(a\)</span>, <span class="math inline">\(c\)</span> and <span class="math inline">\(d\)</span>.</p>
 </div>
 </section>
@@ -766,7 +766,7 @@ A_G =
 
 <div id="exm-konigsberg-matrix" class="theorem example">
 <p><span class="theorem-title"><strong>Example 14 (Counting parallel edges)</strong></span> With its vertices in the order <span class="math inline">\(A, B, C, D\)</span>, the bridge graph of <a href="../chapters/graphs.html#exm-konigsberg">Example: The bridges of Königsberg</a> has the adjacency matrix (<a href="#/def-adjacency-matrix" class="quarto-xref">Definition&nbsp;9</a>)</p>
-<p><span class="math display">\[
+<p><span id="eqn-916e2b78" class="equation-anchor-auto"><span class="math display">\[
 \begin{bmatrix}
 0 &amp; 2 &amp; 2 &amp; 1
 \\
@@ -776,7 +776,7 @@ A_G =
 \\
 1 &amp; 1 &amp; 1 &amp; 0
 \end{bmatrix}.
-\]</span></p>
+\]</span></span></p>
 <p>The entries 2 count the two parallel edges (<a href="../chapters/graphs.html#def-parallel-edges">Definition: Parallel edges</a>) between <span class="math inline">\(A\)</span> and <span class="math inline">\(B\)</span> and the two between <span class="math inline">\(A\)</span> and <span class="math inline">\(C\)</span>.</p>
 </div>
 </section>
@@ -784,7 +784,7 @@ A_G =
 
 <div id="exm-web-matrix" class="theorem example">
 <p><span class="theorem-title"><strong>Example 15 (The adjacency matrix of a directed graph)</strong></span> With its vertices in the order home, about, blog, contact, the directed graph of <a href="../chapters/graphs.html#exm-web-links">Example: Links between web pages</a> has the adjacency matrix (<a href="#/def-adjacency-matrix" class="quarto-xref">Definition&nbsp;9</a>)</p>
-<p><span class="math display">\[
+<p><span id="eqn-2533f063" class="equation-anchor-auto"><span class="math display">\[
 \begin{bmatrix}
 0 &amp; 1 &amp; 1 &amp; 0
 \\
@@ -794,7 +794,7 @@ A_G =
 \\
 1 &amp; 0 &amp; 0 &amp; 0
 \end{bmatrix}.
-\]</span></p>
+\]</span></span></p>
 <p>The entry in row 1 and column 3 is 1, since home links to blog, and so is the entry in row 3 and column 1, since blog links to home. The entry in row 2 and column 1 is 0, since about does not link to home, although home links to about. The 1 in row 3 and column 3 is the loop at blog. This is the matrix of the relation “links to” (<a href="../chapters/relations.html#def-relation-matrix">Definition: Matrix of a relation</a>, <a href="../chapters/graphs.html#rem-relation-digraph-graph">Remark: Relations and directed graphs</a>).</p>
 </div>
 </section>
@@ -862,80 +862,6 @@ A_G =
 </div>
 </div>
 
-
-<script>
-const defaultAnchorIconFallback = "#";
-
-function getDefaultAnchorTemplate() {
-  const defaultAnchor = document.querySelector("a.anchorjs-link[data-anchorjs-icon]");
-  if (!defaultAnchor) {
-    return null;
-  }
-
-  return {
-    icon: defaultAnchor.getAttribute("data-anchorjs-icon"),
-    style: defaultAnchor.getAttribute("style")
-  };
-}
-
-function alignEquationAnchorWithDefault(anchor, template) {
-  if (!anchor) {
-    return;
-  }
-
-  anchor.classList.remove("external");
-
-  if (template && template.icon) {
-    anchor.setAttribute("data-anchorjs-icon", template.icon);
-    anchor.textContent = "";
-  } else if (!anchor.textContent) {
-    anchor.textContent = defaultAnchorIconFallback;
-  }
-
-  if (template && template.style) {
-    anchor.setAttribute("style", template.style);
-  } else {
-    anchor.removeAttribute("style");
-  }
-}
-
-function alignEquationAnchorsWithDefault() {
-  const template = getDefaultAnchorTemplate();
-  document.querySelectorAll("a.equation-anchor").forEach(function (anchor) {
-    alignEquationAnchorWithDefault(anchor, template);
-  });
-}
-
-document.addEventListener("DOMContentLoaded", function () {
-  const equations = document.querySelectorAll("span[id^='eq-']");
-  equations.forEach(function (equation) {
-    if (equation.querySelector(".equation-anchor")) {
-      return;
-    }
-
-    if (!equation.querySelector(".math.display")) {
-      return;
-    }
-
-    const id = equation.getAttribute("id");
-    if (!id) {
-      return;
-    }
-
-    equation.classList.add("equation-anchor-target");
-
-    const anchor = document.createElement("a");
-    anchor.className = "equation-anchor anchorjs-link";
-    anchor.href = "#" + id;
-    anchor.setAttribute("aria-label", "Permalink to this equation");
-    equation.appendChild(anchor);
-  });
-
-  alignEquationAnchorsWithDefault();
-});
-
-window.addEventListener("load", alignEquationAnchorsWithDefault);
-</script>
 
 <script>
 (function () {
@@ -1275,6 +1201,8 @@ window.addEventListener("load", alignEquationAnchorsWithDefault);
     // so an R and a Python tab end up with their folds stacked above the whole figure.
     // For every language tabset, take the run of folds immediately before it (or before the figure
     // that holds it), match each fold to a tab by language, and move it to the top of that tab.
+    // When the folds outnumber the tabs (a data div's preview has two chunks per tab, and a chunk
+    // with several outputs has one fold per output), give each chunk's folds back to its output instead.
     // The selectors cover both the website tabsets (Bootstrap) and the slide tabsets (tabby).
     document.querySelectorAll("div.panel-tabset").forEach(function (tabset) {
       var anchor = tabset.closest("div.quarto-float") || tabset;
@@ -1286,7 +1214,7 @@ window.addEventListener("load", alignEquationAnchorsWithDefault);
         folds.unshift(node);
         node = node.previousElementSibling;
       }
-      if (folds.length === 0 || folds.length !== panes.length || tabs.length !== panes.length) {
+      if (folds.length === 0 || tabs.length !== panes.length) {
         return;
       }
       var language = function (fold) {
@@ -1296,6 +1224,52 @@ window.addEventListener("load", alignEquationAnchorsWithDefault);
         });
         return found ? found.toLowerCase() : "";
       };
+      if (folds.length !== panes.length) {
+        // Quarto hoists the folds in document order and leaves each chunk's output behind in a
+        // code-less `div.cell`. A chunk with several outputs gives several folds with one summary,
+        // so group consecutive folds by language and summary: the i-th group is the i-th chunk.
+        var summary = function (fold) {
+          var s = fold.querySelector("summary");
+          return s ? s.textContent.trim() : "";
+        };
+        var groups = [];
+        folds.forEach(function (fold) {
+          var last = groups[groups.length - 1];
+          var key = language(fold) + "\n" + summary(fold);
+          if (last && last.key === key) {
+            last.folds.push(fold);
+          } else {
+            groups.push({ key: key, folds: [fold] });
+          }
+        });
+        var cells = [];
+        panes.forEach(function (pane) {
+          pane.querySelectorAll("div.cell").forEach(function (cell) {
+            if (!cell.querySelector("details.code-fold, .cell-code")) {
+              cells.push(cell);
+            }
+          });
+        });
+        if (cells.length !== groups.length) {
+          return;
+        }
+        groups.forEach(function (group, i) {
+          var cell = cells[i];
+          var outputs = Array.prototype.slice.call(cell.children);
+          if (outputs.length === group.folds.length) {
+            // One fold per output: put each fold back just above the output it made.
+            group.folds.forEach(function (fold, j) {
+              cell.insertBefore(fold, outputs[j]);
+            });
+          } else {
+            // Otherwise stack the chunk's folds, in order, above all of its output.
+            group.folds.slice().reverse().forEach(function (fold) {
+              cell.insertBefore(fold, cell.firstChild);
+            });
+          }
+        });
+        return;
+      }
       var used = {};
       var unused = function () {
         return tabs.findIndex(function (tab, j) {
@@ -1313,6 +1287,29 @@ window.addEventListener("load", alignEquationAnchorsWithDefault);
         panes[index].insertBefore(fold, panes[index].firstChild);
       });
     });
+
+    // Fit each plotly figure made in Python to its tab or slide when that opens.
+    // Plotly draws a figure in a hidden tab at 700 pixels, its default width,
+    // and redraws it only on a window resize, so this sends one when the hidden part appears.
+    // The event reaches each figure's own copy of plotly.js,
+    // which `Plotly.Plots.resize()` would not on a page that loads two versions (one from R, one from Python).
+    // R's figures need nothing here: htmlwidgets resizes them already.
+    (function () {
+      var refit = function () {
+        var shown = Array.prototype.some.call(
+          document.querySelectorAll(".plotly-graph-div"),
+          function (figure) {
+            return figure.offsetWidth > 0;
+          }
+        );
+        if (shown) {
+          window.dispatchEvent(new Event("resize"));
+        }
+      };
+      // Bootstrap sends "shown.bs.tab" on the website; Quarto sends "slideenter" for a slide or a slide's tab.
+      document.addEventListener("shown.bs.tab", refit);
+      document.addEventListener("slideenter", refit);
+    })();
     </script>
     <script>
     // Shrink a displayed formula that is wider than its slide.

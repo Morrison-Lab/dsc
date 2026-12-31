@@ -7,12 +7,12 @@
 <link href="../site_libs/quarto-html/tippy.css" rel="stylesheet">
 <link href="../site_libs/quarto-html/light-border.css" rel="stylesheet">
 <link href="../site_libs/quarto-html/quarto-syntax-highlighting-63b5708e65d6cd79cd7618c58d0c21e7.css" rel="stylesheet" id="quarto-text-highlighting-styles">
-<script src="../site_libs/quarto-contrib/qwx-a11y-0.14.0/a11y.js"></script>
-<link href="../site_libs/quarto-contrib/qwx-a11y-0.14.0/a11y.css" rel="stylesheet">
-<script src="../site_libs/quarto-contrib/qwx-slide-room-0.14.0/slide-room.js"></script>
-<link href="../site_libs/quarto-contrib/code-language-labels-1.2.1/code-language-labels.css" rel="stylesheet">
-<script src="../site_libs/quarto-contrib/rainbow-parens-0.1.0/rainbow-parens.js"></script>
-<link href="../site_libs/quarto-contrib/rainbow-parens-0.1.0/rainbow-parens.css" rel="stylesheet">
+<script src="../site_libs/quarto-contrib/qwx-a11y-0.19.2/a11y.js"></script>
+<link href="../site_libs/quarto-contrib/qwx-a11y-0.19.2/a11y.css" rel="stylesheet">
+<script src="../site_libs/quarto-contrib/qwx-slide-room-0.19.2/slide-room.js"></script>
+<link href="../site_libs/quarto-contrib/code-language-labels-1.2.2/code-language-labels.css" rel="stylesheet">
+<script src="../site_libs/quarto-contrib/rainbow-parens-0.2.0/rainbow-parens.js"></script>
+<link href="../site_libs/quarto-contrib/rainbow-parens-0.2.0/rainbow-parens.css" rel="stylesheet">
 <script src="../site_libs/quarto-contrib/glightbox/glightbox.min.js"></script>
 <link href="../site_libs/quarto-contrib/glightbox/glightbox.min.css" rel="stylesheet">
 <link href="../site_libs/quarto-contrib/glightbox/lightbox.css" rel="stylesheet"><meta charset="utf-8">
@@ -330,7 +330,7 @@
     }
   })();
   </script>
-  <meta name="rainbow-parens" data-math="true" data-code="*">
+  <meta name="rainbow-parens" data-math="true" data-code="*" data-innermost="plain">
 </head>
 <body class="quarto-light">
   <div class="reveal">
@@ -343,7 +343,7 @@
 <div class="quarto-title-authors">
 </div>
 
-  <p class="date">Last modified: 2026-12-30 22:49:04 (PST)</p>
+  <p class="date">Last modified: 2026-12-31 00:10:32 (PST)</p>
 </section>
 <section class="slide level2">
 
@@ -487,7 +487,7 @@ Figure&nbsp;2: A spanning tree <span class="math inline">\(S\)</span> of the tow
 
 <div id="exm-bfs-tree" class="theorem example">
 <p><span class="theorem-title"><strong>Example 3 (A breadth-first search tree of the town graph)</strong></span> Give the town graph (<a href="#/exm-spanning-tree" class="quarto-xref">Example&nbsp;1</a>) the adjacency list in which each list is in alphabetical order:</p>
-<p><span class="math display">\[
+<p><span id="eqn-a82bf266" class="equation-anchor-auto"><span class="math display">\[
 \begin{aligned}
 a &amp;: b, f, g
 &amp; b &amp;: a, c
@@ -497,7 +497,7 @@ a &amp;: b, f, g
 &amp; f &amp;: a, e
 &amp; g &amp;: a, c, e
 \end{aligned}
-\]</span></p>
+\]</span></span></p>
 <p>Then <code>bfs</code> (<a href="../chapters/graph-search.html#def-bfs">Definition: Breadth-first search</a>) from <span class="math inline">\(a\)</span> runs as follows:</p>
 <table class="caption-top">
 <thead>
@@ -546,9 +546,9 @@ a &amp;: b, f, g
 </tbody>
 </table>
 <p>The breadth-first search tree (<a href="#/def-bfs-tree" class="quarto-xref">Definition&nbsp;2</a>) from <span class="math inline">\(a\)</span> has the six edges</p>
-<p><span class="math display">\[
+<p><span id="eqn-021024fd" class="equation-anchor-auto"><span class="math display">\[
 {\mathopen{}\left\{a, b\right\}\mathclose{}}, {\mathopen{}\left\{a, f\right\}\mathclose{}}, {\mathopen{}\left\{a, g\right\}\mathclose{}}, {\mathopen{}\left\{b, c\right\}\mathclose{}}, {\mathopen{}\left\{f, e\right\}\mathclose{}}, {\mathopen{}\left\{c, d\right\}\mathclose{}},
-\]</span></p>
+\]</span></span></p>
 <p>drawn thick in <a href="#/fig-hub-bfs" class="quarto-xref">Figure&nbsp;3</a>. With root <span class="math inline">\(a\)</span>, its levels are the distances from <span class="math inline">\(a\)</span>, as <a href="#/thm-bfs-tree" class="quarto-xref">Theorem&nbsp;2</a> says: <span class="math inline">\(b\)</span>, <span class="math inline">\(f\)</span> and <span class="math inline">\(g\)</span> are at level 1, <span class="math inline">\(c\)</span> and <span class="math inline">\(e\)</span> at level 2, and <span class="math inline">\(d\)</span> at level 3. It is a different spanning tree from the one of <a href="#/exm-spanning-tree" class="quarto-xref">Example&nbsp;1</a>.</p>
 <div id="fig-hub-bfs" class="quarto-float quarto-figure quarto-figure-center" alt="Seven points, a to f at the corners of a hexagon and g in the middle, joined by the nine roads of the town graph. Six edges are drawn thick: a to b, a to f, a to g, b to c, c to d, and f to e. The other three edges, d to e, g to c, and g to e, are drawn dashed.">
 <figure class="quarto-float quarto-float-fig">
@@ -638,9 +638,9 @@ Figure&nbsp;3: The breadth-first search tree of the town graph from <span class=
 <span id="cb1-6"><a aria-label="6"></a>          dfs(W, f)   marks f; a and e are marked, so it returns</span>
 <span id="cb1-7"><a aria-label="7"></a>          dfs(W, g)   marks g; a, c and e are marked, so it returns</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
 <p>After that every vertex is marked, and each call returns in turn. The depth-first search tree (<a href="#/def-dfs-tree" class="quarto-xref">Definition&nbsp;3</a>) from <span class="math inline">\(a\)</span> has the six edges</p>
-<p><span class="math display">\[
+<p><span id="eqn-247a3af8" class="equation-anchor-auto"><span class="math display">\[
 {\mathopen{}\left\{a, b\right\}\mathclose{}}, {\mathopen{}\left\{b, c\right\}\mathclose{}}, {\mathopen{}\left\{c, d\right\}\mathclose{}}, {\mathopen{}\left\{d, e\right\}\mathclose{}}, {\mathopen{}\left\{e, f\right\}\mathclose{}}, {\mathopen{}\left\{e, g\right\}\mathclose{}},
-\]</span></p>
+\]</span></span></p>
 <p>drawn thick in <a href="#/fig-hub-dfs" class="quarto-xref">Figure&nbsp;4</a>. With root <span class="math inline">\(a\)</span>, it has height 5, with <span class="math inline">\(f\)</span> and <span class="math inline">\(g\)</span> at level 5, while the breadth-first search tree of <a href="#/exm-bfs-tree" class="quarto-xref">Example&nbsp;3</a> has height 3. The level of <span class="math inline">\(g\)</span> is 5, but <span class="math inline">\(\operatorname{dist}(a, g) = 1\)</span>: unlike the breadth-first search tree, the depth-first search tree does not give distances.</p>
 <div id="fig-hub-dfs" class="quarto-float quarto-figure quarto-figure-center" alt="Seven points, a to f at the corners of a hexagon and g in the middle, joined by the nine roads of the town graph. Six edges are drawn thick: a to b, b to c, c to d, d to e, e to f, and e to g. The other three edges, f to a, g to a, and g to c, are drawn dashed.">
 <figure class="quarto-float quarto-float-fig">
@@ -713,80 +713,6 @@ Figure&nbsp;4: The depth-first search tree of the town graph from <span class="m
 </div>
 </div>
 
-
-<script>
-const defaultAnchorIconFallback = "#";
-
-function getDefaultAnchorTemplate() {
-  const defaultAnchor = document.querySelector("a.anchorjs-link[data-anchorjs-icon]");
-  if (!defaultAnchor) {
-    return null;
-  }
-
-  return {
-    icon: defaultAnchor.getAttribute("data-anchorjs-icon"),
-    style: defaultAnchor.getAttribute("style")
-  };
-}
-
-function alignEquationAnchorWithDefault(anchor, template) {
-  if (!anchor) {
-    return;
-  }
-
-  anchor.classList.remove("external");
-
-  if (template && template.icon) {
-    anchor.setAttribute("data-anchorjs-icon", template.icon);
-    anchor.textContent = "";
-  } else if (!anchor.textContent) {
-    anchor.textContent = defaultAnchorIconFallback;
-  }
-
-  if (template && template.style) {
-    anchor.setAttribute("style", template.style);
-  } else {
-    anchor.removeAttribute("style");
-  }
-}
-
-function alignEquationAnchorsWithDefault() {
-  const template = getDefaultAnchorTemplate();
-  document.querySelectorAll("a.equation-anchor").forEach(function (anchor) {
-    alignEquationAnchorWithDefault(anchor, template);
-  });
-}
-
-document.addEventListener("DOMContentLoaded", function () {
-  const equations = document.querySelectorAll("span[id^='eq-']");
-  equations.forEach(function (equation) {
-    if (equation.querySelector(".equation-anchor")) {
-      return;
-    }
-
-    if (!equation.querySelector(".math.display")) {
-      return;
-    }
-
-    const id = equation.getAttribute("id");
-    if (!id) {
-      return;
-    }
-
-    equation.classList.add("equation-anchor-target");
-
-    const anchor = document.createElement("a");
-    anchor.className = "equation-anchor anchorjs-link";
-    anchor.href = "#" + id;
-    anchor.setAttribute("aria-label", "Permalink to this equation");
-    equation.appendChild(anchor);
-  });
-
-  alignEquationAnchorsWithDefault();
-});
-
-window.addEventListener("load", alignEquationAnchorsWithDefault);
-</script>
 
 <script>
 (function () {
@@ -1126,6 +1052,8 @@ window.addEventListener("load", alignEquationAnchorsWithDefault);
     // so an R and a Python tab end up with their folds stacked above the whole figure.
     // For every language tabset, take the run of folds immediately before it (or before the figure
     // that holds it), match each fold to a tab by language, and move it to the top of that tab.
+    // When the folds outnumber the tabs (a data div's preview has two chunks per tab, and a chunk
+    // with several outputs has one fold per output), give each chunk's folds back to its output instead.
     // The selectors cover both the website tabsets (Bootstrap) and the slide tabsets (tabby).
     document.querySelectorAll("div.panel-tabset").forEach(function (tabset) {
       var anchor = tabset.closest("div.quarto-float") || tabset;
@@ -1137,7 +1065,7 @@ window.addEventListener("load", alignEquationAnchorsWithDefault);
         folds.unshift(node);
         node = node.previousElementSibling;
       }
-      if (folds.length === 0 || folds.length !== panes.length || tabs.length !== panes.length) {
+      if (folds.length === 0 || tabs.length !== panes.length) {
         return;
       }
       var language = function (fold) {
@@ -1147,6 +1075,52 @@ window.addEventListener("load", alignEquationAnchorsWithDefault);
         });
         return found ? found.toLowerCase() : "";
       };
+      if (folds.length !== panes.length) {
+        // Quarto hoists the folds in document order and leaves each chunk's output behind in a
+        // code-less `div.cell`. A chunk with several outputs gives several folds with one summary,
+        // so group consecutive folds by language and summary: the i-th group is the i-th chunk.
+        var summary = function (fold) {
+          var s = fold.querySelector("summary");
+          return s ? s.textContent.trim() : "";
+        };
+        var groups = [];
+        folds.forEach(function (fold) {
+          var last = groups[groups.length - 1];
+          var key = language(fold) + "\n" + summary(fold);
+          if (last && last.key === key) {
+            last.folds.push(fold);
+          } else {
+            groups.push({ key: key, folds: [fold] });
+          }
+        });
+        var cells = [];
+        panes.forEach(function (pane) {
+          pane.querySelectorAll("div.cell").forEach(function (cell) {
+            if (!cell.querySelector("details.code-fold, .cell-code")) {
+              cells.push(cell);
+            }
+          });
+        });
+        if (cells.length !== groups.length) {
+          return;
+        }
+        groups.forEach(function (group, i) {
+          var cell = cells[i];
+          var outputs = Array.prototype.slice.call(cell.children);
+          if (outputs.length === group.folds.length) {
+            // One fold per output: put each fold back just above the output it made.
+            group.folds.forEach(function (fold, j) {
+              cell.insertBefore(fold, outputs[j]);
+            });
+          } else {
+            // Otherwise stack the chunk's folds, in order, above all of its output.
+            group.folds.slice().reverse().forEach(function (fold) {
+              cell.insertBefore(fold, cell.firstChild);
+            });
+          }
+        });
+        return;
+      }
       var used = {};
       var unused = function () {
         return tabs.findIndex(function (tab, j) {
@@ -1164,6 +1138,29 @@ window.addEventListener("load", alignEquationAnchorsWithDefault);
         panes[index].insertBefore(fold, panes[index].firstChild);
       });
     });
+
+    // Fit each plotly figure made in Python to its tab or slide when that opens.
+    // Plotly draws a figure in a hidden tab at 700 pixels, its default width,
+    // and redraws it only on a window resize, so this sends one when the hidden part appears.
+    // The event reaches each figure's own copy of plotly.js,
+    // which `Plotly.Plots.resize()` would not on a page that loads two versions (one from R, one from Python).
+    // R's figures need nothing here: htmlwidgets resizes them already.
+    (function () {
+      var refit = function () {
+        var shown = Array.prototype.some.call(
+          document.querySelectorAll(".plotly-graph-div"),
+          function (figure) {
+            return figure.offsetWidth > 0;
+          }
+        );
+        if (shown) {
+          window.dispatchEvent(new Event("resize"));
+        }
+      };
+      // Bootstrap sends "shown.bs.tab" on the website; Quarto sends "slideenter" for a slide or a slide's tab.
+      document.addEventListener("shown.bs.tab", refit);
+      document.addEventListener("slideenter", refit);
+    })();
     </script>
     <script>
     // Shrink a displayed formula that is wider than its slide.

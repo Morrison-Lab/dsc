@@ -7,12 +7,12 @@
 <link href="../site_libs/quarto-html/tippy.css" rel="stylesheet">
 <link href="../site_libs/quarto-html/light-border.css" rel="stylesheet">
 <link href="../site_libs/quarto-html/quarto-syntax-highlighting-63b5708e65d6cd79cd7618c58d0c21e7.css" rel="stylesheet" id="quarto-text-highlighting-styles">
-<script src="../site_libs/quarto-contrib/qwx-a11y-0.14.0/a11y.js"></script>
-<link href="../site_libs/quarto-contrib/qwx-a11y-0.14.0/a11y.css" rel="stylesheet">
-<script src="../site_libs/quarto-contrib/qwx-slide-room-0.14.0/slide-room.js"></script>
-<link href="../site_libs/quarto-contrib/code-language-labels-1.2.1/code-language-labels.css" rel="stylesheet">
-<script src="../site_libs/quarto-contrib/rainbow-parens-0.1.0/rainbow-parens.js"></script>
-<link href="../site_libs/quarto-contrib/rainbow-parens-0.1.0/rainbow-parens.css" rel="stylesheet">
+<script src="../site_libs/quarto-contrib/qwx-a11y-0.19.2/a11y.js"></script>
+<link href="../site_libs/quarto-contrib/qwx-a11y-0.19.2/a11y.css" rel="stylesheet">
+<script src="../site_libs/quarto-contrib/qwx-slide-room-0.19.2/slide-room.js"></script>
+<link href="../site_libs/quarto-contrib/code-language-labels-1.2.2/code-language-labels.css" rel="stylesheet">
+<script src="../site_libs/quarto-contrib/rainbow-parens-0.2.0/rainbow-parens.js"></script>
+<link href="../site_libs/quarto-contrib/rainbow-parens-0.2.0/rainbow-parens.css" rel="stylesheet">
 <script src="../site_libs/quarto-contrib/glightbox/glightbox.min.js"></script>
 <link href="../site_libs/quarto-contrib/glightbox/glightbox.min.css" rel="stylesheet">
 <link href="../site_libs/quarto-contrib/glightbox/lightbox.css" rel="stylesheet"><meta charset="utf-8">
@@ -264,7 +264,7 @@
     }
   })();
   </script>
-  <meta name="rainbow-parens" data-math="true" data-code="*">
+  <meta name="rainbow-parens" data-math="true" data-code="*" data-innermost="plain">
 </head>
 <body class="quarto-light">
   <div class="reveal">
@@ -277,7 +277,7 @@
 <div class="quarto-title-authors">
 </div>
 
-  <p class="date">Last modified: 2026-12-30 22:49:04 (PST)</p>
+  <p class="date">Last modified: 2026-12-31 00:10:32 (PST)</p>
 </section>
 <section class="slide level2">
 
@@ -304,9 +304,9 @@
 
 <div id="exr-pairs" class="theorem exercise">
 <p><span class="theorem-title"><strong>Exercise 1 (Every a needs a b)</strong></span> A program reads a string (<a href="https://morrison-lab.github.io/mcs/chapters/recursion.html#def-string" class="cross-site-xref">Definition&nbsp;4 in Recursion (Mathematics for Computational Sciences)</a>) of the symbols <span class="math inline">\(\mathtt{a}\)</span> and <span class="math inline">\(\mathtt{b}\)</span>, and must check that every <span class="math inline">\(\mathtt{a}\)</span> in it is immediately followed by a <span class="math inline">\(\mathtt{b}\)</span>. Which of these strings pass the check?</p>
-<p><span class="math display">\[
+<p><span id="eqn-675428e3" class="equation-anchor-auto"><span class="math display">\[
 \mathtt{abab}, \quad \mathtt{aab}, \quad \mathtt{ba}, \quad \mathtt{bbab}, \quad \lambda
-\]</span></p>
+\]</span></span></p>
 </div>
 </section>
 <section class="slide level2">
@@ -327,7 +327,7 @@
 
 <div id="exm-pairs-dfa" class="theorem example">
 <p><span class="theorem-title"><strong>Example 1 (A DFA for every a needing a b)</strong></span> <a href="#/fig-pairs" class="quarto-xref">Figure&nbsp;1</a> is the state diagram of the DFA (<a href="#/def-dfa" class="quarto-xref">Definition&nbsp;1</a>) <span class="math inline">\(A = (S, \Sigma, \delta, q_0, F)\)</span> with <span class="math inline">\(S = {\mathopen{}\left\{q_0, q_1, q_2\right\}\mathclose{}}\)</span>, <span class="math inline">\(\Sigma = {\mathopen{}\left\{\mathtt{a}, \mathtt{b}\right\}\mathclose{}}\)</span>, <span class="math inline">\(F = {\mathopen{}\left\{q_0\right\}\mathclose{}}\)</span> and</p>
-<p><span class="math display">\[
+<p><span id="eqn-36aa4d3e" class="equation-anchor-auto"><span class="math display">\[
 \begin{aligned}
 \delta(q_0, \mathtt{a}) &amp;= q_1, &amp; \delta(q_0, \mathtt{b}) &amp;= q_0,
 \\
@@ -335,7 +335,7 @@
 \\
 \delta(q_2, \mathtt{a}) &amp;= q_2, &amp; \delta(q_2, \mathtt{b}) &amp;= q_2.
 \end{aligned}
-\]</span></p>
+\]</span></span></p>
 <p>Its states are the three things to remember in <a href="#/sol-pairs" class="quarto-xref">Solution&nbsp;1</a>: <span class="math inline">\(q_0\)</span> for “every <span class="math inline">\(\mathtt{a}\)</span> so far has its <span class="math inline">\(\mathtt{b}\)</span>”, <span class="math inline">\(q_1\)</span> for “the last symbol was an <span class="math inline">\(\mathtt{a}\)</span> still waiting”, and <span class="math inline">\(q_2\)</span> for “the check has failed”.</p>
 <div id="fig-pairs" class="quarto-float quarto-figure quarto-figure-center" alt="Three circles in a row labeled q0, q1 and q2. An arrow from the left, starting at no circle, points to q0, which is drawn as a double circle. q0 has a loop labeled b. An arrow labeled a goes from q0 to q1, and an arrow labeled b goes back from q1 to q0. An arrow labeled a goes from q1 to q2, and q2 has a loop labeled a,b.">
 <figure class="quarto-float quarto-float-fig">
@@ -437,9 +437,9 @@ Figure&nbsp;2: The door as a DFA whose one accepting state is open.
 
 <div id="def-automaton-language" class="theorem definition">
 <p><span class="theorem-title"><strong>Definition 4 (Language of an automaton)</strong></span> The <strong>language</strong> of a DFA <span class="math inline">\(M = (S, \Sigma, \delta, s_0, F)\)</span> (<a href="#/def-dfa" class="quarto-xref">Definition&nbsp;1</a>) <span class="citation" data-cites="wikipedia_deterministic_finite_automaton"><a href="#/references" role="doc-biblioref" onclick="">[1]</a></span> is the language (<a href="#/def-formal-language" class="quarto-xref">Definition&nbsp;3</a>)</p>
-<p><span class="math display">\[
+<p><span id="eqn-464c3d90" class="equation-anchor-auto"><span class="math display">\[
 L(M) = {\mathopen{}\left\{w \in \Sigma^* : M \text{ accepts } w\right\}\mathclose{}}
-\]</span></p>
+\]</span></span></p>
 <p>of the strings that <span class="math inline">\(M\)</span> accepts (<a href="#/def-accept" class="quarto-xref">Definition&nbsp;2</a>).</p>
 </div>
 </section>
@@ -453,9 +453,9 @@ L(M) = {\mathopen{}\left\{w \in \Sigma^* : M \text{ accepts } w\right\}\mathclos
 
 <div id="thm-pairs-language" class="theorem">
 <p><span class="theorem-title"><strong>Theorem 1 (The language of the a-and-b checker)</strong></span> The language (<a href="#/def-automaton-language" class="quarto-xref">Definition&nbsp;4</a>) of the DFA <span class="math inline">\(A\)</span> of <a href="#/exm-pairs-dfa" class="quarto-xref">Example&nbsp;1</a> is</p>
-<p><span class="math display">\[
+<p><span id="eqn-c07fe0c5" class="equation-anchor-auto"><span class="math display">\[
 L(A) = {\mathopen{}\left\{w \in {\mathopen{}\left\{\mathtt{a}, \mathtt{b}\right\}\mathclose{}}^* : \text{every } \mathtt{a} \text{ in } w \text{ is immediately followed by a } \mathtt{b}\right\}\mathclose{}}.
-\]</span></p>
+\]</span></span></p>
 </div>
 </section></section>
 <section>
@@ -479,9 +479,9 @@ L(A) = {\mathopen{}\left\{w \in {\mathopen{}\left\{\mathtt{a}, \mathtt{b}\right\
 
 <div id="thm-complement-dfa" class="theorem">
 <p><span class="theorem-title"><strong>Theorem 2 (Swapping the accepting states)</strong></span> Let <span class="math inline">\(M = (S, \Sigma, \delta, s_0, F)\)</span> be a DFA (<a href="#/def-dfa" class="quarto-xref">Definition&nbsp;1</a>), and let</p>
-<p><span class="math display">\[
+<p><span id="eqn-69e7ab3a" class="equation-anchor-auto"><span class="math display">\[
 M' = (S, \Sigma, \delta, s_0, S \setminus F)
-\]</span></p>
+\]</span></span></p>
 <p>be the DFA with the same states, inputs, transitions and initial state, whose accepting states are the states that are not accepting in <span class="math inline">\(M\)</span>. Then <span class="math inline">\(L(M')\)</span> (<a href="#/def-automaton-language" class="quarto-xref">Definition&nbsp;4</a>) is the complement (<a href="https://morrison-lab.github.io/mcs/chapters/set-operations.html#def-complement" class="cross-site-xref">Definition&nbsp;6 in Set Operations (Mathematics for Computational Sciences)</a>) <span class="math inline">\(\Sigma^* \setminus L(M)\)</span> of <span class="math inline">\(L(M)\)</span> in <span class="math inline">\(\Sigma^*\)</span>.</p>
 </div>
 </section>
@@ -746,80 +746,6 @@ Table&nbsp;1: Distinguishing extensions.
 </div>
 </div>
 
-
-<script>
-const defaultAnchorIconFallback = "#";
-
-function getDefaultAnchorTemplate() {
-  const defaultAnchor = document.querySelector("a.anchorjs-link[data-anchorjs-icon]");
-  if (!defaultAnchor) {
-    return null;
-  }
-
-  return {
-    icon: defaultAnchor.getAttribute("data-anchorjs-icon"),
-    style: defaultAnchor.getAttribute("style")
-  };
-}
-
-function alignEquationAnchorWithDefault(anchor, template) {
-  if (!anchor) {
-    return;
-  }
-
-  anchor.classList.remove("external");
-
-  if (template && template.icon) {
-    anchor.setAttribute("data-anchorjs-icon", template.icon);
-    anchor.textContent = "";
-  } else if (!anchor.textContent) {
-    anchor.textContent = defaultAnchorIconFallback;
-  }
-
-  if (template && template.style) {
-    anchor.setAttribute("style", template.style);
-  } else {
-    anchor.removeAttribute("style");
-  }
-}
-
-function alignEquationAnchorsWithDefault() {
-  const template = getDefaultAnchorTemplate();
-  document.querySelectorAll("a.equation-anchor").forEach(function (anchor) {
-    alignEquationAnchorWithDefault(anchor, template);
-  });
-}
-
-document.addEventListener("DOMContentLoaded", function () {
-  const equations = document.querySelectorAll("span[id^='eq-']");
-  equations.forEach(function (equation) {
-    if (equation.querySelector(".equation-anchor")) {
-      return;
-    }
-
-    if (!equation.querySelector(".math.display")) {
-      return;
-    }
-
-    const id = equation.getAttribute("id");
-    if (!id) {
-      return;
-    }
-
-    equation.classList.add("equation-anchor-target");
-
-    const anchor = document.createElement("a");
-    anchor.className = "equation-anchor anchorjs-link";
-    anchor.href = "#" + id;
-    anchor.setAttribute("aria-label", "Permalink to this equation");
-    equation.appendChild(anchor);
-  });
-
-  alignEquationAnchorsWithDefault();
-});
-
-window.addEventListener("load", alignEquationAnchorsWithDefault);
-</script>
 
 <script>
 (function () {
@@ -1159,6 +1085,8 @@ window.addEventListener("load", alignEquationAnchorsWithDefault);
     // so an R and a Python tab end up with their folds stacked above the whole figure.
     // For every language tabset, take the run of folds immediately before it (or before the figure
     // that holds it), match each fold to a tab by language, and move it to the top of that tab.
+    // When the folds outnumber the tabs (a data div's preview has two chunks per tab, and a chunk
+    // with several outputs has one fold per output), give each chunk's folds back to its output instead.
     // The selectors cover both the website tabsets (Bootstrap) and the slide tabsets (tabby).
     document.querySelectorAll("div.panel-tabset").forEach(function (tabset) {
       var anchor = tabset.closest("div.quarto-float") || tabset;
@@ -1170,7 +1098,7 @@ window.addEventListener("load", alignEquationAnchorsWithDefault);
         folds.unshift(node);
         node = node.previousElementSibling;
       }
-      if (folds.length === 0 || folds.length !== panes.length || tabs.length !== panes.length) {
+      if (folds.length === 0 || tabs.length !== panes.length) {
         return;
       }
       var language = function (fold) {
@@ -1180,6 +1108,52 @@ window.addEventListener("load", alignEquationAnchorsWithDefault);
         });
         return found ? found.toLowerCase() : "";
       };
+      if (folds.length !== panes.length) {
+        // Quarto hoists the folds in document order and leaves each chunk's output behind in a
+        // code-less `div.cell`. A chunk with several outputs gives several folds with one summary,
+        // so group consecutive folds by language and summary: the i-th group is the i-th chunk.
+        var summary = function (fold) {
+          var s = fold.querySelector("summary");
+          return s ? s.textContent.trim() : "";
+        };
+        var groups = [];
+        folds.forEach(function (fold) {
+          var last = groups[groups.length - 1];
+          var key = language(fold) + "\n" + summary(fold);
+          if (last && last.key === key) {
+            last.folds.push(fold);
+          } else {
+            groups.push({ key: key, folds: [fold] });
+          }
+        });
+        var cells = [];
+        panes.forEach(function (pane) {
+          pane.querySelectorAll("div.cell").forEach(function (cell) {
+            if (!cell.querySelector("details.code-fold, .cell-code")) {
+              cells.push(cell);
+            }
+          });
+        });
+        if (cells.length !== groups.length) {
+          return;
+        }
+        groups.forEach(function (group, i) {
+          var cell = cells[i];
+          var outputs = Array.prototype.slice.call(cell.children);
+          if (outputs.length === group.folds.length) {
+            // One fold per output: put each fold back just above the output it made.
+            group.folds.forEach(function (fold, j) {
+              cell.insertBefore(fold, outputs[j]);
+            });
+          } else {
+            // Otherwise stack the chunk's folds, in order, above all of its output.
+            group.folds.slice().reverse().forEach(function (fold) {
+              cell.insertBefore(fold, cell.firstChild);
+            });
+          }
+        });
+        return;
+      }
       var used = {};
       var unused = function () {
         return tabs.findIndex(function (tab, j) {
@@ -1197,6 +1171,29 @@ window.addEventListener("load", alignEquationAnchorsWithDefault);
         panes[index].insertBefore(fold, panes[index].firstChild);
       });
     });
+
+    // Fit each plotly figure made in Python to its tab or slide when that opens.
+    // Plotly draws a figure in a hidden tab at 700 pixels, its default width,
+    // and redraws it only on a window resize, so this sends one when the hidden part appears.
+    // The event reaches each figure's own copy of plotly.js,
+    // which `Plotly.Plots.resize()` would not on a page that loads two versions (one from R, one from Python).
+    // R's figures need nothing here: htmlwidgets resizes them already.
+    (function () {
+      var refit = function () {
+        var shown = Array.prototype.some.call(
+          document.querySelectorAll(".plotly-graph-div"),
+          function (figure) {
+            return figure.offsetWidth > 0;
+          }
+        );
+        if (shown) {
+          window.dispatchEvent(new Event("resize"));
+        }
+      };
+      // Bootstrap sends "shown.bs.tab" on the website; Quarto sends "slideenter" for a slide or a slide's tab.
+      document.addEventListener("shown.bs.tab", refit);
+      document.addEventListener("slideenter", refit);
+    })();
     </script>
     <script>
     // Shrink a displayed formula that is wider than its slide.

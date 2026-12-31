@@ -7,12 +7,12 @@
 <link href="../site_libs/quarto-html/tippy.css" rel="stylesheet">
 <link href="../site_libs/quarto-html/light-border.css" rel="stylesheet">
 <link href="../site_libs/quarto-html/quarto-syntax-highlighting-63b5708e65d6cd79cd7618c58d0c21e7.css" rel="stylesheet" id="quarto-text-highlighting-styles">
-<script src="../site_libs/quarto-contrib/qwx-a11y-0.14.0/a11y.js"></script>
-<link href="../site_libs/quarto-contrib/qwx-a11y-0.14.0/a11y.css" rel="stylesheet">
-<script src="../site_libs/quarto-contrib/qwx-slide-room-0.14.0/slide-room.js"></script>
-<link href="../site_libs/quarto-contrib/code-language-labels-1.2.1/code-language-labels.css" rel="stylesheet">
-<script src="../site_libs/quarto-contrib/rainbow-parens-0.1.0/rainbow-parens.js"></script>
-<link href="../site_libs/quarto-contrib/rainbow-parens-0.1.0/rainbow-parens.css" rel="stylesheet">
+<script src="../site_libs/quarto-contrib/qwx-a11y-0.19.2/a11y.js"></script>
+<link href="../site_libs/quarto-contrib/qwx-a11y-0.19.2/a11y.css" rel="stylesheet">
+<script src="../site_libs/quarto-contrib/qwx-slide-room-0.19.2/slide-room.js"></script>
+<link href="../site_libs/quarto-contrib/code-language-labels-1.2.2/code-language-labels.css" rel="stylesheet">
+<script src="../site_libs/quarto-contrib/rainbow-parens-0.2.0/rainbow-parens.js"></script>
+<link href="../site_libs/quarto-contrib/rainbow-parens-0.2.0/rainbow-parens.css" rel="stylesheet">
 <script src="../site_libs/quarto-contrib/glightbox/glightbox.min.js"></script>
 <link href="../site_libs/quarto-contrib/glightbox/glightbox.min.css" rel="stylesheet">
 <link href="../site_libs/quarto-contrib/glightbox/lightbox.css" rel="stylesheet"><meta charset="utf-8">
@@ -264,7 +264,7 @@
     }
   })();
   </script>
-  <meta name="rainbow-parens" data-math="true" data-code="*">
+  <meta name="rainbow-parens" data-math="true" data-code="*" data-innermost="plain">
 </head>
 <body class="quarto-light">
   <div class="reveal">
@@ -277,7 +277,7 @@
 <div class="quarto-title-authors">
 </div>
 
-  <p class="date">Last modified: 2026-12-30 22:49:04 (PST)</p>
+  <p class="date">Last modified: 2026-12-31 00:10:32 (PST)</p>
 </section>
 <section class="slide level2">
 
@@ -322,13 +322,13 @@
 <li>owl has only o, since w and l are not in <span class="math inline">\(L\)</span>.</li>
 </ul>
 <p>So the pairs are</p>
-<p><span class="math display">\[
+<p><span id="eqn-f54bc949" class="equation-anchor-auto"><span class="math display">\[
 (\text{cat}, \text{c}),
 \quad (\text{cat}, \text{t}),
 \quad (\text{dog}, \text{d}),
 \quad (\text{dog}, \text{o}),
 \quad (\text{owl}, \text{o}).
-\]</span></p>
+\]</span></span></p>
 <p>The other pairs of <span class="math inline">\(W \times L\)</span>, such as <span class="math inline">\((\text{owl}, \text{t})\)</span>, are left out.</p>
 </div>
 </section>
@@ -348,9 +348,9 @@
 
 <div id="exm-word-letters" class="theorem example">
 <p><span class="theorem-title"><strong>Example 1 (Words and their letters)</strong></span> The pairs found in <a href="#/sol-word-letters" class="quarto-xref">Solution&nbsp;1</a> form a <a href="#/def-binary-relation">relation from <span class="math inline">\(W\)</span> to <span class="math inline">\(L\)</span></a>,</p>
-<p><span class="math display">\[
+<p><span id="eqn-048b0158" class="equation-anchor-auto"><span class="math display">\[
 H = {\mathopen{}\left\{(\text{cat}, \text{c}), (\text{cat}, \text{t}), (\text{dog}, \text{d}), (\text{dog}, \text{o}), (\text{owl}, \text{o})\right\}\mathclose{}},
-\]</span></p>
+\]</span></span></p>
 <p>where <span class="math inline">\(w \mathrel{H} x\)</span> means that the word <span class="math inline">\(w\)</span> has the letter <span class="math inline">\(x\)</span>. So <span class="math inline">\(\text{cat} \mathrel{H} \text{t}\)</span>, but <span class="math inline">\((\text{owl}, \text{t}) \notin H\)</span>. The word cat is related to two letters, and the letter o has two words related to it.</p>
 <p>The empty set and <span class="math inline">\(W \times L\)</span> itself are relations from <span class="math inline">\(W\)</span> to <span class="math inline">\(L\)</span> too: the first relates no word to any letter, and the second relates every word to every letter.</p>
 </div>
@@ -381,9 +381,9 @@ Figure&nbsp;1: The relation <span class="math inline">\(&lt;\)</span> on <span c
 
 <div id="exm-parent" class="theorem example">
 <p><span class="theorem-title"><strong>Example 3 (Parents in a family)</strong></span> Let <span class="math inline">\(F = {\mathopen{}\left\{\text{Ada}, \text{Ben}, \text{Cora}, \text{Dev}, \text{Eva}\right\}\mathclose{}}\)</span> be five people in a family, where Ada is the parent of Ben and of Cora, Ben is the parent of Dev, and Cora is the parent of Eva. The <a href="#/rem-relation-on-set">relation</a> “is a parent of” on <span class="math inline">\(F\)</span> is the set of four pairs</p>
-<p><span class="math display">\[
+<p><span id="eqn-d5a18a9f" class="equation-anchor-auto"><span class="math display">\[
 P = {\mathopen{}\left\{(\text{Ada}, \text{Ben}), (\text{Ada}, \text{Cora}), (\text{Ben}, \text{Dev}), (\text{Cora}, \text{Eva})\right\}\mathclose{}}.
-\]</span></p>
+\]</span></span></p>
 <p>So <span class="math inline">\(\text{Ben} \mathrel{P} \text{Dev}\)</span>, but <span class="math inline">\((\text{Dev}, \text{Ben}) \notin P\)</span>, since Dev is Ben’s child, not Ben’s parent.</p>
 </div>
 </section></section>
@@ -402,9 +402,9 @@ P = {\mathopen{}\left\{(\text{Ada}, \text{Ben}), (\text{Ada}, \text{Cora}), (\te
 
 <div id="sol-beats" class="proof solution">
 <p><span class="proof-title"><em>Solution 2</em>. </span>Each statement “<span class="math inline">\(a\)</span> beats <span class="math inline">\(b\)</span>” gives the pair <span class="math inline">\((a, b)\)</span>, with the winner first:</p>
-<p><span class="math display">\[
+<p><span id="eqn-f9b42758" class="equation-anchor-auto"><span class="math display">\[
 B = {\mathopen{}\left\{(\text{rock}, \text{scissors}), (\text{scissors}, \text{paper}), (\text{paper}, \text{rock})\right\}\mathclose{}}.
-\]</span></p>
+\]</span></span></p>
 <p>No element of <span class="math inline">\(G\)</span> beats itself, so no pair of <span class="math inline">\(B\)</span> has the same entry twice.</p>
 </div>
 </section>
@@ -412,9 +412,9 @@ B = {\mathopen{}\left\{(\text{rock}, \text{scissors}), (\text{scissors}, \text{p
 
 <div id="exm-beats" class="theorem example">
 <p><span class="theorem-title"><strong>Example 4 (The relation “beats”)</strong></span> By <a href="#/sol-beats" class="quarto-xref">Solution&nbsp;2</a>, the <a href="#/rem-relation-on-set">relation</a> “beats” on <span class="math inline">\(G = {\mathopen{}\left\{\text{rock}, \text{paper}, \text{scissors}\right\}\mathclose{}}\)</span> is</p>
-<p><span class="math display">\[
+<p><span id="eqn-f9b42758-2" class="equation-anchor-auto"><span class="math display">\[
 B = {\mathopen{}\left\{(\text{rock}, \text{scissors}), (\text{scissors}, \text{paper}), (\text{paper}, \text{rock})\right\}\mathclose{}}.
-\]</span></p>
+\]</span></span></p>
 <p>So <span class="math inline">\(\text{rock} \mathrel{B} \text{scissors}\)</span>, but <span class="math inline">\((\text{scissors}, \text{rock}) \notin B\)</span>, since the first entry of each pair is the winner.</p>
 </div>
 </section>
@@ -470,14 +470,14 @@ Figure&nbsp;3: The directed graph of the relation “beats” on <span class="ma
 
 <div id="def-relation-matrix" class="theorem definition">
 <p><span class="theorem-title"><strong>Definition 4 (Matrix of a relation)</strong></span> Let <span class="math inline">\(R\)</span> be a <a href="#/def-binary-relation">relation</a> from a <a href="https://morrison-lab.github.io/mcs/chapters/cardinality.html#def-finite-set" class="cross-site-xref">finite set</a> <span class="math inline">\(A\)</span> to a finite set <span class="math inline">\(B\)</span>, and list their elements in a chosen order as <span class="math inline">\(A = {\mathopen{}\left\{a_1, \ldots, a_m\right\}\mathclose{}}\)</span> and <span class="math inline">\(B = {\mathopen{}\left\{b_1, \ldots, b_n\right\}\mathclose{}}\)</span>. The <strong>matrix</strong> of <span class="math inline">\(R\)</span> is the <span class="math inline">\(m \times n\)</span> <a href="https://morrison-lab.github.io/lads/linear-algebra-matrices.html#def-matrix" class="cross-site-xref">matrix</a> <span class="math inline">\(M_R\)</span> whose entry in row <span class="math inline">\(i\)</span> and column <span class="math inline">\(j\)</span> is <span class="citation" data-cites="wiktionary_matrix wikipedia_logical_matrix"><a href="#/references" role="doc-biblioref" onclick="">[6]</a>, <a href="#/references" role="doc-biblioref" onclick="">[7]</a></span>:</p>
-<p><span class="math display">\[
+<p><span id="eqn-b61f19d5" class="equation-anchor-auto"><span class="math display">\[
 m_{ij} \stackrel{\text{def}}{=}
 \begin{cases}
 1 &amp; \text{if } (a_i, b_j) \in R,
 \\
 0 &amp; \text{if } (a_i, b_j) \notin R.
 \end{cases}
-\]</span></p>
+\]</span></span></p>
 <p>For a relation on a set <span class="math inline">\(A\)</span>, the rows and the columns list <span class="math inline">\(A\)</span> in the same order.</p>
 </div>
 </section>
@@ -485,7 +485,7 @@ m_{ij} \stackrel{\text{def}}{=}
 
 <div id="exm-relation-matrix" class="theorem example">
 <p><span class="theorem-title"><strong>Example 7 (Matrices of two relations)</strong></span> List the words of <span class="math inline">\(W\)</span> in the order cat, dog, owl, and the letters of <span class="math inline">\(L\)</span> in the order c, d, o, t. The <a href="#/def-binary-relation">relation</a> <span class="math inline">\(H\)</span> of <a href="#/exm-word-letters" class="quarto-xref">Example&nbsp;1</a> has the <a href="#/def-relation-matrix">matrix</a></p>
-<p><span class="math display">\[
+<p><span id="eqn-27cac5b3" class="equation-anchor-auto"><span class="math display">\[
 M_H =
 \begin{bmatrix}
 1 &amp; 0 &amp; 0 &amp; 1
@@ -494,10 +494,10 @@ M_H =
 \\
 0 &amp; 0 &amp; 1 &amp; 0
 \end{bmatrix}.
-\]</span></p>
+\]</span></span></p>
 <p>Row 1, for cat, has a 1 in the columns for c and t, the two arrows that leave cat in <a href="#/fig-word-letters" class="quarto-xref">Figure&nbsp;2</a>.</p>
 <p>List <span class="math inline">\(G\)</span> in the order rock, paper, scissors. The relation <span class="math inline">\(B\)</span> of <a href="#/exm-beats" class="quarto-xref">Example&nbsp;4</a> has the matrix</p>
-<p><span class="math display">\[
+<p><span id="eqn-d788979b" class="equation-anchor-auto"><span class="math display">\[
 M_B =
 \begin{bmatrix}
 0 &amp; 0 &amp; 1
@@ -506,7 +506,7 @@ M_B =
 \\
 0 &amp; 1 &amp; 0
 \end{bmatrix}.
-\]</span></p>
+\]</span></span></p>
 <p>Its entries on the diagonal, <span class="math inline">\(m_{11}\)</span>, <span class="math inline">\(m_{22}\)</span> and <span class="math inline">\(m_{33}\)</span>, are 0, since nothing beats itself. Listing the elements in another order would move the rows and columns around, but the new matrix would hold the same pairs.</p>
 </div>
 </section></section>
@@ -541,80 +541,6 @@ M_B =
 </div>
 </div>
 
-
-<script>
-const defaultAnchorIconFallback = "#";
-
-function getDefaultAnchorTemplate() {
-  const defaultAnchor = document.querySelector("a.anchorjs-link[data-anchorjs-icon]");
-  if (!defaultAnchor) {
-    return null;
-  }
-
-  return {
-    icon: defaultAnchor.getAttribute("data-anchorjs-icon"),
-    style: defaultAnchor.getAttribute("style")
-  };
-}
-
-function alignEquationAnchorWithDefault(anchor, template) {
-  if (!anchor) {
-    return;
-  }
-
-  anchor.classList.remove("external");
-
-  if (template && template.icon) {
-    anchor.setAttribute("data-anchorjs-icon", template.icon);
-    anchor.textContent = "";
-  } else if (!anchor.textContent) {
-    anchor.textContent = defaultAnchorIconFallback;
-  }
-
-  if (template && template.style) {
-    anchor.setAttribute("style", template.style);
-  } else {
-    anchor.removeAttribute("style");
-  }
-}
-
-function alignEquationAnchorsWithDefault() {
-  const template = getDefaultAnchorTemplate();
-  document.querySelectorAll("a.equation-anchor").forEach(function (anchor) {
-    alignEquationAnchorWithDefault(anchor, template);
-  });
-}
-
-document.addEventListener("DOMContentLoaded", function () {
-  const equations = document.querySelectorAll("span[id^='eq-']");
-  equations.forEach(function (equation) {
-    if (equation.querySelector(".equation-anchor")) {
-      return;
-    }
-
-    if (!equation.querySelector(".math.display")) {
-      return;
-    }
-
-    const id = equation.getAttribute("id");
-    if (!id) {
-      return;
-    }
-
-    equation.classList.add("equation-anchor-target");
-
-    const anchor = document.createElement("a");
-    anchor.className = "equation-anchor anchorjs-link";
-    anchor.href = "#" + id;
-    anchor.setAttribute("aria-label", "Permalink to this equation");
-    equation.appendChild(anchor);
-  });
-
-  alignEquationAnchorsWithDefault();
-});
-
-window.addEventListener("load", alignEquationAnchorsWithDefault);
-</script>
 
 <script>
 (function () {
@@ -954,6 +880,8 @@ window.addEventListener("load", alignEquationAnchorsWithDefault);
     // so an R and a Python tab end up with their folds stacked above the whole figure.
     // For every language tabset, take the run of folds immediately before it (or before the figure
     // that holds it), match each fold to a tab by language, and move it to the top of that tab.
+    // When the folds outnumber the tabs (a data div's preview has two chunks per tab, and a chunk
+    // with several outputs has one fold per output), give each chunk's folds back to its output instead.
     // The selectors cover both the website tabsets (Bootstrap) and the slide tabsets (tabby).
     document.querySelectorAll("div.panel-tabset").forEach(function (tabset) {
       var anchor = tabset.closest("div.quarto-float") || tabset;
@@ -965,7 +893,7 @@ window.addEventListener("load", alignEquationAnchorsWithDefault);
         folds.unshift(node);
         node = node.previousElementSibling;
       }
-      if (folds.length === 0 || folds.length !== panes.length || tabs.length !== panes.length) {
+      if (folds.length === 0 || tabs.length !== panes.length) {
         return;
       }
       var language = function (fold) {
@@ -975,6 +903,52 @@ window.addEventListener("load", alignEquationAnchorsWithDefault);
         });
         return found ? found.toLowerCase() : "";
       };
+      if (folds.length !== panes.length) {
+        // Quarto hoists the folds in document order and leaves each chunk's output behind in a
+        // code-less `div.cell`. A chunk with several outputs gives several folds with one summary,
+        // so group consecutive folds by language and summary: the i-th group is the i-th chunk.
+        var summary = function (fold) {
+          var s = fold.querySelector("summary");
+          return s ? s.textContent.trim() : "";
+        };
+        var groups = [];
+        folds.forEach(function (fold) {
+          var last = groups[groups.length - 1];
+          var key = language(fold) + "\n" + summary(fold);
+          if (last && last.key === key) {
+            last.folds.push(fold);
+          } else {
+            groups.push({ key: key, folds: [fold] });
+          }
+        });
+        var cells = [];
+        panes.forEach(function (pane) {
+          pane.querySelectorAll("div.cell").forEach(function (cell) {
+            if (!cell.querySelector("details.code-fold, .cell-code")) {
+              cells.push(cell);
+            }
+          });
+        });
+        if (cells.length !== groups.length) {
+          return;
+        }
+        groups.forEach(function (group, i) {
+          var cell = cells[i];
+          var outputs = Array.prototype.slice.call(cell.children);
+          if (outputs.length === group.folds.length) {
+            // One fold per output: put each fold back just above the output it made.
+            group.folds.forEach(function (fold, j) {
+              cell.insertBefore(fold, outputs[j]);
+            });
+          } else {
+            // Otherwise stack the chunk's folds, in order, above all of its output.
+            group.folds.slice().reverse().forEach(function (fold) {
+              cell.insertBefore(fold, cell.firstChild);
+            });
+          }
+        });
+        return;
+      }
       var used = {};
       var unused = function () {
         return tabs.findIndex(function (tab, j) {
@@ -992,6 +966,29 @@ window.addEventListener("load", alignEquationAnchorsWithDefault);
         panes[index].insertBefore(fold, panes[index].firstChild);
       });
     });
+
+    // Fit each plotly figure made in Python to its tab or slide when that opens.
+    // Plotly draws a figure in a hidden tab at 700 pixels, its default width,
+    // and redraws it only on a window resize, so this sends one when the hidden part appears.
+    // The event reaches each figure's own copy of plotly.js,
+    // which `Plotly.Plots.resize()` would not on a page that loads two versions (one from R, one from Python).
+    // R's figures need nothing here: htmlwidgets resizes them already.
+    (function () {
+      var refit = function () {
+        var shown = Array.prototype.some.call(
+          document.querySelectorAll(".plotly-graph-div"),
+          function (figure) {
+            return figure.offsetWidth > 0;
+          }
+        );
+        if (shown) {
+          window.dispatchEvent(new Event("resize"));
+        }
+      };
+      // Bootstrap sends "shown.bs.tab" on the website; Quarto sends "slideenter" for a slide or a slide's tab.
+      document.addEventListener("shown.bs.tab", refit);
+      document.addEventListener("slideenter", refit);
+    })();
     </script>
     <script>
     // Shrink a displayed formula that is wider than its slide.

@@ -7,12 +7,12 @@
 <link href="../site_libs/quarto-html/tippy.css" rel="stylesheet">
 <link href="../site_libs/quarto-html/light-border.css" rel="stylesheet">
 <link href="../site_libs/quarto-html/quarto-syntax-highlighting-63b5708e65d6cd79cd7618c58d0c21e7.css" rel="stylesheet" id="quarto-text-highlighting-styles">
-<script src="../site_libs/quarto-contrib/qwx-a11y-0.14.0/a11y.js"></script>
-<link href="../site_libs/quarto-contrib/qwx-a11y-0.14.0/a11y.css" rel="stylesheet">
-<script src="../site_libs/quarto-contrib/qwx-slide-room-0.14.0/slide-room.js"></script>
-<link href="../site_libs/quarto-contrib/code-language-labels-1.2.1/code-language-labels.css" rel="stylesheet">
-<script src="../site_libs/quarto-contrib/rainbow-parens-0.1.0/rainbow-parens.js"></script>
-<link href="../site_libs/quarto-contrib/rainbow-parens-0.1.0/rainbow-parens.css" rel="stylesheet">
+<script src="../site_libs/quarto-contrib/qwx-a11y-0.19.2/a11y.js"></script>
+<link href="../site_libs/quarto-contrib/qwx-a11y-0.19.2/a11y.css" rel="stylesheet">
+<script src="../site_libs/quarto-contrib/qwx-slide-room-0.19.2/slide-room.js"></script>
+<link href="../site_libs/quarto-contrib/code-language-labels-1.2.2/code-language-labels.css" rel="stylesheet">
+<script src="../site_libs/quarto-contrib/rainbow-parens-0.2.0/rainbow-parens.js"></script>
+<link href="../site_libs/quarto-contrib/rainbow-parens-0.2.0/rainbow-parens.css" rel="stylesheet">
 <script src="../site_libs/quarto-contrib/glightbox/glightbox.min.js"></script>
 <link href="../site_libs/quarto-contrib/glightbox/glightbox.min.css" rel="stylesheet">
 <link href="../site_libs/quarto-contrib/glightbox/lightbox.css" rel="stylesheet"><meta charset="utf-8">
@@ -264,7 +264,7 @@
     }
   })();
   </script>
-  <meta name="rainbow-parens" data-math="true" data-code="*">
+  <meta name="rainbow-parens" data-math="true" data-code="*" data-innermost="plain">
 </head>
 <body class="quarto-light">
   <div class="reveal">
@@ -277,7 +277,7 @@
 <div class="quarto-title-authors">
 </div>
 
-  <p class="date">Last modified: 2026-12-30 22:49:04 (PST)</p>
+  <p class="date">Last modified: 2026-12-31 00:10:32 (PST)</p>
 </section>
 <section class="slide level2">
 
@@ -326,9 +326,9 @@
 
 <div id="def-inverse-relation" class="theorem definition">
 <p><span class="theorem-title"><strong>Definition 1 (Inverse relation (converse relation))</strong></span> Let <span class="math inline">\(R\)</span> be a relation from a set <span class="math inline">\(A\)</span> to a set <span class="math inline">\(B\)</span> (<a href="../chapters/relations.html#def-binary-relation">Definition: Relation from one set to another</a>). The <strong>inverse</strong> of <span class="math inline">\(R\)</span> <span class="citation" data-cites="wikipedia_converse_relation"><a href="#/references" role="doc-biblioref" onclick="">[1]</a></span> (also called the <strong>converse</strong> of <span class="math inline">\(R\)</span>) is the relation from <span class="math inline">\(B\)</span> to <span class="math inline">\(A\)</span> that reverses each pair of <span class="math inline">\(R\)</span>:</p>
-<p><span class="math display">\[
+<p><span id="eqn-87e547a4" class="equation-anchor-auto"><span class="math display">\[
 R^{-1} \stackrel{\text{def}}{=}{\mathopen{}\left\{(b, a) : (a, b) \in R\right\}\mathclose{}}.
-\]</span></p>
+\]</span></span></p>
 </div>
 </section>
 <section class="slide level2">
@@ -343,12 +343,12 @@ R^{-1} \stackrel{\text{def}}{=}{\mathopen{}\left\{(b, a) : (a, b) \in R\right\}\
 <p><span class="theorem-title"><strong>Example 1 (Reversing pairs)</strong></span> &nbsp;</p>
 <ul>
 <li><p>The inverse (<a href="#/def-inverse-relation" class="quarto-xref">Definition&nbsp;1</a>) of the relation <span class="math inline">\(P\)</span> of <a href="../chapters/relations.html#exm-parent">Example: Parents in a family</a> is the relation “is a child of”,</p>
-<p><span class="math display">\[
+<p><span id="eqn-149d9892" class="equation-anchor-auto"><span class="math display">\[
 P^{-1} = {\mathopen{}\left\{(\text{Ben}, \text{Ada}), (\text{Cora}, \text{Ada}), (\text{Dev}, \text{Ben}), (\text{Eva}, \text{Cora})\right\}\mathclose{}}.
-\]</span></p></li>
+\]</span></span></p></li>
 <li><p>The inverse of the relation <span class="math inline">\(H\)</span> of <a href="../chapters/relations.html#exm-word-letters">Example: Words and their letters</a> is the relation from <span class="math inline">\(L\)</span> to <span class="math inline">\(W\)</span> in which <span class="math inline">\(x \mathrel{H^{-1}} w\)</span> when the letter <span class="math inline">\(x\)</span> appears in the word <span class="math inline">\(w\)</span>; for example, <span class="math inline">\(\text{o} \mathrel{H^{-1}} \text{dog}\)</span> and <span class="math inline">\(\text{o} \mathrel{H^{-1}} \text{owl}\)</span>.</p></li>
 <li><p>The inverse of the relation <span class="math inline">\(B\)</span> of <a href="../chapters/relations.html#exm-beats">Example: The relation “beats”</a> is “is beaten by”. Its directed graph (<a href="../chapters/relations.html#def-relation-digraph">Definition: Directed graph of a relation</a>) is <a href="../chapters/relations.html#fig-beats">Figure</a> with every arrow reversed, and its <a href="../chapters/relations.html#def-relation-matrix">matrix</a> is the <a href="https://morrison-lab.github.io/lads/linear-algebra-vectors.html#def-transpose" class="cross-site-xref">transpose</a> of <span class="math inline">\(M_B\)</span> from <a href="../chapters/relations.html#exm-relation-matrix">Example: Matrices of two relations</a>:</p>
-<p><span class="math display">\[
+<p><span id="eqn-7e1c2930" class="equation-anchor-auto"><span class="math display">\[
 M_{B^{-1}} =
 \begin{bmatrix}
 0 &amp; 1 &amp; 0
@@ -357,7 +357,7 @@ M_{B^{-1}} =
 \\
 1 &amp; 0 &amp; 0
 \end{bmatrix}.
-\]</span></p></li>
+\]</span></span></p></li>
 </ul>
 </div>
 </section>
@@ -438,9 +438,9 @@ T = {\mathopen{}\left\{(\text{Kim}, \text{logic}), (\text{Kim}, \text{music}), (
 
 <div id="def-relation-composition" class="theorem definition">
 <p><span class="theorem-title"><strong>Definition 2 (Composition of relations)</strong></span> Let <span class="math inline">\(R\)</span> be a relation from a set <span class="math inline">\(A\)</span> to a set <span class="math inline">\(B\)</span>, and <span class="math inline">\(Q\)</span> a relation from <span class="math inline">\(B\)</span> to a set <span class="math inline">\(E\)</span> (<a href="../chapters/relations.html#def-binary-relation">Definition: Relation from one set to another</a>). The <strong>composition</strong> of <span class="math inline">\(R\)</span> and <span class="math inline">\(Q\)</span> <span class="citation" data-cites="wikipedia_composition_of_relations"><a href="#/references" role="doc-biblioref" onclick="">[3]</a></span> is the relation from <span class="math inline">\(A\)</span> to <span class="math inline">\(E\)</span></p>
-<p><span class="math display">\[
+<p><span id="eqn-a33e9efa" class="equation-anchor-auto"><span class="math display">\[
 Q \circ R \stackrel{\text{def}}{=}{\mathopen{}\left\{(a, e) \in A \times E : a \mathrel{R} b \text{ and } b \mathrel{Q} e \text{ for some } b \in B\right\}\mathclose{}}.
-\]</span></p>
+\]</span></span></p>
 <p>The relation used first, <span class="math inline">\(R\)</span>, is written on the right.</p>
 </div>
 </section>
@@ -450,17 +450,17 @@ Q \circ R \stackrel{\text{def}}{=}{\mathopen{}\left\{(a, e) \in A \times E : a \
 <p><span class="theorem-title"><strong>Example 3 (Grandparents and siblings)</strong></span> &nbsp;</p>
 <ul>
 <li><p>The grandparent relation of <a href="#/exr-grandparent" class="quarto-xref">Exercise&nbsp;1</a> is the composition (<a href="#/def-relation-composition" class="quarto-xref">Definition&nbsp;2</a>) of the relation <span class="math inline">\(P\)</span> of <a href="../chapters/relations.html#exm-parent">Example: Parents in a family</a> with itself:</p>
-<p><span class="math display">\[
+<p><span id="eqn-ec40d8d2" class="equation-anchor-auto"><span class="math display">\[
 P \circ P = {\mathopen{}\left\{(\text{Ada}, \text{Dev}), (\text{Ada}, \text{Eva})\right\}\mathclose{}}.
-\]</span></p></li>
+\]</span></span></p></li>
 <li><p>In <span class="math inline">\(P \circ P^{-1}\)</span>, a person <span class="math inline">\(a\)</span> is related to <span class="math inline">\(c\)</span> when some <span class="math inline">\(b\)</span> has <span class="math inline">\(a \mathrel{P^{-1}} b\)</span> and <span class="math inline">\(b \mathrel{P} c\)</span>, that is, when <span class="math inline">\(b\)</span> is a parent of <span class="math inline">\(a\)</span> and of <span class="math inline">\(c\)</span> (<a href="#/exm-inverse-relation" class="quarto-xref">Example&nbsp;1</a>). So <span class="math inline">\(P \circ P^{-1}\)</span> is the relation “has a parent in common with”:</p>
-<p><span class="math display">\[
+<p><span id="eqn-1bfedbf6" class="equation-anchor-auto"><span class="math display">\[
 \begin{aligned}
 P \circ P^{-1}
 = \{&amp;(\text{Ben}, \text{Ben}), (\text{Ben}, \text{Cora}), (\text{Cora}, \text{Ben}), (\text{Cora}, \text{Cora}), \\
 &amp;(\text{Dev}, \text{Dev}), (\text{Eva}, \text{Eva})\}.
 \end{aligned}
-\]</span></p>
+\]</span></span></p>
 <p>Ada is in no pair, since her parents are not in <span class="math inline">\(F\)</span>.</p></li>
 </ul>
 </div>
@@ -557,13 +557,13 @@ Figure&nbsp;2: The grandparent <a href="https://morrison-lab.github.io/mcs/chapt
 
 <div id="exm-relation-power" class="theorem example">
 <p><span class="theorem-title"><strong>Example 5 (Powers of “beats”)</strong></span> For the relation <span class="math inline">\(B\)</span> of <a href="../chapters/relations.html#exm-beats">Example: The relation “beats”</a>, <span class="math inline">\(B^2 = B \circ B\)</span> (<a href="#/def-relation-power" class="quarto-xref">Definition&nbsp;3</a>) relates <span class="math inline">\(a\)</span> to <span class="math inline">\(c\)</span> when <span class="math inline">\(a\)</span> beats something that beats <span class="math inline">\(c\)</span>:</p>
-<p><span class="math display">\[
+<p><span id="eqn-32f713b3" class="equation-anchor-auto"><span class="math display">\[
 B^2 = {\mathopen{}\left\{(\text{rock}, \text{paper}), (\text{scissors}, \text{rock}), (\text{paper}, \text{scissors})\right\}\mathclose{}},
-\]</span></p>
+\]</span></span></p>
 <p>which is the inverse <span class="math inline">\(B^{-1}\)</span> of <a href="#/exm-inverse-relation" class="quarto-xref">Example&nbsp;1</a>. Then <span class="math inline">\(B^3 = B^2 \circ B\)</span> relates each element to itself:</p>
-<p><span class="math display">\[
+<p><span id="eqn-45ebbe44" class="equation-anchor-auto"><span class="math display">\[
 B^3 = {\mathopen{}\left\{(\text{rock}, \text{rock}), (\text{paper}, \text{paper}), (\text{scissors}, \text{scissors})\right\}\mathclose{}},
-\]</span></p>
+\]</span></span></p>
 <p>as following three arrows of <a href="../chapters/relations.html#fig-beats">Figure</a> leads back to the start. So <span class="math inline">\(B^4 = B^3 \circ B = B\)</span>, and the powers of <span class="math inline">\(B\)</span> repeat after every three steps.</p>
 <p>For the relation <span class="math inline">\(P\)</span> of <a href="../chapters/relations.html#exm-parent">Example: Parents in a family</a>, <span class="math inline">\(P^2\)</span> is the grandparent relation of <a href="#/exm-relation-composition" class="quarto-xref">Example&nbsp;3</a>, and <span class="math inline">\(P^3 = \emptyset\)</span>, since no one in <span class="math inline">\(F\)</span> has a great-grandchild in <span class="math inline">\(F\)</span>.</p>
 </div>
@@ -637,80 +637,6 @@ Figure&nbsp;3: The relation <span class="math inline">\(B\)</span>, solid, and <
 </div>
 </div>
 
-
-<script>
-const defaultAnchorIconFallback = "#";
-
-function getDefaultAnchorTemplate() {
-  const defaultAnchor = document.querySelector("a.anchorjs-link[data-anchorjs-icon]");
-  if (!defaultAnchor) {
-    return null;
-  }
-
-  return {
-    icon: defaultAnchor.getAttribute("data-anchorjs-icon"),
-    style: defaultAnchor.getAttribute("style")
-  };
-}
-
-function alignEquationAnchorWithDefault(anchor, template) {
-  if (!anchor) {
-    return;
-  }
-
-  anchor.classList.remove("external");
-
-  if (template && template.icon) {
-    anchor.setAttribute("data-anchorjs-icon", template.icon);
-    anchor.textContent = "";
-  } else if (!anchor.textContent) {
-    anchor.textContent = defaultAnchorIconFallback;
-  }
-
-  if (template && template.style) {
-    anchor.setAttribute("style", template.style);
-  } else {
-    anchor.removeAttribute("style");
-  }
-}
-
-function alignEquationAnchorsWithDefault() {
-  const template = getDefaultAnchorTemplate();
-  document.querySelectorAll("a.equation-anchor").forEach(function (anchor) {
-    alignEquationAnchorWithDefault(anchor, template);
-  });
-}
-
-document.addEventListener("DOMContentLoaded", function () {
-  const equations = document.querySelectorAll("span[id^='eq-']");
-  equations.forEach(function (equation) {
-    if (equation.querySelector(".equation-anchor")) {
-      return;
-    }
-
-    if (!equation.querySelector(".math.display")) {
-      return;
-    }
-
-    const id = equation.getAttribute("id");
-    if (!id) {
-      return;
-    }
-
-    equation.classList.add("equation-anchor-target");
-
-    const anchor = document.createElement("a");
-    anchor.className = "equation-anchor anchorjs-link";
-    anchor.href = "#" + id;
-    anchor.setAttribute("aria-label", "Permalink to this equation");
-    equation.appendChild(anchor);
-  });
-
-  alignEquationAnchorsWithDefault();
-});
-
-window.addEventListener("load", alignEquationAnchorsWithDefault);
-</script>
 
 <script>
 (function () {
@@ -1050,6 +976,8 @@ window.addEventListener("load", alignEquationAnchorsWithDefault);
     // so an R and a Python tab end up with their folds stacked above the whole figure.
     // For every language tabset, take the run of folds immediately before it (or before the figure
     // that holds it), match each fold to a tab by language, and move it to the top of that tab.
+    // When the folds outnumber the tabs (a data div's preview has two chunks per tab, and a chunk
+    // with several outputs has one fold per output), give each chunk's folds back to its output instead.
     // The selectors cover both the website tabsets (Bootstrap) and the slide tabsets (tabby).
     document.querySelectorAll("div.panel-tabset").forEach(function (tabset) {
       var anchor = tabset.closest("div.quarto-float") || tabset;
@@ -1061,7 +989,7 @@ window.addEventListener("load", alignEquationAnchorsWithDefault);
         folds.unshift(node);
         node = node.previousElementSibling;
       }
-      if (folds.length === 0 || folds.length !== panes.length || tabs.length !== panes.length) {
+      if (folds.length === 0 || tabs.length !== panes.length) {
         return;
       }
       var language = function (fold) {
@@ -1071,6 +999,52 @@ window.addEventListener("load", alignEquationAnchorsWithDefault);
         });
         return found ? found.toLowerCase() : "";
       };
+      if (folds.length !== panes.length) {
+        // Quarto hoists the folds in document order and leaves each chunk's output behind in a
+        // code-less `div.cell`. A chunk with several outputs gives several folds with one summary,
+        // so group consecutive folds by language and summary: the i-th group is the i-th chunk.
+        var summary = function (fold) {
+          var s = fold.querySelector("summary");
+          return s ? s.textContent.trim() : "";
+        };
+        var groups = [];
+        folds.forEach(function (fold) {
+          var last = groups[groups.length - 1];
+          var key = language(fold) + "\n" + summary(fold);
+          if (last && last.key === key) {
+            last.folds.push(fold);
+          } else {
+            groups.push({ key: key, folds: [fold] });
+          }
+        });
+        var cells = [];
+        panes.forEach(function (pane) {
+          pane.querySelectorAll("div.cell").forEach(function (cell) {
+            if (!cell.querySelector("details.code-fold, .cell-code")) {
+              cells.push(cell);
+            }
+          });
+        });
+        if (cells.length !== groups.length) {
+          return;
+        }
+        groups.forEach(function (group, i) {
+          var cell = cells[i];
+          var outputs = Array.prototype.slice.call(cell.children);
+          if (outputs.length === group.folds.length) {
+            // One fold per output: put each fold back just above the output it made.
+            group.folds.forEach(function (fold, j) {
+              cell.insertBefore(fold, outputs[j]);
+            });
+          } else {
+            // Otherwise stack the chunk's folds, in order, above all of its output.
+            group.folds.slice().reverse().forEach(function (fold) {
+              cell.insertBefore(fold, cell.firstChild);
+            });
+          }
+        });
+        return;
+      }
       var used = {};
       var unused = function () {
         return tabs.findIndex(function (tab, j) {
@@ -1088,6 +1062,29 @@ window.addEventListener("load", alignEquationAnchorsWithDefault);
         panes[index].insertBefore(fold, panes[index].firstChild);
       });
     });
+
+    // Fit each plotly figure made in Python to its tab or slide when that opens.
+    // Plotly draws a figure in a hidden tab at 700 pixels, its default width,
+    // and redraws it only on a window resize, so this sends one when the hidden part appears.
+    // The event reaches each figure's own copy of plotly.js,
+    // which `Plotly.Plots.resize()` would not on a page that loads two versions (one from R, one from Python).
+    // R's figures need nothing here: htmlwidgets resizes them already.
+    (function () {
+      var refit = function () {
+        var shown = Array.prototype.some.call(
+          document.querySelectorAll(".plotly-graph-div"),
+          function (figure) {
+            return figure.offsetWidth > 0;
+          }
+        );
+        if (shown) {
+          window.dispatchEvent(new Event("resize"));
+        }
+      };
+      // Bootstrap sends "shown.bs.tab" on the website; Quarto sends "slideenter" for a slide or a slide's tab.
+      document.addEventListener("shown.bs.tab", refit);
+      document.addEventListener("slideenter", refit);
+    })();
     </script>
     <script>
     // Shrink a displayed formula that is wider than its slide.
