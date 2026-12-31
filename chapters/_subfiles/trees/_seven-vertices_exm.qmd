@@ -10,7 +10,7 @@ $$
 \ea
 $$ {#eq-binary-size-seven}
 
-The [binary tree](#def-binary-tree) $S$ has 1 [vertex](#rem-binary-vertices) on [level](#def-tree-level) 0, 2 on level 1, and 4 on level 2,
+The [binary tree](#def-binary-tree) $S$ has 1 [vertex](#def-binary-tree) on [level](#def-tree-level) 0, 2 on level 1, and 4 on level 2,
 so its [size](#def-binary-size) is $1 + 2 + 4 = 7$.
 
 <!-- no-figure: the next example draws this binary tree -->

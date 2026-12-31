@@ -11,9 +11,10 @@ $$ \ba B_1 &= \treenodef{f}{\singletreef{c}}{\treenodef{h}{\mathtt{nil}}{\single
 \ea
 $$ {#eq-binary-tree-b}
 
-The binary tree $B$ has the nine [vertices](#rem-binary-vertices) labeled $m$, $f$, $c$, $h$, $j$, $t$, $r$, $p$, and $w$.
+The binary tree $B$ has the nine [vertices](#def-binary-tree) labeled $m$, $f$, $c$, $h$, $j$, $t$, $r$, $p$, and $w$.
 Its root is labeled $m$,
-its left [subtree](#def-binary-tree) is $B_1$, and its right subtree is $B_2$.
+its left [subtree](#def-binary-tree) is $B_1$,
+and its right subtree is $B_2$.
 
 <!-- no-figure: the page has not yet said how to draw a binary tree -->
 

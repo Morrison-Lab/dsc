@@ -1,0 +1,42 @@
+::: {#lem-binary-drawing}
+#### The drawing of a binary tree is a tree<!-- check-exercise-before-result: allow -->
+
+If $T$ is a [binary tree](#def-binary-tree) that is not empty,
+then the drawing of $T$ is a [tree](#def-tree).
+
+<!-- check-result-titles: allow-statement: the statement is about a drawing, which has no symbol in these notes -->
+
+:::
+
+{{< slidebreak >}}
+
+::: proof
+
+We use [structural induction](@mcs:def-structural-induction) on $T$.
+Let $T = \treenodef{x}{L}{R}$ be a [binary tree](#def-binary-tree),
+where each of $L$ and $R$ is empty or has a drawing that is a [tree](#def-tree).
+
+**The drawing of $T$ is [connected](#def-connected).**
+The root has an [edge](#def-graph-vertices-edges) to the root of each of $L$ and $R$ that is not empty,
+and the drawings of $L$ and $R$ are connected.
+
+:::
+
+{{< slidebreak >}}
+
+::: {.proof name="continued"}
+
+**The drawing of $T = \treenodef{x}{L}{R}$ has no [cycles](#def-graph-cycle).**
+Each [edge](#def-graph-vertices-edges) of the drawing lies in the drawing of $L$, lies in the drawing of $R$,
+or is one of the edges between the root and the roots of $L$ and $R$.
+The drawings of $L$ and $R$ are [trees](#def-tree),
+so they have no cycles.
+So a cycle would use an edge at the root,
+say the edge to the root of $L$.
+Once around, the cycle would go into the drawing of $L$ and out of it,
+so it would cross between that drawing and the rest at least twice.
+But only one edge crosses,
+and a cycle uses each edge once.
+So there is no cycle.
+
+:::

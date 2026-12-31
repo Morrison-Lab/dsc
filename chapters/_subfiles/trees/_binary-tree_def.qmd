@@ -11,7 +11,11 @@ is the [recursively defined set](@mcs:def-recursive-set) with these two rules
 - recursive rule: if $x \in A$ and $L$ and $R$ are binary trees,
   then $\treenodef{x}{L}{R}$ is a binary tree,
   whose *root* has the label $x$,
-  and whose *left subtree* is $L$ and *right subtree* is $R$.
+  whose *left subtree* is $L$,
+  and whose *right subtree* is $R$.
+
+The *vertices* of $\treenodef{x}{L}{R}$ are its root and the vertices of $L$ and of $R$.
+The empty tree has no vertices.
 
 <!-- def-prose-ok: the two rules are the definition, and the second one gives the formula for a binary tree -->
 

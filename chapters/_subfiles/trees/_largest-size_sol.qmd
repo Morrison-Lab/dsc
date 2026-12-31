@@ -1,11 +1,10 @@
 ::: {#sol-largest-size}
 
-A [binary tree](#def-binary-tree) is largest for its [height](#def-binary-height)
-when every [level](#def-tree-level) is full.
-Each [vertex](#rem-binary-vertices) has at most two [children](#def-tree-child),
-so a level has at most twice as many as the one above.
+Each [vertex](#def-binary-tree) has at most two [children](#def-tree-child),
+so a [level](#def-tree-level) has at most twice as many vertices as the one above.
+In the largest [binary trees](#def-binary-tree), it has exactly twice as many.
 
-| Height $k$ | Most vertices on each level | Largest [size](#def-binary-size) |
+| [Height](#def-binary-height) $k$ | Most vertices on each level | Largest [size](#def-binary-size) |
 |:---:|:---|:---:|
 | 0 | 1 | 1 |
 | 1 | 1, 2 | 3 |

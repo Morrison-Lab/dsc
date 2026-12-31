@@ -1,9 +1,7 @@
 ::: {#rem-binary-vertices}
 #### Vertices and labels
 
-The [vertices](#def-graph-vertices-edges) of the [binary tree](#def-binary-tree) $\treenodef{x}{L}{R}$ are its root and the vertices of $L$ and of $R$.
-The [empty tree](#def-binary-tree) has no vertices.
-A vertex is a position in the binary tree, such as "the root of the left [subtree](#def-binary-tree)",
+A [vertex](#def-binary-tree) is a position in the [binary tree](#def-binary-tree) $\treenodef{x}{L}{R}$, such as "the root of the left [subtree](#def-binary-tree)",
 and its label is the [element](@mcs:def-element) of the label set at that position.
 
 - The root, the vertices of $L$,

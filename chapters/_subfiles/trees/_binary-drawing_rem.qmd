@@ -6,7 +6,9 @@ the drawing of $L$ below it to the left,
 and the drawing of $R$ below it to the right.
 The root has an [edge](#def-graph-vertices-edges) to the root of each of $L$ and $R$ that is not empty.
 
-The drawing of a binary tree that is not empty is a [rooted tree](#def-rooted-tree) with the same root.
+The drawing of a binary tree that is not empty is a [tree](#def-tree),
+as @lem-binary-drawing shows,<!-- check-forward-crossrefs: allow: the lemma needs the drawing rule that this remark gives -->
+so it is a [rooted tree](#def-rooted-tree) with the same root.
 Each [vertex](#def-graph-vertices-edges) has at most two [children](#def-tree-child): the roots of its [subtrees](#def-binary-tree) that are not empty.
 [Level](#def-tree-level), [height](#def-tree-height), [leaf](#def-tree-leaf),
 and the other words for rooted trees

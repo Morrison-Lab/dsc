@@ -61,19 +61,15 @@ The proofs, the examples and the exercises are new.
 
 {{< slidebreak >}}
 
+{{< include _subfiles/trees/_binary-drawing_lem.qmd >}}
+
+{{< slidebreak >}}
+
 {{< include _subfiles/trees/_binary-drawing_exm.qmd >}}
 
 {{< slidebreak >}}
 
 {{< include _subfiles/trees/_vertex-subtrees_rem.qmd >}}
-
-{{< slidebreak >}}
-
-{{< include _subfiles/trees/_drawing-connected_rem.qmd >}}
-
-{{< slidebreak >}}
-
-{{< include _subfiles/trees/_drawing-no-cycles_rem.qmd >}}
 
 {{< slidebreak >}}
 
