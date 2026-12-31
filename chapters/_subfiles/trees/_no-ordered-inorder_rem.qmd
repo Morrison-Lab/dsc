@@ -1,7 +1,8 @@
 ::: {#rem-no-ordered-inorder}
 #### Inorder needs at most two children
 
-[Inorder](#def-inorder) has no standard meaning for an [ordered rooted tree](#def-ordered-rooted-tree) in which a [vertex](#def-graph-vertices-edges) has more than two [children](#def-tree-child),
+[Inorder](#def-inorder) has no standard meaning for an [ordered rooted tree](#def-ordered-rooted-tree)
+in which a [vertex](#def-graph-vertices-edges) has more than two [children](#def-tree-child),
 since there is no single place for the vertex among them.
 
 :::

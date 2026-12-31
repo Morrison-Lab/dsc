@@ -14,7 +14,7 @@
 ```
 
 `B` is the [binary tree](#def-binary-tree) of @exr-racket-tree,
-which has nine [vertices](#def-binary-tree).
+which has nine [vertices](#def-graph-vertices-edges).
 
 <!-- no-figure: this shows a Racket function and the number it returns -->
 
