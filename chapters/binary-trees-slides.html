@@ -277,7 +277,7 @@
 <div class="quarto-title-authors">
 </div>
 
-  <p class="date">Last modified: 2026-12-30 22:31:40 (PST)</p>
+  <p class="date">Last modified: 2026-12-30 22:39:21 (PST)</p>
 </section>
 <section class="slide level2">
 
@@ -577,9 +577,21 @@ Figure&nbsp;5: The <a href="#/def-binary-tree">binary tree</a> <span class="math
 <p><span class="theorem-title"><strong>Example 6 (Using the bound)</strong></span> &nbsp;</p>
 <ul>
 <li>The <a href="#/def-binary-tree">binary tree</a> <span class="math inline">\(B\)</span> of <a href="#/exm-binary-tree" class="quarto-xref">Example&nbsp;2</a> has size 9 and height 3, and <span class="math inline">\(9 \le 2^{4} - 1 = 15\)</span>, as <a href="#/thm-binary-size" class="quarto-xref">Theorem&nbsp;1</a> says.</li>
-<li>The binary tree <span class="math inline">\({\operatorname{node}\mathopen{}\left(d, {\operatorname{node}\mathopen{}\left(b, {\operatorname{single}\mathopen{}\left(a\right)\mathclose{}}, {\operatorname{single}\mathopen{}\left(c\right)\mathclose{}}\right)\mathclose{}}, {\operatorname{node}\mathopen{}\left(f, {\operatorname{single}\mathopen{}\left(e\right)\mathclose{}}, {\operatorname{single}\mathopen{}\left(g\right)\mathclose{}}\right)\mathclose{}}\right)\mathclose{}}\)</span> (with <span class="math inline">\(\operatorname{single}\)</span> as in <a href="#/rem-single" class="quarto-xref">Remark&nbsp;1</a>) has size 7 and height 2, and <span class="math inline">\(7 = 2^{3} - 1\)</span>, so the bound can be reached. <a href="#/fig-seven-vertices" class="quarto-xref">Figure&nbsp;6</a> draws it.</li>
 <li>A binary tree with 1000 vertices has height at least 9: a binary tree of height at most 8 has at most <span class="math inline">\(2^{9} - 1 = 511\)</span> vertices.</li>
 </ul>
+</div>
+</section>
+<section class="slide level2">
+
+<div id="exm-binary-size-reached" class="theorem example">
+<p><span class="theorem-title"><strong>Example 7 (A binary tree that reaches the bound)</strong></span> With <span class="math inline">\(\operatorname{single}\)</span> as in <a href="#/rem-single" class="quarto-xref">Remark&nbsp;1</a>, let</p>
+<p><span id="eq-binary-size-seven"><span class="math display">\[
+\begin{aligned}S_1 &amp;= {\operatorname{node}\mathopen{}\left(b, {\operatorname{single}\mathopen{}\left(a\right)\mathclose{}}, {\operatorname{single}\mathopen{}\left(c\right)\mathclose{}}\right)\mathclose{}},
+\\ S_2 &amp;= {\operatorname{node}\mathopen{}\left(f, {\operatorname{single}\mathopen{}\left(e\right)\mathclose{}}, {\operatorname{single}\mathopen{}\left(g\right)\mathclose{}}\right)\mathclose{}},
+\\ S &amp;= {\operatorname{node}\mathopen{}\left(d, S_1, S_2\right)\mathclose{}}.
+\end{aligned}
+\tag{11}\]</span></span></p>
+<p>The <a href="#/def-binary-tree">binary tree</a> <span class="math inline">\(S\)</span> has <a href="#/def-binary-size">size</a> 7 and <a href="#/def-binary-height">height</a> 2, and <span class="math inline">\(7 = 2^{3} - 1\)</span>, so <span class="math inline">\(S\)</span> reaches the bound of <a href="#/thm-binary-size" class="quarto-xref">Theorem&nbsp;1</a>. <a href="#/fig-seven-vertices" class="quarto-xref">Figure&nbsp;6</a> draws <span class="math inline">\(S\)</span>.</p>
 <div id="fig-seven-vertices" class="quarto-float quarto-figure quarto-figure-center" alt="A binary tree with three full rows. Row 1 holds d. Row 2 holds b and f. Row 3 holds a and c, below b, and e and g, below f.">
 <figure class="quarto-float quarto-float-fig">
 <figcaption class="quarto-float-caption-top quarto-float-caption quarto-float-fig" id="fig-seven-vertices-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
