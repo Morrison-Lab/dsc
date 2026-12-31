@@ -33,8 +33,10 @@ The proof has three parts.
 ::: {.proof name="continued"}
 
 **1. The [breadth-first search tree](#def-bfs-tree) $S$ has $n - 1$ [edges](#def-graph-vertices-edges).**
-There is one edge $\set{v(u), u}$ for each of the $n - 1$ [vertices](#def-graph-vertices-edges) $u \ne s$,
-where $v(u)$ is marked before $u$.
+Here $n$ is the number of [vertices](#def-graph-vertices-edges) of $G$.
+Each of the $n - 1$ vertices $u \ne s$ gives one edge $\set{v(u), u}$,
+where removing $v(u)$ from the [queue](#def-queue) marks $u$,
+so $v(u)$ is marked before $u$.
 Suppose, for [contradiction](@mcs:def-proof-by-contradiction), that two vertices $u \ne w$ give the same edge.
 Then $w = v(u)$ and $u = v(w)$,
 so $w$ was marked before $u$,
@@ -61,7 +63,8 @@ which is $\texttt{dist}[s]$.
 
 ::: {.proof name="continued"}
 
-For $u \ne s$, the [vertex](#def-graph-vertices-edges) $v(u)$ was marked before $u$.
+For $u \ne s$, let $v(u)$ be the [vertex](#def-graph-vertices-edges) whose removal from the [queue](#def-queue) marks $u$.
+It was marked before $u$.
 By the [induction hypothesis](@mcs:def-strong-induction), the [breadth-first search tree](#def-bfs-tree) $S$ has a [path](#def-graph-path) from $s$ to $v(u)$ of length $\texttt{dist}[v(u)]$,
 whose vertices were marked in the order of the path.
 All of them were marked before $u$,
@@ -80,10 +83,12 @@ which is $\texttt{dist}[u]$ by the pseudocode of [`bfs`](#def-bfs).
 $S$ has a [path](#def-graph-path) from $s$ to every [vertex](#def-graph-vertices-edges),
 and two of these paths, one read backward, give a [walk](#def-walk) between any two vertices.
 So $S$ is [connected](#def-connected).
-It has $n$ vertices and $n - 1$ [edges](#def-graph-vertices-edges),
-so it is a [tree](#def-tree) by @cor-connected-edges.
+$S$ also has all $n$ vertices of $G$ and $n - 1$ [edges](#def-graph-vertices-edges),
+so it is a [tree](#def-tree) by @cor-connected-edges,
+and so a spanning tree of $G$.
 
-With root $s$, the path of length $\texttt{dist}[u]$ is the only path from $s$ to $u$, by @thm-tree-paths.
+Let $u$ be a vertex of $G$, and give $S$ the root $s$.
+The path of length $\texttt{dist}[u]$ is the only path from $s$ to $u$ in $S$, by @thm-tree-paths.
 So the level of $u$ is $\texttt{dist}[u]$,
 which is the distance from $s$ to $u$ by @thm-bfs-distance.
 

@@ -1,7 +1,8 @@
 ::: {#exm-bfs-tree}
 #### A breadth-first search tree of the town graph
 
-Each $u$ in @tbl-bfs-tree-trace gives an [edge](#def-graph-vertices-edges) $\set{v, u}$ of the [breadth-first search tree](#def-bfs-tree) from $a$:
+Each [vertex](#def-graph-vertices-edges) $u$ that @tbl-bfs-tree-trace marks gives an [edge](#def-graph-vertices-edges) $\set{v, u}$ of the [breadth-first search tree](#def-bfs-tree) from $a$,
+where $v$ is the vertex whose removal marks $u$:
 
 $$
 \set{a, b}, \set{a, f}, \set{a, g}, \set{b, c}, \set{f, e}, \set{c, d}.

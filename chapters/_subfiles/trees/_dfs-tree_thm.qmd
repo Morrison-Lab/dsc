@@ -34,9 +34,9 @@ which is impossible.
 **The [depth-first search tree](#def-dfs-tree) $S$ is [connected](#def-connected).**
 We show by [strong induction](@mcs:def-strong-induction) on the order in which the calls start that $S$ has a [walk](#def-walk) from $s$ to each [vertex](#def-graph-vertices-edges) $u$.
 
-- For $s$, the walk is $s$.
-- For $u \ne s$, the call on $u$ is made by the call on $v(u)$,
-  which started earlier.
+- For the starting vertex $s$, the walk is $s$.
+- For $u \ne s$, let $v(u)$ be the vertex whose call makes the call on $u$.
+  The call on $v(u)$ started earlier.
   So $S$ has a walk from $s$ to $v(u)$,
   and the [edge](#def-graph-vertices-edges) $\set{v(u), u}$ extends it to $u$.
 
@@ -49,9 +49,10 @@ Two of these walks, one read backward, give a walk between any two vertices.
 ::: {.proof name="continued"}
 
 The [depth-first search tree](#def-dfs-tree) $S$ is [connected](#def-connected),
-with $n$ [vertices](#def-graph-vertices-edges) and $n - 1$ [edges](#def-graph-vertices-edges),
-so it is a [tree](#def-tree) by @cor-connected-edges.
-It has every vertex of $G$,
-so it is a [spanning tree](#def-spanning-tree) of $G$.
+and it has $n - 1$ [edges](#def-graph-vertices-edges),
+where $n$ is the number of [vertices](#def-graph-vertices-edges) of $G$.
+$S$ has all $n$ vertices,
+so it is a [tree](#def-tree) by @cor-connected-edges,
+and so a [spanning tree](#def-spanning-tree) of $G$.
 
 :::

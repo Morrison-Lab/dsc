@@ -9,8 +9,9 @@ as @thm-bfs-tree says.
 - Level 2 holds $c$ and $e$.
 - Level 3 holds $d$.
 
-This [tree](#def-tree) is a different [spanning tree](#def-spanning-tree) from the one of @exm-spanning-tree:
-it has the [edge](#def-graph-vertices-edges) $\set{a, f}$.
+This breadth-first search tree is a different [spanning tree](#def-spanning-tree) from the [tree](#def-tree) $S$ of @exm-spanning-tree.
+The breadth-first search tree has the [edge](#def-graph-vertices-edges) $\set{a, f}$,
+and $S$ does not.
 
 <!-- no-figure: the example reads a figure that is already on the page -->
 

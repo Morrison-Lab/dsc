@@ -15,7 +15,8 @@ and for $u \ne s$ that call is made by a call `dfs(G, v)` with $v$ adjacent (@de
 ::: proof
 
 **At most one call.**
-Apart from the first call, a call `dfs(G, u)` is made only when the [vertex](#def-graph-vertices-edges) $u$ is not marked,
+Apart from the first call, a call `dfs(G, u)` is made only
+when the [vertex](#def-graph-vertices-edges) $u$ is not marked,
 and every call `dfs(G, u)` marks $u$ before it makes any other call.
 Marks are never removed,
 so $u$ stays marked after the first call on $u$,
@@ -34,8 +35,9 @@ so there is a call on every vertex.
 ::: {.proof name="continued"}
 
 **The call on a [vertex](#def-graph-vertices-edges) $u \ne s$ is made by a call on a vertex [adjacent](#def-adjacent) to $u$.**
-The call on $u$ is not the first call,
-so it is made by a call `dfs(G, v)` while that call goes through the [list](@mcs:def-list) of $v$.
+The first call is on $s$,
+so the call on $u$ is a later one.
+It is made by a call `dfs(G, v)` while that call goes through the [list](@mcs:def-list) of $v$.
 So $u$ is in the list of $v$,
 which means that $u$ is adjacent to $v$.
 
