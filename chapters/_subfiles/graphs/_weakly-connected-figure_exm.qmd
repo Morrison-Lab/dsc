@@ -4,6 +4,8 @@
 @fig-project-steps draws the [directed graph](#def-directed-graph) of @exm-weakly-connected.
 Arrows go both ways between code and test,
 but no arrow leads back from ship.
+So there is no [walk](#def-walk) from ship to any other step,
+and the directed graph is not [strongly connected](#def-strongly-connected).
 
 ::: {#fig-project-steps}
 

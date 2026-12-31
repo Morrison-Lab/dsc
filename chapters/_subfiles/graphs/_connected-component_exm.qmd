@@ -1,14 +1,20 @@
 ::: {#exm-connected-component}
 #### The components of the cut office
 
-The [graph](#def-graph-vertices-edges) $H$ of @exr-cut-cables, drawn in @fig-office-cut, has two [connected components](#def-connected-component):
-the subgraph with vertices $a, b, c$ and the three edges among them,
-and the subgraph with vertices $d, e, f$ and the three edges among them.
-Each of them is connected, and each already has every edge of $H$ between its vertices.
-A connected subgraph of $H$ that contained $a$ and one of $d$, $e$, $f$ would have a walk from $a$ to that vertex,
-and @sol-cut-cables showed that a walk from $a$ in $H$ stays in $\set{a, b, c}$.
-The same argument from $d$ shows that no connected subgraph contains $d$ and one of $a$, $b$, $c$.
+The [graph](#def-graph-vertices-edges) $H$ of @exr-cut-cables, drawn in @fig-office-cut,
+has two [connected components](#def-connected-component):
+the [vertices](#def-graph-vertices-edges) $a, b, c$ with the three [edges](#def-graph-vertices-edges) among them,
+and $d, e, f$ with the three edges among them.
 
-A connected graph, such as the office graph, has one connected component: the whole graph.
+Each is [connected](#def-connected),
+and has every edge of $H$ between its vertices.
+A connected [subgraph](#def-subgraph) of $H$ with $a$ and one of $d, e, f$ would have a [walk](#def-walk) from $a$ to that vertex,
+but [every walk from $a$ in $H$ stays in $\set{a, b, c}$](#sol-cut-cables).
+For the same reason, no connected subgraph has $d$ and one of $a, b, c$.
+
+The office graph is connected,
+so its one connected component is itself.
+
+<!-- no-figure: a check of two subgraphs against a definition -->
 
 :::

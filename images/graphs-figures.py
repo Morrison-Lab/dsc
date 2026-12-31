@@ -144,14 +144,14 @@ edge(ax, PAGES["about"], PAGES["contact"], directed=True, radius=R)
 edge(ax, PAGES["contact"], PAGES["home"], directed=True, radius=R)
 finish(fig, ax, "graphs-web.svg", (-1.6, 4.7), (-1.6, 3.5))
 
-# Three triangles in a row (exm-triangles).
+# Three triangles in a row (exm-triangles-graph).
 fig, ax = plt.subplots(figsize=(5.0, 2.2), dpi=200)
 TRI = {"1": (0, 1.4), "2": (0, 0), "3": (1.3, 0.7), "4": (2.6, 1.4), "5": (3.9, 0.7), "6": (5.2, 1.4), "7": (5.2, 0)}
 for label, xy in TRI.items():
     node(ax, xy, label)
 for u, v in [("1", "2"), ("2", "3"), ("3", "1"), ("3", "4"), ("4", "5"), ("5", "3"), ("5", "6"), ("6", "7"), ("7", "5")]:
     edge(ax, TRI[u], TRI[v])
-finish(fig, ax, "graphs-triangles.png", (-0.6, 5.8), (-0.6, 2.0))
+finish(fig, ax, "graphs-triangles.svg", (-0.6, 5.8), (-0.6, 2.0))
 
 # An envelope (exr-envelope).
 fig, ax = plt.subplots(figsize=(2.8, 3.4), dpi=200)

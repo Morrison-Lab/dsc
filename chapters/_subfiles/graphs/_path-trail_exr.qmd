@@ -1,0 +1,6 @@
+::: {#exr-path-trail}
+#### Paths and trails
+
+Explain why every [path](#def-graph-path) is a [trail](#def-trail).
+
+:::
