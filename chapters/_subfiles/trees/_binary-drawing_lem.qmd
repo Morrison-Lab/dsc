@@ -29,14 +29,15 @@ and the drawings of $L$ and $R$ are connected.
 **The drawing of $T = \treenodef{x}{L}{R}$ has no [cycles](#def-graph-cycle).**
 Each [edge](#def-graph-vertices-edges) of the drawing lies in the drawing of $L$, lies in the drawing of $R$,
 or is one of the edges between the root and the roots of $L$ and $R$.
-The drawings of $L$ and $R$ are [trees](#def-tree),
-so they have no cycles.
+By the [induction hypothesis](@mcs:def-structural-induction), the drawing of each of $L$ and $R$ that is not empty is a [tree](#def-tree),
+so it has no cycles.
 So a cycle would use an edge at the root,
 say the edge to the root of $L$.
 Once around, the cycle would go into the drawing of $L$ and out of it,
 so it would cross between that drawing and the rest at least twice.
 But only one edge crosses,
 and a cycle uses each edge once.
-So there is no cycle.
+So the drawing of $T$ is [connected](#def-connected) and has no cycles,
+which makes it a tree.
 
 :::

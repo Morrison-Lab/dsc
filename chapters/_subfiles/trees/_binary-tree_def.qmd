@@ -14,7 +14,8 @@ is the [recursively defined set](@mcs:def-recursive-set) with these two rules
   whose *left subtree* is $L$,
   and whose *right subtree* is $R$.
 
-The *vertices* of $\treenodef{x}{L}{R}$ are its root and the vertices of $L$ and of $R$.
+The *vertices* of $\treenodef{x}{L}{R}$ are its root, the vertices of $L$, and the vertices of $R$,
+all different even when $L = R$.
 The empty tree has no vertices.
 
 <!-- def-prose-ok: the two rules are the definition, and the second one gives the formula for a binary tree -->
