@@ -1,0 +1,8 @@
+::: {#def-edge-joins}
+#### Joining vertices
+
+<!-- def-prose-ok: the term is a verb for an edge and its endpoints, with no formula of its own -->
+
+An [edge](#def-graph-vertices-edges) of a [graph](#def-graph-vertices-edges) **joins** its [endpoints](#def-graph-vertices-edges).
+
+:::

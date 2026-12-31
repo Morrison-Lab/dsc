@@ -1,0 +1,9 @@
+::: {#def-undirected-graph}
+#### Undirected graph
+
+<!-- def-prose-ok: another name for a graph, whose pair #def-graph-vertices-edges already displays -->
+
+A [graph](#def-graph-vertices-edges) is also called an **undirected graph**,
+to stress that its [edges](#def-graph-vertices-edges) have no direction [@wikipedia_graph_discrete_mathematics].
+
+:::

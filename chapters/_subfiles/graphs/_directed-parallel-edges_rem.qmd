@@ -1,0 +1,8 @@
+::: {#rem-directed-parallel-edges}
+#### Parallel edges in a directed graph
+
+In a [directed graph](#def-directed-graph) $G$,
+two different [edges](#def-graph-vertices-edges) are [parallel edges](#def-parallel-edges) if they start at the same [vertex](#def-graph-vertices-edges) and end at the same vertex.
+When $G$ has no parallel edges, we [denote](@mcs:def-denotes) each edge [from](#def-edge-from-to) $u$ to $v$ by the [ordered pair](@mcs:def-ordered-pair) $(u, v)$.
+
+:::

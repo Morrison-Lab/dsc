@@ -44,6 +44,10 @@ The examples, the exercises and the other proofs are new.
 
 {{< slidebreak >}}
 
+{{< include _subfiles/graphs/_edge-joins_def.qmd >}}
+
+{{< slidebreak >}}
+
 {{< include _subfiles/graphs/_graph_videos.qmd >}}
 
 {{< slidebreak >}}
@@ -84,7 +88,19 @@ The examples, the exercises and the other proofs are new.
 
 {{< slidebreak >}}
 
+{{< include _subfiles/graphs/_undirected-graph_def.qmd >}}
+
+{{< slidebreak >}}
+
 {{< include _subfiles/graphs/_directed-graph_def.qmd >}}
+
+{{< slidebreak >}}
+
+{{< include _subfiles/graphs/_edge-from-to_def.qmd >}}
+
+{{< slidebreak >}}
+
+{{< include _subfiles/graphs/_directed-parallel-edges_rem.qmd >}}
 
 {{< slidebreak >}}
 

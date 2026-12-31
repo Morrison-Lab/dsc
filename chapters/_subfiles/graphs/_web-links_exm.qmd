@@ -2,7 +2,7 @@
 #### Links between web pages
 
 A small website has four pages: home, about, blog and contact.
-@fig-web draws the directed graph (@def-directed-graph) with a vertex for each page and an edge from page $u$ to page $v$ when $u$ links to $v$.
+@fig-web draws the directed graph (@def-directed-graph) with a vertex for each page and an edge [from](#def-edge-from-to) page $u$ to page $v$ when $u$ links to $v$.
 Its edges are
 
 $$

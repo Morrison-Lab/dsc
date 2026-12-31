@@ -1,0 +1,10 @@
+::: {#def-edge-from-to}
+#### Direction of an edge
+
+<!-- def-prose-ok: the term is a phrase about an edge and its two vertices, with no formula of its own -->
+
+If an [edge](#def-graph-vertices-edges) of a [directed graph](#def-directed-graph) starts at $u$ and ends at $v$,
+it goes **from** $u$ to $v$.
+An edge that starts and ends at the same [vertex](#def-graph-vertices-edges) is a [loop](#def-graph-loop).
+
+:::
