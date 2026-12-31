@@ -6,7 +6,7 @@ Vertices and edges, loops and parallel edges, directed graphs, and degree
 
 Published
 
-Last modified: 2026-12-31 11:56:40 (PST)
+Last modified: 2026-12-31 12:13:54 (PST)
 
 What this page builds on in CSCI 201: arrows lead from earlier topics to this page's topics, in bold. A solid arrow joins two CSCI 201 topics in the order the notes teach them. See the [full topic map](https://morrison-lab.github.io/csci201/chapters/topic-map.html).
 
@@ -327,7 +327,7 @@ flowchart TB
 
 > **NOTE:**
 >
-> *Proof*. Let $n$, a number at least $2$, be the number of [vertices](#def-graph-vertices-edges) of a [simple graph](#def-simple-graph). This [graph](#def-graph-vertices-edges) has no [loops](#def-graph-loop) and no [parallel edges](#def-parallel-edges), so the [degree](#def-degree) of a vertex is its number of [neighbors](#def-adjacent). That number is at most $n - 1$, so each degree is one of the $n$ numbers $0, 1, \ldots, n - 1$.
+> *Proof*. Take a [simple graph](#def-simple-graph) with $n$ [vertices](#def-graph-vertices-edges), where $n \ge 2$. The [graph](#def-graph-vertices-edges) has no [loops](#def-graph-loop) and no [parallel edges](#def-parallel-edges), so the [degree](#def-degree) of a vertex is its number of [neighbors](#def-adjacent). That number is at most $n - 1$, so each degree is one of the $n$ numbers $0, 1, \ldots, n - 1$.
 >
 > Since $n \ge 2$, the numbers $0$ and $n - 1$ are different. A vertex of degree $n - 1$ is a neighbor of every other vertex, so no other vertex has degree $0$. So $0$ and $n - 1$ are not both degrees, and the degrees of the $n$ vertices take at most $n - 1$ different values. By [Theorem 9 in Counting (Mathematics for Computational Sciences)](https://morrison-lab.github.io/mcs/chapters/counting.html#thm-pigeonhole), two different vertices have the same degree.
 

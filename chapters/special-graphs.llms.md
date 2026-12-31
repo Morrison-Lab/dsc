@@ -6,7 +6,7 @@ Complete, cycle and bipartite graphs, subgraphs and induced subgraphs, isomorphi
 
 Published
 
-Last modified: 2026-12-31 11:56:40 (PST)
+Last modified: 2026-12-31 12:13:54 (PST)
 
 > **NOTE:**
 >
@@ -40,13 +40,7 @@ Last modified: 2026-12-31 11:56:40 (PST)
 
 > **NOTE:**
 >
-> **Example 1 (The first five complete graphs)** [Figure 1](#fig-complete-small) draws the [complete graphs](#def-complete-graph) $K_1$ to $K_5$. Each has one [edge](../chapters/graphs.llms.md#def-graph-vertices-edges) for each pair of its [vertices](../chapters/graphs.llms.md#def-graph-vertices-edges):
->
-> - $K_1$: a single vertex with no edges.
-> - $K_2$: one edge.
-> - $K_3$: a triangle, with 3 edges.
-> - $K_4$: 6 edges.
-> - $K_5$: 10 edges.
+> **Example 1 (The first five complete graphs)** [Figure 1](#fig-complete-small) draws the [complete graphs](#def-complete-graph) $K_1$ to $K_5$. Each has one [edge](../chapters/graphs.llms.md#def-graph-vertices-edges) between every two of its [vertices](../chapters/graphs.llms.md#def-graph-vertices-edges).
 >
 > [![Five drawings side by side, labeled K 1 to K 5. K 1 is one point. K 2 is two points joined by a line. K 3 is a triangle. K 4 is four points at the corners of a diamond with all six lines between them, the two diagonals crossing. K 5 is five points at the corners of a pentagon with all ten lines between them, forming a five-pointed star inside the pentagon.](../images/graphs-complete-small.svg)](../images/graphs-complete-small.svg "Figure 1: The complete graphs from K_1 up to K_5.")
 >
@@ -54,7 +48,19 @@ Last modified: 2026-12-31 11:56:40 (PST)
 
 > **NOTE:**
 >
-> **Example 2 (The tournament graph)** The graph of [Solution 1](#sol-round-robin), with a vertex for each member and an edge for each game, is a complete graph on 8 vertices, $K_8$ ([Definition 1](#def-complete-graph)).
+> **Example 2 (Counting the edges of small complete graphs)**  
+>
+> The [complete graphs](#def-complete-graph) of [Example 1](#exm-complete-small) have these numbers of [edges](../chapters/graphs.llms.md#def-graph-vertices-edges):
+>
+> - $K_1$: a single [vertex](../chapters/graphs.llms.md#def-graph-vertices-edges) with no edges.
+> - $K_2$: 1 edge.
+> - $K_3$: a triangle, with 3 edges.
+> - $K_4$: 6 edges.
+> - $K_5$: 10 edges.
+
+> **NOTE:**
+>
+> **Example 3 (The tournament graph)** The graph of [Solution 1](#sol-round-robin), with a vertex for each member and an edge for each game, is a complete graph on 8 vertices, $K_8$ ([Definition 1](#def-complete-graph)).
 
 > **NOTE:**
 >
@@ -66,7 +72,7 @@ Last modified: 2026-12-31 11:56:40 (PST)
 
 > **NOTE:**
 >
-> **Example 3 (The first four cycle graphs)** [Figure 2](#fig-cycle-small) draws the [cycle graphs](#def-cycle-graph) $C_3$ to $C_6$. Each has as many [edges](../chapters/graphs.llms.md#def-graph-vertices-edges) as [vertices](../chapters/graphs.llms.md#def-graph-vertices-edges), and every vertex has [degree](../chapters/graphs.llms.md#def-degree) 2.
+> **Example 4 (The first four cycle graphs)** [Figure 2](#fig-cycle-small) draws the [cycle graphs](#def-cycle-graph) $C_3$ to $C_6$. Each has as many [edges](../chapters/graphs.llms.md#def-graph-vertices-edges) as [vertices](../chapters/graphs.llms.md#def-graph-vertices-edges), and every vertex has [degree](../chapters/graphs.llms.md#def-degree) 2.
 >
 > [![Four drawings side by side, labeled C 3 to C 6: a triangle, a square standing on a corner, a pentagon and a hexagon. In each one the points are named v 1, v 2 and so on, clockwise from the top, and each point is joined only to the points before and after it, with the last joined to v 1.](../images/graphs-cycle-small.svg)](../images/graphs-cycle-small.svg "Figure 2: The cycle graphs from C_3 to C_6.")
 >
@@ -74,7 +80,7 @@ Last modified: 2026-12-31 11:56:40 (PST)
 
 > **NOTE:**
 >
-> **Example 4 (A round table)** Nine people sit around a round table. The graph with a vertex for each person, and an edge between each two people who sit next to each other, is a cycle graph on 9 vertices, $C_9$ ([Definition 2](#def-cycle-graph)): going around the table visits each person once, and each person sits next to exactly two others.
+> **Example 5 (A round table)** Nine people sit around a round table. The graph with a vertex for each person, and an edge between each two people who sit next to each other, is a cycle graph on 9 vertices, $C_9$ ([Definition 2](#def-cycle-graph)): going around the table visits each person once, and each person sits next to exactly two others.
 
 > **NOTE:**
 >
@@ -86,17 +92,28 @@ Last modified: 2026-12-31 11:56:40 (PST)
 
 > **NOTE:**
 >
-> **Example 5 (The cube graph is bipartite)** Let $Q_3$ be the graph whose vertices are the eight bit strings of length 3, with an edge between two strings when they differ in exactly one position [\[6\]](#ref-wikipedia_hypercube_graph). For example, $000$ and $010$ are adjacent ([Definition: Adjacent vertices (neighbors)](../chapters/graphs.llms.md#def-adjacent)), but $000$ and $011$ are not. [Figure 3](#fig-cube) draws $Q_3$ as the corners and edges of a cube.
+> **Example 6 (The cube graph)**  
 >
-> Let $V_1$ be the strings with an even number of ones, and $V_2$ the strings with an odd number of ones:
+> Let $Q_3$ be the [graph](../chapters/graphs.llms.md#def-graph-vertices-edges) whose [vertices](../chapters/graphs.llms.md#def-graph-vertices-edges) are the eight bit [strings](https://morrison-lab.github.io/mcs/chapters/recursion.html#def-string) of length 3, with an [edge](../chapters/graphs.llms.md#def-graph-vertices-edges) between two strings when they differ in exactly one position [\[6\]](#ref-wikipedia_hypercube_graph). For example, $000$ and $010$ are [adjacent](../chapters/graphs.llms.md#def-adjacent), but $000$ and $011$ are not.
+
+> **NOTE:**
 >
-> $$V_1 = {\mathopen{}\left\{000, 011, 101, 110\right\}\mathclose{}}, \qquad V_2 = {\mathopen{}\left\{001, 010, 100, 111\right\}\mathclose{}}.$$
+> **Example 7 (The cube graph is bipartite)**  
 >
-> Changing one position of a string changes its number of ones by exactly one, from even to odd or from odd to even. So every edge has one endpoint in $V_1$ and the other in $V_2$, and $Q_3$ is bipartite ([Definition 3](#def-bipartite)).
+> Take the cube [graph](../chapters/graphs.llms.md#def-graph-vertices-edges) $Q_3$ of [Example 6](#exm-cube-graph). Let $V_1$ be the [strings](https://morrison-lab.github.io/mcs/chapters/recursion.html#def-string) with an [even](https://morrison-lab.github.io/mcs/chapters/sets.html#def-even-odd) number of ones, and $V_2$ the strings with an [odd](https://morrison-lab.github.io/mcs/chapters/sets.html#def-odd) number of ones:
 >
-> [![Eight circles labeled with the bit strings of length 3, drawn as an outer square 000, 100, 110, 010 and an inner square 001, 101, 111, 011, with each outer corner joined to the inner corner whose label differs in the last position. Lines join exactly the strings that differ in one position. The strings 000, 011, 101 and 110 are shaded gray, and every line joins a shaded circle to an unshaded one.](../images/graphs-cube.png)](../images/graphs-cube.png "Figure 3: The cube graph Q_3, with the strings in V_1 shaded.")
+> $$V_1 = {\mathopen{}\left\{000, 011, 101, 110\right\}\mathclose{}}, \qquad V_2 = {\mathopen{}\left\{001, 010, 100, 111\right\}\mathclose{}}.
+> \tag{1}$$
 >
-> Figure 3: The cube graph $Q_3$, with the strings in $V_1$ shaded.
+> An [edge](../chapters/graphs.llms.md#def-graph-vertices-edges) [joins](../chapters/graphs.llms.md#def-edge-joins) two strings that differ in exactly one position. Changing one position of a string changes its number of ones by exactly one, from even to odd or from odd to even. So every edge has one [endpoint](../chapters/graphs.llms.md#def-graph-vertices-edges) in $V_1$ and the other in $V_2$, and $Q_3$ is [bipartite](#def-bipartite).
+
+> **NOTE:**
+>
+> **Example 8 (Drawing the cube graph)** [Figure 3](#fig-cube) draws the [graph](../chapters/graphs.llms.md#def-graph-vertices-edges) $Q_3$ of [Example 6](#exm-cube-graph) as a cube. The shaded [strings](https://morrison-lab.github.io/mcs/chapters/recursion.html#def-string) have an [even](https://morrison-lab.github.io/mcs/chapters/sets.html#def-even-odd) number of ones, and form the [set](https://morrison-lab.github.io/mcs/chapters/sets.html#def-set) $V_1$ of [Example 7](#exm-cube-bipartite). Every [edge](../chapters/graphs.llms.md#def-graph-vertices-edges) [joins](../chapters/graphs.llms.md#def-edge-joins) a shaded string to an unshaded one.
+>
+> [![Eight circles labeled with the bit strings of length 3, drawn as an outer square 000, 100, 110, 010 and an inner square 001, 101, 111, 011, with each outer corner joined to the inner corner whose label differs in the last position. Lines join exactly the strings that differ in one position. The strings 000, 011, 101, and 110 are shaded gray, and every line joins a shaded circle to an unshaded one.](../images/graphs-cube.svg)](../images/graphs-cube.svg "Figure 3: The cube graph Q_3, with the strings in V_1 shaded.")
+>
+> Figure 3: The cube [graph](../chapters/graphs.llms.md#def-graph-vertices-edges) $Q_3$, with the [strings](https://morrison-lab.github.io/mcs/chapters/recursion.html#def-string) in $V_1$ shaded.
 
 > **NOTE:**
 >
@@ -104,15 +121,20 @@ Last modified: 2026-12-31 11:56:40 (PST)
 
 > **NOTE:**
 >
-> **Example 6 (Leaving out a computer)** Take the computer $b$ out of the office ([Example: The office graph](../chapters/graphs.llms.md#exm-office-graph)), with its cables ${\mathopen{}\left\{a, b\right\}\mathclose{}}$, ${\mathopen{}\left\{b, c\right\}\mathclose{}}$ and ${\mathopen{}\left\{b, d\right\}\mathclose{}}$. What is left, drawn in [Figure 4](#fig-office-minus-b), is a [subgraph](#def-subgraph) of the office [graph](../chapters/graphs.llms.md#def-graph-vertices-edges), with [vertex](../chapters/graphs.llms.md#def-graph-vertices-edges) set ${\mathopen{}\left\{a, c, d, e, f\right\}\mathclose{}}$ and the five [edges](../chapters/graphs.llms.md#def-graph-vertices-edges)
+> **Example 9 (Leaving out a computer)** Take the computer $b$ out of the [office](../chapters/graphs.llms.md#exm-office-graph), with its cables to $a$, $c$, and $d$. What is left, drawn in [Figure 4](#fig-office-minus-b), is a [subgraph](#def-subgraph) of the office [graph](../chapters/graphs.llms.md#def-graph-vertices-edges), with [vertex](../chapters/graphs.llms.md#def-graph-vertices-edges) set ${\mathopen{}\left\{a, c, d, e, f\right\}\mathclose{}}$ and the five [edges](../chapters/graphs.llms.md#def-graph-vertices-edges)
 >
-> $${\mathopen{}\left\{a, c\right\}\mathclose{}}, {\mathopen{}\left\{c, e\right\}\mathclose{}}, {\mathopen{}\left\{d, e\right\}\mathclose{}}, {\mathopen{}\left\{d, f\right\}\mathclose{}}, {\mathopen{}\left\{e, f\right\}\mathclose{}}.$$
+> $${\mathopen{}\left\{a, c\right\}\mathclose{}}, {\mathopen{}\left\{c, e\right\}\mathclose{}}, {\mathopen{}\left\{d, e\right\}\mathclose{}}, {\mathopen{}\left\{d, f\right\}\mathclose{}}, {\mathopen{}\left\{e, f\right\}\mathclose{}}.
+> \tag{2}$$
 >
-> Taking out $b$ but keeping the edge ${\mathopen{}\left\{b, d\right\}\mathclose{}}$ would not give a subgraph, since one endpoint of that edge would not be a vertex.
->
-> [![Five labeled points: a on the left, c and e along the bottom, d above e, and f on the right. Lines join a to c, c to e, e to d, d to f and e to f, so d, e and f form a triangle.](../images/graphs-office-minus-b.svg)](../images/graphs-office-minus-b.svg "Figure 4: The office graph with computer b and its three cables taken out.")
+> [![Five labeled points: a on the left, c and e along the bottom, d above e, and f on the right. Lines join a to c, c to e, e to d, d to f, and e to f, so d, e, and f form a triangle.](../images/graphs-office-minus-b.svg)](../images/graphs-office-minus-b.svg "Figure 4: The office graph with computer b and its three cables taken out.")
 >
 > Figure 4: The office [graph](../chapters/graphs.llms.md#def-graph-vertices-edges) with computer $b$ and its three cables taken out.
+
+> **NOTE:**
+>
+> **Example 10 (Keeping a cable without its computer)**  
+>
+> Take the computer $b$ out of the office ([Example: The office graph](../chapters/graphs.llms.md#exm-office-graph)), but keep the cable ${\mathopen{}\left\{b, d\right\}\mathclose{}}$. What is left is not a [subgraph](#def-subgraph) of the office [graph](../chapters/graphs.llms.md#def-graph-vertices-edges), since the [endpoint](../chapters/graphs.llms.md#def-graph-vertices-edges) $b$ of that [edge](../chapters/graphs.llms.md#def-graph-vertices-edges) is no longer a [vertex](../chapters/graphs.llms.md#def-graph-vertices-edges). For this reason, [Example 9](#exm-subgraph) takes out all three cables of $b$: ${\mathopen{}\left\{a, b\right\}\mathclose{}}$, ${\mathopen{}\left\{b, c\right\}\mathclose{}}$, and ${\mathopen{}\left\{b, d\right\}\mathclose{}}$.
 
 > **NOTE:**
 >
@@ -131,11 +153,11 @@ Last modified: 2026-12-31 11:56:40 (PST)
 > $$(W, F),
 > \quad\text{where }
 > F = {\mathopen{}\left\{e \in E : \text{every endpoint of } e \text{ is in } W\right\}\mathclose{}}.
-> \tag{1}$$
+> \tag{3}$$
 
 > **NOTE:**
 >
-> **Example 7 (Two subgraphs with the same vertices)** [Figure 5](#fig-induced-subgraph) draws the [office graph](../chapters/graphs.llms.md#exm-office-graph), and then two of its [subgraphs](#def-subgraph), each with vertex set ${\mathopen{}\left\{b, c, d, e\right\}\mathclose{}}$. The middle one is [induced](#def-induced-subgraph), because it has all four [edges](../chapters/graphs.llms.md#def-graph-vertices-edges) of [Solution 2](#sol-four-computers). The right one is not, because it lacks the edge ${\mathopen{}\left\{b, c\right\}\mathclose{}}$.
+> **Example 11 (Two subgraphs with the same vertices)** [Figure 5](#fig-induced-subgraph) draws the [office graph](../chapters/graphs.llms.md#exm-office-graph), and then two of its [subgraphs](#def-subgraph), each with vertex set ${\mathopen{}\left\{b, c, d, e\right\}\mathclose{}}$. The middle one is [induced](#def-induced-subgraph), because it has all four [edges](../chapters/graphs.llms.md#def-graph-vertices-edges) of [Solution 2](#sol-four-computers). The right one is not, because it lacks the edge ${\mathopen{}\left\{b, c\right\}\mathclose{}}$.
 >
 > [![Three drawings side by side. On the left, the office graph, with six vertices a to f and eight edges, has the vertices b, c, d, and e shaded. In the middle, only b, c, d, and e are left, with the four edges bc, bd, ce, and de. On the right, the same four vertices have only the three edges bd, ce, and de.](../images/graphs-induced.svg)](../images/graphs-induced.svg "Figure 5: The office graph, an induced subgraph, and a subgraph on the same four vertices that lacks an edge. Kept vertices are shaded.")
 >
@@ -145,13 +167,14 @@ Last modified: 2026-12-31 11:56:40 (PST)
 
 > **NOTE:**
 >
-> **Exercise 3 (Two descriptions of one network)** Two technicians each describe the cables of a five-computer network. The first names the computers $1$, $2$, $3$, $4$ and $5$ and lists the cables
+> **Exercise 3 (Two descriptions of one network)** Two technicians each describe the cables of a five-computer network. The first names the computers $1$, $2$, $3$, $4$, and $5$, and the second names them $p$, $q$, $r$, $s$, and $t$. They [list](https://morrison-lab.github.io/mcs/chapters/recursion.html#def-list) these cables:
 >
-> $${\mathopen{}\left\{1, 2\right\}\mathclose{}}, {\mathopen{}\left\{2, 3\right\}\mathclose{}}, {\mathopen{}\left\{3, 4\right\}\mathclose{}}, {\mathopen{}\left\{4, 5\right\}\mathclose{}}, {\mathopen{}\left\{5, 1\right\}\mathclose{}}.$$
->
-> The second names the computers $p$, $q$, $r$, $s$ and $t$ and lists the cables
->
-> $${\mathopen{}\left\{p, r\right\}\mathclose{}}, {\mathopen{}\left\{r, t\right\}\mathclose{}}, {\mathopen{}\left\{t, q\right\}\mathclose{}}, {\mathopen{}\left\{q, s\right\}\mathclose{}}, {\mathopen{}\left\{s, p\right\}\mathclose{}}.$$
+> $$\begin{aligned}
+> \text{first:} & \quad {\mathopen{}\left\{1, 2\right\}\mathclose{}}, {\mathopen{}\left\{2, 3\right\}\mathclose{}}, {\mathopen{}\left\{3, 4\right\}\mathclose{}}, {\mathopen{}\left\{4, 5\right\}\mathclose{}}, {\mathopen{}\left\{5, 1\right\}\mathclose{}}
+> \\
+> \text{second:} & \quad {\mathopen{}\left\{p, r\right\}\mathclose{}}, {\mathopen{}\left\{r, t\right\}\mathclose{}}, {\mathopen{}\left\{t, q\right\}\mathclose{}}, {\mathopen{}\left\{q, s\right\}\mathclose{}}, {\mathopen{}\left\{s, p\right\}\mathclose{}}
+> \end{aligned}
+> \tag{4}$$
 >
 > Could the two lists describe the same network, with the computers named differently? If so, say which letter each number could be.
 
@@ -183,21 +206,30 @@ Last modified: 2026-12-31 11:56:40 (PST)
 
 > **NOTE:**
 >
-> **Example 8 (The two networks are isomorphic)** Let $G$ and $H$ be the graphs of the two cable lists in [Exercise 3](#exr-same-network), and let $f$ be the renaming of [Solution 3](#sol-same-network):
+> **Example 12 (The two networks are isomorphic)** Let $G$ and $H$ be the [graphs](../chapters/graphs.llms.md#def-graph-vertices-edges) of the first and second cable [lists](https://morrison-lab.github.io/mcs/chapters/recursion.html#def-list) in [Exercise 3](#exr-same-network). Let $f$ send $1, 2, 3, 4, 5$ to $p, r, t, q, s$, in order.
 >
-> $$f(1) = p, \quad f(2) = r, \quad f(3) = t, \quad f(4) = q, \quad f(5) = s.$$
+> - $f$ is [bijective](../chapters/functions-as-relations.llms.md#def-bijective), since its five values are the five letters.
+> - $f$ sends each [edge](../chapters/graphs.llms.md#def-graph-vertices-edges) of $G$ to an edge of $H$, and [each edge of](#sol-same-network) $H$ comes from one of $G$.
+> - If ${\mathopen{}\left\{f(u), f(v)\right\}\mathclose{}}$ is an edge of $H$, it comes from ${\mathopen{}\left\{u, v\right\}\mathclose{}}$, since $f$ is [injective](../chapters/functions-as-relations.llms.md#def-injective), so $u$ and $v$ are [adjacent](../chapters/graphs.llms.md#def-adjacent) in $G$.
 >
-> $f$ is bijective ([Definition: Bijective function (bijection)](../chapters/functions-as-relations.llms.md#def-bijective)), since it gives the five numbers five different letters. [Solution 3](#sol-same-network) checks that $f$ sends each edge of $G$ to an edge of $H$. For the converse, suppose $f(u)$ and $f(v)$ are adjacent in $H$. The edge ${\mathopen{}\left\{f(u), f(v)\right\}\mathclose{}}$ is one of the five edges of $H$, and each of those is the image of one of the five edges of $G$. Since $f$ is injective, that edge of $G$ is ${\mathopen{}\left\{u, v\right\}\mathclose{}}$, so $u$ and $v$ are adjacent in $G$. So $f$ is an isomorphism ([Definition 6](#def-isomorphism)), and $G \cong H$.
->
-> Both graphs are cycle graphs $C_5$ ([Definition 2](#def-cycle-graph)). The edges of $H$ join its vertices in the order $p, r, t, q, s$, and its alphabetical names hide that order.
+> So $f$ is an [isomorphism](#def-isomorphism), and $G \cong H$.
 
 > **NOTE:**
 >
-> **Example 9 (Drawing the two networks)** [Figure 6](#fig-same-network) draws the [graphs](../chapters/graphs.llms.md#def-graph-vertices-edges) $G$ and $H$ of [Example 8](#exm-same-network), each with its names in order, clockwise from the top. $G$ looks like a pentagon and $H$ looks like a star, but the [isomorphism](#def-isomorphism) of [Example 8](#exm-same-network) sends the [edges](../chapters/graphs.llms.md#def-graph-vertices-edges) of one to the edges of the other.
+> **Example 13 (Drawing the two networks)** [Figure 6](#fig-same-network) draws the [graphs](../chapters/graphs.llms.md#def-graph-vertices-edges) $G$ and $H$ of [Example 12](#exm-same-network), each with its names in order, clockwise from the top. $G$ looks like a pentagon and $H$ looks like a star, but the [isomorphism](#def-isomorphism) of [Example 12](#exm-same-network) sends the [edges](../chapters/graphs.llms.md#def-graph-vertices-edges) of one to the edges of the other.
 >
 > [![Two graphs with five vertices each, placed around a circle. On the left, the vertices 1 to 5 are joined in order to make a pentagon: 1 to 2, 2 to 3, 3 to 4, 4 to 5, and 5 to 1. On the right, the vertices p, q, r, s, and t are joined to make a five-pointed star: p to r, r to t, t to q, q to s, and s to p.](../images/graphs-same-network.svg)](../images/graphs-same-network.svg "Figure 6: Two isomorphic graphs: G on the left and H on the right.")
 >
 > Figure 6: Two [isomorphic](#def-isomorphism) [graphs](../chapters/graphs.llms.md#def-graph-vertices-edges): $G$ on the left and $H$ on the right.
+
+> **NOTE:**
+>
+> **Example 14 (Two cycle graphs with five vertices)**  
+>
+> The [graphs](../chapters/graphs.llms.md#def-graph-vertices-edges) $G$ and $H$ of [Example 12](#exm-same-network) are both [cycle graphs](#def-cycle-graph) $C_5$.
+>
+> - The [edges](../chapters/graphs.llms.md#def-graph-vertices-edges) of $G$ [join](../chapters/graphs.llms.md#def-edge-joins) its [vertices](../chapters/graphs.llms.md#def-graph-vertices-edges) in the order $1, 2, 3, 4, 5$, and then back to $1$.
+> - The edges of $H$ join its vertices in the order $p, r, t, q, s$, and then back to $p$. The alphabetical names hide that order.
 
 > **NOTE:**
 >
@@ -230,13 +262,13 @@ Last modified: 2026-12-31 11:56:40 (PST)
 > **Definition 7 (Graph invariant)** A **graph invariant** is a [function](https://morrison-lab.github.io/mcs/chapters/functions.html#def-function) that assigns a value $I(G)$ to each [simple graph](../chapters/graphs.llms.md#def-simple-graph) $G$, and gives every two [isomorphic](#def-isomorphism) [graphs](../chapters/graphs.llms.md#def-graph-vertices-edges) the same value [\[10\]](#ref-wikipedia_graph_property):
 >
 > $$\text{if } G \cong H, \text{ then } I(G) = I(H).
-> \tag{2}$$
+> \tag{5}$$
 >
 > The value can be a number, a [list](https://morrison-lab.github.io/mcs/chapters/recursion.html#def-list), or the answer to a yes-or-no question.
 
 > **NOTE:**
 >
-> **Example 10 (Four graph invariants, and a label that is not one)**  
+> **Example 15 (Four graph invariants, and a label that is not one)**  
 >
 > [Theorem 1](#thm-isomorphism-invariants) gives four [graph invariants](#def-graph-invariant):
 >
@@ -249,15 +281,24 @@ Last modified: 2026-12-31 11:56:40 (PST)
 
 > **NOTE:**
 >
-> **Example 11 (A path and a star with four vertices are not isomorphic)**  
+> **Example 16 (A path and a star with four vertices are not isomorphic)**  
 >
-> Let $P$ have the vertices $a$, $b$, $c$ and $d$ and the edges ${\mathopen{}\left\{a, b\right\}\mathclose{}}$, ${\mathopen{}\left\{b, c\right\}\mathclose{}}$ and ${\mathopen{}\left\{c, d\right\}\mathclose{}}$. Let $S$ have the vertices $w$, $x$, $y$ and $z$ and the edges ${\mathopen{}\left\{w, x\right\}\mathclose{}}$, ${\mathopen{}\left\{w, y\right\}\mathclose{}}$ and ${\mathopen{}\left\{w, z\right\}\mathclose{}}$. Both have four vertices and three edges. But $w$ has degree 3 in $S$ ([Definition: Degree](../chapters/graphs.llms.md#def-degree)). No vertex of $P$ has degree 3: the degrees in $P$ are $2$, $2$, $1$ and $1$. An isomorphism $f$ from $P$ to $S$ would need a vertex $v$ of $P$ with $f(v) = w$, and then $\deg(v) = \deg(w) = 3$ by [Theorem 1](#thm-isomorphism-invariants). So $P$ and $S$ are not isomorphic.
+> Let $P$ be the [graph](../chapters/graphs.llms.md#def-graph-vertices-edges) with the [vertices](../chapters/graphs.llms.md#def-graph-vertices-edges) $a$, $b$, $c$, and $d$ and the [edges](../chapters/graphs.llms.md#def-graph-vertices-edges) ${\mathopen{}\left\{a, b\right\}\mathclose{}}$, ${\mathopen{}\left\{b, c\right\}\mathclose{}}$, and ${\mathopen{}\left\{c, d\right\}\mathclose{}}$. Let $S$ be the graph with the vertices $w$, $x$, $y$, and $z$ and the edges ${\mathopen{}\left\{w, x\right\}\mathclose{}}$, ${\mathopen{}\left\{w, y\right\}\mathclose{}}$, and ${\mathopen{}\left\{w, z\right\}\mathclose{}}$. Both have four vertices and three edges.
 >
-> To show that two graphs are isomorphic, give an isomorphism and check it. To show that they are not, find a [graph invariant](#def-graph-invariant) on which they differ. Trying every bijection takes too long: four vertices already have $4! = 24$ of them.
+> But $w$ has [degree](../chapters/graphs.llms.md#def-degree) 3 in $S$, and the degrees in $P$ are $1$, $2$, $2$, and $1$. An [isomorphism](#def-isomorphism) $f$ from $P$ to $S$ would need a vertex $v$ of $P$ with $f(v) = w$. Then $v$ would have [the same degree](#thm-isomorphism-invariants) as $w$, which is 3. No vertex of $P$ has degree 3, so $P$ and $S$ are not [isomorphic](#def-isomorphism).
 
 > **NOTE:**
 >
-> *Remark 1* (Equal invariants do not make graphs isomorphic).
+> *Remark 1* (Showing that two graphs are isomorphic, or that they are not).
+>
+> - To show that two [graphs](../chapters/graphs.llms.md#def-graph-vertices-edges) are [isomorphic](#def-isomorphism), give an [isomorphism](#def-isomorphism) and check it, as in [Example 12](#exm-same-network).
+> - To show that they are not, find a [graph invariant](#def-graph-invariant) on which they differ, as in [Example 16](#exm-path-or-star).
+>
+> Trying every [bijection](../chapters/functions-as-relations.llms.md#def-bijective) takes too long: there are already $4! = 24$ bijections between two sets of four [vertices](../chapters/graphs.llms.md#def-graph-vertices-edges).
+
+> **NOTE:**
+>
+> *Remark 2* (Equal invariants do not make graphs isomorphic).
 >
 > Two [graphs](../chapters/graphs.llms.md#def-graph-vertices-edges) can share some [graph invariants](#def-graph-invariant) and still not be [isomorphic](#def-isomorphism). The cycle graph $C_6$ ([Definition 2](#def-cycle-graph)) and a graph made of two triangles with no edge between them each have six vertices, six edges, and every degree equal to 2. But $C_6$ is connected ([Definition: Connected graph](../chapters/walks.llms.md#def-connected)), and the two triangles are not, so by [Theorem 1](#thm-isomorphism-invariants) they are not isomorphic. When the invariants we check all agree, the graphs may or may not be isomorphic, and only an isomorphism shows that they are.
 
@@ -287,25 +328,31 @@ Last modified: 2026-12-31 11:56:40 (PST)
 
 > **NOTE:**
 >
-> **Example 12 (Two adjacency lists)** The adjacency list ([Definition 8](#def-adjacency-list)) of the office graph ([Example: The office graph](../chapters/graphs.llms.md#exm-office-graph)), on the left, and of the web pages ([Example: Links between web pages](../chapters/graphs.llms.md#exm-web-links)), on the right, are
+> **Example 17 (The adjacency list of the office graph)**  
 >
-> | Vertex | Neighbors |
-> |:------:|:---------:|
-> |  $a$   |  $b, c$   |
-> |  $b$   | $a, c, d$ |
-> |  $c$   | $a, b, e$ |
-> |  $d$   | $b, e, f$ |
-> |  $e$   | $c, d, f$ |
-> |  $f$   |  $d, e$   |
+> [Table 1](#tbl-office-adjacency-list) is the [adjacency list](#def-adjacency-list) of the office [graph](../chapters/graphs.llms.md#def-graph-vertices-edges) ([Example: The office graph](../chapters/graphs.llms.md#exm-office-graph)).
 >
-> |  Page   |      Links to       |
-> |:-------:|:-------------------:|
-> |  home   |     about, blog     |
-> |  about  |       contact       |
-> |  blog   | home, blog, contact |
-> | contact |        home         |
+> | [Vertex](../chapters/graphs.llms.md#def-graph-vertices-edges) | $a$ | $b$ | $c$ | $d$ | $e$ | $f$ |
+> |:---|:--:|:--:|:--:|:--:|:--:|:--:|
+> | [Neighbors](../chapters/graphs.llms.md#def-adjacent) | $b, c$ | $a, c, d$ | $a, b, e$ | $b, e, f$ | $c, d, f$ | $d, e$ |
 >
-> In the office graph, each edge ${\mathopen{}\left\{u, v\right\}\mathclose{}}$ appears twice: $v$ is in the list of $u$, and $u$ is in the list of $v$. In the web graph, each edge appears once, in the list of the page where it starts.
+> Table 1: The neighbors of each vertex of the office [graph](../chapters/graphs.llms.md#def-graph-vertices-edges).
+>
+> Each [edge](../chapters/graphs.llms.md#def-graph-vertices-edges) ${\mathopen{}\left\{u, v\right\}\mathclose{}}$ appears twice: $v$ is in the [list](https://morrison-lab.github.io/mcs/chapters/recursion.html#def-list) of $u$, and $u$ is in the list of $v$.
+
+> **NOTE:**
+>
+> **Example 18 (The adjacency list of the web pages)**  
+>
+> [Table 2](#tbl-web-adjacency-list) is the [adjacency list](#def-adjacency-list) of the [directed graph](../chapters/graphs.llms.md#def-directed-graph) of web pages ([Example: Links between web pages](../chapters/graphs.llms.md#exm-web-links)).
+>
+> | Page     |    home     |  about  |        blog         | contact |
+> |:---------|:-----------:|:-------:|:-------------------:|:-------:|
+> | Links to | about, blog | contact | home, blog, contact |  home   |
+>
+> Table 2: The pages that each page links to.
+>
+> Each [edge](../chapters/graphs.llms.md#def-graph-vertices-edges) appears once, in the [list](https://morrison-lab.github.io/mcs/chapters/recursion.html#def-list) of the page where it starts.
 
 > **NOTE:**
 >
@@ -318,7 +365,7 @@ Last modified: 2026-12-31 11:56:40 (PST)
 
 > **NOTE:**
 >
-> **Example 13 (The adjacency matrix of the office graph)** With its vertices in the order $a, b, c, d, e, f$, the office graph ([Example: The office graph](../chapters/graphs.llms.md#exm-office-graph)) has the adjacency matrix ([Definition 9](#def-adjacency-matrix))
+> **Example 19 (The adjacency matrix of the office graph)** With its [vertices](../chapters/graphs.llms.md#def-graph-vertices-edges) in the order $a, b, c, d, e, f$, the [adjacency matrix](#def-adjacency-matrix) of the [office graph](../chapters/graphs.llms.md#exm-office-graph) is
 >
 > $$A_G =
 > \begin{bmatrix}
@@ -333,13 +380,14 @@ Last modified: 2026-12-31 11:56:40 (PST)
 > 0 & 0 & 1 & 1 & 0 & 1
 > \\
 > 0 & 0 & 0 & 1 & 1 & 0
-> \end{bmatrix}.$$
+> \end{bmatrix}.
+> \tag{6}$$
 >
-> Row 2 has a 1 in columns 1, 3 and 4, since the neighbors of $b$ are $a$, $c$ and $d$.
+> The 1s in row 2 mark the [neighbors](../chapters/graphs.llms.md#def-adjacent) of $b$: $a$, $c$, and $d$.
 
 > **NOTE:**
 >
-> **Example 14 (Counting parallel edges)** With its vertices in the order $A, B, C, D$, the bridge graph of [Example: The graph of the bridges of Königsberg](../chapters/graphs.llms.md#exm-konigsberg) has the adjacency matrix ([Definition 9](#def-adjacency-matrix))
+> **Example 20 (Counting parallel edges)** With its [vertices](../chapters/graphs.llms.md#def-graph-vertices-edges) in the order $A, B, C, D$, the bridge [graph](../chapters/graphs.llms.md#def-graph-vertices-edges) of [Example: The graph of the bridges of Königsberg](../chapters/graphs.llms.md#exm-konigsberg) has the [adjacency matrix](#def-adjacency-matrix)
 >
 > $$\begin{bmatrix}
 > 0 & 2 & 2 & 1
@@ -349,13 +397,14 @@ Last modified: 2026-12-31 11:56:40 (PST)
 > 2 & 0 & 0 & 1
 > \\
 > 1 & 1 & 1 & 0
-> \end{bmatrix}.$$
+> \end{bmatrix}.
+> \tag{7}$$
 >
-> The entries 2 count the two parallel edges ([Definition: Parallel edges](../chapters/graphs.llms.md#def-parallel-edges)) between $A$ and $B$ and the two between $A$ and $C$.
+> Each 2 counts two [parallel edges](../chapters/graphs.llms.md#def-parallel-edges), between $A$ and $B$ or between $A$ and $C$.
 
 > **NOTE:**
 >
-> **Example 15 (The adjacency matrix of a directed graph)** With its vertices in the order home, about, blog, contact, the directed graph of [Example: Links between web pages](../chapters/graphs.llms.md#exm-web-links) has the adjacency matrix ([Definition 9](#def-adjacency-matrix))
+> **Example 21 (The adjacency matrix of a directed graph)** With its [vertices](../chapters/graphs.llms.md#def-graph-vertices-edges) in the order home, about, blog, contact, the [directed graph](../chapters/graphs.llms.md#def-directed-graph) of [Example: Links between web pages](../chapters/graphs.llms.md#exm-web-links) has the [adjacency matrix](#def-adjacency-matrix)
 >
 > $$\begin{bmatrix}
 > 0 & 1 & 1 & 0
@@ -365,19 +414,40 @@ Last modified: 2026-12-31 11:56:40 (PST)
 > 1 & 0 & 1 & 1
 > \\
 > 1 & 0 & 0 & 0
-> \end{bmatrix}.$$
+> \end{bmatrix}.
+> \tag{8}$$
 >
-> The entry in row 1 and column 3 is 1, since home links to blog, and so is the entry in row 3 and column 1, since blog links to home. The entry in row 2 and column 1 is 0, since about does not link to home, although home links to about. The 1 in row 3 and column 3 is the loop at blog. This is the matrix of the relation “links to” ([Definition: Matrix of a relation](../chapters/relations.llms.md#def-relation-matrix), [Remark: Relations and directed graphs](../chapters/graphs.llms.md#rem-relation-digraph-graph)).
+> The [matrix of the relation](../chapters/relations.llms.md#def-relation-matrix) “links to” has the same entries ([Remark: Relations and directed graphs](../chapters/graphs.llms.md#rem-relation-digraph-graph)).
 
 > **NOTE:**
 >
-> *Remark 2* (What the adjacency matrix shows). Let $A_G = (a_{ij})$ be the adjacency matrix ([Definition 9](#def-adjacency-matrix)) of $G$.
+> **Example 22 (Reading the matrix of the web pages)**  
 >
-> - If $G$ is a graph, then $a_{ij} = a_{ji}$ for all $i$ and $j$, since an edge with endpoints $v_i$ and $v_j$ has endpoints $v_j$ and $v_i$.
-> - If $G$ is a graph with no loops ([Definition: Loop](../chapters/graphs.llms.md#def-graph-loop)), then row $i$ adds up to $\deg(v_i)$ ([Definition: Degree](../chapters/graphs.llms.md#def-degree)). Some books put 2 on the diagonal for each loop [\[14\]](#ref-wikipedia_adjacency_matrix), which makes the rows add up to the degrees even with loops.
-> - If $G$ is a directed graph, then row $i$ adds up to the out-degree $\deg^+(v_i)$ ([Definition: Out-degree](../chapters/graphs.llms.md#def-out-degree)), and column $i$ adds up to the in-degree $\deg^-(v_i)$ ([Definition: In-degree](../chapters/graphs.llms.md#def-in-degree)).
+> In the [adjacency matrix](#def-adjacency-matrix) of [Example 21](#exm-web-matrix), the [vertices](../chapters/graphs.llms.md#def-graph-vertices-edges) are in the order home, about, blog, contact.
 >
-> An adjacency list ([Definition 8](#def-adjacency-list)) of a graph with no loops has $2 {\mathopen{}\left|E\right|\mathclose{}}$ entries, by [Theorem: The handshake theorem](../chapters/graphs.llms.md#thm-handshake), and an adjacency matrix has $n^2$ entries. When there are few edges, as in [Exercise 4](#exr-list-or-table), the list is shorter. When most pairs of vertices are adjacent, the matrix is about as long, and it answers “are $v_i$ and $v_j$ adjacent?” with a single entry.
+> - **Row 1, column 3:** the entry is 1, since home links to blog.
+> - **Row 3, column 1:** the entry is 1, since blog links to home.
+> - **Row 2, column 1:** the entry is 0, since about does not link to home, although home links to about.
+> - **Row 3, column 3:** the entry is 1, which is the [loop](../chapters/graphs.llms.md#def-graph-loop) at blog.
+
+> **NOTE:**
+>
+> *Remark 3* (What the adjacency matrix shows). Let $A_G = ({a_{i j}})$ be the [adjacency matrix](#def-adjacency-matrix) of $G$, with the [vertices](../chapters/graphs.llms.md#def-graph-vertices-edges) in the order $v_1, \ldots, v_n$.
+>
+> - If $G$ is a [graph](../chapters/graphs.llms.md#def-graph-vertices-edges), then ${a_{i j}} = {a_{j i}}$ [for all](https://morrison-lab.github.io/mcs/chapters/predicates-quantifiers.html#def-universal-quantifier) $i$ and $j$, since an [edge](../chapters/graphs.llms.md#def-graph-vertices-edges) with [endpoints](../chapters/graphs.llms.md#def-graph-vertices-edges) $v_i$ and $v_j$ has endpoints $v_j$ and $v_i$.
+> - If $G$ is a graph with no [loops](../chapters/graphs.llms.md#def-graph-loop), then row $i$ adds up to the [degree](../chapters/graphs.llms.md#def-degree) $\deg(v_i)$.
+> - If $G$ is a [directed graph](../chapters/graphs.llms.md#def-directed-graph), then row $i$ adds up to the [out-degree](../chapters/graphs.llms.md#def-out-degree) of $v_i$, and column $i$ adds up to the [in-degree](../chapters/graphs.llms.md#def-in-degree).
+
+> **NOTE:**
+>
+> *Remark 4* (Another way to count loops in the matrix). Let ${a_{i j}}$ be the entries of the [adjacency matrix](#def-adjacency-matrix) of a [graph](../chapters/graphs.llms.md#def-graph-vertices-edges), with the [vertices](../chapters/graphs.llms.md#def-graph-vertices-edges) in the order $v_1, \ldots, v_n$. A [loop](../chapters/graphs.llms.md#def-graph-loop) at $v_i$ adds 1 to the diagonal entry ${a_{i i}}$, but it adds 2 to the [degree](../chapters/graphs.llms.md#def-degree) of $v_i$. So in a graph with loops, some rows do not add up to the degrees. Some books put 2 on the diagonal for each loop [\[14\]](#ref-wikipedia_adjacency_matrix), which makes every row add up to the degree.
+
+> **NOTE:**
+>
+> *Remark 5* (Choosing an adjacency list or an adjacency matrix). Let $G = (V, E)$ be a [graph](../chapters/graphs.llms.md#def-graph-vertices-edges) with $n$ [vertices](../chapters/graphs.llms.md#def-graph-vertices-edges), no [loops](../chapters/graphs.llms.md#def-graph-loop), and no [parallel edges](../chapters/graphs.llms.md#def-parallel-edges). Its [adjacency list](#def-adjacency-list) has $2 {\mathopen{}\left|E\right|\mathclose{}}$ entries, by [Theorem: The handshake theorem](../chapters/graphs.llms.md#thm-handshake), and its [adjacency matrix](#def-adjacency-matrix) has $n^2$ entries.
+>
+> - When there are few [edges](../chapters/graphs.llms.md#def-graph-vertices-edges), as in [Exercise 4](#exr-list-or-table), the [list](https://morrison-lab.github.io/mcs/chapters/recursion.html#def-list) is shorter.
+> - When most of the possible edges are there, the [matrix](https://morrison-lab.github.io/lads/linear-algebra-matrices.html#def-matrix) is about as long as the list, and a single entry of the matrix says whether two vertices are [adjacent](../chapters/graphs.llms.md#def-adjacent).
 
 # Definitions on this page
 

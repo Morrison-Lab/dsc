@@ -6,7 +6,7 @@ Graphs in Racket, breadth-first search and depth-first search
 
 Published
 
-Last modified: 2026-12-31 11:56:40 (PST)
+Last modified: 2026-12-31 12:13:54 (PST)
 
 What this page builds on in CSCI 201: arrows lead from earlier topics to this page's topics, in bold. A solid arrow joins two CSCI 201 topics in the order the notes teach them. See the [full topic map](https://morrison-lab.github.io/csci201/chapters/topic-map.html).
 
@@ -32,7 +32,7 @@ flowchart TB
 
 > **NOTE:**
 >
-> **Exercise 1 (Looking up a vertex)** In Racket, the adjacency list of the office graph ([Example: Two adjacency lists](../chapters/special-graphs.llms.md#exm-adjacency-list)) can be stored as a list with one list for each vertex, which starts with the vertex and goes on with its neighbors:
+> **Exercise 1 (Looking up a vertex)** In Racket, the adjacency list of the office graph ([Example: The adjacency list of the office graph](../chapters/special-graphs.llms.md#exm-adjacency-list)) can be stored as a list with one list for each vertex, which starts with the vertex and goes on with its neighbors:
 >
 > ``` racket
 > (define office
@@ -141,7 +141,7 @@ flowchart TB
 
 > **NOTE:**
 >
-> **Example 3 (Breadth-first search in the office graph)** Run `bfs` ([Definition 3](#def-bfs)) on the office graph from $a$, with the adjacency list of [Example: Two adjacency lists](../chapters/special-graphs.llms.md#exm-adjacency-list). Each row of the table is one pass through the `while` loop:
+> **Example 3 (Breadth-first search in the office graph)** Run `bfs` ([Definition 3](#def-bfs)) on the office graph from $a$, with the adjacency list of [Example: The adjacency list of the office graph](../chapters/special-graphs.llms.md#exm-adjacency-list). Each row of the table is one pass through the `while` loop:
 >
 > | Removed $v$ | Newly marked $u$, with `dist[u]` | $Q$ after the pass |
 > |:-----------:|:--------------------------------:|:------------------:|
@@ -228,7 +228,7 @@ flowchart TB
 >
 > **Exercise 3 (Exploring as far as you can)** Explore the office graph ([Figure](../chapters/graphs.llms.md#fig-office)) from $a$ by these rules:
 >
-> - from the vertex you are at, go to the first vertex in its list ([Example: Two adjacency lists](../chapters/special-graphs.llms.md#exm-adjacency-list)) that you have not visited yet;
+> - from the vertex you are at, go to the first vertex in its list ([Example: The adjacency list of the office graph](../chapters/special-graphs.llms.md#exm-adjacency-list)) that you have not visited yet;
 > - when every vertex in its list has been visited, go back to the vertex you came from, and go on from there.
 >
 > In what order do you visit the six vertices?

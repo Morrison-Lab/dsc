@@ -340,7 +340,7 @@
 <div class="quarto-title-authors">
 </div>
 
-  <p class="date">Last modified: 2026-12-31 11:56:40 (PST)</p>
+  <p class="date">Last modified: 2026-12-31 12:13:54 (PST)</p>
 </section><section class="slide level2"><!-- Registers the knitr engine for `racket` chunks (tools/racket-engine.R).
 Include it once, near the top of a chapter, before its first racket chunk.
 The paths are relative to chapters/, where knitr runs a chapter's chunks. --><div class="callout callout-note callout-titled callout-style-simple">
@@ -360,7 +360,7 @@ The paths are relative to chapters/, where knitr runs a chapter's chunks. --><di
 <span class="header-section-number">1</span> Graphs in Racket</h1>
 
 </section><section class="slide level2"><div id="exr-racket-assoc" class="theorem exercise">
-<p><span class="theorem-title"><strong>Exercise 1 (Looking up a vertex)</strong></span> In Racket, the adjacency list of the office graph (<a href="../chapters/special-graphs.html#exm-adjacency-list">Example: Two adjacency lists</a>) can be stored as a list with one list for each vertex, which starts with the vertex and goes on with its neighbors:</p>
+<p><span class="theorem-title"><strong>Exercise 1 (Looking up a vertex)</strong></span> In Racket, the adjacency list of the office graph (<a href="../chapters/special-graphs.html#exm-adjacency-list">Example: The adjacency list of the office graph</a>) can be stored as a list with one list for each vertex, which starts with the vertex and goes on with its neighbors:</p>
 <div class="cell">
 <div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb1"><pre class="sourceCode numberSource racket number-lines code-with-copy"><code class="sourceCode racket"><span id="cb1-1"><a aria-label="1"></a><span class="op">(</span><span class="ex">define</span><span class="fu"> office</span></span>
 <span id="cb1-2"><a aria-label="2"></a>  '<span class="op">((</span>a b c<span class="op">)</span></span>
@@ -452,7 +452,7 @@ Figure&nbsp;1: The office graph, with its vertices in columns by their distance 
 <p>Here <span class="math inline">\(Q\)</span> is a queue (<a href="#/def-queue" class="quarto-xref">Definition&nbsp;2</a>), and <code>dist[u]</code> is a label that the algorithm gives to <span class="math inline">\(u\)</span> when it marks <span class="math inline">\(u\)</span>.</p>
 </div>
 </section><section class="slide level2"><div id="exm-bfs-trace" class="theorem example">
-<p><span class="theorem-title"><strong>Example 3 (Breadth-first search in the office graph)</strong></span> Run <code>bfs</code> (<a href="#/def-bfs" class="quarto-xref">Definition&nbsp;3</a>) on the office graph from <span class="math inline">\(a\)</span>, with the adjacency list of <a href="../chapters/special-graphs.html#exm-adjacency-list">Example: Two adjacency lists</a>. Each row of the table is one pass through the <code>while</code> loop:</p>
+<p><span class="theorem-title"><strong>Example 3 (Breadth-first search in the office graph)</strong></span> Run <code>bfs</code> (<a href="#/def-bfs" class="quarto-xref">Definition&nbsp;3</a>) on the office graph from <span class="math inline">\(a\)</span>, with the adjacency list of <a href="../chapters/special-graphs.html#exm-adjacency-list">Example: The adjacency list of the office graph</a>. Each row of the table is one pass through the <code>while</code> loop:</p>
 <table class="caption-top">
 <thead><tr class="header">
 <th style="text-align: center;">Removed <span class="math inline">\(v\)</span>
@@ -555,7 +555,7 @@ Figure&nbsp;1: The office graph, with its vertices in columns by their distance 
 </section><section class="slide level2"><div id="exr-follow-first" class="theorem exercise">
 <p><span class="theorem-title"><strong>Exercise 3 (Exploring as far as you can)</strong></span> Explore the office graph (<a href="../chapters/graphs.html#fig-office">Figure</a>) from <span class="math inline">\(a\)</span> by these rules:</p>
 <ul>
-<li>from the vertex you are at, go to the first vertex in its list (<a href="../chapters/special-graphs.html#exm-adjacency-list">Example: Two adjacency lists</a>) that you have not visited yet;</li>
+<li>from the vertex you are at, go to the first vertex in its list (<a href="../chapters/special-graphs.html#exm-adjacency-list">Example: The adjacency list of the office graph</a>) that you have not visited yet;</li>
 <li>when every vertex in its list has been visited, go back to the vertex you came from, and go on from there.</li>
 </ul>
 <p>In what order do you visit the six vertices?</p>
