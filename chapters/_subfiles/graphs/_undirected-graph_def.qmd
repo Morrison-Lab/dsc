@@ -4,6 +4,7 @@
 <!-- no-figure: the office graph example above draws an undirected graph -->
 
 An **undirected graph** is a [graph](#def-graph-vertices-edges);
-the longer name stresses that its [edges](#def-graph-vertices-edges) have no direction.
+the longer name stresses that its [edges](#def-graph-vertices-edges) have no direction
+[@wiktionary_undirected_graph].
 
 :::
