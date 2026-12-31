@@ -6,7 +6,7 @@ Complete, cycle and bipartite graphs, subgraphs and induced subgraphs, isomorphi
 
 Published
 
-Last modified: 2026-12-31 12:13:54 (PST)
+Last modified: 2026-12-31 12:27:58 (PST)
 
 > **NOTE:**
 >
@@ -208,7 +208,7 @@ Last modified: 2026-12-31 12:13:54 (PST)
 >
 > **Example 12 (The two networks are isomorphic)** Let $G$ and $H$ be the [graphs](../chapters/graphs.llms.md#def-graph-vertices-edges) of the first and second cable [lists](https://morrison-lab.github.io/mcs/chapters/recursion.html#def-list) in [Exercise 3](#exr-same-network). Let $f$ send $1, 2, 3, 4, 5$ to $p, r, t, q, s$, in order.
 >
-> - $f$ is [bijective](../chapters/functions-as-relations.llms.md#def-bijective), since its five values are the five letters.
+> - $f$ is [bijective](../chapters/functions-as-relations.llms.md#def-bijective), since its five values are the letters $p$ to $t$.
 > - $f$ sends each [edge](../chapters/graphs.llms.md#def-graph-vertices-edges) of $G$ to an edge of $H$, and [each edge of](#sol-same-network) $H$ comes from one of $G$.
 > - If ${\mathopen{}\left\{f(u), f(v)\right\}\mathclose{}}$ is an edge of $H$, it comes from ${\mathopen{}\left\{u, v\right\}\mathclose{}}$, since $f$ is [injective](../chapters/functions-as-relations.llms.md#def-injective), so $u$ and $v$ are [adjacent](../chapters/graphs.llms.md#def-adjacent) in $G$.
 >
@@ -291,8 +291,8 @@ Last modified: 2026-12-31 12:13:54 (PST)
 >
 > *Remark 1* (Showing that two graphs are isomorphic, or that they are not).
 >
-> - To show that two [graphs](../chapters/graphs.llms.md#def-graph-vertices-edges) are [isomorphic](#def-isomorphism), give an [isomorphism](#def-isomorphism) and check it, as in [Example 12](#exm-same-network).
-> - To show that they are not, find a [graph invariant](#def-graph-invariant) on which they differ, as in [Example 16](#exm-path-or-star).
+> - **[Isomorphic](#def-isomorphism):** to show that two [graphs](../chapters/graphs.llms.md#def-graph-vertices-edges) are isomorphic, give an [isomorphism](#def-isomorphism) and check it, as in [Example 12](#exm-same-network).
+> - **Not isomorphic:** to show that they are not, find a [graph invariant](#def-graph-invariant) on which they differ, as in [Example 16](#exm-path-or-star).
 >
 > Trying every [bijection](../chapters/functions-as-relations.llms.md#def-bijective) takes too long: there are already $4! = 24$ bijections between two sets of four [vertices](../chapters/graphs.llms.md#def-graph-vertices-edges).
 
