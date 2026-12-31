@@ -7,8 +7,10 @@
 
 ![](../images/automata-110.svg){fig-alt="Four circles in a row labeled p0, p1, p2 and p3.
 An arrow from the left, starting at no circle, points to p0.
-A curved arrow labeled 1 goes from p0 to p1, and a curved arrow labeled 0 goes from p1 back to p0.
-A straight arrow labeled 1 goes from p1 to p2, and a straight arrow labeled 0 goes from p2 to p3.
+A curved arrow labeled 1 goes from p0 to p1,
+and a curved arrow labeled 0 goes from p1 back to p0.
+A straight arrow labeled 1 goes from p1 to p2,
+and a straight arrow labeled 0 goes from p2 to p3.
 p0 has a loop labeled 0, p2 has a loop labeled 1, and p3, a double circle, has a loop labeled 0,1." width="75%"}
 
 The DFA $W$, which accepts the strings that contain $\mathtt{110}$.
