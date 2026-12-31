@@ -2,7 +2,9 @@
 #### The graph of a length function
 
 Let the [function](@mcs:def-function) $\len_K : K \to \nonnegints$ give the length of each word of the set $K$ of @exr-same-length,
-so $\len_K(\text{let}) = 3$.
+so $\len_K(a) = \lenf{a}$ for each word $a$,
+as in @exm-same-length.
+For example, $\len_K(\text{let}) = 3$.
 Its [domain](@mcs:def-domain) is $K$,
 and its [codomain](@mcs:def-codomain) is the set of [non-negative integers](@mcs:def-nonnegative-integers).
 Its [graph](@mcs:def-graph) is the set of six [pairs](@mcs:def-ordered-pair)

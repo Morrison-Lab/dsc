@@ -11,7 +11,7 @@ Store [the relation "beats"](#exm-beats) as a [list](@mcs:def-list) of [pairs](@
         (list 'paper 'rock)))
 ```
 
-[`count-outputs`](#exm-racket-count-outputs) finds one output for each [element](@mcs:def-element) of $G$:
+[`count-outputs`](#exm-racket-count-outputs) counts one output for each [element](@mcs:def-element) of $G$:
 
 ```{racket}
 #| code-fold: show

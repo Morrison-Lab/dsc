@@ -5,11 +5,14 @@ By the [contrapositive](@mcs:def-contrapositive) of its definition,
 a [function](@mcs:def-function) is [injective](#def-injective) [exactly when](@mcs:def-iff) different inputs always give different outputs.
 
 - The function $\len_K$ of @exm-graph-length is not injective,
-  since $\len_K(\text{cond}) = \len_K(\text{list})$ but $\text{cond} \ne \text{list}$.
+  since $\len_K(\text{cond})$ and $\len_K(\text{list})$ are both 4,
+  but $\text{cond} \ne \text{list}$.
 - Let $\len : \set{0, 1}^* \to \nonnegints$ give the length of a [string](@mcs:def-string),
-  its number of symbols.
+  its number of symbols,
+  as for [the length of a list](@mcs:def-list-length).
   This function is not injective,
-  since $\lenf{01} = \lenf{10}$ but $01 \ne 10$.
+  since $\lenf{01}$ and $\lenf{10}$ are both 2,
+  but $01 \ne 10$.
 
 <!-- no-figure: exm-injective-figure draws the first of these functions -->
 

@@ -1,8 +1,9 @@
 ::: {#exm-racket-function}
 #### Checking for one output per input in Racket
 
-`function?` uses [`for/and`](#rem-racket-for-and) to check that each [element](@mcs:def-element) of the [list](@mcs:def-list) `A` has exactly one output,
-which is [the condition for a relation to be the graph of a function](#thm-function-relation):
+With [`count-outputs`](#exm-racket-count-outputs) and [`for/and`](#rem-racket-for-and),
+`function?` checks [the condition for a relation `R` to be the graph of a function](#thm-function-relation):
+each [element](@mcs:def-element) of the [list](@mcs:def-list) `A` has exactly one output.
 
 ```{racket}
 #| code-fold: show
@@ -11,7 +12,7 @@ which is [the condition for a relation to be the graph of a function](#thm-funct
     (= (count-outputs R a) 1)))
 ```
 
-It returns `#t` for "beats",
+It returns `#t` for [the list `beats`](#exm-racket-beats-counts),
 as @exm-function-or-not found:
 
 ```{racket}
