@@ -1,13 +1,19 @@
 ::: {#sol-door-presses}
 
-Follow the door one action at a time:
+Follow the door one action at a time, with the action above each arrow:
 
-| action | | `o` | `l` | `c` | `l` | `o` | `u` | `o` |
-|:---|:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|
-| condition | closed | open | open | closed | locked | locked | closed | open |
+$$
+\ba
+\text{closed}
+&\xrightarrow{\mathtt{o}} \text{open} \xrightarrow{\mathtt{l}} \text{open} \xrightarrow{\mathtt{c}} \text{closed}
+\\&\xrightarrow{\mathtt{l}} \text{locked} \xrightarrow{\mathtt{o}} \text{locked} \xrightarrow{\mathtt{u}} \text{closed} \xrightarrow{\mathtt{o}} \text{open}.
+\ea
+$$ {#eq-door-presses-steps}
 
-The first `l` does nothing, because the door is open,
-and the second `o` does nothing, because the door is locked.
+The first `l` does nothing,
+because the door is open.
+The second `o` does nothing,
+because the door is locked.
 At the end the door is open.
 
 :::

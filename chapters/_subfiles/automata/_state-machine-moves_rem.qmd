@@ -1,0 +1,8 @@
+::: {#rem-state-machine-moves}
+#### Reading the transition function
+
+When a [state machine](#def-state-machine) with transition function $\delta$ is in state $s$ and reads the input $x$,
+it moves to the state $\delta(s, x)$.
+So $\delta$ gives one next state for each [ordered pair](@mcs:def-ordered-pair) $(s, x)$ in the [Cartesian product](@mcs:def-cartesian-product) $S \times \Sigma$ of the states and the inputs.
+
+:::

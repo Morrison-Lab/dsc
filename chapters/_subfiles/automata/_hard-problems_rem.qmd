@@ -1,0 +1,13 @@
+::: {#rem-hard-problems}
+#### A question for each of the first two parts
+
+- **Computability.**
+  No program can [decide](@acc:def-decidable), for every program $P$ and input $I$, whether $P$ stops on the input $I$.
+  This question is the [halting problem](@acc:def-halting-problem) [@wikipedia_halting_problem].
+- **Complexity.**
+  The [P versus NP problem](@acc:rem-p-vs-np) [@wikipedia_p_versus_np_problem] asks whether every problem whose answers can be checked quickly can also be solved quickly.
+  No one had answered it as of 2026.
+
+<!-- one-point-remark-ok: one point, a well-known question from each of two fields -->
+
+:::

@@ -1,0 +1,7 @@
+::: {#rem-state-machine-names}
+#### Names for these machines vary
+
+Names and [tuples](@mcs:def-tuple) for [state machines](#def-state-machine) vary between sources.
+The finite-state machines of [@wikipedia_finite_state_machine] also carry a [set](@mcs:def-set) of final states in the tuple.
+
+:::

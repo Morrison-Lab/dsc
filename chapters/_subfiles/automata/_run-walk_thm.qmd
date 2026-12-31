@@ -19,20 +19,30 @@ $$ {#eq-run-walk}
 
 ::: proof
 
-Let $r_0, \ldots, r_n$ be the run of $M$ on $w$ from $s$.
+Let $r_0, \ldots, r_n$ be the [run](#def-run) of $M$ on $w$ from $s$.
 
 **There is such a walk.**
 For each $i = 1, \ldots, n$, the state diagram has an edge $e_i$ from $r_{i - 1}$ to $\delta(r_{i - 1}, x_i) = r_i$, labeled $x_i$.
 So $r_0, e_1, r_1, \ldots, e_n, r_n$ is a walk from $r_0 = s$ whose edges are labeled $x_1, \ldots, x_n$.
 
-**There is only one.**
-Let $v_0, e_1, v_1, \ldots, e_n, v_n$ be any walk from $s$ with each $e_i$ labeled $x_i$.
-We show, by induction (@mcs:def-proof-by-induction) on $k$, that $v_k = r_k$ for $k = 0, \ldots, n$.
+:::
+
+{{< slidebreak >}}
+
+::: {.proof name="continued"}
+
+**There is only one such [walk](#def-walk).**
+Let $r_0, \ldots, r_n$ be the [run](#def-run) of $M$ on $w = x_1 \cdots x_n$ from $s$,
+and let $v_0, e_1, v_1, \ldots, e_n, v_n$ be any walk from $s$ with each [edge](#def-directed-graph) $e_i$ labeled $x_i$.
+We show, by [induction](@mcs:def-proof-by-induction) on $k$, that $v_k = r_k$ for $k = 0, \ldots, n$.
+
 For $k = 0$, $v_0 = s = r_0$.
+
 Suppose $v_{k - 1} = r_{k - 1}$ for some $k$ with $1 \le k \le n$.
 The edge $e_k$ starts at $v_{k - 1} = r_{k - 1}$ and is labeled $x_k$,
-and the only such edge in the state diagram goes to $\delta(r_{k - 1}, x_k) = r_k$.
+and the only such edge in the [state diagram](#def-state-diagram) goes to $\delta(r_{k - 1}, x_k) = r_k$.
 So $v_k = r_k$.
-The edge $e_k$ is that one edge, so the edges of the two walks are the same too.
+The edge $e_k$ is that one edge,
+so the edges of the two walks are the same too.
 
 :::

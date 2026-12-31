@@ -1,29 +1,22 @@
 ::: {#sol-door-run}
 
-The sequence starts with closed,
-and each later condition is $\delta$ of the condition before it and the action:
+Start at closed in @fig-door,
+and follow the arrow labeled with each action:
 
 $$
 \ba
-\delta(\text{closed}, \mathtt{l}) &= \text{locked},
-\\
-\delta(\text{locked}, \mathtt{o}) &= \text{locked},
-\\
-\delta(\text{locked}, \mathtt{u}) &= \text{closed},
-\\
-\delta(\text{closed}, \mathtt{o}) &= \text{open},
-\\
-\delta(\text{open}, \mathtt{l}) &= \text{open}.
+\text{closed}
+&\xrightarrow{\mathtt{l}} \text{locked} \xrightarrow{\mathtt{o}} \text{locked} \xrightarrow{\mathtt{u}} \text{closed}
+\\&\xrightarrow{\mathtt{o}} \text{open} \xrightarrow{\mathtt{l}} \text{open}.
 \ea
-$$
+$$ {#eq-door-run-steps}
 
-So the sequence is
+The whole sequence is
 
 $$
-\text{closed}, \text{locked}, \text{locked}, \text{closed}, \text{open}, \text{open}:
-$$
+\text{closed}, \text{locked}, \text{locked}, \text{closed}, \text{open}, \text{open},
+$$ {#eq-door-run-sequence}
 
 six conditions for five actions.
-In @fig-door, they are the states met by following, from closed, the arrows labeled $\mathtt{l}$, $\mathtt{o}$, $\mathtt{u}$, $\mathtt{o}$ and $\mathtt{l}$ in turn.
 
 :::

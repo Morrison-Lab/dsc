@@ -1,0 +1,25 @@
+::: {#exm-extended-transition-value}
+#### Evaluating the extended transition function
+
+For the door, put $\delta^*(\text{closed}, \lambda) = \text{closed}$ into @eq-extended-transition-unfold,
+and evaluate from the inside out:
+
+$$
+\ba
+\delta^*(\text{closed}, \mathtt{lou})
+&= \delta\paren{\delta\paren{\delta(\text{closed}, \mathtt{l}), \mathtt{o}}, \mathtt{u}}
+&& \text{(base case)}
+\\&= \delta\paren{\delta(\text{locked}, \mathtt{o}), \mathtt{u}}
+&& \text{(value of } \delta \text{)}
+\\&= \delta(\text{locked}, \mathtt{u})
+&& \text{(value of } \delta \text{)}
+\\&= \text{closed}.
+&& \text{(value of } \delta \text{)}
+\ea
+$$ {#eq-extended-transition-value}
+
+So reading $\mathtt{lou}$ from closed ends at closed.
+
+<!-- no-figure: the example is a computation with a recursive definition -->
+
+:::

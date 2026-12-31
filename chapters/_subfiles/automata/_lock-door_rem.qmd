@@ -1,0 +1,18 @@
+::: {#rem-lock-door}
+#### A door with a lock
+
+Take a door that is always closed, open, or locked.
+Four actions can be done to it:
+
+- `o` pushes a closed door open;
+- `c` shuts an open door;
+- `l` turns the key to lock a closed door;
+- `u` turns the key back,
+  so that a locked door is closed.
+
+In every other case, the action does nothing:
+for a locked door, `o` does not open it.
+
+<!-- one-point-remark-ok: one point, the rules of the door that this page studies -->
+
+:::
