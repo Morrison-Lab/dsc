@@ -6,6 +6,6 @@ A [tree](#def-tree) with 5 vertices has 4 edges, by @thm-tree-edges,
 so $H$ is not a tree.
 The count rules out a tree without finding the [cycle](#def-graph-cycle) in $H$.
 
-<!-- no-figure: the example reads a figure that is already on the page -->
+<!-- no-figure: the example only counts the vertices and edges of a graph drawn on the Trees page -->
 
 :::
