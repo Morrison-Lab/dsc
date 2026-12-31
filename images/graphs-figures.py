@@ -102,7 +102,7 @@ for u, v in OFFICE_EDGES:
     edge(ax, LEVELS[u], LEVELS[v])
 for k, x in enumerate([0, 1.8, 3.6, 5.4]):
     ax.text(x, -0.85, f"distance {k}", ha="center", fontsize=10)
-finish(fig, ax, "graphs-office-levels.png", (-0.8, 6.2), (-1.1, 2.6))
+finish(fig, ax, "graphs-office-levels.svg", (-0.8, 6.2), (-1.1, 2.6))
 
 # A loop and two parallel edges (exm-loop-parallel).
 fig, ax = plt.subplots(figsize=(4.6, 1.8), dpi=200)

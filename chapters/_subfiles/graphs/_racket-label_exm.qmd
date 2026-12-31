@@ -1,0 +1,19 @@
+::: {#exm-racket-label}
+#### Labeling vertices in Racket
+
+`(label vs d)` returns a [list](@mcs:def-list) with `(list u d)` for each [vertex](#def-graph-vertices-edges) `u` of the list `vs`,
+as in the list `dist` of @exm-racket-unmarked:
+
+```{racket}
+#| code-fold: show
+(define (label vs d)
+  (if (empty? vs)
+      empty
+      (cons (list (first vs) d) (label (rest vs) d))))
+
+(label '(b c) 1)
+```
+
+<!-- no-figure: this shows a Racket function and the list it returns -->
+
+:::

@@ -1,0 +1,19 @@
+::: {#exm-racket-degree-sum}
+#### Adding up the degrees in Racket
+
+`(for/sum ([x L]) body)` adds up the values of `body` for each [element](@mcs:def-element) `x` of the [list](@mcs:def-list) `L`.
+With `office` from @exm-racket-office and `degree` from @exm-racket-neighbors,
+this code adds up the [degrees](#def-degree) of the six [vertices](#def-graph-vertices-edges).
+
+```{racket}
+#| code-fold: show
+(for/sum ([row office])
+  (degree office (first row)))
+```
+
+The office [graph](#def-graph-vertices-edges) has 8 [edges](#def-graph-vertices-edges),
+and [the sum of the degrees is twice the number of edges](#thm-handshake).
+
+<!-- no-figure: this shows Racket code and the sum it returns -->
+
+:::

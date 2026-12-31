@@ -1,0 +1,25 @@
+::: {#exm-racket-office}
+#### An adjacency list in Racket
+
+In Racket, the [adjacency list](#def-adjacency-list) of the [office](#exm-office-graph) [graph](#def-graph-vertices-edges) can be stored as a [list](@mcs:def-list) with one list for each [vertex](#def-graph-vertices-edges):
+the vertex, and then its [neighbors](#def-adjacent).
+
+```{racket}
+#| code-fold: show
+(define office
+  '((a b c)
+    (b a c d)
+    (c a b e)
+    (d b e f)
+    (e c d f)
+    (f d e)))
+
+(first office)
+```
+
+The quote `'` makes Racket read what follows as data,
+so `'(a b c)` is the same list as `(list 'a 'b 'c)`.
+
+<!-- no-figure: this shows how to store a table in Racket -->
+
+:::

@@ -1,10 +1,15 @@
 ::: {#def-bfs}
 #### Breadth-first search
 
-Let $G$ be a graph (@def-graph-vertices-edges) or a directed graph (@def-directed-graph) with no parallel edges (@def-parallel-edges),
-given by an adjacency list (@def-adjacency-list), and let $s$ be a vertex of $G$.
-**[Breadth-first search](https://en.wiktionary.org/wiki/breadth-first_search)** [@wikipedia_breadth_first_search] from $s$ is the algorithm (@mcs:def-algorithm) `bfs`,
-written in the pseudocode of @mcs:rem-pseudocode:
+<!-- def-prose-ok: an algorithm, which the pseudocode states, with no formula of its own -->
+
+Let $s$ be a [vertex](#def-graph-vertices-edges) of a [graph](#def-graph-vertices-edges) or [directed graph](#def-directed-graph) $G$ with no [parallel edges](#def-parallel-edges),
+given by an [adjacency list](#def-adjacency-list).
+**Breadth-first search** from $s$ is the [algorithm](@mcs:def-algorithm) `bfs`,
+which keeps a [queue](#def-queue) $Q$ and gives each vertex $u$ that it marks a label `dist[u]`
+[@wiktionary_breadth_first_search;
+@wikipedia_breadth_first_search].
+It is in [pseudocode](@mcs:rem-pseudocode):
 
 ```text
 procedure bfs(G, s)
@@ -17,8 +22,5 @@ procedure bfs(G, s)
                 mark u, and set dist[u] := dist[v] + 1
                 add u to the back of Q
 ```
-
-Here $Q$ is a queue (@def-queue),
-and `dist[u]` is a label that the algorithm gives to $u$ when it marks $u$.
 
 :::

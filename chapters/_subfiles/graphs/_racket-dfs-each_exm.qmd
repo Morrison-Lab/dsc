@@ -1,0 +1,25 @@
+::: {#exm-racket-dfs-each}
+#### Marking the neighbors in Racket
+
+A Racket version of [`dfs`](#def-dfs) can keep the [list](@mcs:def-list) `marked` of the [vertices](#def-graph-vertices-edges) marked so far, in order.
+`dfs-from` marks `v` and goes through its [neighbors](#def-adjacent),
+which it gets from `neighbors` of @exm-racket-neighbors.
+`dfs-each` goes through a list `vs` of vertices,
+and calls `dfs-from` on each one that is not marked yet.
+
+```{racket}
+#| code-fold: show
+(define (dfs-from G v marked)
+  (dfs-each G (neighbors G v) (append marked (list v))))
+
+(define (dfs-each G vs marked)
+  (if (empty? vs)
+      marked
+      (if (member (first vs) marked)
+          (dfs-each G (rest vs) marked)
+          (dfs-each G (rest vs) (dfs-from G (first vs) marked)))))
+```
+
+<!-- no-figure: this shows Racket functions -->
+
+:::
