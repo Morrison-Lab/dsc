@@ -30,15 +30,13 @@ Authoritative style guides:
   `cross-page-refs: fallbacks:` in `_quarto.yml` is empty
   (mds was a submodule until [dsc#64](https://github.com/Morrison-Lab/dsc/issues/64))
 - `chapters/<page>.qmd` --- one page per topic, a spine of headings, slide breaks and includes.
-  The pages form four chapters (called modules until [dsc#151](https://github.com/Morrison-Lab/dsc/issues/151)), each with its own sidebar section and navbar menu:
+  The pages form four modules, each with its own sidebar section and navbar menu:
   Relations; Graphs; Trees; and State Machines and Finite Automata.
   [They follow the order the CSCI 201 calendar teaches them in (dsc#73)](https://github.com/Morrison-Lab/dsc/issues/73);
-  the Planar Graphs page comes right after the Trees chapter as a page of its own, because its proofs use the edge count of a tree;
-  each chapter's first page keeps the address of the mcs chapter page it was split from (`relations`, `graphs`, `trees`, `automata`),
+  the Planar Graphs page comes right after the Trees module as a page of its own, because its proofs use the edge count of a tree;
+  each module's first page keeps the address of the chapter it was split from (`relations`, `graphs`, `trees`, `automata`),
   and `anchor-landing.html` sends an old link to an id that moved to a later page on to that page.
-  A chapter's units live in `chapters/_subfiles/<module>/`, one div per file named `_<stem>_<type>.qmd`;
-  the folder names, page addresses, and heading ids stay as they were.
-  Call these groups chapters in reader-facing text, never modules.
+  A module's units live in `chapters/_subfiles/<module>/`, one div per file named `_<stem>_<type>.qmd`.
   A page's racket chunks replay only that page's earlier chunks, so each page defines what its Racket code uses
 - `_extensions/Morrison-Lab/qwx/` --- the lab's shared filters, from [`Morrison-Lab/qwx`](https://github.com/Morrison-Lab/qwx) (do not edit them here;
   fix them in qwx, and the weekly file sync (`.github/workflows/sync-site-scaffolding.yml`) brings the change here;

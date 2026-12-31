@@ -82,7 +82,7 @@ website:
           - chapters/tree-traversals.qmd
           - chapters/expression-trees.qmd
           - chapters/spanning-trees.qmd
-      # Planar Graphs follows the Trees chapter, not the Graphs chapter,
+      # Planar Graphs follows the Trees module, not the Graphs module,
       # because its proofs use the edge count of a tree (thm-tree-edges).
       - chapters/planar-graphs.qmd
       - text: "State Machines and Finite Automata"
@@ -135,7 +135,7 @@ website:
           - chapters/tree-traversals.qmd
           - chapters/expression-trees.qmd
           - chapters/spanning-trees.qmd
-      # Planar Graphs follows the Trees chapter, not the Graphs chapter,
+      # Planar Graphs follows the Trees module, not the Graphs module,
       # because its proofs use the edge count of a tree (thm-tree-edges).
       - chapters/planar-graphs.qmd
       - section: "State Machines and Finite Automata"
