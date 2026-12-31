@@ -1,0 +1,21 @@
+::: {#exm-zeros-diagram}
+#### The arrows of the remainder counter
+
+@fig-zeros-mod-3 draws the [DFA](#def-dfa) $T$ of @exm-zeros-mod-3.
+A $\mathtt{1}$ keeps each state where it is,
+and a $\mathtt{0}$ adds one to the count.
+
+::: {#fig-zeros-mod-3}
+
+![](../images/automata-zeros-mod-3.svg){fig-alt="Three circles at the corners of a triangle: t0 at the bottom left, t1 at the top and t2 at the bottom right.
+An arrow from the left, starting at no circle, points to t0.
+t2 is a double circle.
+Each circle has a loop labeled 1.
+Arrows labeled 0 go from t0 to t1, from t1 to t2, and from t2 to t0." width="48%"}
+
+The machine $T$,
+which counts $\mathtt{0}$s modulo 3.
+
+:::
+
+:::

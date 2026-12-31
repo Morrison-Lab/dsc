@@ -2,14 +2,18 @@
 #### Languages over a and b
 
 Let $\Sigma = \set{\mathtt{a}, \mathtt{b}}$.
-Each of these sets is a language (@def-formal-language) over $\Sigma$:
+Each of these [sets](@mcs:def-set) is a [language](#def-formal-language) over $\Sigma$:
 
-- the empty set $\emptyset$ (@mcs:def-empty-set), which has no strings;
+- the [empty set](@mcs:def-empty-set) $\emptyset$,
+  which has no [strings](@mcs:def-string);
 - $\set{\lambda}$, which has one string, the empty string;
 - $\set{\mathtt{b}, \mathtt{ba}, \mathtt{baa}}$, which has three strings;
-- the set of strings with an even number of symbols, which is infinite;
+- the set of strings with an [even](@mcs:def-even-odd) number of symbols,
+  which is infinite;
 - $\Sigma^*$ itself.
 
-The first two are different languages: $\emptyset$ has no elements, and $\set{\lambda}$ has one.
+So $\emptyset$ and $\set{\lambda}$ are different languages.
+
+<!-- no-figure: the example is a list of sets of strings -->
 
 :::

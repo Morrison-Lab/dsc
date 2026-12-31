@@ -43,6 +43,14 @@ The examples, the exercises and the proofs are new.
 
 {{< slidebreak >}}
 
+{{< include _subfiles/automata/_pairs-states_exm.qmd >}}
+
+{{< slidebreak >}}
+
+{{< include _subfiles/automata/_pairs-diagram_exm.qmd >}}
+
+{{< slidebreak >}}
+
 {{< include _subfiles/automata/_accept_def.qmd >}}
 
 {{< slidebreak >}}
@@ -52,6 +60,10 @@ The examples, the exercises and the proofs are new.
 {{< slidebreak >}}
 
 {{< include _subfiles/automata/_door-dfa_exm.qmd >}}
+
+{{< slidebreak >}}
+
+{{< include _subfiles/automata/_door-accepts_exm.qmd >}}
 
 # The language of a DFA {#sec-dfa-language}
 
@@ -87,6 +99,10 @@ The examples, the exercises and the proofs are new.
 
 {{< slidebreak >}}
 
+{{< include _subfiles/automata/_complement-diagram_exm.qmd >}}
+
+{{< slidebreak >}}
+
 {{< include _subfiles/automata/_pairs-complement_exm.qmd >}}
 
 # Designing a DFA {#sec-dfa-design}
@@ -99,11 +115,35 @@ The examples, the exercises and the proofs are new.
 
 {{< slidebreak >}}
 
+{{< include _subfiles/automata/_numeral-states_exm.qmd >}}
+
+{{< slidebreak >}}
+
+{{< include _subfiles/automata/_numeral-arrows_exm.qmd >}}
+
+{{< slidebreak >}}
+
+{{< include _subfiles/automata/_numeral-runs_exm.qmd >}}
+
+{{< slidebreak >}}
+
 {{< include _subfiles/automata/_design-states_rem.qmd >}}
 
 {{< slidebreak >}}
 
+{{< include _subfiles/automata/_design-limit_rem.qmd >}}
+
+{{< slidebreak >}}
+
 {{< include _subfiles/automata/_zeros-mod-3_exm.qmd >}}
+
+{{< slidebreak >}}
+
+{{< include _subfiles/automata/_zeros-diagram_exm.qmd >}}
+
+{{< slidebreak >}}
+
+{{< include _subfiles/automata/_zeros-runs_exm.qmd >}}
 
 # Counting the states a language needs {#sec-fewest-states}
 

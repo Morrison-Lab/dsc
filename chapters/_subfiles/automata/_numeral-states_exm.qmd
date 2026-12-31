@@ -1,0 +1,14 @@
+::: {#exm-numeral-states}
+#### The states of the numeral checker
+
+The [DFA](#def-dfa) of @fig-numeral has one state for each case to remember about the symbols read so far,
+where $\mathtt{d}$ stands for any digit:
+
+- $n_0$: nothing has been read yet;
+- $n_1$, accepting: one or more $\mathtt{d}$s, a numeral;
+- $n_2$: one or more $\mathtt{d}$s and then a point;
+- $n_3$, accepting: digits on both sides of one point, a numeral;
+- $n_4$: the [string](@mcs:def-string) has already gone wrong,
+  so $n_4$ is a [dead state](#def-dead-state).
+
+:::

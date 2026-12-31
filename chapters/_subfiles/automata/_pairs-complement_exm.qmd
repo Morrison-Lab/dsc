@@ -1,21 +1,17 @@
 ::: {#exm-pairs-complement}
 #### The strings that fail the check
 
-Swapping the accepting states of the DFA $A$ of @exm-pairs-dfa gives the DFA $A'$ of @fig-pairs-complement,
-whose accepting states are $q_1$ and $q_2$.
-By @thm-complement-dfa and @thm-pairs-language,
-$A'$ accepts exactly the strings in which some $\mathtt{a}$ is not immediately followed by a $\mathtt{b}$:
-those with two $\mathtt{a}$s in a row, and those that end in $\mathtt{a}$.
-It accepts $\mathtt{aab}$ and $\mathtt{ba}$ and rejects $\mathtt{abab}$ and $\lambda$.
-In $A'$, the state $q_2$ is no longer a dead state (@def-dead-state), since it is accepting.
+Let $A'$ be the [DFA](#def-dfa) of @fig-pairs-complement,
+which is the DFA $A$ of @exm-pairs-dfa with its accepting states swapped.
+By [the theorem on swapping](#thm-complement-dfa) and [the language of $A$](#thm-pairs-language),
+$A'$ [accepts](#def-accept) exactly the [strings](@mcs:def-string) in which some $\mathtt{a}$ is not immediately followed by a $\mathtt{b}$:
 
-::: {#fig-pairs-complement}
+- those with two $\mathtt{a}$s in a row, such as $\mathtt{aab}$;
+- those that end in $\mathtt{a}$, such as $\mathtt{ba}$.
 
-![](../images/automata-pairs-complement.png){fig-alt="The same three circles and arrows as the checker A: an arrow from the left points to q0, q0 has a loop labeled b, arrows labeled a and b go from q0 to q1 and back, an arrow labeled a goes from q1 to q2, and q2 has a loop labeled a,b.
-Now q0 is a single circle, and q1 and q2 are double circles." width="70%"}
+$A'$ rejects $\mathtt{abab}$ and $\lambda$.
 
-The DFA $A'$, which accepts the strings that $A$ rejects.
-
-:::
+In $A'$, the state $q_2$ is not a [dead state](#def-dead-state),
+since it is accepting.
 
 :::

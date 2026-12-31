@@ -1,0 +1,19 @@
+::: {#exm-zeros-runs}
+#### Runs of the remainder counter
+
+The [DFA](#def-dfa) $T$ of @fig-zeros-mod-3 has these [runs](#def-run):
+
+- on $\mathtt{1001}$, with two $\mathtt{0}$s, the run is $t_0, t_0, t_1, t_2, t_2$,
+  so $T$ [accepts](#def-accept) it;
+- on $\mathtt{0100}$, with three $\mathtt{0}$s, the run is $t_0, t_1, t_1, t_2, t_0$,
+  so $T$ rejects it.
+
+$T$ rejects $\lambda$,
+which has no $\mathtt{0}$s,
+and accepts $\mathtt{00000}$,
+which has five.
+
+No state of $T$ is a [dead state](#def-dead-state),
+since a $\mathtt{0}$ moves each state to a different one.
+
+:::

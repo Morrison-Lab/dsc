@@ -1,14 +1,16 @@
 ::: {#rem-design-states}
 #### Designing a DFA
 
-@sol-decimal-numeral follows a method that works for many languages (@def-formal-language):
+@exm-numeral-states and @exm-numeral-arrows follow a method that works for many [languages](#def-formal-language):
 
-1. Read a string from left to right, and ask what has to be remembered about the part read so far to decide the rest.
-2. Make one state for each different thing to remember, and add a dead state (@def-dead-state) if a string can go wrong in a way that no later input repairs.
-3. Make a state accepting when the part read so far, on its own, is in the language.
-4. For each state and each input, decide which state the input leads to.
-5. Check the DFA on short strings that should be accepted and on short strings that should be rejected.
+1. Ask what about the part read so far matters for the rest.
+2. Make one state for each case,
+   and a [dead state](#def-dead-state) if a [string](@mcs:def-string) can go wrong for good.
+3. Accept when the part read so far is in the language.
+4. Choose the next state for each state and input.
+5. Check the [DFA](#def-dfa) on short strings that it should accept,
+   and on short strings that it should reject.
 
-A DFA has finitely many states, so this works only when finitely many things need to be remembered.
+<!-- one-point-remark-ok: one point, the steps of one method -->
 
 :::
