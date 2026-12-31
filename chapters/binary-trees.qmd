@@ -99,6 +99,10 @@ The proofs, the examples and the exercises are new.
 
 {{< include _subfiles/trees/_binary-size_exm.qmd >}}
 
+{{< slidebreak >}}
+
+{{< include _subfiles/trees/_binary-size-reached_exm.qmd >}}
+
 # References {.unnumbered}
 
 ::: {#refs}
