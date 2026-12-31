@@ -1,0 +1,8 @@
+::: {#rem-design-limit}
+#### The method needs finitely many cases
+
+A [DFA](#def-dfa) has finitely many states.
+So the method of @rem-design-states works only
+when finitely many cases have to be remembered.
+
+:::

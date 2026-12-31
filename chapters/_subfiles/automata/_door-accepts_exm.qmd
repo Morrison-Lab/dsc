@@ -1,0 +1,12 @@
+::: {#exm-door-accepts}
+#### Strings that leave the door open
+
+The door [DFA](#def-dfa) $D$ of @exm-door-dfa [accepts](#def-accept) the [strings](@mcs:def-string) after which the door is open:
+
+- it accepts $\mathtt{o}$, $\mathtt{luo}$, and $\mathtt{ol}$, whose [runs](#def-run) end at open;
+- it rejects $\lambda$ and $\mathtt{oc}$, whose runs end at closed;
+- it rejects $\mathtt{lo}$, whose run ends at locked.
+
+<!-- no-figure: the example says where six runs end -->
+
+:::

@@ -1,0 +1,16 @@
+::: {#exm-numeral-arrows}
+#### The arrows of the numeral checker
+
+In the [DFA](#def-dfa) of @fig-numeral, a $\mathtt{d}$ moves $n_0$ to $n_1$ and $n_2$ to $n_3$.
+It keeps $n_1$ at $n_1$ and $n_3$ at $n_3$.
+
+A point moves $n_1$ to $n_2$.
+A point goes wrong, and leads to $n_4$, in three cases:
+
+- at the start, from $n_0$;
+- right after another point, from $n_2$;
+- after the digits that follow a point, from $n_3$.
+
+From $n_4$, both inputs lead back to $n_4$.
+
+:::

@@ -1,7 +1,8 @@
-"""Draw the state diagrams of chapters/automata.qmd.
+"""Draw the state diagrams of the state machine and automata pages.
 
 Usage: python3 images/automata-figures.py images/
 """
+# check-one-function-per-file: allow-multiple
 import math
 import re
 import sys
@@ -10,6 +11,7 @@ from pathlib import Path
 import matplotlib
 
 matplotlib.use("Agg")
+matplotlib.rcParams["svg.hashsalt"] = "dsc-automata"
 import matplotlib.pyplot as plt
 from matplotlib.patches import Circle, FancyArrowPatch
 
@@ -106,14 +108,16 @@ def finish(fig, ax, name, xlim, ylim):
     ax.set_ylim(*ylim)
     ax.set_aspect("equal")
     ax.axis("off")
-    fig.savefig(out_dir / name, bbox_inches="tight", facecolor="white")
+    extra = {"metadata": {"Date": None}} if name.endswith(".svg") else {}
+    fig.savefig(out_dir / name, bbox_inches="tight", facecolor="white", **extra)
     plt.close(fig)
 
 
 # The door (exm-door-diagram), and the door as a DFA with accepting state open (exm-door-dfa).
 DOOR = {"closed": (0, 0), "open": (3.4, 0), "locked": (-3.4, 0)}
 R = 0.74
-for name, accepting in [("automata-door.png", set()), ("automata-door-dfa.png", {"open"})]:
+for name, accepting in [("automata-door.png", set()),
+                        ("automata-door-dfa.svg", {"open"})]:
     fig, ax = plt.subplots(figsize=(6.4, 2.8), dpi=200)
     for label, xy in DOOR.items():
         state(ax, xy, label, accepting=label in accepting, radius=R)
@@ -127,10 +131,11 @@ for name, accepting in [("automata-door.png", set()), ("automata-door-dfa.png", 
     self_loop(ax, DOOR["locked"], "o,c,l", angle=180, radius=R)
     finish(fig, ax, name, (-7.0, 7.0), (-1.8, 2.8))
 
-# Every a followed by a b (exm-pairs-dfa), and its complement (exm-pairs-complement).
+# Every a followed by a b (exm-pairs-diagram),
+# and its complement (exm-complement-diagram).
 PAIRS = {"q0": (0, 0), "q1": (2.6, 0), "q2": (5.2, 0)}
-for name, accepting in [("automata-pairs.png", {"q0"}),
-                        ("automata-pairs-complement.png", {"q1", "q2"})]:
+for name, accepting in [("automata-pairs.svg", {"q0"}),
+                        ("automata-pairs-complement.svg", {"q1", "q2"})]:
     fig, ax = plt.subplots(figsize=(5.4, 2.2), dpi=200)
     for label, xy in PAIRS.items():
         state(ax, xy, label, accepting=label in accepting)
@@ -157,9 +162,9 @@ transition(ax, NUM["n0"], NUM["n4"], ".", rad=0.2)
 transition(ax, NUM["n2"], NUM["n4"], ".", side=1)
 transition(ax, NUM["n3"], NUM["n4"], ".", rad=-0.2)
 self_loop(ax, NUM["n4"], "d,.", angle=270)
-finish(fig, ax, "automata-numeral.png", (-1.4, 8.6), (-2.8, 3.1))
+finish(fig, ax, "automata-numeral.svg", (-1.4, 8.6), (-2.8, 3.1))
 
-# The number of 0s modulo 3 (exm-zeros-mod-3).
+# The number of 0s modulo 3 (exm-zeros-diagram).
 ZEROS = {"t0": (0, 0), "t1": (2.4, 1.7), "t2": (4.8, 0)}
 fig, ax = plt.subplots(figsize=(4.6, 3.2), dpi=200)
 for label, xy in ZEROS.items():
@@ -171,7 +176,7 @@ self_loop(ax, ZEROS["t2"], "1", angle=270)
 transition(ax, ZEROS["t0"], ZEROS["t1"], "0")
 transition(ax, ZEROS["t1"], ZEROS["t2"], "0")
 transition(ax, ZEROS["t2"], ZEROS["t0"], "0")
-finish(fig, ax, "automata-zeros-mod-3.png", (-1.4, 5.6), (-1.8, 3.1))
+finish(fig, ax, "automata-zeros-mod-3.svg", (-1.4, 5.6), (-1.8, 3.1))
 
 # Watching for 110 (exm-table-language).
 W = {"p0": (0, 0), "p1": (2.6, 0), "p2": (5.2, 0), "p3": (7.8, 0)}

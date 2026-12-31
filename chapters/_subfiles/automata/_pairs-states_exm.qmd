@@ -1,0 +1,12 @@
+::: {#exm-pairs-states}
+#### The states of the checker
+
+The three states of the [DFA](#def-dfa) $A$ of @exm-pairs-dfa are the three cases to remember in @sol-pairs:
+
+- $q_0$: every $\mathtt{a}$ so far has its $\mathtt{b}$;
+- $q_1$: the last symbol was an $\mathtt{a}$ still waiting for its $\mathtt{b}$;
+- $q_2$: the check has failed.
+
+<!-- no-figure: the example says what each state of a machine stands for -->
+
+:::

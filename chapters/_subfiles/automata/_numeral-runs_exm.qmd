@@ -1,0 +1,13 @@
+::: {#exm-numeral-runs}
+#### Two runs of the numeral checker
+
+The [DFA](#def-dfa) of @fig-numeral has these two [runs](#def-run):
+
+- on $\mathtt{dd.d}$, the run is $n_0, n_1, n_1, n_2, n_3$.
+  It ends at an accepting state,
+  so the DFA [accepts](#def-accept) $\mathtt{dd.d}$.
+- on $\mathtt{d.}$, the run is $n_0, n_1, n_2$.
+  It ends at a state that is not accepting,
+  so the DFA rejects $\mathtt{d.}$.
+
+:::
