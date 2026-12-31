@@ -82,6 +82,10 @@ The proofs, the examples, the exercises and the Racket functions are new.
 
 {{< include _subfiles/trees/_ordered-traversals_rem.qmd >}}
 
+{{< slidebreak >}}
+
+{{< include _subfiles/trees/_traversals-practice_reading.qmd >}}
+
 # Level order {#sec-level-order}
 
 {{< include _subfiles/trees/_level-by-level_exr.qmd >}}

@@ -1,0 +1,7 @@
+::: {.reading #read-traversals-practice title="Practice traversals step by step"}
+- The [Binary Tree Traversals](https://opendsa-server.cs.vt.edu/OpenDSA/Books/CS3/html/BinaryTreeTraversal.html) page
+  of the free online textbook OpenDSA animates each [preorder](#def-preorder), [inorder](#def-inorder), and [postorder](#def-postorder) traversal one step at a time [@opendsa2026cs3].
+  Its exercises ask you to click the [vertices](#def-graph-vertices-edges) in the order that a traversal visits them,
+  and they mark each click right or wrong.
+  The code on that page is in Java.
+:::

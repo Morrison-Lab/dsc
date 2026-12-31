@@ -3,6 +3,8 @@
   is free online under a [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/) license.
   Its Chapter 5 is on [graph](#def-graph-vertices-edges) theory.
   Its Chapter 12 is on graph algorithms.
-- [OpenDSA](https://github.com/OpenDSA/OpenDSA) is a free online textbook project under the MIT License.
-  Its books step through graph traversals in interactive visualizations.
+- OpenDSA is a free online textbook project under the [MIT License](https://opendsa-server.cs.vt.edu/home/license).
+  Its [Graph Traversals](https://opendsa-server.cs.vt.edu/OpenDSA/Books/CS3/html/GraphTraversal.html) page
+  animates [depth-first search](#def-dfs) and [breadth-first search](#def-bfs) one step at a time [@opendsa2026cs3].
+  Its exercises ask you to click the [edges](#def-graph-vertices-edges) in the order that each search follows them.
 :::
