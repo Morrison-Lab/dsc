@@ -1,0 +1,14 @@
+::: {#rem-abstract-machines}
+#### Automata are abstract machines
+
+In [automata theory](https://morrison-lab.github.io/afl/), a computer becomes an [abstract machine](https://en.wikipedia.org/wiki/Abstract_machine), called an *automaton* (plural *automata*).
+A problem becomes the question of which [strings](@mcs:def-string) the machine answers yes for.
+
+[Turing machines](@acc:def-turing-machine) [@wikipedia_turing_machine] can do anything a general program can.
+The simplest automata, studied here, remember only one of finitely many situations.
+They are far less powerful than Turing machines,
+and cannot model a general program.
+
+<!-- one-point-remark-ok: one point, what kind of machine these pages study -->
+
+:::

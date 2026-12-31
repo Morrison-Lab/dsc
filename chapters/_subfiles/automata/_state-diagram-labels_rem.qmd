@@ -1,0 +1,13 @@
+::: {#rem-state-diagram-labels}
+#### One arrow can stand for several edges
+
+If two inputs $x \ne y$ of a [state machine](#def-state-machine) have $\delta(s, x) = \delta(s, y)$ for a state $s$,
+then the [state diagram](#def-state-diagram) has [parallel edges](#def-parallel-edges) from $s$ to that state.
+Parallel edges are drawn as one arrow, labeled with all of their inputs.
+
+The labels are extra data attached to the [edges](#def-directed-graph):
+the [directed graph](#def-directed-graph) itself is only its vertices and edges.
+
+<!-- one-point-remark-ok: one point, how the labels relate to the edges -->
+
+:::

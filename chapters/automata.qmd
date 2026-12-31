@@ -25,7 +25,14 @@ These on this page come from those notes:
 - automata as the precise form of "computer", and the question of whether a machine accepts a string as the precise form of "problem";
 - a state machine drawn as a directed graph, with an arrow into the initial state and a double circle for an accepting state.
 
-These follow the course's handout on graph extensions:
+:::
+
+{{< slidebreak >}}
+
+::: {.callout-note appearance='simple' collapse=true}
+## Source: the course's handout
+
+Adapted from the course's handout on [graph](#def-graph-vertices-edges) extensions:
 
 - a finite automaton seen as a directed graph whose vertices are states and whose labeled edges are transitions, with a start state and accepting states;
 - reading a string one symbol at a time, following the edge labeled with each symbol.
@@ -35,6 +42,10 @@ The examples, the exercises and the proofs are new.
 :::
 
 # States, inputs, and transitions {#sec-state-machines}
+
+{{< include _subfiles/automata/_lock-door_rem.qmd >}}
+
+{{< slidebreak >}}
 
 {{< include _subfiles/automata/_door-presses_exr.qmd >}}
 
@@ -48,15 +59,39 @@ The examples, the exercises and the proofs are new.
 
 {{< slidebreak >}}
 
+{{< include _subfiles/automata/_hard-problems_rem.qmd >}}
+
+{{< slidebreak >}}
+
+{{< include _subfiles/automata/_abstract-machines_rem.qmd >}}
+
+{{< slidebreak >}}
+
 {{< include _subfiles/automata/_state-machine_def.qmd >}}
+
+{{< slidebreak >}}
+
+{{< include _subfiles/automata/_state-machine-moves_rem.qmd >}}
+
+{{< slidebreak >}}
+
+{{< include _subfiles/automata/_state-machine-names_rem.qmd >}}
 
 {{< slidebreak >}}
 
 {{< include _subfiles/automata/_door-machine_exm.qmd >}}
 
+{{< slidebreak >}}
+
+{{< include _subfiles/automata/_door-transitions_exm.qmd >}}
+
 # State diagrams {#sec-state-diagrams}
 
 {{< include _subfiles/automata/_state-diagram_def.qmd >}}
+
+{{< slidebreak >}}
+
+{{< include _subfiles/automata/_state-diagram-labels_rem.qmd >}}
 
 {{< slidebreak >}}
 
@@ -89,6 +124,10 @@ The examples, the exercises and the proofs are new.
 {{< slidebreak >}}
 
 {{< include _subfiles/automata/_extended-transition_exm.qmd >}}
+
+{{< slidebreak >}}
+
+{{< include _subfiles/automata/_extended-transition-value_exm.qmd >}}
 
 {{< slidebreak >}}
 
