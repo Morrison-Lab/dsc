@@ -1,0 +1,16 @@
+::: {#rem-postfix-stack}
+#### Computing a postfix form with a stack
+
+To compute the value of a [postfix form](#def-postfix-form), start with an empty [stack](#def-stack),
+and read the symbols from left to right:
+
+- push each number;
+- for each operation, pop a number $b$,
+  then pop a number $a$,
+  and push the result of the operation on $a$ and $b$, in this order.
+
+At the end, the stack holds only the value.
+
+<!-- one-point-remark-ok: one point, the steps of one method -->
+
+:::

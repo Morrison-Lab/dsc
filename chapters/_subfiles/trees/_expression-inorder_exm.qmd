@@ -1,0 +1,18 @@
+::: {#exm-expression-inorder}
+#### Inorder loses the parentheses
+
+The [inorder](#def-inorder) of the [expression tree](#def-expression-tree) of $(7 - 2) \times (3 + 4 \times 2)$ in @fig-expression is
+
+$$
+7 - 2 \times 3 + 4 \times 2,
+$$ {#eq-expression-inorder}
+
+the symbols of the expression in their order, without the parentheses.
+With [the usual precedence](@mcs:rem-expression-parse-tree), this [string](@mcs:def-string) groups as $(7 - (2 \times 3)) + (4 \times 2)$.
+The root of its [parse tree](@mcs:def-parse-tree) is $+$,
+and its value is 9, not 55.
+
+With parentheses around each operation, the inorder is $((7 - 2) \times (3 + (4 \times 2)))$,
+whose value is 55.
+
+:::

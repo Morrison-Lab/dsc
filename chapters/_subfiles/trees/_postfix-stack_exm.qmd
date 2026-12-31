@@ -1,27 +1,28 @@
 ::: {#exm-postfix-stack}
-#### Computing a postfix form with a stack
+#### The first six symbols of a postfix form
 
-To compute the value of a postfix form (@def-postfix-form), read it from left to right with a stack (@def-stack) that starts empty:
+@exm-postfix-form gives the [postfix form](#def-postfix-form) of $(7 - 2) \times (3 + 4 \times 2)$:
 
-- push each number;
-- for each operation, pop a number $b$, then pop a number $a$, and push the result of $a$ and $b$ under that operation.
+$$
+7 \; 2 \; - \; 3 \; 4 \; 2 \; \times \; + \; \times.
+$$ {#eq-postfix-stack}
 
-At the end the stack holds only the value.
-For $7 \; 2 \; - \; 3 \; 4 \; 2 \; \times \; + \; \times$
-(@exm-postfix-form), with the front of the stack written first:
+@tbl-postfix-stack follows the method of @rem-postfix-stack on its first six symbols,
+with the front of the [stack](#def-stack) written first.
+The $-$ pops 2,
+then pops 7,
+and pushes $7 - 2 = 5$.
 
-| Read | Stack after it |
-|:----:|:--------------|
-| $7$ | $7$ |
-| $2$ | $2, 7$ |
-| $-$ | $5$, since $7 - 2 = 5$ |
-| $3$ | $3, 5$ |
-| $4$ | $4, 3, 5$ |
-| $2$ | $2, 4, 3, 5$ |
-| $\times$ | $8, 3, 5$, since $4 \times 2 = 8$ |
-| $+$ | $11, 5$, since $3 + 8 = 11$ |
-| $\times$ | $55$, since $5 \times 11 = 55$ |
+::: {#tbl-postfix-stack}
 
-The value is 55, as in @sol-last-operation.
+| Read | $7$ | $2$ | $-$ | $3$ | $4$ | $2$ |
+|:-----------|:-----:|:-----:|:-----:|:-----:|:--------:|:--------:|
+| [Stack](#def-stack) | $7$ | $2, 7$ | $5$ | $3, 5$ | $4, 3, 5$ | $2, 4, 3, 5$ |
+
+The [stack](#def-stack) after each of the first six symbols.
+
+:::
+
+<!-- no-figure: the example is a table of the steps of a method -->
 
 :::

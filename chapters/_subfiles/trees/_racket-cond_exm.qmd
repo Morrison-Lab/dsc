@@ -1,0 +1,20 @@
+::: {#exm-racket-cond}
+#### Choosing between cases in Racket
+
+`(cond [test value] ...)` returns the `value` of the first clause whose `test` is true.
+A last clause `[else value]` handles every other case.
+
+```{racket}
+#| code-fold: show
+(define (sign-name n)
+  (cond [(< n 0) 'negative]
+        [(= n 0) 'zero]
+        [else 'positive]))
+
+(sign-name -3)
+(sign-name 4)
+```
+
+<!-- no-figure: this shows a Racket function and the two symbols it returns -->
+
+:::

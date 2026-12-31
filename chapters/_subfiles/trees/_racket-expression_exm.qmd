@@ -1,0 +1,19 @@
+::: {#exm-racket-expression}
+#### A parse tree in Racket
+
+In Racket, store a [parse tree](@mcs:def-parse-tree) as a number for a [leaf](#def-tree-leaf),
+and as a [list](@mcs:def-list) `(op a b)` for an operation `op` with operands `a` and `b`.
+The tree of @fig-expression is `'(* (- 7 2) (+ 3 (* 4 2)))`.
+
+Without the quote, this list is itself Racket code,
+because Racket writes each arithmetic operation in [prefix form](#def-prefix-form),
+with parentheses around each operation:
+
+```{racket}
+#| code-fold: show
+(* (- 7 2) (+ 3 (* 4 2)))
+```
+
+<!-- no-figure: this shows a Racket expression and its value -->
+
+:::
