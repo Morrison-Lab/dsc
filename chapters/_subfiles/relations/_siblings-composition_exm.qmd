@@ -1,0 +1,26 @@
+::: {#exm-siblings-composition}
+#### Having a parent in common
+
+Let $P$ be the [relation](@mcs:def-relation) "is a [parent](https://en.wiktionary.org/wiki/parent) of" of @exm-parent,
+and $\invn{P}$ its [inverse](#def-inverse-relation) from @exm-inverse-parent.
+In the [composition](#def-relation-composition) $P \circ \invn{P}$,
+a person $a$ is related to $c$
+when some $b$ has $\relates{\invn{P}}{a}{b}$
+and $\relates{P}{b}{c}$,
+that is, when $b$ is a parent of $a$ and of $c$.
+So $P \circ \invn{P}$ is the relation "has a parent in common with":
+
+$$
+\begin{aligned}
+P \circ \invn{P}
+= \{&(\text{Ben}, \text{Ben}), (\text{Ben}, \text{Cora}), (\text{Cora}, \text{Ben}), (\text{Cora}, \text{Cora}), \\
+&(\text{Dev}, \text{Dev}), (\text{Eva}, \text{Eva})\}.
+\end{aligned}
+$$ {#eq-common-parent}
+
+Ada is in no [pair](@mcs:def-ordered-pair),
+since her parents are not in the set $F$ of people.
+
+<!-- no-figure: the example works out a list of pairs from a description in words -->
+
+:::

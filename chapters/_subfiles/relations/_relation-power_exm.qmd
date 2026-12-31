@@ -1,25 +1,15 @@
 ::: {#exm-relation-power}
-#### Powers of "beats"
+#### The square of "beats"
 
-For the relation $B$ of @exm-beats,
-$B^2 = B \circ B$ (@def-relation-power) relates $a$ to $c$ when $a$ beats something that beats $c$:
-
-$$
-B^2 = \set{(\text{rock}, \text{paper}), (\text{scissors}, \text{rock}), (\text{paper}, \text{scissors})},
-$$
-
-which is the inverse $B^{-1}$ of @exm-inverse-relation.
-Then $B^3 = B^2 \circ B$ relates each element to itself:
+For the [relation](@mcs:def-relation) $B$ of @exm-beats,
+the [power](#def-relation-power) $B^2 = B \circ B$ relates $a$ to $c$ when $a$ beats something that beats $c$:
 
 $$
-B^3 = \set{(\text{rock}, \text{rock}), (\text{paper}, \text{paper}), (\text{scissors}, \text{scissors})},
-$$
+B^2 = \set{(\text{rock}, \text{paper}), (\text{scissors}, \text{rock}), (\text{paper}, \text{scissors})}.
+$$ {#eq-beats-square}
 
-as following three arrows of @fig-beats leads back to the start.
-So $B^4 = B^3 \circ B = B$, and the powers of $B$ repeat after every three steps.
+So $B^2$ is the [inverse](#def-inverse-relation) $\invn{B}$ of @exm-inverse-relation.
 
-For the relation $P$ of @exm-parent,
-$P^2$ is the grandparent relation of @exm-relation-composition,
-and $P^3 = \emptyset$, since no one in $F$ has a great-grandchild in $F$.
+<!-- no-figure: the example computes a set of pairs by following arrows of the graph of $B$ -->
 
 :::

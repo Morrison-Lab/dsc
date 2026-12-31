@@ -43,6 +43,14 @@ The exercises, the examples and the proofs are new.
 
 {{< slidebreak >}}
 
+{{< include _subfiles/relations/_same-length-graph_exm.qmd >}}
+
+{{< slidebreak >}}
+
+{{< include _subfiles/relations/_shares-letter-not-equivalence_exm.qmd >}}
+
+{{< slidebreak >}}
+
 {{< include _subfiles/relations/_same-value_thm.qmd >}}
 
 {{< slidebreak >}}
@@ -51,7 +59,23 @@ The exercises, the examples and the proofs are new.
 
 {{< slidebreak >}}
 
+{{< include _subfiles/relations/_integer-difference-equivalence_exm.qmd >}}
+
+{{< slidebreak >}}
+
+{{< include _subfiles/relations/_integer-difference-transitive_exm.qmd >}}
+
+{{< slidebreak >}}
+
+{{< include _subfiles/relations/_even-difference_exm.qmd >}}
+
+{{< slidebreak >}}
+
 {{< include _subfiles/relations/_equivalence-relation_exm.qmd >}}
+
+{{< slidebreak >}}
+
+{{< include _subfiles/relations/_even-difference-transitive_exm.qmd >}}
 
 {{< slidebreak >}}
 
@@ -64,6 +88,10 @@ The exercises, the examples and the proofs are new.
 {{< slidebreak >}}
 
 {{< include _subfiles/relations/_same-length-classes-figure_exm.qmd >}}
+
+{{< slidebreak >}}
+
+{{< include _subfiles/relations/_integer-difference-classes_exm.qmd >}}
 
 {{< slidebreak >}}
 
@@ -120,6 +148,10 @@ The exercises, the examples and the proofs are new.
 {{< slidebreak >}}
 
 {{< include _subfiles/relations/_mod-three-classes-figure_exm.qmd >}}
+
+{{< slidebreak >}}
+
+{{< include _subfiles/relations/_congruence-mod-three-equivalence_exm.qmd >}}
 
 {{< slidebreak >}}
 
