@@ -277,7 +277,7 @@
 <div class="quarto-title-authors">
 </div>
 
-  <p class="date">Last modified: 2026-12-31 14:59:14 (PST)</p>
+  <p class="date">Last modified: 2026-12-31 15:13:55 (PST)</p>
 </section>
 <section class="slide level2">
 
@@ -296,7 +296,22 @@
 <li>automata as the precise form of “computer”, and the question of whether a machine accepts a string as the precise form of “problem”;</li>
 <li>a state machine drawn as a directed graph, with an arrow into the initial state and a double circle for an accepting state.</li>
 </ul>
-<p>These follow the course’s handout on graph extensions:</p>
+</div>
+</div>
+</div>
+</section>
+<section class="slide level2">
+
+<div class="callout callout-note callout-titled callout-style-simple">
+<div class="callout-body">
+<div class="callout-title">
+<div class="callout-icon-container">
+<i class="callout-icon"></i>
+</div>
+<p><strong>Source: the course’s handout</strong></p>
+</div>
+<div class="callout-content">
+<p>Adapted from the course’s handout on <a href="../chapters/graphs.html#def-graph-vertices-edges">graph</a> extensions:</p>
 <ul>
 <li>a finite automaton seen as a directed graph whose vertices are states and whose labeled edges are transitions, with a start state and accepting states;</li>
 <li>reading a string one symbol at a time, following the edge labeled with each symbol.</li>
@@ -313,107 +328,120 @@
 </section>
 <section class="slide level2">
 
-<div id="exr-door-presses" class="theorem exercise">
-<p><span class="theorem-title"><strong>Exercise 1 (A door with a lock)</strong></span> A door is always in one of three conditions: closed, open or locked. Four actions can be done to it:</p>
+<div id="rem-lock-door" class="proof remark">
+<p><span class="proof-title"><em>Remark 1</em> (A door with a lock). </span>Take a door that is always closed, open, or locked. Four actions can be done to it:</p>
 <ul>
-<li><code>o</code>: push it open, which opens a closed door and does nothing to a locked or an open one;</li>
-<li><code>c</code>: shut it, which closes an open door and does nothing otherwise;</li>
-<li><code>l</code>: turn the key to lock, which locks a closed door and does nothing otherwise;</li>
-<li><code>u</code>: turn the key to unlock, which unlocks a locked door, leaving it closed, and does nothing otherwise.</li>
+<li><code>o</code> pushes a closed door open;</li>
+<li><code>c</code> shuts an open door;</li>
+<li><code>l</code> turns the key to lock a closed door;</li>
+<li><code>u</code> turns the key back, so that a locked door is closed.</li>
 </ul>
-<p>The door starts closed, and these actions are done in this order:</p>
-<p><span id="eqn-88ab9755" class="equation-anchor-auto"><span class="math display">\[
+<p>In every other case, the action does nothing: for a locked door, <code>o</code> does not open it.</p>
+<!-- one-point-remark-ok: one point, the rules of the door that this page studies -->
+</div>
+</section>
+<section class="slide level2">
+
+<div id="exr-door-presses" class="theorem exercise">
+<p><span class="theorem-title"><strong>Exercise 1 (Seven actions on a door)</strong></span> The door of <a href="#/rem-lock-door" class="quarto-xref">Remark&nbsp;1</a> starts closed, and these actions are done in this order:</p>
+<p><span id="eq-door-presses"><span class="math display">\[
 \mathtt{o}, \mathtt{l}, \mathtt{c}, \mathtt{l}, \mathtt{o}, \mathtt{u}, \mathtt{o}.
-\]</span></span></p>
+\tag{1}\]</span></span></p>
 <p>In which condition is the door at the end?</p>
 </div>
 </section>
 <section class="slide level2">
 
 <div id="sol-door-presses" class="proof solution">
-<p><span class="proof-title"><em>Solution 1</em>. </span>Follow the door one action at a time:</p>
-<table class="caption-top">
-<colgroup>
-<col style="width: 9%">
-<col style="width: 11%">
-<col style="width: 11%">
-<col style="width: 11%">
-<col style="width: 11%">
-<col style="width: 11%">
-<col style="width: 11%">
-<col style="width: 11%">
-<col style="width: 11%">
-</colgroup>
-<thead>
-<tr class="header">
-<th style="text-align: left;">action</th>
-<th style="text-align: center;"></th>
-<th style="text-align: center;"><code>o</code></th>
-<th style="text-align: center;"><code>l</code></th>
-<th style="text-align: center;"><code>c</code></th>
-<th style="text-align: center;"><code>l</code></th>
-<th style="text-align: center;"><code>o</code></th>
-<th style="text-align: center;"><code>u</code></th>
-<th style="text-align: center;"><code>o</code></th>
-</tr>
-</thead>
-<tbody>
-<tr class="odd">
-<td style="text-align: left;">condition</td>
-<td style="text-align: center;">closed</td>
-<td style="text-align: center;">open</td>
-<td style="text-align: center;">open</td>
-<td style="text-align: center;">closed</td>
-<td style="text-align: center;">locked</td>
-<td style="text-align: center;">locked</td>
-<td style="text-align: center;">closed</td>
-<td style="text-align: center;">open</td>
-</tr>
-</tbody>
-</table>
-<p>The first <code>l</code> does nothing, because the door is open, and the second <code>o</code> does nothing, because the door is locked. At the end the door is open.</p>
+<p><span class="proof-title"><em>Solution 1</em>. </span>Follow the door one action at a time, with the action above each arrow:</p>
+<p><span id="eq-door-presses-steps"><span class="math display">\[
+\begin{aligned}
+\text{closed}
+&amp;\xrightarrow{\mathtt{o}} \text{open} \xrightarrow{\mathtt{l}} \text{open} \xrightarrow{\mathtt{c}} \text{closed}
+\\&amp;\xrightarrow{\mathtt{l}} \text{locked} \xrightarrow{\mathtt{o}} \text{locked} \xrightarrow{\mathtt{u}} \text{closed} \xrightarrow{\mathtt{o}} \text{open}.
+\end{aligned}
+\tag{2}\]</span></span></p>
+<p>The first <code>l</code> does nothing, because the door is open. The second <code>o</code> does nothing, because the door is locked. At the end the door is open.</p>
 </div>
 </section>
 <section class="slide level2">
 
 <div id="rem-theory-of-computation" class="proof remark">
-<p><span class="proof-title"><em>Remark 1</em> (Where state machines come from). </span>The <a href="https://en.wikipedia.org/wiki/Theory_of_computation">theory of computation</a> <span class="citation" data-cites="wikipedia_theory_of_computation"><a href="#/references" role="doc-biblioref" onclick="">[1]</a></span> asks what computers can do. It has three parts:</p>
+<p><span class="proof-title"><em>Remark 2</em> (Where state machines come from). </span>The <a href="https://en.wikipedia.org/wiki/Theory_of_computation">theory of computation</a> <span class="citation" data-cites="wikipedia_theory_of_computation"><a href="#/references" role="doc-biblioref" onclick="">[1]</a></span> asks what computers can do. It has three parts:</p>
 <ul>
-<li><em><a href="https://morrison-lab.github.io/acc/computability.html">computability theory</a></em> asks which problems a computer can solve at all. For example, no program can <a href="https://morrison-lab.github.io/acc/computability.html#def-decidable">decide</a>, for every program <span class="math inline">\(P\)</span> and input <span class="math inline">\(I\)</span>, whether <span class="math inline">\(P\)</span> stops when it runs on <span class="math inline">\(I\)</span>; this is the <a href="https://morrison-lab.github.io/acc/computability.html#def-halting-problem">halting problem</a> <span class="citation" data-cites="wikipedia_halting_problem"><a href="#/references" role="doc-biblioref" onclick="">[2]</a></span>.</li>
-<li><em><a href="https://morrison-lab.github.io/acc/">complexity theory</a></em> asks how much time the problems that can be solved need. Whether every problem whose answers can be checked quickly can also be solved quickly is the <a href="https://morrison-lab.github.io/acc/p-and-np.html#rem-p-vs-np">P versus NP problem</a> <span class="citation" data-cites="wikipedia_p_versus_np_problem"><a href="#/references" role="doc-biblioref" onclick="">[3]</a></span>, which no one had solved as of 2026.</li>
-<li><em><a href="https://morrison-lab.github.io/afl/">automata theory</a></em> makes “computer” and “problem” precise, so that the other two parts can prove things about them. A computer becomes an <a href="https://en.wikipedia.org/wiki/Abstract_machine">abstract machine</a>, called an <em>automaton</em> (plural <em>automata</em>), and a problem becomes the question of which strings (<a href="https://morrison-lab.github.io/mcs/chapters/recursion.html#def-string" class="cross-site-xref">Definition&nbsp;4 in Recursion (Mathematics for Computational Sciences)</a>) the machine answers yes for.</li>
+<li><em><a href="https://morrison-lab.github.io/acc/computability.html">computability theory</a></em> asks which problems a computer can solve at all;</li>
+<li><em><a href="https://morrison-lab.github.io/acc/">complexity theory</a></em> asks how much time the problems that can be solved need;</li>
+<li><em><a href="https://morrison-lab.github.io/afl/">automata theory</a></em> makes “computer” and “problem” precise, so that the other two parts can prove results about them.</li>
 </ul>
-<p>The halting problem and the P versus NP problem are about machines that can do anything a general program can, called <a href="https://morrison-lab.github.io/acc/models-of-computation.html#def-turing-machine">Turing machines</a> <span class="citation" data-cites="wikipedia_turing_machine"><a href="#/references" role="doc-biblioref" onclick="">[4]</a></span>. This chapter studies the simplest automata, which remember only one of finitely many situations. They are far less powerful than Turing machines, and cannot model a general program.</p>
+<!-- one-point-remark-ok: one point, the three parts of one field -->
+</div>
+</section>
+<section class="slide level2">
+
+<div id="rem-hard-problems" class="proof remark">
+<p><span class="proof-title"><em>Remark 3</em> (A question from computability and one from complexity). </span></p>
+<ul>
+<li><strong>Computability.</strong> No program can <a href="https://morrison-lab.github.io/acc/computability.html#def-decidable" class="cross-site-xref">decide</a>, for every program <span class="math inline">\(P\)</span> and input <span class="math inline">\(I\)</span>, whether <span class="math inline">\(P\)</span> stops on the input <span class="math inline">\(I\)</span>. This question is the <a href="https://morrison-lab.github.io/acc/computability.html#def-halting-problem" class="cross-site-xref">halting problem</a> <span class="citation" data-cites="wikipedia_halting_problem"><a href="#/references" role="doc-biblioref" onclick="">[2]</a></span>.</li>
+<li><strong>Complexity.</strong> The <a href="https://morrison-lab.github.io/acc/p-and-np.html#rem-p-vs-np" class="cross-site-xref">P versus NP problem</a> <span class="citation" data-cites="wikipedia_p_versus_np_problem"><a href="#/references" role="doc-biblioref" onclick="">[3]</a></span> asks whether every problem whose answers can be checked quickly can also be solved quickly. No one had answered it as of 2026.</li>
+</ul>
+<!-- one-point-remark-ok: one point, a well-known question from each of two fields -->
+</div>
+</section>
+<section class="slide level2">
+
+<div id="rem-abstract-machines" class="proof remark">
+<p><span class="proof-title"><em>Remark 4</em> (Automata are abstract machines). </span>In <a href="https://morrison-lab.github.io/afl/">automata theory</a>, a computer becomes an <a href="https://en.wikipedia.org/wiki/Abstract_machine">abstract machine</a>, called an <em>automaton</em> (plural <em>automata</em>). A problem becomes the question of which <a href="https://morrison-lab.github.io/mcs/chapters/recursion.html#def-string" class="cross-site-xref">strings</a> the machine answers yes for.</p>
+<p><a href="https://morrison-lab.github.io/acc/models-of-computation.html#def-turing-machine" class="cross-site-xref">Turing machines</a> <span class="citation" data-cites="wikipedia_turing_machine"><a href="#/references" role="doc-biblioref" onclick="">[4]</a></span> can do anything a general program can. The simplest automata, studied here, remember only one of finitely many situations. They are far less powerful than Turing machines, and cannot model a general program.</p>
+<!-- one-point-remark-ok: one point, what kind of machine these pages study -->
 </div>
 </section>
 <section class="slide level2">
 
 <div id="def-state-machine" class="theorem definition">
-<p><span class="theorem-title"><strong>Definition 1 (State machine)</strong></span> A <strong>state machine</strong> <span class="math inline">\(M = (S, \Sigma, \delta, s_0)\)</span> is a <a href="https://morrison-lab.github.io/mcs/chapters/cartesian-products.html#def-tuple" class="cross-site-xref">4-tuple</a> of these four parts <span class="citation" data-cites="wiktionary_state_machine"><a href="#/references" role="doc-biblioref" onclick="">[5]</a></span>:</p>
+<p><span class="theorem-title"><strong>Definition 1 (State machine)</strong></span> A <strong>state machine</strong> is a <a href="https://morrison-lab.github.io/mcs/chapters/cartesian-products.html#def-tuple" class="cross-site-xref">4-tuple</a> <span class="citation" data-cites="wiktionary_state_machine"><a href="#/references" role="doc-biblioref" onclick="">[5]</a></span></p>
+<p><span id="eq-state-machine"><span class="math display">\[
+M = (S, \Sigma, \delta, s_0)
+\tag{3}\]</span></span></p>
+<p>with these four parts:</p>
 <ul>
-<li>a nonempty <a href="https://morrison-lab.github.io/mcs/chapters/cardinality.html#def-finite-set" class="cross-site-xref">finite set</a> <span class="math inline">\(S\)</span>, whose <a href="https://morrison-lab.github.io/mcs/chapters/sets.html#def-element" class="cross-site-xref">elements</a> are called <em>states</em>;</li>
-<li>an <a href="https://morrison-lab.github.io/mcs/chapters/recursion.html#def-alphabet" class="cross-site-xref">alphabet</a> <span class="math inline">\(\Sigma\)</span>, whose symbols are called <em>inputs</em>; <!-- check-informal-definitions: allow: the inputs are a part of the tuple this div defines --></li>
-<li>a <a href="https://morrison-lab.github.io/mcs/chapters/functions.html#def-function" class="cross-site-xref">function</a> <span class="math inline">\(\delta : S \times \Sigma \to S\)</span> on the <a href="https://morrison-lab.github.io/mcs/chapters/cartesian-products.html#def-cartesian-product" class="cross-site-xref">Cartesian product</a> <span class="math inline">\(S \times \Sigma\)</span>, called the <em>transition function</em>;</li>
+<li>a nonempty <a href="https://morrison-lab.github.io/mcs/chapters/cardinality.html#def-finite-set" class="cross-site-xref">finite set</a> <span class="math inline">\(S\)</span> of <em>states</em>;</li>
+<li>an <a href="https://morrison-lab.github.io/mcs/chapters/recursion.html#def-alphabet" class="cross-site-xref">alphabet</a> <span class="math inline">\(\Sigma\)</span> of <em>inputs</em>; <!-- check-informal-definitions: allow: the inputs are a part of the tuple this div defines --></li>
+<li>a <a href="https://morrison-lab.github.io/mcs/chapters/functions.html#def-function" class="cross-site-xref">function</a> <span class="math inline">\(\delta : S \times \Sigma \to S\)</span>, the <em>transition function</em>;</li>
 <li>an <em>initial state</em> <span class="math inline">\(s_0 \in S\)</span>.</li>
 </ul>
-<p>We <a href="https://morrison-lab.github.io/mcs/chapters/expressions-algorithms.html#def-denotes" class="cross-site-xref">denote</a> the state machine by</p>
-<p><span id="eq-state-machine"><span class="math display">\[
-M = (S, \Sigma, \delta, s_0).
-\tag{1}\]</span></span></p>
-<p>When <span class="math inline">\(M\)</span> is in state <span class="math inline">\(s\)</span> and reads the input <span class="math inline">\(x\)</span>, it moves to the state <span class="math inline">\(\delta(s, x)\)</span>. Names and <a href="https://morrison-lab.github.io/mcs/chapters/cartesian-products.html#def-tuple" class="cross-site-xref">tuples</a> for these machines vary between sources: for example, the finite-state machines of <span class="citation" data-cites="wikipedia_finite_state_machine"><a href="#/references" role="doc-biblioref" onclick="">[6]</a></span> also carry a <a href="https://morrison-lab.github.io/mcs/chapters/sets.html#def-set" class="cross-site-xref">set</a> of final states in the tuple.</p>
+</div>
+</section>
+<section class="slide level2">
+
+<div id="rem-state-machine-moves" class="proof remark">
+<p><span class="proof-title"><em>Remark 5</em> (Reading the transition function). </span>When a <a href="#/def-state-machine">state machine</a> with transition function <span class="math inline">\(\delta\)</span> is in state <span class="math inline">\(s\)</span> and reads the input <span class="math inline">\(x\)</span>, it moves to the state <span class="math inline">\(\delta(s, x)\)</span>. So <span class="math inline">\(\delta\)</span> gives one next state for each <a href="https://morrison-lab.github.io/mcs/chapters/cartesian-products.html#def-ordered-pair" class="cross-site-xref">ordered pair</a> <span class="math inline">\((s, x)\)</span> in the <a href="https://morrison-lab.github.io/mcs/chapters/cartesian-products.html#def-cartesian-product" class="cross-site-xref">Cartesian product</a> <span class="math inline">\(S \times \Sigma\)</span> of the states and the inputs.</p>
+</div>
+</section>
+<section class="slide level2">
+
+<div id="rem-state-machine-names" class="proof remark">
+<p><span class="proof-title"><em>Remark 6</em> (Names for these machines vary). </span>Names and <a href="https://morrison-lab.github.io/mcs/chapters/cartesian-products.html#def-tuple" class="cross-site-xref">tuples</a> for <a href="#/def-state-machine">state machines</a> vary between sources. The finite-state machines of <span class="citation" data-cites="wikipedia_finite_state_machine"><a href="#/references" role="doc-biblioref" onclick="">[6]</a></span> also carry a <a href="https://morrison-lab.github.io/mcs/chapters/sets.html#def-set" class="cross-site-xref">set</a> of final states in the tuple.</p>
 </div>
 </section>
 <section class="slide level2">
 
 <div id="exm-door-machine" class="theorem example">
-<p><span class="theorem-title"><strong>Example 1 (The door as a state machine)</strong></span> The door of <a href="#/exr-door-presses" class="quarto-xref">Exercise&nbsp;1</a> is a state machine (<a href="#/def-state-machine" class="quarto-xref">Definition&nbsp;1</a>) with</p>
+<p><span class="theorem-title"><strong>Example 1 (The door as a state machine)</strong></span> The door of <a href="#/rem-lock-door" class="quarto-xref">Remark&nbsp;1</a> is a <a href="#/def-state-machine">state machine</a> with</p>
 <ul>
 <li>states <span class="math inline">\(S = {\mathopen{}\left\{\text{closed}, \text{open}, \text{locked}\right\}\mathclose{}}\)</span>;</li>
 <li>inputs <span class="math inline">\(\Sigma = {\mathopen{}\left\{\mathtt{o}, \mathtt{c}, \mathtt{l}, \mathtt{u}\right\}\mathclose{}}\)</span>;</li>
 <li>initial state <span class="math inline">\(s_0 = \text{closed}\)</span>;</li>
-<li>the transition function <span class="math inline">\(\delta\)</span> with</li>
+<li>the transition function <span class="math inline">\(\delta\)</span> of <a href="#/exm-door-transitions" class="quarto-xref">Example&nbsp;2</a>.<!-- check-forward-crossrefs: allow: the twelve values need a slide of their own, right after this one --></li>
 </ul>
-<p><span id="eqn-911fdb2c" class="equation-anchor-auto"><span class="math display">\[
+<p>The <a href="https://morrison-lab.github.io/mcs/chapters/cartesian-products.html#def-cartesian-product" class="cross-site-xref">Cartesian product</a> <span class="math inline">\(S \times \Sigma\)</span> has <span class="math inline">\(3 \cdot 4 = 12\)</span> <a href="https://morrison-lab.github.io/mcs/chapters/sets.html#def-element" class="cross-site-xref">elements</a>, and <span class="math inline">\(\delta\)</span> gives one state for each of them. When an action does nothing, that state is the one that the door was in.</p>
+<!-- no-figure: the example names the four parts of a tuple -->
+</div>
+</section>
+<section class="slide level2">
+
+<div id="exm-door-transitions" class="theorem example">
+<p><span class="theorem-title"><strong>Example 2 (The transition function of the door)</strong></span> The transition function <span class="math inline">\(\delta\)</span> of the door (<a href="#/exm-door-machine" class="quarto-xref">Example&nbsp;1</a>) has these values:</p>
+<p><span id="eq-door-transitions"><span class="math display">\[
 \begin{aligned}
 \delta(\text{closed}, \mathtt{o}) &amp;= \text{open},
 &amp; \delta(\text{closed}, \mathtt{c}) &amp;= \text{closed},
@@ -433,8 +461,8 @@ M = (S, \Sigma, \delta, s_0).
 \delta(\text{locked}, \mathtt{l}) &amp;= \text{locked},
 &amp; \delta(\text{locked}, \mathtt{u}) &amp;= \text{closed}.
 \end{aligned}
-\]</span></span></p>
-<p>The set <span class="math inline">\(S \times \Sigma\)</span> has <span class="math inline">\(3 \cdot 4 = 12\)</span> pairs, and <span class="math inline">\(\delta\)</span> gives one state for each of them, including the pairs where the action does nothing, such as <span class="math inline">\(\delta(\text{locked}, \mathtt{o}) = \text{locked}\)</span>.</p>
+\tag{4}\]</span></span></p>
+<!-- no-figure: the example gives the twelve values of a function -->
 </div>
 </section></section>
 <section>
@@ -445,18 +473,28 @@ M = (S, \Sigma, \delta, s_0).
 <section class="slide level2">
 
 <div id="def-state-diagram" class="theorem definition">
-<p><span class="theorem-title"><strong>Definition 2 (State diagram)</strong></span> The <strong><a href="https://en.wiktionary.org/wiki/state_diagram">state diagram</a></strong> <span class="citation" data-cites="wikipedia_state_diagram"><a href="#/references" role="doc-biblioref" onclick="">[7]</a></span> of a state machine <span class="math inline">\(M = (S, \Sigma, \delta, s_0)\)</span> (<a href="#/def-state-machine" class="quarto-xref">Definition&nbsp;1</a>) is the directed graph (<a href="../chapters/graphs.html#def-directed-graph">Definition: Directed graph (digraph)</a>) with</p>
+<p><span class="theorem-title"><strong>Definition 2 (State diagram)</strong></span> &nbsp;</p>
+<!-- def-prose-ok: a description of a drawing; its two parts are the list -->
+<p>The <strong>state diagram</strong> of a <a href="#/def-state-machine">state machine</a> <span class="math inline">\(M = (S, \Sigma, \delta, s_0)\)</span> is the <a href="../chapters/graphs.html#def-directed-graph">directed graph</a> <span class="citation" data-cites="wiktionary_state_diagram wikipedia_state_diagram"><a href="#/references" role="doc-biblioref" onclick="">[7]</a>, <a href="#/references" role="doc-biblioref" onclick="">[8]</a></span> with</p>
 <ul>
 <li>vertex set <span class="math inline">\(S\)</span>;</li>
 <li>for each state <span class="math inline">\(s\)</span> and each input <span class="math inline">\(x\)</span>, one edge from <span class="math inline">\(s\)</span> to <span class="math inline">\(\delta(s, x)\)</span>, labeled <span class="math inline">\(x\)</span>.</li>
 </ul>
-<p>The labels are extra data attached to the edges: the directed graph itself is only its vertices and edges. It is drawn with an extra arrow, which starts at no state, pointing to the initial state <span class="math inline">\(s_0\)</span>. Two inputs <span class="math inline">\(x \ne y\)</span> with <span class="math inline">\(\delta(s, x) = \delta(s, y)\)</span> give parallel edges (<a href="../chapters/graphs.html#def-parallel-edges">Definition: Parallel edges</a>) of the directed graph, which are drawn as one arrow labeled with all of their inputs.</p>
+<p>The state diagram is drawn with an extra arrow, which starts at no state, pointing to the initial state <span class="math inline">\(s_0\)</span>.</p>
+</div>
+</section>
+<section class="slide level2">
+
+<div id="rem-state-diagram-labels" class="proof remark">
+<p><span class="proof-title"><em>Remark 7</em> (One arrow can stand for several edges). </span>If two inputs <span class="math inline">\(x \ne y\)</span> of a <a href="#/def-state-machine">state machine</a> have <span class="math inline">\(\delta(s, x) = \delta(s, y)\)</span> for a state <span class="math inline">\(s\)</span>, then the <a href="#/def-state-diagram">state diagram</a> has <a href="../chapters/graphs.html#def-parallel-edges">parallel edges</a> from <span class="math inline">\(s\)</span> to that state. Parallel edges are drawn as one arrow, labeled with all of their inputs.</p>
+<p>The labels are extra data attached to the <a href="../chapters/graphs.html#def-directed-graph">edges</a>: the <a href="../chapters/graphs.html#def-directed-graph">directed graph</a> itself is only its vertices and edges.</p>
+<!-- one-point-remark-ok: one point, how the labels relate to the edges -->
 </div>
 </section>
 <section class="slide level2">
 
 <div id="exm-door-diagram" class="theorem example">
-<p><span class="theorem-title"><strong>Example 2 (The state diagram of the door)</strong></span> <a href="#/fig-door" class="quarto-xref">Figure&nbsp;1</a> is the state diagram (<a href="#/def-state-diagram" class="quarto-xref">Definition&nbsp;2</a>) of the door (<a href="#/exm-door-machine" class="quarto-xref">Example&nbsp;1</a>). The loop at closed is labeled <span class="math inline">\(\mathtt{c}, \mathtt{u}\)</span>: it stands for two parallel loops, one labeled <span class="math inline">\(\mathtt{c}\)</span> and one labeled <span class="math inline">\(\mathtt{u}\)</span>, since <span class="math inline">\(\delta(\text{closed}, \mathtt{c}) = \delta(\text{closed}, \mathtt{u}) = \text{closed}\)</span>.</p>
+<p><span class="theorem-title"><strong>Example 3 (The state diagram of the door)</strong></span> <a href="#/fig-door" class="quarto-xref">Figure&nbsp;1</a> is the state diagram (<a href="#/def-state-diagram" class="quarto-xref">Definition&nbsp;2</a>) of the door (<a href="#/exm-door-machine" class="quarto-xref">Example&nbsp;1</a>). The loop at closed is labeled <span class="math inline">\(\mathtt{c}, \mathtt{u}\)</span>: it stands for two parallel loops, one labeled <span class="math inline">\(\mathtt{c}\)</span> and one labeled <span class="math inline">\(\mathtt{u}\)</span>, since <span class="math inline">\(\delta(\text{closed}, \mathtt{c}) = \delta(\text{closed}, \mathtt{u}) = \text{closed}\)</span>.</p>
 <div id="fig-door" class="quarto-float quarto-figure quarto-figure-center" alt="Three circles in a row labeled locked, closed and open, with closed in the middle. An arrow from below, starting at no circle, points to closed. Arrows labeled o go from closed to open, c from open to closed, l from closed to locked, and u from locked to closed. Closed has a loop labeled c,u, open has a loop labeled o,l,u, and locked has a loop labeled o,c,l.">
 <figure class="quarto-float quarto-float-fig">
 <figcaption class="quarto-float-caption-top quarto-float-caption quarto-float-fig" id="fig-door-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
@@ -472,7 +510,7 @@ Figure&nbsp;1: The state diagram of the door.
 <section class="slide level2">
 
 <div id="rem-out-degree-inputs" class="proof remark">
-<p><span class="proof-title"><em>Remark 2</em> (Every state has one edge for each input). </span>In the state diagram (<a href="#/def-state-diagram" class="quarto-xref">Definition&nbsp;2</a>) of a state machine with inputs <span class="math inline">\(\Sigma\)</span>, each state <span class="math inline">\(s\)</span> is the start of exactly one edge labeled <span class="math inline">\(x\)</span> for each input <span class="math inline">\(x\)</span>, because <span class="math inline">\(\delta(s, x)\)</span> is one state. So every state has out-degree (<a href="../chapters/graphs.html#def-out-degree">Definition: Out-degree</a>) <span class="math inline">\({\mathopen{}\left|\Sigma\right|\mathclose{}}\)</span>, counting each label of a drawn arrow as its own edge. In <a href="#/fig-door" class="quarto-xref">Figure&nbsp;1</a> every state has out-degree 4. The in-degrees (<a href="../chapters/graphs.html#def-in-degree">Definition: In-degree</a>) add up to the same total, <span class="math inline">\(3 \cdot 4 = 12\)</span>, as <a href="../chapters/graphs.html#thm-directed-degrees">Theorem: Degrees in a directed graph</a> says.</p>
+<p><span class="proof-title"><em>Remark 8</em> (Every state has one edge for each input). </span>In the state diagram (<a href="#/def-state-diagram" class="quarto-xref">Definition&nbsp;2</a>) of a state machine with inputs <span class="math inline">\(\Sigma\)</span>, each state <span class="math inline">\(s\)</span> is the start of exactly one edge labeled <span class="math inline">\(x\)</span> for each input <span class="math inline">\(x\)</span>, because <span class="math inline">\(\delta(s, x)\)</span> is one state. So every state has out-degree (<a href="../chapters/graphs.html#def-out-degree">Definition: Out-degree</a>) <span class="math inline">\({\mathopen{}\left|\Sigma\right|\mathclose{}}\)</span>, counting each label of a drawn arrow as its own edge. In <a href="#/fig-door" class="quarto-xref">Figure&nbsp;1</a> every state has out-degree 4. The in-degrees (<a href="../chapters/graphs.html#def-in-degree">Definition: In-degree</a>) add up to the same total, <span class="math inline">\(3 \cdot 4 = 12\)</span>, as <a href="../chapters/graphs.html#thm-directed-degrees">Theorem: Degrees in a directed graph</a> says.</p>
 </div>
 </section></section>
 <section>
@@ -493,31 +531,25 @@ Figure&nbsp;1: The state diagram of the door.
 <section class="slide level2">
 
 <div id="sol-door-run" class="proof solution">
-<p><span class="proof-title"><em>Solution 2</em>. </span>The sequence starts with closed, and each later condition is <span class="math inline">\(\delta\)</span> of the condition before it and the action:</p>
-<p><span id="eqn-dc3ee5dc" class="equation-anchor-auto"><span class="math display">\[
+<p><span class="proof-title"><em>Solution 2</em>. </span>Start at closed in <a href="#/fig-door" class="quarto-xref">Figure&nbsp;1</a>, and follow the arrow labeled with each action:</p>
+<p><span id="eq-door-run-steps"><span class="math display">\[
 \begin{aligned}
-\delta(\text{closed}, \mathtt{l}) &amp;= \text{locked},
-\\
-\delta(\text{locked}, \mathtt{o}) &amp;= \text{locked},
-\\
-\delta(\text{locked}, \mathtt{u}) &amp;= \text{closed},
-\\
-\delta(\text{closed}, \mathtt{o}) &amp;= \text{open},
-\\
-\delta(\text{open}, \mathtt{l}) &amp;= \text{open}.
+\text{closed}
+&amp;\xrightarrow{\mathtt{l}} \text{locked} \xrightarrow{\mathtt{o}} \text{locked} \xrightarrow{\mathtt{u}} \text{closed}
+\\&amp;\xrightarrow{\mathtt{o}} \text{open} \xrightarrow{\mathtt{l}} \text{open}.
 \end{aligned}
-\]</span></span></p>
-<p>So the sequence is</p>
-<p><span id="eqn-8257ebc9" class="equation-anchor-auto"><span class="math display">\[
-\text{closed}, \text{locked}, \text{locked}, \text{closed}, \text{open}, \text{open}:
-\]</span></span></p>
-<p>six conditions for five actions. In <a href="#/fig-door" class="quarto-xref">Figure&nbsp;1</a>, they are the states met by following, from closed, the arrows labeled <span class="math inline">\(\mathtt{l}\)</span>, <span class="math inline">\(\mathtt{o}\)</span>, <span class="math inline">\(\mathtt{u}\)</span>, <span class="math inline">\(\mathtt{o}\)</span> and <span class="math inline">\(\mathtt{l}\)</span> in turn.</p>
+\tag{5}\]</span></span></p>
+<p>The whole sequence is</p>
+<p><span id="eq-door-run-sequence"><span class="math display">\[
+\text{closed}, \text{locked}, \text{locked}, \text{closed}, \text{open}, \text{open},
+\tag{6}\]</span></span></p>
+<p>six conditions for five actions.</p>
 </div>
 </section>
 <section class="slide level2">
 
 <div id="def-run" class="theorem definition">
-<p><span class="theorem-title"><strong>Definition 3 (Run)</strong></span> Let <span class="math inline">\(M = (S, \Sigma, \delta, s_0)\)</span> be a state machine (<a href="#/def-state-machine" class="quarto-xref">Definition&nbsp;1</a>), let <span class="math inline">\(s \in S\)</span>, and let <span class="math inline">\(w = x_1 x_2 \cdots x_n\)</span> be a string (<a href="https://morrison-lab.github.io/mcs/chapters/recursion.html#def-string" class="cross-site-xref">Definition&nbsp;4 in Recursion (Mathematics for Computational Sciences)</a>) of <span class="math inline">\(n \ge 0\)</span> inputs <span class="math inline">\(x_i \in \Sigma\)</span>. The <strong><a href="https://en.wiktionary.org/wiki/run">run</a></strong> of <span class="math inline">\(M\)</span> on <span class="math inline">\(w\)</span> from <span class="math inline">\(s\)</span> <span class="citation" data-cites="wikipedia_deterministic_finite_automaton"><a href="#/references" role="doc-biblioref" onclick="">[8]</a></span> is the sequence of states</p>
+<p><span class="theorem-title"><strong>Definition 3 (Run)</strong></span> Let <span class="math inline">\(M = (S, \Sigma, \delta, s_0)\)</span> be a state machine (<a href="#/def-state-machine" class="quarto-xref">Definition&nbsp;1</a>), let <span class="math inline">\(s \in S\)</span>, and let <span class="math inline">\(w = x_1 x_2 \cdots x_n\)</span> be a string (<a href="https://morrison-lab.github.io/mcs/chapters/recursion.html#def-string" class="cross-site-xref">Definition&nbsp;4 in Recursion (Mathematics for Computational Sciences)</a>) of <span class="math inline">\(n \ge 0\)</span> inputs <span class="math inline">\(x_i \in \Sigma\)</span>. The <strong><a href="https://en.wiktionary.org/wiki/run">run</a></strong> of <span class="math inline">\(M\)</span> on <span class="math inline">\(w\)</span> from <span class="math inline">\(s\)</span> <span class="citation" data-cites="wikipedia_deterministic_finite_automaton"><a href="#/references" role="doc-biblioref" onclick="">[9]</a></span> is the sequence of states</p>
 <p><span id="eqn-8e39d82b" class="equation-anchor-auto"><span class="math display">\[
 r_0, r_1, \ldots, r_n
 \]</span></span></p>
@@ -527,7 +559,7 @@ r_0, r_1, \ldots, r_n
 <section class="slide level2">
 
 <div id="exm-door-run" class="theorem example">
-<p><span class="theorem-title"><strong>Example 3 (A run of the door)</strong></span> The run (<a href="#/def-run" class="quarto-xref">Definition&nbsp;3</a>) of the door (<a href="#/exm-door-machine" class="quarto-xref">Example&nbsp;1</a>) on the string <span class="math inline">\(\mathtt{oclu}\)</span> is</p>
+<p><span class="theorem-title"><strong>Example 4 (A run of the door)</strong></span> The run (<a href="#/def-run" class="quarto-xref">Definition&nbsp;3</a>) of the door (<a href="#/exm-door-machine" class="quarto-xref">Example&nbsp;1</a>) on the string <span class="math inline">\(\mathtt{oclu}\)</span> is</p>
 <p><span id="eqn-295e2c73" class="equation-anchor-auto"><span class="math display">\[
 \text{closed}, \text{open}, \text{closed}, \text{locked}, \text{closed},
 \]</span></span></p>
@@ -539,7 +571,7 @@ r_0, r_1, \ldots, r_n
 <div id="def-extended-transition" class="theorem definition">
 <p><span class="theorem-title"><strong>Definition 4 (Extended transition function)</strong></span> &nbsp;</p>
 <!-- def-prose-ok: a recursive definition; its base case and recursive rule are its formula, each an equation in the list -->
-<p>Let <span class="math inline">\(M = (S, \Sigma, \delta, s_0)\)</span> be a <a href="#/def-state-machine">state machine</a>. Its <strong>extended transition function</strong> <span class="math inline">\(\delta^* : S \times \Sigma^* \to S\)</span> is the <a href="https://morrison-lab.github.io/mcs/chapters/functions.html#def-function" class="cross-site-xref">function</a> that gives the state that <span class="math inline">\(M\)</span> reaches from a state <span class="math inline">\(s\)</span> by reading a <a href="https://morrison-lab.github.io/mcs/chapters/recursion.html#def-string" class="cross-site-xref">string</a> <span class="math inline">\(w \in \Sigma^*\)</span> <span class="citation" data-cites="wikipedia_extended_transition_function wikipedia_deterministic_finite_automaton"><a href="#/references" role="doc-biblioref" onclick="">[8]</a>, <a href="#/references" role="doc-biblioref" onclick="">[9]</a></span>. It is defined recursively, following the <a href="https://morrison-lab.github.io/mcs/chapters/recursion.html#def-recursive-definition" class="cross-site-xref">recursive definition</a> of <span class="math inline">\(\Sigma^*\)</span>:</p>
+<p>Let <span class="math inline">\(M = (S, \Sigma, \delta, s_0)\)</span> be a <a href="#/def-state-machine">state machine</a>. Its <strong>extended transition function</strong> <span class="math inline">\(\delta^* : S \times \Sigma^* \to S\)</span> is the <a href="https://morrison-lab.github.io/mcs/chapters/functions.html#def-function" class="cross-site-xref">function</a> that gives the state that <span class="math inline">\(M\)</span> reaches from a state <span class="math inline">\(s\)</span> by reading a <a href="https://morrison-lab.github.io/mcs/chapters/recursion.html#def-string" class="cross-site-xref">string</a> <span class="math inline">\(w \in \Sigma^*\)</span> <span class="citation" data-cites="wikipedia_extended_transition_function wikipedia_deterministic_finite_automaton"><a href="#/references" role="doc-biblioref" onclick="">[9]</a>, <a href="#/references" role="doc-biblioref" onclick="">[10]</a></span>. It is defined recursively, following the <a href="https://morrison-lab.github.io/mcs/chapters/recursion.html#def-recursive-definition" class="cross-site-xref">recursive definition</a> of <span class="math inline">\(\Sigma^*\)</span>:</p>
 <ul>
 <li><a href="https://morrison-lab.github.io/mcs/chapters/recursion.html#def-recursive-definition" class="cross-site-xref">base case</a>: <span class="math inline">\(\delta^*(s, \lambda) = s\)</span>;</li>
 <li>recursive rule: if <span class="math inline">\(w \in \Sigma^*\)</span> and <span class="math inline">\(x \in \Sigma\)</span>, then <span class="math inline">\(\delta^*(s, w x) = \delta\mathopen{}\left(\delta^*(s, w), x\right)\mathclose{}\)</span>.</li>
@@ -549,25 +581,38 @@ r_0, r_1, \ldots, r_n
 <section class="slide level2">
 
 <div id="exm-extended-transition" class="theorem example">
-<p><span class="theorem-title"><strong>Example 4 (Unfolding the extended transition function)</strong></span> For the door (<a href="#/exm-door-machine" class="quarto-xref">Example&nbsp;1</a>), the recursive rule of <a href="#/def-extended-transition" class="quarto-xref">Definition&nbsp;4</a> peels off the last input three times:</p>
-<p><span id="eqn-3b705e61" class="equation-anchor-auto"><span class="math display">\[
+<p><span class="theorem-title"><strong>Example 5 (Unfolding the extended transition function)</strong></span> For the door (<a href="#/exm-door-machine" class="quarto-xref">Example&nbsp;1</a>), the recursive rule of the <a href="#/def-extended-transition">extended transition function</a> peels off the last input three times:</p>
+<p><span id="eq-extended-transition-unfold"><span class="math display">\[
 \begin{aligned}
 \delta^*(\text{closed}, \mathtt{lou})
 &amp;= \delta\mathopen{}\left(\delta^*(\text{closed}, \mathtt{lo}), \mathtt{u}\right)\mathclose{}
 \\&amp;= \delta\mathopen{}\left(\delta\mathopen{}\left(\delta^*(\text{closed}, \mathtt{l}), \mathtt{o}\right)\mathclose{}, \mathtt{u}\right)\mathclose{}
 \\&amp;= \delta\mathopen{}\left(\delta\mathopen{}\left(\delta\mathopen{}\left(\delta^*(\text{closed}, \lambda), \mathtt{l}\right)\mathclose{}, \mathtt{o}\right)\mathclose{}, \mathtt{u}\right)\mathclose{}.
 \end{aligned}
-\]</span></span></p>
-<p>The base case gives <span class="math inline">\(\delta^*(\text{closed}, \lambda) = \text{closed}\)</span>, and then evaluating from the inside out,</p>
-<p><span id="eqn-283402a9" class="equation-anchor-auto"><span class="math display">\[
+\tag{7}\]</span></span></p>
+<p>The <a href="https://morrison-lab.github.io/mcs/chapters/recursion.html#def-recursive-definition" class="cross-site-xref">base case</a> gives <span class="math inline">\(\delta^*(\text{closed}, \lambda) = \text{closed}\)</span>.</p>
+<!-- no-figure: the example is a computation with a recursive definition -->
+</div>
+</section>
+<section class="slide level2">
+
+<div id="exm-extended-transition-value" class="theorem example">
+<p><span class="theorem-title"><strong>Example 6 (Evaluating the extended transition function)</strong></span> For the door, put <span class="math inline">\(\delta^*(\text{closed}, \lambda) = \text{closed}\)</span> into <a href="#/eq-extended-transition-unfold" class="quarto-xref">Equation&nbsp;7</a>, and evaluate from the inside out with the values of <span class="math inline">\(\delta\)</span> in <a href="#/exm-door-transitions" class="quarto-xref">Example&nbsp;2</a>:</p>
+<p><span id="eq-extended-transition-value"><span class="math display">\[
 \begin{aligned}
-\delta\mathopen{}\left(\delta\mathopen{}\left(\delta(\text{closed}, \mathtt{l}), \mathtt{o}\right)\mathclose{}, \mathtt{u}\right)\mathclose{}
-&amp;= \delta\mathopen{}\left(\delta(\text{locked}, \mathtt{o}), \mathtt{u}\right)\mathclose{}
+\delta^*(\text{closed}, \mathtt{lou})
+&amp;= \delta\mathopen{}\left(\delta\mathopen{}\left(\delta(\text{closed}, \mathtt{l}), \mathtt{o}\right)\mathclose{}, \mathtt{u}\right)\mathclose{}
+&amp;&amp; \text{(base case)}
+\\&amp;= \delta\mathopen{}\left(\delta(\text{locked}, \mathtt{o}), \mathtt{u}\right)\mathclose{}
+&amp;&amp; \text{(value of } \delta \text{)}
 \\&amp;= \delta(\text{locked}, \mathtt{u})
+&amp;&amp; \text{(value of } \delta \text{)}
 \\&amp;= \text{closed}.
+&amp;&amp; \text{(value of } \delta \text{)}
 \end{aligned}
-\]</span></span></p>
-<p>So <span class="math inline">\(\delta^*(\text{closed}, \mathtt{lou}) = \text{closed}\)</span>.</p>
+\tag{8}\]</span></span></p>
+<p>So reading <span class="math inline">\(\mathtt{lou}\)</span> from closed ends at closed.</p>
+<!-- no-figure: the example is a computation with a recursive definition -->
 </div>
 </section>
 <section class="slide level2">
@@ -586,15 +631,22 @@ r_n = \delta^*(s, w),
 <p><span class="theorem-title"><strong>Theorem 2 (Exactly one walk from a state spells a given string, and its vertices are the run<!-- check-exercise-before-result: allow -->)</strong></span> Let <span class="math inline">\(M = (S, \Sigma, \delta, s_0)\)</span> be a <a href="#/def-state-machine">state machine</a>, let <span class="math inline">\(s \in S\)</span>, and let <span class="math inline">\(w = x_1 \cdots x_n\)</span> be a string over <span class="math inline">\(\Sigma\)</span>. In the <a href="#/def-state-diagram">state diagram</a> of <span class="math inline">\(M\)</span>, there is exactly one <a href="../chapters/walks.html#def-walk">walk</a> <span class="math inline">\(v_0, e_1, v_1, \ldots, e_n, v_n\)</span> from <span class="math inline">\(s\)</span> in which each <a href="../chapters/graphs.html#def-graph-vertices-edges">edge</a> <span class="math inline">\(e_i\)</span> is labeled <span class="math inline">\(x_i\)</span>, and its <a href="../chapters/graphs.html#def-graph-vertices-edges">vertices</a> are the <a href="#/def-run">run</a> of <span class="math inline">\(M\)</span> on <span class="math inline">\(w\)</span> from <span class="math inline">\(s\)</span>:</p>
 <p><span id="eq-run-walk"><span class="math display">\[
 v_0 = s, \qquad v_i = \delta(v_{i - 1}, x_i) \quad \text{for } i = 1, \ldots, n.
-\tag{2}\]</span></span></p>
+\tag{9}\]</span></span></p>
 </div>
 </section>
 <section class="slide level2">
 
 <div class="proof">
-<p><span class="proof-title"><em>Proof</em>. </span>Let <span class="math inline">\(r_0, \ldots, r_n\)</span> be the run of <span class="math inline">\(M\)</span> on <span class="math inline">\(w\)</span> from <span class="math inline">\(s\)</span>.</p>
+<p><span class="proof-title"><em>Proof</em>. </span>Let <span class="math inline">\(r_0, \ldots, r_n\)</span> be the <a href="#/def-run">run</a> of <span class="math inline">\(M\)</span> on <span class="math inline">\(w\)</span> from <span class="math inline">\(s\)</span>.</p>
 <p><strong>There is such a walk.</strong> For each <span class="math inline">\(i = 1, \ldots, n\)</span>, the state diagram has an edge <span class="math inline">\(e_i\)</span> from <span class="math inline">\(r_{i - 1}\)</span> to <span class="math inline">\(\delta(r_{i - 1}, x_i) = r_i\)</span>, labeled <span class="math inline">\(x_i\)</span>. So <span class="math inline">\(r_0, e_1, r_1, \ldots, e_n, r_n\)</span> is a walk from <span class="math inline">\(r_0 = s\)</span> whose edges are labeled <span class="math inline">\(x_1, \ldots, x_n\)</span>.</p>
-<p><strong>There is only one.</strong> Let <span class="math inline">\(v_0, e_1, v_1, \ldots, e_n, v_n\)</span> be any walk from <span class="math inline">\(s\)</span> with each <span class="math inline">\(e_i\)</span> labeled <span class="math inline">\(x_i\)</span>. We show, by induction (<a href="https://morrison-lab.github.io/mcs/chapters/induction.html#def-proof-by-induction" class="cross-site-xref">Definition&nbsp;1 in Mathematical Induction (Mathematics for Computational Sciences)</a>) on <span class="math inline">\(k\)</span>, that <span class="math inline">\(v_k = r_k\)</span> for <span class="math inline">\(k = 0, \ldots, n\)</span>. For <span class="math inline">\(k = 0\)</span>, <span class="math inline">\(v_0 = s = r_0\)</span>. Suppose <span class="math inline">\(v_{k - 1} = r_{k - 1}\)</span> for some <span class="math inline">\(k\)</span> with <span class="math inline">\(1 \le k \le n\)</span>. The edge <span class="math inline">\(e_k\)</span> starts at <span class="math inline">\(v_{k - 1} = r_{k - 1}\)</span> and is labeled <span class="math inline">\(x_k\)</span>, and the only such edge in the state diagram goes to <span class="math inline">\(\delta(r_{k - 1}, x_k) = r_k\)</span>. So <span class="math inline">\(v_k = r_k\)</span>. The edge <span class="math inline">\(e_k\)</span> is that one edge, so the edges of the two walks are the same too.</p>
+</div>
+</section>
+<section class="slide level2">
+
+<div class="proof">
+<p><span class="proof-title"><em>Proof</em> (continued). </span><strong>There is only one such <a href="../chapters/walks.html#def-walk">walk</a>.</strong> Let <span class="math inline">\(M\)</span> have the transition function <span class="math inline">\(\delta\)</span>, let <span class="math inline">\(r_0, \ldots, r_n\)</span> be the <a href="#/def-run">run</a> of <span class="math inline">\(M\)</span> on <span class="math inline">\(w = x_1 \cdots x_n\)</span> from <span class="math inline">\(s\)</span>, and let <span class="math inline">\(v_0, e_1, v_1, \ldots, e_n, v_n\)</span> be any walk from <span class="math inline">\(s\)</span> with each <a href="../chapters/graphs.html#def-directed-graph">edge</a> <span class="math inline">\(e_i\)</span> labeled <span class="math inline">\(x_i\)</span>. We show, by <a href="https://morrison-lab.github.io/mcs/chapters/induction.html#def-proof-by-induction" class="cross-site-xref">induction</a> on <span class="math inline">\(k\)</span>, that <span class="math inline">\(v_k = r_k\)</span> for <span class="math inline">\(k = 0, \ldots, n\)</span>.</p>
+<p>For <span class="math inline">\(k = 0\)</span>, <span class="math inline">\(v_0 = s = r_0\)</span>.</p>
+<p>Suppose <span class="math inline">\(v_{k - 1} = r_{k - 1}\)</span> for some <span class="math inline">\(k\)</span> with <span class="math inline">\(1 \le k \le n\)</span>. The edge <span class="math inline">\(e_k\)</span> starts at <span class="math inline">\(v_{k - 1} = r_{k - 1}\)</span> and is labeled <span class="math inline">\(x_k\)</span>, and the only such edge in the <a href="#/def-state-diagram">state diagram</a> goes to <span class="math inline">\(\delta(r_{k - 1}, x_k) = r_k\)</span>. So <span class="math inline">\(v_k = r_k\)</span>. The edge <span class="math inline">\(e_k\)</span> is that one edge, so the edges of the two walks are the same too.</p>
 </div>
 </section></section>
 <section>
@@ -623,14 +675,17 @@ v_0 = s, \qquad v_i = \delta(v_{i - 1}, x_i) \quad \text{for } i = 1, \ldots, n.
 <div id="ref-wikipedia_finite_state_machine" class="csl-entry" role="listitem">
 <div class="csl-left-margin">[6] </div><div class="csl-right-inline">Wikipedia contributors, <span>“Finite-state machine — <span>Wikipedia</span><span>,</span> the free encyclopedia.”</span> 2026. Available: <a href="https://en.wikipedia.org/wiki/Finite-state_machine">https://en.wikipedia.org/wiki/Finite-state_machine</a></div>
 </div>
+<div id="ref-wiktionary_state_diagram" class="csl-entry" role="listitem">
+<div class="csl-left-margin">[7] </div><div class="csl-right-inline">Wiktionary contributors, <span>“State diagram — <span>Wiktionary</span><span>,</span> the free dictionary.”</span> 2026. Available: <a href="https://en.wiktionary.org/wiki/state_diagram">https://en.wiktionary.org/wiki/state_diagram</a></div>
+</div>
 <div id="ref-wikipedia_state_diagram" class="csl-entry" role="listitem">
-<div class="csl-left-margin">[7] </div><div class="csl-right-inline">Wikipedia contributors, <span>“State diagram — <span>Wikipedia</span><span>,</span> the free encyclopedia.”</span> 2026. Available: <a href="https://en.wikipedia.org/wiki/State_diagram">https://en.wikipedia.org/wiki/State_diagram</a></div>
+<div class="csl-left-margin">[8] </div><div class="csl-right-inline">Wikipedia contributors, <span>“State diagram — <span>Wikipedia</span><span>,</span> the free encyclopedia.”</span> 2026. Available: <a href="https://en.wikipedia.org/wiki/State_diagram">https://en.wikipedia.org/wiki/State_diagram</a></div>
 </div>
 <div id="ref-wikipedia_deterministic_finite_automaton" class="csl-entry" role="listitem">
-<div class="csl-left-margin">[8] </div><div class="csl-right-inline">Wikipedia contributors, <span>“Deterministic finite automaton — <span>Wikipedia</span><span>,</span> the free encyclopedia.”</span> 2026. Available: <a href="https://en.wikipedia.org/wiki/Deterministic_finite_automaton">https://en.wikipedia.org/wiki/Deterministic_finite_automaton</a></div>
+<div class="csl-left-margin">[9] </div><div class="csl-right-inline">Wikipedia contributors, <span>“Deterministic finite automaton — <span>Wikipedia</span><span>,</span> the free encyclopedia.”</span> 2026. Available: <a href="https://en.wikipedia.org/wiki/Deterministic_finite_automaton">https://en.wikipedia.org/wiki/Deterministic_finite_automaton</a></div>
 </div>
 <div id="ref-wikipedia_extended_transition_function" class="csl-entry" role="listitem">
-<div class="csl-left-margin">[9] </div><div class="csl-right-inline">Wikipedia contributors, <span>“Extended transition function — <span>Wikipedia</span><span>,</span> the free encyclopedia.”</span> 2026. Available: <a href="https://en.wikipedia.org/wiki/Extended_transition_function">https://en.wikipedia.org/wiki/Extended_transition_function</a></div>
+<div class="csl-left-margin">[10] </div><div class="csl-right-inline">Wikipedia contributors, <span>“Extended transition function — <span>Wikipedia</span><span>,</span> the free encyclopedia.”</span> 2026. Available: <a href="https://en.wikipedia.org/wiki/Extended_transition_function">https://en.wikipedia.org/wiki/Extended_transition_function</a></div>
 </div>
 </div>
 
