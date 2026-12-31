@@ -1,7 +1,7 @@
 :::{#exm-equivalence-class}
 #### Equivalence classes of integers with an even difference
 
-Let $\sim$ be the [equivalence relation](#def-equivalence-relation) of @exm-even-difference
+Let $\sim$ be the [equivalence relation](#def-equivalence-relation) of @exm-even-difference-transitive
 on the [integers](@mcs:def-integers).
 The [equivalence class](#def-equivalence-class) $[0]$ holds the integers $b$ with $b - 0$ even,
 which are the [even integers](@mcs:def-even-odd):

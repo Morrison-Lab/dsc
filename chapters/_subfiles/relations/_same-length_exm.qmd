@@ -1,7 +1,8 @@
 ::: {#exm-same-length}
 #### Having the same length is an equivalence relation
 
-Let $\lenf{a}$ be the number of letters of the word $a$, as for the [length of a list](@mcs:def-list-length).
+Let $\lenf{a}$ be the number of letters of the word $a$,
+as for the [length of a list](@mcs:def-list-length).
 In @exr-same-length, $a \sim b$ when $\lenf{a} = \lenf{b}$.
 This [relation](@mcs:def-relation) $\sim$ is an [equivalence relation](#def-equivalence-relation).
 

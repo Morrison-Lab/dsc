@@ -8,11 +8,11 @@ $$
 [\text{cond}] = \set{\text{cond}, \text{list}, \text{cons}}.
 $$ {#eq-class-of-cond}
 
-The sets $[\text{list}]$ and $[\text{cons}]$ are the same set.
+The sets $[\text{list}]$ and $[\text{cons}]$ are the same set as $[\text{cond}]$.
 The words if, let, and define are each alone in a class,
 as in $[\text{if}] = \set{\text{if}}$.
 So $\sim$ has four different equivalence classes.
 
-<!-- no-figure: the example lists four small sets in full -->
+<!-- no-figure: the example describes four small sets in words and symbols -->
 
 :::

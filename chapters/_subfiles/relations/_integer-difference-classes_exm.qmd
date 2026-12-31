@@ -1,13 +1,13 @@
 ::: {#exm-integer-difference-classes}
 #### Classes of real numbers that differ by an integer
 
-For the [equivalence relation](#def-equivalence-relation) $\sim$ of @exm-integer-difference,
+For the [equivalence relation](#def-equivalence-relation) $\sim$ of @exm-integer-difference-transitive,
 the [equivalence class](#def-equivalence-class) of $0.25$ holds the [real numbers](@mcs:def-real-numbers) $y$ for which $y - 0.25$ is an [integer](@mcs:def-integers):
 
 $$
 \ba
 [0.25]
-&= \set{0.25 + n : n \in \ints}
+&= \set{0.25 + n : n \in \bbZ}
 \\
 &= \set{\ldots, -1.75, -0.75, 0.25, 1.25, 2.25, \ldots}.
 \ea
