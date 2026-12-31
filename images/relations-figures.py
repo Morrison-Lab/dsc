@@ -114,7 +114,7 @@ ax.set_ylim(-0.9, 1.6)
 save_svg(fig, ax, "relations-shares-letter.svg")
 
 # The relation < on the reals as a set of points of the plane (exm-less-than-plane).
-# A graph with axes, so it keeps its axes and is saved as a vector image.
+# A graph with axes, so it does not use save_svg, which hides them.
 fig, ax = plt.subplots(figsize=(4, 4))
 lim = 3
 ax.fill_between([-lim, lim], [-lim, lim], [lim, lim], color="#9ecae1", alpha=0.6, lw=0,

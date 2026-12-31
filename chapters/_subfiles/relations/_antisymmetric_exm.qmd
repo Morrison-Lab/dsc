@@ -8,6 +8,6 @@
 - The relation $T$ of @exm-shares-letter is not antisymmetric:
   $\text{cat} \mathrel{T} \text{cow}$ and $\text{cow} \mathrel{T} \text{cat}$, but cat and cow are different words.
 
-<!-- no-figure: the relations B and T are drawn on earlier slides -->
+<!-- no-figure: the Relations page draws B, and an earlier example draws T -->
 
 :::

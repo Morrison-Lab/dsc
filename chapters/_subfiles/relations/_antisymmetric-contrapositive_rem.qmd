@@ -1,7 +1,7 @@
 ::: {#rem-antisymmetric-contrapositive}
 #### Antisymmetric, in terms of different elements
 
-By its [contrapositive](@mcs:def-contrapositive),
+By the [contrapositive](@mcs:def-contrapositive) of the condition in @def-antisymmetric,
 a [relation](@mcs:def-relation) $R$ is [antisymmetric](#def-antisymmetric) [exactly when](@mcs:def-iff),
 for any two different [elements](@mcs:def-element) $a \ne b$,
 at most one of $a \mathrel{R} b$ and $b \mathrel{R} a$ holds.

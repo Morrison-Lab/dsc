@@ -1,7 +1,7 @@
 ::: {#exm-racket-properties}
 #### Checking "transitive" in Racket
 
-With `related?` of @exm-racket-related,
+With `related?` (@exm-racket-related) and `for*/and` (@rem-racket-for-and),
 `transitive?` checks every two [pairs](@mcs:def-ordered-pair) of the [list](@mcs:def-list) `R`,
 as in the definition of [transitive](#def-transitive):
 

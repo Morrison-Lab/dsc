@@ -1,8 +1,7 @@
 ::: {#exm-less-than-plane-figure}
 #### Drawing the relation $<$
 
-@fig-less-than-plane draws the [relation](@mcs:def-relation) $<$ on $\reals$,
-which is the set of points above the line $y = x$.
+In @fig-less-than-plane, the [relation](@mcs:def-relation) $<$ on $\reals$ is the set of points above the line $y = x$.
 The filled dot $(1, 2)$ is in the set, and the open dot $(2, 1)$ is not.
 
 ::: {#fig-less-than-plane}

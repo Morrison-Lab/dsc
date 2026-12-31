@@ -1,7 +1,7 @@
 ::: {#exm-racket-symmetric}
 #### Checking "symmetric" in Racket
 
-With `related?` of @exm-racket-related,
+With `related?` (@exm-racket-related) and `for/and` (@rem-racket-for-and),
 `symmetric?` checks, for each [pair](@mcs:def-ordered-pair) $(a, b)$ in the [list](@mcs:def-list) `R`,
 that $(b, a)$ is in `R` too, as in the definition of [symmetric](#def-symmetric-relation):
 
