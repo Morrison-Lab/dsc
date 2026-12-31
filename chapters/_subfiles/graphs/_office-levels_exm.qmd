@@ -1,0 +1,15 @@
+::: {#exm-office-levels}
+#### Edges between columns
+
+Every [edge](#def-graph-vertices-edges) in @fig-office-levels [joins](#def-edge-joins) two [vertices](#def-graph-vertices-edges) in the same column or in columns next to each other.
+So a [walk](#def-walk) from $a$ needs at least three edges to reach $f$,
+as @sol-office-distance found.
+
+The walk $a, b, d, f$ has three edges,
+so it is as short as possible.
+It is a [path](#def-graph-path),
+[as every shortest walk is](#thm-walk-path).
+
+<!-- no-figure: the example reasons about a figure that is already on the page -->
+
+:::

@@ -1,55 +1,20 @@
 ::: {#exm-racket-bfs}
 #### Breadth-first search in Racket
 
-This Racket version of `bfs` (@def-bfs) keeps the labels in a list of pairs `(list u d)`,
-one for each marked vertex $u$ with label $d$,
-so a vertex is marked when `assoc` (@exr-racket-assoc) finds it in that list.
-It uses `neighbors` from @exm-racket-neighbors.
+[`bfs`](#def-bfs) from a [vertex](#def-graph-vertices-edges) `s` of the [adjacency list](#def-adjacency-list) `G` starts `bfs-loop` of @exm-racket-bfs-loop with a [queue](#def-queue) that holds only `s`,
+and with the label 0 for `s`.
 
 ```{racket}
-#| code-fold: false
-(define (unmarked vs dist)
-  (if (empty? vs)
-      empty
-      (if (assoc (first vs) dist)
-          (unmarked (rest vs) dist)
-          (cons (first vs) (unmarked (rest vs) dist)))))
-
-(define (label vs d)
-  (if (empty? vs)
-      empty
-      (cons (list (first vs) d) (label (rest vs) d))))
-
-(define (bfs-loop G queue dist)
-  (if (empty? queue)
-      dist
-      (let* ([v (first queue)]
-             [new (unmarked (neighbors G v) dist)]
-             [d (+ 1 (second (assoc v dist)))])
-        (bfs-loop G
-                  (append (rest queue) new)
-                  (append dist (label new d))))))
-
+#| code-fold: show
 (define (bfs G s)
   (bfs-loop G (list s) (list (list s 0))))
-```
 
-- `(unmarked vs dist)` keeps the vertices of the list `vs` that have no label yet.
-- `(label vs d)` pairs each vertex of `vs` with the label `d`.
-- `(let* ([x e] ...) body)` evaluates `e`, calls its value `x` inside the rest of the `let*`, and then evaluates `body`.
-- `(append L M)` is the list of the elements of `L` followed by those of `M`,
-  so `(append (rest queue) new)` removes the front of the queue and adds the new vertices at the back.
-
-Each call of `bfs-loop` with a nonempty queue removes one vertex from the queue,
-as each repetition in @def-bfs does.
-The last call has an empty queue, and returns the labels.
-From $a$, `bfs` returns the marks and labels of @exm-bfs-trace:
-
-```{racket}
-#| code-fold: false
 (bfs office 'a)
 ```
 
-<!-- no-figure: this shows Racket functions and the list of labels they return, so there is nothing to plot -->
+For `office`, the office [graph](#def-graph-vertices-edges) as stored in @exm-racket-office,
+the labels are those of @tbl-bfs-trace.
+
+<!-- no-figure: this shows a Racket function and the list of labels it returns -->
 
 :::

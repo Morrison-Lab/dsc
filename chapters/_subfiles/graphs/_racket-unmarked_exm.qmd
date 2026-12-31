@@ -1,0 +1,23 @@
+::: {#exm-racket-unmarked}
+#### Finding the unmarked vertices in Racket
+
+A Racket version of [`bfs`](#def-bfs) can keep its labels in a [list](@mcs:def-list) `dist`,
+with one list `(list u d)` for each marked [vertex](#def-graph-vertices-edges) `u` with label `d`.
+Then `u` is marked when [`assoc`](#exr-racket-assoc) finds it in `dist`.
+`(unmarked vs dist)` keeps the vertices of the list `vs` that are not marked:
+
+```{racket}
+#| code-fold: show
+(define (unmarked vs dist)
+  (if (empty? vs)
+      empty
+      (if (assoc (first vs) dist)
+          (unmarked (rest vs) dist)
+          (cons (first vs) (unmarked (rest vs) dist)))))
+
+(unmarked '(a c d) '((a 0) (b 1) (c 1)))
+```
+
+<!-- no-figure: this shows a Racket function and the list it returns -->
+
+:::

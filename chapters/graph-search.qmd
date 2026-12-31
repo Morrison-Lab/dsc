@@ -25,6 +25,10 @@ The examples, the exercises, the Racket functions and the proofs are new.
 
 # Graphs in Racket {#sec-racket-graphs}
 
+{{< include _subfiles/graphs/_racket-office_exm.qmd >}}
+
+{{< slidebreak >}}
+
 {{< include _subfiles/graphs/_racket-assoc_exr.qmd >}}
 
 {{< slidebreak >}}
@@ -34,6 +38,10 @@ The examples, the exercises, the Racket functions and the proofs are new.
 {{< slidebreak >}}
 
 {{< include _subfiles/graphs/_racket-neighbors_exm.qmd >}}
+
+{{< slidebreak >}}
+
+{{< include _subfiles/graphs/_racket-degree-sum_exm.qmd >}}
 
 # Breadth-first search {#sec-bfs}
 
@@ -53,6 +61,10 @@ The examples, the exercises, the Racket functions and the proofs are new.
 
 {{< slidebreak >}}
 
+{{< include _subfiles/graphs/_office-levels_exm.qmd >}}
+
+{{< slidebreak >}}
+
 {{< include _subfiles/graphs/_queue_def.qmd >}}
 
 {{< slidebreak >}}
@@ -65,7 +77,31 @@ The examples, the exercises, the Racket functions and the proofs are new.
 
 {{< slidebreak >}}
 
+{{< include _subfiles/graphs/_bfs-order_exm.qmd >}}
+
+{{< slidebreak >}}
+
 {{< include _subfiles/graphs/_bfs-distance_thm.qmd >}}
+
+{{< slidebreak >}}
+
+{{< include _subfiles/graphs/_racket-unmarked_exm.qmd >}}
+
+{{< slidebreak >}}
+
+{{< include _subfiles/graphs/_racket-label_exm.qmd >}}
+
+{{< slidebreak >}}
+
+{{< include _subfiles/graphs/_racket-let_exm.qmd >}}
+
+{{< slidebreak >}}
+
+{{< include _subfiles/graphs/_racket-append_exm.qmd >}}
+
+{{< slidebreak >}}
+
+{{< include _subfiles/graphs/_racket-bfs-loop_exm.qmd >}}
 
 {{< slidebreak >}}
 
@@ -89,6 +125,10 @@ The examples, the exercises, the Racket functions and the proofs are new.
 
 {{< slidebreak >}}
 
+{{< include _subfiles/graphs/_dfs-going-back_exm.qmd >}}
+
+{{< slidebreak >}}
+
 {{< include _subfiles/graphs/_dfs-order_exm.qmd >}}
 
 {{< slidebreak >}}
@@ -105,7 +145,15 @@ The examples, the exercises, the Racket functions and the proofs are new.
 
 {{< slidebreak >}}
 
+{{< include _subfiles/graphs/_racket-dfs-each_exm.qmd >}}
+
+{{< slidebreak >}}
+
 {{< include _subfiles/graphs/_racket-dfs_exm.qmd >}}
+
+{{< slidebreak >}}
+
+{{< include _subfiles/graphs/_racket-dfs-triangles_exm.qmd >}}
 
 {{< slidebreak >}}
 

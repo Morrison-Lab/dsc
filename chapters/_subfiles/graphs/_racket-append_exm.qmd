@@ -1,0 +1,15 @@
+::: {#exm-racket-append}
+#### Updating a queue in Racket
+
+`(append L M)` is the [list](@mcs:def-list) of the [elements](@mcs:def-element) of `L` followed by those of `M`.
+When a [queue](#def-queue) is stored as the list `queue`,
+`(append (rest queue) new)` removes its front and adds the elements of the list `new` at the back:
+
+```{racket}
+#| code-fold: show
+(append (rest '(b c)) '(d))
+```
+
+<!-- no-figure: this shows a Racket expression and its value -->
+
+:::

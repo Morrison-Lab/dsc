@@ -1,0 +1,17 @@
+::: {#exm-racket-let}
+#### Naming values in Racket
+
+`(let* ([x e] ...) body)` evaluates `e`,
+calls its value `x` inside the rest of the `let*`,
+and then evaluates `body`:
+
+```{racket}
+#| code-fold: show
+(let* ([x 2]
+       [y (+ x 1)])
+  (* x y))
+```
+
+<!-- no-figure: this shows a Racket expression and its value -->
+
+:::

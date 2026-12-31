@@ -1,0 +1,12 @@
+::: {#exm-dfs-going-back}
+#### Going back in depth-first search
+
+In @exm-dfs-trace, [`dfs`](#def-dfs) marks the [vertices](#def-graph-vertices-edges) in the order $3, 1, 2, 4, 5, 6, 7$.
+After it marks 2, the search goes back up to 3
+before it goes on to 4.
+The exploration of the office [graph](#def-graph-vertices-edges) in @sol-follow-first never goes back
+before every vertex is visited.
+
+<!-- no-figure: the example compares two orders of vertices -->
+
+:::

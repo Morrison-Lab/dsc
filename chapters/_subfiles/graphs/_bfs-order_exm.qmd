@@ -1,0 +1,15 @@
+::: {#exm-bfs-order}
+#### Reading the passes of breadth-first search
+
+In @tbl-bfs-trace, [`bfs`](#def-bfs) removes $b$ in pass 2.
+The [neighbors](#def-adjacent) of $b$ are $a, c, d$.
+But $a$ and $c$ are already marked,
+so only $d$ is new.
+
+The [vertices](#def-graph-vertices-edges) leave the [queue](#def-queue) $Q$ in the order $a, b, c, d, e, f$,
+which is one column of @fig-office-levels after another.
+The labels `dist` are the [distances](#def-graph-distance) from $a$ of @exm-office-distance.
+
+<!-- no-figure: the example reads a table of the steps of an algorithm -->
+
+:::
