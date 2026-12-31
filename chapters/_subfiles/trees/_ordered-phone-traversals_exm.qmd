@@ -1,0 +1,16 @@
+::: {#exm-ordered-phone-traversals}
+#### Preorder and postorder of the phone tree
+
+In the [ordered rooted tree](#def-ordered-rooted-tree) of @exm-ordered-phone, the [children](#def-tree-child) are, in order:
+
+- $b$, $c$, $d$ for $a$;
+- $e$, $f$ for $b$;
+- $g$ for $d$;
+- $h$ for $g$.
+
+Its [preorder](#def-preorder) is $a, b, e, f, c, d, g, h$.
+Its [postorder](#def-postorder) is $e, f, b, c, h, g, d, a$.
+
+<!-- no-figure: the example is two lists worked out from the lists of children -->
+
+:::

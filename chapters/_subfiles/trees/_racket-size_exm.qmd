@@ -1,0 +1,21 @@
+::: {#exm-racket-size}
+#### Size in Racket
+
+`size` follows the [recursive definition](@mcs:def-recursive-definition) of the [size of a binary tree](#def-binary-size):
+
+```{racket}
+#| code-fold: show
+(define (size T)
+  (if (empty? T)
+      0
+      (+ 1 (size (second T)) (size (third T)))))
+
+(size B)
+```
+
+`B` is the [binary tree](#def-binary-tree) of @exr-racket-tree,
+which has nine [vertices](#def-binary-tree).
+
+<!-- no-figure: this shows a Racket function and the number it returns -->
+
+:::

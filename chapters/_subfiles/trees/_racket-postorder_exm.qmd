@@ -1,0 +1,25 @@
+::: {#exm-racket-postorder}
+#### Postorder in Racket
+
+`postorder` follows the definition of [postorder](#def-postorder).
+`(append L M N)` is the [list](@mcs:def-list) of the [elements](@mcs:def-element) of `L`,
+then those of `M`,
+then those of `N`.
+
+```{racket}
+#| code-fold: show
+(define (postorder T)
+  (if (empty? T)
+      empty
+      (append (postorder (second T))
+              (postorder (third T))
+              (list (first T)))))
+
+(postorder B)
+```
+
+`B` is the [binary tree](#def-binary-tree) of @exr-racket-tree.
+
+<!-- no-figure: this shows a Racket function and the list it returns -->
+
+:::

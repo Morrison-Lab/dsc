@@ -1,0 +1,22 @@
+::: {#exm-level-order-trace}
+#### Breadth-first search from the root of $B$
+
+@tbl-level-order-trace follows [`bfs`](#def-bfs) on the drawing of the [binary tree](#def-binary-tree) $B$ of @exm-binary-tree from its root $m$,
+with the [adjacency list](#def-adjacency-list) of @def-level-order.
+Each column is one pass: it removes $v$, marks each $u$, and ends with the [queue](#def-queue) $Q$.
+
+::: {#tbl-level-order-trace}
+
+| $v$ | $m$ | $f$ | $t$ | $c$ | $h$ |
+|:-----------|:-----:|:--------:|:--------:|:--------:|:--------:|
+| $u$ | $f, t$ | $c, h$ | $r, w$ | none | $j$ |
+| `dist[u]` | 1 | 2 | 2 | | 3 |
+| $Q$ | $f, t$ | $t, c, h$ | $c, h, r, w$ | $h, r, w$ | $r, w, j$ |
+
+The first five passes of [breadth-first search](#def-bfs) from the root of the [binary tree](#def-binary-tree) $B$.
+
+:::
+
+<!-- no-figure: the example is a table of the steps of an algorithm -->
+
+:::

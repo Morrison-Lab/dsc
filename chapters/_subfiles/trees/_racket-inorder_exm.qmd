@@ -1,0 +1,25 @@
+::: {#exm-racket-inorder}
+#### Inorder in Racket
+
+[]{#exm-racket-traversals}<!-- the address that Lab 10 of csci201 links for this function -->
+`inorder` follows the definition of [inorder](#def-inorder).
+`(append L M)` is the [list](@mcs:def-list) of the [elements](@mcs:def-element) of `L`,
+then those of `M`.
+
+```{racket}
+#| code-fold: show
+(define (inorder T)
+  (if (empty? T)
+      empty
+      (append (inorder (second T))
+              (cons (first T)
+                    (inorder (third T))))))
+
+(inorder B)
+```
+
+`B` is the [binary tree](#def-binary-tree) of @exr-racket-tree.
+
+<!-- no-figure: this shows a Racket function and the list it returns -->
+
+:::

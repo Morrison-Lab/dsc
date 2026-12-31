@@ -84,6 +84,14 @@ The proofs, the examples, the exercises and the Racket functions are new.
 
 {{< slidebreak >}}
 
+{{< include _subfiles/trees/_ordered-phone-traversals_exm.qmd >}}
+
+{{< slidebreak >}}
+
+{{< include _subfiles/trees/_no-ordered-inorder_rem.qmd >}}
+
+{{< slidebreak >}}
+
 {{< include _subfiles/trees/_traversals-practice_reading.qmd >}}
 
 # Level order {#sec-level-order}
@@ -97,6 +105,10 @@ The proofs, the examples, the exercises and the Racket functions are new.
 {{< slidebreak >}}
 
 {{< include _subfiles/trees/_level-order_def.qmd >}}
+
+{{< slidebreak >}}
+
+{{< include _subfiles/trees/_level-order-trace_exm.qmd >}}
 
 {{< slidebreak >}}
 
@@ -122,11 +134,31 @@ The proofs, the examples, the exercises and the Racket functions are new.
 
 {{< slidebreak >}}
 
-{{< include _subfiles/trees/_racket-traversals_exm.qmd >}}
+{{< include _subfiles/trees/_racket-preorder_exm.qmd >}}
+
+{{< slidebreak >}}
+
+{{< include _subfiles/trees/_racket-inorder_exm.qmd >}}
+
+{{< slidebreak >}}
+
+{{< include _subfiles/trees/_racket-postorder_exm.qmd >}}
+
+{{< slidebreak >}}
+
+{{< include _subfiles/trees/_racket-size_exm.qmd >}}
 
 {{< slidebreak >}}
 
 {{< include _subfiles/trees/_racket-height_exm.qmd >}}
+
+{{< slidebreak >}}
+
+{{< include _subfiles/trees/_subtree-queue_rem.qmd >}}
+
+{{< slidebreak >}}
+
+{{< include _subfiles/trees/_racket-level-loop_exm.qmd >}}
 
 {{< slidebreak >}}
 
