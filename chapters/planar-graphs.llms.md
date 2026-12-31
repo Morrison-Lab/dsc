@@ -2,21 +2,11 @@
 
 Code
 
-- [Show All Code](javascript:void(0))
-
-- [Hide All Code](javascript:void(0))
-
-- 
-
-  ------------------------------------------------------------------------
-
-- [View Source](javascript:void(0))
-
 Drawings without crossings, Euler’s formula, and coloring planar graphs
 
 Published
 
-Last modified: 2026-12-31 12:50:45 (PST)
+Last modified: 2026-12-31 13:07:29 (PST)
 
 > **NOTE:**
 >
@@ -30,28 +20,11 @@ Last modified: 2026-12-31 12:50:45 (PST)
 
 > **NOTE:**
 >
-> *Solution 1*. Call the vertices $a$, $b$, $c$ and $d$. Put $a$, $b$ and $c$ at the corners of a triangle and $d$ inside it. Join $a$, $b$ and $c$ in pairs by the sides of the triangle, and join $d$ to each corner by a straight segment. The three segments stay inside the triangle and meet only at $d$, so no two of the six edges cross ([Figure 1](#fig-k4-plane)).
+> *Solution 1*. Put the [vertices](../chapters/graphs.llms.md#def-graph-vertices-edges) $a$, $b$, and $c$ of $K_4$ at the corners of a triangle and $d$ inside it ([Figure 1](#fig-k4-plane)). The sides of the triangle are three [edges](../chapters/graphs.llms.md#def-graph-vertices-edges), and straight segments from $d$ to the corners are the other three. These segments stay inside the triangle and meet only at $d$, so no two of the six edges cross.
 >
-> Show code
+> [![Four vertices labeled a, b, c, and d. Vertices a, b, and c are the corners of a triangle whose sides are three edges, and d sits inside the triangle, with a straight edge to each corner. No two of the six edges cross.](../images/graphs-k4-plane.svg)](../images/graphs-k4-plane.svg "Figure 1: A drawing of K_4 in which no two edges cross.")
 >
-> ``` downlit
-> par(mar = rep(0, 4))
-> x <- c(a = 0, b = 2, c = 1, d = 1)
-> y <- c(a = 0, b = 0, c = 1.8, d = 0.6)
-> edges <- utils::combn(names(x), 2)
-> plot(
->   x, y,
->   type = "n", asp = 1, axes = FALSE, xlab = "", ylab = "",
->   xlim = c(-0.3, 2.3), ylim = c(-0.3, 2.1)
-> )
-> segments(x[edges[1, ]], y[edges[1, ]], x[edges[2, ]], y[edges[2, ]], lwd = 2)
-> points(x, y, pch = 21, bg = "white", cex = 4)
-> text(x, y, names(x))
-> ```
->
-> [![Four vertices labeled a, b, c and d. Vertices a, b and c are the corners of a triangle whose sides are three edges, and d sits inside the triangle, joined to each corner by a straight edge. No two of the six edges cross.](planar-graphs_files/figure-html/fig-k4-plane-1.png)](planar-graphs_files/figure-html/fig-k4-plane-1.png "Figure 1: A drawing of K_4 in which no two edges cross")
->
-> Figure 1: A drawing of $K_4$ in which no two edges cross
+> Figure 1: A drawing of $K_4$ in which no two [edges](../chapters/graphs.llms.md#def-graph-vertices-edges) cross.
 
 > **NOTE:**
 >
@@ -328,7 +301,7 @@ Last modified: 2026-12-31 12:50:45 (PST)
 
 > **NOTE:**
 >
-> **Example 6 (Drawing the Petersen graph)** [Figure 3](#fig-petersen) draws the [Petersen graph](#def-petersen-graph). The first row of [Equation 14](#eq-petersen-edges) is the outer pentagon, the last row is the five-pointed star inside it, and the middle row joins each corner of the pentagon to a point of the star. The star’s [edges](../chapters/graphs.llms.md#def-graph-vertices-edges) cross in this drawing. The [graph](../chapters/graphs.llms.md#def-graph-vertices-edges) is [planar](#def-planar-graph) only if some other drawing has no crossings.
+> **Example 6 (Drawing the Petersen graph)** [Figure 3](#fig-petersen) draws the [Petersen graph](#def-petersen-graph). The first row of [Equation 14](#eq-petersen-edges) is the outer pentagon, the last row is the star inside it, and the middle row holds the [edges](../chapters/graphs.llms.md#def-graph-vertices-edges) between them. The star’s edges cross, but a [planar graph](#def-planar-graph) can also be drawn with crossings.
 >
 > [![Ten vertices. Vertices a, b, c, d, and e are the corners of a large pentagon. Vertices f, g, h, i, and j are the points of a five-pointed star inside it, whose five edges cross each other. Five short edges join a to f, b to g, c to h, d to i, and e to j.](../images/graphs-petersen.svg)](../images/graphs-petersen.svg "Figure 3: The Petersen graph.")
 >
@@ -359,17 +332,28 @@ Last modified: 2026-12-31 12:50:45 (PST)
 
 > **NOTE:**
 >
-> **Example 7 (The Petersen graph is not planar)** [Figure 4](#fig-petersen-k33) takes the [edges](../chapters/graphs.llms.md#def-graph-vertices-edges) ${\mathopen{}\left\{c, d\right\}\mathclose{}}$ and ${\mathopen{}\left\{g, j\right\}\mathclose{}}$ out of the [Petersen graph](#def-petersen-graph). The [subgraph](../chapters/special-graphs.llms.md#def-subgraph) that is left has six [vertices](../chapters/graphs.llms.md#def-graph-vertices-edges) of [degree](../chapters/graphs.llms.md#def-degree) 3: $a$, $h$, and $i$, drawn dark, and $b$, $e$, and $f$, drawn light. Each dark vertex is joined to each light vertex, by an edge or through one white vertex:
+> **Example 7 (A subgraph of the Petersen graph)** [Figure 4](#fig-petersen-k33) takes the [edges](../chapters/graphs.llms.md#def-graph-vertices-edges) ${\mathopen{}\left\{c, d\right\}\mathclose{}}$ and ${\mathopen{}\left\{g, j\right\}\mathclose{}}$ out of the [Petersen graph](#def-petersen-graph). The [subgraph](../chapters/special-graphs.llms.md#def-subgraph) that is left has six [vertices](../chapters/graphs.llms.md#def-graph-vertices-edges) of [degree](../chapters/graphs.llms.md#def-degree) 3: $a$, $h$, and $i$, drawn dark, and $b$, $e$, and $f$, drawn light.
 >
-> - $a$ is joined to $b$, to $e$, and to $f$ by edges;
-> - $h$ is joined to $f$ by an edge, to $b$ through $c$, and to $e$ through $j$;
-> - $i$ is joined to $f$ by an edge, to $b$ through $g$, and to $e$ through $d$.
+> [![The drawing of the Petersen graph, with the edge from c to d and the edge from g to j dashed and pale. Vertices a, h, and i are filled dark blue, and vertices b, e, and f are filled light orange. Vertices c, d, g, and j are white, and each lies between one dark vertex and one light vertex.](../images/graphs-petersen-k33.svg)](../images/graphs-petersen-k33.svg "Figure 4: The Petersen graph without the two dashed edges.")
 >
-> So the subgraph can be made from $K_{3,3}$ by four [edge subdivisions](#def-edge-subdivision), with the new vertices $c$, $j$, $g$, and $d$. It is a [subdivision](#def-subdivision) of $K_{3,3}$, and by [Theorem 5](#thm-kuratowski) the Petersen graph is not [planar](#def-planar-graph).
+> Figure 4: The [Petersen graph](#def-petersen-graph) without the two dashed [edges](../chapters/graphs.llms.md#def-graph-vertices-edges).
+
+> **NOTE:**
 >
-> [![The drawing of the Petersen graph, with the edge from c to d and the edge from g to j dashed and pale. Vertices a, h, and i are filled dark blue, and vertices b, e, and f are filled light orange. Vertices c, d, g, and j are white, and each lies between one dark vertex and one light vertex.](../images/graphs-petersen-k33.svg)](../images/graphs-petersen-k33.svg "Figure 4: A subdivision of K_{3,3} in the Petersen graph. The two dashed edges are left out.")
+> **Example 8 (Dark and light vertices of the subgraph)** In the [subgraph](../chapters/special-graphs.llms.md#def-subgraph) of [Figure 4](#fig-petersen-k33), each dark [vertex](../chapters/graphs.llms.md#def-graph-vertices-edges) ($a$, $h$, or $i$) has an [edge](../chapters/graphs.llms.md#def-graph-vertices-edges) to each light vertex ($b$, $e$, or $f$), or a [path](../chapters/walks.llms.md#def-graph-path) to it through one white vertex ($c$, $d$, $g$, or $j$):
 >
-> Figure 4: A [subdivision](#def-subdivision) of $K_{3,3}$ in the [Petersen graph](#def-petersen-graph). The two dashed [edges](../chapters/graphs.llms.md#def-graph-vertices-edges) are left out.
+> - $a$ has edges to $b$, $e$, and $f$;
+> - $h$ has an edge to $f$, and paths to $b$ through $c$ and to $e$ through $j$;
+> - $i$ has an edge to $f$, and paths to $b$ through $g$ and to $e$ through $d$.
+
+> **NOTE:**
+>
+> **Example 9 (The Petersen graph is not planar)** Take the [complete bipartite graph](#def-complete-bipartite) $K_{3,3}$ with $a$, $h$, and $i$ on one side and $b$, $e$, and $f$ on the other. Four [edge subdivisions](#def-edge-subdivision) turn it into the [subgraph](../chapters/special-graphs.llms.md#def-subgraph) of [Figure 4](#fig-petersen-k33):
+>
+> - $c$ goes on the [edge](../chapters/graphs.llms.md#def-graph-vertices-edges) ${\mathopen{}\left\{h, b\right\}\mathclose{}}$, and $j$ on ${\mathopen{}\left\{h, e\right\}\mathclose{}}$;
+> - $g$ goes on ${\mathopen{}\left\{i, b\right\}\mathclose{}}$, and $d$ on ${\mathopen{}\left\{i, e\right\}\mathclose{}}$.
+>
+> So the [Petersen graph](#def-petersen-graph) has a subgraph that is a [subdivision](#def-subdivision) of $K_{3,3}$, and the Petersen graph is not [planar](#def-planar-graph) by [Kuratowski’s theorem](#thm-kuratowski).
 
 > **NOTE:**
 >
@@ -388,7 +372,7 @@ Last modified: 2026-12-31 12:50:45 (PST)
 
 > **NOTE:**
 >
-> *Proof*. Let $G$ have $n$ [vertices](../chapters/graphs.llms.md#def-graph-vertices-edges) and $m$ [edges](../chapters/graphs.llms.md#def-graph-vertices-edges). If $n \le 2$, every vertex has degree at most 1, since $G$ has no loops and no parallel edges.
+> *Proof*. Let $G$ have $n$ [vertices](../chapters/graphs.llms.md#def-graph-vertices-edges) and $m$ [edges](../chapters/graphs.llms.md#def-graph-vertices-edges). If $n \le 2$, every vertex has degree at most 1, since $G$ is [simple](../chapters/graphs.llms.md#def-simple-graph).
 >
 > Suppose $n \ge 3$. By the [handshake theorem](../chapters/graphs.llms.md#thm-handshake) and [Theorem 3](#thm-planar-edge-bound),
 >
@@ -410,15 +394,15 @@ Last modified: 2026-12-31 12:50:45 (PST)
 
 > **NOTE:**
 >
-> *Proof*. The proof is by [induction](https://morrison-lab.github.io/mcs/chapters/induction.html#def-proof-by-induction) on the number $n$ of vertices of $G$.
+> *Proof*. The proof is by [induction](https://morrison-lab.github.io/mcs/chapters/induction.html#def-proof-by-induction) on the number $n$ of [vertices](../chapters/graphs.llms.md#def-graph-vertices-edges) of $G$.
 >
-> If $n = 1$, then $G$ has no edges, since it has no loops, and giving its vertex color 1 is a 6-coloring.
+> If $n = 1$, then $G$ has no [edges](../chapters/graphs.llms.md#def-graph-vertices-edges), since it has no [loops](../chapters/graphs.llms.md#def-graph-loop), and giving its vertex color 1 is a [6-coloring](../chapters/coloring-matchings.llms.md#def-coloring).
 >
-> Suppose $n \ge 1$, and that every simple planar graph with $n$ vertices is 6-colorable. Let $G$ be a simple planar graph with $n + 1$ vertices. By [Corollary 4](#cor-planar-degree-five), $G$ has a vertex $v$ with $\deg(v) \le 5$. Let $G'$ be the [subgraph](../chapters/special-graphs.llms.md#def-subgraph) left after removing $v$ and the edges that have $v$ as an endpoint. $G'$ is simple, and it is planar, since erasing $v$ and its edges from a plane drawing of $G$ leaves a plane drawing of $G'$. So the induction hypothesis gives a 6-coloring $c'$ of $G'$.
+> Suppose $n \ge 1$, and that every [simple](../chapters/graphs.llms.md#def-simple-graph) [planar graph](#def-planar-graph) with $n$ vertices is 6-colorable. Let $G$ be a simple planar graph with $n + 1$ vertices. By [Corollary 4](#cor-planar-degree-five), $G$ has a vertex $v$ with $\deg(v) \le 5$. Let $G'$ be the [subgraph](../chapters/special-graphs.llms.md#def-subgraph) left after removing $v$ and the edges that have $v$ as an endpoint. $G'$ is simple, and it is planar, since erasing $v$ and its edges from a plane drawing of $G$ leaves a plane drawing of $G'$.
 
 > **NOTE:**
 >
-> *Proof* (continued). Give each vertex other than $v$ its color in $c'$. $v$ has at most 5 [neighbors](../chapters/graphs.llms.md#def-adjacent), which use at most 5 of the 6 colors, so some color is used by none of them, and $v$ gets that color. Every edge of $G$ either lies in $G'$, where $c'$ colors its ends differently, or joins $v$ to a neighbor, whose color differs from the color of $v$. So this is a 6-coloring of $G$.
+> *Proof* (continued). As before, $G'$ is left after removing from $G$ a [vertex](../chapters/graphs.llms.md#def-graph-vertices-edges) $v$ of [degree](../chapters/graphs.llms.md#def-degree) at most 5, with its [edges](../chapters/graphs.llms.md#def-graph-vertices-edges). $G'$ is a [simple](../chapters/graphs.llms.md#def-simple-graph) [planar graph](#def-planar-graph) with one vertex fewer than $G$, so the [induction hypothesis](https://morrison-lab.github.io/mcs/chapters/induction.html#def-proof-by-induction) gives $G'$ a [6-coloring](../chapters/coloring-matchings.llms.md#def-coloring) $c'$. Give each vertex other than $v$ its color in $c'$. The vertex $v$ has at most 5 [neighbors](../chapters/graphs.llms.md#def-adjacent), which use at most 5 of the 6 colors, so some color is used by none of them, and $v$ gets that color. Every edge of $G$ either lies in $G'$, where $c'$ colors its ends differently, or joins $v$ to a neighbor, whose color differs from the color of $v$. So this is a 6-coloring of $G$.
 
 > **NOTE:**
 >
