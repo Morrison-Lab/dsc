@@ -16,7 +16,7 @@ Graphs in Racket, breadth-first search and depth-first search
 
 Published
 
-Last modified: 2026-12-31 12:29:15 (PST)
+Last modified: 2026-12-31 12:36:40 (PST)
 
 What this page builds on in CSCI 201: arrows lead from earlier topics to this page's topics, in bold. A solid arrow joins two CSCI 201 topics in the order the notes teach them. See the [full topic map](https://morrison-lab.github.io/csci201/chapters/topic-map.html).
 
@@ -171,7 +171,7 @@ flowchart TB
 > |:------------------------------|:------:|:------:|:------:|:------:|:----:|:-----:|
 > | Removed $v$                   |  $a$   |  $b$   |  $c$   |  $d$   | $e$  |  $f$  |
 > | Newly marked $u$              | $b, c$ |  $d$   |  $e$   |  $f$   | none | none  |
-> | Label `dist[u]`               |   1    |   2    |   2    |   3    |      |       |
+> | Label `dist[u]`               |   1    |   2    |   2    |   3    | none | none  |
 > | [Queue](#def-queue) $Q$ after | $b, c$ | $c, d$ | $d, e$ | $e, f$ | $f$  | empty |
 >
 > Table 1: [Breadth-first search](#def-bfs) from $a$.
