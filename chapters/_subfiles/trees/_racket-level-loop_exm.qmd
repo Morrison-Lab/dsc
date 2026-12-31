@@ -1,0 +1,27 @@
+::: {#exm-racket-level-loop}
+#### One step of level order in Racket
+
+`level-loop` takes a [queue](#def-queue) of [binary trees](#def-binary-tree),
+and returns the labels in the order in which the method of @rem-subtree-queue writes them.
+Each call with a nonempty queue removes the front,
+which [`let*`](#exm-racket-let) names `T`.
+[`append`](#exm-racket-append) adds to the back.
+
+```{racket}
+#| code-fold: show
+(define (level-loop queue)
+  (if (empty? queue)
+      empty
+      (let* ([T (first queue)]
+             [others (rest queue)])
+        (if (empty? T)
+            (level-loop others)
+            (cons (first T)
+                  (level-loop
+                   (append others
+                           (list (second T) (third T)))))))))
+```
+
+<!-- no-figure: this shows a Racket function -->
+
+:::

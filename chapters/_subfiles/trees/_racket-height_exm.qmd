@@ -1,33 +1,23 @@
 ::: {#exm-racket-height}
-#### Size and height in Racket
+#### Height in Racket
 
-The recursive definitions of the [size of a binary tree](#def-binary-size) and the [height of a binary tree](#def-binary-height) become
+`height` follows the [recursive definition](@mcs:def-recursive-definition) of the [height of a binary tree](#def-binary-height).
+`(max a b)` returns the larger of the numbers `a` and `b`.
 
 ```{racket}
-#| code-fold: false
-(define (size T)
-  (if (empty? T)
-      0
-      (+ 1 (size (second T)) (size (third T)))))
-
+#| code-fold: show
 (define (height T)
   (if (empty? T)
       -1
       (+ 1 (max (height (second T)) (height (third T))))))
-```
 
-Here `(max a b)` returns the larger of the numbers `a` and `b`.
-
-With `B` as in @exr-racket-tree,
-these calls give the size and the height of $B$, and the height of the empty tree:
-
-```{racket}
-#| code-fold: false
-(size B)
 (height B)
 (height '())
 ```
 
-<!-- no-figure: the example shows two Racket functions and the three numbers they return, so there is nothing to plot -->
+`B` is the [binary tree](#def-binary-tree) of @exr-racket-tree,
+and `'()` is the [empty tree](#def-binary-tree).
+
+<!-- no-figure: this shows a Racket function and the two numbers it returns -->
 
 :::

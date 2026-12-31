@@ -1,43 +1,19 @@
 ::: {#exm-racket-level-order}
 #### Level order in Racket
 
-The level order (@def-level-order) needs a queue (@def-queue).
-Here the queue holds subtrees rather than vertices:
-removing a subtree that is not empty lists its root and adds its two subtrees at the back,
-and removing an empty tree adds nothing.
+`level-order` starts `level-loop` of @exm-racket-level-loop with a [queue](#def-queue) that holds only the whole [binary tree](#def-binary-tree) `T`:
 
 ```{racket}
-#| code-fold: false
-(define (level-loop queue)
-  (if (empty? queue)
-      empty
-      (let ([T (first queue)])
-        (if (empty? T)
-            (level-loop (rest queue))
-            (cons (first T)
-                  (level-loop (append (rest queue)
-                                      (list (second T) (third T)))))))))
-
+#| code-fold: show
 (define (level-order T)
   (level-loop (list T)))
-```
 
-- `(let ([name value]) body)` gives `name` the value `value`, and then returns the value of `body`.
-  Here it names the front of the queue `T`.
-- `(append xs ys)` is the list of the elements of `xs` followed by those of `ys`,
-  so the two subtrees go to the back of the queue.
-
-With `B` as in @exr-racket-tree, `level-order` returns the level order of @exm-level-order:
-
-```{racket}
-#| code-fold: false
 (level-order B)
 ```
 
-The whole [tree](#def-binary-tree) is in the queue at the start.
-Removing a tree that is not empty adds its left and right subtrees to the queue,
-as removing a [parent](#def-tree-parent) in `bfs` adds its [children](#def-tree-child).
+For `B`, the binary tree of @exr-racket-tree,
+the result is the [level order](#def-level-order) of @exm-level-order.
 
-<!-- no-figure: this shows two Racket functions and the list they return, so there is nothing to plot -->
+<!-- no-figure: this shows a Racket function and the list it returns -->
 
 :::

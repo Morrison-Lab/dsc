@@ -1,0 +1,14 @@
+::: {#rem-subtree-queue}
+#### Level order with a queue of subtrees
+
+To write the labels of a [binary tree](#def-binary-tree) in [level order](#def-level-order) in Racket, keep a [queue](#def-queue) of [subtrees](#def-binary-tree) instead of [vertices](#def-graph-vertices-edges).
+The queue starts with the whole binary tree.
+
+- Removing a subtree that is not empty writes the label of its root,
+  and adds its left and right subtrees at the back.
+  In the same way, removing a [parent](#def-tree-parent) in [`bfs`](#def-bfs) adds its [children](#def-tree-child).
+- Removing an [empty tree](#def-binary-tree) writes nothing and adds nothing.
+
+<!-- one-point-remark-ok: one point, what the queue holds in the Racket version -->
+
+:::
