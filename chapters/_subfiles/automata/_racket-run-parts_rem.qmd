@@ -1,0 +1,13 @@
+::: {#rem-racket-run-parts}
+#### The parts of `accepts?`
+
+`accepts?` in @exm-racket-accepts uses `run` from @exm-racket-run and these functions of Racket:
+
+- `(string->list w)` is the [list](@mcs:def-list) of the characters of the [string](@mcs:def-string) `w`.
+- `(last L)` is the last [element](@mcs:def-element) of the list `L`.
+- `(member x L)` is `#f` if `x` is not in the list `L`,
+  and a list that is not `#f` if it is.
+
+<!-- one-point-remark-ok: one point, the functions that accepts? uses -->
+
+:::

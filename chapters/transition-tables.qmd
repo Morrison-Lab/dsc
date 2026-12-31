@@ -44,11 +44,23 @@ The examples, the exercises and the Racket functions are new.
 
 # Reading a table as a graph {#sec-table-graph}
 
+{{< include _subfiles/automata/_table-diagram_exm.qmd >}}
+
+{{< slidebreak >}}
+
 {{< include _subfiles/automata/_table-language_exm.qmd >}}
 
 {{< slidebreak >}}
 
+{{< include _subfiles/automata/_table-arrows_exm.qmd >}}
+
+{{< slidebreak >}}
+
 {{< include _subfiles/automata/_table-adjacency_rem.qmd >}}
+
+{{< slidebreak >}}
+
+{{< include _subfiles/automata/_table-parallel_rem.qmd >}}
 
 # Automata in Racket {#sec-racket-automata}
 
@@ -64,7 +76,35 @@ The examples, the exercises and the Racket functions are new.
 
 {{< slidebreak >}}
 
+{{< include _subfiles/automata/_racket-accepts_exm.qmd >}}
+
+{{< slidebreak >}}
+
+{{< include _subfiles/automata/_racket-run-parts_rem.qmd >}}
+
+{{< slidebreak >}}
+
+{{< include _subfiles/automata/_racket-run-last_rem.qmd >}}
+
+{{< slidebreak >}}
+
+{{< include _subfiles/automata/_racket-numeral-table_exm.qmd >}}
+
+{{< slidebreak >}}
+
+{{< include _subfiles/automata/_racket-classify_exm.qmd >}}
+
+{{< slidebreak >}}
+
 {{< include _subfiles/automata/_racket-numeral_exm.qmd >}}
+
+{{< slidebreak >}}
+
+{{< include _subfiles/automata/_racket-numeral-parts_rem.qmd >}}
+
+{{< slidebreak >}}
+
+{{< include _subfiles/automata/_racket-numeral-other_exm.qmd >}}
 
 {{< slidebreak >}}
 
@@ -73,6 +113,14 @@ The examples, the exercises and the Racket functions are new.
 {{< slidebreak >}}
 
 {{< include _subfiles/automata/_automata-further_reading.qmd >}}
+
+{{< slidebreak >}}
+
+{{< include _subfiles/automata/_automata-textbooks_reading.qmd >}}
+
+{{< slidebreak >}}
+
+{{< include _subfiles/automata/_automata-racket_reading.qmd >}}
 
 # References {.unnumbered}
 

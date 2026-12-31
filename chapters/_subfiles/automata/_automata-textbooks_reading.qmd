@@ -1,0 +1,8 @@
+::: {.reading #read-automata-textbooks title="Going further: two more textbooks"}
+- Alan Doerr and Kenneth Levasseur's [*Applied Discrete Structures*](https://discretemath.org/)
+  treats automata as algebraic structures in Chapter 14.
+- Michael Sipser's [*Introduction to the Theory of Computation*](https://math.mit.edu/~sipser/book.html) (3rd ed., Cengage, 2012),
+  a standard upper-division textbook,
+  covers finite automata, nondeterminism, regular expressions and nonregular languages in Chapter 1,
+  then goes on to context-free languages, Turing machines, computability and complexity.
+:::

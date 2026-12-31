@@ -1,0 +1,16 @@
+::: {#exm-table-arrows}
+#### Three choices of arrow in the table's DFA
+
+The [DFA](#def-dfa) $W$ of @fig-110 watches for $\mathtt{110}$.
+These three of its arrows do not move it one step closer to $p_3$:
+
+- A $\mathtt{0}$ read at $p_1$ leads back to $p_0$.
+  The last two symbols read are then $\mathtt{10}$,
+  and the symbol before them is not a $\mathtt{1}$,
+  so the last symbols read match none of $\mathtt{110}$.
+- A $\mathtt{1}$ read at $p_2$ stays at $p_2$,
+  since a [string](@mcs:def-string) that ends in $\mathtt{111}$ still ends in $\mathtt{11}$.
+- Both inputs read at $p_3$ stay at $p_3$,
+  since $\mathtt{110}$ has already appeared.
+
+:::

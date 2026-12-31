@@ -1,45 +1,23 @@
 ::: {#exm-racket-run}
 #### Running a DFA in Racket
 
-With `step` as in @exr-racket-step,
-`run` returns the run (@def-run) from a state `s` on a list `xs` of inputs,
-and `accepts?` says whether a DFA accepts (@def-accept) the string whose inputs are the list `xs`:
+The function `run` takes the table of a [DFA](#def-dfa), a state `s`, and a [list](@mcs:def-list) `xs` of inputs.
+It returns the [run](#def-run) from `s` on `xs` as a list:
 
 ```{racket}
-#| code-fold: false
+#| code-fold: show
 (define (run table s xs)
   (if (empty? xs)
       (list s)
       (cons s (run table (step table s (first xs)) (rest xs)))))
 
-(define (accepts? table start accepting xs)
-  (if (member (last (run table start xs)) accepting)
-      #t
-      #f))
+(run pairs-table 'q0 '(#\a #\b #\a #\b))
+(run pairs-table 'q0 '(#\a #\a #\b))
 ```
 
-- `(last L)` is the last element of the list `L`.
-- `(member x L)` is `#f` if `x` is not in the list `L`, and a list that is not `#f` if it is.
-- `(string->list w)` is the list of the characters of the string `w`.
+`step` is from @exr-racket-step.
+The results are the first two runs of @exm-pairs-accept.
 
-`run` returns the runs of @exm-pairs-accept on `"abab"` and `"aab"`:
-
-```{racket}
-#| code-fold: false
-(run pairs-table 'q0 (string->list "abab"))
-(run pairs-table 'q0 (string->list "aab"))
-```
-
-$A$ accepts `"abab"` and the empty string $\lambda$, but not `"ba"`:
-
-```{racket}
-#| code-fold: false
-(accepts? pairs-table 'q0 '(q0) (string->list "abab"))
-(accepts? pairs-table 'q0 '(q0) (string->list ""))
-(accepts? pairs-table 'q0 '(q0) (string->list "ba"))
-```
-
-Let $w$ be the string whose symbols are the elements of `xs`, in order.
-`run` reads the first symbol of $w$ first, as @def-run does, so by @thm-run-last the last state of `(run table s xs)` is $\delta^*(s, w)$.
+<!-- no-figure: the example runs code, and its output shows the result -->
 
 :::

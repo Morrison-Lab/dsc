@@ -1,0 +1,23 @@
+::: {#exm-racket-numeral-table}
+#### The numeral checker as a Racket table
+
+This table holds the [DFA](#def-dfa) of @sol-decimal-numeral,
+with `'digit` for the input $\mathtt{d}$ and `'point` for the input $\mathtt{.}$:
+
+```{racket}
+#| code-fold: show
+(define numeral-table
+  '((n0 (digit n1) (point n4))
+    (n1 (digit n1) (point n2))
+    (n2 (digit n3) (point n4))
+    (n3 (digit n3) (point n4))
+    (n4 (digit n4) (point n4))))
+
+(run numeral-table 'n0 '(digit digit point digit))
+```
+
+The result is [the run on $\mathtt{dd.d}$](#exm-numeral-runs).
+
+<!-- no-figure: the example runs code, and its output shows the result -->
+
+:::

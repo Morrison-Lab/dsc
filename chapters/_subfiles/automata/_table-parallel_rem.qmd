@@ -1,0 +1,10 @@
+::: {#rem-table-parallel}
+#### Two inputs that lead to the same state
+
+A [state-transition table](#def-transition-table) stops being like an [adjacency list](#def-adjacency-list)
+when two inputs lead from a state $s$ to the same state.
+Then the [state diagram](#def-state-diagram) has [parallel edges](#def-parallel-edges),
+and an adjacency list is not defined for a [directed graph](#def-directed-graph) with parallel edges.
+The row of $s$ names the same state more than once, as the row of $q_2$ in @exm-pairs-table does.
+
+:::

@@ -1,0 +1,14 @@
+::: {#rem-racket-numeral-parts}
+#### The parts of `classify` and `numeral?`
+
+The functions of @exm-racket-classify and @exm-racket-numeral use these parts of Racket:
+
+- `cond` is as in @exm-racket-cond.
+- `(map f L)` applies `f` to each [element](@mcs:def-element) of the [list](@mcs:def-list) `L`.
+- `(and p q)` is `#f` if `p` is `#f`, and is `q` otherwise.
+
+So `numeral?` returns `#f` for a text with an `'other` character, without running the [DFA](#def-dfa).
+
+<!-- one-point-remark-ok: one point, how the two functions use Racket -->
+
+:::

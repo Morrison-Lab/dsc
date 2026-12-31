@@ -1,0 +1,10 @@
+::: {#rem-racket-run-last}
+#### The last state decides
+
+Let $w$ be the [string](@mcs:def-string) whose symbols are the [elements](@mcs:def-element) of the [list](@mcs:def-list) `xs`, in order.
+The function `run` of @exm-racket-run reads the first symbol of $w$ first,
+as the definition of a [run](#def-run) does.
+So [the last state](#thm-run-last) of `(run table s xs)` is $\delta^*(s, w)$,
+and `accepts?` in @exm-racket-accepts tests whether that state is accepting.
+
+:::
