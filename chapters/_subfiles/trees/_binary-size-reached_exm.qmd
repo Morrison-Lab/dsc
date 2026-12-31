@@ -1,0 +1,29 @@
+::: {#exm-binary-size-reached}
+#### A binary tree that reaches the bound
+
+With $\singletree$ as in @rem-single, let
+
+$$
+\ba S_1 &= \treenodef{b}{\singletreef{a}}{\singletreef{c}},
+\\ S_2 &= \treenodef{f}{\singletreef{e}}{\singletreef{g}},
+\\ S &= \treenodef{d}{S_1}{S_2}.
+\ea
+$$ {#eq-binary-size-seven}
+
+The [binary tree](#def-binary-tree) $S$ has [size](#def-binary-size) 7 and [height](#def-binary-height) 2,
+and $7 = 2^{3} - 1$,
+so $S$ reaches the bound of @thm-binary-size.
+@fig-seven-vertices draws $S$.
+
+::: {#fig-seven-vertices}
+
+![](../images/trees-seven.svg){fig-alt="A binary tree with three full rows.
+Row 1 holds d.
+Row 2 holds b and f.
+Row 3 holds a and c, below b, and e and g, below f." width="45%"}
+
+A [binary tree](#def-binary-tree) of [height](#def-binary-height) 2 with 7 vertices, the most that its height allows.
+
+:::
+
+:::
