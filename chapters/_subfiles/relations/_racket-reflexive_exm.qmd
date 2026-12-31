@@ -1,0 +1,23 @@
+::: {#exm-racket-reflexive}
+#### Checking "reflexive" in Racket
+
+With `related?` (@exm-racket-related) and `for/and` (@rem-racket-for-and),
+`reflexive?` checks $\relates{R}{a}{a}$ for each [element](@mcs:def-element) $a$ of the set `S`,
+as in the definition of [reflexive](#def-reflexive):
+
+```{racket}
+#| code-fold: show
+(define (reflexive? S R)
+  (for/and ([a S])
+    (related? R a a)))
+
+(reflexive? (list 'rock 'paper 'scissors) beats)
+```
+
+`S` is an input
+because the [list](@mcs:def-list) `R` says nothing about an element in no [pair](@mcs:def-ordered-pair).
+The answer `#f` agrees with @exm-reflexive-or-not.
+
+<!-- no-figure: the example shows a Racket predicate and the truth value it returns, so there is nothing to plot -->
+
+:::

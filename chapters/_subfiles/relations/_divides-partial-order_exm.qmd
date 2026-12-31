@@ -1,0 +1,21 @@
+::: {#exm-divides-partial-order}
+#### "Divides" is a partial order
+
+The [relation](@mcs:def-relation) "[divides](@mcs:def-divides)" on $\posints$ is a [partial order](#def-partial-order).
+
+- **[Reflexive](#def-reflexive):** every [positive integer](@mcs:def-positive-integer) $a$ divides itself,
+  since $a = 1 \cdot a$.
+- **[Antisymmetric](#def-antisymmetric):** if $a \divides b$ for positive integers $a$ and $b$,
+  then $b = k a$ for some positive integer $k$,
+  so $a \le k a = b$.
+  So if $a \divides b$ and $b \divides a$,
+  then $a \le b$ and $b \le a$,
+  which give $a = b$.
+- **[Transitive](#def-transitive):** if $a \divides b$ and $b \divides c$,
+  let $j$ and $k$ be integers with $b = j a$ and $c = k b$.
+  Then $c = (k j) a$,
+  so $a \divides c$.
+
+<!-- no-figure: the example checks three properties; the Hasse diagram example draws "divides" on the divisors of 12 -->
+
+:::

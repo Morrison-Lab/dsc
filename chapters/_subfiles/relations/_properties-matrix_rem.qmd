@@ -1,0 +1,11 @@
+::: {#rem-properties-matrix}
+#### Three properties in a matrix
+
+Let $R$ be a [relation](@mcs:def-relation) on a [finite set](@mcs:def-finite-set),
+with [matrix](#def-relation-matrix) $M_R = (m_{ij})$.
+
+- $R$ is [reflexive](#def-reflexive) [exactly when](@mcs:def-iff) every diagonal entry $m_{ii}$ is 1.
+- $R$ is [symmetric](#def-symmetric-relation) exactly when $m_{ij} = m_{ji}$ [for all](@mcs:def-universal-quantifier) $i$ and $j$.
+- $R$ is [antisymmetric](#def-antisymmetric) exactly when $m_{ij}$ and $m_{ji}$ are never both 1 for $i \ne j$.
+
+:::

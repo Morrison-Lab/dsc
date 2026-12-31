@@ -60,11 +60,15 @@ def loop(ax, xy, angle):
     )
 
 
-def finish(fig, ax, name):
+def save_svg(fig, ax, name):
+    """Save a figure as an SVG that is ASCII and the same on every run."""
     ax.set_aspect("equal")
     ax.axis("off")
-    fig.savefig(out_dir / name, bbox_inches="tight", facecolor="white")
+    plt.rcParams["svg.hashsalt"] = name
+    path = out_dir / name
+    fig.savefig(path, bbox_inches="tight", facecolor="white", metadata={"Date": None})
     plt.close(fig)
+    path.write_text(re.sub(r"[ \t]*<!--.*?-->\n?", "", path.read_text(), flags=re.S))
 
 
 # Arrow diagram of the relation H from words to letters (exm-arrow-diagram).
@@ -81,7 +85,7 @@ for w, x in [("cat", "c"), ("cat", "t"), ("dog", "d"), ("dog", "o"), ("owl", "o"
     arrow(ax, words[w], letters[x])
 ax.set_xlim(-1.2, 5.2)
 ax.set_ylim(-1.0, 4.2)
-finish(fig, ax, "relations-word-letters.png")
+save_svg(fig, ax, "relations-word-letters.svg")
 
 # Directed graph of the relation "beats" (exm-relation-digraph).
 fig, ax = plt.subplots(figsize=(4, 3.6), dpi=200)
@@ -93,7 +97,7 @@ for a, b in [("rock", "scissors"), ("scissors", "paper"), ("paper", "rock")]:
     arrow(ax, game[a], game[b])
 ax.set_xlim(-1.0, 4.6)
 ax.set_ylim(-1.0, 3.8)
-finish(fig, ax, "relations-beats.png")
+save_svg(fig, ax, "relations-beats.svg")
 
 # Directed graph of the relation "shares a letter with" (exm-shares-letter).
 fig, ax = plt.subplots(figsize=(6, 2.6), dpi=200)
@@ -107,10 +111,10 @@ for a, b in [("cat", "cow"), ("cow", "dog"), ("dog", "pig")]:
     arrow(ax, animals[b], animals[a], rad=-0.3)
 ax.set_xlim(-0.8, 8.0)
 ax.set_ylim(-0.9, 1.6)
-finish(fig, ax, "relations-shares-letter.png")
+save_svg(fig, ax, "relations-shares-letter.svg")
 
 # The relation < on the reals as a set of points of the plane (exm-less-than-plane).
-# A graph with axes, so it keeps its axes and is saved as a vector image.
+# A graph with axes, so it does not use save_svg, which hides them.
 fig, ax = plt.subplots(figsize=(4, 4))
 lim = 3
 ax.fill_between([-lim, lim], [-lim, lim], [lim, lim], color="#9ecae1", alpha=0.6, lw=0,
@@ -135,17 +139,6 @@ plt.close(fig)
 # Matplotlib labels each glyph with a comment holding its text, such as the
 # Unicode minus of a tick label; drop them so the file stays ASCII.
 svg_path.write_text(re.sub(r"[ \t]*<!--.*?-->\n?", "", svg_path.read_text(), flags=re.S))
-
-
-def save_svg(fig, ax, name):
-    """Save a figure as an SVG that is ASCII and the same on every run."""
-    ax.set_aspect("equal")
-    ax.axis("off")
-    plt.rcParams["svg.hashsalt"] = name
-    path = out_dir / name
-    fig.savefig(path, bbox_inches="tight", facecolor="white", metadata={"Date": None})
-    plt.close(fig)
-    path.write_text(re.sub(r"[ \t]*<!--.*?-->\n?", "", path.read_text(), flags=re.S))
 
 
 # The six words of K in one row, in the order that keeps every block below contiguous.

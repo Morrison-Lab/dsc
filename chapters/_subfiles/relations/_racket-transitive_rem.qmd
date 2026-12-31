@@ -1,0 +1,9 @@
+::: {#rem-racket-transitive}
+#### The `or` in `transitive?`
+
+For two [pairs](@mcs:def-ordered-pair) $(a, b)$ and $(b', c)$ of the [list](@mcs:def-list) `R`,
+the definition of [transitive](#def-transitive) asks for the [conditional](@mcs:def-implies)
+"if $b = b'$, then $\relates{R}{a}{c}$".
+`transitive?` (@exm-racket-properties) writes the conditional as an `or`, by @mcs:cor-conditional-as-or.
+
+:::

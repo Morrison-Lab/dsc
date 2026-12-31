@@ -1,0 +1,14 @@
+::: {#exm-divisors-twelve-lines}
+#### The lines that a Hasse diagram draws and leaves out
+
+In the [Hasse diagram](#def-hasse-diagram) of @fig-divisors-twelve-hasse,
+there is a line from $2$ up to $4$,
+since $2 \divides 4$ and no other divisor lies between them.
+There is no line from $2$ up to $12$,
+since $2 \divides 4$ and $4 \divides 12$.
+The diagram still shows $2 \divides 12$,
+as the line from $2$ up to $4$ followed by the line from $4$ up to $12$.
+
+<!-- no-figure: the figure is on the slide before this one -->
+
+:::

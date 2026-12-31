@@ -1,0 +1,23 @@
+::: {#exm-racket-symmetric}
+#### Checking "symmetric" in Racket
+
+With `related?` (@exm-racket-related) and `for/and` (@rem-racket-for-and),
+`symmetric?` checks, for each [pair](@mcs:def-ordered-pair) $(a, b)$ in the [list](@mcs:def-list) `R`,
+that $(b, a)$ is in `R` too,
+as in the definition of [symmetric](#def-symmetric-relation):
+
+```{racket}
+#| code-fold: show
+(define (symmetric? R)
+  (for/and ([p R])
+    (related? R (second p) (first p))))
+
+(symmetric? beats)
+```
+
+It returns `#f` for `beats`,
+as @exm-symmetric-or-not found.
+
+<!-- no-figure: the example shows a Racket predicate and the truth value it returns, so there is nothing to plot -->
+
+:::

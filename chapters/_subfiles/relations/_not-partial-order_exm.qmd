@@ -1,0 +1,11 @@
+::: {#exm-not-partial-orders}
+#### Two relations that are not partial orders
+
+- The [relation](@mcs:def-relation) $<$ on $\reals$ is not a [partial order](#def-partial-order),
+  since it is not [reflexive](#def-reflexive) (@exm-reflexive).
+- The relation $B$ of @exm-beats is not a partial order,
+  since it is not reflexive (@exm-reflexive-or-not).
+
+<!-- no-figure: both relations are drawn on the Relations page -->
+
+:::

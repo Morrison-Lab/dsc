@@ -1,0 +1,15 @@
+::: {#rem-racket-for-and}
+#### Checking every element of a list in Racket
+
+`(for/and ([x L]) body)`, with a `body` that returns `#t` or `#f`,
+evaluates `body` for the [elements](@mcs:def-element) `x` of the [list](@mcs:def-list) `L` in order.
+It returns `#f` as soon as `body` returns `#f`,
+and `#t` if `body` never does.
+
+`for*/and`,
+which @mcs:rem-racket-equivalence uses to go through the rows of a truth table,
+does the same for every combination of values of its variables.
+
+<!-- one-point-remark-ok: for*/and is the same form with more than one variable -->
+
+:::

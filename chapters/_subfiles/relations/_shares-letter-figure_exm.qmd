@@ -1,0 +1,16 @@
+::: {#exm-shares-letter-figure}
+#### Drawing "shares a letter with"
+
+@fig-shares-letter is the [directed graph](#def-relation-digraph) of the [relation](@mcs:def-relation) $T$ of @exm-shares-letter.
+Each word has a letter in common with itself,
+so each point has an arrow that comes back to it.
+
+::: {#fig-shares-letter}
+
+![](../images/relations-shares-letter.svg){fig-alt="A directed graph with points cat, cow, dog, and pig in a row, where each point has an arrow back to itself and arrows go both ways between cat and cow, between cow and dog, and between dog and pig." width="70%"}
+
+The directed graph of the relation "shares a letter with" on $V$.
+
+:::
+
+:::

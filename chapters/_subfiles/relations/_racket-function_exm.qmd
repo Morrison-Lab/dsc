@@ -5,7 +5,7 @@
 and returns the sum of the values.
 With a finite relation stored as a list of pairs, as in @exr-racket-member,
 `count-outputs` uses it to count the pairs whose first entry is `a`,
-and `function?` uses `for/and` (@exm-racket-properties) to check the condition of @thm-function-relation for each element of the list `A`:
+and `function?` uses `for/and` (@rem-racket-for-and) to check the condition of @thm-function-relation for each element of the list `A`:
 
 ```{racket}
 #| code-fold: false
@@ -38,5 +38,7 @@ so `function?` returns `#t`, as @exm-function-or-not found:
 (count-outputs beats 'scissors)
 (function? (list 'rock 'paper 'scissors) beats)
 ```
+
+<!-- no-figure: the example shows two Racket functions and the values they return, so there is nothing to plot -->
 
 :::
