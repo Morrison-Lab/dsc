@@ -1,36 +1,20 @@
 ::: {#sol-k4-plane}
 
-Call the vertices $a$, $b$, $c$ and $d$.
-Put $a$, $b$ and $c$ at the corners of a triangle and $d$ inside it.
-Join $a$, $b$ and $c$ in pairs by the sides of the triangle,
-and join $d$ to each corner by a straight segment.
-The three segments stay inside the triangle and meet only at $d$,
-so no two of the six edges cross (@fig-k4-plane).
+Put the [vertices](#def-graph-vertices-edges) $a$, $b$, and $c$ of $K_4$ at the corners of a triangle and $d$ inside it (@fig-k4-plane).
+The sides of the triangle are three [edges](#def-graph-vertices-edges),
+and straight segments from $d$ to the corners are the other three.
+These segments stay inside the triangle and meet only at $d$,
+so no two of the six edges cross.
 
-```{r}
-#| label: fig-k4-plane
-#| fig-cap: "A drawing of $K_4$ in which no two edges cross"
-#| fig-alt: >-
-#|   Four vertices labeled a, b, c and d.
-#|   Vertices a, b and c are the corners of a triangle
-#|   whose sides are three edges,
-#|   and d sits inside the triangle,
-#|   joined to each corner by a straight edge.
-#|   No two of the six edges cross.
-#| fig-width: 4
-#| fig-height: 3.5
-par(mar = rep(0, 4))
-x <- c(a = 0, b = 2, c = 1, d = 1)
-y <- c(a = 0, b = 0, c = 1.8, d = 0.6)
-edges <- utils::combn(names(x), 2)
-plot(
-  x, y,
-  type = "n", asp = 1, axes = FALSE, xlab = "", ylab = "",
-  xlim = c(-0.3, 2.3), ylim = c(-0.3, 2.1)
-)
-segments(x[edges[1, ]], y[edges[1, ]], x[edges[2, ]], y[edges[2, ]], lwd = 2)
-points(x, y, pch = 21, bg = "white", cex = 4)
-text(x, y, names(x))
-```
+::: {#fig-k4-plane}
+
+![](../images/graphs-k4-plane.svg){fig-alt="Four vertices labeled a, b, c, and d.
+Vertices a, b, and c are the corners of a triangle whose sides are three edges,
+and d sits inside the triangle, with a straight edge to each corner.
+No two of the six edges cross." width="46%"}
+
+A drawing of $K_4$ in which no two [edges](#def-graph-vertices-edges) cross.
+
+:::
 
 :::

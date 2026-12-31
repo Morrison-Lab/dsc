@@ -1,0 +1,18 @@
+::: {#exm-petersen-subgraph}
+#### A subgraph of the Petersen graph
+
+@fig-petersen-k33 takes the [edges](#def-graph-vertices-edges) $\set{c, d}$ and $\set{g, j}$ out of the [Petersen graph](#def-petersen-graph).
+The [subgraph](#def-subgraph) that is left has six [vertices](#def-graph-vertices-edges) of [degree](#def-degree) 3:
+$a$, $h$, and $i$, drawn dark, and $b$, $e$, and $f$, drawn light.
+
+::: {#fig-petersen-k33}
+
+![](../images/graphs-petersen-k33.svg){fig-alt="The drawing of the Petersen graph, with the edge from c to d and the edge from g to j dashed and pale.
+Vertices a, h, and i are filled dark blue, and vertices b, e, and f are filled light orange.
+Vertices c, d, g, and j are white, and each lies between one dark vertex and one light vertex." width="34%"}
+
+The [Petersen graph](#def-petersen-graph) without the two dashed [edges](#def-graph-vertices-edges).
+
+:::
+
+:::

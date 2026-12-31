@@ -152,6 +152,14 @@ The examples and the exercises are new.
 
 {{< slidebreak >}}
 
+{{< include _subfiles/graphs/_petersen-subgraph_exm.qmd >}}
+
+{{< slidebreak >}}
+
+{{< include _subfiles/graphs/_petersen-dark-light_exm.qmd >}}
+
+{{< slidebreak >}}
+
 {{< include _subfiles/graphs/_petersen-nonplanar_exm.qmd >}}
 
 {{< slidebreak >}}
