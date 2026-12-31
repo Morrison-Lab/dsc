@@ -6,7 +6,7 @@ Vertices and edges, loops and parallel edges, directed graphs, and degree
 
 Published
 
-Last modified: 2026-12-30 17:29:11 (PST)
+Last modified: 2026-12-30 17:35:50 (PST)
 
 What this page builds on in CSCI 201: arrows lead from earlier topics to this page's topics, in bold. A solid arrow joins two CSCI 201 topics in the order the notes teach them. See the [full topic map](https://morrison-lab.github.io/csci201/chapters/topic-map.html).
 
@@ -172,7 +172,7 @@ flowchart TB
 >
 > **Definition 8 (Edge direction)**  
 >
-> An [edge](#def-graph-vertices-edges) of a [directed graph](#def-directed-graph) that starts at $u$ and ends at $v$ **goes from** $u$ to $v$. Two different edges of a directed graph are [parallel edges](#def-parallel-edges) if they start at the same [vertex](#def-graph-vertices-edges) and end at the same vertex; for a directed graph, this rule replaces the one that compares only their [sets](https://morrison-lab.github.io/mcs/chapters/sets.html#def-set) of [endpoints](#def-graph-vertices-edges). When a directed graph has no parallel edges, we [denote](https://morrison-lab.github.io/mcs/chapters/expressions-algorithms.html#def-denotes) each edge from $u$ to $v$ by the [ordered pair](https://morrison-lab.github.io/mcs/chapters/cartesian-products.html#def-ordered-pair) $(u, v)$. An edge that starts and ends at the same vertex is a [loop](#def-graph-loop).
+> An [edge](#def-graph-vertices-edges) of a [directed graph](#def-directed-graph) that starts at $u$ and ends at $v$ **goes from** $u$ to $v$. Two different edges of a directed graph are [parallel edges](#def-parallel-edges) if they start at the same [vertex](#def-graph-vertices-edges) and end at the same vertex. For a directed graph, this rule replaces the one that compares only their [sets](https://morrison-lab.github.io/mcs/chapters/sets.html#def-set) of [endpoints](#def-graph-vertices-edges). When a directed graph has no parallel edges, we [denote](https://morrison-lab.github.io/mcs/chapters/expressions-algorithms.html#def-denotes) each edge from $u$ to $v$ by the [ordered pair](https://morrison-lab.github.io/mcs/chapters/cartesian-products.html#def-ordered-pair) $(u, v)$. An edge that starts and ends at the same vertex is a [loop](#def-graph-loop).
 
 > **NOTE:**
 >
