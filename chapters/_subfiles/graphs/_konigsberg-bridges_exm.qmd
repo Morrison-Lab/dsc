@@ -1,0 +1,17 @@
+::: {#exm-konigsberg-bridges}
+#### The bridges of K&ouml;nigsberg
+
+The city of K&ouml;nigsberg was built on four pieces of land, divided by a river,
+with seven bridges between them [@wikipedia_seven_bridges_of_konigsberg].
+Name the pieces of land $A$, $B$, $C$, and $D$,
+where $A$ is an island.
+
+- Two bridges joined $A$ and $B$.
+- Two bridges joined $A$ and $C$.
+- One bridge joined $A$ and $D$.
+- One bridge joined $B$ and $D$.
+- One bridge joined $C$ and $D$.
+
+<!-- no-figure: the example only lists which pieces of land the bridges joined -->
+
+:::

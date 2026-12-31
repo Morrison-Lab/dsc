@@ -1,0 +1,13 @@
+::: {#exm-parallel-edge-names}
+#### Telling two parallel edges apart
+
+In the [graph](#def-graph-vertices-edges) of @exm-loop-parallel,
+two [edges](#def-graph-vertices-edges) [join](#def-edge-joins) $q$ and $r$.
+Both have the same set of [endpoints](#def-graph-vertices-edges), $\set{q, r}$,
+so writing an edge as the set of its endpoints does not tell these two [parallel edges](#def-parallel-edges) apart.
+We name them instead, say $e_1$ and $e_2$,
+and say that each has endpoints $q$ and $r$.
+
+<!-- no-figure: the example is about the names of two edges, which a drawing does not show -->
+
+:::
