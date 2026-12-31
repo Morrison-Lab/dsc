@@ -2,7 +2,7 @@
 #### Evaluating the extended transition function
 
 For the door, put $\delta^*(\text{closed}, \lambda) = \text{closed}$ into @eq-extended-transition-unfold,
-and evaluate from the inside out:
+and evaluate from the inside out with the values of $\delta$ in @exm-door-transitions:
 
 $$
 \ba

@@ -32,7 +32,8 @@ So $r_0, e_1, r_1, \ldots, e_n, r_n$ is a walk from $r_0 = s$ whose edges are la
 ::: {.proof name="continued"}
 
 **There is only one such [walk](#def-walk).**
-Let $r_0, \ldots, r_n$ be the [run](#def-run) of $M$ on $w = x_1 \cdots x_n$ from $s$,
+Let $M$ have the transition function $\delta$,
+let $r_0, \ldots, r_n$ be the [run](#def-run) of $M$ on $w = x_1 \cdots x_n$ from $s$,
 and let $v_0, e_1, v_1, \ldots, e_n, v_n$ be any walk from $s$ with each [edge](#def-directed-graph) $e_i$ labeled $x_i$.
 We show, by [induction](@mcs:def-proof-by-induction) on $k$, that $v_k = r_k$ for $k = 0, \ldots, n$.
 

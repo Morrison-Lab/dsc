@@ -1,5 +1,5 @@
 ::: {#rem-hard-problems}
-#### A question for each of the first two parts
+#### A question from computability and one from complexity
 
 - **Computability.**
   No program can [decide](@acc:def-decidable), for every program $P$ and input $I$, whether $P$ stops on the input $I$.
