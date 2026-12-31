@@ -1,25 +1,20 @@
 ::: {#exr-pipes}
 #### Pipes between houses
 
-Seven houses, named $p$, $q$, $r$, $s$, $t$, $u$ and $w$, share a water system.
-A pipe joins the two houses in each of these six pairs:
-
-$$
-\set{p, q}, \set{q, r}, \set{q, s}, \set{s, t}, \set{t, u}, \set{t, w}.
-$$
-
-@fig-pipes draws them.
-How many routes are there from house $r$ to house $w$ that go along pipes and visit no house twice?
+Seven houses, named $p$, $q$, $r$, $s$, $t$, $u$, and $w$, share a water system.
+@fig-pipes draws the houses and the six pipes between them.
 
 ::: {#fig-pipes}
 
-![](../images/trees-pipes.png){fig-alt="Seven points joined by six lines.
-On the left, p and r are each joined to q.
-In the middle, q is joined to s, and s is joined to t.
-On the right, t is joined to u and to w." width="60%"}
+![](../images/trees-pipes.svg){fig-alt="Seven points and six lines.
+On the left, p and r each have a line to q.
+In the middle, q has a line to s, and s has a line to t.
+On the right, t has a line to u and a line to w." width="55%"}
 
-The houses and pipes of @exr-pipes.
+Seven houses and the pipes between them.
 
 :::
+
+How many routes are there from house $r$ to house $w$ that go along pipes and visit no house twice?
 
 :::
