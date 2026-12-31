@@ -6,7 +6,7 @@ Spanning trees, and the spanning trees that breadth-first and depth-first search
 
 Published
 
-Last modified: 2026-12-31 13:58:37 (PST)
+Last modified: 2026-12-31 14:21:41 (PST)
 
 What this page builds on in CSCI 201: arrows lead from earlier topics to this page's topics, in bold. A solid arrow joins two CSCI 201 topics in the order the notes teach them. See the [full topic map](https://morrison-lab.github.io/csci201/chapters/topic-map.html).
 
@@ -34,11 +34,15 @@ flowchart TB
 
 > **NOTE:**
 >
-> **Exercise 1 (The fewest roads)** Seven towns, $a$ to $g$, lie in a valley, with $g$ in the middle. [Figure 1](#fig-hub) draws the nine roads that could be built between them. The county wants to build as few of these roads as it can, so that people can drive between every two towns. How many roads must it build?
+> **Exercise 1 (The fewest roads)** Seven towns, $a$ to $g$, lie in a valley. [Figure 1](#fig-hub) draws the nine roads that could be built.
 >
-> [![Seven labeled points. Six of them, a, b, c, d, e and f, sit at the corners of a hexagon in that order, each joined to the next, and f joined back to a. The seventh, g, sits in the middle and is joined to a, c and e.](../images/trees-hub.png)](../images/trees-hub.png "Figure 1: The towns and the roads that could be built.")
+> [![Seven labeled points. Six of them, a, b, c, d, e, and f, sit at the corners of a hexagon in that order, each joined to the next, and f joined back to a. The seventh, g, sits in the middle and is joined to a, c, and e.](../images/trees-hub.svg)](../images/trees-hub.svg "Figure 1: The towns and the roads that could be built.")
 >
 > Figure 1: The towns and the roads that could be built.
+>
+> The county wants to build as few of these roads as it can so that people can drive between every two towns.
+>
+> How many roads must it build?
 
 > **NOTE:**
 >
@@ -54,11 +58,20 @@ flowchart TB
 
 > **NOTE:**
 >
-> **Example 1 (A spanning tree of the town graph)** Let $W$ be the graph of [Figure 1](#fig-hub), the *town graph*. The six roads of [Solution 1](#sol-fewest-roads), with all seven towns, form a spanning tree ([Definition 1](#def-spanning-tree)) $S$ of $W$, drawn thick in [Figure 2](#fig-hub-spanning). $S$ is connected, by [Solution 1](#sol-fewest-roads). It has no cycles, by [Lemma: A vertex of degree 1 is on no cycle](../chapters/trees.llms.md#lem-degree-one): in $S$, take out $a$, $d$ and $f$, which have degree 1, then $b$, then $c$, then $g$, and $e$ is left with no edges.
+> **Example 1 (A spanning tree of the town graph)** Let $W$ be the [graph](../chapters/graphs.llms.md#def-graph-vertices-edges) of [Figure 1](#fig-hub), the *town graph*. The six roads of [Solution 1](#sol-fewest-roads), with all seven towns, form a [spanning tree](#def-spanning-tree) $S$ of $W$, drawn thick in [Figure 2](#fig-hub-spanning).
 >
-> [![Seven points, a to f at the corners of a hexagon and g in the middle, joined by the nine roads of the town graph. Six edges are drawn thick: a to b, b to c, c to g, g to e, e to d, and e to f. The other three edges, c to d, f to a, and g to a, are drawn dashed.](../images/trees-hub-spanning.png)](../images/trees-hub-spanning.png "Figure 2: A spanning tree S of the town graph, in thick lines.")
+> [![Seven points, a to f at the corners of a hexagon and g in the middle, joined by the nine roads of the town graph. Six edges are drawn thick: a to b, b to c, c to g, g to e, e to d, and e to f. The other three edges, c to d, f to a, and g to a, are drawn dashed.](../images/trees-hub-spanning.svg)](../images/trees-hub-spanning.svg "Figure 2: A spanning tree S of the town graph, in thick lines.")
 >
-> Figure 2: A spanning tree $S$ of the town graph, in thick lines.
+> Figure 2: A [spanning tree](#def-spanning-tree) $S$ of the town graph, in thick lines.
+
+> **NOTE:**
+>
+> **Example 2 (Checking that a subgraph is a spanning tree)** The [subgraph](../chapters/special-graphs.llms.md#def-subgraph) $S$ of the town [graph](../chapters/graphs.llms.md#def-graph-vertices-edges) in [Figure 2](#fig-hub-spanning) has all seven towns, and it is a [tree](../chapters/trees.llms.md#def-tree) for two reasons.
+>
+> - $S$ is [connected](../chapters/walks.llms.md#def-connected), by [Solution 1](#sol-fewest-roads).
+> - $S$ has no [cycles](../chapters/walks.llms.md#def-graph-cycle), by [Lemma: A vertex of degree 1 is on no cycle](../chapters/trees.llms.md#lem-degree-one). Take out $a$, $d$, and $f$, which have [degree](../chapters/graphs.llms.md#def-degree) 1 in $S$. Then take out $b$, then $c$, and then $g$. Only $e$ is left, with no [edges](../chapters/graphs.llms.md#def-graph-vertices-edges).
+>
+> So $S$ is a [spanning tree](#def-spanning-tree).
 
 > **NOTE:**
 >
@@ -91,7 +104,7 @@ flowchart TB
 
 > **NOTE:**
 >
-> **Example 2 (Counting edges instead of looking for cycles)**  
+> **Example 3 (Counting edges instead of looking for cycles)**  
 >
 > - The town graph ([Example 1](#exm-spanning-tree)) has 7 vertices, so a connected subgraph with all seven towns has at least 6 edges, by [Corollary 1](#cor-connected-edges), as [Solution 1](#sol-fewest-roads) found.
 > - The pipes graph $P$ of [Example: The pipes form a tree](../chapters/trees.llms.md#exm-pipes-tree) is connected and has 7 vertices and 6 edges. By [Corollary 1](#cor-connected-edges) it is a tree, without taking out any vertices.
@@ -120,53 +133,85 @@ flowchart TB
 
 > **NOTE:**
 >
-> *Proof*. Let $S$ be the breadth-first search tree, let $n$ be the number of vertices of $G$, and for each vertex $u \ne s$ let $v(u)$ be the vertex whose removal marks $u$, so that ${\mathopen{}\left\{v(u), u\right\}\mathclose{}}$ is the edge of $S$ for $u$. Since $v(u)$ was marked before $u$, $v(u) \ne u$.
+> *Proof*. Let $S$ be the [breadth-first search tree](#def-bfs-tree) of $G$ from $s$, and let $n$ be the number of [vertices](../chapters/graphs.llms.md#def-graph-vertices-edges) of $G$. For each vertex $u \ne s$, let $v(u)$ be the vertex whose removal from the [queue](../chapters/graph-search.llms.md#def-queue) marks $u$, so that ${\mathopen{}\left\{v(u), u\right\}\mathclose{}}$ is the [edge](../chapters/graphs.llms.md#def-graph-vertices-edges) of $S$ for $u$. Since $v(u)$ was marked before $u$, $v(u) \ne u$.
 >
-> $S$ has $n - 1$ edges. There is one edge for each of the $n - 1$ vertices $u \ne s$. Suppose, for contradiction ([Definition 3 in Contrapositive and Contradiction (Mathematics for Computational Sciences)](https://morrison-lab.github.io/mcs/chapters/contrapositive-contradiction.html#def-proof-by-contradiction)), that two vertices $u \ne w$ give the same edge. Then $w = v(u)$ and $u = v(w)$, so $w$ was marked before $u$ and $u$ was marked before $w$, which is impossible. So these $n - 1$ edges are all different.
+> The proof has three parts.
 >
-> $S$ is connected, and each level is the distance. We show, by strong induction ([Definition 2 in Mathematical Induction (Mathematics for Computational Sciences)](https://morrison-lab.github.io/mcs/chapters/induction.html#def-strong-induction)) on the order in which the vertices are marked, that for each vertex $u$ there is a path ([Definition: Path](../chapters/walks.llms.md#def-graph-path)) in $S$ from $s$ to $u$ of length $\texttt{dist}[u]$, whose vertices were marked in the order of the path. For $s$, the path $s$ has length $0 = \texttt{dist}[s]$. For $u \ne s$, the vertex $v(u)$ was marked earlier, so there is such a path from $s$ to $v(u)$ of length $\texttt{dist}[v(u)]$. All its vertices were marked no later than $v(u)$, so before $u$, and following it with the edge ${\mathopen{}\left\{v(u), u\right\}\mathclose{}}$ gives a path from $s$ to $u$, of length $\texttt{dist}[v(u)] + 1 = \texttt{dist}[u]$ ([Definition: Breadth-first search](../chapters/graph-search.llms.md#def-bfs)).
->
-> So $S$ has a walk from $s$ to every vertex, and two of these walks, one read backward, join any two vertices. $S$ is connected with $n$ vertices and $n - 1$ edges, so it is a tree by [Corollary 1](#cor-connected-edges). With root $s$, the path just built is the only path from $s$ to $u$ ([Theorem: A tree has exactly one path between two vertices](../chapters/trees.llms.md#thm-tree-paths)), so $\operatorname{level}(u) = \texttt{dist}[u] = \operatorname{dist}(s, u)$, by [Theorem: Breadth-first search finds distances](../chapters/graph-search.llms.md#thm-bfs-distance).
+> 1.  $S$ has $n - 1$ edges.
+> 2.  $S$ has a [path](../chapters/walks.llms.md#def-graph-path) from $s$ to each vertex $u$ of length $\texttt{dist}[u]$.
+> 3.  $S$ is a [spanning tree](#def-spanning-tree), and its [levels](../chapters/rooted-trees.llms.md#def-tree-level) are [distances](../chapters/graph-search.llms.md#def-graph-distance).
 
 > **NOTE:**
 >
-> **Example 3 (A breadth-first search tree of the town graph)** Give the town graph ([Example 1](#exm-spanning-tree)) the adjacency list in which each list is in alphabetical order:
->
-> $$\begin{aligned}
-> a &: b, f, g
-> & b &: a, c
-> & c &: b, d, g
-> & d &: c, e
-> \\ e &: d, f, g
-> & f &: a, e
-> & g &: a, c, e
-> \end{aligned}$$
->
-> Then `bfs` ([Definition: Breadth-first search](../chapters/graph-search.llms.md#def-bfs)) from $a$ runs as follows:
->
-> | Removed $v$ | Newly marked $u$, with `dist[u]` | $Q$ after the pass |
-> |:-----------:|:--------------------------------:|:------------------:|
-> |     $a$     |    $b$ (1), $f$ (1), $g$ (1)     |     $b, f, g$      |
-> |     $b$     |             $c$ (2)              |     $f, g, c$      |
-> |     $f$     |             $e$ (2)              |     $g, c, e$      |
-> |     $g$     |               none               |       $c, e$       |
-> |     $c$     |             $d$ (3)              |       $e, d$       |
-> |     $e$     |               none               |        $d$         |
-> |     $d$     |               none               |       empty        |
->
-> The breadth-first search tree ([Definition 2](#def-bfs-tree)) from $a$ has the six edges
->
-> $${\mathopen{}\left\{a, b\right\}\mathclose{}}, {\mathopen{}\left\{a, f\right\}\mathclose{}}, {\mathopen{}\left\{a, g\right\}\mathclose{}}, {\mathopen{}\left\{b, c\right\}\mathclose{}}, {\mathopen{}\left\{f, e\right\}\mathclose{}}, {\mathopen{}\left\{c, d\right\}\mathclose{}},$$
->
-> drawn thick in [Figure 3](#fig-hub-bfs). With root $a$, its levels are the distances from $a$, as [Theorem 2](#thm-bfs-tree) says: $b$, $f$ and $g$ are at level 1, $c$ and $e$ at level 2, and $d$ at level 3. It is a different spanning tree from the one of [Example 1](#exm-spanning-tree).
->
-> [![Seven points, a to f at the corners of a hexagon and g in the middle, joined by the nine roads of the town graph. Six edges are drawn thick: a to b, a to f, a to g, b to c, c to d, and f to e. The other three edges, d to e, g to c, and g to e, are drawn dashed.](../images/trees-hub-bfs.png)](../images/trees-hub-bfs.png "Figure 3: The breadth-first search tree of the town graph from a, in thick lines.")
->
-> Figure 3: The breadth-first search tree of the town graph from $a$, in thick lines.
+> *Proof* (continued). **1. The [breadth-first search tree](#def-bfs-tree)** $S$ has $n - 1$ [edges](../chapters/graphs.llms.md#def-graph-vertices-edges). Here $n$ is the number of [vertices](../chapters/graphs.llms.md#def-graph-vertices-edges) of $G$. Each of the $n - 1$ vertices $u \ne s$ gives one edge ${\mathopen{}\left\{v(u), u\right\}\mathclose{}}$, where removing $v(u)$ from the [queue](../chapters/graph-search.llms.md#def-queue) marks $u$, so $v(u)$ is marked before $u$. Suppose, for [contradiction](https://morrison-lab.github.io/mcs/chapters/contrapositive-contradiction.html#def-proof-by-contradiction), that two vertices $u \ne w$ give the same edge. Then $w = v(u)$ and $u = v(w)$, so $w$ was marked before $u$, and $u$ was marked before $w$, which is impossible. So these $n - 1$ edges are all different.
 
 > **NOTE:**
 >
-> **Exercise 3 (Breadth-first search from another town)** Take the town [graph](../chapters/graphs.llms.md#def-graph-vertices-edges) with the [adjacency list](../chapters/special-graphs.llms.md#def-adjacency-list) of [Example 3](#exm-bfs-tree).
+> *Proof* (continued). **2. The [breadth-first search tree](#def-bfs-tree)** $S$ has a [path](../chapters/walks.llms.md#def-graph-path) from $s$ to each [vertex](../chapters/graphs.llms.md#def-graph-vertices-edges) $u$ of length $\texttt{dist}[u]$. We use [strong induction](https://morrison-lab.github.io/mcs/chapters/induction.html#def-strong-induction) on the order in which the vertices are marked, and also show that the vertices of the path were marked in the order of the path.
+>
+> For $s$, the path $s$ has length 0, which is $\texttt{dist}[s]$.
+
+> **NOTE:**
+>
+> *Proof* (continued). For $u \ne s$, let $v(u)$ be the [vertex](../chapters/graphs.llms.md#def-graph-vertices-edges) whose removal from the [queue](../chapters/graph-search.llms.md#def-queue) marks $u$. It was marked before $u$. By the [induction hypothesis](https://morrison-lab.github.io/mcs/chapters/induction.html#def-strong-induction), the [breadth-first search tree](#def-bfs-tree) $S$ has a [path](../chapters/walks.llms.md#def-graph-path) from $s$ to $v(u)$ of length $\texttt{dist}[v(u)]$, whose vertices were marked in the order of the path. All of them were marked before $u$, so $u$ is not on the path.
+>
+> Following the path with the [edge](../chapters/graphs.llms.md#def-graph-vertices-edges) ${\mathopen{}\left\{v(u), u\right\}\mathclose{}}$ gives a path from $s$ to $u$ of length $\texttt{dist}[v(u)] + 1$, which is $\texttt{dist}[u]$ by the pseudocode of [`bfs`](../chapters/graph-search.llms.md#def-bfs).
+
+> **NOTE:**
+>
+> *Proof* (continued). **3. The [breadth-first search tree](#def-bfs-tree)** $S$ is a [spanning tree](#def-spanning-tree), and its [levels](../chapters/rooted-trees.llms.md#def-tree-level) are [distances](../chapters/graph-search.llms.md#def-graph-distance). $S$ has a [path](../chapters/walks.llms.md#def-graph-path) from $s$ to every [vertex](../chapters/graphs.llms.md#def-graph-vertices-edges), and two of these paths, one read backward, give a [walk](../chapters/walks.llms.md#def-walk) between any two vertices. So $S$ is [connected](../chapters/walks.llms.md#def-connected). $S$ also has all $n$ vertices of $G$ and $n - 1$ [edges](../chapters/graphs.llms.md#def-graph-vertices-edges), so it is a [tree](../chapters/trees.llms.md#def-tree) by [Corollary 1](#cor-connected-edges), and so a spanning tree of $G$.
+>
+> Let $u$ be a vertex of $G$, and give $S$ the root $s$. The path of length $\texttt{dist}[u]$ is the only path from $s$ to $u$ in $S$, by [Theorem: A tree has exactly one path between two vertices](../chapters/trees.llms.md#thm-tree-paths). So the level of $u$ is $\texttt{dist}[u]$, which is the distance from $s$ to $u$ by [Theorem: Breadth-first search finds distances](../chapters/graph-search.llms.md#thm-bfs-distance).
+
+> **NOTE:**
+>
+> **Example 4 (The adjacency list of the town graph)** [Table 1](#tbl-town-adjacency-list) is an [adjacency list](../chapters/special-graphs.llms.md#def-adjacency-list) of the town [graph](../chapters/graphs.llms.md#def-graph-vertices-edges) $W$ of [Figure 1](#fig-hub), with each [list](https://morrison-lab.github.io/mcs/chapters/recursion.html#def-list) in alphabetical order.
+>
+> | Town | [Neighbors](../chapters/graphs.llms.md#def-adjacent) | Town | Neighbors |
+> |:----:|:-----------------------------------------------------|:----:|:----------|
+> | $a$  | $b, f, g$                                            | $e$  | $d, f, g$ |
+> | $b$  | $a, c$                                               | $f$  | $a, e$    |
+> | $c$  | $b, d, g$                                            | $g$  | $a, c, e$ |
+> | $d$  | $c, e$                                               |      |           |
+>
+> Table 1: The [neighbors](../chapters/graphs.llms.md#def-adjacent) of each town.
+
+> **NOTE:**
+>
+> **Example 5 (Breadth-first search in the town graph)** [Table 2](#tbl-bfs-tree-trace) follows [`bfs`](../chapters/graph-search.llms.md#def-bfs) from $a$ in the town [graph](../chapters/graphs.llms.md#def-graph-vertices-edges), with the [adjacency list](../chapters/special-graphs.llms.md#def-adjacency-list) of [Example 4](#exm-town-adjacency-list). Each column is one pass: it removes $v$, marks each $u$, and ends with the [queue](../chapters/graph-search.llms.md#def-queue) $Q$. The seventh pass only removes $d$.
+>
+> | $v$       |    $a$    |    $b$    |    $f$    |  $g$   |  $c$   | $e$  |
+> |:----------|:---------:|:---------:|:---------:|:------:|:------:|:----:|
+> | $u$       | $b, f, g$ |    $c$    |    $e$    |  none  |  $d$   | none |
+> | `dist[u]` |     1     |     2     |     2     |        |   3    |      |
+> | $Q$       | $b, f, g$ | $f, g, c$ | $g, c, e$ | $c, e$ | $e, d$ | $d$  |
+>
+> Table 2: The first six passes of [breadth-first search](../chapters/graph-search.llms.md#def-bfs) from $a$ in the town [graph](../chapters/graphs.llms.md#def-graph-vertices-edges).
+
+> **NOTE:**
+>
+> **Example 6 (A breadth-first search tree of the town graph)** Each [vertex](../chapters/graphs.llms.md#def-graph-vertices-edges) $u$ that [Table 2](#tbl-bfs-tree-trace) marks gives an [edge](../chapters/graphs.llms.md#def-graph-vertices-edges) ${\mathopen{}\left\{v, u\right\}\mathclose{}}$ of the [breadth-first search tree](#def-bfs-tree) from $a$, where $v$ is the vertex whose removal marks $u$:
+>
+> $${\mathopen{}\left\{a, b\right\}\mathclose{}}, {\mathopen{}\left\{a, f\right\}\mathclose{}}, {\mathopen{}\left\{a, g\right\}\mathclose{}}, {\mathopen{}\left\{b, c\right\}\mathclose{}}, {\mathopen{}\left\{f, e\right\}\mathclose{}}, {\mathopen{}\left\{c, d\right\}\mathclose{}}.
+> \tag{2}$$
+>
+> [![Seven points, a to f at the corners of a hexagon and g in the middle, joined by the nine roads of the town graph. Six edges are drawn thick: a to b, a to f, a to g, b to c, c to d, and f to e. The other three edges, d to e, g to c, and g to e, are drawn dashed.](../images/trees-hub-bfs.svg)](../images/trees-hub-bfs.svg "Figure 3: The breadth-first search tree of the town graph from a, in thick lines.")
+>
+> Figure 3: The [breadth-first search tree](#def-bfs-tree) of the town [graph](../chapters/graphs.llms.md#def-graph-vertices-edges) from $a$, in thick lines.
+
+> **NOTE:**
+>
+> **Example 7 (Levels in a breadth-first search tree)** Give the [breadth-first search tree](#def-bfs-tree) of [Figure 3](#fig-hub-bfs) the root $a$. Its [levels](../chapters/rooted-trees.llms.md#def-tree-level) are the [distances](../chapters/graph-search.llms.md#def-graph-distance) from $a$ in the town [graph](../chapters/graphs.llms.md#def-graph-vertices-edges), as [Theorem 2](#thm-bfs-tree) says.
+>
+> - Level 1 holds $b$, $f$, and $g$.
+> - Level 2 holds $c$ and $e$.
+> - Level 3 holds $d$.
+>
+> This breadth-first search tree is a different [spanning tree](#def-spanning-tree) from the [tree](../chapters/trees.llms.md#def-tree) $S$ of [Example 1](#exm-spanning-tree). The breadth-first search tree has the [edge](../chapters/graphs.llms.md#def-graph-vertices-edges) ${\mathopen{}\left\{a, f\right\}\mathclose{}}$, and $S$ does not.
+
+> **NOTE:**
+>
+> **Exercise 3 (Breadth-first search from another town)** Take the town [graph](../chapters/graphs.llms.md#def-graph-vertices-edges) with the [adjacency list](../chapters/special-graphs.llms.md#def-adjacency-list) of [Example 4](#exm-town-adjacency-list).
 >
 > Find the [edges](../chapters/graphs.llms.md#def-graph-vertices-edges) of the town graph’s [breadth-first search tree](#def-bfs-tree) from $d$.
 
@@ -191,11 +236,13 @@ flowchart TB
 
 > **NOTE:**
 >
-> *Proof*. **At most one call.** Apart from the first call, a call `dfs(G, u)` is made only when $u$ is not marked, and every call `dfs(G, u)` marks $u$ before it makes any other call. Marks are never removed, so after the first call on $u$, $u$ stays marked, and no later call on $u$ is made.
+> *Proof*. **At most one call.** Apart from the first call, a call `dfs(G, u)` is made only when the [vertex](../chapters/graphs.llms.md#def-graph-vertices-edges) $u$ is not marked, and every call `dfs(G, u)` marks $u$ before it makes any other call. Marks are never removed, so $u$ stays marked after the first call on $u$, and no later call on $u$ is made.
 >
-> **At least one call.** Since $G$ is connected, there is a walk ([Definition: Walk](../chapters/walks.llms.md#def-walk)) from $s$ to every vertex, so [Theorem: Depth-first search finds what can be reached](../chapters/graph-search.llms.md#thm-dfs-reachable) says that `dfs(G, s)` marks every vertex. A vertex is marked only by a call on it, so there is a call on every vertex.
+> **At least one call.** Since $G$ is [connected](../chapters/walks.llms.md#def-connected), there is a [walk](../chapters/walks.llms.md#def-walk) from $s$ to every vertex, so [Theorem: Depth-first search finds what can be reached](../chapters/graph-search.llms.md#thm-dfs-reachable) says that `dfs(G, s)` marks every vertex. A vertex is marked only by a call on it, so there is a call on every vertex.
+
+> **NOTE:**
 >
-> **Who makes the call.** For $u \ne s$, the call on $u$ is not the first call, so it is made by a call `dfs(G, v)` while it goes through the list of $v$, and $u$ is in that list, so $u$ is adjacent to $v$.
+> *Proof* (continued). **The call on a [vertex](../chapters/graphs.llms.md#def-graph-vertices-edges)** $u \ne s$ is made by a call on a vertex [adjacent](../chapters/graphs.llms.md#def-adjacent) to $u$. The first call is on $s$, so the call on $u$ is a later one. It is made by a call `dfs(G, v)` while that call goes through the [list](https://morrison-lab.github.io/mcs/chapters/recursion.html#def-list) of $v$. So $u$ is in the list of $v$, which means that $u$ is adjacent to $v$.
 
 > **NOTE:**
 >
@@ -209,17 +256,26 @@ flowchart TB
 
 > **NOTE:**
 >
-> *Proof*. Let $S$ be the depth-first search tree, let $n$ be the number of vertices of $G$, and for each vertex $u \ne s$ let $v(u)$ be the vertex whose call makes the call `dfs(G, u)`. The call on $v(u)$ starts before the call on $u$, so $v(u) \ne u$.
+> *Proof*. Let $S$ be the [depth-first search tree](#def-dfs-tree) of $G$ from $s$, and let $n$ be the number of [vertices](../chapters/graphs.llms.md#def-graph-vertices-edges) of $G$. For each vertex $u \ne s$, let $v(u)$ be the vertex whose call makes the call `dfs(G, u)`. The call on $v(u)$ starts before the call on $u$, so $v(u) \ne u$.
 >
-> $S$ has $n - 1$ edges. There is one edge ${\mathopen{}\left\{v(u), u\right\}\mathclose{}}$ for each of the $n - 1$ vertices $u \ne s$. If two vertices $u \ne w$ gave the same edge, then $w = v(u)$ and $u = v(w)$, so the call on $w$ started before the call on $u$, and the call on $u$ started before the call on $w$, which is impossible.
->
-> $S$ is connected. By strong induction ([Definition 2 in Mathematical Induction (Mathematics for Computational Sciences)](https://morrison-lab.github.io/mcs/chapters/induction.html#def-strong-induction)) on the order in which the calls start, there is a walk in $S$ from $s$ to each vertex $u$: for $u = s$ the walk $s$, and for $u \ne s$ a walk from $s$ to $v(u)$, whose call started earlier, followed by the edge ${\mathopen{}\left\{v(u), u\right\}\mathclose{}}$. Two of these walks, one read backward, join any two vertices.
->
-> $S$ is connected with $n$ vertices and $n - 1$ edges, so it is a tree by [Corollary 1](#cor-connected-edges), and it has every vertex of $G$.
+> $S$ has $n - 1$ [edges](../chapters/graphs.llms.md#def-graph-vertices-edges). There is one edge ${\mathopen{}\left\{v(u), u\right\}\mathclose{}}$ for each of the $n - 1$ vertices $u \ne s$. If two vertices $u \ne w$ gave the same edge, then $w = v(u)$ and $u = v(w)$, so each of the calls on $u$ and $w$ would start before the other, which is impossible.
 
 > **NOTE:**
 >
-> **Example 4 (A depth-first search tree of the town graph)** With the adjacency list of [Example 3](#exm-bfs-tree), `dfs` ([Definition: Depth-first search](../chapters/graph-search.llms.md#def-dfs)) from $a$ makes these calls, each indented under the call that made it:
+> *Proof* (continued). **The [depth-first search tree](#def-dfs-tree)** $S$ is [connected](../chapters/walks.llms.md#def-connected). We show by [strong induction](https://morrison-lab.github.io/mcs/chapters/induction.html#def-strong-induction) on the order in which the calls start that $S$ has a [walk](../chapters/walks.llms.md#def-walk) from $s$ to each [vertex](../chapters/graphs.llms.md#def-graph-vertices-edges) $u$.
+>
+> - For the starting vertex $s$, the walk is $s$.
+> - For $u \ne s$, let $v(u)$ be the vertex whose call makes the call on $u$. The call on $v(u)$ started earlier. So $S$ has a walk from $s$ to $v(u)$, and the [edge](../chapters/graphs.llms.md#def-graph-vertices-edges) ${\mathopen{}\left\{v(u), u\right\}\mathclose{}}$ extends it to $u$.
+>
+> Two of these walks, one read backward, give a walk between any two vertices.
+
+> **NOTE:**
+>
+> *Proof* (continued). The [depth-first search tree](#def-dfs-tree) $S$ is [connected](../chapters/walks.llms.md#def-connected), and it has $n - 1$ [edges](../chapters/graphs.llms.md#def-graph-vertices-edges), where $n$ is the number of [vertices](../chapters/graphs.llms.md#def-graph-vertices-edges) of $G$. $S$ has all $n$ vertices, so it is a [tree](../chapters/trees.llms.md#def-tree) by [Corollary 1](#cor-connected-edges), and so a [spanning tree](#def-spanning-tree) of $G$.
+
+> **NOTE:**
+>
+> **Example 8 (Depth-first search in the town graph)** Apply [`dfs`](../chapters/graph-search.llms.md#def-dfs) from $a$ to the town [graph](../chapters/graphs.llms.md#def-graph-vertices-edges) $W$, with the [adjacency list](../chapters/special-graphs.llms.md#def-adjacency-list) of [Example 4](#exm-town-adjacency-list). Each call is indented under the call that made it:
 >
 > ``` text
 > dfs(W, a)             marks a; its list is b, f, g
@@ -228,22 +284,31 @@ flowchart TB
 >       dfs(W, d)       marks d; its list is c, e
 >         dfs(W, e)     marks e; its list is d, f, g
 >           dfs(W, f)   marks f; a and e are marked, so it returns
->           dfs(W, g)   marks g; a, c and e are marked, so it returns
+>           dfs(W, g)   marks g; a, c, and e are marked, so it returns
 > ```
 >
-> After that every vertex is marked, and each call returns in turn. The depth-first search tree ([Definition 3](#def-dfs-tree)) from $a$ has the six edges
->
-> $${\mathopen{}\left\{a, b\right\}\mathclose{}}, {\mathopen{}\left\{b, c\right\}\mathclose{}}, {\mathopen{}\left\{c, d\right\}\mathclose{}}, {\mathopen{}\left\{d, e\right\}\mathclose{}}, {\mathopen{}\left\{e, f\right\}\mathclose{}}, {\mathopen{}\left\{e, g\right\}\mathclose{}},$$
->
-> drawn thick in [Figure 4](#fig-hub-dfs). With root $a$, it has height 5, with $f$ and $g$ at level 5, while the breadth-first search tree of [Example 3](#exm-bfs-tree) has height 3. The level of $g$ is 5, but $\operatorname{dist}(a, g) = 1$: unlike the breadth-first search tree, the depth-first search tree does not give distances.
->
-> [![Seven points, a to f at the corners of a hexagon and g in the middle, joined by the nine roads of the town graph. Six edges are drawn thick: a to b, b to c, c to d, d to e, e to f, and e to g. The other three edges, f to a, g to a, and g to c, are drawn dashed.](../images/trees-hub-dfs.png)](../images/trees-hub-dfs.png "Figure 4: The depth-first search tree of the town graph from a, in thick lines.")
->
-> Figure 4: The depth-first search tree of the town graph from $a$, in thick lines.
+> After `dfs(W, g)` returns, every [vertex](../chapters/graphs.llms.md#def-graph-vertices-edges) is marked, so each call returns in turn.
 
 > **NOTE:**
 >
-> **Exercise 4 (Depth-first search from another town)** Take the town [graph](../chapters/graphs.llms.md#def-graph-vertices-edges) with the [adjacency list](../chapters/special-graphs.llms.md#def-adjacency-list) of [Example 3](#exm-bfs-tree) again.
+> **Example 9 (A depth-first search tree of the town graph)** Each call in [Example 8](#exm-dfs-tree-calls) after the first gives an [edge](../chapters/graphs.llms.md#def-graph-vertices-edges) of the [depth-first search tree](#def-dfs-tree) from $a$:
+>
+> $${\mathopen{}\left\{a, b\right\}\mathclose{}}, {\mathopen{}\left\{b, c\right\}\mathclose{}}, {\mathopen{}\left\{c, d\right\}\mathclose{}}, {\mathopen{}\left\{d, e\right\}\mathclose{}}, {\mathopen{}\left\{e, f\right\}\mathclose{}}, {\mathopen{}\left\{e, g\right\}\mathclose{}}.
+> \tag{3}$$
+>
+> [![Seven points, a to f at the corners of a hexagon and g in the middle, joined by the nine roads of the town graph. Six edges are drawn thick: a to b, b to c, c to d, d to e, e to f, and e to g. The other three edges, f to a, g to a, and g to c, are drawn dashed.](../images/trees-hub-dfs.svg)](../images/trees-hub-dfs.svg "Figure 4: The depth-first search tree of the town graph from a, in thick lines.")
+>
+> Figure 4: The [depth-first search tree](#def-dfs-tree) of the town [graph](../chapters/graphs.llms.md#def-graph-vertices-edges) from $a$, in thick lines.
+
+> **NOTE:**
+>
+> **Example 10 (Levels in a depth-first search tree)** Give the [depth-first search tree](#def-dfs-tree) of [Figure 4](#fig-hub-dfs) the root $a$. It has [height](../chapters/rooted-trees.llms.md#def-tree-height) 5, with $f$ and $g$ at [level](../chapters/rooted-trees.llms.md#def-tree-level) 5. The [breadth-first search tree](#def-bfs-tree) of [Figure 3](#fig-hub-bfs) has height 3.
+>
+> The level of $g$ is 5, but the [distance](../chapters/graph-search.llms.md#def-graph-distance) from $a$ to $g$ in the town [graph](../chapters/graphs.llms.md#def-graph-vertices-edges) is 1. Unlike the breadth-first search tree, the depth-first search tree does not give distances.
+
+> **NOTE:**
+>
+> **Exercise 4 (Depth-first search from another town)** Take the town [graph](../chapters/graphs.llms.md#def-graph-vertices-edges) with the [adjacency list](../chapters/special-graphs.llms.md#def-adjacency-list) of [Example 4](#exm-town-adjacency-list) again.
 >
 > Find the [edges](../chapters/graphs.llms.md#def-graph-vertices-edges) of the town graph’s [depth-first search tree](#def-dfs-tree) from $d$.
 

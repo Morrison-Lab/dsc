@@ -277,7 +277,7 @@
 <div class="quarto-title-authors">
 </div>
 
-  <p class="date">Last modified: 2026-12-31 13:58:37 (PST)</p>
+  <p class="date">Last modified: 2026-12-31 14:21:41 (PST)</p>
 </section>
 <section class="slide level2">
 
@@ -349,7 +349,7 @@ Figure&nbsp;1: The five binary trees with three vertices.
 <section class="slide level2">
 
 <div id="rem-binary-vertices" class="proof remark">
-<p><span class="proof-title"><em>Remark 1</em> (Vertices and labels). </span>A <a href="#/def-binary-tree">vertex</a> is a position in the <a href="#/def-binary-tree">binary tree</a> <span class="math inline">\({\operatorname{node}\mathopen{}\left(x, L, R\right)\mathclose{}}\)</span>, such as “the root of the left <a href="#/def-binary-tree">subtree</a>”, and its label is the <a href="https://morrison-lab.github.io/mcs/chapters/sets.html#def-element" class="cross-site-xref">element</a> of the label set at that position.</p>
+<p><span class="proof-title"><em>Remark 1</em> (Vertices and labels). </span>A <a href="#/def-binary-tree">vertex</a> is a position in the <a href="#/def-binary-tree">binary tree</a> <span class="math inline">\({\operatorname{node}\mathopen{}\left(x, L, R\right)\mathclose{}}\)</span>, such as “the root of the left <a href="#/def-binary-tree">subtree</a>”, and its label is the <a href="https://morrison-lab.github.io/mcs/chapters/sets.html#def-element" class="cross-site-xref">element</a> of the set <span class="math inline">\(A\)</span> of labels at that position.</p>
 <ul>
 <li>The root, the vertices of <span class="math inline">\(L\)</span>, and the vertices of <span class="math inline">\(R\)</span> are different vertices, even when <span class="math inline">\(L\)</span> and <span class="math inline">\(R\)</span> are the same binary tree. So <span class="math inline">\({\operatorname{node}\mathopen{}\left(x, L, R\right)\mathclose{}}\)</span> has one more vertex than <span class="math inline">\(L\)</span> and <span class="math inline">\(R\)</span> together.</li>
 <li>Two vertices may have the same label.</li>
@@ -478,7 +478,7 @@ Figure&nbsp;3: Two different binary trees with the same rooted tree.
 <section class="slide level2">
 
 <div id="exm-binary-size-steps" class="theorem example">
-<p><span class="theorem-title"><strong>Example 5 (The size of <span class="math inline">\(B\)</span>, step by step)</strong></span> Take the <a href="#/def-binary-tree">binary tree</a> <span class="math inline">\(B\)</span> of <a href="#/fig-binary" class="quarto-xref">Figure&nbsp;2</a>, with left <a href="#/def-binary-tree">subtree</a> <span class="math inline">\(B_1\)</span> and right subtree <span class="math inline">\(B_2\)</span>, and work from the bottom of its drawing to the top.</p>
+<p><span class="theorem-title"><strong>Example 5 (The size of <span class="math inline">\(B\)</span>, step by step)</strong></span> Take the <a href="#/def-binary-tree">binary tree</a> <span class="math inline">\(B\)</span> of <a href="#/exm-binary-tree" class="quarto-xref">Example&nbsp;2</a>, with left <a href="#/def-binary-tree">subtree</a> <span class="math inline">\(B_1\)</span> and right subtree <span class="math inline">\(B_2\)</span>, and work up from the bottom of <a href="#/fig-binary" class="quarto-xref">Figure&nbsp;2</a>.</p>
 <ul>
 <li>The binary tree <span class="math inline">\({\operatorname{single}\mathopen{}\left(p\right)\mathclose{}}\)</span> has two empty subtrees, so its <a href="#/def-binary-size">size</a> is <span class="math inline">\(1 + 0 + 0 = 1\)</span>.</li>
 <li><span class="math inline">\({\operatorname{node}\mathopen{}\left(r, {\operatorname{single}\mathopen{}\left(p\right)\mathclose{}}, \mathtt{nil}\right)\mathclose{}}\)</span> has size <span class="math inline">\(1 + 1 + 0 = 2\)</span>.</li>
@@ -525,7 +525,7 @@ Figure&nbsp;4: The <a href="#/def-binary-tree">binary tree</a> <span class="math
 <section class="slide level2">
 
 <div id="exm-binary-height-steps" class="theorem example">
-<p><span class="theorem-title"><strong>Example 7 (The height of <span class="math inline">\(B\)</span>, step by step)</strong></span> Take the <a href="#/def-binary-tree">binary tree</a> <span class="math inline">\(B\)</span> of <a href="#/fig-binary" class="quarto-xref">Figure&nbsp;2</a>, with left <a href="#/def-binary-tree">subtree</a> <span class="math inline">\(B_1\)</span> and right subtree <span class="math inline">\(B_2\)</span>, and work from the bottom of its drawing to the top.</p>
+<p><span class="theorem-title"><strong>Example 7 (The height of <span class="math inline">\(B\)</span>, step by step)</strong></span> Take the <a href="#/def-binary-tree">binary tree</a> <span class="math inline">\(B\)</span> of <a href="#/exm-binary-tree" class="quarto-xref">Example&nbsp;2</a>, with left <a href="#/def-binary-tree">subtree</a> <span class="math inline">\(B_1\)</span> and right subtree <span class="math inline">\(B_2\)</span>, and work up from the bottom of <a href="#/fig-binary" class="quarto-xref">Figure&nbsp;2</a>.</p>
 <ul>
 <li>The <a href="#/def-binary-height">height</a> of <span class="math inline">\({\operatorname{single}\mathopen{}\left(p\right)\mathclose{}}\)</span> is <span class="math inline">\(1 + {\max\mathopen{}\left(-1, -1\right)\mathclose{}} = 0\)</span>.</li>
 <li><span class="math inline">\({\operatorname{node}\mathopen{}\left(r, {\operatorname{single}\mathopen{}\left(p\right)\mathclose{}}, \mathtt{nil}\right)\mathclose{}}\)</span> has height <span class="math inline">\(1 + {\max\mathopen{}\left(0, -1\right)\mathclose{}} = 1\)</span>.</li>

@@ -6,7 +6,7 @@ Ordered rooted trees, binary trees, and how many vertices a binary tree of a giv
 
 Published
 
-Last modified: 2026-12-31 13:58:37 (PST)
+Last modified: 2026-12-31 14:21:41 (PST)
 
 > **NOTE:**
 >
@@ -45,7 +45,7 @@ Last modified: 2026-12-31 13:58:37 (PST)
 
 > **NOTE:**
 >
-> *Remark 1* (Vertices and labels). A [vertex](#def-binary-tree) is a position in the [binary tree](#def-binary-tree) ${\operatorname{node}\mathopen{}\left(x, L, R\right)\mathclose{}}$, such as “the root of the left [subtree](#def-binary-tree)”, and its label is the [element](https://morrison-lab.github.io/mcs/chapters/sets.html#def-element) of the label set at that position.
+> *Remark 1* (Vertices and labels). A [vertex](#def-binary-tree) is a position in the [binary tree](#def-binary-tree) ${\operatorname{node}\mathopen{}\left(x, L, R\right)\mathclose{}}$, such as “the root of the left [subtree](#def-binary-tree)”, and its label is the [element](https://morrison-lab.github.io/mcs/chapters/sets.html#def-element) of the set $A$ of labels at that position.
 >
 > - The root, the vertices of $L$, and the vertices of $R$ are different vertices, even when $L$ and $R$ are the same binary tree. So ${\operatorname{node}\mathopen{}\left(x, L, R\right)\mathclose{}}$ has one more vertex than $L$ and $R$ together.
 > - Two vertices may have the same label.
@@ -135,7 +135,7 @@ Last modified: 2026-12-31 13:58:37 (PST)
 
 > **NOTE:**
 >
-> **Example 5 (The size of** $B$, step by step) Take the [binary tree](#def-binary-tree) $B$ of [Figure 2](#fig-binary), with left [subtree](#def-binary-tree) $B_1$ and right subtree $B_2$, and work from the bottom of its drawing to the top.
+> **Example 5 (The size of** $B$, step by step) Take the [binary tree](#def-binary-tree) $B$ of [Example 2](#exm-binary-tree), with left [subtree](#def-binary-tree) $B_1$ and right subtree $B_2$, and work up from the bottom of [Figure 2](#fig-binary).
 >
 > - The binary tree ${\operatorname{single}\mathopen{}\left(p\right)\mathclose{}}$ has two empty subtrees, so its [size](#def-binary-size) is $1 + 0 + 0 = 1$.
 > - ${\operatorname{node}\mathopen{}\left(r, {\operatorname{single}\mathopen{}\left(p\right)\mathclose{}}, \mathtt{nil}\right)\mathclose{}}$ has size $1 + 1 + 0 = 2$.
@@ -170,7 +170,7 @@ Last modified: 2026-12-31 13:58:37 (PST)
 
 > **NOTE:**
 >
-> **Example 7 (The height of** $B$, step by step) Take the [binary tree](#def-binary-tree) $B$ of [Figure 2](#fig-binary), with left [subtree](#def-binary-tree) $B_1$ and right subtree $B_2$, and work from the bottom of its drawing to the top.
+> **Example 7 (The height of** $B$, step by step) Take the [binary tree](#def-binary-tree) $B$ of [Example 2](#exm-binary-tree), with left [subtree](#def-binary-tree) $B_1$ and right subtree $B_2$, and work up from the bottom of [Figure 2](#fig-binary).
 >
 > - The [height](#def-binary-height) of ${\operatorname{single}\mathopen{}\left(p\right)\mathclose{}}$ is $1 + {\max\mathopen{}\left(-1, -1\right)\mathclose{}} = 0$.
 > - ${\operatorname{node}\mathopen{}\left(r, {\operatorname{single}\mathopen{}\left(p\right)\mathclose{}}, \mathtt{nil}\right)\mathclose{}}$ has height $1 + {\max\mathopen{}\left(0, -1\right)\mathclose{}} = 1$.
