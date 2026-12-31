@@ -1,0 +1,17 @@
+::: {#exm-why-phone-tree}
+#### Checking that the calls form a tree
+
+The [graph](#def-graph-vertices-edges) $C$ of @fig-phone is a [tree](#def-tree) for two reasons.
+
+- $C$ is [connected](#def-connected).
+  The news reaches every member from $a$ along calls,
+  and two of those [walks](#def-walk), one read backward, lead from any member to any other.
+- $C$ has no [cycles](#def-graph-cycle), by @lem-degree-one.
+  Take out $c$, $e$, $f$, and $h$,
+  which have [degree](#def-degree) 1.
+  Then take out $b$ and $g$, and then $a$.
+  Only $d$ is left, with no [edges](#def-graph-vertices-edges).
+
+<!-- no-figure: the example reads a figure that is already on the page -->
+
+:::

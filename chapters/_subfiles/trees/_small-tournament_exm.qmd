@@ -1,0 +1,19 @@
+::: {#exm-small-tournament}
+#### A tournament of 9 players
+
+@fig-full-3-ary draws the [full 3-ary tree](#def-full-m-ary-tree) of a knockout tournament of 9 players in three-player games.
+Its 4 [internal vertices](#def-internal-vertex) are the games,
+and its 9 [leaves](#def-tree-leaf) are the players.
+
+::: {#fig-full-3-ary}
+
+![](../images/trees-full-3-ary.svg){fig-alt="A rooted tree in three rows, labeled final, round 1, and players.
+The root, a black dot in the final row, has three black children in the round 1 row.
+Each of them has three white children in the players row, nine white dots in all." width="70%"}
+
+A knockout tournament of 9 players in three-player games.
+Black dots are games and white dots are players.
+
+:::
+
+:::

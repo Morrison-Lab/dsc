@@ -53,6 +53,10 @@ The first proof that a tree with $n$ vertices has $n - 1$ edges, the other proof
 
 {{< slidebreak >}}
 
+{{< include _subfiles/trees/_why-phone-tree_exm.qmd >}}
+
+{{< slidebreak >}}
+
 {{< include _subfiles/trees/_tree-parent_def.qmd >}}
 
 {{< slidebreak >}}
@@ -143,6 +147,10 @@ The first proof that a tree with $n$ vertices has $n - 1$ edges, the other proof
 
 {{< include _subfiles/trees/_rerooted_exm.qmd >}}
 
+{{< slidebreak >}}
+
+{{< include _subfiles/trees/_rerooted-parts_exm.qmd >}}
+
 # Counting edges {#sec-tree-edges}
 
 {{< include _subfiles/trees/_all-calls_exr.qmd >}}
@@ -158,6 +166,10 @@ The first proof that a tree with $n$ vertices has $n - 1$ edges, the other proof
 {{< slidebreak >}}
 
 {{< include _subfiles/trees/_tree-edges_exm.qmd >}}
+
+{{< slidebreak >}}
+
+{{< include _subfiles/trees/_too-many-edges_exm.qmd >}}
 
 {{< slidebreak >}}
 
@@ -201,7 +213,15 @@ The first proof that a tree with $n$ vertices has $n - 1$ edges, the other proof
 
 {{< slidebreak >}}
 
+{{< include _subfiles/trees/_not-full-m-ary-tree_exm.qmd >}}
+
+{{< slidebreak >}}
+
 {{< include _subfiles/trees/_full-m-ary-tree_exm.qmd >}}
+
+{{< slidebreak >}}
+
+{{< include _subfiles/trees/_small-tournament_exm.qmd >}}
 
 {{< slidebreak >}}
 

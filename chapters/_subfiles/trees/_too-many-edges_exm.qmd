@@ -1,0 +1,11 @@
+::: {#exm-too-many-edges}
+#### Too many edges for a tree
+
+The [graph](#def-graph-vertices-edges) $H$ of @fig-trees-or-not is [connected](#def-connected) and has 5 [vertices](#def-graph-vertices-edges) and 5 [edges](#def-graph-vertices-edges).
+A [tree](#def-tree) with 5 vertices has 4 edges, by @thm-tree-edges,
+so $H$ is not a tree.
+The count rules out a tree without finding the [cycle](#def-graph-cycle) in $H$.
+
+<!-- no-figure: the example reads a figure that is already on the page -->
+
+:::
