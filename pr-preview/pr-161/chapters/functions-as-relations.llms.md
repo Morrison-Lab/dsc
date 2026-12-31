@@ -2,11 +2,21 @@
 
 Code
 
+- [Show All Code](javascript:void(0))
+
+- [Hide All Code](javascript:void(0))
+
+- 
+
+  ------------------------------------------------------------------------
+
+- [View Source](javascript:void(0))
+
 A function as a relation with one output for each input, and injective, surjective and bijective functions
 
 Published
 
-Last modified: 2026-12-31 11:43:56 (PST)
+Last modified: 2026-12-31 11:49:57 (PST)
 
 > **NOTE:**
 >
@@ -32,11 +42,12 @@ Last modified: 2026-12-31 11:43:56 (PST)
 
 > **NOTE:**
 >
-> **Example 1 (The graph of a length function)** Let $\operatorname{len}_K : K \to {\mathbb{Z}_{\geq 0}}$ ([Definition 1 in Functions (Mathematics for Computational Sciences)](https://morrison-lab.github.io/mcs/chapters/functions.html#def-function), [Definition 10 in Sets (Mathematics for Computational Sciences)](https://morrison-lab.github.io/mcs/chapters/sets.html#def-nonnegative-integers)) give the length of each word of the set $K$ of [Exercise: Words of the same length](../chapters/equivalence-relations.llms.md#exr-same-length), so $\operatorname{len}_K(a) = {\operatorname{len}\mathopen{}\left(a\right)\mathclose{}}$, as in [Example: Having the same length is an equivalence relation](../chapters/equivalence-relations.llms.md#exm-same-length). Its [domain](https://morrison-lab.github.io/mcs/chapters/functions.html#def-domain) is $K$ and its [codomain](https://morrison-lab.github.io/mcs/chapters/functions.html#def-codomain) is ${\mathbb{Z}_{\geq 0}}$. Its graph ([Definition 11 in Functions (Mathematics for Computational Sciences)](https://morrison-lab.github.io/mcs/chapters/functions.html#def-graph)) is the set of six pairs
+> **Example 1 (The graph of a length function)** Let the [function](https://morrison-lab.github.io/mcs/chapters/functions.html#def-function) $\operatorname{len}_K : K \to {\mathbb{Z}_{\geq 0}}$ give the length of each word of the set $K$ of [Exercise: Words of the same length](../chapters/equivalence-relations.llms.md#exr-same-length), so $\operatorname{len}_K(a) = {\operatorname{len}\mathopen{}\left(a\right)\mathclose{}}$ for each word $a$, as in [Example: Having the same length is an equivalence relation](../chapters/equivalence-relations.llms.md#exm-same-length). For example, $\operatorname{len}_K(\text{let}) = 3$. Its [domain](https://morrison-lab.github.io/mcs/chapters/functions.html#def-domain) is $K$, and its [codomain](https://morrison-lab.github.io/mcs/chapters/functions.html#def-codomain) is the set of [non-negative integers](https://morrison-lab.github.io/mcs/chapters/sets.html#def-nonnegative-integers). Its [graph](https://morrison-lab.github.io/mcs/chapters/functions.html#def-graph) is the set of six [pairs](https://morrison-lab.github.io/mcs/chapters/cartesian-products.html#def-ordered-pair)
 >
-> $${\mathopen{}\left\{(\text{if}, 2), (\text{let}, 3), (\text{cond}, 4), (\text{list}, 4), (\text{cons}, 4), (\text{define}, 6)\right\}\mathclose{}},$$
+> $${\mathopen{}\left\{(\text{if}, 2), (\text{let}, 3), (\text{cond}, 4), (\text{list}, 4), (\text{cons}, 4), (\text{define}, 6)\right\}\mathclose{}}.
+> \tag{1}$$
 >
-> a subset of $K \times {\mathbb{Z}_{\geq 0}}$, and so [a relation from](../chapters/relations.llms.md#def-binary-relation) $K$ to ${\mathbb{Z}_{\geq 0}}$. Each word appears as the first entry of exactly one pair.
+> This set is a [subset](https://morrison-lab.github.io/mcs/chapters/subsets.html#def-subset) of $K \times {\mathbb{Z}_{\geq 0}}$, so it is [a relation from](../chapters/relations.llms.md#def-binary-relation) $K$ to ${\mathbb{Z}_{\geq 0}}$. Each word is the first entry of exactly one pair.
 
 > **NOTE:**
 >
@@ -70,15 +81,22 @@ Last modified: 2026-12-31 11:43:56 (PST)
 
 > **NOTE:**
 >
-> **Example 3 (A function and two relations that are not functions)**  
+> **Example 3 (A relation that is the graph of a function)** The [relation](https://morrison-lab.github.io/mcs/chapters/functions.html#def-relation) $B$ of [Example: The relation “beats”](../chapters/relations.llms.md#exm-beats) relates each [element](https://morrison-lab.github.io/mcs/chapters/sets.html#def-element) of $G$ to exactly one element, as [Solution 1](#sol-beats-one) found. So $B$ is [the graph of a function](#thm-function-relation) $b : G \to G$:
 >
-> - The relation $B$ of [Example: The relation “beats”](../chapters/relations.llms.md#exm-beats) relates each element of $G$ to exactly one element, as [Solution 1](#sol-beats-one) found. By [Theorem 1](#thm-function-relation), it is the graph of a function $b : G \to G$, with $b(\text{rock}) = \text{scissors}$, $b(\text{scissors}) = \text{paper}$ and $b(\text{paper}) = \text{rock}$.
-> - The relation $H$ of [Example: Words and their letters](../chapters/relations.llms.md#exm-word-letters) is not the graph of a function from $W$ to $L$, since cat is related to two letters, c and t.
+> - $b(\text{rock}) = \text{scissors}$;
+> - $b(\text{scissors}) = \text{paper}$;
+> - $b(\text{paper}) = \text{rock}$.
+
+> **NOTE:**
+>
+> **Example 4 (Two relations that are not functions)**  
+>
+> - The [relation](https://morrison-lab.github.io/mcs/chapters/functions.html#def-relation) $H$ of [Example: Words and their letters](../chapters/relations.llms.md#exm-word-letters) is not the [graph](https://morrison-lab.github.io/mcs/chapters/functions.html#def-graph) of a function from $W$ to $L$, since cat is related to two letters, c and t.
 > - The relation $P$ of [Example: Parents in a family](../chapters/relations.llms.md#exm-parent) is not the graph of a function from $F$ to $F$, for two reasons: Ada is related to two people, and Dev is related to none.
 
 > **NOTE:**
 >
-> **Example 4 (Drawing a function and a relation that is not a function)** [Figure 2](#fig-function-or-not) draws two [relations](https://morrison-lab.github.io/mcs/chapters/functions.html#def-relation) of [Example 3](#exm-function-or-not) as [arrow diagrams](../chapters/relations.llms.md#def-arrow-diagram). In [Figure 2 (a)](#fig-function-or-not-b), one arrow leaves each element of $G$. In [Figure 2 (b)](#fig-function-or-not-p), two arrows leave Ada, and none leave Dev or Eva.
+> **Example 5 (Drawing a function and a relation that is not a function)** [Figure 2](#fig-function-or-not) draws the [relations](https://morrison-lab.github.io/mcs/chapters/functions.html#def-relation) $B$ of [Example 3](#exm-function-or-not) and $P$ of [Example 4](#exm-not-function) as [arrow diagrams](../chapters/relations.llms.md#def-arrow-diagram). In [Figure 2 (a)](#fig-function-or-not-b), one arrow leaves each element of $G$. In [Figure 2 (b)](#fig-function-or-not-p), two arrows leave Ada, and none leave Dev or Eva.
 >
 > [![Arrow diagram from G to G, both columns listing rock, paper, and scissors. One arrow leaves each element on the left: rock to scissors, paper to rock, and scissors to paper.](../images/functions-b.svg)](../images/functions-b.svg "Figure 2 (a): The function b, from “beats”.")
 >
@@ -92,19 +110,24 @@ Last modified: 2026-12-31 11:43:56 (PST)
 
 > **NOTE:**
 >
-> **Example 5 (Checking for one output per input in Racket)** `(for/sum ([x L]) body)` evaluates `body` once for each element `x` of the list `L`, and returns the sum of the values. With a finite relation stored as a list of pairs, as in [Exercise: Looking up a pair](../chapters/relation-properties.llms.md#exr-racket-member), `count-outputs` uses it to count the pairs whose first entry is `a`, and `function?` uses `for/and` ([Remark: Checking every element of a list in Racket](../chapters/relation-properties.llms.md#rem-racket-for-and)) to check the condition of [Theorem 1](#thm-function-relation) for each element of the list `A`:
+> **Example 6 (Counting the outputs of an input in Racket)** Store a finite [relation](https://morrison-lab.github.io/mcs/chapters/functions.html#def-relation) as a [list](https://morrison-lab.github.io/mcs/chapters/recursion.html#def-list) of [pairs](https://morrison-lab.github.io/mcs/chapters/cartesian-products.html#def-ordered-pair), as in [Exercise: Looking up a pair](../chapters/relation-properties.llms.md#exr-racket-member). `(for/sum ([x L]) body)` evaluates `body` once for each element `x` of the list `L`, and returns the sum of the values. So `count-outputs` counts the pairs of `R` whose first entry is `a`, as in this relation of cat to its letters c and t:
+>
+> Show code
 >
 > ``` racket
 > (define (count-outputs R a)
 >   (for/sum ([p R])
 >     (if (equal? (first p) a) 1 0)))
 >
-> (define (function? A R)
->   (for/and ([a A])
->     (= (count-outputs R a) 1)))
+> (count-outputs (list (list 'cat 'c) (list 'cat 't)) 'cat)
+> ; 2
 > ```
+
+> **NOTE:**
 >
-> Store the relation $B$ of [Example: The relation “beats”](../chapters/relations.llms.md#exm-beats) as in [Exercise: Looking up a pair](../chapters/relation-properties.llms.md#exr-racket-member):
+> **Example 7 (Counting the outputs of “beats” in Racket)** Store [the relation “beats”](../chapters/relations.llms.md#exm-beats) as a [list](https://morrison-lab.github.io/mcs/chapters/recursion.html#def-list) of [pairs](https://morrison-lab.github.io/mcs/chapters/cartesian-products.html#def-ordered-pair):
+>
+> Show code
 >
 > ``` racket
 > (define beats
@@ -113,15 +136,34 @@ Last modified: 2026-12-31 11:43:56 (PST)
 >         (list 'paper 'rock)))
 > ```
 >
-> `(count-outputs beats a)` is 1 for each of the three elements, so `function?` returns `#t`, as [Example 3](#exm-function-or-not) found:
+> [`count-outputs`](#exm-racket-count-outputs) counts one output for each [element](https://morrison-lab.github.io/mcs/chapters/sets.html#def-element) of $G$:
+>
+> Show code
 >
 > ``` racket
-> (count-outputs beats 'rock)
-> ; 1
-> (count-outputs beats 'paper)
-> ; 1
-> (count-outputs beats 'scissors)
-> ; 1
+> (list (count-outputs beats 'rock)
+>       (count-outputs beats 'paper)
+>       (count-outputs beats 'scissors))
+> ; '(1 1 1)
+> ```
+
+> **NOTE:**
+>
+> **Example 8 (Checking for one output per input in Racket)** With [`count-outputs`](#exm-racket-count-outputs) and [`for/and`](../chapters/relation-properties.llms.md#rem-racket-for-and), `function?` checks [the condition for a relation `R` to be the graph of a function](#thm-function-relation): each [element](https://morrison-lab.github.io/mcs/chapters/sets.html#def-element) of the [list](https://morrison-lab.github.io/mcs/chapters/recursion.html#def-list) `A` has exactly one output.
+>
+> Show code
+>
+> ``` racket
+> (define (function? A R)
+>   (for/and ([a A])
+>     (= (count-outputs R a) 1)))
+> ```
+>
+> It returns `#t` for [the list `beats`](#exm-racket-beats-counts), as [Example 3](#exm-function-or-not) found:
+>
+> Show code
+>
+> ``` racket
 > (function? (list 'rock 'paper 'scissors) beats)
 > ; #t
 > ```
@@ -130,7 +172,7 @@ Last modified: 2026-12-31 11:43:56 (PST)
 
 > **NOTE:**
 >
-> **Example 6 (The images of two functions)**  
+> **Example 9 (The images of two functions)**  
 >
 > - [The function](#exm-graph-length) $\operatorname{len}_K : K \to {\mathbb{Z}_{\geq 0}}$ has the [image](https://morrison-lab.github.io/mcs/chapters/functions.html#def-image-of-subset) $\operatorname{len}_K(K) = {\mathopen{}\left\{2, 3, 4, 6\right\}\mathclose{}}$, the lengths that occur. Most non-negative integers, such as 1 and 5, are in its [codomain](https://morrison-lab.github.io/mcs/chapters/functions.html#def-codomain) ${\mathbb{Z}_{\geq 0}}$ but not in its image.
 > - The function $b : G \to G$ of [Example 3](#exm-function-or-not) has [domain](https://morrison-lab.github.io/mcs/chapters/functions.html#def-domain) and codomain $G$, and its image is all of $G$, since each element of $G$ is beaten by some element.
@@ -172,7 +214,7 @@ Last modified: 2026-12-31 11:43:56 (PST)
 
 > **NOTE:**
 >
-> **Example 7 (An injective proof and a counterexample)** Let $f : \mathbb{Z}\to \mathbb{Z}$ be the [function](https://morrison-lab.github.io/mcs/chapters/functions.html#def-function) with $f(n) = 2n + 3$, and let $g : \mathbb{Z}\to \mathbb{Z}$ be the function with $g(n) = n^2$.
+> **Example 10 (An injective proof and a counterexample)** Let $f : \mathbb{Z}\to \mathbb{Z}$ be the [function](https://morrison-lab.github.io/mcs/chapters/functions.html#def-function) with $f(n) = 2n + 3$, and let $g : \mathbb{Z}\to \mathbb{Z}$ be the function with $g(n) = n^2$.
 >
 > $f$ is [injective](#def-injective). Let $m, n \in \mathbb{Z}$, and assume $f(m) = f(n)$. Then $2m + 3 = 2n + 3$. Subtracting 3 from both sides gives $2m = 2n$, and dividing both sides by 2 gives $m = n$.
 >
@@ -180,15 +222,20 @@ Last modified: 2026-12-31 11:43:56 (PST)
 
 > **NOTE:**
 >
-> **Example 8 (Injective or not)** By its contrapositive ([Definition 1 in Contrapositive and Contradiction (Mathematics for Computational Sciences)](https://morrison-lab.github.io/mcs/chapters/contrapositive-contradiction.html#def-contrapositive)), a function is injective ([Definition 1](#def-injective)) exactly when different inputs always give different outputs.
+> **Example 11 (Doubling a string is injective)** The [function](https://morrison-lab.github.io/mcs/chapters/functions.html#def-function) $\operatorname{dup}$ of [Exercise 2](#exr-dup-odd) is [injective](#def-injective).
 >
-> - The function $\operatorname{dup}$ of [Exercise 2](#exr-dup-odd) is injective. Suppose ${\operatorname{dup}\mathopen{}\left(s\right)\mathclose{}} = {\operatorname{dup}\mathopen{}\left(t\right)\mathclose{}}$, so $s s = t t$. The two sides have the same length, so $s$ and $t$ have the same length $n$, and the first $n$ symbols of each side are $s$ on the left and $t$ on the right. So $s = t$.
-> - The function $\operatorname{len}_K$ of [Example 1](#exm-graph-length) is not injective, since $\operatorname{len}_K(\text{cond}) = \operatorname{len}_K(\text{list}) = 4$ but $\text{cond} \ne \text{list}$.
-> - The function $\operatorname{len}: {\mathopen{}\left\{0, 1\right\}\mathclose{}}^* \to {\mathbb{Z}_{\geq 0}}$ that gives the length of a [string](https://morrison-lab.github.io/mcs/chapters/recursion.html#def-string), its number of symbols, as for the length of a list ([Definition 7 in Recursion (Mathematics for Computational Sciences)](https://morrison-lab.github.io/mcs/chapters/recursion.html#def-list-length)), is not injective, since ${\operatorname{len}\mathopen{}\left(01\right)\mathclose{}} = {\operatorname{len}\mathopen{}\left(10\right)\mathclose{}} = 2$.
+> Suppose ${\operatorname{dup}\mathopen{}\left(s\right)\mathclose{}} = {\operatorname{dup}\mathopen{}\left(t\right)\mathclose{}}$, so $s s = t t$. The [strings](https://morrison-lab.github.io/mcs/chapters/recursion.html#def-string) $s s$ and $t t$ have the same length, so $s$ and $t$ have the same length $n$. The first $n$ symbols of $s s$ are $s$, and the first $n$ symbols of $t t$ are $t$. So $s = t$.
 
 > **NOTE:**
 >
-> **Example 9 (Drawing an injective function and a function that is not injective)** [Figure 3](#fig-injective) draws $\operatorname{dup}$ on four strings and $\operatorname{len}_K$ from [Example 8](#exm-injective-or-not) as [arrow diagrams](../chapters/relations.llms.md#def-arrow-diagram). In [Figure 3 (a)](#fig-injective-dup), no two arrows end at the same output. In [Figure 3 (b)](#fig-injective-len), three arrows end at 4.
+> **Example 12 (Two length functions that are not injective)** By the [contrapositive](https://morrison-lab.github.io/mcs/chapters/contrapositive-contradiction.html#def-contrapositive) of its definition, a [function](https://morrison-lab.github.io/mcs/chapters/functions.html#def-function) is [injective](#def-injective) [exactly when](https://morrison-lab.github.io/mcs/chapters/propositional-logic.html#def-iff) different inputs always give different outputs.
+>
+> - The function $\operatorname{len}_K$ of [Example 1](#exm-graph-length) is not injective, since $\operatorname{len}_K(\text{cond})$ and $\operatorname{len}_K(\text{list})$ are both 4, but $\text{cond} \ne \text{list}$.
+> - Let $\operatorname{len}: {\mathopen{}\left\{0, 1\right\}\mathclose{}}^* \to {\mathbb{Z}_{\geq 0}}$ give the length of a [string](https://morrison-lab.github.io/mcs/chapters/recursion.html#def-string), its number of symbols, as for [the length of a list](https://morrison-lab.github.io/mcs/chapters/recursion.html#def-list-length). This function is not injective, since ${\operatorname{len}\mathopen{}\left(01\right)\mathclose{}}$ and ${\operatorname{len}\mathopen{}\left(10\right)\mathclose{}}$ are both 2, but $01 \ne 10$.
+
+> **NOTE:**
+>
+> **Example 13 (Drawing an injective function and a function that is not injective)** [Figure 3](#fig-injective) draws $\operatorname{dup}$ of [Example 11](#exm-double-injective) on four [strings](https://morrison-lab.github.io/mcs/chapters/recursion.html#def-string) and $\operatorname{len}_K$ of [Example 12](#exm-injective-or-not) as [arrow diagrams](../chapters/relations.llms.md#def-arrow-diagram). In [Figure 3 (a)](#fig-injective-dup), no two arrows end at the same output. In [Figure 3 (b)](#fig-injective-len), three arrows end at 4.
 >
 > [![Arrow diagram from four inputs, 0, 1, 01, and 10, to four outputs, 00, 11, 0101, and 1010. Each input has one arrow, straight across, and each output receives one arrow.](../images/functions-dup.svg)](../images/functions-dup.svg "Figure 3 (a): \operatorname{dup} on four strings.")
 >
@@ -229,7 +276,7 @@ Last modified: 2026-12-31 11:43:56 (PST)
 
 > **NOTE:**
 >
-> **Example 10 (A surjective proof and a missed value)** Let $f : \mathbb{Z}\to \mathbb{Z}$ be the [function](https://morrison-lab.github.io/mcs/chapters/functions.html#def-function) with $f(n) = n + 5$, and let $h : \mathbb{Z}\to \mathbb{Z}$ be the function with $h(n) = 2n$.
+> **Example 14 (A surjective proof and a missed value)** Let $f : \mathbb{Z}\to \mathbb{Z}$ be the [function](https://morrison-lab.github.io/mcs/chapters/functions.html#def-function) with $f(n) = n + 5$, and let $h : \mathbb{Z}\to \mathbb{Z}$ be the function with $h(n) = 2n$.
 >
 > $f$ is [surjective](#def-surjective). Let $b \in \mathbb{Z}$, and let $a = b - 5$. The difference of two integers is an integer, so $a \in \mathbb{Z}$. Then $f(a) = (b - 5) + 5 = b$.
 >
@@ -237,15 +284,15 @@ Last modified: 2026-12-31 11:43:56 (PST)
 
 > **NOTE:**
 >
-> **Example 11 (Surjective or not)**  
+> **Example 15 (Surjective or not)**  
 >
-> - The function $\operatorname{len}: {\mathopen{}\left\{0, 1\right\}\mathclose{}}^* \to {\mathbb{Z}_{\geq 0}}$ of [Example 8](#exm-injective-or-not) is [surjective](#def-surjective): for each $n \ge 0$, the string of $n$ zeros has length $n$.
+> - The function $\operatorname{len}: {\mathopen{}\left\{0, 1\right\}\mathclose{}}^* \to {\mathbb{Z}_{\geq 0}}$ of [Example 12](#exm-injective-or-not) is [surjective](#def-surjective): for each $n \ge 0$, the string of $n$ zeros has length $n$.
 > - The function $\operatorname{dup}$ of [Exercise 2](#exr-dup-odd) is not surjective, since $010$ is not in its [image](https://morrison-lab.github.io/mcs/chapters/functions.html#def-image-of-subset) ([Solution 2](#sol-dup-odd)).
 > - The function $\operatorname{len}_K$ of [Example 1](#exm-graph-length) is not surjective, since no word of $K$ has length 5.
 
 > **NOTE:**
 >
-> **Example 12 (Drawing a surjective function and a function that is not surjective)** [Figure 4](#fig-surjective) draws $b$ from [Example 3](#exm-function-or-not) and $\operatorname{len}_K$ from [Example 11](#exm-surjective-or-not) as [arrow diagrams](../chapters/relations.llms.md#def-arrow-diagram). In [Figure 4 (a)](#fig-surjective-b), every element of $G$ on the right receives an arrow, so $b$ is [surjective](#def-surjective). In [Figure 4 (b)](#fig-surjective-len), no arrow reaches 0, 1, or 5.
+> **Example 16 (Drawing two functions, one surjective)** [Figure 4](#fig-surjective) draws $b$ from [Example 3](#exm-function-or-not) and $\operatorname{len}_K$ from [Example 15](#exm-surjective-or-not) as [arrow diagrams](../chapters/relations.llms.md#def-arrow-diagram). In [Figure 4 (a)](#fig-surjective-b), every element of $G$ on the right receives an arrow, so $b$ is [surjective](#def-surjective). In [Figure 4 (b)](#fig-surjective-len), no arrow reaches 0, 1, or 5.
 >
 > [![Arrow diagram from G to G, both columns listing rock, paper, and scissors. rock goes to scissors, paper to rock, and scissors to paper, so each element on the right receives one arrow.](../images/functions-b.svg)](../images/functions-b.svg "Figure 4 (a): The function b.")
 >
@@ -255,7 +302,7 @@ Last modified: 2026-12-31 11:43:56 (PST)
 >
 > \(b\) $\operatorname{len}_K$.
 >
-> Figure 4: A [surjective function](#def-surjective) and a function that is not, with the missed outputs in gray italics.
+> Figure 4: A [surjective function](#def-surjective) and one that is not, with missed outputs in gray italics.
 
 # 5 Bijective functions
 
@@ -275,7 +322,7 @@ Last modified: 2026-12-31 11:43:56 (PST)
 > - to show that it is not injective, follow [Remark 3](#rem-injective-disproof);
 > - to show that it is not surjective, follow [Remark 5](#rem-surjective-disproof).
 >
-> [Example 7](#exm-injective-proof) and [Example 10](#exm-surjective-proof) work through each half.
+> [Example 10](#exm-injective-proof) and [Example 14](#exm-surjective-proof) work through each half.
 
 > **NOTE:**
 >
@@ -283,21 +330,21 @@ Last modified: 2026-12-31 11:43:56 (PST)
 
 > **NOTE:**
 >
-> **Example 13 (Flipping a string is bijective)** Let $\operatorname{flip}: {\mathopen{}\left\{0, 1\right\}\mathclose{}}^* \to {\mathopen{}\left\{0, 1\right\}\mathclose{}}^*$ change every 0 of a [string](https://morrison-lab.github.io/mcs/chapters/recursion.html#def-string) to 1 and every 1 to 0, so that ${\operatorname{flip}\mathopen{}\left(0010\right)\mathclose{}} = 1101$. Flipping twice changes each symbol back:
+> **Example 17 (Flipping a string is bijective)** Let $\operatorname{flip}: {\mathopen{}\left\{0, 1\right\}\mathclose{}}^* \to {\mathopen{}\left\{0, 1\right\}\mathclose{}}^*$ change every 0 of a [string](https://morrison-lab.github.io/mcs/chapters/recursion.html#def-string) to 1 and every 1 to 0, so that ${\operatorname{flip}\mathopen{}\left(0010\right)\mathclose{}} = 1101$. Flipping twice changes each symbol back:
 >
 > $${\operatorname{flip}\mathopen{}\left({\operatorname{flip}\mathopen{}\left(s\right)\mathclose{}}\right)\mathclose{}} = s
 > \quad\text{for every } s \in {\mathopen{}\left\{0, 1\right\}\mathclose{}}^*.
-> \tag{1}$$
+> \tag{2}$$
 >
 > If ${\operatorname{flip}\mathopen{}\left(s\right)\mathclose{}} = {\operatorname{flip}\mathopen{}\left(t\right)\mathclose{}}$, then flipping both sides gives $s = t$, so $\operatorname{flip}$ is [injective](#def-injective). Each $s$ is $\operatorname{flip}$ of the string ${\operatorname{flip}\mathopen{}\left(s\right)\mathclose{}}$, so $\operatorname{flip}$ is [surjective](#def-surjective). It is both, so it is [bijective](#def-bijective).
 
 > **NOTE:**
 >
-> **Example 14 (Beating is bijective)** The [function](https://morrison-lab.github.io/mcs/chapters/functions.html#def-function) $b : G \to G$ of [Example 3](#exm-function-or-not) is [bijective](#def-bijective): its three values are the three different elements of $G$.
+> **Example 18 (Beating is bijective)** The [function](https://morrison-lab.github.io/mcs/chapters/functions.html#def-function) $b : G \to G$ of [Example 3](#exm-function-or-not) is [bijective](#def-bijective): its three values are the three different elements of $G$.
 
 > **NOTE:**
 >
-> **Example 15 (Drawing two bijective functions)** [Figure 5](#fig-bijective) draws the [bijective functions](#def-bijective) $\operatorname{flip}$ of [Example 13](#exm-bijective-or-not) and $b$ of [Example 14](#exm-bijective-game). In both diagrams, every output receives exactly one arrow, so each output is paired with exactly one input. [Figure 3 (b)](#fig-injective-len) and [Figure 4 (b)](#fig-surjective-len) show the two ways $\operatorname{len}_K$ fails.
+> **Example 19 (Drawing two bijective functions)** [Figure 5](#fig-bijective) draws the [bijective functions](#def-bijective) $\operatorname{flip}$ of [Example 17](#exm-bijective-or-not) and $b$ of [Example 18](#exm-bijective-game). In both diagrams, every output receives exactly one arrow, so each output is paired with exactly one input. [Figure 3 (b)](#fig-injective-len) and [Figure 4 (b)](#fig-surjective-len) show the two ways $\operatorname{len}_K$ fails.
 >
 > [![Arrow diagram from the four strings 00, 01, 10, and 11 to the same four strings. 00 goes to 11, 01 to 10, 10 to 01, and 11 to 00, so each output receives one arrow.](../images/functions-flip.svg)](../images/functions-flip.svg "Figure 5 (a): \operatorname{flip} on the strings of length 2.")
 >
@@ -311,9 +358,9 @@ Last modified: 2026-12-31 11:43:56 (PST)
 
 > **NOTE:**
 >
-> **Example 16 (Three functions that are not bijective)**  
+> **Example 20 (Three functions that are not bijective)**  
 >
-> - The function $\operatorname{len}$ of [Example 8](#exm-injective-or-not) is not [injective](#def-injective), since ${\operatorname{len}\mathopen{}\left(01\right)\mathclose{}} = {\operatorname{len}\mathopen{}\left(10\right)\mathclose{}}$, so it is not [bijective](#def-bijective).
+> - The function $\operatorname{len}$ of [Example 12](#exm-injective-or-not) is not [injective](#def-injective), since ${\operatorname{len}\mathopen{}\left(01\right)\mathclose{}} = {\operatorname{len}\mathopen{}\left(10\right)\mathclose{}}$, so it is not [bijective](#def-bijective).
 > - The function $\operatorname{len}_K$ of [Example 1](#exm-graph-length) is not injective, since $\operatorname{len}_K(\text{cond}) = \operatorname{len}_K(\text{list})$, so it is not bijective.
 > - The function $\operatorname{dup}$ of [Exercise 2](#exr-dup-odd) is not [surjective](#def-surjective), since $010$ is not in its [image](https://morrison-lab.github.io/mcs/chapters/functions.html#def-image-of-subset), so it is not bijective.
 
