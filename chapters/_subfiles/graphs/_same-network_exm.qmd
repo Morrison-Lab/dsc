@@ -5,7 +5,7 @@ Let $G$ and $H$ be the [graphs](#def-graph-vertices-edges) of the first and seco
 Let $f$ send $1, 2, 3, 4, 5$ to $p, r, t, q, s$, in order.
 
 - $f$ is [bijective](#def-bijective),
-  since its five values are the five letters.
+  since its five values are the letters $p$ to $t$.
 - $f$ sends each [edge](#def-graph-vertices-edges) of $G$ to an edge of $H$,
   and [each edge of $H$ comes from one of $G$](#sol-same-network).
 - If $\set{f(u), f(v)}$ is an edge of $H$,
