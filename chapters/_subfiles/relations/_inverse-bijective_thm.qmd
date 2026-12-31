@@ -16,30 +16,95 @@ $$ {#eq-inverse-bijective}
 {{< slidebreak >}}
 
 ::: proof
+#### A function with an inverse function is a bijection
 
-($\Rightarrow$)
-Suppose $g : B \to A$ is an inverse function of $f$.
+Let $f : A \to B$ be a [function](@mcs:def-function),
+and suppose $g : B \to A$ is an [inverse function](@mcs:def-inverse-function) of $f$.
 
 **Injective.**
-If $f(a) = f(a')$, then $a = g(f(a)) = g(f(a')) = a'$.
+If $f(a) = f(a')$, then
+
+$$
+\ba
+a
+&= g(f(a))
+&& \text{(definition of inverse function)}
+\\
+&= g(f(a'))
+&& \text{(} f(a) = f(a') \text{)}
+\\
+&= a'.
+&& \text{(definition of inverse function)}
+\ea
+$$ {#eq-inverse-injective}
 
 **Surjective.**
-Each $b \in B$ has $b = f(g(b))$, so $b$ is the value of $f$ at $g(b) \in A$.
+Each $b \in B$ has $b = f(g(b))$,
+so $b$ is the value of $f$ at $g(b) \in A$.
 
-($\Leftarrow$)
-Suppose $f$ is bijective, and let $b \in B$.
-Since $f$ is surjective, some $a \in A$ has $f(a) = b$,
-and since $f$ is injective, only one $a$ does.
+:::
+
+{{< slidebreak >}}
+
+::: proof
+#### A bijection has an inverse function
+
+Let $f : A \to B$ be a [bijective function](#def-bijective),
+and let $b \in B$.
+Since $f$ is [surjective](#def-surjective), some $a \in A$ has $f(a) = b$.
+Since $f$ is [injective](#def-injective), only one $a$ does.
 Let $g(b)$ be that $a$.
 Then $g : B \to A$ is a function with $f(g(b)) = b$ for every $b \in B$.
-For $a \in A$, $g(f(a))$ is the one element $a'$ with $f(a') = f(a)$, which is $a$ itself.
-So $g$ is an inverse function of $f$.
 
-**The graph of the inverse.**
-In both cases, $f(g(b)) = b$ for every $b \in B$ and $g(f(a)) = a$ for every $a \in A$.
+For $a \in A$, $g(f(a))$ is the one [element](@mcs:def-element) $a'$ with $f(a') = f(a)$,
+which is $a$ itself.
+So $g$ is an [inverse function](@mcs:def-inverse-function) of $f$.
+
+:::
+
+{{< slidebreak >}}
+
+::: proof
+#### If $g(b) = a$, then $f(a) = b$
+
+Let $g$ be the [inverse function](@mcs:def-inverse-function) of a [function](@mcs:def-function) $f : A \to B$.
 Let $a \in A$ and $b \in B$.
-If $g(b) = a$, then $f(a) = f(g(b)) = b$.
-If $f(a) = b$, then $g(b) = g(f(a)) = a$.
-So $(b, a)$ is in the graph of $g$ exactly when $(a, b)$ is in the graph of $f$.
+
+If $g(b) = a$, then
+
+$$
+\ba
+f(a)
+&= f(g(b))
+&& \text{(} a = g(b) \text{)}
+\\
+&= b.
+&& \text{(definition of inverse function)}
+\ea
+$$ {#eq-inverse-graph-forward}
+
+:::
+
+{{< slidebreak >}}
+
+::: proof
+#### If $f(a) = b$, then $g(b) = a$
+
+Let $g$ be the [inverse function](@mcs:def-inverse-function) of a [function](@mcs:def-function) $f : A \to B$.
+Let $a \in A$ and $b \in B$.
+If $f(a) = b$, then
+
+$$
+\ba
+g(b)
+&= g(f(a))
+&& \text{(} b = f(a) \text{)}
+\\
+&= a.
+&& \text{(definition of inverse function)}
+\ea
+$$ {#eq-inverse-graph-backward}
+
+The two directions together say that $(b, a)$ is in the [graph](@mcs:def-graph) of $g$ [exactly when](@mcs:def-iff) $(a, b)$ is in the graph of $f$.
 
 :::

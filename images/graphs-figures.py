@@ -114,7 +114,7 @@ edge(ax, SPOTS["p"], SPOTS["q"])
 edge(ax, SPOTS["q"], SPOTS["r"], rad=0.35)
 edge(ax, SPOTS["q"], SPOTS["r"], rad=-0.35)
 edge(ax, SPOTS["r"], SPOTS["s"])
-finish(fig, ax, "graphs-loop-parallel.png", (-0.6, 6.0), (-0.8, 1.3))
+finish(fig, ax, "graphs-loop-parallel.svg", (-0.6, 6.0), (-0.8, 1.3))
 
 # The bridges of Konigsberg as a graph (exm-konigsberg).
 fig, ax = plt.subplots(figsize=(3.6, 3.6), dpi=200)
@@ -127,7 +127,7 @@ for rad in (0.3, -0.3):
 edge(ax, LAND["A"], LAND["D"])
 edge(ax, LAND["B"], LAND["D"])
 edge(ax, LAND["C"], LAND["D"])
-finish(fig, ax, "graphs-konigsberg.png", (-0.9, 3.3), (-2.8, 2.8))
+finish(fig, ax, "graphs-konigsberg.svg", (-0.9, 3.3), (-2.8, 2.8))
 
 # Links between four web pages (exm-web-links).
 fig, ax = plt.subplots(figsize=(4.4, 3.4), dpi=200)
@@ -142,7 +142,7 @@ loop(ax, PAGES["blog"], 225, directed=True, radius=R)
 edge(ax, PAGES["blog"], PAGES["contact"], directed=True, radius=R)
 edge(ax, PAGES["about"], PAGES["contact"], directed=True, radius=R)
 edge(ax, PAGES["contact"], PAGES["home"], directed=True, radius=R)
-finish(fig, ax, "graphs-web.png", (-1.6, 4.7), (-1.6, 3.5))
+finish(fig, ax, "graphs-web.svg", (-1.6, 4.7), (-1.6, 3.5))
 
 # Three triangles in a row (exm-triangles).
 fig, ax = plt.subplots(figsize=(5.0, 2.2), dpi=200)

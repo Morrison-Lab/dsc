@@ -78,6 +78,14 @@ The examples, the exercises and the other proofs are new.
 
 {{< slidebreak >}}
 
+{{< include _subfiles/graphs/_parallel-edge-names_exm.qmd >}}
+
+{{< slidebreak >}}
+
+{{< include _subfiles/graphs/_konigsberg-bridges_exm.qmd >}}
+
+{{< slidebreak >}}
+
 {{< include _subfiles/graphs/_konigsberg_exm.qmd >}}
 
 {{< slidebreak >}}
@@ -99,6 +107,10 @@ The examples, the exercises and the other proofs are new.
 {{< slidebreak >}}
 
 {{< include _subfiles/graphs/_web-links_exm.qmd >}}
+
+{{< slidebreak >}}
+
+{{< include _subfiles/graphs/_web-links-figure_exm.qmd >}}
 
 {{< slidebreak >}}
 
