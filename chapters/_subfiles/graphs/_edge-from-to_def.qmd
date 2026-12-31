@@ -1,0 +1,10 @@
+::: {#def-edge-from-to}
+#### From and to
+<!-- no-figure: the web links example right after this definition draws edges from one page to another -->
+
+An edge of a [directed graph](#def-directed-graph) that starts at $u$ and ends at $v$ **goes from** $u$ **to** $v$.
+Two different edges of a directed graph are [parallel edges](#def-parallel-edges) if they start at the same vertex and end at the same vertex.
+When $G$ has no parallel edges, we [denote](@mcs:def-denotes) each edge from $u$ to $v$ by the ordered pair $(u, v)$.
+An edge that starts and ends at the same vertex is a [loop](#def-graph-loop).
+
+:::
