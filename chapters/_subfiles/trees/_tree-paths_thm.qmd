@@ -17,7 +17,7 @@ so there is a path between every two vertices, by @thm-walk-path.
 
 Suppose, for [contradiction](@mcs:def-proof-by-contradiction), that some two vertices have two different paths between them.
 Of all such choices, take two paths with the smallest total length, from $u$ to $v$.
-Write them [by their vertices](#rem-tree-simple) as $p_0, \ldots, p_m$ and $q_0, \ldots, q_k$.
+[Denote](@mcs:def-denotes) them [by their vertices](#rem-tree-simple): $p_0, \ldots, p_m$ and $q_0, \ldots, q_k$.
 
 A path from a vertex to itself has length 0,
 so $u \ne v$.
