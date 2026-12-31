@@ -4,11 +4,13 @@
 Take the [complete bipartite graph](#def-complete-bipartite) $K_{3,3}$ with $a$, $h$, and $i$ on one side and $b$, $e$, and $f$ on the other.
 Four [edge subdivisions](#def-edge-subdivision) turn it into the [subgraph](#def-subgraph) of @fig-petersen-k33:
 
-- $c$ goes on the [edge](#def-graph-vertices-edges) $\set{h, b}$, and $j$ on $\set{h, e}$;
-- $g$ goes on $\set{i, b}$, and $d$ on $\set{i, e}$.
+- $c$ goes on the [edge](#def-graph-vertices-edges) $\set{h, b}$,
+  and $j$ on $\set{h, e}$;
+- $g$ goes on $\set{i, b}$,
+  and $d$ on $\set{i, e}$.
 
-So the subgraph is a [subdivision](#def-subdivision) of $K_{3,3}$,
-and [Kuratowski's theorem](#thm-kuratowski) says that the [Petersen graph](#def-petersen-graph) is not [planar](#def-planar-graph).
+So the [Petersen graph](#def-petersen-graph) has a subgraph that is a [subdivision](#def-subdivision) of $K_{3,3}$,
+and it is not [planar](#def-planar-graph) by [Kuratowski's theorem](#thm-kuratowski).
 
 <!-- no-figure: the example reads a figure that is already on the page -->
 

@@ -2,8 +2,8 @@
 #### Dark and light vertices of the subgraph
 
 In the [subgraph](#def-subgraph) of @fig-petersen-k33,
-each dark [vertex](#def-graph-vertices-edges) has an [edge](#def-graph-vertices-edges) to each light vertex,
-or a [path](#def-graph-path) to it through one white vertex:
+each dark [vertex](#def-graph-vertices-edges) ($a$, $h$, or $i$) has an [edge](#def-graph-vertices-edges) to each light vertex ($b$, $e$, or $f$),
+or a [path](#def-graph-path) to it through one white vertex ($c$, $d$, $g$, or $j$):
 
 - $a$ has edges to $b$, $e$, and $f$;
 - $h$ has an edge to $f$, and paths to $b$ through $c$ and to $e$ through $j$;
