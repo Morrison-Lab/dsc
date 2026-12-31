@@ -1,8 +1,9 @@
 ::: {#def-undirected-graph}
 #### Undirected graph
-<!-- no-figure: the office graph example below draws an undirected graph -->
+<!-- def-prose-ok: an undirected graph is another name for a graph, whose pair the graph definition displays -->
+<!-- no-figure: the office graph example above draws an undirected graph -->
 
 An **undirected graph** is a [graph](#def-graph-vertices-edges);
-the longer name stresses that its edges have no direction.
+the longer name stresses that its [edges](#def-graph-vertices-edges) have no direction.
 
 :::
