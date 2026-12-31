@@ -340,7 +340,7 @@
 <div class="quarto-title-authors">
 </div>
 
-  <p class="date">Last modified: 2026-12-31 14:34:21 (PST)</p>
+  <p class="date">Last modified: 2026-12-31 14:44:07 (PST)</p>
 </section><section class="slide level2"><!-- Registers the knitr engine for `racket` chunks (tools/racket-engine.R).
 Include it once, near the top of a chapter, before its first racket chunk.
 The paths are relative to chapters/, where knitr runs a chapter's chunks. --><div class="callout callout-note callout-titled callout-style-simple">
@@ -568,12 +568,30 @@ Figure&nbsp;3: The <a href="../chapters/binary-trees.html#def-binary-tree">binar
 <p><span class="proof-title"><em>Proof</em> (continued). </span><a href="https://morrison-lab.github.io/mcs/chapters/recursion.html#thm-append-length" class="cross-site-xref">Theorem&nbsp;4 in Recursion (Mathematics for Computational Sciences)</a> gives the length of an append in all three cases. Each of the three results is <span class="math inline">\({\operatorname{size}\mathopen{}\left(T\right)\mathclose{}}\)</span>, by the definition of <a href="../chapters/binary-trees.html#def-binary-size">size</a>. By structural induction, the three equations hold for every <a href="../chapters/binary-trees.html#def-binary-tree">binary tree</a>.</p>
 </div>
 </section><section class="slide level2"><div id="rem-ordered-traversals" class="proof remark">
-<p><span class="proof-title"><em>Remark 3</em> (Preorder and postorder of ordered rooted trees). </span>Preorder (<a href="#/def-preorder" class="quarto-xref">Definition&nbsp;1</a>) and postorder (<a href="#/def-postorder" class="quarto-xref">Definition&nbsp;3</a>) make sense for any ordered rooted tree (<a href="../chapters/binary-trees.html#def-ordered-rooted-tree">Definition: Ordered rooted tree</a>). If the root <span class="math inline">\(x\)</span> has the children <span class="math inline">\(c_1, \ldots, c_k\)</span>, in order, the preorder is <span class="math inline">\(x\)</span> followed by the preorders of the subtrees (<a href="../chapters/rooted-trees.html#def-subtree">Definition: Subtree</a>) rooted at <span class="math inline">\(c_1, \ldots, c_k\)</span>, in turn, and the postorder is the postorders of those subtrees, in turn, followed by <span class="math inline">\(x\)</span>. For the ordered phone tree of <a href="../chapters/binary-trees.html#exm-ordered-phone">Example: The order of the calls</a>,</p>
+<p><span class="proof-title"><em>Remark 3</em> (Preorder and postorder of ordered rooted trees). </span><a href="#/def-preorder">Preorder</a> and <a href="#/def-postorder">postorder</a> make sense for any <a href="../chapters/binary-trees.html#def-ordered-rooted-tree">ordered rooted tree</a>. Let its root <span class="math inline">\(x\)</span> have the <a href="../chapters/rooted-trees.html#def-tree-child">children</a> <span class="math inline">\(c_1, \ldots, c_k\)</span>, in order.</p>
 <ul>
-<li>the preorder is <span class="math inline">\(a, b, e, f, c, d, g, h\)</span>;</li>
-<li>the postorder is <span class="math inline">\(e, f, b, c, h, g, d, a\)</span>.</li>
+<li>The preorder is <span class="math inline">\(x\)</span>, followed by the preorders of the <a href="../chapters/rooted-trees.html#def-subtree">subtrees</a> rooted at <span class="math inline">\(c_1, \ldots, c_k\)</span>, in turn.</li>
+<li>The postorder is the postorders of those subtrees, in turn, followed by <span class="math inline">\(x\)</span>.</li>
 </ul>
-<p>Inorder has no standard meaning when a vertex has more than two children, since there is no single place for the root among them.</p>
+<!-- one-point-remark-ok: one point, how the two orders extend to ordered rooted trees -->
+</div>
+</section><section class="slide level2"><div id="exm-ordered-phone-traversals" class="theorem example">
+<p><span class="theorem-title"><strong>Example 5 (Preorder and postorder of the phone tree)</strong></span> In the <a href="../chapters/binary-trees.html#def-ordered-rooted-tree">ordered rooted tree</a> of <a href="../chapters/binary-trees.html#exm-ordered-phone">Example: The order of the calls</a>, the <a href="../chapters/rooted-trees.html#def-tree-child">children</a> are, in order:</p>
+<ul>
+<li>
+<span class="math inline">\(b\)</span>, <span class="math inline">\(c\)</span>, <span class="math inline">\(d\)</span> for <span class="math inline">\(a\)</span>;</li>
+<li>
+<span class="math inline">\(e\)</span>, <span class="math inline">\(f\)</span> for <span class="math inline">\(b\)</span>;</li>
+<li>
+<span class="math inline">\(g\)</span> for <span class="math inline">\(d\)</span>;</li>
+<li>
+<span class="math inline">\(h\)</span> for <span class="math inline">\(g\)</span>.</li>
+</ul>
+<p>Its <a href="#/def-preorder">preorder</a> is <span class="math inline">\(a, b, e, f, c, d, g, h\)</span>. Its <a href="#/def-postorder">postorder</a> is <span class="math inline">\(e, f, b, c, h, g, d, a\)</span>.</p>
+<!-- no-figure: the example is two lists worked out from the lists of children -->
+</div>
+</section><section class="slide level2"><div id="rem-no-ordered-inorder" class="proof remark">
+<p><span class="proof-title"><em>Remark 4</em> (Inorder needs at most two children). </span><a href="#/def-inorder">Inorder</a> has no standard meaning for an <a href="../chapters/binary-trees.html#def-ordered-rooted-tree">ordered rooted tree</a> in which a <a href="../chapters/graphs.html#def-graph-vertices-edges">vertex</a> has more than two <a href="../chapters/rooted-trees.html#def-tree-child">children</a>, since there is no single place for the vertex among them.</p>
 </div>
 </section><section class="slide level2"><div id="read-traversals-practice" class="reading" title="Practice traversals step by step">
 <ul>
@@ -606,73 +624,61 @@ Figure&nbsp;4: The <a href="../chapters/binary-trees.html#def-binary-tree">binar
 </section><section class="slide level2"><div id="def-level-order" class="theorem definition">
 <p><span class="theorem-title"><strong>Definition 4 (Level order)</strong></span> Let <span class="math inline">\(B\)</span> be a binary tree (<a href="../chapters/binary-trees.html#def-binary-tree">Definition: Binary tree</a>) that is not empty, and let <span class="math inline">\(T\)</span> be its drawing (<a href="../chapters/binary-trees.html#rem-binary-drawing">Remark: A binary tree as a rooted tree</a>), with root <span class="math inline">\(r\)</span>. Give <span class="math inline">\(T\)</span> the adjacency list (<a href="../chapters/special-graphs.html#def-adjacency-list">Definition: Adjacency list</a>) in which the list of each vertex <span class="math inline">\(v\)</span> is its parent (<a href="../chapters/rooted-trees.html#def-tree-parent">Definition: Parent</a>), if <span class="math inline">\(v\)</span> has one, then the root of its left subtree and the root of its right subtree, if these subtrees are not empty. The <strong><a href="https://en.wikipedia.org/wiki/Level_order">level order</a></strong> of <span class="math inline">\(B\)</span> <span class="citation" data-cites="wikipedia_tree_traversal"><a href="#/references" role="doc-biblioref" onclick="">[2]</a></span> is the order in which <code>bfs(T, r)</code> (<a href="../chapters/graph-search.html#def-bfs">Definition: Breadth-first search</a>) removes the vertices of <span class="math inline">\(T\)</span> from its queue (<a href="../chapters/graph-search.html#def-queue">Definition: Queue</a>).</p>
 </div>
-</section><section class="slide level2"><div id="exm-level-order" class="theorem example">
-<p><span class="theorem-title"><strong>Example 5 (Level order of <span class="math inline">\(B\)</span>)</strong></span> Run <code>bfs</code> (<a href="../chapters/graph-search.html#def-bfs">Definition: Breadth-first search</a>) on the drawing of the binary tree <span class="math inline">\(B\)</span> (<a href="../chapters/binary-trees.html#fig-binary">Figure</a>) from its root <span class="math inline">\(m\)</span>, with the lists of <a href="#/def-level-order" class="quarto-xref">Definition&nbsp;4</a>. Each row of the table is one pass through the <code>while</code> loop:</p>
+</section><section class="slide level2"><div id="exm-level-order-trace" class="theorem example">
+<p><span class="theorem-title"><strong>Example 6 (Breadth-first search from the root of <span class="math inline">\(B\)</span>)</strong></span> <a href="#/tbl-level-order-trace" class="quarto-xref">Table&nbsp;1</a> follows <a href="../chapters/graph-search.html#def-bfs"><code>bfs</code></a> on the drawing of the <a href="../chapters/binary-trees.html#def-binary-tree">binary tree</a> <span class="math inline">\(B\)</span> of <a href="../chapters/binary-trees.html#exm-binary-tree">Example: A binary tree with nine vertices</a> from its root <span class="math inline">\(m\)</span>, with the <a href="../chapters/special-graphs.html#def-adjacency-list">adjacency list</a> of <a href="#/def-level-order" class="quarto-xref">Definition&nbsp;4</a>. Each column is one pass: it removes <span class="math inline">\(v\)</span>, marks each <span class="math inline">\(u\)</span>, and ends with the <a href="../chapters/graph-search.html#def-queue">queue</a> <span class="math inline">\(Q\)</span>.</p>
+<div id="tbl-level-order-trace" class="quarto-float quarto-figure quarto-figure-center">
+<figure class="quarto-float quarto-float-tbl"><figcaption class="quarto-float-caption-top quarto-float-caption quarto-float-tbl" id="tbl-level-order-trace-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+Table&nbsp;1: The first five passes of <a href="../chapters/graph-search.html#def-bfs">breadth-first search</a> from the root of the <a href="../chapters/binary-trees.html#def-binary-tree">binary tree</a> <span class="math inline">\(B\)</span>.
+</figcaption><div aria-describedby="tbl-level-order-trace-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
 <table class="caption-top">
 <thead><tr class="header">
-<th style="text-align: center;">Removed <span class="math inline">\(v\)</span>
-</th>
-<th style="text-align: center;">Newly marked <span class="math inline">\(u\)</span>, with <code>dist[u]</code>
-</th>
-<th style="text-align: center;">
-<span class="math inline">\(Q\)</span> after the pass</th>
+<th style="text-align: left;"><span class="math inline">\(v\)</span></th>
+<th style="text-align: center;"><span class="math inline">\(m\)</span></th>
+<th style="text-align: center;"><span class="math inline">\(f\)</span></th>
+<th style="text-align: center;"><span class="math inline">\(t\)</span></th>
+<th style="text-align: center;"><span class="math inline">\(c\)</span></th>
+<th style="text-align: center;"><span class="math inline">\(h\)</span></th>
 </tr></thead>
 <tbody>
 <tr class="odd">
-<td style="text-align: center;"><span class="math inline">\(m\)</span></td>
-<td style="text-align: center;">
-<span class="math inline">\(f\)</span> (1), <span class="math inline">\(t\)</span> (1)</td>
+<td style="text-align: left;"><span class="math inline">\(u\)</span></td>
 <td style="text-align: center;"><span class="math inline">\(f, t\)</span></td>
-</tr>
-<tr class="even">
-<td style="text-align: center;"><span class="math inline">\(f\)</span></td>
-<td style="text-align: center;">
-<span class="math inline">\(c\)</span> (2), <span class="math inline">\(h\)</span> (2)</td>
-<td style="text-align: center;"><span class="math inline">\(t, c, h\)</span></td>
-</tr>
-<tr class="odd">
-<td style="text-align: center;"><span class="math inline">\(t\)</span></td>
-<td style="text-align: center;">
-<span class="math inline">\(r\)</span> (2), <span class="math inline">\(w\)</span> (2)</td>
-<td style="text-align: center;"><span class="math inline">\(c, h, r, w\)</span></td>
-</tr>
-<tr class="even">
-<td style="text-align: center;"><span class="math inline">\(c\)</span></td>
+<td style="text-align: center;"><span class="math inline">\(c, h\)</span></td>
+<td style="text-align: center;"><span class="math inline">\(r, w\)</span></td>
 <td style="text-align: center;">none</td>
-<td style="text-align: center;"><span class="math inline">\(h, r, w\)</span></td>
-</tr>
-<tr class="odd">
-<td style="text-align: center;"><span class="math inline">\(h\)</span></td>
-<td style="text-align: center;">
-<span class="math inline">\(j\)</span> (3)</td>
-<td style="text-align: center;"><span class="math inline">\(r, w, j\)</span></td>
-</tr>
-<tr class="even">
-<td style="text-align: center;"><span class="math inline">\(r\)</span></td>
-<td style="text-align: center;">
-<span class="math inline">\(p\)</span> (3)</td>
-<td style="text-align: center;"><span class="math inline">\(w, j, p\)</span></td>
-</tr>
-<tr class="odd">
-<td style="text-align: center;"><span class="math inline">\(w\)</span></td>
-<td style="text-align: center;">none</td>
-<td style="text-align: center;"><span class="math inline">\(j, p\)</span></td>
-</tr>
-<tr class="even">
 <td style="text-align: center;"><span class="math inline">\(j\)</span></td>
-<td style="text-align: center;">none</td>
-<td style="text-align: center;"><span class="math inline">\(p\)</span></td>
+</tr>
+<tr class="even">
+<td style="text-align: left;"><code>dist[u]</code></td>
+<td style="text-align: center;">1</td>
+<td style="text-align: center;">2</td>
+<td style="text-align: center;">2</td>
+<td style="text-align: center;"></td>
+<td style="text-align: center;">3</td>
 </tr>
 <tr class="odd">
-<td style="text-align: center;"><span class="math inline">\(p\)</span></td>
-<td style="text-align: center;">none</td>
-<td style="text-align: center;">empty</td>
+<td style="text-align: left;"><span class="math inline">\(Q\)</span></td>
+<td style="text-align: center;"><span class="math inline">\(f, t\)</span></td>
+<td style="text-align: center;"><span class="math inline">\(t, c, h\)</span></td>
+<td style="text-align: center;"><span class="math inline">\(c, h, r, w\)</span></td>
+<td style="text-align: center;"><span class="math inline">\(h, r, w\)</span></td>
+<td style="text-align: center;"><span class="math inline">\(r, w, j\)</span></td>
 </tr>
 </tbody>
 </table>
-<p>The level order (<a href="#/def-level-order" class="quarto-xref">Definition&nbsp;4</a>) of <span class="math inline">\(B\)</span> is the order of the first column, <span class="math inline">\(m, f, t, c, h, r, w, j, p\)</span>, the list of <a href="#/sol-level-by-level" class="quarto-xref">Solution&nbsp;3</a>, and each label <code>dist[u]</code> is the level of <span class="math inline">\(u\)</span>. <a href="#/fig-level-order" class="quarto-xref">Figure&nbsp;4</a> numbers this list on the drawing of <span class="math inline">\(B\)</span>.</p>
 </div>
-<aside id="rem-level-order-dist" class="notes proof remark"><p><span class="proof-title"><em>Remark 4</em> (A marked vertex is not added again). </span>In the table of <a href="#/exm-level-order" class="quarto-xref">Example&nbsp;5</a>, the row that removes <span class="math inline">\(f\)</span> reads the list of <span class="math inline">\(f\)</span> in the <a href="../chapters/special-graphs.html#def-adjacency-list">adjacency list</a> of <a href="#/def-level-order" class="quarto-xref">Definition&nbsp;4</a>: its <a href="../chapters/rooted-trees.html#def-tree-parent">parent</a> <span class="math inline">\(m\)</span>, then <span class="math inline">\(c\)</span> and <span class="math inline">\(h\)</span>, the roots of its <a href="../chapters/rooted-trees.html#def-subtree">subtrees</a>. <a href="../chapters/graph-search.html#def-bfs"><code>bfs</code></a> has already marked <span class="math inline">\(m\)</span>, so only <span class="math inline">\(c\)</span> and <span class="math inline">\(h\)</span> join <span class="math inline">\(Q\)</span>.</p>
+</figure>
+</div>
+<!-- no-figure: the example is a table of the steps of an algorithm -->
+</div>
+</section><section class="slide level2"><div id="exm-level-order" class="theorem example">
+<p><span class="theorem-title"><strong>Example 7 (Level order of <span class="math inline">\(B\)</span>)</strong></span> The table of <a href="#/exm-level-order-trace" class="quarto-xref">Example&nbsp;6</a> ends with <span class="math inline">\(r, w, j\)</span> in the <a href="../chapters/graph-search.html#def-queue">queue</a>. The next pass of <a href="../chapters/graph-search.html#def-bfs"><code>bfs</code></a> removes <span class="math inline">\(r\)</span> and marks <span class="math inline">\(p\)</span> with the label 3. The last three passes remove <span class="math inline">\(w\)</span>, <span class="math inline">\(j\)</span>, and <span class="math inline">\(p\)</span>. So <code>bfs</code> removes the <a href="../chapters/graphs.html#def-graph-vertices-edges">vertices</a> of the <a href="../chapters/binary-trees.html#def-binary-tree">binary tree</a> <span class="math inline">\(B\)</span> in the order</p>
+<p><span id="eq-level-order-b"><span class="math display">\[
+m, f, t, c, h, r, w, j, p.
+\tag{10}\]</span></span></p>
+<p>This <a href="https://morrison-lab.github.io/mcs/chapters/recursion.html#def-list" class="cross-site-xref">list</a> is the <a href="#/def-level-order">level order</a> of <span class="math inline">\(B\)</span>. It is the list of <a href="#/sol-level-by-level" class="quarto-xref">Solution&nbsp;3</a>, which <a href="#/fig-level-order" class="quarto-xref">Figure&nbsp;4</a> numbers on the drawing of <span class="math inline">\(B\)</span>. Each label <code>dist[u]</code> is the <a href="../chapters/rooted-trees.html#def-tree-level">level</a> of <span class="math inline">\(u\)</span>.</p>
+</div>
+<aside id="rem-level-order-dist" class="notes proof remark"><p><span class="proof-title"><em>Remark 5</em> (A marked vertex is not added again). </span>In <a href="#/tbl-level-order-trace" class="quarto-xref">Table&nbsp;1</a>, the pass that removes <span class="math inline">\(f\)</span> reads the <a href="https://morrison-lab.github.io/mcs/chapters/recursion.html#def-list" class="cross-site-xref">list</a> of <span class="math inline">\(f\)</span> in the <a href="../chapters/special-graphs.html#def-adjacency-list">adjacency list</a> of <a href="#/def-level-order" class="quarto-xref">Definition&nbsp;4</a>: its <a href="../chapters/rooted-trees.html#def-tree-parent">parent</a> <span class="math inline">\(m\)</span>, then <span class="math inline">\(c\)</span> and <span class="math inline">\(h\)</span>, the roots of its <a href="../chapters/rooted-trees.html#def-subtree">subtrees</a>. <a href="../chapters/graph-search.html#def-bfs"><code>bfs</code></a> has already marked <span class="math inline">\(m\)</span>, so only <span class="math inline">\(c\)</span> and <span class="math inline">\(h\)</span> join <span class="math inline">\(Q\)</span>.</p>
 <style type="text/css">
         span.MJX_Assistive_MathML {
           position:absolute!important;
@@ -715,92 +721,127 @@ Figure&nbsp;4: The <a href="../chapters/binary-trees.html#def-binary-tree">binar
 <span id="cb2-6"><a aria-label="6"></a><span class="co">; 'r</span></span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
 </div>
 </div>
-</section><section class="slide level2"><div id="exm-racket-traversals" class="theorem example">
-<p><span class="theorem-title"><strong>Example 6 (The three traversals in Racket)</strong></span> These functions follow the definitions of preorder (<a href="#/def-preorder" class="quarto-xref">Definition&nbsp;1</a>), inorder (<a href="#/def-inorder" class="quarto-xref">Definition&nbsp;2</a>) and postorder (<a href="#/def-postorder" class="quarto-xref">Definition&nbsp;3</a>), with <code>B</code> as in <a href="#/exr-racket-tree" class="quarto-xref">Exercise&nbsp;4</a>:</p>
+</section><section class="slide level2"><div id="exm-racket-preorder" class="theorem example">
+<p><span class="theorem-title"><strong>Example 8 (Preorder in Racket)</strong></span> <code>preorder</code> follows the definition of <a href="#/def-preorder">preorder</a>. <code>(append L M)</code> is the <a href="https://morrison-lab.github.io/mcs/chapters/recursion.html#def-list" class="cross-site-xref">list</a> of the <a href="https://morrison-lab.github.io/mcs/chapters/sets.html#def-element" class="cross-site-xref">elements</a> of <code>L</code>, then those of <code>M</code>.</p>
 <div class="cell">
-<div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb3"><pre class="sourceCode numberSource racket number-lines code-with-copy"><code class="sourceCode racket"><span id="cb3-1"><a aria-label="1"></a><span class="op">(</span><span class="ex">define</span><span class="fu"> </span><span class="op">(</span>preorder T<span class="op">)</span></span>
+<details open="" class="code-fold"><summary>[Code]</summary><div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb3"><pre class="sourceCode numberSource racket number-lines code-with-copy"><code class="sourceCode racket"><span id="cb3-1"><a aria-label="1"></a><span class="op">(</span><span class="ex">define</span><span class="fu"> </span><span class="op">(</span>preorder T<span class="op">)</span></span>
 <span id="cb3-2"><a aria-label="2"></a>  <span class="op">(</span><span class="kw">if</span> <span class="op">(</span>empty? T<span class="op">)</span></span>
 <span id="cb3-3"><a aria-label="3"></a>      empty</span>
 <span id="cb3-4"><a aria-label="4"></a>      <span class="op">(</span><span class="kw">cons</span> <span class="op">(</span>first T<span class="op">)</span></span>
-<span id="cb3-5"><a aria-label="5"></a>            <span class="op">(</span><span class="kw">append</span> <span class="op">(</span>preorder <span class="op">(</span>second T<span class="op">))</span> <span class="op">(</span>preorder <span class="op">(</span>third T<span class="op">))))))</span></span>
-<span id="cb3-6"><a aria-label="6"></a></span>
-<span id="cb3-7"><a aria-label="7"></a><span class="op">(</span><span class="ex">define</span><span class="fu"> </span><span class="op">(</span>inorder T<span class="op">)</span></span>
-<span id="cb3-8"><a aria-label="8"></a>  <span class="op">(</span><span class="kw">if</span> <span class="op">(</span>empty? T<span class="op">)</span></span>
-<span id="cb3-9"><a aria-label="9"></a>      empty</span>
-<span id="cb3-10"><a aria-label="10"></a>      <span class="op">(</span><span class="kw">append</span> <span class="op">(</span>inorder <span class="op">(</span>second T<span class="op">))</span></span>
-<span id="cb3-11"><a aria-label="11"></a>              <span class="op">(</span><span class="kw">cons</span> <span class="op">(</span>first T<span class="op">)</span> <span class="op">(</span>inorder <span class="op">(</span>third T<span class="op">))))))</span></span>
-<span id="cb3-12"><a aria-label="12"></a></span>
-<span id="cb3-13"><a aria-label="13"></a><span class="op">(</span><span class="ex">define</span><span class="fu"> </span><span class="op">(</span>postorder T<span class="op">)</span></span>
-<span id="cb3-14"><a aria-label="14"></a>  <span class="op">(</span><span class="kw">if</span> <span class="op">(</span>empty? T<span class="op">)</span></span>
-<span id="cb3-15"><a aria-label="15"></a>      empty</span>
-<span id="cb3-16"><a aria-label="16"></a>      <span class="op">(</span><span class="kw">append</span> <span class="op">(</span>postorder <span class="op">(</span>second T<span class="op">))</span></span>
-<span id="cb3-17"><a aria-label="17"></a>              <span class="op">(</span>postorder <span class="op">(</span>third T<span class="op">))</span></span>
-<span id="cb3-18"><a aria-label="18"></a>              <span class="op">(</span><span class="kw">list</span> <span class="op">(</span>first T<span class="op">)))))</span></span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
+<span id="cb3-5"><a aria-label="5"></a>            <span class="op">(</span><span class="kw">append</span> <span class="op">(</span>preorder <span class="op">(</span>second T<span class="op">))</span></span>
+<span id="cb3-6"><a aria-label="6"></a>                    <span class="op">(</span>preorder <span class="op">(</span>third T<span class="op">))))))</span></span>
+<span id="cb3-7"><a aria-label="7"></a></span>
+<span id="cb3-8"><a aria-label="8"></a><span class="op">(</span>preorder B<span class="op">)</span></span>
+<span id="cb3-9"><a aria-label="9"></a><span class="co">; '(m f c h j t r p w)</span></span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
+</details>
 </div>
-<p><code>(append L M N)</code> is the list of the elements of <code>L</code>, then <code>M</code>, then <code>N</code>. The three traversals of <code>B</code> are:</p>
+<p><code>B</code> is the <a href="../chapters/binary-trees.html#def-binary-tree">binary tree</a> of <a href="#/exr-racket-tree" class="quarto-xref">Exercise&nbsp;4</a>.</p>
+<!-- no-figure: this shows a Racket function and the list it returns -->
+</div>
+</section><section class="slide level2"><div id="exm-racket-inorder" class="theorem example">
+<p><span class="theorem-title"><strong>Example 9 (Inorder in Racket)</strong></span> <span id="exm-racket-traversals"></span><!-- the address that Lab 10 of csci201 links for this function --> <code>inorder</code> follows the definition of <a href="#/def-inorder">inorder</a>. <code>(append L M)</code> is the <a href="https://morrison-lab.github.io/mcs/chapters/recursion.html#def-list" class="cross-site-xref">list</a> of the <a href="https://morrison-lab.github.io/mcs/chapters/sets.html#def-element" class="cross-site-xref">elements</a> of <code>L</code>, then those of <code>M</code>.</p>
 <div class="cell">
-<div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb4"><pre class="sourceCode numberSource racket number-lines code-with-copy"><code class="sourceCode racket"><span id="cb4-1"><a aria-label="1"></a><span class="op">(</span>preorder B<span class="op">)</span></span>
-<span id="cb4-2"><a aria-label="2"></a><span class="co">; '(m f c h j t r p w)</span></span>
-<span id="cb4-3"><a aria-label="3"></a><span class="op">(</span>inorder B<span class="op">)</span></span>
-<span id="cb4-4"><a aria-label="4"></a><span class="co">; '(c f h j m p r t w)</span></span>
-<span id="cb4-5"><a aria-label="5"></a><span class="op">(</span>postorder B<span class="op">)</span></span>
-<span id="cb4-6"><a aria-label="6"></a><span class="co">; '(c j h f p r w t m)</span></span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
+<details open="" class="code-fold"><summary>[Code]</summary><div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb4"><pre class="sourceCode numberSource racket number-lines code-with-copy"><code class="sourceCode racket"><span id="cb4-1"><a aria-label="1"></a><span class="op">(</span><span class="ex">define</span><span class="fu"> </span><span class="op">(</span>inorder T<span class="op">)</span></span>
+<span id="cb4-2"><a aria-label="2"></a>  <span class="op">(</span><span class="kw">if</span> <span class="op">(</span>empty? T<span class="op">)</span></span>
+<span id="cb4-3"><a aria-label="3"></a>      empty</span>
+<span id="cb4-4"><a aria-label="4"></a>      <span class="op">(</span><span class="kw">append</span> <span class="op">(</span>inorder <span class="op">(</span>second T<span class="op">))</span></span>
+<span id="cb4-5"><a aria-label="5"></a>              <span class="op">(</span><span class="kw">cons</span> <span class="op">(</span>first T<span class="op">)</span></span>
+<span id="cb4-6"><a aria-label="6"></a>                    <span class="op">(</span>inorder <span class="op">(</span>third T<span class="op">))))))</span></span>
+<span id="cb4-7"><a aria-label="7"></a></span>
+<span id="cb4-8"><a aria-label="8"></a><span class="op">(</span>inorder B<span class="op">)</span></span>
+<span id="cb4-9"><a aria-label="9"></a><span class="co">; '(c f h j m p r t w)</span></span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
+</details>
 </div>
+<p><code>B</code> is the <a href="../chapters/binary-trees.html#def-binary-tree">binary tree</a> of <a href="#/exr-racket-tree" class="quarto-xref">Exercise&nbsp;4</a>.</p>
+<!-- no-figure: this shows a Racket function and the list it returns -->
+</div>
+</section><section class="slide level2"><div id="exm-racket-postorder" class="theorem example">
+<p><span class="theorem-title"><strong>Example 10 (Postorder in Racket)</strong></span> <code>postorder</code> follows the definition of <a href="#/def-postorder">postorder</a>. <code>(append L M N)</code> is the <a href="https://morrison-lab.github.io/mcs/chapters/recursion.html#def-list" class="cross-site-xref">list</a> of the <a href="https://morrison-lab.github.io/mcs/chapters/sets.html#def-element" class="cross-site-xref">elements</a> of <code>L</code>, then those of <code>M</code>, then those of <code>N</code>.</p>
+<div class="cell">
+<details open="" class="code-fold"><summary>[Code]</summary><div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb5"><pre class="sourceCode numberSource racket number-lines code-with-copy"><code class="sourceCode racket"><span id="cb5-1"><a aria-label="1"></a><span class="op">(</span><span class="ex">define</span><span class="fu"> </span><span class="op">(</span>postorder T<span class="op">)</span></span>
+<span id="cb5-2"><a aria-label="2"></a>  <span class="op">(</span><span class="kw">if</span> <span class="op">(</span>empty? T<span class="op">)</span></span>
+<span id="cb5-3"><a aria-label="3"></a>      empty</span>
+<span id="cb5-4"><a aria-label="4"></a>      <span class="op">(</span><span class="kw">append</span> <span class="op">(</span>postorder <span class="op">(</span>second T<span class="op">))</span></span>
+<span id="cb5-5"><a aria-label="5"></a>              <span class="op">(</span>postorder <span class="op">(</span>third T<span class="op">))</span></span>
+<span id="cb5-6"><a aria-label="6"></a>              <span class="op">(</span><span class="kw">list</span> <span class="op">(</span>first T<span class="op">)))))</span></span>
+<span id="cb5-7"><a aria-label="7"></a></span>
+<span id="cb5-8"><a aria-label="8"></a><span class="op">(</span>postorder B<span class="op">)</span></span>
+<span id="cb5-9"><a aria-label="9"></a><span class="co">; '(c j h f p r w t m)</span></span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
+</details>
+</div>
+<p><code>B</code> is the <a href="../chapters/binary-trees.html#def-binary-tree">binary tree</a> of <a href="#/exr-racket-tree" class="quarto-xref">Exercise&nbsp;4</a>.</p>
+<!-- no-figure: this shows a Racket function and the list it returns -->
+</div>
+</section><section class="slide level2"><div id="exm-racket-size" class="theorem example">
+<p><span class="theorem-title"><strong>Example 11 (Size in Racket)</strong></span> <code>size</code> follows the <a href="https://morrison-lab.github.io/mcs/chapters/recursion.html#def-recursive-definition" class="cross-site-xref">recursive definition</a> of the <a href="../chapters/binary-trees.html#def-binary-size">size of a binary tree</a>:</p>
+<div class="cell">
+<details open="" class="code-fold"><summary>[Code]</summary><div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb6"><pre class="sourceCode numberSource racket number-lines code-with-copy"><code class="sourceCode racket"><span id="cb6-1"><a aria-label="1"></a><span class="op">(</span><span class="ex">define</span><span class="fu"> </span><span class="op">(</span>size T<span class="op">)</span></span>
+<span id="cb6-2"><a aria-label="2"></a>  <span class="op">(</span><span class="kw">if</span> <span class="op">(</span>empty? T<span class="op">)</span></span>
+<span id="cb6-3"><a aria-label="3"></a>      <span class="dv">0</span></span>
+<span id="cb6-4"><a aria-label="4"></a>      <span class="op">(+</span> <span class="dv">1</span> <span class="op">(</span>size <span class="op">(</span>second T<span class="op">))</span> <span class="op">(</span>size <span class="op">(</span>third T<span class="op">)))))</span></span>
+<span id="cb6-5"><a aria-label="5"></a></span>
+<span id="cb6-6"><a aria-label="6"></a><span class="op">(</span>size B<span class="op">)</span></span>
+<span id="cb6-7"><a aria-label="7"></a><span class="co">; 9</span></span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
+</details>
+</div>
+<p><code>B</code> is the <a href="../chapters/binary-trees.html#def-binary-tree">binary tree</a> of <a href="#/exr-racket-tree" class="quarto-xref">Exercise&nbsp;4</a>, which has nine <a href="../chapters/graphs.html#def-graph-vertices-edges">vertices</a>.</p>
+<!-- no-figure: this shows a Racket function and the number it returns -->
 </div>
 </section><section class="slide level2"><div id="exm-racket-height" class="theorem example">
-<p><span class="theorem-title"><strong>Example 7 (Size and height in Racket)</strong></span> The recursive definitions of the <a href="../chapters/binary-trees.html#def-binary-size">size of a binary tree</a> and the <a href="../chapters/binary-trees.html#def-binary-height">height of a binary tree</a> become</p>
+<p><span class="theorem-title"><strong>Example 12 (Height in Racket)</strong></span> <code>height</code> follows the <a href="https://morrison-lab.github.io/mcs/chapters/recursion.html#def-recursive-definition" class="cross-site-xref">recursive definition</a> of the <a href="../chapters/binary-trees.html#def-binary-height">height of a binary tree</a>. <code>(max a b)</code> returns the larger of the numbers <code>a</code> and <code>b</code>.</p>
 <div class="cell">
-<div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb5"><pre class="sourceCode numberSource racket number-lines code-with-copy"><code class="sourceCode racket"><span id="cb5-1"><a aria-label="1"></a><span class="op">(</span><span class="ex">define</span><span class="fu"> </span><span class="op">(</span>size T<span class="op">)</span></span>
-<span id="cb5-2"><a aria-label="2"></a>  <span class="op">(</span><span class="kw">if</span> <span class="op">(</span>empty? T<span class="op">)</span></span>
-<span id="cb5-3"><a aria-label="3"></a>      <span class="dv">0</span></span>
-<span id="cb5-4"><a aria-label="4"></a>      <span class="op">(+</span> <span class="dv">1</span> <span class="op">(</span>size <span class="op">(</span>second T<span class="op">))</span> <span class="op">(</span>size <span class="op">(</span>third T<span class="op">)))))</span></span>
-<span id="cb5-5"><a aria-label="5"></a></span>
-<span id="cb5-6"><a aria-label="6"></a><span class="op">(</span><span class="ex">define</span><span class="fu"> </span><span class="op">(</span>height T<span class="op">)</span></span>
-<span id="cb5-7"><a aria-label="7"></a>  <span class="op">(</span><span class="kw">if</span> <span class="op">(</span>empty? T<span class="op">)</span></span>
-<span id="cb5-8"><a aria-label="8"></a>      -<span class="dv">1</span></span>
-<span id="cb5-9"><a aria-label="9"></a>      <span class="op">(+</span> <span class="dv">1</span> <span class="op">(</span><span class="kw">max</span> <span class="op">(</span>height <span class="op">(</span>second T<span class="op">))</span> <span class="op">(</span>height <span class="op">(</span>third T<span class="op">))))))</span></span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
+<details open="" class="code-fold"><summary>[Code]</summary><div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb7"><pre class="sourceCode numberSource racket number-lines code-with-copy"><code class="sourceCode racket"><span id="cb7-1"><a aria-label="1"></a><span class="op">(</span><span class="ex">define</span><span class="fu"> </span><span class="op">(</span>height T<span class="op">)</span></span>
+<span id="cb7-2"><a aria-label="2"></a>  <span class="op">(</span><span class="kw">if</span> <span class="op">(</span>empty? T<span class="op">)</span></span>
+<span id="cb7-3"><a aria-label="3"></a>      -<span class="dv">1</span></span>
+<span id="cb7-4"><a aria-label="4"></a>      <span class="op">(+</span> <span class="dv">1</span> <span class="op">(</span><span class="kw">max</span> <span class="op">(</span>height <span class="op">(</span>second T<span class="op">))</span> <span class="op">(</span>height <span class="op">(</span>third T<span class="op">))))))</span></span>
+<span id="cb7-5"><a aria-label="5"></a></span>
+<span id="cb7-6"><a aria-label="6"></a><span class="op">(</span>height B<span class="op">)</span></span>
+<span id="cb7-7"><a aria-label="7"></a><span class="co">; 3</span></span>
+<span id="cb7-8"><a aria-label="8"></a><span class="op">(</span>height '<span class="op">())</span></span>
+<span id="cb7-9"><a aria-label="9"></a><span class="co">; -1</span></span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
+</details>
 </div>
-<p>Here <code>(max a b)</code> returns the larger of the numbers <code>a</code> and <code>b</code>.</p>
-<p>With <code>B</code> as in <a href="#/exr-racket-tree" class="quarto-xref">Exercise&nbsp;4</a>, these calls give the size and the height of <span class="math inline">\(B\)</span>, and the height of the empty tree:</p>
+<p><code>B</code> is the <a href="../chapters/binary-trees.html#def-binary-tree">binary tree</a> of <a href="#/exr-racket-tree" class="quarto-xref">Exercise&nbsp;4</a>, and <code>'()</code> is the <a href="../chapters/binary-trees.html#def-binary-tree">empty tree</a>.</p>
+<!-- no-figure: this shows a Racket function and the two numbers it returns -->
+</div>
+</section><section class="slide level2"><div id="rem-subtree-queue" class="proof remark">
+<p><span class="proof-title"><em>Remark 6</em> (Level order with a queue of subtrees). </span>To write the labels of a <a href="../chapters/binary-trees.html#def-binary-tree">binary tree</a> in <a href="#/def-level-order">level order</a> in Racket, keep a <a href="../chapters/graph-search.html#def-queue">queue</a> of <a href="../chapters/binary-trees.html#def-binary-tree">subtrees</a> instead of <a href="../chapters/graphs.html#def-graph-vertices-edges">vertices</a>. The queue starts with the whole binary tree.</p>
+<ul>
+<li>Removing a subtree that is not empty writes the label of its root, and adds its left and right subtrees at the back. In the same way, removing a <a href="../chapters/rooted-trees.html#def-tree-parent">parent</a> in <a href="../chapters/graph-search.html#def-bfs"><code>bfs</code></a> adds its <a href="../chapters/rooted-trees.html#def-tree-child">children</a>.</li>
+<li>Removing an <a href="../chapters/binary-trees.html#def-binary-tree">empty tree</a> writes nothing and adds nothing.</li>
+</ul>
+<!-- one-point-remark-ok: one point, what the queue holds in the Racket version -->
+</div>
+</section><section class="slide level2"><div id="exm-racket-level-loop" class="theorem example">
+<p><span class="theorem-title"><strong>Example 13 (One step of level order in Racket)</strong></span> <code>level-loop</code> takes a <a href="../chapters/graph-search.html#def-queue">queue</a> of <a href="../chapters/binary-trees.html#def-binary-tree">binary trees</a>, and returns the labels in the order in which the method of <a href="#/rem-subtree-queue" class="quarto-xref">Remark&nbsp;6</a> writes them. Each call with a nonempty queue removes the front, which <a href="../chapters/graph-search.html#exm-racket-let"><code>let*</code></a> names <code>T</code>. <a href="../chapters/graph-search.html#exm-racket-append"><code>append</code></a> adds to the back.</p>
 <div class="cell">
-<div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb6"><pre class="sourceCode numberSource racket number-lines code-with-copy"><code class="sourceCode racket"><span id="cb6-1"><a aria-label="1"></a><span class="op">(</span>size B<span class="op">)</span></span>
-<span id="cb6-2"><a aria-label="2"></a><span class="co">; 9</span></span>
-<span id="cb6-3"><a aria-label="3"></a><span class="op">(</span>height B<span class="op">)</span></span>
-<span id="cb6-4"><a aria-label="4"></a><span class="co">; 3</span></span>
-<span id="cb6-5"><a aria-label="5"></a><span class="op">(</span>height '<span class="op">())</span></span>
-<span id="cb6-6"><a aria-label="6"></a><span class="co">; -1</span></span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
+<details open="" class="code-fold"><summary>[Code]</summary><div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb8"><pre class="sourceCode numberSource racket number-lines code-with-copy"><code class="sourceCode racket"><span id="cb8-1"><a aria-label="1"></a><span class="op">(</span><span class="ex">define</span><span class="fu"> </span><span class="op">(</span>level-loop queue<span class="op">)</span></span>
+<span id="cb8-2"><a aria-label="2"></a>  <span class="op">(</span><span class="kw">if</span> <span class="op">(</span>empty? queue<span class="op">)</span></span>
+<span id="cb8-3"><a aria-label="3"></a>      empty</span>
+<span id="cb8-4"><a aria-label="4"></a>      <span class="op">(</span><span class="kw">let*</span> <span class="op">([</span>T <span class="op">(</span>first queue<span class="op">)]</span></span>
+<span id="cb8-5"><a aria-label="5"></a>             <span class="op">[</span>others <span class="op">(</span>rest queue<span class="op">)])</span></span>
+<span id="cb8-6"><a aria-label="6"></a>        <span class="op">(</span><span class="kw">if</span> <span class="op">(</span>empty? T<span class="op">)</span></span>
+<span id="cb8-7"><a aria-label="7"></a>            <span class="op">(</span>level-loop others<span class="op">)</span></span>
+<span id="cb8-8"><a aria-label="8"></a>            <span class="op">(</span><span class="kw">cons</span> <span class="op">(</span>first T<span class="op">)</span></span>
+<span id="cb8-9"><a aria-label="9"></a>                  <span class="op">(</span>level-loop</span>
+<span id="cb8-10"><a aria-label="10"></a>                   <span class="op">(</span><span class="kw">append</span> others</span>
+<span id="cb8-11"><a aria-label="11"></a>                           <span class="op">(</span><span class="kw">list</span> <span class="op">(</span>second T<span class="op">)</span> <span class="op">(</span>third T<span class="op">)))))))))</span></span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
+</details>
 </div>
-<!-- no-figure: the example shows two Racket functions and the three numbers they return, so there is nothing to plot -->
+<!-- no-figure: this shows a Racket function -->
 </div>
 </section><section class="slide level2"><div id="exm-racket-level-order" class="theorem example">
-<p><span class="theorem-title"><strong>Example 8 (Level order in Racket)</strong></span> The level order (<a href="#/def-level-order" class="quarto-xref">Definition&nbsp;4</a>) needs a queue (<a href="../chapters/graph-search.html#def-queue">Definition: Queue</a>). Here the queue holds subtrees rather than vertices: removing a subtree that is not empty lists its root and adds its two subtrees at the back, and removing an empty tree adds nothing.</p>
+<p><span class="theorem-title"><strong>Example 14 (Level order in Racket)</strong></span> <code>level-order</code> starts <code>level-loop</code> of <a href="#/exm-racket-level-loop" class="quarto-xref">Example&nbsp;13</a> with a <a href="../chapters/graph-search.html#def-queue">queue</a> that holds only the whole <a href="../chapters/binary-trees.html#def-binary-tree">binary tree</a> <code>T</code>:</p>
 <div class="cell">
-<div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb7"><pre class="sourceCode numberSource racket number-lines code-with-copy"><code class="sourceCode racket"><span id="cb7-1"><a aria-label="1"></a><span class="op">(</span><span class="ex">define</span><span class="fu"> </span><span class="op">(</span>level-loop queue<span class="op">)</span></span>
-<span id="cb7-2"><a aria-label="2"></a>  <span class="op">(</span><span class="kw">if</span> <span class="op">(</span>empty? queue<span class="op">)</span></span>
-<span id="cb7-3"><a aria-label="3"></a>      empty</span>
-<span id="cb7-4"><a aria-label="4"></a>      <span class="op">(</span><span class="kw">let</span> <span class="op">([</span>T <span class="op">(</span>first queue<span class="op">)])</span></span>
-<span id="cb7-5"><a aria-label="5"></a>        <span class="op">(</span><span class="kw">if</span> <span class="op">(</span>empty? T<span class="op">)</span></span>
-<span id="cb7-6"><a aria-label="6"></a>            <span class="op">(</span>level-loop <span class="op">(</span>rest queue<span class="op">))</span></span>
-<span id="cb7-7"><a aria-label="7"></a>            <span class="op">(</span><span class="kw">cons</span> <span class="op">(</span>first T<span class="op">)</span></span>
-<span id="cb7-8"><a aria-label="8"></a>                  <span class="op">(</span>level-loop <span class="op">(</span><span class="kw">append</span> <span class="op">(</span>rest queue<span class="op">)</span></span>
-<span id="cb7-9"><a aria-label="9"></a>                                      <span class="op">(</span><span class="kw">list</span> <span class="op">(</span>second T<span class="op">)</span> <span class="op">(</span>third T<span class="op">)))))))))</span></span>
-<span id="cb7-10"><a aria-label="10"></a></span>
-<span id="cb7-11"><a aria-label="11"></a><span class="op">(</span><span class="ex">define</span><span class="fu"> </span><span class="op">(</span>level-order T<span class="op">)</span></span>
-<span id="cb7-12"><a aria-label="12"></a>  <span class="op">(</span>level-loop <span class="op">(</span><span class="kw">list</span> T<span class="op">)))</span></span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
+<details open="" class="code-fold"><summary>[Code]</summary><div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb9"><pre class="sourceCode numberSource racket number-lines code-with-copy"><code class="sourceCode racket"><span id="cb9-1"><a aria-label="1"></a><span class="op">(</span><span class="ex">define</span><span class="fu"> </span><span class="op">(</span>level-order T<span class="op">)</span></span>
+<span id="cb9-2"><a aria-label="2"></a>  <span class="op">(</span>level-loop <span class="op">(</span><span class="kw">list</span> T<span class="op">)))</span></span>
+<span id="cb9-3"><a aria-label="3"></a></span>
+<span id="cb9-4"><a aria-label="4"></a><span class="op">(</span>level-order B<span class="op">)</span></span>
+<span id="cb9-5"><a aria-label="5"></a><span class="co">; '(m f t c h r w j p)</span></span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
+</details>
 </div>
-<ul>
-<li>
-<code>(let ([name value]) body)</code> gives <code>name</code> the value <code>value</code>, and then returns the value of <code>body</code>. Here it names the front of the queue <code>T</code>.</li>
-<li>
-<code>(append xs ys)</code> is the list of the elements of <code>xs</code> followed by those of <code>ys</code>, so the two subtrees go to the back of the queue.</li>
-</ul>
-<p>With <code>B</code> as in <a href="#/exr-racket-tree" class="quarto-xref">Exercise&nbsp;4</a>, <code>level-order</code> returns the level order of <a href="#/exm-level-order" class="quarto-xref">Example&nbsp;5</a>:</p>
-<div class="cell">
-<div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb8"><pre class="sourceCode numberSource racket number-lines code-with-copy"><code class="sourceCode racket"><span id="cb8-1"><a aria-label="1"></a><span class="op">(</span>level-order B<span class="op">)</span></span>
-<span id="cb8-2"><a aria-label="2"></a><span class="co">; '(m f t c h r w j p)</span></span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
-</div>
-<p>The whole <a href="../chapters/binary-trees.html#def-binary-tree">tree</a> is in the queue at the start. Removing a tree that is not empty adds its left and right subtrees to the queue, as removing a <a href="../chapters/rooted-trees.html#def-tree-parent">parent</a> in <code>bfs</code> adds its <a href="../chapters/rooted-trees.html#def-tree-child">children</a>.</p>
-<!-- no-figure: this shows two Racket functions and the list they return, so there is nothing to plot -->
+<p>For <code>B</code>, the binary tree of <a href="#/exr-racket-tree" class="quarto-xref">Exercise&nbsp;4</a>, the result is the <a href="#/def-level-order">level order</a> of <a href="#/exm-level-order" class="quarto-xref">Example&nbsp;7</a>.</p>
+<!-- no-figure: this shows a Racket function and the list it returns -->
 </div>
 </section></section><section><section id="references" class="title-slide slide level1 unnumbered center"><h1>References</h1>
 

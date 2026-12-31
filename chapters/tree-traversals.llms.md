@@ -2,11 +2,21 @@
 
 Code
 
+- [Show All Code](javascript:void(0))
+
+- [Hide All Code](javascript:void(0))
+
+- 
+
+  ------------------------------------------------------------------------
+
+- [View Source](javascript:void(0))
+
 Preorder, inorder, postorder and level order, and binary trees in Racket
 
 Published
 
-Last modified: 2026-12-31 14:34:21 (PST)
+Last modified: 2026-12-31 14:44:07 (PST)
 
 > **NOTE:**
 >
@@ -208,12 +218,25 @@ Last modified: 2026-12-31 14:34:21 (PST)
 
 > **NOTE:**
 >
-> *Remark 3* (Preorder and postorder of ordered rooted trees). Preorder ([Definition 1](#def-preorder)) and postorder ([Definition 3](#def-postorder)) make sense for any ordered rooted tree ([Definition: Ordered rooted tree](../chapters/binary-trees.llms.md#def-ordered-rooted-tree)). If the root $x$ has the children $c_1, \ldots, c_k$, in order, the preorder is $x$ followed by the preorders of the subtrees ([Definition: Subtree](../chapters/rooted-trees.llms.md#def-subtree)) rooted at $c_1, \ldots, c_k$, in turn, and the postorder is the postorders of those subtrees, in turn, followed by $x$. For the ordered phone tree of [Example: The order of the calls](../chapters/binary-trees.llms.md#exm-ordered-phone),
+> *Remark 3* (Preorder and postorder of ordered rooted trees). [Preorder](#def-preorder) and [postorder](#def-postorder) make sense for any [ordered rooted tree](../chapters/binary-trees.llms.md#def-ordered-rooted-tree). Let its root $x$ have the [children](../chapters/rooted-trees.llms.md#def-tree-child) $c_1, \ldots, c_k$, in order.
 >
-> - the preorder is $a, b, e, f, c, d, g, h$;
-> - the postorder is $e, f, b, c, h, g, d, a$.
+> - The preorder is $x$, followed by the preorders of the [subtrees](../chapters/rooted-trees.llms.md#def-subtree) rooted at $c_1, \ldots, c_k$, in turn.
+> - The postorder is the postorders of those subtrees, in turn, followed by $x$.
+
+> **NOTE:**
 >
-> Inorder has no standard meaning when a vertex has more than two children, since there is no single place for the root among them.
+> **Example 5 (Preorder and postorder of the phone tree)** In the [ordered rooted tree](../chapters/binary-trees.llms.md#def-ordered-rooted-tree) of [Example: The order of the calls](../chapters/binary-trees.llms.md#exm-ordered-phone), the [children](../chapters/rooted-trees.llms.md#def-tree-child) are, in order:
+>
+> - $b$, $c$, $d$ for $a$;
+> - $e$, $f$ for $b$;
+> - $g$ for $d$;
+> - $h$ for $g$.
+>
+> Its [preorder](#def-preorder) is $a, b, e, f, c, d, g, h$. Its [postorder](#def-postorder) is $e, f, b, c, h, g, d, a$.
+
+> **NOTE:**
+>
+> *Remark 4* (Inorder needs at most two children). [Inorder](#def-inorder) has no standard meaning for an [ordered rooted tree](../chapters/binary-trees.llms.md#def-ordered-rooted-tree) in which a [vertex](../chapters/graphs.llms.md#def-graph-vertices-edges) has more than two [children](../chapters/rooted-trees.llms.md#def-tree-child), since there is no single place for the vertex among them.
 
 > **NOTE:**
 >
@@ -243,25 +266,28 @@ Last modified: 2026-12-31 14:34:21 (PST)
 
 > **NOTE:**
 >
-> **Example 5 (Level order of** $B$) Run `bfs` ([Definition: Breadth-first search](../chapters/graph-search.llms.md#def-bfs)) on the drawing of the binary tree $B$ ([Figure](../chapters/binary-trees.llms.md#fig-binary)) from its root $m$, with the lists of [Definition 4](#def-level-order). Each row of the table is one pass through the `while` loop:
+> **Example 6 (Breadth-first search from the root of** $B$) [Table 1](#tbl-level-order-trace) follows [`bfs`](../chapters/graph-search.llms.md#def-bfs) on the drawing of the [binary tree](../chapters/binary-trees.llms.md#def-binary-tree) $B$ of [Example: A binary tree with nine vertices](../chapters/binary-trees.llms.md#exm-binary-tree) from its root $m$, with the [adjacency list](../chapters/special-graphs.llms.md#def-adjacency-list) of [Definition 4](#def-level-order). Each column is one pass: it removes $v$, marks each $u$, and ends with the [queue](../chapters/graph-search.llms.md#def-queue) $Q$.
 >
-> | Removed $v$ | Newly marked $u$, with `dist[u]` | $Q$ after the pass |
-> |:-----------:|:--------------------------------:|:------------------:|
-> |     $m$     |         $f$ (1), $t$ (1)         |       $f, t$       |
-> |     $f$     |         $c$ (2), $h$ (2)         |     $t, c, h$      |
-> |     $t$     |         $r$ (2), $w$ (2)         |    $c, h, r, w$    |
-> |     $c$     |               none               |     $h, r, w$      |
-> |     $h$     |             $j$ (3)              |     $r, w, j$      |
-> |     $r$     |             $p$ (3)              |     $w, j, p$      |
-> |     $w$     |               none               |       $j, p$       |
-> |     $j$     |               none               |        $p$         |
-> |     $p$     |               none               |       empty        |
+> | $v$       |  $m$   |    $f$    |     $t$      |    $c$    |    $h$    |
+> |:----------|:------:|:---------:|:------------:|:---------:|:---------:|
+> | $u$       | $f, t$ |  $c, h$   |    $r, w$    |   none    |    $j$    |
+> | `dist[u]` |   1    |     2     |      2       |           |     3     |
+> | $Q$       | $f, t$ | $t, c, h$ | $c, h, r, w$ | $h, r, w$ | $r, w, j$ |
 >
-> The level order ([Definition 4](#def-level-order)) of $B$ is the order of the first column, $m, f, t, c, h, r, w, j, p$, the list of [Solution 3](#sol-level-by-level), and each label `dist[u]` is the level of $u$. [Figure 4](#fig-level-order) numbers this list on the drawing of $B$.
+> Table 1: The first five passes of [breadth-first search](../chapters/graph-search.llms.md#def-bfs) from the root of the [binary tree](../chapters/binary-trees.llms.md#def-binary-tree) $B$.
 
 > **NOTE:**
 >
-> *Remark 4* (A marked vertex is not added again). In the table of [Example 5](#exm-level-order), the row that removes $f$ reads the list of $f$ in the [adjacency list](../chapters/special-graphs.llms.md#def-adjacency-list) of [Definition 4](#def-level-order): its [parent](../chapters/rooted-trees.llms.md#def-tree-parent) $m$, then $c$ and $h$, the roots of its [subtrees](../chapters/rooted-trees.llms.md#def-subtree). [`bfs`](../chapters/graph-search.llms.md#def-bfs) has already marked $m$, so only $c$ and $h$ join $Q$.
+> **Example 7 (Level order of** $B$) The table of [Example 6](#exm-level-order-trace) ends with $r, w, j$ in the [queue](../chapters/graph-search.llms.md#def-queue). The next pass of [`bfs`](../chapters/graph-search.llms.md#def-bfs) removes $r$ and marks $p$ with the label 3. The last three passes remove $w$, $j$, and $p$. So `bfs` removes the [vertices](../chapters/graphs.llms.md#def-graph-vertices-edges) of the [binary tree](../chapters/binary-trees.llms.md#def-binary-tree) $B$ in the order
+>
+> $$m, f, t, c, h, r, w, j, p.
+> \tag{10}$$
+>
+> This [list](https://morrison-lab.github.io/mcs/chapters/recursion.html#def-list) is the [level order](#def-level-order) of $B$. It is the list of [Solution 3](#sol-level-by-level), which [Figure 4](#fig-level-order) numbers on the drawing of $B$. Each label `dist[u]` is the [level](../chapters/rooted-trees.llms.md#def-tree-level) of $u$.
+
+> **NOTE:**
+>
+> *Remark 5* (A marked vertex is not added again). In [Table 1](#tbl-level-order-trace), the pass that removes $f$ reads the [list](https://morrison-lab.github.io/mcs/chapters/recursion.html#def-list) of $f$ in the [adjacency list](../chapters/special-graphs.llms.md#def-adjacency-list) of [Definition 4](#def-level-order): its [parent](../chapters/rooted-trees.llms.md#def-tree-parent) $m$, then $c$ and $h$, the roots of its [subtrees](../chapters/rooted-trees.llms.md#def-subtree). [`bfs`](../chapters/graph-search.llms.md#def-bfs) has already marked $m$, so only $c$ and $h$ join $Q$.
 
 > **NOTE:**
 >
@@ -320,43 +346,69 @@ Last modified: 2026-12-31 14:34:21 (PST)
 
 > **NOTE:**
 >
-> **Example 6 (The three traversals in Racket)** These functions follow the definitions of preorder ([Definition 1](#def-preorder)), inorder ([Definition 2](#def-inorder)) and postorder ([Definition 3](#def-postorder)), with `B` as in [Exercise 4](#exr-racket-tree):
+> **Example 8 (Preorder in Racket)** `preorder` follows the definition of [preorder](#def-preorder). `(append L M)` is the [list](https://morrison-lab.github.io/mcs/chapters/recursion.html#def-list) of the [elements](https://morrison-lab.github.io/mcs/chapters/sets.html#def-element) of `L`, then those of `M`.
+>
+> Show code
 >
 > ``` racket
 > (define (preorder T)
 >   (if (empty? T)
 >       empty
 >       (cons (first T)
->             (append (preorder (second T)) (preorder (third T))))))
+>             (append (preorder (second T))
+>                     (preorder (third T))))))
 >
+> (preorder B)
+> ; '(m f c h j t r p w)
+> ```
+>
+> `B` is the [binary tree](../chapters/binary-trees.llms.md#def-binary-tree) of [Exercise 4](#exr-racket-tree).
+
+> **NOTE:**
+>
+> **Example 9 (Inorder in Racket)** `inorder` follows the definition of [inorder](#def-inorder). `(append L M)` is the [list](https://morrison-lab.github.io/mcs/chapters/recursion.html#def-list) of the [elements](https://morrison-lab.github.io/mcs/chapters/sets.html#def-element) of `L`, then those of `M`.
+>
+> Show code
+>
+> ``` racket
 > (define (inorder T)
 >   (if (empty? T)
 >       empty
 >       (append (inorder (second T))
->               (cons (first T) (inorder (third T))))))
+>               (cons (first T)
+>                     (inorder (third T))))))
 >
+> (inorder B)
+> ; '(c f h j m p r t w)
+> ```
+>
+> `B` is the [binary tree](../chapters/binary-trees.llms.md#def-binary-tree) of [Exercise 4](#exr-racket-tree).
+
+> **NOTE:**
+>
+> **Example 10 (Postorder in Racket)** `postorder` follows the definition of [postorder](#def-postorder). `(append L M N)` is the [list](https://morrison-lab.github.io/mcs/chapters/recursion.html#def-list) of the [elements](https://morrison-lab.github.io/mcs/chapters/sets.html#def-element) of `L`, then those of `M`, then those of `N`.
+>
+> Show code
+>
+> ``` racket
 > (define (postorder T)
 >   (if (empty? T)
 >       empty
 >       (append (postorder (second T))
 >               (postorder (third T))
 >               (list (first T)))))
-> ```
 >
-> `(append L M N)` is the list of the elements of `L`, then `M`, then `N`. The three traversals of `B` are:
->
-> ``` racket
-> (preorder B)
-> ; '(m f c h j t r p w)
-> (inorder B)
-> ; '(c f h j m p r t w)
 > (postorder B)
 > ; '(c j h f p r w t m)
 > ```
+>
+> `B` is the [binary tree](../chapters/binary-trees.llms.md#def-binary-tree) of [Exercise 4](#exr-racket-tree).
 
 > **NOTE:**
 >
-> **Example 7 (Size and height in Racket)** The recursive definitions of the [size of a binary tree](../chapters/binary-trees.llms.md#def-binary-size) and the [height of a binary tree](../chapters/binary-trees.llms.md#def-binary-height) become
+> **Example 11 (Size in Racket)** `size` follows the [recursive definition](https://morrison-lab.github.io/mcs/chapters/recursion.html#def-recursive-definition) of the [size of a binary tree](../chapters/binary-trees.llms.md#def-binary-size):
+>
+> Show code
 >
 > ``` racket
 > (define (size T)
@@ -364,55 +416,74 @@ Last modified: 2026-12-31 14:34:21 (PST)
 >       0
 >       (+ 1 (size (second T)) (size (third T)))))
 >
+> (size B)
+> ; 9
+> ```
+>
+> `B` is the [binary tree](../chapters/binary-trees.llms.md#def-binary-tree) of [Exercise 4](#exr-racket-tree), which has nine [vertices](../chapters/graphs.llms.md#def-graph-vertices-edges).
+
+> **NOTE:**
+>
+> **Example 12 (Height in Racket)** `height` follows the [recursive definition](https://morrison-lab.github.io/mcs/chapters/recursion.html#def-recursive-definition) of the [height of a binary tree](../chapters/binary-trees.llms.md#def-binary-height). `(max a b)` returns the larger of the numbers `a` and `b`.
+>
+> Show code
+>
+> ``` racket
 > (define (height T)
 >   (if (empty? T)
 >       -1
 >       (+ 1 (max (height (second T)) (height (third T))))))
-> ```
 >
-> Here `(max a b)` returns the larger of the numbers `a` and `b`.
->
-> With `B` as in [Exercise 4](#exr-racket-tree), these calls give the size and the height of $B$, and the height of the empty tree:
->
-> ``` racket
-> (size B)
-> ; 9
 > (height B)
 > ; 3
 > (height '())
 > ; -1
 > ```
+>
+> `B` is the [binary tree](../chapters/binary-trees.llms.md#def-binary-tree) of [Exercise 4](#exr-racket-tree), and `'()` is the [empty tree](../chapters/binary-trees.llms.md#def-binary-tree).
 
 > **NOTE:**
 >
-> **Example 8 (Level order in Racket)** The level order ([Definition 4](#def-level-order)) needs a queue ([Definition: Queue](../chapters/graph-search.llms.md#def-queue)). Here the queue holds subtrees rather than vertices: removing a subtree that is not empty lists its root and adds its two subtrees at the back, and removing an empty tree adds nothing.
+> *Remark 6* (Level order with a queue of subtrees). To write the labels of a [binary tree](../chapters/binary-trees.llms.md#def-binary-tree) in [level order](#def-level-order) in Racket, keep a [queue](../chapters/graph-search.llms.md#def-queue) of [subtrees](../chapters/binary-trees.llms.md#def-binary-tree) instead of [vertices](../chapters/graphs.llms.md#def-graph-vertices-edges). The queue starts with the whole binary tree.
+>
+> - Removing a subtree that is not empty writes the label of its root, and adds its left and right subtrees at the back. In the same way, removing a [parent](../chapters/rooted-trees.llms.md#def-tree-parent) in [`bfs`](../chapters/graph-search.llms.md#def-bfs) adds its [children](../chapters/rooted-trees.llms.md#def-tree-child).
+> - Removing an [empty tree](../chapters/binary-trees.llms.md#def-binary-tree) writes nothing and adds nothing.
+
+> **NOTE:**
+>
+> **Example 13 (One step of level order in Racket)** `level-loop` takes a [queue](../chapters/graph-search.llms.md#def-queue) of [binary trees](../chapters/binary-trees.llms.md#def-binary-tree), and returns the labels in the order in which the method of [Remark 6](#rem-subtree-queue) writes them. Each call with a nonempty queue removes the front, which [`let*`](../chapters/graph-search.llms.md#exm-racket-let) names `T`. [`append`](../chapters/graph-search.llms.md#exm-racket-append) adds to the back.
+>
+> Show code
 >
 > ``` racket
 > (define (level-loop queue)
 >   (if (empty? queue)
 >       empty
->       (let ([T (first queue)])
+>       (let* ([T (first queue)]
+>              [others (rest queue)])
 >         (if (empty? T)
->             (level-loop (rest queue))
+>             (level-loop others)
 >             (cons (first T)
->                   (level-loop (append (rest queue)
->                                       (list (second T) (third T)))))))))
->
-> (define (level-order T)
->   (level-loop (list T)))
+>                   (level-loop
+>                    (append others
+>                            (list (second T) (third T)))))))))
 > ```
+
+> **NOTE:**
 >
-> - `(let ([name value]) body)` gives `name` the value `value`, and then returns the value of `body`. Here it names the front of the queue `T`.
-> - `(append xs ys)` is the list of the elements of `xs` followed by those of `ys`, so the two subtrees go to the back of the queue.
+> **Example 14 (Level order in Racket)** `level-order` starts `level-loop` of [Example 13](#exm-racket-level-loop) with a [queue](../chapters/graph-search.llms.md#def-queue) that holds only the whole [binary tree](../chapters/binary-trees.llms.md#def-binary-tree) `T`:
 >
-> With `B` as in [Exercise 4](#exr-racket-tree), `level-order` returns the level order of [Example 5](#exm-level-order):
+> Show code
 >
 > ``` racket
+> (define (level-order T)
+>   (level-loop (list T)))
+>
 > (level-order B)
 > ; '(m f t c h r w j p)
 > ```
 >
-> The whole [tree](../chapters/binary-trees.llms.md#def-binary-tree) is in the queue at the start. Removing a tree that is not empty adds its left and right subtrees to the queue, as removing a [parent](../chapters/rooted-trees.llms.md#def-tree-parent) in `bfs` adds its [children](../chapters/rooted-trees.llms.md#def-tree-child).
+> For `B`, the binary tree of [Exercise 4](#exr-racket-tree), the result is the [level order](#def-level-order) of [Example 7](#exm-level-order).
 
 # Definitions on this page
 
