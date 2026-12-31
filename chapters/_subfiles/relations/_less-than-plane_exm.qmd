@@ -3,7 +3,7 @@
 
 The [relation](@mcs:def-relation) $<$ on $\reals$ of @mcs:exm-relation is, as a subset of $\reals \times \reals$,
 the set of points $(x, y)$ of the plane with $x < y$.
-So $(1, 2)$ is in the set, since $1 < 2$,
+The point $(1, 2)$ is in the set, since $1 < 2$,
 and $(2, 1)$ is not.
 
 <!-- no-figure: the example says in symbols which points are in the set -->
