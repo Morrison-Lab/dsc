@@ -6,7 +6,7 @@ Preorder, inorder, postorder and level order, and binary trees in Racket
 
 Published
 
-Last modified: 2026-12-31 13:07:29 (PST)
+Last modified: 2026-12-31 13:24:51 (PST)
 
 > **NOTE:**
 >
@@ -214,6 +214,10 @@ Last modified: 2026-12-31 13:07:29 (PST)
 > - the postorder is $e, f, b, c, h, g, d, a$.
 >
 > Inorder has no standard meaning when a vertex has more than two children, since there is no single place for the root among them.
+
+> **NOTE:**
+>
+> - The [Binary Tree Traversals](https://opendsa-server.cs.vt.edu/OpenDSA/Books/CS3/html/BinaryTreeTraversal.html) page of the free online textbook OpenDSA animates each [preorder](#def-preorder), [inorder](#def-inorder), and [postorder](#def-postorder) traversal one step at a time [\[5\]](#ref-opendsa2026cs3). Its exercises ask you to click the [vertices](../chapters/graphs.llms.md#def-graph-vertices-edges) in the order that a traversal visits them, and they mark each click right or wrong. The code on that page is in Java.
 
 # 2 Level order
 
@@ -434,5 +438,9 @@ Wiktionary contributors, “Inorder — Wiktionary, the free dictionary.” 2026
 \[4\]
 
 Wiktionary contributors, “Postorder — Wiktionary, the free dictionary.” 2026. Available: <https://en.wiktionary.org/wiki/postorder>
+
+\[5\]
+
+OpenDSA Project Contributors, “CS3 data structures & algorithms.” 2026. Available: <https://opendsa-server.cs.vt.edu/OpenDSA/Books/CS3/html/>
 
 Back to top

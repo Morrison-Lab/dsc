@@ -16,7 +16,7 @@ Graphs in Racket, breadth-first search and depth-first search
 
 Published
 
-Last modified: 2026-12-31 13:07:29 (PST)
+Last modified: 2026-12-31 13:24:51 (PST)
 
 What this page builds on in CSCI 201: arrows lead from earlier topics to this page's topics, in bold. A solid arrow joins two CSCI 201 topics in the order the notes teach them. See the [full topic map](https://morrison-lab.github.io/csci201/chapters/topic-map.html).
 
@@ -450,7 +450,7 @@ flowchart TB
 > **NOTE:**
 >
 > - [*Applied Combinatorics*](https://www.appliedcombinatorics.org/), by Mitchel Keller and William Trotter, is free online under a [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/) license. Its Chapter 5 is on [graph](../chapters/graphs.llms.md#def-graph-vertices-edges) theory. Its Chapter 12 is on graph algorithms.
-> - [OpenDSA](https://github.com/OpenDSA/OpenDSA) is a free online textbook project under the MIT License. Its books step through graph traversals in interactive visualizations.
+> - OpenDSA is a free online textbook project under the [MIT License](https://opendsa-server.cs.vt.edu/home/license). Its [Graph Traversals](https://opendsa-server.cs.vt.edu/OpenDSA/Books/CS3/html/GraphTraversal.html) page animates [depth-first search](#def-dfs) and [breadth-first search](#def-bfs) one step at a time [\[6\]](#ref-opendsa2026cs3). Its exercises ask you to click the [edges](../chapters/graphs.llms.md#def-graph-vertices-edges) in the order that each search follows them.
 
 > **NOTE:**
 >
@@ -487,5 +487,9 @@ Wikipedia contributors, “Breadth-first search — Wikipedia, the free encyclop
 \[5\]
 
 Wikipedia contributors, “Depth-first search — Wikipedia, the free encyclopedia.” 2026. Available: <https://en.wikipedia.org/wiki/Depth-first_search>
+
+\[6\]
+
+OpenDSA Project Contributors, “CS3 data structures & algorithms.” 2026. Available: <https://opendsa-server.cs.vt.edu/OpenDSA/Books/CS3/html/>
 
 Back to top
