@@ -37,7 +37,8 @@ so there is a call on every vertex.
 **The call on a [vertex](#def-graph-vertices-edges) $u \ne s$ is made by a call on a vertex [adjacent](#def-adjacent) to $u$.**
 The first call is on $s$,
 so the call on $u$ is a later one.
-It is made by a call `dfs(G, v)` while that call goes through the [list](@mcs:def-list) of $v$.
+It is made by a call `dfs(G, v)`
+while that call goes through the [list](@mcs:def-list) of $v$.
 So $u$ is in the list of $v$,
 which means that $u$ is adjacent to $v$.
 

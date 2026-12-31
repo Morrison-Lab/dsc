@@ -87,7 +87,8 @@ $S$ also has all $n$ vertices of $G$ and $n - 1$ [edges](#def-graph-vertices-edg
 so it is a [tree](#def-tree) by @cor-connected-edges,
 and so a spanning tree of $G$.
 
-Let $u$ be a vertex of $G$, and give $S$ the root $s$.
+Let $u$ be a vertex of $G$,
+and give $S$ the root $s$.
 The path of length $\texttt{dist}[u]$ is the only path from $s$ to $u$ in $S$, by @thm-tree-paths.
 So the level of $u$ is $\texttt{dist}[u]$,
 which is the distance from $s$ to $u$ by @thm-bfs-distance.
