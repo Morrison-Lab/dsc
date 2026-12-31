@@ -6,7 +6,7 @@ Deterministic finite automata, their languages, dead states and complements, and
 
 Published
 
-Last modified: 2026-12-31 15:13:55 (PST)
+Last modified: 2026-12-31 15:32:31 (PST)
 
 What this page builds on in CSCI 201: arrows lead from earlier topics to this page's topics, in bold. A solid arrow joins two CSCI 201 topics in the order the notes teach them. A dashed arrow is an inferred link: the later topic uses the earlier one, but no syllabus or catalog description links them. Each box's color names the notes site that teaches it: blue for Math for Computer Science and orange for Discrete Structures for Computing. See the [full topic map](https://morrison-lab.github.io/csci201/chapters/topic-map.html).
 
@@ -54,7 +54,18 @@ flowchart TB
 
 > **NOTE:**
 >
-> **Example 1 (A DFA for every a needing a b)** [Figure 1](#fig-pairs) is the state diagram of the DFA ([Definition 1](#def-dfa)) $A = (S, \Sigma, \delta, q_0, F)$ with $S = {\mathopen{}\left\{q_0, q_1, q_2\right\}\mathclose{}}$, $\Sigma = {\mathopen{}\left\{\mathtt{a}, \mathtt{b}\right\}\mathclose{}}$, $F = {\mathopen{}\left\{q_0\right\}\mathclose{}}$ and
+> **Example 1 (A DFA for every a needing a b)** Let $A = (S, \Sigma, \delta, q_0, F)$ be the [DFA](#def-dfa) with initial state $q_0$ and
+>
+> $$\begin{aligned}
+> S &= {\mathopen{}\left\{q_0, q_1, q_2\right\}\mathclose{}},
+> \\
+> \Sigma &= {\mathopen{}\left\{\mathtt{a}, \mathtt{b}\right\}\mathclose{}},
+> \\
+> F &= {\mathopen{}\left\{q_0\right\}\mathclose{}}.
+> \end{aligned}
+> \tag{1}$$
+>
+> Its transition function $\delta$ is
 >
 > $$\begin{aligned}
 > \delta(q_0, \mathtt{a}) &= q_1, & \delta(q_0, \mathtt{b}) &= q_0,
@@ -62,11 +73,22 @@ flowchart TB
 > \delta(q_1, \mathtt{a}) &= q_2, & \delta(q_1, \mathtt{b}) &= q_0,
 > \\
 > \delta(q_2, \mathtt{a}) &= q_2, & \delta(q_2, \mathtt{b}) &= q_2.
-> \end{aligned}$$
+> \end{aligned}
+> \tag{2}$$
+
+> **NOTE:**
 >
-> Its states are the three things to remember in [Solution 1](#sol-pairs): $q_0$ for “every $\mathtt{a}$ so far has its $\mathtt{b}$”, $q_1$ for “the last symbol was an $\mathtt{a}$ still waiting”, and $q_2$ for “the check has failed”.
+> **Example 2 (The states of the checker)** The three states of the [DFA](#def-dfa) $A$ of [Example 1](#exm-pairs-dfa) are the three cases to remember in [Solution 1](#sol-pairs):
 >
-> [![Three circles in a row labeled q0, q1 and q2. An arrow from the left, starting at no circle, points to q0, which is drawn as a double circle. q0 has a loop labeled b. An arrow labeled a goes from q0 to q1, and an arrow labeled b goes back from q1 to q0. An arrow labeled a goes from q1 to q2, and q2 has a loop labeled a,b.](../images/automata-pairs.png)](../images/automata-pairs.png "Figure 1: The DFA A, which checks that every \mathtt{a} is followed by a \mathtt{b}.")
+> - $q_0$: every $\mathtt{a}$ so far has its $\mathtt{b}$;
+> - $q_1$: the last symbol was an $\mathtt{a}$ still waiting for its $\mathtt{b}$;
+> - $q_2$: the check has failed.
+
+> **NOTE:**
+>
+> **Example 3 (The state diagram of the checker)** [Figure 1](#fig-pairs) is the [state diagram](../chapters/automata.llms.md#def-state-diagram) of the [DFA](#def-dfa) $A$ of [Example 1](#exm-pairs-dfa).
+>
+> [![Three circles in a row labeled q0, q1 and q2. An arrow from the left, starting at no circle, points to q0, which is drawn as a double circle. q0 has a loop labeled b. An arrow labeled a goes from q0 to q1, and an arrow labeled b goes back from q1 to q0. An arrow labeled a goes from q1 to q2, and q2 has a loop labeled a,b.](../images/automata-pairs.svg)](../images/automata-pairs.svg "Figure 1: The DFA A, which checks that every \mathtt{a} is followed by a \mathtt{b}.")
 >
 > Figure 1: The DFA $A$, which checks that every $\mathtt{a}$ is followed by a $\mathtt{b}$.
 
@@ -76,7 +98,7 @@ flowchart TB
 
 > **NOTE:**
 >
-> **Example 2 (Tracing three strings)** These are the runs ([Definition: Run](../chapters/automata.llms.md#def-run)) of the DFA $A$ of [Example 1](#exm-pairs-dfa) on three strings of [Exercise 1](#exr-pairs):
+> **Example 4 (Tracing three strings)** These are the runs ([Definition: Run](../chapters/automata.llms.md#def-run)) of the DFA $A$ of [Example 1](#exm-pairs-dfa) on three strings of [Exercise 1](#exr-pairs):
 >
 > | string          | run                       | last state | verdict |
 > |:----------------|:--------------------------|:----------:|:--------|
@@ -88,11 +110,19 @@ flowchart TB
 
 > **NOTE:**
 >
-> **Example 3 (The door as a DFA)** Choosing the accepting states $F = {\mathopen{}\left\{\text{open}\right\}\mathclose{}}$ makes the door ([Example: The door as a state machine](../chapters/automata.llms.md#exm-door-machine)) a DFA ([Definition 1](#def-dfa)), $D$, drawn in [Figure 2](#fig-door-dfa). It accepts ([Definition 2](#def-accept)) the strings after which the door is open. For example, it accepts $\mathtt{o}$, $\mathtt{luo}$ and $\mathtt{ol}$, whose runs end at open, and rejects $\lambda$, $\mathtt{oc}$ and $\mathtt{lo}$, whose runs end at closed, closed and locked.
+> **Example 5 (The door as a DFA)** Choosing the accepting states $F = {\mathopen{}\left\{\text{open}\right\}\mathclose{}}$ makes the door ([Example: The door as a state machine](../chapters/automata.llms.md#exm-door-machine)) a [DFA](#def-dfa), $D$, drawn in [Figure 2](#fig-door-dfa).
 >
-> [![The state diagram of the door again: three circles labeled locked, closed and open, with the same arrows and loops as before, and an arrow from below pointing to closed. Now the circle labeled open is a double circle.](../images/automata-door-dfa.png)](../images/automata-door-dfa.png "Figure 2: The door as a DFA whose one accepting state is open.")
+> [![The state diagram of the door again: three circles labeled locked, closed and open, with the same arrows and loops as before, and an arrow from below pointing to closed. Now the circle labeled open is a double circle.](../images/automata-door-dfa.svg)](../images/automata-door-dfa.svg "Figure 2: The door as a DFA whose one accepting state is open.")
 >
 > Figure 2: The door as a DFA whose one accepting state is open.
+
+> **NOTE:**
+>
+> **Example 6 (Strings that leave the door open)** The door [DFA](#def-dfa) $D$ of [Example 5](#exm-door-dfa) [accepts](#def-accept) the [strings](https://morrison-lab.github.io/mcs/chapters/recursion.html#def-string) after which the door is open:
+>
+> - it accepts $\mathtt{o}$, $\mathtt{luo}$, and $\mathtt{ol}$, whose [runs](../chapters/automata.llms.md#def-run) end at open;
+> - it rejects $\lambda$ and $\mathtt{oc}$, whose runs end at closed;
+> - it rejects $\mathtt{lo}$, whose run ends at locked.
 
 # 2 The language of a DFA
 
@@ -102,15 +132,15 @@ flowchart TB
 
 > **NOTE:**
 >
-> **Example 4 (Languages over a and b)** Let $\Sigma = {\mathopen{}\left\{\mathtt{a}, \mathtt{b}\right\}\mathclose{}}$. Each of these sets is a language ([Definition 3](#def-formal-language)) over $\Sigma$:
+> **Example 7 (Languages over a and b)** Let $\Sigma = {\mathopen{}\left\{\mathtt{a}, \mathtt{b}\right\}\mathclose{}}$. Each of these [sets](https://morrison-lab.github.io/mcs/chapters/sets.html#def-set) is a [language](#def-formal-language) over $\Sigma$:
 >
-> - the empty set $\emptyset$ ([Definition 15 in Sets (Mathematics for Computational Sciences)](https://morrison-lab.github.io/mcs/chapters/sets.html#def-empty-set)), which has no strings;
+> - the [empty set](https://morrison-lab.github.io/mcs/chapters/sets.html#def-empty-set) $\emptyset$, which has no [strings](https://morrison-lab.github.io/mcs/chapters/recursion.html#def-string);
 > - ${\mathopen{}\left\{\lambda\right\}\mathclose{}}$, which has one string, the empty string;
 > - ${\mathopen{}\left\{\mathtt{b}, \mathtt{ba}, \mathtt{baa}\right\}\mathclose{}}$, which has three strings;
-> - the set of strings with an even number of symbols, which is infinite;
+> - the set of strings with an [even](https://morrison-lab.github.io/mcs/chapters/sets.html#def-even-odd) number of symbols, which is infinite;
 > - $\Sigma^*$ itself.
 >
-> The first two are different languages: $\emptyset$ has no elements, and ${\mathopen{}\left\{\lambda\right\}\mathclose{}}$ has one.
+> So $\emptyset$ and ${\mathopen{}\left\{\lambda\right\}\mathclose{}}$ are different languages.
 
 > **NOTE:**
 >
@@ -122,7 +152,7 @@ flowchart TB
 
 > **NOTE:**
 >
-> **Example 5 (The language of the door)** The language ([Definition 4](#def-automaton-language)) $L(D)$ of the door DFA ([Example 3](#exm-door-dfa)) is the set of strings over ${\mathopen{}\left\{\mathtt{o}, \mathtt{c}, \mathtt{l}, \mathtt{u}\right\}\mathclose{}}$ after which the door is open. So $\mathtt{o}, \mathtt{luo}, \mathtt{ol} \in L(D)$ and $\lambda, \mathtt{oc}, \mathtt{lo} \notin L(D)$. Every string in $L(D)$ contains an $\mathtt{o}$, since a run starts at closed, and the only arrow into open from another state is labeled $\mathtt{o}$. The converse fails: $\mathtt{oc}$ contains an $\mathtt{o}$ but is not in $L(D)$.
+> **Example 8 (The language of the door)** The language ([Definition 4](#def-automaton-language)) $L(D)$ of the door DFA ([Example 5](#exm-door-dfa)) is the set of strings over ${\mathopen{}\left\{\mathtt{o}, \mathtt{c}, \mathtt{l}, \mathtt{u}\right\}\mathclose{}}$ after which the door is open. So $\mathtt{o}, \mathtt{luo}, \mathtt{ol} \in L(D)$ and $\lambda, \mathtt{oc}, \mathtt{lo} \notin L(D)$. Every string in $L(D)$ contains an $\mathtt{o}$, since a run starts at closed, and the only arrow into open from another state is labeled $\mathtt{o}$. The converse fails: $\mathtt{oc}$ contains an $\mathtt{o}$ but is not in $L(D)$.
 
 > **NOTE:**
 >
@@ -164,7 +194,7 @@ flowchart TB
 
 > **NOTE:**
 >
-> **Example 6 (The dead state of the checker)** In the DFA $A$ of [Example 1](#exm-pairs-dfa), $q_2$ is a dead state ([Definition 5](#def-dead-state)): it is not accepting, and both of its arrows lead back to it. Once a run ([Definition: Run](../chapters/automata.llms.md#def-run)) reaches $q_2$, every later state of the run is $q_2$, so the run ends at $q_2$ and $A$ rejects the string. For example, $A$ rejects every string that starts with $\mathtt{aa}$, whatever comes after it.
+> **Example 9 (The dead state of the checker)** In the DFA $A$ of [Example 1](#exm-pairs-dfa), $q_2$ is a dead state ([Definition 5](#def-dead-state)): it is not accepting, and both of its arrows lead back to it. Once a run ([Definition: Run](../chapters/automata.llms.md#def-run)) reaches $q_2$, every later state of the run is $q_2$, so the run ends at $q_2$ and $A$ rejects the string. For example, $A$ rejects every string that starts with $\mathtt{aa}$, whatever comes after it.
 
 > **NOTE:**
 >
@@ -198,11 +228,22 @@ flowchart TB
 
 > **NOTE:**
 >
-> **Example 7 (The strings that fail the check)** Swapping the accepting states of the DFA $A$ of [Example 1](#exm-pairs-dfa) gives the DFA $A'$ of [Figure 3](#fig-pairs-complement), whose accepting states are $q_1$ and $q_2$. By [Theorem 2](#thm-complement-dfa) and [Theorem 1](#thm-pairs-language), $A'$ accepts exactly the strings in which some $\mathtt{a}$ is not immediately followed by a $\mathtt{b}$: those with two $\mathtt{a}$s in a row, and those that end in $\mathtt{a}$. It accepts $\mathtt{aab}$ and $\mathtt{ba}$ and rejects $\mathtt{abab}$ and $\lambda$. In $A'$, the state $q_2$ is no longer a dead state ([Definition 5](#def-dead-state)), since it is accepting.
+> **Example 10 (Swapping the accepting states of the checker)** Swapping the accepting states of the [DFA](#def-dfa) $A$ of [Example 1](#exm-pairs-dfa) gives the DFA $A'$ of [Figure 3](#fig-pairs-complement), whose accepting states are $q_1$ and $q_2$.
 >
-> [![The same three circles and arrows as the checker A: an arrow from the left points to q0, q0 has a loop labeled b, arrows labeled a and b go from q0 to q1 and back, an arrow labeled a goes from q1 to q2, and q2 has a loop labeled a,b. Now q0 is a single circle, and q1 and q2 are double circles.](../images/automata-pairs-complement.png)](../images/automata-pairs-complement.png "Figure 3: The DFA A', which accepts the strings that A rejects.")
+> [![The same three circles and arrows as the checker A: an arrow from the left points to q0, q0 has a loop labeled b, arrows labeled a and b go from q0 to q1 and back, an arrow labeled a goes from q1 to q2, and q2 has a loop labeled a,b. Now q0 is a single circle, and q1 and q2 are double circles.](../images/automata-pairs-complement.svg)](../images/automata-pairs-complement.svg "Figure 3: The DFA A', which accepts the strings that A rejects.")
 >
 > Figure 3: The DFA $A'$, which accepts the strings that $A$ rejects.
+
+> **NOTE:**
+>
+> **Example 11 (The strings that fail the check)** Let $A'$ be the [DFA](#def-dfa) of [Figure 3](#fig-pairs-complement), which is the DFA $A$ of [Example 1](#exm-pairs-dfa) with its accepting states swapped. By [the theorem on swapping](#thm-complement-dfa) and [the language of](#thm-pairs-language) $A$, $A'$ [accepts](#def-accept) exactly the [strings](https://morrison-lab.github.io/mcs/chapters/recursion.html#def-string) in which some $\mathtt{a}$ is not immediately followed by a $\mathtt{b}$:
+>
+> - those with two $\mathtt{a}$s in a row, such as $\mathtt{aab}$;
+> - those that end in $\mathtt{a}$, such as $\mathtt{ba}$.
+>
+> $A'$ rejects $\mathtt{abab}$ and $\lambda$.
+>
+> In $A'$, the state $q_2$ is not a [dead state](#def-dead-state), since it is accepting.
 
 # 4 Designing a DFA
 
@@ -214,47 +255,89 @@ flowchart TB
 
 > **NOTE:**
 >
-> *Solution 2*. Read from left to right, a numeral goes through at most four stages, and a string that is not a numeral can go wrong along the way. Give the DFA one state for each thing it has to remember:
+> *Solution 2*. [Figure 4](#fig-numeral) draws a [DFA](#def-dfa) whose [language](#def-automaton-language) is the [set](https://morrison-lab.github.io/mcs/chapters/sets.html#def-set) of numerals.
 >
-> - $n_0$: nothing has been read yet;
-> - $n_1$: one or more $\mathtt{d}$s and nothing else, which is a numeral, so $n_1$ is accepting;
-> - $n_2$: one or more $\mathtt{d}$s and then a point, which is not a numeral yet;
-> - $n_3$: one or more $\mathtt{d}$s, a point and one or more $\mathtt{d}$s, which is a numeral, so $n_3$ is accepting;
-> - $n_4$: the string has already gone wrong, which is a dead state ([Definition 5](#def-dead-state)).
->
-> A $\mathtt{d}$ moves $n_0$ to $n_1$ and $n_2$ to $n_3$, and keeps $n_1$ at $n_1$ and $n_3$ at $n_3$. A point moves $n_1$ to $n_2$. A point anywhere else goes wrong: at the start, right after another point, or after the digits that follow a point. [Figure 4](#fig-numeral) draws this DFA. For example, its run ([Definition: Run](../chapters/automata.llms.md#def-run)) on $\mathtt{dd.d}$ is $n_0, n_1, n_1, n_2, n_3$, which ends at an accepting state, and its run on $\mathtt{d.}$ is $n_0, n_1, n_2$, which does not.
->
-> [![Five circles. Four of them are in a row labeled n0, n1, n2 and n3, and n4 is below the middle of the row. An arrow from the left, starting at no circle, points to n0. Arrows go from n0 to n1 labeled d, from n1 to n2 labeled with a point, and from n2 to n3 labeled d. n1 and n3 are double circles, and each has a loop labeled d. Arrows labeled with a point go from n0, n2 and n3 down to n4, and n4 has a loop labeled d and point.](../images/automata-numeral.png)](../images/automata-numeral.png "Figure 4: A DFA whose language is the set of numerals.")
+> [![Five circles. Four of them are in a row labeled n0, n1, n2 and n3, and n4 is below the middle of the row. An arrow from the left, starting at no circle, points to n0. Arrows go from n0 to n1 labeled d, from n1 to n2 labeled with a point, and from n2 to n3 labeled d. n1 and n3 are double circles, and each has a loop labeled d. Arrows labeled with a point go from n0, n2 and n3 down to n4, and n4 has a loop labeled d and point.](../images/automata-numeral.svg)](../images/automata-numeral.svg "Figure 4: A DFA whose language is the set of numerals.")
 >
 > Figure 4: A DFA whose language is the set of numerals.
 
 > **NOTE:**
 >
-> *Remark 1* (Designing a DFA). [Solution 2](#sol-decimal-numeral) follows a method that works for many languages ([Definition 3](#def-formal-language)):
+> **Example 12 (The states of the numeral checker)** The [DFA](#def-dfa) of [Figure 4](#fig-numeral) has one state for each case to remember about the symbols read so far, where $\mathtt{d}$ stands for any digit:
 >
-> 1.  Read a string from left to right, and ask what has to be remembered about the part read so far to decide the rest.
-> 2.  Make one state for each different thing to remember, and add a dead state ([Definition 5](#def-dead-state)) if a string can go wrong in a way that no later input repairs.
-> 3.  Make a state accepting when the part read so far, on its own, is in the language.
-> 4.  For each state and each input, decide which state the input leads to.
-> 5.  Check the DFA on short strings that should be accepted and on short strings that should be rejected.
->
-> A DFA has finitely many states, so this works only when finitely many things need to be remembered.
+> - $n_0$: nothing has been read yet;
+> - $n_1$, accepting: one or more $\mathtt{d}$s, a numeral;
+> - $n_2$: one or more $\mathtt{d}$s and then a point;
+> - $n_3$, accepting: digits on both sides of one point, a numeral;
+> - $n_4$: the [string](https://morrison-lab.github.io/mcs/chapters/recursion.html#def-string) has already gone wrong, so $n_4$ is a [dead state](#def-dead-state).
 
 > **NOTE:**
 >
-> **Example 8 (Counting 0s modulo 3)** Consider the strings over ${\mathopen{}\left\{\mathtt{0}, \mathtt{1}\right\}\mathclose{}}$ whose number of $\mathtt{0}$s leaves remainder 2 when it is divided by 3: 2, 5, 8, and so on. To design a DFA ([Definition 1](#def-dfa)) whose language is this set of strings, it is enough to remember the remainder of the number of $\mathtt{0}$s read so far when it is divided by 3. So the DFA $T$ of [Figure 5](#fig-zeros-mod-3) has three states, $t_0$, $t_1$ and $t_2$, with $t_k$ standing for “the remainder is $k$”. A $\mathtt{1}$ does not change the count, so it keeps each state where it is. A $\mathtt{0}$ adds one to the count, so it moves $t_0$ to $t_1$, $t_1$ to $t_2$, and $t_2$ back to $t_0$. The initial state is $t_0$, since no $\mathtt{0}$s have been read, and $t_2$ is the one accepting state.
+> **Example 13 (The arrows of the numeral checker)** In the [DFA](#def-dfa) of [Figure 4](#fig-numeral), a $\mathtt{d}$ moves $n_0$ to $n_1$ and $n_2$ to $n_3$. It keeps $n_1$ at $n_1$ and $n_3$ at $n_3$.
 >
-> The run ([Definition: Run](../chapters/automata.llms.md#def-run)) of $T$ on $\mathtt{1001}$ is $t_0, t_0, t_1, t_2, t_2$, so $T$ accepts that string, which has two $\mathtt{0}$s. The run on $\mathtt{0100}$ is $t_0, t_1, t_1, t_2, t_0$, so $T$ rejects it, since it has three $\mathtt{0}$s. $T$ rejects $\lambda$, which has no $\mathtt{0}$s, and accepts $\mathtt{00000}$, which has five. No state of $T$ is a dead state ([Definition 5](#def-dead-state)), since $\delta(t_k, \mathtt{0})$ is a different state from $t_k$ for each $k$.
+> A point moves $n_1$ to $n_2$. A point goes wrong, and leads to $n_4$, in three cases:
 >
-> [![Three circles at the corners of a triangle: t0 at the bottom left, t1 at the top and t2 at the bottom right. An arrow from the left, starting at no circle, points to t0. t2 is a double circle. Each circle has a loop labeled 1. Arrows labeled 0 go from t0 to t1, from t1 to t2, and from t2 to t0.](../images/automata-zeros-mod-3.png)](../images/automata-zeros-mod-3.png "Figure 5: The DFA T, which accepts the strings whose number of \mathtt{0}s leaves remainder 2 when divided by 3.")
+> - at the start, from $n_0$;
+> - right after another point, from $n_2$;
+> - after the digits that follow a point, from $n_3$.
 >
-> Figure 5: The DFA $T$, which accepts the strings whose number of $\mathtt{0}$s leaves remainder 2 when divided by 3.
+> From $n_4$, both inputs lead back to $n_4$.
+
+> **NOTE:**
+>
+> **Example 14 (Two runs of the numeral checker)** The [DFA](#def-dfa) of [Figure 4](#fig-numeral) has these two [runs](../chapters/automata.llms.md#def-run):
+>
+> - on $\mathtt{dd.d}$, the run is $n_0, n_1, n_1, n_2, n_3$. It ends at an accepting state, so the DFA [accepts](#def-accept) $\mathtt{dd.d}$.
+> - on $\mathtt{d.}$, the run is $n_0, n_1, n_2$. It ends at a state that is not accepting, so the DFA rejects $\mathtt{d.}$.
+
+> **NOTE:**
+>
+> *Remark 1* (Designing a DFA). [Example 12](#exm-numeral-states) and [Example 13](#exm-numeral-arrows) follow a method that works for many [languages](#def-formal-language):
+>
+> 1.  Ask what about the part read so far matters for the rest.
+> 2.  Make one state for each case, and a [dead state](#def-dead-state) if a [string](https://morrison-lab.github.io/mcs/chapters/recursion.html#def-string) can go wrong for good.
+> 3.  Accept when the part read so far is in the language.
+> 4.  Choose the next state for each state and input.
+> 5.  Check the [DFA](#def-dfa) on short strings that it should accept, and on short strings that it should reject.
+
+> **NOTE:**
+>
+> *Remark 2* (The method needs finitely many cases). A [DFA](#def-dfa) has finitely many states. So the method of [Remark 1](#rem-design-states) works only when finitely many cases have to be remembered.
+
+> **NOTE:**
+>
+> **Example 15 (Counting 0s modulo 3)** Consider the [strings](https://morrison-lab.github.io/mcs/chapters/recursion.html#def-string) over ${\mathopen{}\left\{\mathtt{0}, \mathtt{1}\right\}\mathclose{}}$ whose number of $\mathtt{0}$s has [remainder](https://morrison-lab.github.io/mcs/chapters/divisibility.html#def-remainder) 2 when it is divided by 3. A [DFA](#def-dfa) $T$ for this [language](#def-formal-language) only has to remember one remainder, so it has three states:
+>
+> - $t_0$: the number of $\mathtt{0}$s read so far has remainder 0;
+> - $t_1$: it has remainder 1;
+> - $t_2$: it has remainder 2.
+>
+> The initial state is $t_0$, since no $\mathtt{0}$s have been read at the start. The one accepting state is $t_2$.
+
+> **NOTE:**
+>
+> **Example 16 (The arrows of the remainder counter)** [Figure 5](#fig-zeros-mod-3) draws the [DFA](#def-dfa) $T$ of [Example 15](#exm-zeros-mod-3). A $\mathtt{1}$ keeps each state where it is, and a $\mathtt{0}$ adds one to the count.
+>
+> [![Three circles at the corners of a triangle: t0 at the bottom left, t1 at the top and t2 at the bottom right. An arrow from the left, starting at no circle, points to t0. t2 is a double circle. Each circle has a loop labeled 1. Arrows labeled 0 go from t0 to t1, from t1 to t2, and from t2 to t0.](../images/automata-zeros-mod-3.svg)](../images/automata-zeros-mod-3.svg "Figure 5: The machine T, which counts \mathtt{0}s modulo 3.")
+>
+> Figure 5: The machine $T$, which counts $\mathtt{0}$s modulo 3.
+
+> **NOTE:**
+>
+> **Example 17 (Runs of the remainder counter)** The [DFA](#def-dfa) $T$ of [Figure 5](#fig-zeros-mod-3) has these [runs](../chapters/automata.llms.md#def-run):
+>
+> - on $\mathtt{1001}$, with two $\mathtt{0}$s, the run is $t_0, t_0, t_1, t_2, t_2$, so $T$ [accepts](#def-accept) it;
+> - on $\mathtt{0100}$, with three $\mathtt{0}$s, the run is $t_0, t_1, t_1, t_2, t_0$, so $T$ rejects it.
+>
+> $T$ rejects $\lambda$, which has no $\mathtt{0}$s, and accepts $\mathtt{00000}$, which has five.
+>
+> No state of $T$ is a [dead state](#def-dead-state), since a $\mathtt{0}$ moves each state to a different one.
 
 # 5 Counting the states a language needs
 
 > **NOTE:**
 >
-> **Exercise 3 (Telling two rejected strings apart)** The [DFA](#def-dfa) $T$ of [Example 8](#exm-zeros-mod-3) [accepts](#def-accept) the [strings](https://morrison-lab.github.io/mcs/chapters/recursion.html#def-string) whose number of $\mathtt{0}$s has remainder 2 when it is divided by 3. It rejects both $\mathtt{0}$ and $\mathtt{1}$. For a string $z$, let $\mathtt{0}z$ be the string $\mathtt{0}$ followed by $z$, and let $\mathtt{1}z$ be the string $\mathtt{1}$ followed by $z$.
+> **Exercise 3 (Telling two rejected strings apart)** The [DFA](#def-dfa) $T$ of [Example 15](#exm-zeros-mod-3) [accepts](#def-accept) the [strings](https://morrison-lab.github.io/mcs/chapters/recursion.html#def-string) whose number of $\mathtt{0}$s has remainder 2 when it is divided by 3. It rejects both $\mathtt{0}$ and $\mathtt{1}$. For a string $z$, let $\mathtt{0}z$ be the string $\mathtt{0}$ followed by $z$, and let $\mathtt{1}z$ be the string $\mathtt{1}$ followed by $z$.
 >
 > Find a string $z$ such that $T$ accepts exactly one of $\mathtt{0}z$ and $\mathtt{1}z$.
 
@@ -270,7 +353,7 @@ flowchart TB
 
 > **NOTE:**
 >
-> **Example 9 (Three strings, distinguishable in pairs)** Let $Z$ be the [language of the DFA](#def-automaton-language) $T$ of [Example 8](#exm-zeros-mod-3). Every two of $\lambda$, $\mathtt{0}$, and $\mathtt{00}$ are [distinguishable](#def-distinguishable) by $Z$:
+> **Example 18 (Three strings, distinguishable in pairs)** Let $Z$ be the [language of the DFA](#def-automaton-language) $T$ of [Example 15](#exm-zeros-mod-3). Every two of $\lambda$, $\mathtt{0}$, and $\mathtt{00}$ are [distinguishable](#def-distinguishable) by $Z$:
 >
 > |     $u$      |      $v$      |     $z$      | $u z \in Z$?     | $v z \in Z$?       |
 > |:------------:|:-------------:|:------------:|:-----------------|:-------------------|
@@ -282,11 +365,11 @@ flowchart TB
 
 > **NOTE:**
 >
-> **Example 10 (Two strings that are not distinguishable)** The strings $\mathtt{0}$ and $\mathtt{0000}$ are not [distinguishable](#def-distinguishable) by $Z$, the [language of the DFA](#def-automaton-language) $T$. Let $z \in {\mathopen{}\left\{\mathtt{0}, \mathtt{1}\right\}\mathclose{}}^*$. Then $\mathtt{0000} z$ has three more $\mathtt{0}$s than $\mathtt{0} z$, so the two numbers of $\mathtt{0}$s have the same remainder when they are divided by 3. So $\mathtt{0} z$ and $\mathtt{0000} z$ are both in $Z$ or both not in $Z$.
+> **Example 19 (Two strings that are not distinguishable)** The strings $\mathtt{0}$ and $\mathtt{0000}$ are not [distinguishable](#def-distinguishable) by $Z$, the [language of the DFA](#def-automaton-language) $T$. Let $z \in {\mathopen{}\left\{\mathtt{0}, \mathtt{1}\right\}\mathclose{}}^*$. Then $\mathtt{0000} z$ has three more $\mathtt{0}$s than $\mathtt{0} z$, so the two numbers of $\mathtt{0}$s have the same remainder when they are divided by 3. So $\mathtt{0} z$ and $\mathtt{0000} z$ are both in $Z$ or both not in $Z$.
 
 > **NOTE:**
 >
-> **Exercise 4 (The end states of three strings)** [Example 9](#exm-distinguishable) shows that every two of the strings $\lambda$, $\mathtt{0}$, and $\mathtt{00}$ are [distinguishable](#def-distinguishable).
+> **Exercise 4 (The end states of three strings)** [Example 18](#exm-distinguishable) shows that every two of the strings $\lambda$, $\mathtt{0}$, and $\mathtt{00}$ are [distinguishable](#def-distinguishable).
 >
 > At which state does the [DFA](#def-dfa) $T$ of [Figure 5](#fig-zeros-mod-3) end on each of the three strings?
 
@@ -299,7 +382,7 @@ flowchart TB
 > **Theorem 3 (If a DFA’s language distinguishes two strings, their end states are different)** Let $M = (S, \Sigma, \delta, s_0, F)$ be a [DFA](#def-dfa), and let $u$ and $v$ be two strings that are [distinguishable](#def-distinguishable) by the [language of](#def-automaton-language) $M$. Then the states that $M$ reaches on $u$ and $v$ are different:
 >
 > $$\delta^*(s_0, u) \ne \delta^*(s_0, v).
-> \tag{1}$$
+> \tag{3}$$
 
 > **NOTE:**
 >
@@ -313,20 +396,20 @@ flowchart TB
 
 > **NOTE:**
 >
-> **Exercise 5 (A smaller machine for the same job)** A programmer wants a [DFA](#def-dfa) with only two states that has the same [language](#def-automaton-language) as the DFA $T$ of [Example 8](#exm-zeros-mod-3).
+> **Exercise 5 (A smaller machine for the same job)** A programmer wants a [DFA](#def-dfa) with only two states that has the same [language](#def-automaton-language) as the DFA $T$ of [Example 15](#exm-zeros-mod-3).
 >
 > Explain why no such DFA exists, using the strings $\lambda$, $\mathtt{0}$, and $\mathtt{00}$.
 
 > **NOTE:**
 >
-> *Solution 5*. Suppose, for [contradiction](https://morrison-lab.github.io/mcs/chapters/contrapositive-contradiction.html#def-proof-by-contradiction), that a [DFA](#def-dfa) with two states has the same [language](#def-automaton-language) as $T$. By the pigeonhole principle ([Theorem 9 in Counting (Mathematics for Computational Sciences)](https://morrison-lab.github.io/mcs/chapters/counting.html#thm-pigeonhole)), the DFA reaches the same state on two of the three strings. By [Example 9](#exm-distinguishable), those two strings are [distinguishable](#def-distinguishable) by its language. So by [Theorem 3](#thm-distinguishable-states), the DFA reaches different states on them, which is a contradiction.
+> *Solution 5*. Suppose, for [contradiction](https://morrison-lab.github.io/mcs/chapters/contrapositive-contradiction.html#def-proof-by-contradiction), that a [DFA](#def-dfa) with two states has the same [language](#def-automaton-language) as $T$. By the pigeonhole principle ([Theorem 9 in Counting (Mathematics for Computational Sciences)](https://morrison-lab.github.io/mcs/chapters/counting.html#thm-pigeonhole)), the DFA reaches the same state on two of the three strings. By [Example 18](#exm-distinguishable), those two strings are [distinguishable](#def-distinguishable) by its language. So by [Theorem 3](#thm-distinguishable-states), the DFA reaches different states on them, which is a contradiction.
 
 > **NOTE:**
 >
 > **Corollary 1 (A DFA has at least as many states as strings that its language distinguishes in pairs)** Let $M$ be a [DFA](#def-dfa) with set of states $S$, and suppose that every two of $n$ given strings are [distinguishable](#def-distinguishable) by the [language of](#def-automaton-language) $M$. Then by [Theorem 3](#thm-distinguishable-states), $M$ has at least $n$ states:
 >
 > $${\mathopen{}\left|S\right|\mathclose{}} \ge n.
-> \tag{2}$$
+> \tag{4}$$
 
 > **NOTE:**
 >
@@ -334,7 +417,7 @@ flowchart TB
 
 > **NOTE:**
 >
-> **Example 11 (Three states are the fewest for counting modulo 3)** By [Example 9](#exm-distinguishable), every two of the strings $\lambda$, $\mathtt{0}$, and $\mathtt{00}$ are [distinguishable](#def-distinguishable) by the [language of](#def-automaton-language) $T$. So by [Corollary 1](#cor-fewest-states), every [DFA](#def-dfa) with this [language](#def-formal-language) has at least three states. The DFA $T$ has exactly three, so no DFA with the same language has fewer states than $T$.
+> **Example 20 (Three states are the fewest for counting modulo 3)** By [Example 18](#exm-distinguishable), every two of the strings $\lambda$, $\mathtt{0}$, and $\mathtt{00}$ are [distinguishable](#def-distinguishable) by the [language of](#def-automaton-language) $T$. So by [Corollary 1](#cor-fewest-states), every [DFA](#def-dfa) with this [language](#def-formal-language) has at least three states. The DFA $T$ has exactly three, so no DFA with the same language has fewer states than $T$.
 
 > **NOTE:**
 >
