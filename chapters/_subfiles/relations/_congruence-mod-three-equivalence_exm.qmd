@@ -1,0 +1,16 @@
+::: {#exm-congruence-mod-three-equivalence}
+#### Congruence modulo 3 is an equivalence relation
+
+Two [integers](@mcs:def-integers) are [congruent modulo $3$](@mcs:def-congruence)
+exactly when they have the same [remainder](@mcs:def-remainder) modulo $3$,
+that is, when they are in the same one of the sets $R_0$, $R_1$, and $R_2$ of @exm-congruence-mod-three-classes.
+The [Fundamental theorem of equivalence relations](#thm-fundamental-equivalence) theorem then says that
+congruence modulo $3$ is the only [equivalence relation](#def-equivalence-relation) whose [classes](#def-equivalence-class) are $R_0$, $R_1$, and $R_2$:
+
+$$
+[0] = R_0, \quad [1] = R_1, \quad [2] = R_2.
+$$ {#eq-mod-three-class-names}
+
+<!-- no-figure: the example applies a theorem to three sets that are already given -->
+
+:::

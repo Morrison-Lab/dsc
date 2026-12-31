@@ -1,0 +1,19 @@
+::: {#exm-same-length-graph}
+#### Drawing "has the same length as"
+
+@fig-same-length draws the [equivalence relation](#def-equivalence-relation) $\sim$ of @exm-same-length on the set $K$ of @exr-same-length.
+Each word has an arrow to itself, since $\sim$ is [reflexive](#def-reflexive).
+Each arrow between two words has a partner pointing back, since $\sim$ is [symmetric](#def-symmetric-relation).
+
+::: {#fig-same-length}
+
+![](../images/relations-same-length-graph.svg){fig-alt="A directed graph on the six words if, let, list, cond, cons, and define.
+Every word has an arrow to itself.
+The words list, cond, and cons form a triangle with arrows both ways along each side.
+No arrow joins any other pair of words." width="45%"}
+
+The [relation](@mcs:def-relation) "has the same length as" on $K$, drawn as a [directed graph](#def-relation-digraph).
+
+:::
+
+:::

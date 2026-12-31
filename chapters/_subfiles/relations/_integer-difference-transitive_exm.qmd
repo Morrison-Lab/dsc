@@ -1,0 +1,30 @@
+::: {#exm-integer-difference-transitive}
+#### An integer difference: transitive
+
+Let $\sim$ be the [relation](@mcs:def-relation) of @exm-integer-difference,
+where $x \sim y$ when $x - y$ is an [integer](@mcs:def-integers).
+
+**[Transitive](#def-transitive).**
+Suppose $x \sim y$ and $y \sim z$,
+so $x - y = m$ and $y - z = n$ for some integers $m$ and $n$.
+Then
+
+$$
+\ba
+x - z
+&= (x - y) + (y - z)
+&& \text{(the } y \text{ terms cancel)}
+\\
+&= m + n.
+&& \text{(} x - y = m \text{ and } y - z = n \text{)}
+\ea
+$$ {#eq-integer-difference-transitive}
+
+The number $m + n$ is an integer, so $x \sim z$.
+
+Since $\sim$ is also [reflexive and symmetric](#exm-integer-difference-equivalence),
+$\sim$ is an [equivalence relation](#def-equivalence-relation).
+
+<!-- no-figure: the example is a proof about all real numbers, so there is nothing to plot -->
+
+:::

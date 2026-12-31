@@ -25,15 +25,7 @@ The definition of the composition of relations follows the standard one cited wi
 The exercises, the other examples and the proofs are new.
 :::
 
-# Inverses and composition {#sec-inverse-composition}
-
-{{< include _subfiles/relations/_grandparent_exr.qmd >}}
-
-{{< slidebreak >}}
-
-{{< include _subfiles/relations/_grandparent_sol.qmd >}}
-
-{{< slidebreak >}}
+# Inverse relations {#sec-inverse-composition}
 
 {{< include _subfiles/relations/_inverse-relation_def.qmd >}}
 
@@ -43,11 +35,15 @@ The exercises, the other examples and the proofs are new.
 
 {{< slidebreak >}}
 
-{{< include _subfiles/relations/_inverse-relation_exm.qmd >}}
+{{< include _subfiles/relations/_inverse-parent_exm.qmd >}}
 
 {{< slidebreak >}}
 
 {{< include _subfiles/relations/_inverse-relation-figure_exm.qmd >}}
+
+{{< slidebreak >}}
+
+{{< include _subfiles/relations/_inverse-relation_exm.qmd >}}
 
 {{< slidebreak >}}
 
@@ -60,6 +56,14 @@ The exercises, the other examples and the proofs are new.
 {{< slidebreak >}}
 
 {{< include _subfiles/relations/_symmetric-inverse_thm.qmd >}}
+
+# Composition of relations {#sec-relation-composition}
+
+{{< include _subfiles/relations/_grandparent_exr.qmd >}}
+
+{{< slidebreak >}}
+
+{{< include _subfiles/relations/_grandparent_sol.qmd >}}
 
 {{< slidebreak >}}
 
@@ -77,6 +81,10 @@ The exercises, the other examples and the proofs are new.
 
 {{< slidebreak >}}
 
+{{< include _subfiles/relations/_siblings-composition_exm.qmd >}}
+
+{{< slidebreak >}}
+
 {{< include _subfiles/relations/_bus-stops_exr.qmd >}}
 
 {{< slidebreak >}}
@@ -90,6 +98,14 @@ The exercises, the other examples and the proofs are new.
 {{< slidebreak >}}
 
 {{< include _subfiles/relations/_relation-power_exm.qmd >}}
+
+{{< slidebreak >}}
+
+{{< include _subfiles/relations/_beats-cube_exm.qmd >}}
+
+{{< slidebreak >}}
+
+{{< include _subfiles/relations/_parent-power_exm.qmd >}}
 
 {{< slidebreak >}}
 

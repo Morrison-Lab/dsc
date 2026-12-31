@@ -1,0 +1,32 @@
+::: {#exm-even-difference-transitive}
+#### An even difference: transitive
+
+In @exm-even-difference, $a \sim b$ when $a - b$ is [even](@mcs:def-even-odd).
+
+**[Transitive](#def-transitive).**
+Suppose $a \sim b$ and $b \sim c$,
+so $a - b = 2j$ and $b - c = 2k$ for some [integers](@mcs:def-integers) $j$ and $k$.
+Then
+
+$$
+\ba
+a - c
+&= (a - b) + (b - c)
+&& \text{(the } b \text{ terms cancel)}
+\\
+&= 2j + 2k
+&& \text{(} a - b = 2j \text{ and } b - c = 2k \text{)}
+\\
+&= 2(j + k).
+&& \text{(distributive law)}
+\ea
+$$ {#eq-even-difference-transitive}
+
+The number $j + k$ is an integer, so $a \sim c$.
+
+Since $\sim$ is also [reflexive and symmetric](#exm-equivalence-relation),
+$\sim$ is an [equivalence relation](#def-equivalence-relation).
+
+<!-- no-figure: the example is a proof about all integers, so there is nothing to plot -->
+
+:::

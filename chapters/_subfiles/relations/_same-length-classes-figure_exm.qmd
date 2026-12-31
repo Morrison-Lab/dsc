@@ -10,7 +10,7 @@ A dashed line goes around each of the four [classes](#def-equivalence-class) fro
 Every word has a loop.
 The words list, cond, and cons form a triangle with arrows both ways along each side.
 No arrow joins any other pair of words.
-Dashed ovals enclose the four classes: if alone, let alone, define alone, and the triangle of list, cond, and cons." width="55%"}
+Dashed ovals enclose the four classes: if alone, let alone, define alone, and the triangle of list, cond, and cons." width="50%"}
 
 The [relation](@mcs:def-relation) "has the same length as" on $K$, with each of its four [equivalence classes](#def-equivalence-class) circled.
 

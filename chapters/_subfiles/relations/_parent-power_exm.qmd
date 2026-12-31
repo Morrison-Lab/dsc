@@ -1,0 +1,14 @@
+::: {#exm-parent-power}
+#### Powers of "is a parent of"
+
+For the [relation](@mcs:def-relation) $P$ of @exm-parent,
+the [power](#def-relation-power) $P^2$ is the grandparent relation of @exm-relation-composition.
+The power $P^3$ is empty, since no one in the family $F$ has a great-grandchild in $F$:
+
+$$
+P^3 = \emptyset.
+$$ {#eq-parent-cube}
+
+<!-- no-figure: one of the powers has two pairs and the other has none, so there is little to plot -->
+
+:::

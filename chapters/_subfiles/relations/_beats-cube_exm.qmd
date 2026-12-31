@@ -1,0 +1,16 @@
+::: {#exm-beats-cube}
+#### The higher powers of "beats"
+
+For the [relation](@mcs:def-relation) $B$ of @exm-beats,
+the [power](#def-relation-power) $B^3 = B^2 \circ B$ relates each [element](@mcs:def-element) to itself:
+
+$$
+B^3 = \set{(\text{rock}, \text{rock}), (\text{paper}, \text{paper}), (\text{scissors}, \text{scissors})}.
+$$ {#eq-beats-cube}
+
+The reason is that following three arrows of @fig-beats leads back to the start.
+The next power, $B^3 \circ B$, is $B$ again, so the powers of $B$ repeat after every three steps.
+
+<!-- no-figure: the example computes a set of pairs by following arrows of the graph of $B$ -->
+
+:::

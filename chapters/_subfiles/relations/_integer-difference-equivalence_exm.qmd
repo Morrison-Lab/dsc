@@ -1,0 +1,16 @@
+::: {#exm-integer-difference-equivalence}
+#### An integer difference: reflexive and symmetric
+
+Let $\sim$ be the [relation](@mcs:def-relation) of @exm-integer-difference,
+where $x \sim y$ when $x - y$ is an [integer](@mcs:def-integers).
+
+**[Reflexive](#def-reflexive).**
+For every [real number](@mcs:def-real-numbers) $x$, $x - x = 0$, which is an integer, so $x \sim x$.
+
+**[Symmetric](#def-symmetric-relation).**
+Suppose $x \sim y$, so $x - y = n$ for some integer $n$.
+Then $y - x = -(x - y) = -n$, which is an integer, so $y \sim x$.
+
+<!-- no-figure: the example is a proof about all real numbers, so there is nothing to plot -->
+
+:::

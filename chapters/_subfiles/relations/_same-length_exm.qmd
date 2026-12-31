@@ -1,44 +1,21 @@
 ::: {#exm-same-length}
 #### Having the same length is an equivalence relation
 
-The relation $\sim$ of @exr-same-length is an equivalence relation (@def-equivalence-relation).
-Let $\lenf{a}$ denote the length of the word $a$, its number of letters,
-as for the length of a list (@mcs:def-list-length),
-so that $a \sim b$ means $\lenf{a} = \lenf{b}$.
+Let $\lenf{a}$ be the number of letters of the word $a$, as for the [length of a list](@mcs:def-list-length).
+In @exr-same-length, $a \sim b$ when $\lenf{a} = \lenf{b}$.
+This [relation](@mcs:def-relation) $\sim$ is an [equivalence relation](#def-equivalence-relation).
 
-**Reflexive.**
-For each word $a$, $\lenf{a} = \lenf{a}$, so $a \sim a$, <!-- check-tautological-equations: allow -->
-and $\sim$ is [reflexive](#def-reflexive).
+**[Reflexive](#def-reflexive).**
+For each word $a$, $\lenf{a} = \lenf{a}$, so $a \sim a$. <!-- check-tautological-equations: allow -->
 
-**Symmetric.**
-If $\lenf{a} = \lenf{b}$,
-then $\lenf{b} = \lenf{a}$,
-so $a \sim b$ implies $b \sim a$,
-and $\sim$ is [symmetric](#def-symmetric-relation).
+**[Symmetric](#def-symmetric-relation).**
+If $a \sim b$, then $\lenf{a} = \lenf{b}$,
+so $\lenf{b} = \lenf{a}$, and $b \sim a$.
 
-**Transitive.**
-If $\lenf{a} = \lenf{b}$ and $\lenf{b} = \lenf{c}$,
-then $\lenf{a} = \lenf{c}$ (@mds:thm-equal-trans),
-so $a \sim b$ and $b \sim c$ imply $a \sim c$,
-and $\sim$ is [transitive](#def-transitive).
+**[Transitive](#def-transitive).**
+If $a \sim b$ and $b \sim c$, then $\lenf{a} = \lenf{b}$ and $\lenf{b} = \lenf{c}$,
+so [$\lenf{a} = \lenf{c}$](@mds:thm-equal-trans), and $a \sim c$.
 
-@fig-same-length draws $\sim$ on the set $K$ of @exr-same-length as a [directed graph](#def-relation-digraph).
-The arrow from each word to itself shows that $\sim$ is reflexive,
-and each arrow between two words has a partner pointing back,
-since $\sim$ is symmetric.
-
-::: {#fig-same-length}
-
-![](../images/relations-same-length-graph.svg){fig-alt="A directed graph on the six words if, let, list, cond, cons, and define.
-Every word has an arrow to itself.
-The words list, cond, and cons form a triangle with arrows both ways along each side.
-No arrow joins any other pair of words." width="55%"}
-
-The [relation](@mcs:def-relation) "has the same length as" on $K$, drawn as a [directed graph](#def-relation-digraph).
-
-:::
-
-The relation $T$ of @exm-shares-letter is not an equivalence relation,
-since it is not transitive (@exm-transitive-or-not).
+<!-- no-figure: the example is a proof for all words, not a picture of a few -->
 
 :::
