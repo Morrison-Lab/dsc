@@ -14,7 +14,7 @@ It returns whether the DFA [accepts](#def-accept) the [string](@mcs:def-string) 
 (accepts? pairs-table 'q0 '(q0) (string->list "ba"))
 ```
 
-Of these three strings, the [DFA of `pairs-table`](#exm-pairs-dfa) rejects only `"ba"`.
+The [DFA of `pairs-table`](#exm-pairs-dfa) rejects the last string.
 
 <!-- no-figure: the example runs code, and its output shows the result -->
 
