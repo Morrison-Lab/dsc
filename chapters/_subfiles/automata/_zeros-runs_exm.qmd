@@ -9,7 +9,8 @@ The [DFA](#def-dfa) $T$ of @fig-zeros-mod-3 has these [runs](#def-run):
   so $T$ rejects it.
 
 $T$ rejects $\lambda$,
-which has no $\mathtt{0}$s, and accepts $\mathtt{00000}$,
+which has no $\mathtt{0}$s,
+and accepts $\mathtt{00000}$,
 which has five.
 
 No state of $T$ is a [dead state](#def-dead-state),

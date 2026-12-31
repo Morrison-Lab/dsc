@@ -1,9 +1,9 @@
 ::: {#rem-design-states}
 #### Designing a DFA
 
-@sol-decimal-numeral follows a method that works for many [languages](#def-formal-language):
+@exm-numeral-states and @exm-numeral-arrows follow a method that works for many [languages](#def-formal-language):
 
-1. Ask what to remember about the part read so far.
+1. Ask what about the part read so far matters for the rest.
 2. Make one state for each case,
    and a [dead state](#def-dead-state) if a [string](@mcs:def-string) can go wrong for good.
 3. Accept when the part read so far is in the language.

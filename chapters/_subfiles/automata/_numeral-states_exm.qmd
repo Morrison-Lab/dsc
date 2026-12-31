@@ -1,7 +1,8 @@
 ::: {#exm-numeral-states}
 #### The states of the numeral checker
 
-The [DFA](#def-dfa) of @fig-numeral has one state for each case to remember about the symbols read so far:
+The [DFA](#def-dfa) of @fig-numeral has one state for each case to remember about the symbols read so far,
+where $\mathtt{d}$ stands for any digit:
 
 - $n_0$: nothing has been read yet;
 - $n_1$, accepting: one or more $\mathtt{d}$s, a numeral;
