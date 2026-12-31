@@ -6,7 +6,7 @@ Roots, parents and children, leaves, subtrees, levels and height, counting edges
 
 Published
 
-Last modified: 2026-12-31 13:34:35 (PST)
+Last modified: 2026-12-31 13:45:09 (PST)
 
 > **NOTE:**
 >
@@ -27,11 +27,13 @@ Last modified: 2026-12-31 13:34:35 (PST)
 
 > **NOTE:**
 >
-> **Exercise 1 (Passing the news)** Eight members of a club, $a$, $b$, $c$, $d$, $e$, $f$, $g$ and $h$, pass news by phone. Member $a$ hears it first and calls $b$, $c$ and $d$. Then $b$ calls $e$ and $f$, $d$ calls $g$, and $g$ calls $h$. [Figure 1](#fig-phone) draws the calls, with each caller above the members it calls. How many calls does the news pass through on its way from $a$ to $h$, counting the call to $h$?
+> **Exercise 1 (Passing the news)** Eight members of a club, $a$ to $h$, pass news by phone. Member $a$ hears it first. [Figure 1](#fig-phone) draws the calls, with each caller above the members it calls.
 >
-> [![Eight labeled points in four rows, marked level 0 to level 3 on the right. Level 0 holds a. Level 1 holds b, c and d, each joined to a. Level 2 holds e and f, each joined to b, and g, joined to d. Level 3 holds h, joined to g.](../images/trees-phone.png)](../images/trees-phone.png "Figure 1: The calls of Exercise 1.")
+> [![Eight labeled points in four rows, marked level 0 to level 3 on the right. Level 0 holds a. Level 1 holds b, c, and d, each joined to a. Level 2 holds e and f, each joined to b, and g, joined to d. Level 3 holds h, joined to g.](../images/trees-phone.svg)](../images/trees-phone.svg "Figure 1: The calls that pass the news from a to the other seven members.")
 >
-> Figure 1: The calls of [Exercise 1](#exr-phone-calls).
+> Figure 1: The calls that pass the news from $a$ to the other seven members.
+>
+> How many calls does the news pass through from $a$ to $h$, counting the call to $h$?
 
 > **NOTE:**
 >
@@ -43,11 +45,19 @@ Last modified: 2026-12-31 13:34:35 (PST)
 
 > **NOTE:**
 >
-> **Example 1 (The phone tree)** The calls of [Exercise 1](#exr-phone-calls) form a graph ([Definition: Graph](../chapters/graphs.llms.md#def-graph-vertices-edges)) $C$, with the eight members as vertices and an edge for each call:
+> **Example 1 (The phone tree)** The calls of [Exercise 1](#exr-phone-calls) form a [graph](../chapters/graphs.llms.md#def-graph-vertices-edges) $C$, with the eight members as [vertices](../chapters/graphs.llms.md#def-graph-vertices-edges) and an [edge](../chapters/graphs.llms.md#def-graph-vertices-edges) for each call:
 >
-> $${\mathopen{}\left\{a, b\right\}\mathclose{}}, {\mathopen{}\left\{a, c\right\}\mathclose{}}, {\mathopen{}\left\{a, d\right\}\mathclose{}}, {\mathopen{}\left\{b, e\right\}\mathclose{}}, {\mathopen{}\left\{b, f\right\}\mathclose{}}, {\mathopen{}\left\{d, g\right\}\mathclose{}}, {\mathopen{}\left\{g, h\right\}\mathclose{}}.$$
+> $${\mathopen{}\left\{a, b\right\}\mathclose{}}, {\mathopen{}\left\{a, c\right\}\mathclose{}}, {\mathopen{}\left\{a, d\right\}\mathclose{}}, {\mathopen{}\left\{b, e\right\}\mathclose{}}, {\mathopen{}\left\{b, f\right\}\mathclose{}}, {\mathopen{}\left\{d, g\right\}\mathclose{}}, {\mathopen{}\left\{g, h\right\}\mathclose{}}.
+> \tag{1}$$
 >
-> $C$ is a tree ([Definition: Tree](../chapters/trees.llms.md#def-tree)). It is connected ([Definition: Connected graph](../chapters/walks.llms.md#def-connected)), since the news goes from $a$ to every member along calls, and two of those walks, one read backward, join any two members. It has no cycles, by [Lemma: A vertex of degree 1 is on no cycle](../chapters/trees.llms.md#lem-degree-one): take out $c$, $e$, $f$ and $h$, which have degree 1, then $b$ and $g$, then $a$, and $d$ is left with no edges. With $a$ as its root, $C$ is a rooted tree ([Definition 1](#def-rooted-tree)), the *phone tree*. [Figure 1](#fig-phone) draws it with the root at the top.
+> $C$ is a [tree](../chapters/trees.llms.md#def-tree). With $a$ as its root, $C$ is a [rooted tree](#def-rooted-tree), the *phone tree*. [Figure 1](#fig-phone) draws it with the root at the top.
+
+> **NOTE:**
+>
+> **Example 2 (Checking that the calls form a tree)** The [graph](../chapters/graphs.llms.md#def-graph-vertices-edges) $C$ of [Figure 1](#fig-phone) is a [tree](../chapters/trees.llms.md#def-tree) for two reasons.
+>
+> - $C$ is [connected](../chapters/walks.llms.md#def-connected). The news reaches every member from $a$ along calls, and two of those [walks](../chapters/walks.llms.md#def-walk), one read backward, lead from any member to any other.
+> - $C$ has no [cycles](../chapters/walks.llms.md#def-graph-cycle), by [Lemma: A vertex of degree 1 is on no cycle](../chapters/trees.llms.md#lem-degree-one). Take out $c$, $e$, $f$, and $h$, which have [degree](../chapters/graphs.llms.md#def-degree) 1. Then take out $b$ and $g$, and then $a$. Only $d$ is left, with no [edges](../chapters/graphs.llms.md#def-graph-vertices-edges).
 
 > **NOTE:**
 >
@@ -55,7 +65,7 @@ Last modified: 2026-12-31 13:34:35 (PST)
 
 > **NOTE:**
 >
-> **Example 2 (Parents in the phone tree)** In the phone tree ([Example 1](#exm-phone-tree)), the path from $a$ to $h$ is $a, d, g, h$, so the parent ([Definition 2](#def-tree-parent)) of $h$ is $g$. The path from $a$ to $b$ is $a, b$, so the parent of $b$ is $a$. The parent of each member other than $a$ is the member who called them.
+> **Example 3 (Parents in the phone tree)** In the phone tree ([Example 1](#exm-phone-tree)), the path from $a$ to $h$ is $a, d, g, h$, so the parent ([Definition 2](#def-tree-parent)) of $h$ is $g$. The path from $a$ to $b$ is $a, b$, so the parent of $b$ is $a$. The parent of each member other than $a$ is the member who called them.
 
 > **NOTE:**
 >
@@ -63,7 +73,7 @@ Last modified: 2026-12-31 13:34:35 (PST)
 
 > **NOTE:**
 >
-> **Example 3 (Children in the phone tree)** In the phone tree ([Example 1](#exm-phone-tree)),
+> **Example 4 (Children in the phone tree)** In the phone tree ([Example 1](#exm-phone-tree)),
 >
 > - the children ([Definition 3](#def-tree-child)) of $a$ are $b$, $c$ and $d$;
 > - the children of $b$ are $e$ and $f$;
@@ -91,7 +101,7 @@ Last modified: 2026-12-31 13:34:35 (PST)
 
 > **NOTE:**
 >
-> **Example 4 (Ancestors in the phone tree)**  
+> **Example 5 (Ancestors in the phone tree)**  
 >
 > In the phone tree ([Example 1](#exm-phone-tree)), the path from $a$ to $h$ is $a, d, g, h$, so the ancestors ([Definition 4](#def-ancestor)) of $h$ are $a$, $d$ and $g$. The root $a$ is an ancestor of every other vertex, and has no ancestors itself. The parent of a vertex is always one of its ancestors.
 >
@@ -107,7 +117,7 @@ Last modified: 2026-12-31 13:34:35 (PST)
 
 > **NOTE:**
 >
-> **Example 5 (Descendants in the phone tree)**  
+> **Example 6 (Descendants in the phone tree)**  
 >
 > In the phone tree ([Example 1](#exm-phone-tree)),
 >
@@ -125,7 +135,7 @@ Last modified: 2026-12-31 13:34:35 (PST)
 
 > **NOTE:**
 >
-> **Example 6 (Leaves of the phone tree)**  
+> **Example 7 (Leaves of the phone tree)**  
 >
 > The leaves ([Definition 6](#def-tree-leaf)) of the phone tree ([Example 1](#exm-phone-tree)) are $c$, $e$, $f$ and $h$, the members who call no one. In a rooted tree with only one vertex, the root is a leaf.
 >
@@ -141,7 +151,7 @@ Last modified: 2026-12-31 13:34:35 (PST)
 
 > **NOTE:**
 >
-> **Example 7 (Internal vertices of the phone tree)**  
+> **Example 8 (Internal vertices of the phone tree)**  
 >
 > The internal vertices ([Definition 7](#def-internal-vertex)) of the phone tree ([Example 1](#exm-phone-tree)) are $a$, $b$, $d$ and $g$, the members who call someone. Each vertex of a rooted tree is either a leaf ([Definition 6](#def-tree-leaf)) or an internal vertex, and not both.
 >
@@ -159,7 +169,7 @@ Last modified: 2026-12-31 13:34:35 (PST)
 
 > **NOTE:**
 >
-> **Example 8 (A subtree of the phone tree)** In the phone tree ([Example 1](#exm-phone-tree)), the subtree ([Definition 8](#def-subtree)) rooted at $d$ has the vertices $d$, $g$ and $h$ and the edges ${\mathopen{}\left\{d, g\right\}\mathclose{}}$ and ${\mathopen{}\left\{g, h\right\}\mathclose{}}$. It is the part of [Figure 1](#fig-phone) below $d$, together with $d$. The subtree rooted at a leaf, such as $c$, has one vertex and no edges, and the subtree rooted at $a$ is the whole phone tree.
+> **Example 9 (A subtree of the phone tree)** In the phone tree ([Example 1](#exm-phone-tree)), the subtree ([Definition 8](#def-subtree)) rooted at $d$ has the vertices $d$, $g$ and $h$ and the edges ${\mathopen{}\left\{d, g\right\}\mathclose{}}$ and ${\mathopen{}\left\{g, h\right\}\mathclose{}}$. It is the part of [Figure 1](#fig-phone) below $d$, together with $d$. The subtree rooted at a leaf, such as $c$, has one vertex and no edges, and the subtree rooted at $a$ is the whole phone tree.
 
 > **NOTE:**
 >
@@ -171,7 +181,7 @@ Last modified: 2026-12-31 13:34:35 (PST)
 
 > **NOTE:**
 >
-> **Example 9 (Levels in the phone tree)** In the phone tree ([Example 1](#exm-phone-tree)), as [Figure 1](#fig-phone) marks,
+> **Example 10 (Levels in the phone tree)** In the phone tree ([Example 1](#exm-phone-tree)), as [Figure 1](#fig-phone) marks,
 >
 > - the root $a$ is at level ([Definition 9](#def-tree-level)) 0;
 > - $b$, $c$ and $d$ are at level 1;
@@ -200,19 +210,23 @@ Last modified: 2026-12-31 13:34:35 (PST)
 
 > **NOTE:**
 >
-> **Example 10 (The height of the phone tree)** The phone tree ([Example 1](#exm-phone-tree)) has height ([Definition 10](#def-tree-height)) 3, since its deepest vertex, $h$, is at level 3 ([Example 9](#exm-tree-level)). The news reaches every member within three calls.
+> **Example 11 (The height of the phone tree)** The phone tree ([Example 1](#exm-phone-tree)) has height ([Definition 10](#def-tree-height)) 3, since its deepest vertex, $h$, is at level 3 ([Example 10](#exm-tree-level)). The news reaches every member within three calls.
 
 > **NOTE:**
 >
-> **Example 11 (Another root)** Suppose that $c$ hears the news first, and it travels along the same seven edges of the tree $C$ of [Example 1](#exm-phone-tree). Then $C$ with root $c$ is a different rooted tree ([Definition 1](#def-rooted-tree)), drawn in [Figure 6](#fig-phone-c).
+> **Example 12 (Another root)** Suppose that $c$ hears the news first, and that it travels along the same seven [edges](../chapters/graphs.llms.md#def-graph-vertices-edges) of the [tree](../chapters/trees.llms.md#def-tree) $C$ of [Example 1](#exm-phone-tree). Then $C$ with root $c$ is a different [rooted tree](#def-rooted-tree), drawn in [Figure 6](#fig-phone-c).
 >
-> - The parent ([Definition 2](#def-tree-parent)) of $a$ is now $c$, and $a$ has two children, $b$ and $d$.
-> - The path from $c$ to $h$ is $c, a, d, g, h$, so $h$ is at level ([Definition 9](#def-tree-level)) 4, and the height ([Definition 10](#def-tree-height)) is 4.
-> - The leaves ([Definition 6](#def-tree-leaf)) are $e$, $f$ and $h$, and $c$ is now an internal vertex.
->
-> [![The same eight points and seven edges as the phone tree, drawn with c at the top, marked level 0 to level 4 on the right. Level 0 holds c. Level 1 holds a, joined to c. Level 2 holds b and d, each joined to a. Level 3 holds e and f, each joined to b, and g, joined to d. Level 4 holds h, joined to g.](../images/trees-phone-c.png)](../images/trees-phone-c.png "Figure 6: The tree C with root c.")
+> [![The same eight points and seven edges as the phone tree, drawn with c at the top, marked level 0 to level 4 on the right. Level 0 holds c. Level 1 holds a, joined to c. Level 2 holds b and d, each joined to a. Level 3 holds e and f, each joined to b, and g, joined to d. Level 4 holds h, joined to g.](../images/trees-phone-c.svg)](../images/trees-phone-c.svg "Figure 6: The tree C with root c.")
 >
 > Figure 6: The tree $C$ with root $c$.
+
+> **NOTE:**
+>
+> **Example 13 (The phone tree with a new root)** The [tree](../chapters/trees.llms.md#def-tree) $C$ of [Example 1](#exm-phone-tree) has root $a$ in [Figure 1](#fig-phone) and root $c$ in [Figure 6](#fig-phone-c). With root $c$, the parts of $C$ change.
+>
+> - The [parent](#def-tree-parent) of $a$ is now $c$. The [children](#def-tree-child) of $a$ are $b$ and $d$.
+> - The [path](../chapters/walks.llms.md#def-graph-path) from $c$ to $h$ is $c, a, d, g, h$, so $h$ is at [level](#def-tree-level) 4. The [height](#def-tree-height) of $C$ is 4.
+> - The [leaves](#def-tree-leaf) are $e$, $f$, and $h$, and $c$ is now an [internal vertex](#def-internal-vertex).
 
 # 2 Counting edges
 
@@ -244,11 +258,15 @@ Last modified: 2026-12-31 13:34:35 (PST)
 
 > **NOTE:**
 >
-> **Example 12 (Counting edges)**  
+> **Example 14 (Counting edges)** [Theorem 1](#thm-tree-edges) gives the number of [edges](../chapters/graphs.llms.md#def-graph-vertices-edges) in each [tree](../chapters/trees.llms.md#def-tree).
 >
-> - The pipes tree of [Example: The pipes form a tree](../chapters/trees.llms.md#exm-pipes-tree) has 7 vertices and 6 edges, and the phone tree of [Example 1](#exm-phone-tree) has 8 vertices and 7 edges, as [Theorem 1](#thm-tree-edges) says.
-> - Each connected component of the forest $F$ of [Example: A forest of four trees](../chapters/trees.llms.md#exm-forest) is a tree, with 1, 1, 2 and 4 vertices, so it has 0, 0, 1 and 3 edges. $F$ has 8 vertices and $0 + 0 + 1 + 3 = 4$ edges.
-> - The graph $H$ of [Figure](../chapters/trees.llms.md#fig-trees-or-not) is connected and has 5 vertices and 5 edges, so it is not a tree, by [Theorem 1](#thm-tree-edges), without finding its cycle.
+> - The pipes tree of [Example: The pipes form a tree](../chapters/trees.llms.md#exm-pipes-tree) has 7 [vertices](../chapters/graphs.llms.md#def-graph-vertices-edges) and 6 edges.
+> - The phone tree of [Figure 1](#fig-phone) has 8 vertices and 7 edges.
+> - Each [connected component](../chapters/walks.llms.md#def-connected-component) of the [forest](../chapters/trees.llms.md#def-forest) $F$ of [Example: A forest of four trees](../chapters/trees.llms.md#exm-forest) is a tree. The components have 1, 1, 2, and 4 vertices, so they have 0, 0, 1, and 3 edges. $F$ has 8 vertices and $0 + 0 + 1 + 3 = 4$ edges.
+
+> **NOTE:**
+>
+> **Example 15 (Too many edges for a tree)** The [graph](../chapters/graphs.llms.md#def-graph-vertices-edges) $H$ of [Figure](../chapters/trees.llms.md#fig-trees-or-not) is [connected](../chapters/walks.llms.md#def-connected) and has 5 [vertices](../chapters/graphs.llms.md#def-graph-vertices-edges) and 5 [edges](../chapters/graphs.llms.md#def-graph-vertices-edges). A [tree](../chapters/trees.llms.md#def-tree) with 5 vertices has 4 edges, by [Theorem 1](#thm-tree-edges), so $H$ is not a tree. The count rules out a tree without finding the [cycle](../chapters/walks.llms.md#def-graph-cycle) in $H$.
 
 > **NOTE:**
 >
@@ -267,13 +285,13 @@ Last modified: 2026-12-31 13:34:35 (PST)
 > **Theorem 2 (A rooted tree is its root joined to the subtrees of its children)** Let $c_1, \ldots, c_j$ be the [children](#def-tree-child) of the root $r$ of a [rooted tree](#def-rooted-tree) $T$, and let $T_i$ be the [subtree](#def-subtree) of $T$ rooted at $c_i$. Each [vertex](../chapters/graphs.llms.md#def-graph-vertices-edges) other than $r$ is in exactly one $T_i$. Each [edge](../chapters/graphs.llms.md#def-graph-vertices-edges) of $T$ either joins $r$ to one of its $j$ children or is in exactly one $T_i$. If $T$ has $n$ vertices and $T_i$ has $n_i$, then
 >
 > $$n = 1 + n_1 + \cdots + n_j.
-> \tag{1}$$
+> \tag{2}$$
 
 > **NOTE:**
 >
 > *Proof*. **[Vertices](../chapters/graphs.llms.md#def-graph-vertices-edges).** Let $v \ne r$ be a vertex, and let $r, x_1, \ldots, x_k = v$ be the [path](../chapters/walks.llms.md#def-graph-path) from $r$ to $v$. By [Theorem: A tree has exactly one path between two vertices](../chapters/trees.llms.md#thm-tree-paths), it is the only one, and the path from $r$ to each $x_m$ is $r, x_1, \ldots, x_m$. So the [parent](#def-tree-parent) of $x_1$ is $r$, and the parent of each later $x_m$ is $x_{m - 1}$, which is not $r$. So $x_1$ is the only [child](#def-tree-child) of $r$ on the path. Let $c_i$ be that child. Then $v$ is in $T_i$ and in no other [subtree](#def-subtree) $T_1, \ldots, T_j$.
 >
-> Counting $r$ and the vertices of each $T_i$ gives [Equation 1](#eq-root-and-subtrees).
+> Counting $r$ and the vertices of each $T_i$ gives [Equation 2](#eq-root-and-subtrees).
 
 > **NOTE:**
 >
@@ -286,7 +304,7 @@ Last modified: 2026-12-31 13:34:35 (PST)
 
 > **NOTE:**
 >
-> **Example 13 (The three subtrees of the phone tree)** The root $a$ of the phone [tree](../chapters/trees.llms.md#def-tree) of [Example 1](#exm-phone-tree) has three [children](#def-tree-child): $b$, $c$, and $d$. [Figure 7](#fig-root-and-subtrees) draws the [subtrees](#def-subtree) rooted at them, which have 3, 1, and 3 [vertices](../chapters/graphs.llms.md#def-graph-vertices-edges). So the tree has $1 + 3 + 1 + 3 = 8$ vertices, by [Theorem 2](#thm-root-and-subtrees).
+> **Example 16 (The three subtrees of the phone tree)** The root $a$ of the phone [tree](../chapters/trees.llms.md#def-tree) of [Example 1](#exm-phone-tree) has three [children](#def-tree-child): $b$, $c$, and $d$. [Figure 7](#fig-root-and-subtrees) draws the [subtrees](#def-subtree) rooted at them, which have 3, 1, and 3 [vertices](../chapters/graphs.llms.md#def-graph-vertices-edges). So the tree has $1 + 3 + 1 + 3 = 8$ vertices, by [Theorem 2](#thm-root-and-subtrees).
 >
 > [![The phone tree with root a at the top. A box surrounds each of the three subtrees below it: b with its children e and f, c alone, and d with its child g and grandchild h. Three edges join a to b, c, and d.](../images/trees-root-subtrees.svg)](../images/trees-root-subtrees.svg "Figure 7: The phone tree, with a box around the subtree of each child of the root.")
 >
@@ -315,7 +333,7 @@ Last modified: 2026-12-31 13:34:35 (PST)
 > \\&= n - 1.
 > && \text{(count of the vertices)}
 > \end{aligned}
-> \tag{2}$$
+> \tag{3}$$
 
 # 3 Full $m$-ary trees
 
@@ -333,7 +351,7 @@ Last modified: 2026-12-31 13:34:35 (PST)
 
 > **NOTE:**
 >
-> **Example 14 (The phone tree is 3-ary)** In the phone [tree](../chapters/trees.llms.md#def-tree) of [Example 1](#exm-phone-tree), drawn in [Figure 1](#fig-phone), $a$ has 3 [children](#def-tree-child), $b$ has 2, and $d$ and $g$ have 1 each. Every vertex has at most 3 children, so it is a 3-ary tree ([Definition 11](#def-m-ary-tree)).
+> **Example 17 (The phone tree is 3-ary)** In the phone [tree](../chapters/trees.llms.md#def-tree) of [Example 1](#exm-phone-tree), drawn in [Figure 1](#fig-phone), $a$ has 3 [children](#def-tree-child), $b$ has 2, and $d$ and $g$ have 1 each. Every vertex has at most 3 children, so it is a 3-ary tree ([Definition 11](#def-m-ary-tree)).
 
 > **NOTE:**
 >
@@ -341,15 +359,26 @@ Last modified: 2026-12-31 13:34:35 (PST)
 
 > **NOTE:**
 >
-> **Example 15 (Which trees are full)** **Not full:** the internal vertices of the phone tree of [Example 14](#exm-m-ary-tree) have 3, 2, 1 and 1 children. They have different numbers of children, so it is not a full $m$-ary tree ([Definition 12](#def-full-m-ary-tree)) for any $m$.
+> **Example 18 (The phone tree is not full)** The [internal vertices](#def-internal-vertex) of the phone [tree](../chapters/trees.llms.md#def-tree) of [Example 17](#exm-m-ary-tree) have 3, 2, 1, and 1 [children](#def-tree-child). They have different numbers of children, so the phone tree is not a [full](#def-full-m-ary-tree) $m$-ary tree for any $m$.
 >
-> **Full:** the games of [Exercise 4](#exr-three-player-games) form a rooted tree, with the final game as the root. The children of a game in round 2 or later are the three games of the round before whose winners play in it. The children of a game in round 1 are its three players, which are the leaves ([Definition 6](#def-tree-leaf)). Every internal vertex is a game with exactly 3 children, so the tree is a full 3-ary tree.
+> [Figure 1](#fig-phone) draws the phone tree.
+
+> **NOTE:**
 >
-> For a smaller case, [Figure 8](#fig-full-3-ary) draws the same kind of tree for a smaller tournament of 9 players.
+> **Example 19 (A tournament as a full 3-ary tree)** The games and players of the 81-player tournament of [Exercise 4](#exr-three-player-games) form a [rooted tree](#def-rooted-tree), with the final game as the root.
 >
-> [![A rooted tree in three rows, labeled final, round 1 and players. The root, a black dot in the final row, has three black children in the round 1 row. Each of them has three white children in the players row, nine white dots in all.](../images/trees-full-3-ary.svg)](../images/trees-full-3-ary.svg "Figure 8: A knockout tournament of 9 players in three-player games, as a full 3-ary tree. Black dots are games and white dots are players.")
+> - The [children](#def-tree-child) of a game in round 2 or later are the three games of the round before whose winners play in it.
+> - The children of a game in round 1 are its three players, which are the [leaves](#def-tree-leaf).
 >
-> Figure 8: A knockout tournament of 9 players in three-player games, as a [full 3-ary tree](#def-full-m-ary-tree). Black dots are games and white dots are players.
+> Every [internal vertex](#def-internal-vertex) is a game with exactly 3 children, so the tree is a [full 3-ary tree](#def-full-m-ary-tree).
+
+> **NOTE:**
+>
+> **Example 20 (A tournament of 9 players)** [Figure 8](#fig-full-3-ary) draws the [full 3-ary tree](#def-full-m-ary-tree) of a knockout tournament of 9 players in three-player games. Its 4 [internal vertices](#def-internal-vertex) are the games, and its 9 [leaves](#def-tree-leaf) are the players.
+>
+> [![A rooted tree in three rows, labeled final, round 1, and players. The root, a black dot in the final row, has three black children in the round 1 row. Each of them has three white children in the players row, nine white dots in all.](../images/trees-full-3-ary.svg)](../images/trees-full-3-ary.svg "Figure 8: A knockout tournament of 9 players in three-player games. Black dots are games and white dots are players.")
+>
+> Figure 8: A knockout tournament of 9 players in three-player games. Black dots are games and white dots are players.
 
 > **NOTE:**
 >
@@ -376,7 +405,7 @@ Last modified: 2026-12-31 13:34:35 (PST)
 
 > **NOTE:**
 >
-> **Example 16 (Counting games from players)** Take the full 3-ary tree of the tournament in [Example 15](#exm-full-m-ary-tree). Its internal vertices are the games, and its $l = 81$ leaves are the players. By [Theorem 3](#thm-full-m-ary-count), $81 = (3 - 1) i + 1$, so there are $i = 40$ games, as [Solution 4](#sol-three-player-games) found. The tree has $n = 3 \cdot 40 + 1 = 121$ vertices. The same count works for any number of players that a full 3-ary tree can have as leaves, without listing the rounds.
+> **Example 21 (Counting games from players)** Take the full 3-ary tree of the tournament in [Example 19](#exm-full-m-ary-tree). Its internal vertices are the games, and its $l = 81$ leaves are the players. By [Theorem 3](#thm-full-m-ary-count), $81 = (3 - 1) i + 1$, so there are $i = 40$ games, as [Solution 4](#sol-three-player-games) found. The tree has $n = 3 \cdot 40 + 1 = 121$ vertices. The same count works for any number of players that a full 3-ary tree can have as leaves, without listing the rounds.
 
 # 4 Leaves and height
 
@@ -395,7 +424,7 @@ Last modified: 2026-12-31 13:34:35 (PST)
 > **Theorem 4 (An** $m$-ary tree of height $h$ has at most $m^h$ leaves) Let $m$ be a [positive integer](https://morrison-lab.github.io/mcs/chapters/sets.html#def-positive-integer), and let $T$ be an $m$-ary tree of [height](#def-tree-height) $h$. The number of [leaves](#def-tree-leaf) of $T$ is at most $m$ to the power of its height. If $T$ has $l$ leaves, then
 >
 > $$l \le m^h.
-> \tag{3}$$
+> \tag{4}$$
 
 > **NOTE:**
 >
@@ -415,7 +444,7 @@ Last modified: 2026-12-31 13:34:35 (PST)
 
 > **NOTE:**
 >
-> **Example 17 (A height that 100 leaves need)**  
+> **Example 22 (A height that 100 leaves need)**  
 >
 > Let $T$ be a [3-ary tree](#def-m-ary-tree) with $100$ [leaves](#def-tree-leaf) and [height](#def-tree-height) $h$. By [Theorem 4](#thm-leaf-bound), $100 \le 3^h$. Since $3^4 = 81 < 100 \le 243 = 3^5$, the height is at least $5$.
 >

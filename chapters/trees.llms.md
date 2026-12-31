@@ -6,7 +6,7 @@ Trees as connected graphs with no cycles, the unique path between two vertices, 
 
 Published
 
-Last modified: 2026-12-31 13:34:35 (PST)
+Last modified: 2026-12-31 13:45:09 (PST)
 
 What this page builds on in CSCI 201: arrows lead from earlier topics to this page's topics, in bold. A solid arrow joins two CSCI 201 topics in the order the notes teach them. A dashed arrow is an inferred link: the later topic uses the earlier one, but no syllabus or catalog description links them. Each box's color names the notes site that teaches it: blue for Math for Computer Science, green for Introduction to Functional Programming, and orange for Discrete Structures for Computing. See the [full topic map](https://morrison-lab.github.io/csci201/chapters/topic-map.html).
 
@@ -115,7 +115,7 @@ flowchart TB
 >
 > *Proof*. **A [tree](#def-tree) has exactly one [path](../chapters/walks.llms.md#def-graph-path) between two [vertices](../chapters/graphs.llms.md#def-graph-vertices-edges).** A tree $G$ is [connected](../chapters/walks.llms.md#def-connected), so there is a path between every two vertices, by [Theorem: A shortest walk is a path](../chapters/walks.llms.md#thm-walk-path).
 >
-> Suppose, for [contradiction](https://morrison-lab.github.io/mcs/chapters/contrapositive-contradiction.html#def-proof-by-contradiction), that some two vertices have two different paths between them. Of all such choices, take two paths with the smallest total length, from $u$ to $v$. Write them [by their vertices](#rem-tree-simple) as $p_0, \ldots, p_m$ and $q_0, \ldots, q_k$.
+> Suppose, for [contradiction](https://morrison-lab.github.io/mcs/chapters/contrapositive-contradiction.html#def-proof-by-contradiction), that some two vertices have two different paths between them. Of all such choices, take two paths with the smallest total length, from $u$ to $v$. [Denote](https://morrison-lab.github.io/mcs/chapters/expressions-algorithms.html#def-denotes) them [by their vertices](#rem-tree-simple): $p_0, \ldots, p_m$ and $q_0, \ldots, q_k$.
 >
 > A path from a vertex to itself has length 0, so $u \ne v$.
 
