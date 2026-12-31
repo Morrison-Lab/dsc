@@ -3,7 +3,7 @@
 
 Let $A_G$ be the [adjacency matrix](#def-adjacency-matrix) of the [office](#exm-office-graph) [graph](#def-graph-vertices-edges),
 with the [vertices](#def-graph-vertices-edges) in the order $a, b, c, d, e, f$.
-Its square [counts the walks](#thm-count-walks) of length 2:
+The square $A_G^2$ [counts](#thm-count-walks) the [walks](#def-walk) of length 2:
 
 $$
 A_G^2 =
