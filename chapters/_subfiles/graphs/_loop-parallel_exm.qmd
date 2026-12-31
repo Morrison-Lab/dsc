@@ -5,7 +5,7 @@ The [graph](#def-graph-vertices-edges) in @fig-loop-parallel has [vertices](#def
 and five [edges](#def-graph-vertices-edges):
 
 - a [loop](#def-graph-loop) at $p$;
-- two [parallel edges](#def-parallel-edges) joining $q$ and $r$;
+- two [parallel edges](#def-parallel-edges) [joining](#def-edge-joins) $q$ and $r$;
 - an edge joining $p$ and $q$, and an edge joining $r$ and $s$.
 
 ::: {#fig-loop-parallel}
