@@ -1,0 +1,15 @@
+::: {#sol-path-trail}
+
+Let $v_0, e_1, v_1, \ldots, e_n, v_n$ be a [path](#def-graph-path),
+and suppose, for [contradiction](@mcs:def-proof-by-contradiction),
+that it is not a [trail](#def-trail).
+Then two of its [edges](#def-graph-vertices-edges) are the same edge:
+$e_i = e_j$ for some $i < j$.
+The [vertex](#def-graph-vertices-edges) $v_j$ is an [endpoint](#def-graph-vertices-edges) of $e_j$,
+so it is an endpoint of $e_i$,
+and $v_j$ is $v_{i - 1}$ or $v_i$.
+But the vertices of a path are all different,
+and $j$ is neither $i - 1$ nor $i$.
+So every path is a trail.
+
+:::

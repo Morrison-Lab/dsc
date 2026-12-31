@@ -1,0 +1,15 @@
+::: {#exm-walks-of-length-two}
+#### Walks of length 2
+
+@eq-office-matrix-square is the square of the [adjacency matrix](#def-adjacency-matrix) of the [office](#exm-office-graph) [graph](#def-graph-vertices-edges).
+Its entry in row 2 and column 5 is 2,
+which [counts the walks](#thm-count-walks) $b, c, e$ and $b, d, e$ from $b$ to $e$.
+
+Its diagonal entries $2, 3, 3, 3, 3, 2$ are the [degrees](#def-degree) of $a, b, c, d, e, f$.
+The office graph is a [simple graph](#def-simple-graph),
+so a walk of length 2 from a [vertex](#def-graph-vertices-edges) $v$ back to $v$ goes out to a [neighbor](#def-adjacent) and comes back along the same [edge](#def-graph-vertices-edges).
+There is one such walk for each neighbor of $v$.
+
+<!-- no-figure: the example reads counts from a matrix -->
+
+:::

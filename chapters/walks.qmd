@@ -63,6 +63,14 @@ The examples, the exercises and the other proofs are new.
 
 {{< slidebreak >}}
 
+{{< include _subfiles/graphs/_path-trail_exr.qmd >}}
+
+{{< slidebreak >}}
+
+{{< include _subfiles/graphs/_path-trail_sol.qmd >}}
+
+{{< slidebreak >}}
+
 {{< include _subfiles/graphs/_circuit_def.qmd >}}
 
 {{< slidebreak >}}
@@ -76,6 +84,10 @@ The examples, the exercises and the other proofs are new.
 {{< slidebreak >}}
 
 {{< include _subfiles/graphs/_cycle-graph-name_rem.qmd >}}
+
+{{< slidebreak >}}
+
+{{< include _subfiles/graphs/_triangles-graph_exm.qmd >}}
 
 {{< slidebreak >}}
 
@@ -100,6 +112,14 @@ The examples, the exercises and the other proofs are new.
 {{< slidebreak >}}
 
 {{< include _subfiles/graphs/_count-walks_exm.qmd >}}
+
+{{< slidebreak >}}
+
+{{< include _subfiles/graphs/_walks-of-length-two_exm.qmd >}}
+
+{{< slidebreak >}}
+
+{{< include _subfiles/graphs/_walks-of-length-three_exm.qmd >}}
 
 # Connected graphs {#sec-connected}
 
