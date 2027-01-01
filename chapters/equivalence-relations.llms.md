@@ -6,7 +6,7 @@ Equivalence relations, equivalence classes, and the partitions they make
 
 Published
 
-Last modified: 2026-12-31 15:47:04 (PST)
+Last modified: 2026-12-31 16:14:55 (PST)
 
 > **NOTE:**
 >
@@ -170,7 +170,11 @@ Last modified: 2026-12-31 15:47:04 (PST)
 
 > **NOTE:**
 >
-> **Definition 2 (Equivalence class)** Let $\sim$ be an [equivalence relation](#def-equivalence-relation) on a [set](https://morrison-lab.github.io/mcs/chapters/sets.html#def-set) $S$, and let $a \in S$. The **[equivalence class](https://en.wiktionary.org/wiki/equivalence_class)** [\[3\]](#ref-wikipedia_equivalence_class) of $a$ is the set of elements of $S$ related to $a$:
+> - The [Equivalence Relations Exercise](https://opendsa-server.cs.vt.edu/OpenDSA/Exercises/Background/SetTFequivrel.html) in the free online textbook by OpenDSA Project Contributors [\[3\]](#ref-opendsa2026cs3) asks whether a [relation](https://morrison-lab.github.io/mcs/chapters/functions.html#def-relation) on the [integers](https://morrison-lab.github.io/mcs/chapters/sets.html#def-integers) or the rational numbers is an [equivalence relation](#def-equivalence-relation). It has hints, and it marks your answer right or wrong.
+
+> **NOTE:**
+>
+> **Definition 2 (Equivalence class)** Let $\sim$ be an [equivalence relation](#def-equivalence-relation) on a [set](https://morrison-lab.github.io/mcs/chapters/sets.html#def-set) $S$, and let $a \in S$. The **[equivalence class](https://en.wiktionary.org/wiki/equivalence_class)** [\[4\]](#ref-wikipedia_equivalence_class) of $a$ is the set of elements of $S$ related to $a$:
 >
 > $$[a] \stackrel{\text{def}}{=}{\mathopen{}\left\{b \in S : b \sim a\right\}\mathclose{}}.$$
 
@@ -252,7 +256,7 @@ Last modified: 2026-12-31 15:47:04 (PST)
 
 > **NOTE:**
 >
-> **Definition 3 (Partition of a set)** Let $S$ be a set. A **partition** of $S$ [\[4\]](#ref-wikipedia_partition_of_a_set) is a collection $\mathcal{C}$ ([Definition 13 in Subsets (Mathematics for Computational Sciences)](https://morrison-lab.github.io/mcs/chapters/subsets.html#def-collection)) of subsets of $S$ such that
+> **Definition 3 (Partition of a set)** Let $S$ be a set. A **partition** of $S$ [\[5\]](#ref-wikipedia_partition_of_a_set) is a collection $\mathcal{C}$ ([Definition 13 in Subsets (Mathematics for Computational Sciences)](https://morrison-lab.github.io/mcs/chapters/subsets.html#def-collection)) of subsets of $S$ such that
 >
 > - every set in $\mathcal{C}$ is nonempty;
 > - any two different sets in $\mathcal{C}$ are disjoint: their intersection ([Definition 3 in Set Operations (Mathematics for Computational Sciences)](https://morrison-lab.github.io/mcs/chapters/set-operations.html#def-intersection)) is empty;
@@ -391,9 +395,13 @@ T. Bazett, “Discrete math (full course: Sets, logic, proofs, probability, grap
 
 \[3\]
 
-Wikipedia contributors, “Equivalence class — Wikipedia, the free encyclopedia.” 2026. Available: <https://en.wikipedia.org/wiki/Equivalence_class>
+OpenDSA Project Contributors, “CS3 data structures & algorithms.” 2026. Available: <https://opendsa-server.cs.vt.edu/OpenDSA/Books/CS3/html/>
 
 \[4\]
+
+Wikipedia contributors, “Equivalence class — Wikipedia, the free encyclopedia.” 2026. Available: <https://en.wikipedia.org/wiki/Equivalence_class>
+
+\[5\]
 
 Wikipedia contributors, “Partition of a set — Wikipedia, the free encyclopedia.” 2026. Available: <https://en.wikipedia.org/wiki/Partition_of_a_set>
 
