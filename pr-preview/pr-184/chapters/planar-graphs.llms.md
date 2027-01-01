@@ -6,7 +6,7 @@ Drawings without crossings, Euler’s formula, and coloring planar graphs
 
 Published
 
-Last modified: 2027-01-01 09:47:55 (PST)
+Last modified: 2027-01-01 11:32:56 (PST)
 
 > **NOTE:**
 >
@@ -123,7 +123,7 @@ Last modified: 2027-01-01 09:47:55 (PST)
 
 > **NOTE:**
 >
-> TrevTutor proves [Euler’s formula](#thm-euler-formula) by [induction](https://morrison-lab.github.io/mcs/chapters/induction.html#def-proof-by-induction) on the number of [edges](../chapters/graphs.llms.md#def-graph-vertices-edges) and then uses it to bound the number of edges and show that $K_5$ and $K_{3,3}$ are not [planar](#def-planar-graph) in [Euler’s Theorem](https://www.youtube.com/watch?v=miAyelTI5sQ) (19 min) [\[3\]](#ref-trevtutorgraphs). The video bounds the edges of any [planar graph](#def-planar-graph) with no [loops](../chapters/graphs.llms.md#def-graph-loop), but the bound also needs a [graph](../chapters/graphs.llms.md#def-graph-vertices-edges) with no [parallel edges](../chapters/graphs.llms.md#def-parallel-edges), as in the [edge bound](#thm-planar-edge-bound) later on this page.
+> TrevTutor proves [Euler’s formula](#thm-euler-formula) by [induction](https://morrison-lab.github.io/mcs/chapters/induction.html#def-proof-by-induction) on the number of [edges](../chapters/graphs.llms.md#def-graph-vertices-edges) and then uses it to bound the number of edges and show that $K_5$ and $K_{3,3}$ are not [planar](#def-planar-graph) in [Euler’s Theorem](https://www.youtube.com/watch?v=miAyelTI5sQ) (19 min) [\[3\]](#ref-trevtutorgraphs). The video bounds the edges of a [planar graph](#def-planar-graph) with no [loops](../chapters/graphs.llms.md#def-graph-loop) and more than two edges, but the bound also needs a [graph](../chapters/graphs.llms.md#def-graph-vertices-edges) with no [parallel edges](../chapters/graphs.llms.md#def-parallel-edges), as in the [edge bound](#thm-planar-edge-bound) later on this page.
 
 > **NOTE:**
 >

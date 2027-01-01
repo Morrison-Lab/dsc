@@ -6,7 +6,7 @@ The identity function, inverse functions, and composing functions
 
 Published
 
-Last modified: 2027-01-01 09:47:55 (PST)
+Last modified: 2027-01-01 11:32:56 (PST)
 
 > **NOTE:**
 >
