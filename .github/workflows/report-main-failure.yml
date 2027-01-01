@@ -16,6 +16,7 @@ on:  # zizmor: ignore[dangerous-triggers] -- the job checks out nothing and runs
       - Check caller permissions
       - Check duplicate definitions
       - Check example figures
+      - Check format output files
       - Check function graphs
       - Check merge commits for dropped content
       - Check new markdown lines for missing semantic breaks
