@@ -16,7 +16,7 @@ Reflexive, symmetric, antisymmetric and transitive relations, and checking them 
 
 Published
 
-Last modified: 2026-12-31 23:36:10 (PST)
+Last modified: 2027-01-01 01:06:33 (PST)
 
 > **NOTE:**
 >
@@ -194,7 +194,7 @@ Last modified: 2026-12-31 23:36:10 (PST)
 > **Example 15 (Two partial orders)**  
 >
 > - The [relation](https://morrison-lab.github.io/mcs/chapters/functions.html#def-relation) $\le$ on $\mathbb{R}$ is a [partial order](#def-partial-order). It is [reflexive](#def-reflexive) by [Example 4](#exm-reflexive) and [transitive](#def-transitive) by [Example 9](#exm-transitive). It is [antisymmetric](#def-antisymmetric), since $a \le b$ and $b \le a$ together give $a = b$.
-> - For a [set](https://morrison-lab.github.io/mcs/chapters/sets.html#def-set) $U$, the relation $\subseteq$ on the [power set](https://morrison-lab.github.io/mcs/chapters/subsets.html#def-power-set) ${\mathcal{P}\mathopen{}\left(U\right)\mathclose{}}$ is a partial order. It is reflexive by [Theorem 3 in Subsets (Mathematics for Computational Sciences)](https://morrison-lab.github.io/mcs/chapters/subsets.html#thm-subset-reflexive), transitive by [Theorem 1 in Proofs with Sets (Mathematics for Computational Sciences)](https://morrison-lab.github.io/mcs/chapters/set-proofs.html#thm-subset-transitive), and antisymmetric by [Example 8](#exm-subset-antisymmetric).
+> - For a [set](https://morrison-lab.github.io/mcs/chapters/sets.html#def-set) $U$, the relation $\subseteq$ on the [power set](https://morrison-lab.github.io/mcs/chapters/subsets.html#def-power-set) ${\mathcal{P}\mathopen{}\left(U\right)\mathclose{}}$ is a partial order. It is reflexive by [Theorem 2 in Subsets (Mathematics for Computational Sciences)](https://morrison-lab.github.io/mcs/chapters/subsets.html#thm-subset-reflexive), transitive by [Theorem 1 in Proofs with Sets (Mathematics for Computational Sciences)](https://morrison-lab.github.io/mcs/chapters/set-proofs.html#thm-subset-transitive), and antisymmetric by [Example 8](#exm-subset-antisymmetric).
 
 > **NOTE:**
 >

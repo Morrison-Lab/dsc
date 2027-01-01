@@ -6,7 +6,7 @@ The identity function, inverse functions, and composing functions
 
 Published
 
-Last modified: 2026-12-31 23:36:10 (PST)
+Last modified: 2027-01-01 01:06:33 (PST)
 
 > **NOTE:**
 >
@@ -169,7 +169,7 @@ Last modified: 2026-12-31 23:36:10 (PST)
 
 > **NOTE:**
 >
-> **Theorem 2 (The graph of a composition is a composition of graphs)** Let $g : A \to B$ and $f : B \to C$ be functions ([Definition 1 in Functions (Mathematics for Computational Sciences)](https://morrison-lab.github.io/mcs/chapters/functions.html#def-function)), and write $\Gamma_f$ for the graph ([Definition 11 in Functions (Mathematics for Computational Sciences)](https://morrison-lab.github.io/mcs/chapters/functions.html#def-graph)) of $f$. Then the graph of the composition $f \circ g$ ([Definition 18 in Functions (Mathematics for Computational Sciences)](https://morrison-lab.github.io/mcs/chapters/functions.html#def-composition)) is the composition of relations ([Definition: Composition of relations](../chapters/relation-composition.llms.md#def-relation-composition))
+> **Theorem 2 (The graph of a composition is a composition of graphs)** Let $g : A \to B$ and $f : B \to C$ be functions ([Definition 1 in Functions (Mathematics for Computational Sciences)](https://morrison-lab.github.io/mcs/chapters/functions.html#def-function)), and write $\Gamma_f$ for the graph ([Definition 11 in Functions (Mathematics for Computational Sciences)](https://morrison-lab.github.io/mcs/chapters/functions.html#def-graph)) of $f$. Then the graph of the composition $f \circ g$ ([Definition 19 in Functions (Mathematics for Computational Sciences)](https://morrison-lab.github.io/mcs/chapters/functions.html#def-composition)) is the composition of relations ([Definition: Composition of relations](../chapters/relation-composition.llms.md#def-relation-composition))
 >
 > $$\Gamma_{f \circ g} = \Gamma_f \circ \Gamma_g.$$
 
