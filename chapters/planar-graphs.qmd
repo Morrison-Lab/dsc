@@ -68,6 +68,10 @@ The examples and the exercises are new.
 
 {{< slidebreak >}}
 
+{{< include _subfiles/graphs/_euler-formula_videos.qmd >}}
+
+{{< slidebreak >}}
+
 {{< include _subfiles/graphs/_soccer-panels_exr.qmd >}}
 
 {{< slidebreak >}}
@@ -149,6 +153,10 @@ The examples and the exercises are new.
 {{< slidebreak >}}
 
 {{< include _subfiles/graphs/_kuratowski_thm.qmd >}}
+
+{{< slidebreak >}}
+
+{{< include _subfiles/graphs/_kuratowski_videos.qmd >}}
 
 {{< slidebreak >}}
 

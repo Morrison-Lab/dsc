@@ -1,0 +1,5 @@
+::: {.videos}
+TrevTutor states [Kuratowski's theorem](#thm-kuratowski)
+and works through how to find a [subdivision](#def-subdivision) of $K_5$ in a larger [graph](#def-graph-vertices-edges)
+in [Planar Graphs, from 5:55](https://www.youtube.com/watch?v=ETtXKpfBWNI&t=355s) [-@trevtutorgraphs].
+:::

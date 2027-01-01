@@ -1,0 +1,6 @@
+::: {.videos}
+TrevTutor proves [Euler's formula](#thm-euler-formula) by [induction](@mcs:def-proof-by-induction) on the number of [edges](#def-graph-vertices-edges)
+and then uses it to bound the number of edges
+and show that $K_5$ and $K_{3,3}$ are not [planar](#def-planar-graph)
+in [Euler's Theorem](https://www.youtube.com/watch?v=miAyelTI5sQ) (19 min) [-@trevtutorgraphs].
+:::

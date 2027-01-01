@@ -49,6 +49,10 @@ The examples and the exercises are new.
 
 {{< slidebreak >}}
 
+{{< include _subfiles/graphs/_coloring_videos.qmd >}}
+
+{{< slidebreak >}}
+
 {{< include _subfiles/graphs/_degree-coloring_thm.qmd >}}
 
 {{< slidebreak >}}
