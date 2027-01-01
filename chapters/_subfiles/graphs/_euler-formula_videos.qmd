@@ -5,5 +5,5 @@ and show that $K_5$ and $K_{3,3}$ are not [planar](#def-planar-graph)
 in [Euler's Theorem](https://www.youtube.com/watch?v=miAyelTI5sQ) (19 min) [-@trevtutorgraphs].
 The video bounds the edges of any [planar graph](#def-planar-graph) with no [loops](#def-graph-loop),
 but the bound also needs a [graph](#def-graph-vertices-edges) with no [parallel edges](#def-parallel-edges),
-as in the [edge bound](#thm-planar-edge-bound).
+as in the [edge bound](#thm-planar-edge-bound) later on this page.
 :::
