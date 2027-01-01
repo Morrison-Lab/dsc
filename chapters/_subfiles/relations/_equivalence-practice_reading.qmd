@@ -1,0 +1,5 @@
+::: {.reading #read-equivalence-practice title="Practice checking equivalence relations"}
+- The [Equivalence Relations Exercise](https://opendsa-server.cs.vt.edu/OpenDSA/Exercises/Background/SetTFequivrel.html)
+  in the free online textbook by @opendsa2026cs3 asks whether a [relation](@mcs:def-relation) on the [integers](@mcs:def-integers) or the rational numbers is an [equivalence relation](#def-equivalence-relation).
+  It has hints, and it marks your answer right or wrong.
+:::
