@@ -1,0 +1,6 @@
+::: {.videos}
+TrevTutor finds the [chromatic number](#def-chromatic-number) of small [graphs](#def-graph-vertices-edges)
+and then counts [colorings](#def-coloring) with chromatic polynomials,
+which go beyond this page,
+in [Graph Coloring and Chromatic Polynomials](https://www.youtube.com/watch?v=J7g5HMZgKMU) (13 min) [-@trevtutorgraphs].
+:::

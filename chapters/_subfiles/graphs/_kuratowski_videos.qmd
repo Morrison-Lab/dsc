@@ -1,0 +1,10 @@
+::: {.videos}
+TrevTutor states one direction of [Kuratowski's theorem](#thm-kuratowski),
+that a [subdivision](#def-subdivision) of $K_5$ or $K_{3,3}$ inside a [graph](#def-graph-vertices-edges) makes it nonplanar,
+and finds a subdivision of $K_5$ in an example
+in [Planar Graphs, from 5:55](https://www.youtube.com/watch?v=ETtXKpfBWNI&t=355s) (15 min) [-@trevtutorgraphs].
+The video rules out $K_{3,3}$ there
+because no [vertex](#def-graph-vertices-edges) has [degree](#def-degree) 3,
+but a vertex of higher degree can also be one of the six that $K_{3,3}$ needs,
+as in $K_{4,4}$.
+:::
