@@ -277,7 +277,7 @@
 <div class="quarto-title-authors">
 </div>
 
-  <p class="date">Last modified: 2027-01-01 02:27:52 (PST)</p>
+  <p class="date">Last modified: 2027-01-01 21:53:40 (PST)</p>
 </section>
 <section class="slide level2">
 
@@ -436,6 +436,12 @@ n - \mathopen{}\left(k + 1\right)\mathclose{} + f = \mathopen{}\left(k + 2\right
 <li>A <a href="../chapters/trees.html#def-tree">tree</a> with <span class="math inline">\(n\)</span> vertices has <span class="math inline">\(m = n - 1\)</span> edges (<a href="../chapters/rooted-trees.html#thm-tree-edges">Theorem: A tree with <span class="math inline">\(n\)</span> vertices has <span class="math inline">\(n - 1\)</span> edges</a>), and each of its <a href="#/def-planar-graph">plane drawings</a> has <span class="math inline">\(f = 1\)</span> face, so <span class="math inline">\(n - \mathopen{}\left(n - 1\right)\mathclose{} + 1 = 2\)</span>.</li>
 </ul>
 <p>Two plane drawings of the same connected graph can have different faces, but by <a href="#/thm-euler-formula">Euler’s formula</a> they always have the same number of faces, <span class="math inline">\(f = 2 - n + m\)</span>.</p>
+</div>
+</section>
+<section class="slide level2">
+
+<div class="videos">
+<p>TrevTutor proves <a href="#/thm-euler-formula">Euler’s formula</a> by <a href="https://morrison-lab.github.io/mcs/chapters/induction.html#def-proof-by-induction" class="cross-site-xref">induction</a> on the number of <a href="../chapters/graphs.html#def-graph-vertices-edges">edges</a> and then uses it to bound the number of edges and show that <span class="math inline">\(K_5\)</span> and <span class="math inline">\(K_{3,3}\)</span> are not <a href="#/def-planar-graph">planar</a> in <a href="https://www.youtube.com/watch?v=miAyelTI5sQ">Euler’s Theorem</a> (19 min) <span class="citation" data-cites="trevtutorgraphs"><a href="#/references" role="doc-biblioref" onclick="">[3]</a></span>. The video bounds the edges of a <a href="#/def-planar-graph">planar graph</a> with no <a href="../chapters/graphs.html#def-graph-loop">loops</a> and more than two edges, but the bound also needs a <a href="../chapters/graphs.html#def-graph-vertices-edges">graph</a> with no <a href="../chapters/graphs.html#def-parallel-edges">parallel edges</a>, as in the <a href="#/thm-planar-edge-bound">edge bound</a> later on this page.</p>
 </div>
 </section>
 <section class="slide level2">
@@ -663,7 +669,7 @@ H = \mathopen{}\left(V \cup {\mathopen{}\left\{x\right\}\mathclose{}}, \; \matho
 <section class="slide level2">
 
 <div id="def-petersen-graph" class="theorem definition">
-<p><span class="theorem-title"><strong>Definition 6 (Petersen graph)</strong></span> The <strong>Petersen graph</strong> is the <a href="../chapters/graphs.html#def-simple-graph">simple graph</a> with the ten <a href="../chapters/graphs.html#def-graph-vertices-edges">vertices</a> <span class="math inline">\(a, b, c, d, e, f, g, h, i, j\)</span> and these fifteen <a href="../chapters/graphs.html#def-graph-vertices-edges">edges</a> <span class="citation" data-cites="wiktionary_petersen_graph wikipedia_petersen_graph"><a href="#/references" role="doc-biblioref" onclick="">[3]</a>, <a href="#/references" role="doc-biblioref" onclick="">[4]</a></span>:</p>
+<p><span class="theorem-title"><strong>Definition 6 (Petersen graph)</strong></span> The <strong>Petersen graph</strong> is the <a href="../chapters/graphs.html#def-simple-graph">simple graph</a> with the ten <a href="../chapters/graphs.html#def-graph-vertices-edges">vertices</a> <span class="math inline">\(a, b, c, d, e, f, g, h, i, j\)</span> and these fifteen <a href="../chapters/graphs.html#def-graph-vertices-edges">edges</a> <span class="citation" data-cites="wiktionary_petersen_graph wikipedia_petersen_graph"><a href="#/references" role="doc-biblioref" onclick="">[4]</a>, <a href="#/references" role="doc-biblioref" onclick="">[5]</a></span>:</p>
 <p><span id="eq-petersen-edges"><span class="math display">\[
 \begin{aligned}
 &amp;{\mathopen{}\left\{a, b\right\}\mathclose{}}, {\mathopen{}\left\{b, c\right\}\mathclose{}}, {\mathopen{}\left\{c, d\right\}\mathclose{}}, {\mathopen{}\left\{d, e\right\}\mathclose{}}, {\mathopen{}\left\{e, a\right\}\mathclose{}}
@@ -714,8 +720,14 @@ Figure&nbsp;3: The <a href="#/def-petersen-graph">Petersen graph</a>.
 <div id="thm-kuratowski" class="theorem">
 <p><span class="theorem-title"><strong>Theorem 5 (A graph is planar exactly when it contains no subdivision of <span class="math inline">\(K_5\)</span> or <span class="math inline">\(K_{3,3}\)</span>)</strong></span> &nbsp;</p>
 <!-- check-result-titles: allow-statement: the statement is about drawings and subgraphs, which have no symbols in these notes -->
-<p>Let <span class="math inline">\(G\)</span> be a <a href="../chapters/graphs.html#def-simple-graph">simple graph</a>. Then <span class="math inline">\(G\)</span> is <a href="#/def-planar-graph">planar</a> if and only if no <a href="../chapters/special-graphs.html#def-subgraph">subgraph</a> of <span class="math inline">\(G\)</span> is <a href="../chapters/special-graphs.html#def-isomorphism">isomorphic</a> to a <a href="#/def-subdivision">subdivision</a> of <span class="math inline">\(K_5\)</span> or of <span class="math inline">\(K_{3,3}\)</span>. This result is called Kuratowski’s theorem <span class="citation" data-cites="koltun2008cs103x wikipedia_kuratowski_s_theorem"><a href="#/references" role="doc-biblioref" onclick="">[1, Theorem 17.2.6]</a>, <a href="#/references" role="doc-biblioref" onclick="">[5]</a></span>.</p>
+<p>Let <span class="math inline">\(G\)</span> be a <a href="../chapters/graphs.html#def-simple-graph">simple graph</a>. Then <span class="math inline">\(G\)</span> is <a href="#/def-planar-graph">planar</a> if and only if no <a href="../chapters/special-graphs.html#def-subgraph">subgraph</a> of <span class="math inline">\(G\)</span> is <a href="../chapters/special-graphs.html#def-isomorphism">isomorphic</a> to a <a href="#/def-subdivision">subdivision</a> of <span class="math inline">\(K_5\)</span> or of <span class="math inline">\(K_{3,3}\)</span>. This result is called Kuratowski’s theorem <span class="citation" data-cites="koltun2008cs103x wikipedia_kuratowski_s_theorem"><a href="#/references" role="doc-biblioref" onclick="">[1, Theorem 17.2.6]</a>, <a href="#/references" role="doc-biblioref" onclick="">[6]</a></span>.</p>
 <p>These notes use the theorem without proof.</p>
+</div>
+</section>
+<section class="slide level2">
+
+<div class="videos">
+<p>TrevTutor states one direction of <a href="#/thm-kuratowski">Kuratowski’s theorem</a>, that a <a href="#/def-subdivision">subdivision</a> of <span class="math inline">\(K_5\)</span> or <span class="math inline">\(K_{3,3}\)</span> inside a <a href="../chapters/graphs.html#def-graph-vertices-edges">graph</a> makes it nonplanar, and finds a subdivision of <span class="math inline">\(K_5\)</span> in an example in <a href="https://www.youtube.com/watch?v=ETtXKpfBWNI&amp;t=355s">Planar Graphs, from 5:55</a> (15 min) <span class="citation" data-cites="trevtutorgraphs"><a href="#/references" role="doc-biblioref" onclick="">[3]</a></span>. The video rules out <span class="math inline">\(K_{3,3}\)</span> there because no <a href="../chapters/graphs.html#def-graph-vertices-edges">vertex</a> has <a href="../chapters/graphs.html#def-degree">degree</a> 3, but a vertex of higher degree can also be one of the six that <span class="math inline">\(K_{3,3}\)</span> needs, as in <span class="math inline">\(K_{4,4}\)</span>.</p>
 </div>
 </section>
 <section class="slide level2">
@@ -845,14 +857,17 @@ Figure&nbsp;4: The <a href="#/def-petersen-graph">Petersen graph</a> without the
 <div id="ref-wiktionary_planar_graph" class="csl-entry" role="listitem">
 <div class="csl-left-margin">[2] </div><div class="csl-right-inline">Wiktionary contributors, <span>“Planar graph — <span>Wiktionary</span><span>,</span> the free dictionary.”</span> 2026. Available: <a href="https://en.wiktionary.org/wiki/planar_graph">https://en.wiktionary.org/wiki/planar_graph</a></div>
 </div>
+<div id="ref-trevtutorgraphs" class="csl-entry" role="listitem">
+<div class="csl-left-margin">[3] </div><div class="csl-right-inline">TrevTutor, <span>“Discrete math (counting, recurrence relations, generating functions, probability, graph theory).”</span> YouTube playlist. Available: <a href="https://www.youtube.com/playlist?list=PLDDGPdw7e6Aj0amDsYInT_8p6xTSTGEi2">https://www.youtube.com/playlist?list=PLDDGPdw7e6Aj0amDsYInT_8p6xTSTGEi2</a></div>
+</div>
 <div id="ref-wiktionary_petersen_graph" class="csl-entry" role="listitem">
-<div class="csl-left-margin">[3] </div><div class="csl-right-inline">Wiktionary contributors, <span>“Petersen graph — <span>Wiktionary</span><span>,</span> the free dictionary.”</span> 2026. Available: <a href="https://en.wiktionary.org/wiki/Petersen_graph">https://en.wiktionary.org/wiki/Petersen_graph</a></div>
+<div class="csl-left-margin">[4] </div><div class="csl-right-inline">Wiktionary contributors, <span>“Petersen graph — <span>Wiktionary</span><span>,</span> the free dictionary.”</span> 2026. Available: <a href="https://en.wiktionary.org/wiki/Petersen_graph">https://en.wiktionary.org/wiki/Petersen_graph</a></div>
 </div>
 <div id="ref-wikipedia_petersen_graph" class="csl-entry" role="listitem">
-<div class="csl-left-margin">[4] </div><div class="csl-right-inline">Wikipedia contributors, <span>“Petersen graph — <span>Wikipedia</span><span>,</span> the free encyclopedia.”</span> 2026. Available: <a href="https://en.wikipedia.org/wiki/Petersen_graph">https://en.wikipedia.org/wiki/Petersen_graph</a></div>
+<div class="csl-left-margin">[5] </div><div class="csl-right-inline">Wikipedia contributors, <span>“Petersen graph — <span>Wikipedia</span><span>,</span> the free encyclopedia.”</span> 2026. Available: <a href="https://en.wikipedia.org/wiki/Petersen_graph">https://en.wikipedia.org/wiki/Petersen_graph</a></div>
 </div>
 <div id="ref-wikipedia_kuratowski_s_theorem" class="csl-entry" role="listitem">
-<div class="csl-left-margin">[5] </div><div class="csl-right-inline">Wikipedia contributors, <span>“Kuratowski’s theorem — <span>Wikipedia</span><span>,</span> the free encyclopedia.”</span> 2026. Available: <a href="https://en.wikipedia.org/wiki/Kuratowski%27s_theorem">https://en.wikipedia.org/wiki/Kuratowski%27s_theorem</a></div>
+<div class="csl-left-margin">[6] </div><div class="csl-right-inline">Wikipedia contributors, <span>“Kuratowski’s theorem — <span>Wikipedia</span><span>,</span> the free encyclopedia.”</span> 2026. Available: <a href="https://en.wikipedia.org/wiki/Kuratowski%27s_theorem">https://en.wikipedia.org/wiki/Kuratowski%27s_theorem</a></div>
 </div>
 </div>
 

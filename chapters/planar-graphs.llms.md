@@ -6,7 +6,7 @@ Drawings without crossings, Euler’s formula, and coloring planar graphs
 
 Published
 
-Last modified: 2027-01-01 02:27:52 (PST)
+Last modified: 2027-01-01 21:53:40 (PST)
 
 > **NOTE:**
 >
@@ -120,6 +120,10 @@ Last modified: 2027-01-01 02:27:52 (PST)
 > - A [tree](../chapters/trees.llms.md#def-tree) with $n$ vertices has $m = n - 1$ edges ([Theorem: A tree with](../chapters/rooted-trees.llms.md#thm-tree-edges) $n$ vertices has $n - 1$ edges), and each of its [plane drawings](#def-planar-graph) has $f = 1$ face, so $n - \mathopen{}\left(n - 1\right)\mathclose{} + 1 = 2$.
 >
 > Two plane drawings of the same connected graph can have different faces, but by [Euler’s formula](#thm-euler-formula) they always have the same number of faces, $f = 2 - n + m$.
+
+> **NOTE:**
+>
+> TrevTutor proves [Euler’s formula](#thm-euler-formula) by [induction](https://morrison-lab.github.io/mcs/chapters/induction.html#def-proof-by-induction) on the number of [edges](../chapters/graphs.llms.md#def-graph-vertices-edges) and then uses it to bound the number of edges and show that $K_5$ and $K_{3,3}$ are not [planar](#def-planar-graph) in [Euler’s Theorem](https://www.youtube.com/watch?v=miAyelTI5sQ) (19 min) [\[3\]](#ref-trevtutorgraphs). The video bounds the edges of a [planar graph](#def-planar-graph) with no [loops](../chapters/graphs.llms.md#def-graph-loop) and more than two edges, but the bound also needs a [graph](../chapters/graphs.llms.md#def-graph-vertices-edges) with no [parallel edges](../chapters/graphs.llms.md#def-parallel-edges), as in the [edge bound](#thm-planar-edge-bound) later on this page.
 
 > **NOTE:**
 >
@@ -290,7 +294,7 @@ Last modified: 2027-01-01 02:27:52 (PST)
 
 > **NOTE:**
 >
-> **Definition 6 (Petersen graph)** The **Petersen graph** is the [simple graph](../chapters/graphs.llms.md#def-simple-graph) with the ten [vertices](../chapters/graphs.llms.md#def-graph-vertices-edges) $a, b, c, d, e, f, g, h, i, j$ and these fifteen [edges](../chapters/graphs.llms.md#def-graph-vertices-edges) [\[3\]](#ref-wiktionary_petersen_graph), [\[4\]](#ref-wikipedia_petersen_graph):
+> **Definition 6 (Petersen graph)** The **Petersen graph** is the [simple graph](../chapters/graphs.llms.md#def-simple-graph) with the ten [vertices](../chapters/graphs.llms.md#def-graph-vertices-edges) $a, b, c, d, e, f, g, h, i, j$ and these fifteen [edges](../chapters/graphs.llms.md#def-graph-vertices-edges) [\[4\]](#ref-wiktionary_petersen_graph), [\[5\]](#ref-wikipedia_petersen_graph):
 >
 > $$\begin{aligned}
 > &{\mathopen{}\left\{a, b\right\}\mathclose{}}, {\mathopen{}\left\{b, c\right\}\mathclose{}}, {\mathopen{}\left\{c, d\right\}\mathclose{}}, {\mathopen{}\left\{d, e\right\}\mathclose{}}, {\mathopen{}\left\{e, a\right\}\mathclose{}}
@@ -326,9 +330,13 @@ Last modified: 2027-01-01 02:27:52 (PST)
 >
 > **Theorem 5 (A graph is planar exactly when it contains no subdivision of** $K_5$ or $K_{3,3}$)  
 >
-> Let $G$ be a [simple graph](../chapters/graphs.llms.md#def-simple-graph). Then $G$ is [planar](#def-planar-graph) if and only if no [subgraph](../chapters/special-graphs.llms.md#def-subgraph) of $G$ is [isomorphic](../chapters/special-graphs.llms.md#def-isomorphism) to a [subdivision](#def-subdivision) of $K_5$ or of $K_{3,3}$. This result is called Kuratowski’s theorem [\[1, Theorem 17.2.6\]](#ref-koltun2008cs103x), [\[5\]](#ref-wikipedia_kuratowski_s_theorem).
+> Let $G$ be a [simple graph](../chapters/graphs.llms.md#def-simple-graph). Then $G$ is [planar](#def-planar-graph) if and only if no [subgraph](../chapters/special-graphs.llms.md#def-subgraph) of $G$ is [isomorphic](../chapters/special-graphs.llms.md#def-isomorphism) to a [subdivision](#def-subdivision) of $K_5$ or of $K_{3,3}$. This result is called Kuratowski’s theorem [\[1, Theorem 17.2.6\]](#ref-koltun2008cs103x), [\[6\]](#ref-wikipedia_kuratowski_s_theorem).
 >
 > These notes use the theorem without proof.
+
+> **NOTE:**
+>
+> TrevTutor states one direction of [Kuratowski’s theorem](#thm-kuratowski), that a [subdivision](#def-subdivision) of $K_5$ or $K_{3,3}$ inside a [graph](../chapters/graphs.llms.md#def-graph-vertices-edges) makes it nonplanar, and finds a subdivision of $K_5$ in an example in [Planar Graphs, from 5:55](https://www.youtube.com/watch?v=ETtXKpfBWNI&t=355s) (15 min) [\[3\]](#ref-trevtutorgraphs). The video rules out $K_{3,3}$ there because no [vertex](../chapters/graphs.llms.md#def-graph-vertices-edges) has [degree](../chapters/graphs.llms.md#def-degree) 3, but a vertex of higher degree can also be one of the six that $K_{3,3}$ needs, as in $K_{4,4}$.
 
 > **NOTE:**
 >
@@ -433,13 +441,17 @@ Wiktionary contributors, “Planar graph — Wiktionary, the free dictionary.”
 
 \[3\]
 
-Wiktionary contributors, “Petersen graph — Wiktionary, the free dictionary.” 2026. Available: <https://en.wiktionary.org/wiki/Petersen_graph>
+TrevTutor, “Discrete math (counting, recurrence relations, generating functions, probability, graph theory).” YouTube playlist. Available: <https://www.youtube.com/playlist?list=PLDDGPdw7e6Aj0amDsYInT_8p6xTSTGEi2>
 
 \[4\]
 
-Wikipedia contributors, “Petersen graph — Wikipedia, the free encyclopedia.” 2026. Available: <https://en.wikipedia.org/wiki/Petersen_graph>
+Wiktionary contributors, “Petersen graph — Wiktionary, the free dictionary.” 2026. Available: <https://en.wiktionary.org/wiki/Petersen_graph>
 
 \[5\]
+
+Wikipedia contributors, “Petersen graph — Wikipedia, the free encyclopedia.” 2026. Available: <https://en.wikipedia.org/wiki/Petersen_graph>
+
+\[6\]
 
 Wikipedia contributors, “Kuratowski’s theorem — Wikipedia, the free encyclopedia.” 2026. Available: <https://en.wikipedia.org/wiki/Kuratowski%27s_theorem>
 

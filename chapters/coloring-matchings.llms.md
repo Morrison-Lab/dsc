@@ -6,7 +6,7 @@ Graph coloring, the chromatic number, and Hall’s theorem
 
 Published
 
-Last modified: 2027-01-01 02:27:52 (PST)
+Last modified: 2027-01-01 21:53:40 (PST)
 
 > **NOTE:**
 >
@@ -48,6 +48,10 @@ Last modified: 2027-01-01 02:27:52 (PST)
 > [![Two graphs side by side, with a color number written in each vertex. On the left, K4: four vertices at the corners of a square, every pair joined by a line, colored 1, 2, 3, and 4. On the right, C5: five vertices v1 to v5 around a pentagon, joined in a cycle, colored 1, 2, 1, 2, and 3 in that order. The colors also differ in shade: 1 is white, 2 light yellow, 3 light blue, and 4 dark blue.](../images/graphs-chromatic.svg)](../images/graphs-chromatic.svg "Figure 1: Colorings of K_4 with 4 colors and of C_5 with 3 colors.")
 >
 > Figure 1: [Colorings](#def-coloring) of $K_4$ with 4 colors and of $C_5$ with 3 colors.
+
+> **NOTE:**
+>
+> TrevTutor finds the [chromatic number](#def-chromatic-number) of small [graphs](../chapters/graphs.llms.md#def-graph-vertices-edges) and then counts [colorings](#def-coloring) with chromatic polynomials, which go beyond this page, in [Graph Coloring and Chromatic Polynomials](https://www.youtube.com/watch?v=J7g5HMZgKMU) (13 min) [\[2\]](#ref-trevtutorgraphs).
 
 > **NOTE:**
 >
@@ -124,7 +128,7 @@ Last modified: 2027-01-01 02:27:52 (PST)
 >
 > **Definition 3 (Matching)**  
 >
-> Let $G = (V, E)$ be a [graph](../chapters/graphs.llms.md#def-graph-vertices-edges). A **matching** in $G$ is a [set](https://morrison-lab.github.io/mcs/chapters/sets.html#def-set) $M \subseteq E$ of [edges](../chapters/graphs.llms.md#def-graph-vertices-edges), none of them a [loop](../chapters/graphs.llms.md#def-graph-loop), such that no two edges of $M$ share an [endpoint](../chapters/graphs.llms.md#def-graph-vertices-edges) [\[1, Definition 15.3.3\]](#ref-koltun2008cs103x), [\[2\]](#ref-wiktionary_matching).
+> Let $G = (V, E)$ be a [graph](../chapters/graphs.llms.md#def-graph-vertices-edges). A **matching** in $G$ is a [set](https://morrison-lab.github.io/mcs/chapters/sets.html#def-set) $M \subseteq E$ of [edges](../chapters/graphs.llms.md#def-graph-vertices-edges), none of them a [loop](../chapters/graphs.llms.md#def-graph-loop), such that no two edges of $M$ share an [endpoint](../chapters/graphs.llms.md#def-graph-vertices-edges) [\[1, Definition 15.3.3\]](#ref-koltun2008cs103x), [\[3\]](#ref-wiktionary_matching).
 
 > **NOTE:**
 >
@@ -259,6 +263,10 @@ Last modified: 2027-01-01 02:27:52 (PST)
 V. Koltun, “Discrete structures lecture notes.” Stanford University, CS 103X, 2008. Available: <https://web.stanford.edu/class/cs103x/cs103x-notes.pdf>
 
 \[2\]
+
+TrevTutor, “Discrete math (counting, recurrence relations, generating functions, probability, graph theory).” YouTube playlist. Available: <https://www.youtube.com/playlist?list=PLDDGPdw7e6Aj0amDsYInT_8p6xTSTGEi2>
+
+\[3\]
 
 Wiktionary contributors, “Matching — Wiktionary, the free dictionary.” 2026. Available: <https://en.wiktionary.org/wiki/matching>
 
