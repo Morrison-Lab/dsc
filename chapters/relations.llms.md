@@ -6,7 +6,7 @@ Relations between sets, and three ways to draw them
 
 Published
 
-Last modified: 2027-01-01 21:53:40 (PST)
+Last modified: 2027-01-02 01:15:44 (PST)
 
 What this page builds on in CSCI 201: arrows lead from earlier topics to this page's topics, in bold. A solid arrow joins two CSCI 201 topics in the order the notes teach them. A dashed arrow is an inferred link: the later topic uses the earlier one, but no syllabus or catalog description links them. Each box's color names the notes site that teaches it: blue for Math for Computer Science and orange for Discrete Structures for Computing. See the [full topic map](https://morrison-lab.github.io/csci201/chapters/topic-map.html).
 
@@ -83,7 +83,7 @@ flowchart TB
 
 > **NOTE:**
 >
-> **Example 2 (The relation** $<$ as a set of points) The [relation](https://morrison-lab.github.io/mcs/chapters/functions.html#def-relation) $<$ on $\mathbb{R}$ of [Example 8 in Functions (Mathematics for Computational Sciences)](https://morrison-lab.github.io/mcs/chapters/functions.html#exm-relation) is, as a subset of $\mathbb{R}\times \mathbb{R}$, the set of points $(x, y)$ of the plane with $x < y$. The point $(1, 2)$ is in the set, since $1 < 2$, and $(2, 1)$ is not.
+> **Example 2 (The relation** $<$ as a set of points) The [relation](https://morrison-lab.github.io/mcs/chapters/functions.html#def-relation) $<$ on $\mathbb{R}$ of [Example 11 in Functions (Mathematics for Computational Sciences)](https://morrison-lab.github.io/mcs/chapters/functions.html#exm-relation) is, as a subset of $\mathbb{R}\times \mathbb{R}$, the set of points $(x, y)$ of the plane with $x < y$. The point $(1, 2)$ is in the set, since $1 < 2$, and $(2, 1)$ is not.
 
 > **NOTE:**
 >

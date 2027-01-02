@@ -16,7 +16,7 @@ Graphs in Racket, breadth-first search and depth-first search
 
 Published
 
-Last modified: 2027-01-01 21:53:40 (PST)
+Last modified: 2027-01-02 01:15:44 (PST)
 
 What this page builds on in CSCI 201: arrows lead from earlier topics to this page's topics, in bold. A solid arrow joins two CSCI 201 topics in the order the notes teach them. See the [full topic map](https://morrison-lab.github.io/csci201/chapters/topic-map.html).
 
